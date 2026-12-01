@@ -20,3 +20,9 @@ allure-report/
 # Claude Code (skills, agents, settings stay on this machine)
 .claude/
 CLAUDE.local.md
+
+# Secrets and local env
+.env
+.env.*
+*.pem
+*.key
