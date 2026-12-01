@@ -201,10 +201,12 @@ jobs:
           retention-days: 3
 
       # ---- Publish ----
-      # Pull requests only build the reports; only master runs, the scheduled run and manual runs publish.
+      # Only runs on master publish (a push, the nightly run, or a manual run started on master). A pull request or a manual run
+      # on another branch only builds the reports: they stay downloadable from the run page (artifacts "playwright-report" and
+      # "allure-report"), so a branch can never replace the live site.
 
       - name: Publish to gh-pages
-        if: ${{ github.event_name != 'pull_request' }}
+        if: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/master' }}
         env:
           RUN_NUMBER: ${{ github.run_number }}
         run: |
@@ -282,8 +284,10 @@ jobs:
 
           lines=("**Report Publish - $JOB_STATUS**" "Tests job: $TESTS_RESULT")
           lines+=("Trigger: $EVENT" "Branch: $BRANCH" "Time: $timestamp" "[View Run]($RUN_URL)")
-          if [ "$EVENT" != "pull_request" ]; then
+          if [ "$EVENT" != "pull_request" ] && [ "$BRANCH" = "master" ]; then
             lines+=("[Report hub](https://$REPO_OWNER.github.io/$REPO_NAME/)")
+          else
+            lines+=("Not published (not master). Download the reports from the run page, under Artifacts.")
           fi
 
           content=$(printf '%s\n' "${lines[@]}")

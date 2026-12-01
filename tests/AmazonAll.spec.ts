@@ -88,10 +88,6 @@ if (appliesTo("brands", searchTerm)) test(`${searchTerm}: Verifying brands filte
 //   await allure.feature('Brand filter');
 //   await allure.severity('critical');
 
-  await page.addInitScript(() => {
-  Object.defineProperty(navigator, 'webdriver', { get: () => false });
-});
-
   const landingPage = new AmazonLandingPage(page);
   const productPage = new ProductListingPage(page);
   const genericUtility = new GenericUtility(page,testInfo);
@@ -146,11 +142,6 @@ if (appliesTo("brands", searchTerm)) test(`${searchTerm}: Verifying brands filte
 
 
 if (appliesTo("Storage Capacity", searchTerm)) test(`${searchTerm}: verifyingStorageCapacityFilterFunctionality `, async ({ page }, testInfo) =>{
-		
-   await page.addInitScript(() => {
-  Object.defineProperty(navigator, 'webdriver', { get: () => false });
-});
-		
 		
   const landingPage = new AmazonLandingPage(page);
   const productPage = new ProductListingPage(page);
@@ -236,10 +227,6 @@ const batteryFilters = [
 ];
 
 if (appliesTo("Battery", searchTerm)) test(`${searchTerm}: verifyingBatteryFiltersFunctionality `, async ({ page }, testInfo) => {
-
-	await page.addInitScript(() => {
-		Object.defineProperty(navigator, 'webdriver', { get: () => false });
-	});
 
 	const landingPage = new AmazonLandingPage(page);
 	const productPage = new ProductListingPage(page);

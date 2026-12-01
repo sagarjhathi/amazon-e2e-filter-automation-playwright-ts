@@ -245,7 +245,7 @@ A newer push or pull-request run cancels the older one on the same branch. The s
 | Time limit for the whole run | none | 225 minutes |
 | A `test.only` left in the code | allowed | fails the run |
 
-**Publishing.** Pushes to `master`, the scheduled run and manual runs publish to the `gh-pages` branch as one fresh commit each time, so the branch holds only the latest reports and never grows. Pull requests build the reports (downloadable from the workflow run) but do not publish. GitHub Pages serves the branch from its root.
+**Publishing.** Pushes to `master`, the scheduled run and manual runs started on `master` publish to the `gh-pages` branch as one fresh commit each time, so the branch holds only the latest reports and never grows. Pull requests and manual runs on any other branch build the reports (downloadable from the workflow run, under Artifacts) but do not publish. GitHub Pages serves the branch from its root.
 
 Both workflows write to the same branch, so each one replaces only its own folders and leaves the other's alone, and each publish pushes only if `gh-pages` is still the commit it started from (`--force-with-lease`); if the other workflow pushed in between, it starts again from the new state, up to 6 attempts. Each workflow also has its own lock (`pages-publish-main`, `pages-publish-card`), so the two never queue behind or cancel each other. Both also copy the same landing page, `.github/pages/index.html`, so keep it identical on every branch that publishes: whichever workflow publishes last leaves its copy.
 
@@ -262,7 +262,7 @@ card-checks/
   enabledTests.json copy of testdata/enabledTests.json (the landing page lists the card kinds set to false)
 ```
 
-**Discord messages (optional).** Each workflow sends three messages: a start message per shard, a result message when the reports are published (with a link to the run and, except on pull requests, to the report site), and a message when the lint and type check job fails. They need the repository secret `AMAZON_PLAYWRIGHT` (a Discord webhook URL). Without the secret the messages are skipped, and a message that fails to send never fails a job.
+**Discord messages (optional).** Each workflow sends three messages: a start message per shard, a result message when the reports are published (with a link to the run and, only for a run on `master`, to the report site; otherwise a line saying the reports were not published and are in the run's Artifacts), and a message when the lint and type check job fails. They need the repository secret `AMAZON_PLAYWRIGHT` (a Discord webhook URL). Without the secret the messages are skipped, and a message that fails to send never fails a job.
 
 ## Reports
 
@@ -270,7 +270,7 @@ Open the [landing page](https://sagarjhathi.github.io/amazon-e2e-filter-automati
 
 - **Playwright report.** Every test with its steps, screenshots and, for tests that failed on their first attempt, a trace. Use the tabs at the top to filter by state. **The default "All" tab does not include skipped tests; open the "Skipped" tab to see them.**
 - **Allure report.** An overview, a list of suites and results, and trend graphs. Allure keeps the history of previous runs: each publish carries the previous report's history forward, so the trend graphs grow over time. Runs of different sizes (standard and cron) appear on the same graph.
-- **Workflow artifacts.** The merged Playwright report and the merged Allure report of each workflow (`playwright-report` and `allure-report`; `card-checks-playwright-report` and `card-checks-allure-report`) are also attached to the run for 3 days, so pull-request runs, which do not publish, still have them. Open the Allure one with `npx allure open <folder>`; browsers block its data loading from a plain file.
+- **Workflow artifacts.** The merged Playwright report and the merged Allure report of each workflow (`playwright-report` and `allure-report`; `card-checks-playwright-report` and `card-checks-allure-report`) are also attached to the run for 3 days, so pull-request runs and manual runs on other branches, which do not publish, still have them. Open the Allure one with `npx allure open <folder>`; browsers block its data loading from a plain file.
 - **What the card checks collected.** Each card-check shard uploads the JSON it read (`card-checks-data-N`, 30 days) and the run log.
 - **Read the counts, not only the colour.** A run can be green while most tests were skipped (see "Known limitations"). Check the passed and skipped numbers in the report.
 
