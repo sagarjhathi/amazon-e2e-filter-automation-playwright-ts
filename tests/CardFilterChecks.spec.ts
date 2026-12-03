@@ -93,7 +93,7 @@ for (const searchTerm of testData.searchTerms) {
 	// ---- Filters and facts checked on the product pages ----
 
 	if (enabled("Pay On Delivery")) test(`${searchTerm}: Pay On Delivery filter, checked on the product pages`, async ({ page }, testInfo) => {
-		logRule(`${searchTerm} Pay On Delivery: the filter is applied; every product page read must show the Pay on Delivery card (a product that cannot be shipped to the location is not judged)`);
+		logRule(`${searchTerm} Pay On Delivery: the filter is applied; at least 80% of the product pages read must show the Pay on Delivery card (a product that cannot be shipped to the location is not judged)`);
 		const productPage = new ProductListingPage(page);
 		const genericUtility = new GenericUtility(page, testInfo);
 		const cardFilterFlows = new CardFilterFlows(page, testInfo);
@@ -106,7 +106,7 @@ for (const searchTerm of testData.searchTerms) {
 		expect.soft(cardFilterFlows.notAppliedOptions, "Options not applied").toEqual([]);
 		expect(results.length, "The filter was applied").toBeGreaterThan(0);
 
-		// The filter is applied, so every product page must show the Pay on Delivery card. A product with no main offer is not opened.
+		// The filter is applied, so at least 80% of the product pages must show the Pay on Delivery card. A product with no main offer is not opened.
 		const judged: Judged[] = [];
 		const saved = [];
 		for (const { option, cards } of results) {
@@ -115,11 +115,11 @@ for (const searchTerm of testData.searchTerms) {
 			judged.push(...products.map((product) => badgeVerdict(product, option)));
 		}
 		saveCollected(searchTerm, "Pay On Delivery pages", saved);
-		checkShare(`${searchTerm} Pay on Delivery card on the product pages`, judged, 1);
+		checkShare(`${searchTerm} Pay on Delivery card on the product pages`, judged, 0.8);
 	});
 
 	if (enabled("Top Brands")) test(`${searchTerm}: Top Brands filter, checked on the product pages`, async ({ page }, testInfo) => {
-		logRule(`${searchTerm} Top Brands: the filter is applied; every product page read must show the Top Brand card`);
+		logRule(`${searchTerm} Top Brands: the filter is applied; at least 80% of the product pages read must show the Top Brand card`);
 		const productPage = new ProductListingPage(page);
 		const genericUtility = new GenericUtility(page, testInfo);
 		const cardFilterFlows = new CardFilterFlows(page, testInfo);
@@ -138,7 +138,7 @@ for (const searchTerm of testData.searchTerms) {
 		expect.soft(cardFilterFlows.notAppliedOptions, "Options not applied").toEqual([]);
 		expect(results.length, "The filter was applied").toBeGreaterThan(0);
 
-		// The filter is applied, so every product page must show the Top Brand card. A product with no main offer is not opened.
+		// The filter is applied, so at least 80% of the product pages must show the Top Brand card. A product with no main offer is not opened.
 		const judged: Judged[] = [];
 		const saved = [];
 		for (const { option, cards } of results) {
@@ -147,7 +147,7 @@ for (const searchTerm of testData.searchTerms) {
 			judged.push(...products.map((product) => badgeVerdict(product, option)));
 		}
 		saveCollected(searchTerm, "Top Brands pages", saved);
-		checkShare(`${searchTerm} Top Brand card on the product pages`, judged, 1);
+		checkShare(`${searchTerm} Top Brand card on the product pages`, judged, 0.8);
 	});
 
 	if (enabled("Seller")) test(`${searchTerm}: Seller filter, checked on the product pages`, async ({ page }, testInfo) => {

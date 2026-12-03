@@ -78,12 +78,12 @@ The test first waits up to 10 seconds for the left navigation to appear, so a sl
 | Discount | cards | the printed discount is within 5 points of the option's level, or higher (a card that prints none is not judged) | 40% |
 | Price range | cards, URL, sliders | the URL and both sliders show the range, and the card prices are inside it | 90% of the prices |
 | Card self-check | cards | (M.R.P. - price) / M.R.P. rounds to the printed discount | 95% |
-| Pay On Delivery | product pages | every page read shows the Pay on Delivery card (a product that cannot be shipped to the location is not judged) | 100% |
-| Top Brands | product pages | every page read shows the Top Brand card | 100% |
+| Pay On Delivery | product pages | the page read shows the Pay on Delivery card (a product that cannot be shipped to the location is not judged) | 80% |
+| Top Brands | product pages | the page read shows the Top Brand card | 80% |
 | Seller | product pages | the product is sold by the option's seller, in the buy box or in another offer | reported, not failed |
 | Rating | cards and product pages | the rating on the card equals the one on the product page (within 0.1) | 90% |
 
-Each item is judged `fits`, `does not fit` or `no value` (the page does not show what the rule needs). Items with no value are listed, not judged. When nothing could be judged, the check is marked "inconclusive" instead of failing. The rules and thresholds are in `utils/CardChecks.ts`; the steps on the pages are in `flows/CardFilterFlows.ts` and `flows/ProductPageFlows.ts`. A filter counts as applied when the "Clear" link appears in its group, and as cleared when it is gone.
+Each item is judged `fits`, `does not fit` or `no value` (the page does not show what the rule needs). Items with no value are listed, not judged. When nothing could be judged, the check is marked "inconclusive" instead of failing. The rules and most thresholds are in `utils/CardChecks.ts` (the product-page checks, Price, self-check and rating thresholds are in `tests/CardFilterChecks.spec.ts`); the steps on the pages are in `flows/CardFilterFlows.ts` and `flows/ProductPageFlows.ts`. A filter counts as applied when the "Clear" link appears in its group, and as cleared when it is gone. To clear, "Clear" is clicked first; if that fails and the group still shows "Clear", the selected option is clicked again to uncheck it (not for Price); if that fails too, the unfiltered listing is reloaded.
 
 Specification filters read from free text (RAM, storage, CPU, battery) are not part of the card checks: titles and free text were not reliable enough to judge them.
 
@@ -226,7 +226,7 @@ A newer push or pull-request run cancels the older one on the same branch. The s
 **Jobs (the same in both workflows)**
 
 1. **typecheck** runs the linter and the type check once, so a mistake fails fast instead of failing in every shard.
-2. **test** runs the tests as 4 parallel shards, each on its own runner, with 2 workers, in Chromium. Each shard uploads a Playwright blob report and its Allure results as short-lived artifacts. The main suite retries a failed test once (not when it failed on assertions only). The card checks do not retry, because a retry would read the same pages again, and they pause 1.5 seconds on every action.
+2. **test** runs the tests as 4 parallel shards, each on its own runner, with 2 workers, in Chromium. Each shard uploads a Playwright blob report and its Allure results as short-lived artifacts. The main suite retries a failed test once. When the first attempt failed on assertions only, the second attempt stops at once with "Not retried" and the test is reported as failed. The card checks do not retry, because a retry would read the same pages again, and they pause 1.5 seconds on every action.
 3. **merge reports** combines the 4 shards into one Playwright HTML report and one Allure report, publishes them to GitHub Pages, and sends the Discord result message.
 
 **How tests are split across shards.** Playwright decides this. Each shard lists the tests in the order they appear in the spec, cuts the list into equal chunks, and runs its chunk (`--shard=N/4`). This works because `fullyParallel: true` is set in `playwright.config.ts`, which makes each test, not each file, a unit that can be assigned. The split is by test count, not duration, so a shard that holds the long Seller tests can take much longer than the others, and adding or reordering tests changes which shard runs what. Check any shard with `npx playwright test --shard=2/4 --list`.

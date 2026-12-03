@@ -17,7 +17,7 @@ import { stripVTControlCharacters } from "node:util";
 
 const log = Logger.for("Test");
 
-// Product-data assertion failures are not retried. Filter-application assertions can retry once when the flow marks them.
+// Product-data assertion failures are not retried: the retry fails at once, so the test is reported as failed. Filter-application assertions can retry once when the flow marks them.
 // A retry runs in a new worker, so the marker file carries assertion-only failures across workers.
 const noRetryMarker = (testInfo: TestInfo): string => path.join(os.tmpdir(), "pw-no-retry", testInfo.testId);
 
@@ -38,13 +38,14 @@ const requireSome = (count: number, message: string): void => {
 // afterwards, so it appears in the Playwright report and the Allure report, also when the test fails or times out.
 // eslint-disable-next-line no-empty-pattern
 test.beforeEach(({}, testInfo) => {
-  if (testInfo.retry === 0) {
-    fs.rmSync(noRetryMarker(testInfo), { force: true });
-  } else {
-    test.skip(fs.existsSync(noRetryMarker(testInfo)), "Not retried: the first attempt failed on assertions only");
-  }
   Logger.startTest(testInfo.title);
   log.info(`Started '${testInfo.title}' (project: ${testInfo.project.name}, attempt ${testInfo.retry + 1} of ${testInfo.project.retries + 1}, worker ${testInfo.workerIndex})`);
+  if (testInfo.retry === 0) {
+    fs.rmSync(noRetryMarker(testInfo), { force: true });
+  } else if (fs.existsSync(noRetryMarker(testInfo))) {
+    // Throw, not skip: a skipped retry made a real failure show as "flaky" in Playwright and "skipped" in Allure, and the run went green.
+    throw new Error(`Not retried: the first attempt failed on assertions only. First error: ${fs.readFileSync(noRetryMarker(testInfo), "utf8")}`);
+  }
 });
 
 // eslint-disable-next-line no-empty-pattern
@@ -60,9 +61,9 @@ test.afterEach(async ({}, testInfo) => {
   // A flow-marked filter-application failure keeps its retry even when other assertions failed with it: "at least one
   // product was validated" and "compared" fail only because the filter was never applied, so they say nothing about the data.
   if (testInfo.status === "failed" && onlyAssertionFailures && !hasRetryableFailure) {
-    log.info("Failed on assertions only: the retry will be skipped");
+    log.info("Failed on assertions only: the retry will stop at once with 'Not retried'");
     fs.mkdirSync(path.dirname(noRetryMarker(testInfo)), { recursive: true });
-    fs.writeFileSync(noRetryMarker(testInfo), "");
+    fs.writeFileSync(noRetryMarker(testInfo), messages[0].split("\n")[0].slice(0, 300));
   }
   await Logger.attachTo(testInfo);
 });

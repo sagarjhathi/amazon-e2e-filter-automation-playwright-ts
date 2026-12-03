@@ -104,7 +104,10 @@ class CardFilterFlows {
 			results.push({ option, cards });
 
 			// 4. Clear the option, so the next one starts from the unfiltered list.
-			await this.clearOption(this.productPage.getClearLinkByHeading(filterName), option);
+			await this.clearOption(this.productPage.getClearLinkByHeading(filterName), option, async () => {
+				await this.expandOptionList(filterOptionsBy, filterName);
+				await this.optionByName(filterOptionsBy, option).click({ timeout: 10_000 });
+			});
 		}
 
 		// An option asked for by name that was never in the list is reported, not left out quietly.
@@ -166,6 +169,7 @@ class CardFilterFlows {
 
 			if (problem === "" && !(await this.waitUntil(() => this.clearLinkIsShown(this.productPage.priceClearLinkBy), 10_000))) {
 				problem = "the option did not show as selected within 10s";
+				await this.logPriceDiagnostics();
 			}
 			if (problem !== "") {
 				this.genericUtility.markRetryableFailure(`Price range '${option}' was not applied: ${problem}`);
@@ -307,8 +311,9 @@ class CardFilterFlows {
 	}
 
 	// Clicks Clear when something is applied, then waits (10s) for the "Clear" link to go.
-	// If that does not work, the page goes back to the unfiltered listing, so the next option starts clean.
-	private async clearOption(clearLink: Locator, option: string): Promise<void> {
+	// If that does not work, the same selected option is clicked again (a selected option unchecks itself), when a way to click it is given (it opens the option list first, because the list can collapse after a failed Clear).
+	// If that does not work either, the page goes back to the unfiltered listing, so the next option starts clean.
+	private async clearOption(clearLink: Locator, option: string, clickOption?: () => Promise<void>): Promise<void> {
 		try {
 			if (await this.clearLinkIsShown(clearLink)) {
 				log.info(`Clicking "Clear" to remove '${option}'`);
@@ -322,9 +327,44 @@ class CardFilterFlows {
 			}
 			log.info(`'${option}' cleared`);
 		} catch (error) {
-			log.warn(`'${option}': could not clear it (${error instanceof Error ? error.message.split("\n")[0] : error})`);
+			log.warn(`'${option}': could not clear it with "Clear" (${error instanceof Error ? error.message.split("\n")[0] : error})`);
+			if (clickOption && (await this.uncheckByClickingOption(clickOption, clearLink, option))) return;
 			await this.reloadListing(`clearing '${option}' failed`);
 		}
+	}
+
+	// The backup for "Clear": clicks the applied option again, which unchecks it, and waits (10s) for the "Clear" link to go.
+	// Only when the "Clear" link still shows, which means the option is applied: clicking an option that is not applied would apply it.
+	// True when the filter is cleared; false (never throws) when it was not tried or did not work.
+	private async uncheckByClickingOption(clickOption: () => Promise<void>, clearLink: Locator, option: string): Promise<boolean> {
+		try {
+			if (!(await this.clearLinkIsShown(clearLink))) {
+				log.info(`'${option}': the "Clear" link is not showing, so the option is not clicked again`);
+				return false;
+			}
+			log.info(`Backup: clicking the selected '${option}' again to uncheck it`);
+			await this.genericUtility.clearBlockers();
+			await clickOption();
+			if (!(await this.waitUntil(async () => !(await this.clearLinkIsShown(clearLink)), 10_000))) {
+				log.warn(`'${option}': clicking it again did not clear the filter`);
+				return false;
+			}
+			log.info(`'${option}' cleared by clicking it again`);
+			return true;
+		} catch (error) {
+			log.warn(`'${option}': clicking it again failed (${error instanceof Error ? error.message.split("\n")[0] : error})`);
+			return false;
+		}
+	}
+
+	// TEMP-B30: says what the page looks like after a price range click that never showed "Clear". Remove once B-30 is understood.
+	private async logPriceDiagnostics(): Promise<void> {
+		const text = async (locator: Locator, html: boolean): Promise<string> =>
+			((html ? await locator.innerHTML({ timeout: 3_000 }) : await locator.innerText({ timeout: 3_000 })).replace(/\s+/g, " ").slice(0, html ? 1500 : 400));
+		log.warn(`TEMP-B30 url now: ${decodeURIComponent(this.page.url()).slice(0, 200)} (listing url: ${decodeURIComponent(this.listingUrl).slice(0, 120)})`);
+		log.warn(`TEMP-B30 "Clear" links in the price group: ${await this.productPage.priceClearLinkBy.count().catch(() => -1)}; on the whole page: ${await this.page.getByRole("link", { name: /^clear$/i }).count().catch(() => -1)}; price group on page: ${await this.page.locator("#priceRefinements").count().catch(() => -1)}`);
+		log.warn(`TEMP-B30 price group text: ${await text(this.page.locator("#priceRefinements"), false).catch(() => "n/a")}`);
+		log.warn(`TEMP-B30 price group html: ${await text(this.page.locator("#priceRefinements"), true).catch(() => "n/a")}`);
 	}
 
 	// Goes back to the unfiltered listing, so the next option starts clean.
