@@ -1,0 +1,28 @@
+2026-12-05 11:43:12.968 INFO  [Test] Started 'Headphones: Brands filter, checked on the cards' (project: chromium, worker 1)
+
+2026-12-05 11:43:12.998 INFO  [CardChecks] ============ RULE: Headphones Brands: every option is applied; the brand, or a known alias of it, is a whole word of the card's title; at least 90% of the cards must fit ============
+
+2026-12-05 11:43:12.999 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-05 11:43:12.999 INFO  [CardFilterFlows] Opening the landing page
+2026-12-05 11:43:14.756 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-05 11:43:19.318 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-05 11:43:24.340 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Headphones)
+2026-12-05 11:43:24.603 INFO  [GenericUtility] In the left navigation: 'Brands'
+2026-12-05 11:43:25.159 INFO  [GenericUtility] 'Brands': the options settled at 7 option(s)
+2026-12-05 11:43:27.217 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-05 11:43:27.237 INFO  [CardFilterFlows] 'Brands' options on the page: [Sony | boAt | JBL | Sennheiser | Skullcandy | Marshall | realme | ZEBRONICS | Beats | PHILIPS | Jabra | Audio-Technica | Samsung | Apple | Logitech | Portronics | pTron | Noise | HyperX | Razer | OPPO | Panasonic | Cosmic Byte | Plantronics | Mivi | Shure | beyerdynamic | Koss | truke | Bowers & Wilkins | Creative | HP | Corsair | Edifier | JLab | Lenovo | BLAUPUNKT | SpinBot | Motorola | Ambrane]
+2026-12-05 11:43:27.237 INFO  [RunConfig] Filter options (standard run): limit all, 40 on the page, using 40
+
+2026-12-05 11:43:27.237 INFO  [CardFilterFlows] ============ FILTER 'Brands': checking 40 of 40 option(s) ============
+
+2026-12-05 11:43:27.237 INFO  [CardFilterFlows] ============ OPTION 'Sony' (1 of 40) ============
+2026-12-05 11:43:27.237 INFO  [CardFilterFlows] Clicking 'Sony'
+2026-12-05 11:43:34.847 INFO  [CardFilterFlows] 'Brands': expanded the list (40 to 7 option(s))
+2026-12-05 11:43:36.491 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&rh=p_123%3A237204&dc&crid=17S63SYYMKWPQ&qid=1796471002&rnid=91049095031&sprefix=headphones%2Caps%2C304&ref=sr_nr_p_123_1&ds=v1%3AIExzurkFxy7uLMigj87rFHKy26J%2Bc1whTOgJsZ6I2v0 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:43:40.208 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&rh=p_123%3A237204&dc&crid=17S63SYYMKWPQ&qid=1796471002&rnid=91049095031&sprefix=headphones%2Caps%2C304&ref=sr_nr_p_123_1&ds=v1%3AIExzurkFxy7uLMigj87rFHKy26J%2Bc1whTOgJsZ6I2v0 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:43:45.918 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&rh=p_123%3A237204&dc&crid=17S63SYYMKWPQ&qid=1796471002&rnid=91049095031&sprefix=headphones%2Caps%2C304&ref=sr_nr_p_123_1&ds=v1%3AIExzurkFxy7uLMigj87rFHKy26J%2Bc1whTOgJsZ6I2v0 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:43:55.635 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&rh=p_123%3A237204&dc&crid=17S63SYYMKWPQ&qid=1796471002&rnid=91049095031&sprefix=headphones%2Caps%2C304&ref=sr_nr_p_123_1&ds=v1%3AIExzurkFxy7uLMigj87rFHKy26J%2Bc1whTOgJsZ6I2v0 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:44:07.351 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&rh=p_123%3A237204&dc&crid=17S63SYYMKWPQ&qid=1796471002&rnid=91049095031&sprefix=headphones%2Caps%2C304&ref=sr_nr_p_123_1&ds=v1%3AIExzurkFxy7uLMigj87rFHKy26J%2Bc1whTOgJsZ6I2v0 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:44:19.069 ERROR [GenericUtility] Service unavailable (503) page still showing after 5 reloads at https://www.amazon.in/s?k=Headphones&rh=p_123%3A237204&dc&crid=17S63SYYMKWPQ&qid=1796471002&rnid=91049095031&sprefix=headphones%2Caps%2C304&ref=sr_nr_p_123_1&ds=v1%3AIExzurkFxy7uLMigj87rFHKy26J%2Bc1whTOgJsZ6I2v0; giving up
+2026-12-05 11:44:19.070 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while applying 'Sony'. URL: https://www.amazon.in/s?k=Headphones&rh=p_123%3A237204&dc&crid=17S63SYYMKWPQ&qid=1796471002&rnid=91049095031&sprefix=headphones%2Caps%2C304&ref=sr_nr_p_123_1&ds=v1%3AIExzurkFxy7uLMigj87rFHKy26J%2Bc1whTOgJsZ6I2v0. Title: '503 - Service Unavailable Error'.
+2026-12-05 11:44:19.071 INFO  [Test] Finished 'Headphones: Brands filter, checked on the cards': skipped (expected skipped) in 66103 ms

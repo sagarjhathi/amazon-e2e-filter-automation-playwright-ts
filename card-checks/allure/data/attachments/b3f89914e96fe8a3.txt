@@ -1,0 +1,42 @@
+2026-12-05 11:44:34.695 INFO  [Test] Started 'Headphones: Discount filter, checked on the cards' (project: chromium, worker 0)
+
+2026-12-05 11:44:34.727 INFO  [CardChecks] ============ RULE: Headphones Discount: every option is applied; the discount the card prints is within 5 points of the option's level or higher (a card that prints none is not judged); at least 40% of the cards must fit ============
+
+2026-12-05 11:44:34.727 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-05 11:44:34.727 INFO  [CardFilterFlows] Opening the landing page
+2026-12-05 11:44:37.671 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-05 11:44:42.745 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Headphones)
+2026-12-05 11:44:42.831 INFO  [GenericUtility] In the left navigation: 'Discount'
+2026-12-05 11:44:43.369 INFO  [GenericUtility] 'Discount': the options settled at 6 option(s)
+2026-12-05 11:44:43.396 INFO  [CardFilterFlows] 'Discount' options on the page: [10% Off or more | 25% Off or more | 35% Off or more | 50% Off or more | 60% Off or more | 70% Off or more]
+2026-12-05 11:44:43.397 INFO  [RunConfig] Filter options (standard run): limit all, 6 on the page, using 6
+
+2026-12-05 11:44:43.397 INFO  [CardFilterFlows] ============ FILTER 'Discount': checking 6 of 6 option(s) ============
+
+2026-12-05 11:44:43.397 INFO  [CardFilterFlows] ============ OPTION '10% Off or more' (1 of 6) ============
+2026-12-05 11:44:43.397 INFO  [CardFilterFlows] Clicking '10% Off or more'
+2026-12-05 11:44:45.132 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&rh=p_n_pct-off-with-tax%3A2665399031&dc&crid=2QHEU647NF7VH&qid=1796471080&rnid=2665398031&sprefix=headphones%2Caps%2C253&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3AeU7GczCTe7Qv3jVgf2djBMkMEGoLlOUTzc9v0Oq4YRY (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:44:48.847 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&rh=p_n_pct-off-with-tax%3A2665399031&dc&crid=2QHEU647NF7VH&qid=1796471080&rnid=2665398031&sprefix=headphones%2Caps%2C253&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3AeU7GczCTe7Qv3jVgf2djBMkMEGoLlOUTzc9v0Oq4YRY (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:44:55.774 INFO  [GenericUtility] Service unavailable (503) page cleared after 2 reload(s)
+2026-12-05 11:44:55.846 INFO  [CardFilterFlows] '10% Off or more' applied after 12449 ms: the "Clear" link of the filter shows
+2026-12-05 11:44:56.884 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-05 11:44:57.407 INFO  [CardFilterFlows] '10% Off or more': read 16 card(s): 15 with a price, 16 with a rating, 15 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-05 11:44:57.419 INFO  [CardFilterFlows] Clicking "Clear" to remove '10% Off or more'
+2026-12-05 11:44:59.102 INFO  [CardFilterFlows] '10% Off or more' cleared
+
+2026-12-05 11:44:59.102 INFO  [CardFilterFlows] ============ OPTION '25% Off or more' (2 of 6) ============
+2026-12-05 11:44:59.102 INFO  [CardFilterFlows] Clicking '25% Off or more'
+2026-12-05 11:44:59.110 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:45:02.889 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:45:08.655 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:45:18.392 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:45:30.147 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:45:41.909 ERROR [GenericUtility] Service unavailable (503) page still showing after 5 reloads at https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE; giving up
+2026-12-05 11:45:58.423 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:46:02.280 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:46:08.011 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:46:17.756 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:46:29.500 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:46:41.244 ERROR [GenericUtility] Service unavailable (503) page still showing after 5 reloads at https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE; giving up
+2026-12-05 11:46:41.245 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while applying '25% Off or more'. URL: https://www.amazon.in/s?k=Headphones&dc&crid=2QHEU647NF7VH&qid=1796471092&sprefix=headphones%2Caps%2C253&ref=sr_ex_p_n_pct-off-with-tax_0&ds=v1%3Ab9sAexvDXbuu6UcL0y1EKWi6%2BiMu%2BFEUzDFghWdzxcE. Title: '503 - Service Unavailable Error'.
+2026-12-05 11:46:41.246 INFO  [Test] Finished 'Headphones: Discount filter, checked on the cards': skipped (expected skipped) in 126550 ms

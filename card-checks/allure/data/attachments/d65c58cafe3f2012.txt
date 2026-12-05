@@ -1,0 +1,16 @@
+2026-12-05 11:41:12.621 INFO  [Test] Started 'Laptop: Discount filter, checked on the cards' (project: chromium, worker 2)
+
+2026-12-05 11:41:12.713 INFO  [CardChecks] ============ RULE: Laptop Discount: every option is applied; the discount the card prints is within 5 points of the option's level or higher (a card that prints none is not judged); at least 40% of the cards must fit ============
+
+2026-12-05 11:41:12.714 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-05 11:41:12.714 INFO  [CardFilterFlows] Opening the landing page
+2026-12-05 11:41:14.397 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-05 11:41:18.835 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-05 11:41:23.594 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=23EWTNW9PH0LX&sprefix=laptop%2Caps%2C174 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:41:27.238 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=23EWTNW9PH0LX&sprefix=laptop%2Caps%2C174 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:41:32.884 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=23EWTNW9PH0LX&sprefix=laptop%2Caps%2C174 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:41:42.536 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=23EWTNW9PH0LX&sprefix=laptop%2Caps%2C174 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:41:54.189 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=23EWTNW9PH0LX&sprefix=laptop%2Caps%2C174 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:42:05.845 ERROR [GenericUtility] Service unavailable (503) page still showing after 5 reloads at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=23EWTNW9PH0LX&sprefix=laptop%2Caps%2C174; giving up
+2026-12-05 11:42:05.846 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while searching for 'Laptop'. URL: https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=23EWTNW9PH0LX&sprefix=laptop%2Caps%2C174. Title: '503 - Service Unavailable Error'.
+2026-12-05 11:42:05.847 INFO  [Test] Finished 'Laptop: Discount filter, checked on the cards': skipped (expected skipped) in 53175 ms

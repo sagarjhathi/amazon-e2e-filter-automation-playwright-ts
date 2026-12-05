@@ -1,0 +1,32 @@
+2026-12-05 11:42:39.997 INFO  [Test] Started 'Tablet: Eligible for Free Delivery filter, checked on the cards' (project: chromium, worker 0)
+
+2026-12-05 11:42:40.025 INFO  [CardChecks] ============ RULE: Tablet Eligible for Free Delivery: every option is applied; the card prints a "FREE delivery" line; at least 90% of the cards must fit ============
+
+2026-12-05 11:42:40.025 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-05 11:42:40.025 INFO  [CardFilterFlows] Opening the landing page
+2026-12-05 11:42:41.918 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-05 11:42:46.554 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-05 11:42:51.432 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=3M6QNNWE3YKFU&sprefix=tablet%2Caps%2C345 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:42:55.158 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=3M6QNNWE3YKFU&sprefix=tablet%2Caps%2C345 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:43:00.886 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=3M6QNNWE3YKFU&sprefix=tablet%2Caps%2C345 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:43:10.666 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=3M6QNNWE3YKFU&sprefix=tablet%2Caps%2C345 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:43:22.462 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=3M6QNNWE3YKFU&sprefix=tablet%2Caps%2C345 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:43:36.521 INFO  [GenericUtility] Service unavailable (503) page cleared after 5 reload(s)
+2026-12-05 11:43:36.522 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-05 11:43:36.614 INFO  [GenericUtility] In the left navigation: 'Eligible for Free Delivery'
+2026-12-05 11:43:37.143 INFO  [GenericUtility] 'Eligible for Free Delivery': the options settled at 1 option(s)
+2026-12-05 11:43:37.164 INFO  [CardFilterFlows] 'Eligible for Free Delivery' options on the page: [Free Shipping Get FREE Shipping on eligible orders shipped by Amazon]
+2026-12-05 11:43:37.164 INFO  [RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+
+2026-12-05 11:43:37.164 INFO  [CardFilterFlows] ============ FILTER 'Eligible for Free Delivery': checking 1 of 1 option(s) ============
+
+2026-12-05 11:43:37.164 INFO  [CardFilterFlows] ============ OPTION 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon' (1 of 1) ============
+2026-12-05 11:43:37.164 INFO  [CardFilterFlows] Clicking 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon'
+2026-12-05 11:43:38.907 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Tablet&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=3M6QNNWE3YKFU&qid=1796471012&rnid=205563694031&sprefix=tablet%2Caps%2C345&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AKMs0h8ZOA46XlrdKyC7EuO8Z5BC3lLUgtLFNz71DuMY (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:43:42.634 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Tablet&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=3M6QNNWE3YKFU&qid=1796471012&rnid=205563694031&sprefix=tablet%2Caps%2C345&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AKMs0h8ZOA46XlrdKyC7EuO8Z5BC3lLUgtLFNz71DuMY (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:43:48.361 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Tablet&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=3M6QNNWE3YKFU&qid=1796471012&rnid=205563694031&sprefix=tablet%2Caps%2C345&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AKMs0h8ZOA46XlrdKyC7EuO8Z5BC3lLUgtLFNz71DuMY (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:43:58.091 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Tablet&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=3M6QNNWE3YKFU&qid=1796471012&rnid=205563694031&sprefix=tablet%2Caps%2C345&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AKMs0h8ZOA46XlrdKyC7EuO8Z5BC3lLUgtLFNz71DuMY (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:44:09.852 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Tablet&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=3M6QNNWE3YKFU&qid=1796471012&rnid=205563694031&sprefix=tablet%2Caps%2C345&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AKMs0h8ZOA46XlrdKyC7EuO8Z5BC3lLUgtLFNz71DuMY (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:44:21.585 ERROR [GenericUtility] Service unavailable (503) page still showing after 5 reloads at https://www.amazon.in/s?k=Tablet&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=3M6QNNWE3YKFU&qid=1796471012&rnid=205563694031&sprefix=tablet%2Caps%2C345&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AKMs0h8ZOA46XlrdKyC7EuO8Z5BC3lLUgtLFNz71DuMY; giving up
+2026-12-05 11:44:21.586 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while applying 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon'. URL: https://www.amazon.in/s?k=Tablet&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=3M6QNNWE3YKFU&qid=1796471012&rnid=205563694031&sprefix=tablet%2Caps%2C345&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AKMs0h8ZOA46XlrdKyC7EuO8Z5BC3lLUgtLFNz71DuMY. Title: '503 - Service Unavailable Error'.
+2026-12-05 11:44:21.586 INFO  [Test] Finished 'Tablet: Eligible for Free Delivery filter, checked on the cards': skipped (expected skipped) in 101589 ms

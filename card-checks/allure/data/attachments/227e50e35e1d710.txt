@@ -1,0 +1,16 @@
+2026-12-05 11:39:58.717 INFO  [Test] Started 'Headphones: Pay On Delivery filter, checked on the product pages' (project: chromium, worker 0)
+
+2026-12-05 11:40:00.360 INFO  [CardChecks] ============ RULE: Headphones Pay On Delivery: the filter is applied; at least 80% of the product pages read must show the Pay on Delivery card (a product that cannot be shipped to the location is not judged) ============
+
+2026-12-05 11:40:00.363 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-05 11:40:00.363 INFO  [CardFilterFlows] Opening the landing page
+2026-12-05 11:40:02.467 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-05 11:40:07.124 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-05 11:40:12.019 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=19KAWJLXTFMUC&sprefix=headphones%2Caps%2C266 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:40:15.748 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=19KAWJLXTFMUC&sprefix=headphones%2Caps%2C266 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:40:21.478 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=19KAWJLXTFMUC&sprefix=headphones%2Caps%2C266 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:40:31.225 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=19KAWJLXTFMUC&sprefix=headphones%2Caps%2C266 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:40:42.962 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=19KAWJLXTFMUC&sprefix=headphones%2Caps%2C266 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:40:54.704 ERROR [GenericUtility] Service unavailable (503) page still showing after 5 reloads at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=19KAWJLXTFMUC&sprefix=headphones%2Caps%2C266; giving up
+2026-12-05 11:40:54.716 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while searching for 'Headphones'. URL: https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=19KAWJLXTFMUC&sprefix=headphones%2Caps%2C266. Title: '503 - Service Unavailable Error'.
+2026-12-05 11:40:54.717 INFO  [Test] Finished 'Headphones: Pay On Delivery filter, checked on the product pages': skipped (expected skipped) in 54422 ms

@@ -1,0 +1,16 @@
+2026-12-05 11:44:51.813 INFO  [Test] Started 'Speaker: Seller filter, checked on the product pages' (project: chromium, worker 1)
+
+2026-12-05 11:44:51.849 INFO  [CardChecks] ============ RULE: Speaker Seller: each option is applied; the product must be sold by that seller in the buy box or in another offer (reported, not failed) ============
+
+2026-12-05 11:44:51.850 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2026-12-05 11:44:51.850 INFO  [CardFilterFlows] Opening the landing page
+2026-12-05 11:44:53.777 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-05 11:44:58.351 INFO  [CardFilterFlows] Searching for 'Speaker'
+2026-12-05 11:45:03.212 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2G2HLDCLV4M3Q&sprefix=speaker%2Caps%2C305 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:45:06.928 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2G2HLDCLV4M3Q&sprefix=speaker%2Caps%2C305 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:45:12.645 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2G2HLDCLV4M3Q&sprefix=speaker%2Caps%2C305 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:45:22.364 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2G2HLDCLV4M3Q&sprefix=speaker%2Caps%2C305 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:45:34.077 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2G2HLDCLV4M3Q&sprefix=speaker%2Caps%2C305 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:45:45.799 ERROR [GenericUtility] Service unavailable (503) page still showing after 5 reloads at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2G2HLDCLV4M3Q&sprefix=speaker%2Caps%2C305; giving up
+2026-12-05 11:45:45.800 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while searching for 'Speaker'. URL: https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2G2HLDCLV4M3Q&sprefix=speaker%2Caps%2C305. Title: '503 - Service Unavailable Error'.
+2026-12-05 11:45:45.801 INFO  [Test] Finished 'Speaker: Seller filter, checked on the product pages': skipped (expected skipped) in 53987 ms

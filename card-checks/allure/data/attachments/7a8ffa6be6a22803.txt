@@ -1,0 +1,26 @@
+2026-12-05 11:41:49.397 INFO  [Test] Started 'Tablet: Customer Reviews filter, checked on the cards' (project: chromium, worker 1)
+
+2026-12-05 11:41:49.427 INFO  [CardChecks] ============ RULE: Tablet Customer Reviews: every option is applied; the card's rating is at least the option's stars; at least 95% of the cards must fit ============
+
+2026-12-05 11:41:49.428 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-05 11:41:49.428 INFO  [CardFilterFlows] Opening the landing page
+2026-12-05 11:41:51.428 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-05 11:41:56.128 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-05 11:42:01.229 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-05 11:42:01.427 INFO  [GenericUtility] In the left navigation: 'Customer Reviews'
+2026-12-05 11:42:01.983 INFO  [GenericUtility] 'Customer Reviews': the options settled at 1 option(s)
+2026-12-05 11:42:02.011 INFO  [CardFilterFlows] 'Customer Reviews' options on the page: [4 Stars & Up]
+2026-12-05 11:42:02.011 INFO  [RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+
+2026-12-05 11:42:02.011 INFO  [CardFilterFlows] ============ FILTER 'Customer Reviews': checking 1 of 1 option(s) ============
+
+2026-12-05 11:42:02.011 INFO  [CardFilterFlows] ============ OPTION '4 Stars & Up' (1 of 1) ============
+2026-12-05 11:42:02.012 INFO  [CardFilterFlows] Clicking '4 Stars & Up'
+2026-12-05 11:42:03.775 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Tablet&rh=p_72%3A1318476031&dc&crid=DFKNRJ43EACA&qid=1796470919&rnid=1318475031&sprefix=%2Caps%2C336&ref=sr_nr_p_72_1&ds=v1%3AhaDl1Y3fMInGA7Holo4qDs1Uydyay9H3A2DQyPlmBsc (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:42:07.505 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Tablet&rh=p_72%3A1318476031&dc&crid=DFKNRJ43EACA&qid=1796470919&rnid=1318475031&sprefix=%2Caps%2C336&ref=sr_nr_p_72_1&ds=v1%3AhaDl1Y3fMInGA7Holo4qDs1Uydyay9H3A2DQyPlmBsc (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:42:13.287 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Tablet&rh=p_72%3A1318476031&dc&crid=DFKNRJ43EACA&qid=1796470919&rnid=1318475031&sprefix=%2Caps%2C336&ref=sr_nr_p_72_1&ds=v1%3AhaDl1Y3fMInGA7Holo4qDs1Uydyay9H3A2DQyPlmBsc (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:42:23.023 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Tablet&rh=p_72%3A1318476031&dc&crid=DFKNRJ43EACA&qid=1796470919&rnid=1318475031&sprefix=%2Caps%2C336&ref=sr_nr_p_72_1&ds=v1%3AhaDl1Y3fMInGA7Holo4qDs1Uydyay9H3A2DQyPlmBsc (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:42:34.790 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Tablet&rh=p_72%3A1318476031&dc&crid=DFKNRJ43EACA&qid=1796470919&rnid=1318475031&sprefix=%2Caps%2C336&ref=sr_nr_p_72_1&ds=v1%3AhaDl1Y3fMInGA7Holo4qDs1Uydyay9H3A2DQyPlmBsc (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:42:46.547 ERROR [GenericUtility] Service unavailable (503) page still showing after 5 reloads at https://www.amazon.in/s?k=Tablet&rh=p_72%3A1318476031&dc&crid=DFKNRJ43EACA&qid=1796470919&rnid=1318475031&sprefix=%2Caps%2C336&ref=sr_nr_p_72_1&ds=v1%3AhaDl1Y3fMInGA7Holo4qDs1Uydyay9H3A2DQyPlmBsc; giving up
+2026-12-05 11:42:46.549 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while applying '4 Stars & Up'. URL: https://www.amazon.in/s?k=Tablet&rh=p_72%3A1318476031&dc&crid=DFKNRJ43EACA&qid=1796470919&rnid=1318475031&sprefix=%2Caps%2C336&ref=sr_nr_p_72_1&ds=v1%3AhaDl1Y3fMInGA7Holo4qDs1Uydyay9H3A2DQyPlmBsc. Title: '503 - Service Unavailable Error'.
+2026-12-05 11:42:46.550 INFO  [Test] Finished 'Tablet: Customer Reviews filter, checked on the cards': skipped (expected skipped) in 57151 ms

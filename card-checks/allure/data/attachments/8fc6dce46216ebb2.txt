@@ -1,0 +1,31 @@
+2026-12-05 11:41:31.957 INFO  [Test] Started 'Mobile: Top Brands filter, checked on the product pages' (project: chromium, worker 1)
+
+2026-12-05 11:41:31.990 INFO  [CardChecks] ============ RULE: Mobile Top Brands: the filter is applied; at least 80% of the product pages read must show the Top Brand card ============
+
+2026-12-05 11:41:31.991 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-05 11:41:31.991 INFO  [CardFilterFlows] Opening the landing page
+2026-12-05 11:41:33.913 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-05 11:41:38.502 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-05 11:41:43.350 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=AFZCUPMNU7E0&sprefix=mobile%2Caps%2C283 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:41:47.058 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=AFZCUPMNU7E0&sprefix=mobile%2Caps%2C283 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:41:52.764 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=AFZCUPMNU7E0&sprefix=mobile%2Caps%2C283 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:42:02.473 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=AFZCUPMNU7E0&sprefix=mobile%2Caps%2C283 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:42:14.198 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=AFZCUPMNU7E0&sprefix=mobile%2Caps%2C283 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:42:28.006 INFO  [GenericUtility] Service unavailable (503) page cleared after 5 reload(s)
+2026-12-05 11:42:28.006 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-05 11:42:28.626 INFO  [GenericUtility] 'Cell Phone Brands': the options settled at 1 option(s)
+2026-12-05 11:42:28.656 INFO  [CardFilterFlows] 'Cell Phone Brands' options on the page: [Top Brands]
+2026-12-05 11:42:28.656 INFO  [RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+
+2026-12-05 11:42:28.656 INFO  [CardFilterFlows] ============ FILTER 'Cell Phone Brands': checking 1 of 1 option(s), only [Top Brands] was asked for ============
+
+2026-12-05 11:42:28.656 INFO  [CardFilterFlows] ============ OPTION 'Top Brands' (1 of 1) ============
+2026-12-05 11:42:28.656 INFO  [CardFilterFlows] Clicking 'Top Brands'
+2026-12-05 11:42:30.376 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&rh=p_n_format_browse-bin%3A30678580031&dc&crid=AFZCUPMNU7E0&qid=1796470944&rnid=30678573031&sprefix=mobile%2Caps%2C283&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AOV%2BEDGXRi1Q7qd7R20Ep8jJiivsbOnP2xVM9RkzRv8s (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:42:34.079 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&rh=p_n_format_browse-bin%3A30678580031&dc&crid=AFZCUPMNU7E0&qid=1796470944&rnid=30678573031&sprefix=mobile%2Caps%2C283&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AOV%2BEDGXRi1Q7qd7R20Ep8jJiivsbOnP2xVM9RkzRv8s (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:42:39.784 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&rh=p_n_format_browse-bin%3A30678580031&dc&crid=AFZCUPMNU7E0&qid=1796470944&rnid=30678573031&sprefix=mobile%2Caps%2C283&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AOV%2BEDGXRi1Q7qd7R20Ep8jJiivsbOnP2xVM9RkzRv8s (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:42:49.495 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&rh=p_n_format_browse-bin%3A30678580031&dc&crid=AFZCUPMNU7E0&qid=1796470944&rnid=30678573031&sprefix=mobile%2Caps%2C283&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AOV%2BEDGXRi1Q7qd7R20Ep8jJiivsbOnP2xVM9RkzRv8s (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:43:01.208 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&rh=p_n_format_browse-bin%3A30678580031&dc&crid=AFZCUPMNU7E0&qid=1796470944&rnid=30678573031&sprefix=mobile%2Caps%2C283&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AOV%2BEDGXRi1Q7qd7R20Ep8jJiivsbOnP2xVM9RkzRv8s (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:43:12.919 ERROR [GenericUtility] Service unavailable (503) page still showing after 5 reloads at https://www.amazon.in/s?k=Mobile&rh=p_n_format_browse-bin%3A30678580031&dc&crid=AFZCUPMNU7E0&qid=1796470944&rnid=30678573031&sprefix=mobile%2Caps%2C283&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AOV%2BEDGXRi1Q7qd7R20Ep8jJiivsbOnP2xVM9RkzRv8s; giving up
+2026-12-05 11:43:12.920 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while applying 'Top Brands'. URL: https://www.amazon.in/s?k=Mobile&rh=p_n_format_browse-bin%3A30678580031&dc&crid=AFZCUPMNU7E0&qid=1796470944&rnid=30678573031&sprefix=mobile%2Caps%2C283&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AOV%2BEDGXRi1Q7qd7R20Ep8jJiivsbOnP2xVM9RkzRv8s. Title: '503 - Service Unavailable Error'.
+2026-12-05 11:43:12.920 INFO  [Test] Finished 'Mobile: Top Brands filter, checked on the product pages': skipped (expected skipped) in 100963 ms

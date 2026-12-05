@@ -1,0 +1,63 @@
+2026-12-05 11:44:44.639 INFO  [Test] Started 'Mobile: Brands filter, checked on the cards' (project: chromium, worker 0)
+
+2026-12-05 11:44:44.665 INFO  [CardChecks] ============ RULE: Mobile Brands: every option is applied; the brand, or a known alias of it, is a whole word of the card's title; at least 90% of the cards must fit ============
+
+2026-12-05 11:44:44.665 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-05 11:44:44.665 INFO  [CardFilterFlows] Opening the landing page
+2026-12-05 11:44:46.323 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-05 11:44:50.753 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-05 11:44:55.517 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=1WR1YC34P7T4N&sprefix=mobile%2Caps%2C232 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:44:59.161 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=1WR1YC34P7T4N&sprefix=mobile%2Caps%2C232 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:45:04.809 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=1WR1YC34P7T4N&sprefix=mobile%2Caps%2C232 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:45:14.456 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=1WR1YC34P7T4N&sprefix=mobile%2Caps%2C232 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:45:27.869 INFO  [GenericUtility] Service unavailable (503) page cleared after 4 reload(s)
+2026-12-05 11:45:27.870 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-05 11:45:27.942 INFO  [GenericUtility] In the left navigation: 'Brands'
+2026-12-05 11:45:28.482 INFO  [GenericUtility] 'Brands': the options settled at 7 option(s)
+2026-12-05 11:45:30.537 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 24 option(s))
+2026-12-05 11:45:30.551 INFO  [CardFilterFlows] 'Brands' options on the page: [Samsung | realme | OnePlus | Apple | OPPO | Xiaomi | Motorola | iQOO | Nokia | vivo | Infinix | Google | Redmi | POCO | Nothing | JIO | Lava | IKALL | KECHAODA | Snexian | HMD | BLACKZONE | Black Zone | PHILIPS]
+2026-12-05 11:45:30.551 INFO  [RunConfig] Filter options (standard run): limit all, 24 on the page, using 24
+
+2026-12-05 11:45:30.551 INFO  [CardFilterFlows] ============ FILTER 'Brands': checking 24 of 24 option(s) ============
+
+2026-12-05 11:45:30.551 INFO  [CardFilterFlows] ============ OPTION 'Samsung' (1 of 24) ============
+2026-12-05 11:45:30.552 INFO  [CardFilterFlows] Clicking 'Samsung'
+2026-12-05 11:45:37.667 INFO  [CardFilterFlows] 'Brands': expanded the list (24 to 7 option(s))
+2026-12-05 11:45:39.268 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&rh=p_123%3A46655&dc&crid=1WR1YC34P7T4N&qid=1796471124&rnid=91049095031&sprefix=mobile%2Caps%2C232&ref=sr_nr_p_123_1&ds=v1%3AtvFyA6RuGAxbjmJvnSKFmehAoxmGTtKDLoBcX7N4rs0 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:45:42.917 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&rh=p_123%3A46655&dc&crid=1WR1YC34P7T4N&qid=1796471124&rnid=91049095031&sprefix=mobile%2Caps%2C232&ref=sr_nr_p_123_1&ds=v1%3AtvFyA6RuGAxbjmJvnSKFmehAoxmGTtKDLoBcX7N4rs0 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:45:48.568 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&rh=p_123%3A46655&dc&crid=1WR1YC34P7T4N&qid=1796471124&rnid=91049095031&sprefix=mobile%2Caps%2C232&ref=sr_nr_p_123_1&ds=v1%3AtvFyA6RuGAxbjmJvnSKFmehAoxmGTtKDLoBcX7N4rs0 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:45:59.815 INFO  [GenericUtility] Service unavailable (503) page cleared after 3 reload(s)
+2026-12-05 11:45:59.884 INFO  [CardFilterFlows] 'Samsung' applied after 29332 ms: the "Clear" link of the filter shows
+2026-12-05 11:46:00.919 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-05 11:46:01.411 INFO  [CardFilterFlows] 'Samsung': read 16 card(s): 16 with a price, 16 with a rating, 13 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-05 11:46:01.419 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Samsung'
+2026-12-05 11:46:03.087 INFO  [CardFilterFlows] 'Samsung' cleared
+
+2026-12-05 11:46:03.087 INFO  [CardFilterFlows] ============ OPTION 'realme' (2 of 24) ============
+2026-12-05 11:46:03.087 INFO  [CardFilterFlows] Clicking 'realme'
+2026-12-05 11:46:03.093 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471156&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AEJnIvexq1mBGNnuChYOnEDDZnR9ezT0UAaymdk16N6Y (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:46:06.737 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471156&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AEJnIvexq1mBGNnuChYOnEDDZnR9ezT0UAaymdk16N6Y (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:46:13.435 INFO  [GenericUtility] Service unavailable (503) page cleared after 2 reload(s)
+2026-12-05 11:46:15.508 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 24 option(s))
+2026-12-05 11:46:17.218 INFO  [CardFilterFlows] 'realme' applied after 14131 ms: the "Clear" link of the filter shows
+2026-12-05 11:46:18.237 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-05 11:46:18.657 INFO  [CardFilterFlows] 'realme': read 16 card(s): 15 with a price, 16 with a rating, 14 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-05 11:46:18.666 INFO  [CardFilterFlows] Clicking "Clear" to remove 'realme'
+2026-12-05 11:46:20.308 INFO  [CardFilterFlows] 'realme' cleared
+
+2026-12-05 11:46:20.308 INFO  [CardFilterFlows] ============ OPTION 'OnePlus' (3 of 24) ============
+2026-12-05 11:46:20.308 INFO  [CardFilterFlows] Clicking 'OnePlus'
+2026-12-05 11:46:20.315 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:46:23.962 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:46:29.615 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:46:39.265 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:46:50.920 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:47:02.570 ERROR [GenericUtility] Service unavailable (503) page still showing after 5 reloads at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8; giving up
+2026-12-05 11:47:19.084 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:47:22.728 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:47:28.373 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:47:38.036 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:47:49.686 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:48:01.337 ERROR [GenericUtility] Service unavailable (503) page still showing after 5 reloads at https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8; giving up
+2026-12-05 11:48:01.338 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while applying 'OnePlus'. URL: https://www.amazon.in/s?k=Mobile&dc&crid=1WR1YC34P7T4N&qid=1796471175&sprefix=mobile%2Caps%2C232&ref=sr_ex_p_123_0&ds=v1%3AoIJoOEJ75dV6CG96YOPJWgBghSylTs0pHBsu7Y1qEY8. Title: '503 - Service Unavailable Error'.
+2026-12-05 11:48:01.339 INFO  [Test] Finished 'Mobile: Brands filter, checked on the cards': skipped (expected skipped) in 196699 ms

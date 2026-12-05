@@ -1,0 +1,3 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+Laptop Customer Reviews '4 Stars & Up': 15 of 16 fit, 0 show no value; do not fit: Lenovo V15 G4 AMD Ryzen 5 7520U 15.6 inch FHD Lapt

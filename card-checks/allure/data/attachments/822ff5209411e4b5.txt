@@ -1,0 +1,27 @@
+2026-12-05 11:42:59.060 INFO  [Test] Started 'Laptop: Top Brands filter, checked on the product pages' (project: chromium, worker 2)
+
+2026-12-05 11:42:59.087 INFO  [CardChecks] ============ RULE: Laptop Top Brands: the filter is applied; at least 80% of the product pages read must show the Top Brand card ============
+
+2026-12-05 11:42:59.087 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-05 11:42:59.087 INFO  [CardFilterFlows] Opening the landing page
+2026-12-05 11:43:00.745 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-05 11:43:05.288 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-05 11:43:10.050 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=23W31LLPGRHXK&sprefix=laptop%2Caps%2C176 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:43:15.189 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-05 11:43:15.190 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2026-12-05 11:43:15.799 INFO  [GenericUtility] 'Computers & Accessories Brands': the options settled at 1 option(s)
+2026-12-05 11:43:15.825 INFO  [CardFilterFlows] 'Computers & Accessories Brands' options on the page: [Top Brands]
+2026-12-05 11:43:15.825 INFO  [RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+
+2026-12-05 11:43:15.825 INFO  [CardFilterFlows] ============ FILTER 'Computers & Accessories Brands': checking 1 of 1 option(s), only [Top Brands] was asked for ============
+
+2026-12-05 11:43:15.825 INFO  [CardFilterFlows] ============ OPTION 'Top Brands' (1 of 1) ============
+2026-12-05 11:43:15.825 INFO  [CardFilterFlows] Clicking 'Top Brands'
+2026-12-05 11:43:17.518 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=23W31LLPGRHXK&qid=1796470992&rnid=30678571031&sprefix=laptop%2Caps%2C176&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AYUTg2sR0v5D5h73GQGbNbxa01xyl61AauA%2BKRs1EyyA (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:43:21.163 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=23W31LLPGRHXK&qid=1796470992&rnid=30678571031&sprefix=laptop%2Caps%2C176&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AYUTg2sR0v5D5h73GQGbNbxa01xyl61AauA%2BKRs1EyyA (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:43:26.808 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=23W31LLPGRHXK&qid=1796470992&rnid=30678571031&sprefix=laptop%2Caps%2C176&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AYUTg2sR0v5D5h73GQGbNbxa01xyl61AauA%2BKRs1EyyA (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:43:36.462 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=23W31LLPGRHXK&qid=1796470992&rnid=30678571031&sprefix=laptop%2Caps%2C176&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AYUTg2sR0v5D5h73GQGbNbxa01xyl61AauA%2BKRs1EyyA (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:43:48.116 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=23W31LLPGRHXK&qid=1796470992&rnid=30678571031&sprefix=laptop%2Caps%2C176&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AYUTg2sR0v5D5h73GQGbNbxa01xyl61AauA%2BKRs1EyyA (title: '503 - Service Unavailable Error'); reloading in 10000 ms (5/5)
+2026-12-05 11:43:59.771 ERROR [GenericUtility] Service unavailable (503) page still showing after 5 reloads at https://www.amazon.in/s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=23W31LLPGRHXK&qid=1796470992&rnid=30678571031&sprefix=laptop%2Caps%2C176&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AYUTg2sR0v5D5h73GQGbNbxa01xyl61AauA%2BKRs1EyyA; giving up
+2026-12-05 11:43:59.772 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while applying 'Top Brands'. URL: https://www.amazon.in/s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=23W31LLPGRHXK&qid=1796470992&rnid=30678571031&sprefix=laptop%2Caps%2C176&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AYUTg2sR0v5D5h73GQGbNbxa01xyl61AauA%2BKRs1EyyA. Title: '503 - Service Unavailable Error'.
+2026-12-05 11:43:59.773 INFO  [Test] Finished 'Laptop: Top Brands filter, checked on the product pages': skipped (expected skipped) in 60712 ms

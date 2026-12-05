@@ -1,0 +1,37 @@
+2026-12-05 11:40:15.759 INFO  [Test] Started 'Laptop: Customer Reviews filter, checked on the cards' (project: chromium, worker 1)
+
+2026-12-05 11:40:18.523 INFO  [CardChecks] ============ RULE: Laptop Customer Reviews: every option is applied; the card's rating is at least the option's stars; at least 95% of the cards must fit ============
+
+2026-12-05 11:40:18.524 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-05 11:40:18.524 INFO  [CardFilterFlows] Opening the landing page
+2026-12-05 11:40:20.301 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-05 11:40:24.744 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-05 11:40:29.533 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=H27CLFH8TEGP&sprefix=laptop%2Caps%2C172 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:40:33.180 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=H27CLFH8TEGP&sprefix=laptop%2Caps%2C172 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/5)
+2026-12-05 11:40:38.835 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=H27CLFH8TEGP&sprefix=laptop%2Caps%2C172 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/5)
+2026-12-05 11:40:48.481 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=H27CLFH8TEGP&sprefix=laptop%2Caps%2C172 (title: '503 - Service Unavailable Error'); reloading in 10000 ms (4/5)
+2026-12-05 11:41:01.604 INFO  [GenericUtility] Service unavailable (503) page cleared after 4 reload(s)
+2026-12-05 11:41:01.604 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2026-12-05 11:41:01.695 INFO  [GenericUtility] In the left navigation: 'Customer Reviews'
+2026-12-05 11:41:02.227 INFO  [GenericUtility] 'Customer Reviews': the options settled at 1 option(s)
+2026-12-05 11:41:02.251 INFO  [CardFilterFlows] 'Customer Reviews' options on the page: [4 Stars & Up]
+2026-12-05 11:41:02.251 INFO  [RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+
+2026-12-05 11:41:02.251 INFO  [CardFilterFlows] ============ FILTER 'Customer Reviews': checking 1 of 1 option(s) ============
+
+2026-12-05 11:41:02.251 INFO  [CardFilterFlows] ============ OPTION '4 Stars & Up' (1 of 1) ============
+2026-12-05 11:41:02.252 INFO  [CardFilterFlows] Clicking '4 Stars & Up'
+2026-12-05 11:41:03.968 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Laptop&rh=p_72%3A1318476031&dc&crid=H27CLFH8TEGP&qid=1796470858&rnid=1318475031&sprefix=laptop%2Caps%2C172&ref=sr_nr_p_72_1&ds=v1%3AvQnkjC83%2FPZjyikL8kacWnuKGuk6ZuUYc%2B1EClOUfoY (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-05 11:41:08.886 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-05 11:41:08.964 INFO  [CardFilterFlows] '4 Stars & Up' applied after 6712 ms: the "Clear" link of the filter shows
+2026-12-05 11:41:09.994 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-05 11:41:10.474 INFO  [CardFilterFlows] '4 Stars & Up': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-05 11:41:10.481 INFO  [CardFilterFlows] Clicking "Clear" to remove '4 Stars & Up'
+2026-12-05 11:41:12.166 INFO  [CardFilterFlows] '4 Stars & Up' cleared
+
+2026-12-05 11:41:12.166 INFO  [CardFilterFlows] ============ FILTER 'Customer Reviews' DONE: 1 option(s) read, not applied: none ============
+2026-12-05 11:41:12.167 INFO  [CardChecks] Saved what was read to collected/Laptop__Customer_Reviews.json
+2026-12-05 11:41:12.170 INFO  [CardChecks] CHECK Laptop Customer Reviews '4 Stars & Up': 15 of 16 judged fit (needs at least 0.95), 0 show no value
+2026-12-05 11:41:12.170 WARN  [CardChecks] Laptop Customer Reviews '4 Stars & Up': do not fit: Lenovo V15 G4 AMD Ryzen 5 7520U 15.6 inch FHD Lapt
+2026-12-05 11:41:12.211 INFO  [Test] Finished 'Laptop: Customer Reviews filter, checked on the cards': failed (expected passed) in 53715 ms
+2026-12-05 11:41:12.211 ERROR [Test] Failure: Error: Laptop Customer Reviews '4 Stars & Up': the share that fits must be at least 0.95. Not fitting: Lenovo V15 G4 AMD Ryzen 5 7520U 15.6 inch FHD Lapt |  | expect(received).toBeGreaterThanOrEqual(expected)
