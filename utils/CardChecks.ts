@@ -63,6 +63,12 @@ const brandAliases: Record<string, string[]> = {
 	dell: ["inspiron", "latitude", "alienware", "xps", "vostro"],
 	acer: ["aspire", "nitro", "predator", "swift"],
 	microsoft: ["surface"],
+	// Amazon's titles write the name without the hyphen.
+	"audio-technica": ["audio technica"],
+	// Its speaker line is sold as "Zeppelin ..." with no brand name in the title.
+	"bowers & wilkins": ["zeppelin"],
+	// Itel's phones and power banks are sold under the Zeno line.
+	itel: ["zeno"],
 };
 
 // The brand, or one of its aliases, is a whole word of the title.

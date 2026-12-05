@@ -511,6 +511,8 @@ if (appliesTo("Display Type", searchTerm)) test(`${searchTerm}: verifyingDisplay
 				expect.soft(match.status, `Filter '${filter}' does not fit the product (Display Type row says: ${match.rowValue}): ${title.slice(0, 80)}`).toBe("match");
 			} else if (match.source === "row") {
 				console.log(`[${testName}] Filter '${filter}' found in the Display Type row (${match.rowValue}) on '${title.slice(0, 60)}'`);
+			} else if (match.source === "title") {
+				console.warn(`[${testName}] Filter '${filter}': the Display Type row says '${match.rowValue}' but the title names '${filter}'; counted as fitting on '${title.slice(0, 60)}'`);
 			} else {
 				console.log(`[${testName}] Filter '${filter}' matched from the product text only (weak: there is no Display Type row) on '${title.slice(0, 60)}'`);
 			}

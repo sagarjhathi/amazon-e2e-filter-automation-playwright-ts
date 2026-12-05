@@ -24,8 +24,9 @@ export type MatchResult = {
   status: "match" | "mismatch" | "unknown";
   // What the spec row said, so a failure message can show it. "" if there was no row.
   rowValue: string;
-  // Display Type only: "row" = decided by the spec row, "text" = no row, found in other text (weaker).
-  source: "row" | "text" | "none";
+  // Display Type only: "row" = decided by the spec row, "text" = no row, found in other text (weaker),
+  // "title" = the row says something else but the title names the filter word.
+  source: "row" | "text" | "title" | "none";
 };
 
 
@@ -68,17 +69,29 @@ function hasWord(text: string, filter: string): boolean {
 // CHECK 1: DISPLAY TYPE. The filter is a plain word such as "lcd" or "oled".
 // ---------------------------------------------------------------------------------------------
 
+// An LED screen is an LCD screen with an LED backlight, and sellers write either word for the same panel
+// ("LED" filter, row says "LCD"). So for these two the other word counts as the same thing.
+const SAME_PANEL: Record<string, string[]> = { led: ["lcd"], lcd: ["led"] };
+
 export function displayTypeMatch(filter: string, product: Product): MatchResult {
+  const words = [filter, ...(SAME_PANEL[filter.trim()] ?? [])];
+  const hasAny = (text: string): boolean => words.some((word) => hasWord(text, word));
+
   // Step 1: the "Display Type" row. If it exists it decides: the filter word must be in it.
   const rowValue = findRowValue(product, ["display type"]);
   if (rowValue) {
-    return { status: hasWord(rowValue, filter) ? "match" : "mismatch", rowValue, source: "row" };
+    if (hasAny(rowValue)) return { status: "match", rowValue, source: "row" };
+    // The row disagrees, but the product's own title names the filter word ("... WUXGA OLED" with the row "LCD").
+    // Amazon contradicts itself there and the title is the seller's plain statement, so the product is kept
+    // and the log says so (source "title"). A product whose title does not say it is still a mismatch.
+    if (hasWord(product.title, filter)) return { status: "match", rowValue, source: "title" };
+    return { status: "mismatch", rowValue, source: "row" };
   }
 
   // Step 2: no such row. Look for the filter word anywhere in the product text. This is weaker
   // (a title can mention a word for another reason), so it can only PASS a product, never fail it.
   const allText = [product.title, product.keyFeatures, product.about, product.techDetails].join(" ");
-  if (hasWord(allText, filter)) {
+  if (hasAny(allText)) {
     return { status: "match", rowValue: "", source: "text" };
   }
 
