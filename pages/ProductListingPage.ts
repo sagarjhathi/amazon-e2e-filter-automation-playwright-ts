@@ -221,9 +221,10 @@ class ProductListingPage {
         this.pricePresetLinksBy =
             page.locator("li[id^='p_36/dynamic-picker'] a");
 
-        // The "Clear" link that shows above the price ranges once one is applied. Only the one inside the price section counts.
+        // The "Reset price range" text under the price slider, shown once a range is applied (it replaced the "Clear" link, which this group no longer has).
+        // Only the one inside the price section counts.
         this.priceClearLinkBy =
-            page.locator("#priceRefinements").getByRole("link", { name: "Clear", exact: true });
+            page.locator("#priceRefinements").getByText("Reset price range", { exact: true });
 
         // On a product page: the product's title. A block page or a page that has not loaded has none.
         this.productTitleIndividualPage =
@@ -607,6 +608,20 @@ class ProductListingPage {
     // The struck-through M.R.P. of a card.
     public getMrpInCard(card: Locator): Locator {
         return card.locator(".a-price.a-text-price .a-offscreen");
+    }
+
+    // Every price block of one card, as the page prints it: the class of the block, the hidden "a-offscreen" texts and the visible text.
+    // For finding out which block the M.R.P. was read from. Returns "" when the card is no longer on the page.
+    public async readPriceBlocksOfCard(asin: string): Promise<string> {
+        const card: Locator = this.listOrganicProductCardsBy.and(this.page.locator(`[data-asin="${asin}"]`)).first();
+        if ((await card.count()) === 0) return "";
+        const blocks = await card.locator(".a-price").evaluateAll((elements) =>
+            elements.map((element) => ({
+                class: element.className,
+                offscreen: [...element.querySelectorAll(".a-offscreen")].map((hidden) => (hidden.textContent ?? "").trim()),
+                visible: (element as HTMLElement).innerText.replace(/\s+/g, " ").trim(),
+            })));
+        return JSON.stringify(blocks);
     }
 
     // The delivery line of a card, for example "FREE delivery Thu, 12 Nov".

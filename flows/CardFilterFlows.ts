@@ -4,6 +4,7 @@ import ProductListingPage, { Card } from "../pages/ProductListingPage";
 import GenericUtility from "../utils/GenericUtility";
 import RunConfig from "../utils/RunConfig";
 import Logger from "../utils/Logger";
+import { selfCheckVerdict } from "../utils/CardChecks";
 
 const log = Logger.for("CardFilterFlows");
 
@@ -49,6 +50,17 @@ class CardFilterFlows {
 
 
 	// ---- Opening the results ----
+
+	// For each card whose price, M.R.P. and printed discount disagree: writes what was read and the raw price blocks of the card to the log,
+	// so a seller's wrong M.R.P. can be told from a wrong read. Only the cards that disagree, so the log stays short.
+	async logCardsThatDisagree(cards: Card[]): Promise<void> {
+		for (const card of cards) {
+			if (selfCheckVerdict(card).verdict !== "does not fit") continue;
+			log.warn(`RAW ${card.asin} '${card.title.slice(0, 60)}': price='${card.price}' mrp='${card.mrp}' discount='${card.discount}'`);
+			log.warn(`RAW ${card.asin} price blocks: ${await this.productPage.readPriceBlocksOfCard(card.asin).catch(() => "unreadable")}`);
+			log.warn(`RAW ${card.asin} card text: ${card.cardText.slice(0, 700)}`);
+		}
+	}
 
 	// The landing page, then the search: the same steps as the other tests.
 	async openSearchResults(searchTerm: string): Promise<void> {

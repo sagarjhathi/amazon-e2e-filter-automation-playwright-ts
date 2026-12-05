@@ -76,7 +76,7 @@ The test first waits up to 10 seconds for the left navigation to appear, so a sl
 | Customer Reviews | cards | the card's rating is at least the option's stars | 95% |
 | Eligible for Free Delivery | cards | the card prints a "FREE delivery" line | 90% |
 | Discount | cards | the printed discount is within 5 points of the option's level, or higher (a card that prints none is not judged) | 40% |
-| Price range | cards, URL, sliders | the URL and both sliders show the range, and the card prices are inside it | 90% of the prices |
+| Price range | cards, URL, sliders | the URL and both sliders show the range, and the card prices are inside it | every price (100%) |
 | Card self-check | cards | (M.R.P. - price) / M.R.P. rounds to the printed discount | 95% |
 | Pay On Delivery | product pages | the page read shows the Pay on Delivery card (a product that cannot be shipped to the location is not judged) | 80% |
 | Top Brands | product pages | the page read shows the Top Brand card | 80% |

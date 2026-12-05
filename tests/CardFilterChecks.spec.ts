@@ -56,7 +56,7 @@ for (const searchTerm of testData.searchTerms) {
 	}
 
 	if (enabled("Price range")) test(`${searchTerm}: Price range filter, checked on the cards`, async ({ page }, testInfo) => {
-		logRule(`${searchTerm} Price: every range is applied; the URL and both sliders show the range, and at least 90% of the card prices are inside it`);
+		logRule(`${searchTerm} Price: every range is applied; the URL and both sliders show the range, and every card price is inside it`);
 		const cardFilterFlows = new CardFilterFlows(page, testInfo);
 
 		await cardFilterFlows.openSearchResults(searchTerm);
@@ -73,7 +73,7 @@ for (const searchTerm of testData.searchTerms) {
 			if (min !== null) expect.soft(firstNumber(sliderMin), `'${option}': the lower slider reads '${sliderMin}'`).toBe(min);
 			if (max !== null) expect.soft(firstNumber(sliderMax), `'${option}': the upper slider reads '${sliderMax}'`).toBe(max);
 
-			checkShare(`${searchTerm} Price '${option}'`, cards.map((card) => priceVerdict(card, min, max)), 0.9);
+			checkShare(`${searchTerm} Price '${option}'`, cards.map((card) => priceVerdict(card, min, max)), 1);
 		}
 	});
 
@@ -85,6 +85,7 @@ for (const searchTerm of testData.searchTerms) {
 		await cardFilterFlows.openSearchResults(searchTerm);
 		const cards: Card[] = await productPage.readCards();
 		saveCollected(searchTerm, "Card self-check", cards);
+		await cardFilterFlows.logCardsThatDisagree(cards);
 
 		checkShare(`${searchTerm} card self-check`, cards.map(selfCheckVerdict), 0.95);
 	});
