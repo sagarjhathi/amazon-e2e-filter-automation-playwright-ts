@@ -205,11 +205,6 @@ async waitForFilterOptions(filterOptionsBy: Locator, filterName: string): Promis
   return lastCount;
 }
 
-     async scrollByPixel(x:number,  y:number) {
-    	
-		await this.page.mouse.wheel(x,y);
-        
-    }
 
 
 
@@ -251,14 +246,6 @@ async readRows(container: Locator): Promise<string> {
     .join("\n");
 }
 
-// Scrolls the element into view if it is on the page. Waits at most 2 s and never throws.
-async scrollToIfPresent(locator: Locator): Promise<void> {
-  try {
-    await locator.first().scrollIntoViewIfNeeded({ timeout: 2000 });
-  } catch (error) {
-    // not on the page, so there is nothing to scroll to
-  }
-}
 
 
 async setSliderValue(locator: Locator, value: number): Promise<void> {
@@ -271,27 +258,6 @@ async setSliderValue(locator: Locator, value: number): Promise<void> {
 	
 
 
- static extractPriceOrFail(input: string | null): string {
-    if (input === null) {
-      throw new Error("Cannot extract price: input is null");
-    }
-
-    let cleaned = input.replace(/[^0-9.]/g, "");
-
-    // Keep only the first decimal point in case stray "." characters slipped through.
-    const firstDot = cleaned.indexOf(".");
-    if (firstDot !== -1) {
-      cleaned =
-        cleaned.substring(0, firstDot + 1) +
-        cleaned.substring(firstDot + 1).replace(/\./g, "");
-    }
-
-    if (cleaned.length === 0 || cleaned === ".") {
-      throw new Error(`Cannot extract price: no digits found in input '${input}'`);
-    }
-
-    return cleaned;
-  }
 
 
 
@@ -309,32 +275,6 @@ async setSliderValue(locator: Locator, value: number): Promise<void> {
   }
 }
 
-  async openClickOnNewPage(element: Locator): Promise<boolean> {
-  const context = this.page.context();
-  const beforeCount = context.pages().length;
-
-  try {
-    await this.page.keyboard.down('Control');
-    await element.click();
-    await this.page.keyboard.up('Control');
-
-    if (context.pages().length > beforeCount) {
-      return true;
-    }
-    return false;
-
-  } catch (error) {
-    try {
-      await element.click();
-      if (context.pages().length > beforeCount) {
-        return true;
-      }
-      return false;
-    } catch (error) {
-      return false;
-    }
-  }
-}
 
 
 
@@ -444,41 +384,6 @@ async safeClickBooleanWithScreenShot(locatorr: Locator, filterName: string, filt
 
 
 
-/**
- * Moves the mouse along a few random points and pauses briefly, so activity between actions
- * looks less mechanical. Pass a locator to end the movement over that element.
- */
-async moveMouseLikeHuman(target?: Locator): Promise<void> {
-  try {
-    const viewport = this.page.viewportSize() ?? { width: 1280, height: 720 };
-    const randomBetween = (min: number, max: number): number => min + Math.random() * (max - min);
-
-    const waypoints: number = Math.floor(randomBetween(2, 5));
-    for (let i = 0; i < waypoints; i++) {
-      await this.page.mouse.move(
-        randomBetween(0, viewport.width),
-        randomBetween(0, viewport.height),
-        { steps: Math.floor(randomBetween(8, 25)) }
-      );
-    }
-
-    if (target) {
-      const box = await target.boundingBox();
-      if (box) {
-        await this.page.mouse.move(
-          box.x + box.width * randomBetween(0.3, 0.7),
-          box.y + box.height * randomBetween(0.3, 0.7),
-          { steps: Math.floor(randomBetween(10, 30)) }
-        );
-      }
-    }
-
-    await this.page.waitForTimeout(randomBetween(200, 800));
-  } catch (error) {
-    // Cosmetic only — never let it fail a test
-    console.warn(`Mouse movement skipped: ${error}`);
-  }
-}
 
 
 

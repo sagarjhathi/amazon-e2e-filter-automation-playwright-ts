@@ -69,7 +69,7 @@ test.afterEach(async ({}, testInfo) => {
 });
 
 // A test only runs if it is switched on in testdata/enabledTests.json ("main") and the search term is listed
-// for its filter in testdata/filterCoverage.json (see docs/filter-test-data-mapping.md).
+// for its filter in testdata/filterCoverage.json (see docs/archive/filter-test-data-mapping.md).
 const appliesTo = (filter: string, searchTerm: string): boolean =>
   (enabledTests.main as Record<string, boolean>)[filter] !== false &&
   ((filterCoverage as Record<string, string[]>)[filter]?.includes(searchTerm) ?? false);
@@ -85,9 +85,6 @@ for (const searchTerm of testData.searchTerms) {
 if (appliesTo("brands", searchTerm)) test(`${searchTerm}: Verifying brands filter application`, async ({ page }, testInfo) => {
 
 
-// 	 await allure.epic('Product Filtering');
-//   await allure.feature('Brand filter');
-//   await allure.severity('critical');
 
   const landingPage = new AmazonLandingPage(page);
   const productPage = new ProductListingPage(page);
@@ -154,11 +151,9 @@ if (appliesTo("Storage Capacity", searchTerm)) test(`${searchTerm}: verifyingSto
 		await landingPage.openingLandingPage();
 		await genericUtility.clearBlockers();
 		await landingPage.givingInputWithinSearchBar(searchTerm);
-		// await genericUtility.moveMouseLikeHuman();
 		await landingPage.clickingOnSubmitSearchButton();
 		
 		
-		// await genericUtility.moveMouseLikeHuman();
 		await genericUtility.clearBlockers();
 		const heading: string = headingFor("Storage Capacity", searchTerm);
 		await genericUtility.requireFilter(heading);
@@ -314,7 +309,6 @@ if (appliesTo("Discount", searchTerm)) test(`${searchTerm}: verifyingDiscountFil
 		await landingPage.openingLandingPage();
 		await genericUtility.clearBlockers();
 		await landingPage.givingInputWithinSearchBar(searchTerm);
-		// await genericUtility.moveMouseLikeHuman();
 		await landingPage.clickingOnSubmitSearchButton();
 
 		await genericUtility.clearBlockers();
@@ -386,7 +380,6 @@ if (appliesTo("Screen Size", searchTerm)) test(`${searchTerm}: verifyingDisplayS
 		await landingPage.openingLandingPage();
 		await genericUtility.clearBlockers();
 		await landingPage.givingInputWithinSearchBar(searchTerm);
-		// await genericUtility.moveMouseLikeHuman();
 		await landingPage.clickingOnSubmitSearchButton();
 
 		await genericUtility.clearBlockers();
@@ -461,7 +454,6 @@ if (appliesTo("Display Type", searchTerm)) test(`${searchTerm}: verifyingDisplay
 		await landingPage.openingLandingPage();
 		await genericUtility.clearBlockers();
 		await landingPage.givingInputWithinSearchBar(searchTerm);
-		// await genericUtility.moveMouseLikeHuman();
 		await landingPage.clickingOnSubmitSearchButton();
 
 		await genericUtility.clearBlockers();
@@ -539,7 +531,6 @@ if (appliesTo("Rear Camera Photo Sensor Resolution", searchTerm)) test(`${search
 		await landingPage.openingLandingPage();
 		await genericUtility.clearBlockers();
 		await landingPage.givingInputWithinSearchBar(searchTerm);
-		// await genericUtility.moveMouseLikeHuman();
 		await landingPage.clickingOnSubmitSearchButton();
 
 		await genericUtility.clearBlockers();
@@ -612,7 +603,6 @@ if (appliesTo("Processor Speed", searchTerm)) test(`${searchTerm}: verifyingProc
 		await landingPage.openingLandingPage();
 		await genericUtility.clearBlockers();
 		await landingPage.givingInputWithinSearchBar(searchTerm);
-		// await genericUtility.moveMouseLikeHuman();
 		await landingPage.clickingOnSubmitSearchButton();
 
 		await genericUtility.clearBlockers();
