@@ -14,26 +14,19 @@ class ProductListingPage {
 
     private page: Page;
 
-    private productNameListingPage: Locator;
-    private productPriceListingPage: Locator;
-    private productDeliveryDayListingPage: Locator;
 
     public listOfFilterNameInLeftNav: Locator;
 
-    public listProcessorSpeedOptionsBy: Locator;
     public listBrandsOptionsByNew: Locator;
     public listBrandsOptionsByOld: Locator;
-    public listDisplaySizeOptionsBy: Locator;
     public listDisplayTypeOptionsBy: Locator;
     public listDiscountOptionsBy: Locator;
     public listBatteryLifeOptionsBy: Locator;
     public listBatteryCapacityOptionsBy: Locator;
     public listBatteryPowerOptionsBy: Locator;
     public listBatteryChargeTimeOptionsBy: Locator;
-    public listStorageCapacityOptionsBy: Locator;
     public listDeliveryDayOptionsBy: Locator;
     public listMobilePhonePrimaryCameraResolutionOptionsBy: Locator;
-    public listOperatingSystemVersionOptionsBy: Locator;
 
     public getItByTomorrowUnderDeliveryDayFilterBy: Locator;
     public getItInTwoDaysUnderDeliveryDayFilterBy: Locator;
@@ -43,7 +36,6 @@ class ProductListingPage {
     public seeMoreButtonUnderOperatingSystemFilter: Locator;
     public seeMoreButtonUnderBrandFilter: Locator;
 
-    public listProductCardsBy: Locator;
     public listOrganicProductCardsBy: Locator;
     public listOrganicCardTitlesBy: Locator;
 
@@ -54,12 +46,8 @@ class ProductListingPage {
     public ratingIndividualPage: Locator;
     public productTitleIndividualPage: Locator;
     public cannotShipIndividualPage: Locator;
-    public priceSliderSubmitButton: Locator;
 
-    public maxPriceFilterApplied: Locator;
-    public minPriceFilterApplied: Locator;
 
-    public productPriceFromProductCards: Locator;
     public productNameListingPageBy: Locator;
     public productNameIndividualPage: Locator;
     public sellerNameIndividualPage: Locator;
@@ -73,55 +61,27 @@ class ProductListingPage {
     public aboutThisItemBulletPoint: Locator;
     public technicalDetailsBlockIndividualPage: Locator;
 
-    public seeMoreProductDetailsButtonIndividualPageBy: Locator;
 
     public clearButtonBy: Locator;
 
-    public seeMoreButtonIndividualPage: Locator;
 
-    public reportAnIssue: Locator;
 
-    public showMoreOnlyIndividualPage: Locator;
 
-    public resetPriceRangeProductPage: Locator;
 
-    public appliedProcessorSpeedOptions: Locator;
-    public appliedStorageCapacityOptions: Locator;
-    public appliedBrandsOptions: Locator;
-    public appliedBatteryLifeOptions: Locator;
-    public appliedDisplaySizeOptions: Locator;
-    public appliedDisplayTypeOptions: Locator;
-    public appliedOperatingSystemOptions: Locator;
-    public appliedMobilePhonePrimaryCameraResolutionOptions: Locator;
-    public appliedDiscountOptions: Locator;
-    public appliedOperatingSystemVersionOptions: Locator;
-    public appliedBrandsOldOptions: Locator;
-    public appliedScreenSizeOptions: Locator;
 
 
     constructor(page: Page) {
 
         this.page = page;
 
-        this.productNameListingPage =
-            page.locator("//div[@data-cy='title-recipe']");
 
-        this.productPriceListingPage =
-            page.locator("//span[@class='a-price-whole']");
 
-        this.productDeliveryDayListingPage =
-            page.locator("//div[@data-cy='delivery-recipe']");
 
         this.listOfFilterNameInLeftNav =
             page.locator("//div[@id='s-refinements']//span[@class='a-size-base a-color-base puis-bold-weight-text']");
 
 
-        this.listProcessorSpeedOptionsBy =
-            page.locator("//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Processor Speed']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base']");
 
-
-        // this.listBrandsOptionsByNew =
-        //     page.locator("//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Brands']/parent::div/following-sibling::div[@class='a-section a-spacing-medium sf-navigation-searchable-content']//span[@class='a-size-base a-color-base']");
 
             this.listBrandsOptionsByNew =
             page.locator("//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Brands']/parent::div/following-sibling ::ul//span[@class='a-size-base a-color-base']");
@@ -131,8 +91,6 @@ class ProductListingPage {
             page.locator("//ul[@id='filter-p_123']//span[@class='a-size-base a-color-base']");
 
 
-        this.listDisplaySizeOptionsBy =
-            page.locator("//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Screen Size']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base']");
 
 
         this.listDisplayTypeOptionsBy =
@@ -156,8 +114,6 @@ class ProductListingPage {
             page.locator("//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Battery Life']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base']");
 
 
-        this.listStorageCapacityOptionsBy =
-            page.locator("//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Storage Capacity']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base']");
 
 
         this.listDeliveryDayOptionsBy =
@@ -168,8 +124,6 @@ class ProductListingPage {
             page.locator("//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Rear Camera Photo Sensor Resolution']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base']");
 
 
-        this.listOperatingSystemVersionOptionsBy =
-            page.locator("//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Operating System']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base']");
 
 
         this.getItByTomorrowUnderDeliveryDayFilterBy =
@@ -196,8 +150,6 @@ class ProductListingPage {
             page.locator("//a[@aria-label='See more, Brands']");
 
 
-        this.listProductCardsBy =
-            page.locator("//div[@class='a-section a-spacing-small a-spacing-top-small']");
 
         // Every product card of the results, without the sponsored ones (sponsored cards ignore filters).
         this.listOrganicProductCardsBy =
@@ -240,20 +192,12 @@ class ProductListingPage {
             page.locator("#acrPopover");
 
 
-        this.priceSliderSubmitButton =
-            page.locator("//div[@class='a-section sf-submit-range-button']");
 
 
-        this.maxPriceFilterApplied =
-            page.locator("//label[@for='p_36/range-slider_slider-item_upper-bound-slider']");
 
 
-        this.minPriceFilterApplied =
-            page.locator("//label[@for='p_36/range-slider_slider-item_lower-bound-slider']");
 
 
-        this.productPriceFromProductCards =
-            page.locator("//span[@class='a-price-whole']");
 
 
         this.productNameListingPageBy =
@@ -286,9 +230,6 @@ class ProductListingPage {
             page.locator("#PAY_ON_DELIVERY");
 
 
-        // this.productKeyFeatureBlock =
-        //     page.locator("//div[@class='a-section a-spacing-small a-spacing-top-small']");
-
         this.productKeyFeatureBlock =
             page.locator("//div[@id='productOverview_feature_div']");
 
@@ -302,80 +243,32 @@ class ProductListingPage {
             page.locator("//div[@id='prodDetails']");
 
 
-        this.seeMoreProductDetailsButtonIndividualPageBy =
-            page.locator("//a[@id='seeMoreDetailsLink']");
 
 
         this.clearButtonBy =
             page.locator("//span[@class='a-size-base a-color-base' and text()='Clear']");
 
 
-        this.seeMoreButtonIndividualPage =
-            page.locator("//span[@class='a-expander-prompt' and text()='Show More']");
 
 
-        // this.reportAnIssue =
-        //     page.locator("//div[@id='CardInstanceCnrYlcUauBaBV5oi0X1UVw']");
 
-            this.reportAnIssue =
-            page.locator("//a[@class='a-link-normal _tell-amazon-desktop_style_tell_amazon_link__1KW5z']");
 
             
 
-        this.showMoreOnlyIndividualPage =
-            page.locator("//span[@class='a-expander-prompt' and text()='Show More']");
 
 
-        this.resetPriceRangeProductPage =
-            page.locator("//span[@class='a-size-base a-color-link' and text()='Reset price range']");
 
-        this.appliedProcessorSpeedOptions = page.locator(
-            "//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Processor Speed']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base a-text-bold']"
-        );
 
-        this.appliedStorageCapacityOptions = page.locator(
-            "//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Storage Capacity']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base a-text-bold']"
-        );
 
-        this.appliedBrandsOptions = page.locator(
-            "//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Brands']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base a-text-bold']"
-        );
 
-        this.appliedBatteryLifeOptions = page.locator(
-            "//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Battery Life']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base a-text-bold']"
-        );
 
-        this.appliedDisplaySizeOptions = page.locator(
-            "//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Display Size']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base a-text-bold']"
-        );
 
-        this.appliedDisplayTypeOptions = page.locator(
-            "//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Display Type']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base a-text-bold']"
-        );
 
-        this.appliedOperatingSystemOptions = page.locator(
-            "//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Operating System']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base a-text-bold']"
-        );
 
-        this.appliedMobilePhonePrimaryCameraResolutionOptions = page.locator(
-            "//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Rear Camera Photo Sensor Resolution']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base a-text-bold']"
-        );
 
-        this.appliedDiscountOptions = page.locator(
-            "//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Discount']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base a-text-bold']"
-        );
 
-        this.appliedOperatingSystemVersionOptions = page.locator(
-            "//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Operating System Version']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base a-text-bold']"
-        );
 
-        this.appliedBrandsOldOptions = page.locator(
-            "//ul[@id='filter-p_123']//span[@class='a-size-base a-color-base']"
-        );
 
-        this.appliedScreenSizeOptions = page.locator(
-            "//span[@class='a-size-base a-color-base puis-bold-weight-text' and text()='Screen Size']/parent::div/following-sibling::ul//span[@class='a-size-base a-color-base a-text-bold']"
-        );
     }
 
 
@@ -657,25 +550,7 @@ class ProductListingPage {
         return text.replace(/\s+/g, " ").trim();
     }
 
-    // The selected (bold) options under one filter heading of the left navigation.
-    public getSelectedOptionsUnderHeading(heading: Locator): Locator {
-        return heading.locator("xpath=parent::div/following-sibling::ul//span[contains(@class,'a-text-bold')]");
-    }
 
-    // The filters applied right now, read from the left navigation: each heading with its selected option(s).
-    public async readAppliedFilters(): Promise<{ heading: string; options: string[] }[]> {
-        const headings: Locator = this.listOfFilterNameInLeftNav;
-        const headingCount: number = await headings.count();
-        const applied: { heading: string; options: string[] }[] = [];
-        for (let position = 0; position < headingCount; position++) {
-            const heading: Locator = headings.nth(position);
-            const options: string[] = (await this.getSelectedOptionsUnderHeading(heading).allInnerTexts()).map((option) => option.replace(/\s+/g, " ").trim());
-            if (options.length > 0) {
-                applied.push({ heading: await this.textOf(heading), options });
-            }
-        }
-        return applied;
-    }
 
 
 
@@ -694,24 +569,6 @@ public async getFilterNames(timeoutMs: number = 10_000): Promise<string[]> {
   return names.map((name) => name.trim()).filter((name) => name.length > 0);
 }
 
-// Same as getFilterNames, but keeps re-reading the list until wantedName appears or timeoutMs is over.
-// The left navigation fills in gradually, so a single read can catch a half-loaded list and make an
-// existing filter look missing. Returns the last list read.
-public async getFilterNamesWaitingFor(wantedName: string, timeoutMs: number = 10_000): Promise<string[]> {
-  const deadline: number = Date.now() + timeoutMs;
-  const wanted: string = wantedName.trim().toLowerCase();
-
-  let names: string[];
-  do {
-    names = await this.getFilterNames(timeoutMs);
-    if (names.some((name) => name.toLowerCase() === wanted)) {
-      break;
-    }
-    await this.page.waitForTimeout(500);
-  } while (Date.now() < deadline);
-
-  return names;
-}
 
 
 

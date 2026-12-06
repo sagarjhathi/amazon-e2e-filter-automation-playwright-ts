@@ -13,7 +13,7 @@ type OptionCards = { option: string; cards: Card[] };
 
 // The cards read under one applied price range, with what the page showed for it. min and max are in rupees, null when the range is open ("Up to", "Over").
 // expectedUrlRange is the range of the link that was clicked, in paise as the URL has it ("2600000-3600000", "-200000" for "Up to"); urlRange is what the URL shows.
-export type PriceRangeCards = { option: string; expectedUrlRange: string; min: number | null; max: number | null; urlRange: string; sliderMin: string; sliderMax: string; cards: Card[] };
+type PriceRangeCards = { option: string; expectedUrlRange: string; min: number | null; max: number | null; urlRange: string; sliderMin: string; sliderMax: string; cards: Card[] };
 
 // Like BrandFilterFlows, but it reads the product cards on the listing page instead of only the titles.
 // For each option of one filter: apply it, read the cards, clear it. Nothing is compared here:

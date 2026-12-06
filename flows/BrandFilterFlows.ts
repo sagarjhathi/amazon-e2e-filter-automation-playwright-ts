@@ -47,7 +47,7 @@ class BrandFilterFlows{
 	};
 
 	// The name found in the title as a whole word: the brand itself, or one of its aliases; "" when none is found.
-	// Details: docs/code-walkthrough/brand-filter-flows.md
+	// Details: docs/archive/code-walkthrough/brand-filter-flows.md
 	private findBrandInTitle(title: string, brand: string): string {
 		// Lowercase words joined by single spaces, punctuation dropped: "Mi Redmi (6GB)" becomes "mi redmi 6gb".
 		const plainText = (value: string): string => value.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean).join(" ");
@@ -146,18 +146,15 @@ class BrandFilterFlows{
 				await this.genericUtility.clearBlockers();
 				await this.productPage.clearButtonBy.first().click();
 				await this.genericUtility.clearBlockers();
-				// console.log(`Clicked clear button for the filter -> ${str}`);
 				log.info(`Cleared the brand filter '${str}'`);
 			}
 		} catch (error) {
 			await this.goBackToUnfilteredListing();
-			// console.log(`Cannot click clear button hence navigating back to fresh page for filter -> ${str}`);
 			log.warn(`Could not click the clear button after '${str}'; went back to the unfiltered listing instead`);
 		}
 	}
 
 	async applyFilterAndValidateBrandsFilterWithResult(filterOptionsBy: Locator, filterName: string): Promise<Map<string, string | number | boolean | null | string[]>[]> {
-  // console.log(`Within applyFilterAndValidateBrandsFilterWithResult method`);
   this.listingUrl = this.page.url();
   const flowStartedAt: number = Date.now();
 
@@ -165,7 +162,6 @@ class BrandFilterFlows{
   const filterOptionCount: number = await this.genericUtility.waitForFilterOptions(filterOptionsBy, filterName);
 
   if (filterOptionCount === 0) {
-    // console.warn(`No filter options found for locator -> ${filterOptionsBy}`);
     log.warn(`0 brand options found under the Brands filter after waiting 10s; nothing to validate (url: ${this.genericUtility.shortUrl(this.page.url())}, title: '${await this.page.title().catch(() => "unknown")}')`);
     return [];
   }
@@ -180,7 +176,6 @@ class BrandFilterFlows{
     const brandStartedAt: number = Date.now();
     // Every brand gets its own banner, so the log reads as one part per brand.
     log.section(`BRAND ${i + 1} of ${filterOptionSize}`);
-    // console.log(`Within the filterOptions loop — iteration ${i} of ${filterOptionSize}`);
 
     // A "Continue shopping" page hides the brand list, so handle it before looking for the options
     await this.genericUtility.clearBlockers();
@@ -189,7 +184,6 @@ class BrandFilterFlows{
     try {
       await filterOptionsBy.first().waitFor({ state: 'visible', timeout: 10_000 });
     } catch (error) {
-      // console.warn(`Brand options did not reappear within 10s before iteration ${i}`);
       log.warn(`Brand options did not reappear within 10s before brand ${i + 1} (url: ${this.genericUtility.shortUrl(this.page.url())}, title: '${await this.page.title().catch(() => "unknown")}')`);
     }
 
@@ -204,7 +198,6 @@ class BrandFilterFlows{
     const liveCount: number = await filterOptionsBy.count();
 
     if (i >= liveCount) {
-      // console.log(`Avoiding out of bounds — index ${i} exceeds live list size ${liveCount}`);
       log.warn(`Brand ${i + 1} is beyond the live list (${liveCount} brand(s) now); stopping with ${allResults.length} brand result(s)`);
       break;
     }
@@ -224,7 +217,6 @@ class BrandFilterFlows{
         : message.includes("strict mode violation") ? "the brand locator matches more than one element"
         : message.split("\n")[0];
       this.genericUtility.markRetryableFailure(`Brand '${str}' could not be clicked: ${reason}`);
-      // console.warn(`Brand click failed for: ${str} — ${reason}`);
       this.notAppliedOptions.push(`${str} (option click: ${reason})`);
       log.error(`Brand '${str}' not applied after ${this.secondsSince(brandStartedAt)}s, the click failed: ${reason} (url: ${this.genericUtility.shortUrl(this.page.url())}, title: '${await this.page.title().catch(() => "unknown")}')`);
       // The click may have partly applied the brand; clear it so the next brand is not applied on top of it.
@@ -232,7 +224,6 @@ class BrandFilterFlows{
       continue;
     }
 
-    // console.log(`Clicked on ${str} within the filterOptions loop`);
     log.info(`Clicked '${str}'; waiting for the brand to show as selected`);
 
     // The brand showing as selected (bold in the Brands list) is the sign that the filter took effect. Without it the
@@ -280,7 +271,6 @@ class BrandFilterFlows{
             ? "the brand did not show as selected within 10s, also not after a reload and a second try, although the Clear control was showing"
             : "the brand did not show as selected within 10s: the click had no effect, also not on a second try (the Clear control was not showing)";
         this.genericUtility.markRetryableFailure(`Brand '${str}' did not show as selected after recovery`);
-        // console.warn(`Brand not applied for '${str}': ${reason}`);
         this.notAppliedOptions.push(`${str} (${reason})`);
         log.error(`Brand '${str}' not applied after ${this.secondsSince(brandStartedAt)}s: ${reason} (url: ${this.genericUtility.shortUrl(this.page.url())}, title: '${await this.page.title().catch(() => "unknown")}')`);
         await this.clearAppliedFilter(filterName, str);
@@ -320,12 +310,10 @@ class BrandFilterFlows{
         if (titleMatches && foundAs !== str) {
           viaAlias.push(foundAs);
         }
-        // console.log(`Product index ${k} for brand '${str}' — title: '${title}', matches: ${titleMatches}`);
 
         if (!titleMatches) {
           isValid = false;
           mismatchDetails.push(`Index: ${k}, Brand: ${str}, Title: '${title}'`);
-          // console.warn(`Brand mismatch — index ${k}, brand '${str}', title: '${title}'`);
           log.warn(`Brand '${str}': title ${k + 1} does not contain the brand: '${title}'`);
         }
       }
@@ -338,16 +326,13 @@ class BrandFilterFlows{
     result.set("brand", str);
     result.set("isValid", isValid);
     result.set("mismatches", mismatchDetails);
-    // console.log(`Result for brand '${str}': isValid=${isValid}, mismatches=${mismatchDetails.length}`);
     log.info(`Brand '${str}': ${isValid ? "PASS" : "FAIL"} (${mismatchDetails.length} mismatch(es)) in ${this.secondsSince(brandStartedAt)}s`);
 
     allResults.push(result);
-    // console.log(`allResults now has ${allResults.length} brand(s) recorded`);
     log.debug(`${allResults.length} brand result(s) recorded so far`);
 
     await this.clearAppliedFilter(filterName, str);
   }
-  // console.log(`Returning the allResults List of Maps containing the data`);
   log.info(`Brands checked: ${allResults.map((result) => `${result.get("brand")} ${result.get("isValid") ? "PASS" : "FAIL"}`).join(", ") || "none"}`);
   log.info(`Brands not applied: ${this.notAppliedOptions.join("; ") || "none"}`);
   log.section(`BRANDS FILTER DONE: ${allResults.length} brand result(s), ${this.notAppliedOptions.length} brand(s) not applied, in ${this.secondsSince(flowStartedAt)}s`);
