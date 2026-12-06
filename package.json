@@ -2,7 +2,6 @@
   "name": "amazon-e2e-filter-automation",
   "version": "1.0.0",
   "description": "Learning project: end-to-end tests for the amazon.in product filters, with Playwright and TypeScript. Unofficial, educational use only.",
-  "main": "index.js",
   "scripts": {
     "test": "playwright test",
     "test:headed": "playwright test --headed",
@@ -15,8 +14,6 @@
     "allure:generate": "allure generate allure-results --clean -o allure-report",
     "allure:open": "allure open allure-report"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
