@@ -15,10 +15,10 @@ on:
     branches: [master]
   pull_request:
     branches: [master]
-  # Nightly run, 23:47 UTC = 05:17 AM IST. Staggered about 3.5 hours after the main suite (20:23 UTC) so the two never hit
+  # Nightly run, 21:07 UTC = 02:37 AM IST. Staggered after the main suite (20:23 UTC) so the two never hit
   # amazon.in together, and set off the top of the hour because GitHub drops more scheduled runs there.
   schedule:
-  - cron: '47 23 * * *'
+  - cron: '7 21 * * *'
   # Manual run from the Actions tab.
   workflow_dispatch:
     inputs:
