@@ -37,6 +37,10 @@ class CardFilterFlows {
 	// Options that could not be applied; the test reports them.
 	notAppliedOptions: string[] = [];
 
+	// Options that were in the list when it was read but were gone when their turn came: Amazon changes the list (the Seller list does).
+	// They are logged, not failed: the page no longer offers them.
+	droppedOptions: string[] = [];
+
 	// The listing before any option is applied. Going back here resets the page when Clear cannot be clicked.
 	private listingUrl: string = "";
 
@@ -130,7 +134,7 @@ class CardFilterFlows {
 			}
 		}
 
-		log.section(`FILTER '${filterName}' DONE: ${results.length} option(s) read, not applied: ${this.notAppliedOptions.join("; ") || "none"}`);
+		log.section(`FILTER '${filterName}' DONE: ${results.length} option(s) read, not applied: ${this.notAppliedOptions.join("; ") || "none"}, dropped (no longer listed): ${this.droppedOptions.join("; ") || "none"}`);
 		return results;
 	}
 
@@ -283,6 +287,19 @@ class CardFilterFlows {
 			problem = `the click failed: ${this.firstLines(error)}`;
 		}
 
+		// 1b. A failed click gets one more try, or the option is dropped when the page no longer lists it.
+		if (problem !== "") {
+			const second: "clicked" | "dropped" | "failed" = await this.clickAgainOrDrop(filterOptionsBy, filterName, option, link);
+			if (second === "clicked") {
+				log.info(`'${option}': the second click worked (the first: ${problem})`);
+				problem = "";
+			} else if (second === "dropped") {
+				this.droppedOptions.push(option);
+				log.warn(`'${option}' is no longer in the '${filterName}' list (Amazon changed it since it was read), so it is dropped, not failed`);
+				return false;
+			}
+		}
+
 		// 2. A blocked page skips the test. This is outside the try blocks, which would swallow the skip.
 		await this.genericUtility.skipIfBlocked(await this.genericUtility.clearBlockers(), `applying '${option}'`);
 
@@ -303,6 +320,21 @@ class CardFilterFlows {
 		await this.genericUtility.capture(this.testInfo, this.fileSafe(filterName), this.fileSafe(option));
 		log.info(`'${option}' applied after ${Date.now() - startedAt} ms: the "Clear" link of the filter shows`);
 		return true;
+	}
+
+	// After a failed click: open the list again and look. The group lists other options but not this one: the list changed, so "dropped".
+	// Still listed (or the group cannot be read): click it once more (10s).
+	private async clickAgainOrDrop(filterOptionsBy: Locator, filterName: string, option: string, link: Locator): Promise<"clicked" | "dropped" | "failed"> {
+		try {
+			await this.genericUtility.clearBlockers();
+			await this.expandOptionList(filterOptionsBy, filterName);
+			const names: string[] = await this.readOptionNames(filterOptionsBy);
+			if (names.length > 0 && !names.some((name) => name.toLowerCase() === option.toLowerCase())) return "dropped";
+			await link.click({ timeout: 10_000 });
+			return "clicked";
+		} catch {
+			return "failed";
+		}
 	}
 
 	// One line about the cards read: how many, and how many show each fact the tests use.

@@ -23,6 +23,9 @@ import {
 	badgeVerdict, cardRules, checkShare, firstNumber, logRule, logSellerResult, priceVerdict, ratingVerdict, sameSeller, saveCollected, selfCheckVerdict, sellerVerdict, shareRule,
 } from "../utils/CardChecks";
 import { useTestLog } from "../utils/TestHooks";
+import Logger from "../utils/Logger";
+
+const log = Logger.for("CardFilterChecks");
 
 // Every test gets its own log, attached to the report (the flows write to it).
 useTestLog();
@@ -73,7 +76,10 @@ for (const searchTerm of testData.searchTerms) {
 			if (min !== null) expect.soft(firstNumber(sliderMin), `'${option}': the lower slider reads '${sliderMin}'`).toBe(min);
 			if (max !== null) expect.soft(firstNumber(sliderMax), `'${option}': the upper slider reads '${sliderMax}'`).toBe(max);
 
-			checkShare(`${searchTerm} Price '${option}'`, cards.map((card) => priceVerdict(card, min, max)), "PRICE");
+			// A card with no main offer has no price to judge (Amazon lists it without one): it is left out, and logged.
+			const offered = cards.filter((card) => !hasNoMainOffer(card));
+			if (offered.length < cards.length) log.info(`Price '${option}': ${cards.length - offered.length} card(s) with no main offer are not judged: ${cards.filter(hasNoMainOffer).map((card) => card.title.slice(0, 40)).join(" | ")}`);
+			checkShare(`${searchTerm} Price '${option}'`, offered.map((card) => priceVerdict(card, min, max)), "PRICE");
 		}
 	});
 
