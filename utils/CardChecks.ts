@@ -8,6 +8,15 @@ import Logger from "./Logger";
 const log = Logger.for("CardChecks");
 
 // What tests/CardFilterChecks.spec.ts compares and reports. Nothing here opens a page: the flows read, this judges.
+//
+// The checks are strict by default: every judged item must fit. The share is a setting, not a number in the code. <KEY> is one of
+// BRANDS, CUSTOMER_REVIEWS, FREE_DELIVERY, DISCOUNT, PRICE, SELF_CHECK, CARD_RATING, PAY_ON_DELIVERY, TOP_BRAND.
+//   CARD_THRESHOLD_<KEY>      share of the judged items that must fit, 0 to 1 (default 1: all of them)
+//   CARD_NO_VALUE_FAILS_<KEY> true: an item that shows nothing to judge counts as "does not fit", with the reason in its text.
+//                             Default true for PRICE, DISCOUNT and SELF_CHECK, false for the others
+//   CARD_NOTHING_JUDGED       "fail" (default) or "inconclusive": what a check does when not one item could be judged
+//   CARD_DISCOUNT_BUFFER      points a card's "NN% off" may be below the Discount option's level (default 0)
+// Also read here: PRODUCTS, BADGE_PRODUCTS, RATING_PRODUCTS (how many pages to open, see below).
 
 
 // ---- Run settings (environment variables) ----
@@ -15,6 +24,37 @@ const log = Logger.for("CardChecks");
 export const SELLER_PRODUCTS: number = process.env.PRODUCTS ? Number(process.env.PRODUCTS) : 5; // product pages opened per Seller option
 export const BADGE_PRODUCTS: number = process.env.BADGE_PRODUCTS && process.env.BADGE_PRODUCTS !== "all" ? Number(process.env.BADGE_PRODUCTS) : Number.POSITIVE_INFINITY; // per Top Brands / Pay on Delivery
 export const RATING_PRODUCTS: number = process.env.RATING_PRODUCTS ? Number(process.env.RATING_PRODUCTS) : 8; // for the rating check
+
+export type CheckKey = "BRANDS" | "CUSTOMER_REVIEWS" | "FREE_DELIVERY" | "DISCOUNT" | "PRICE" | "SELF_CHECK" | "CARD_RATING" | "PAY_ON_DELIVERY" | "TOP_BRAND";
+
+// A number from an environment variable; the default when it is not set or is not a number.
+const envNumber = (name: string, fallback: number): number => {
+	const value: string = (process.env[name] ?? "").trim();
+	return value !== "" && Number.isFinite(Number(value)) ? Number(value) : fallback;
+};
+
+// "true" or "false" from an environment variable; the default when it is not set to one of them.
+const envBoolean = (name: string, fallback: boolean): boolean => {
+	const value: string = (process.env[name] ?? "").trim().toLowerCase();
+	return value === "true" ? true : value === "false" ? false : fallback;
+};
+
+// The share of the judged items that must fit.
+export const thresholdOf = (key: CheckKey): number => envNumber(`CARD_THRESHOLD_${key}`, 1);
+
+// Whether an item that shows nothing to judge counts as "does not fit". On by default where the card itself is what is checked.
+const NO_VALUE_FAILS_BY_DEFAULT: CheckKey[] = ["PRICE", "DISCOUNT", "SELF_CHECK"];
+const noValueFails = (key: CheckKey): boolean => envBoolean(`CARD_NO_VALUE_FAILS_${key}`, NO_VALUE_FAILS_BY_DEFAULT.includes(key));
+
+const nothingJudgedIsInconclusive = (): boolean => (process.env.CARD_NOTHING_JUDGED ?? "").trim().toLowerCase() === "inconclusive";
+
+const discountBuffer = (): number => envNumber("CARD_DISCOUNT_BUFFER", 0);
+
+// The share as a sentence for the RULE line of a test: "every judged card must fit", or "at least 90% of the judged cards must fit".
+export function shareRule(key: CheckKey, what: string = "cards"): string {
+	const threshold: number = thresholdOf(key);
+	return threshold >= 1 ? `every judged ${what.replace(/s$/, "")} must fit` : `at least ${Math.round(threshold * 1000) / 10}% of the judged ${what} must fit`;
+}
 
 
 // ---- Verdicts ----
@@ -75,28 +115,48 @@ const brandAliases: Record<string, string[]> = {
 const titleHasBrand = (title: string, brand: string): boolean =>
 	[brand, ...(brandAliases[cleanName(brand).toLowerCase()] ?? [])].some((name) => hasWholeWord(title, name));
 
-export const cardRules: { heading: string; description: string; threshold: number; rule: (option: string, card: Card) => Verdict }[] = [
+// The highest "NN% off" anywhere in a text, with the words around it so a log line shows where it came from (a bank offer or a coupon
+// also says "% off"). null when the text has none.
+function highestOff(text: string): { percent: number; phrase: string } | null {
+	let best: { percent: number; phrase: string } | null = null;
+	for (const found of text.matchAll(/(\d+)\s*%\s*off/gi)) {
+		const percent: number = Number(found[1]);
+		if (best === null || percent > best.percent) {
+			const start: number = found.index ?? 0;
+			best = { percent, phrase: text.slice(Math.max(0, start - 25), start + found[0].length + 25).trim() };
+		}
+	}
+	return best;
+}
+
+export const cardRules: { heading: string; description: string; key: CheckKey; rule: (option: string, card: Card) => Verdict }[] = [
 	{
 		// The brand (or an alias of it) is a whole word of the title.
-		heading: "Brands", description: "the brand, or a known alias of it, is a whole word of the card's title", threshold: 0.9,
+		heading: "Brands", description: "the brand, or a known alias of it, is a whole word of the card's title", key: "BRANDS",
 		rule: (option, card) => card.title === "" ? "no value" : titleHasBrand(card.title, option) ? "fits" : "does not fit",
 	},
 	{
 		// The card's rating is at least the option's stars: "4 Stars & Up" and "4.1 out of 5 stars".
-		heading: "Customer Reviews", description: "the card's rating is at least the option's stars", threshold: 0.95,
+		heading: "Customer Reviews", description: "the card's rating is at least the option's stars", key: "CUSTOMER_REVIEWS",
 		rule: (option, card) => card.rating === "" ? "no value" : firstNumber(card.rating) >= firstNumber(option) ? "fits" : "does not fit",
 	},
 	{
 		// Every card prints a "FREE delivery" line.
-		heading: "Eligible for Free Delivery", description: "the card prints a \"FREE delivery\" line", threshold: 0.9,
+		heading: "Eligible for Free Delivery", description: "the card prints a \"FREE delivery\" line", key: "FREE_DELIVERY",
 		rule: (_option, card) => card.delivery === "" ? "no value" : /free delivery/i.test(card.delivery) ? "fits" : "does not fit",
 	},
 	{
-		// The printed discount is not always the one the filter uses (Mobile, "60% Off or more": 7 of 16 cards print 60% or more, the rest 29% to 43%),
-		// so the rule allows 5 points below the level and the threshold is low (0.4; the worst share seen without the buffer was 43%).
-		// It only catches a filter that returns cards that print far less than the level. A card that prints no discount is not judged.
-		heading: "Discount", description: "the discount the card prints is within 5 points of the option's level or higher (a card that prints none is not judged)", threshold: 0.4,
-		rule: (option, card) => card.discount === "" ? "no value" : firstNumber(card.discount) >= firstNumber(option) - 5 ? "fits" : "does not fit",
+		// Amazon's own basis for the Discount filter is not on the page, so nothing is recalculated: the card text shows the option's level or more
+		// as "NN% off" anywhere. The text can also hold other "% off" (bank offers, coupons); that can only make a card fit, never fail it, so the
+		// phrase that matched is logged and a match that came from a coupon can be seen. A card with no "NN% off" at all is not judged.
+		heading: "Discount", description: "the card text shows \"NN% off\" with NN at least the option's level (minus CARD_DISCOUNT_BUFFER points) anywhere in it", key: "DISCOUNT",
+		rule: (option, card) => {
+			const found = highestOff(card.cardText);
+			if (found === null) return "no value";
+			const fits: boolean = found.percent >= firstNumber(option) - discountBuffer();
+			if (fits) log.info(`Discount '${option}': ${card.asin} fits on "${found.phrase}"`);
+			return fits ? "fits" : "does not fit";
+		},
 	},
 ];
 
@@ -146,9 +206,26 @@ export function ratingVerdict(product: RatingFacts, cardRatingText: string): Jud
 
 // ---- Reporting and saving ----
 
-// Counts the judged items and fails (softly, so every check of the test is reported) when the share that fits is under the threshold.
-// When nothing could be judged (every item shows no value), the check says nothing either way: it is marked "inconclusive" on the test, not failed.
-export function checkShare(label: string, items: Judged[], threshold: number): void {
+// What is missing when an item shows nothing to judge, for the checks where that is a failure (CARD_NO_VALUE_FAILS_<KEY>).
+const NO_VALUE_REASON: Partial<Record<CheckKey, string>> = {
+	PRICE: "the card shows no price",
+	DISCOUNT: "the card shows no discount ('NN% off' nowhere in its text)",
+	SELF_CHECK: "the card does not show all of price, M.R.P. and printed discount",
+};
+
+// When the setting for the check says so, an item with "no value" becomes "does not fit" and its text says what is missing.
+export function applyNoValuePolicy(key: CheckKey, items: Judged[]): Judged[] {
+	if (!noValueFails(key)) return items;
+	const reason: string = NO_VALUE_REASON[key] ?? "the page shows nothing to judge";
+	return items.map((item) => item.verdict === "no value" ? { what: `${item.what} [${reason}]`, verdict: "does not fit" } : item);
+}
+
+// Counts the judged items and fails (softly, so every check of the test is reported) when the share that fits is under the threshold of the check.
+// When nothing could be judged (an empty list, or every item shows no value) the check fails too, unless CARD_NOTHING_JUDGED=inconclusive:
+// then it is marked "inconclusive" on the test and does not fail.
+export function checkShare(label: string, allItems: Judged[], key: CheckKey): void {
+	const threshold: number = thresholdOf(key);
+	const items: Judged[] = applyNoValuePolicy(key, allItems);
 	const fits: number = items.filter((item) => item.verdict === "fits").length;
 	const misfits: string[] = items.filter((item) => item.verdict === "does not fit").map((item) => item.what);
 	const noValue: number = items.filter((item) => item.verdict === "no value").length;
@@ -162,8 +239,14 @@ export function checkShare(label: string, items: Judged[], threshold: number): v
 	if (unjudged.length > 0) log.info(`${label}: not judged (no value): ${unjudged.slice(0, 10).join(" | ")}${unjudged.length > 10 ? ` | ... and ${unjudged.length - 10} more` : ""}`);
 
 	if (judged === 0) {
-		log.warn(`${label}: nothing could be judged, so the check is marked inconclusive (not failed)`);
-		test.info().annotations.push({ type: "inconclusive", description: `${label}: nothing could be judged (${noValue} show no value)` });
+		const message: string = `${label}: nothing could be judged (${items.length} item(s) read, ${noValue} show no value)`;
+		if (nothingJudgedIsInconclusive()) {
+			log.warn(`${message}, so the check is marked inconclusive (CARD_NOTHING_JUDGED=inconclusive)`);
+			test.info().annotations.push({ type: "inconclusive", description: message });
+		} else {
+			log.warn(`${message}, so the check fails`);
+			expect.soft(false, message).toBe(true);
+		}
 		return;
 	}
 	expect.soft(fits / judged, `${label}: the share that fits must be at least ${threshold}. Not fitting: ${misfits.join(" | ")}`).toBeGreaterThanOrEqual(threshold);
