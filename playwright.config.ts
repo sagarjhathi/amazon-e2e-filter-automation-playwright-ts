@@ -68,9 +68,8 @@ const run: RunSettings = isCI ? ci : local;
 // SLOWMO=10000 changes it for one run (the default stays 700).
 const SLOW_MO = Number(process.env.SLOWMO ?? 700);
 
-// The Chromium-based browsers also hide the "controlled by automation" flag. That flag only exists in Chromium,
-// so Firefox and WebKit must not get it.
-const CHROMIUM_LAUNCH = { slowMo: SLOW_MO, args: ['--disable-blink-features=AutomationControlled'] };
+// Only slow motion is set at launch. No launch argument is added to change how the browser looks to the site.
+const CHROMIUM_LAUNCH = { slowMo: SLOW_MO };
 const OTHER_LAUNCH = { slowMo: SLOW_MO };
 
 const BROWSERS: Record<string, Project['use']> = {

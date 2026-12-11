@@ -498,9 +498,10 @@ class ProductListingPage {
         return card.getByText(/currently unavailable|no featured offers available/i);
     }
 
-    // The struck-through M.R.P. of a card.
+    // The struck-through M.R.P. of a card. A card with a unit price ("(₹49,900/100 g)") has a second struck-through block before it,
+    // so the M.R.P. is the LAST one.
     public getMrpInCard(card: Locator): Locator {
-        return card.locator(".a-price.a-text-price .a-offscreen");
+        return card.locator(".a-price.a-text-price .a-offscreen").last();
     }
 
     // Every price block of one card, as the page prints it: the class of the block, the hidden "a-offscreen" texts and the visible text.

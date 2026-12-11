@@ -70,20 +70,28 @@ The test first waits up to 10 seconds for the left navigation to appear, so a sl
 
 `tests/CardFilterChecks.spec.ts` has 10 kinds of check, each for every search term, so 50 tests (with everything on; any kind can be switched off in `testdata/enabledTests.json`). They only judge what the page states exactly. A filter the search does not show is skipped. What was read is saved to `collected/` (JSON, git-ignored) before any check, so the data is kept even when a check fails.
 
-| Check | Where it is judged | Rule | Share that must fit |
+| Check | Where it is judged | Rule | Share that must fit (default; a setting) |
 |---|---|---|---|
-| Brands | cards | the brand, or a known alias of it, is a whole word of the card's title | 90% |
-| Customer Reviews | cards | the card's rating is at least the option's stars | 95% |
-| Eligible for Free Delivery | cards | the card prints a "FREE delivery" line | 90% |
-| Discount | cards | the printed discount is within 5 points of the option's level, or higher (a card that prints none is not judged) | 40% |
-| Price range | cards, URL, sliders | the URL and both sliders show the range, and the card prices are inside it | every price (100%) |
-| Card self-check | cards | (M.R.P. - price) / M.R.P. rounds to the printed discount | 95% |
-| Pay On Delivery | product pages | the page read shows the Pay on Delivery card (a product that cannot be shipped to the location is not judged) | 80% |
-| Top Brands | product pages | the page read shows the Top Brand card | 80% |
+| Brands | cards | the brand, or a known alias of it, is a whole word of the card's title | every judged card (`BRANDS`) |
+| Customer Reviews | cards | the card's rating is at least the option's stars | every judged card (`CUSTOMER_REVIEWS`) |
+| Eligible for Free Delivery | cards | the card prints a "FREE delivery" line | every judged card (`FREE_DELIVERY`) |
+| Discount | cards | the card text shows "NN% off" anywhere with NN at least the option's level (minus `CARD_DISCOUNT_BUFFER` points, default 0); a card with no "NN% off" shows no value | every judged card (`DISCOUNT`) |
+| Price range | cards, URL, sliders | the URL and both sliders show the range, and the card prices are inside it | every judged card (`PRICE`) |
+| Card self-check | cards | (M.R.P. - price) / M.R.P. rounds to the printed discount | every judged card (`SELF_CHECK`) |
+| Pay On Delivery | product pages | the page read shows the Pay on Delivery card (a product that cannot be shipped to the location is not judged) | every judged page (`PAY_ON_DELIVERY`) |
+| Top Brands | product pages | the page read shows the Top Brand card | every judged page (`TOP_BRAND`) |
 | Seller | product pages | the product is sold by the option's seller, in the buy box or in another offer | reported, not failed |
-| Rating | cards and product pages | the rating on the card equals the one on the product page (within 0.1) | 90% |
+| Rating | cards and product pages | the rating on the card equals the one on the product page (within 0.1) | every judged page (`CARD_RATING`) |
 
-Each item is judged `fits`, `does not fit` or `no value` (the page does not show what the rule needs). Items with no value are listed, not judged. When nothing could be judged, the check is marked "inconclusive" instead of failing. The rules and most thresholds are in `utils/CardChecks.ts` (the product-page checks, Price, self-check and rating thresholds are in `tests/CardFilterChecks.spec.ts`); the steps on the pages are in `flows/CardFilterFlows.ts` and `flows/ProductPageFlows.ts`. A filter counts as applied when the "Clear" link appears in its group, and as cleared when it is gone. To clear, "Clear" is clicked first; if that fails and the group still shows "Clear", the selected option is clicked again to uncheck it (not for Price); if that fails too, the unfiltered listing is reloaded.
+Each item is judged `fits`, `does not fit` or `no value` (the page does not show what the rule needs). Items with no value are listed, not judged, except for Price, Discount and the card self-check: there a card that shows nothing to judge counts as "does not fit" and its message says what is missing (for example "the card shows no price"). The checks are strict by default: every judged item must fit, and the share is a setting, not a number in the code. When not one item could be judged (or the list is empty), the check fails. The rules and the settings are in `utils/CardChecks.ts`; its header lists them:
+
+- `CARD_THRESHOLD_<KEY>`: share of the judged items that must fit, 0 to 1 (default 1).
+- `CARD_NO_VALUE_FAILS_<KEY>`: `true` or `false`; whether an item with no value counts as "does not fit" (default `true` for `PRICE`, `DISCOUNT`, `SELF_CHECK`, `false` for the rest).
+- `CARD_NOTHING_JUDGED`: `fail` (default) or `inconclusive`.
+- `CARD_DISCOUNT_BUFFER`: points a card's "NN% off" may be below the Discount option's level (default 0).
+- `<KEY>` is `BRANDS`, `CUSTOMER_REVIEWS`, `FREE_DELIVERY`, `DISCOUNT`, `PRICE`, `SELF_CHECK`, `CARD_RATING`, `PAY_ON_DELIVERY` or `TOP_BRAND`.
+
+The card text can also hold other "% off" (bank offers, coupons); that can only make a card fit, and the log names the phrase that matched; the steps on the pages are in `flows/CardFilterFlows.ts` and `flows/ProductPageFlows.ts`. A filter counts as applied when the "Clear" link appears in its group, and as cleared when it is gone. To clear, "Clear" is clicked first; if that fails and the group still shows "Clear", the selected option is clicked again to uncheck it (not for Price); if that fails too, the unfiltered listing is reloaded.
 
 Specification filters read from free text (RAM, storage, CPU, battery) are not part of the card checks: titles and free text were not reliable enough to judge them.
 
@@ -284,7 +292,7 @@ Open the [landing page](https://sagarjhathi.github.io/amazon-e2e-filter-automati
 
 - **The target is not always available to automation.** Amazon sometimes returns a "rush hour" page or a "Continue shopping" page, especially after many quick requests or from datacenter addresses such as CI runners. When that happens the filters are not on the page, so the tests are skipped with the reason "Blocked by Amazon". A CI report can therefore show many tests as skipped; that reflects what the site served, not a defect in a filter. The brand, specification and card checks can still fail for real, or because Amazon served different results to CI. Running the suite locally from a normal connection gives real results.
 - **Green is not the same as tested.** A skipped test is neither a pass nor a failure, so a run in which Amazon blocked most pages can still end green (for example a card-checks run with 47 of 50 tests skipped). Always read the skipped count and the skip reasons. There is no automatic flag for this yet.
-- **Some filters are judged loosely on purpose.** The card prints a discount that is not always the one the Discount filter uses, so that rule allows a 5 point buffer and a 40% threshold. Some Amazon data is simply wrong (one card prints a price of 2374 with an M.R.P. of 237400), which fails the card self-check.
+- **The card checks are strict on purpose.** Every judged card must fit, so a real mismatch is not hidden by a share. Expect red runs at first; a share is loosened per check with a setting and a written reason (B-46). Amazon's own basis for the Discount filter is not on the page, so the Discount check only looks for "NN% off" in the card text. Some Amazon data is simply wrong (one card prints a price of 2374 with an M.R.P. of 237400), which fails the card self-check.
 - **Seller results are reported, not failed,** until there is enough data to say how reliable that filter is.
 - **Locators depend on Amazon's markup,** which can change at any time.
 - **Results depend on live data,** so the filter options and products seen differ from run to run. A standard run opens only the first 3 products under each filter option.
