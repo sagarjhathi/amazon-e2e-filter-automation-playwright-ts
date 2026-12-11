@@ -228,14 +228,16 @@ export function checkShare(label: string, allItems: Judged[], key: CheckKey): vo
 	const items: Judged[] = applyNoValuePolicy(key, allItems);
 	const fits: number = items.filter((item) => item.verdict === "fits").length;
 	const misfits: string[] = items.filter((item) => item.verdict === "does not fit").map((item) => item.what);
-	const noValue: number = items.filter((item) => item.verdict === "no value").length;
+	// Counted on what was read, before the policy, so the items that show nothing are not hidden when the policy turns them into misfits.
+	const noValue: number = allItems.filter((item) => item.verdict === "no value").length;
+	const noValueNote: string = noValue > 0 && noValueFails(key) ? ` (counted as not fitting)` : "";
 	const judged: number = fits + misfits.length;
-	console.log(`${label}: ${fits} of ${judged} fit, ${noValue} show no value${misfits.length > 0 ? `; do not fit: ${misfits.join(" | ")}` : ""}`);
+	console.log(`${label}: ${fits} of ${judged} fit, ${noValue} show no value${noValueNote}${misfits.length > 0 ? `; do not fit: ${misfits.join(" | ")}` : ""}`);
 
 	// The same in the test's log, with the items that were not judged: what fits, what does not, and what could not be told.
-	log.info(`CHECK ${label}: ${fits} of ${judged} judged fit (needs at least ${threshold}), ${noValue} show no value`);
+	log.info(`CHECK ${label}: ${fits} of ${judged} judged fit (needs at least ${threshold}), ${noValue} show no value${noValueNote}`);
 	if (misfits.length > 0) log.warn(`${label}: do not fit: ${misfits.join(" | ")}`);
-	const unjudged: string[] = items.filter((item) => item.verdict === "no value").map((item) => item.what);
+	const unjudged: string[] = items.filter((item) => item.verdict === "no value").map((item) => item.what); // empty when the policy counts them as misfits
 	if (unjudged.length > 0) log.info(`${label}: not judged (no value): ${unjudged.slice(0, 10).join(" | ")}${unjudged.length > 10 ? ` | ... and ${unjudged.length - 10} more` : ""}`);
 
 	if (judged === 0) {
