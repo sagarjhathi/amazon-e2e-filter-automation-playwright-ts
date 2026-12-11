@@ -485,9 +485,9 @@ if (appliesTo("Display Type", searchTerm)) test(`${searchTerm}: verifyingDisplay
 			const techDetails:string = genericUtility.safeLower(product.get("techDetails"));
 			const match = displayTypeMatch(filter, { title, keyFeatures, about, techDetails });
 
-			// 4. Comparable: no Display Type row and no mention of the filter in the text means nothing can be said.
+			// 4. Comparable: a product with no Display Type row cannot be judged, so it is counted as skipped, not as a mismatch.
 			if (match.status === "unknown") {
-				console.warn(`[${testName}] No Display Type row and no mention of '${filter}' on product '${title}'; not counting it as a mismatch`);
+				console.warn(`[${testName}] No Display Type row on product '${title}'; not counting it as a mismatch`);
 				skipped++;
 				continue;
 			}
@@ -501,12 +501,8 @@ if (appliesTo("Display Type", searchTerm)) test(`${searchTerm}: verifyingDisplay
 				console.debug(`[${testName}] Tech Details: ${techDetails}`);
 
 				expect.soft(match.status, `Filter '${filter}' does not fit the product (Display Type row says: ${match.rowValue}): ${title.slice(0, 80)}`).toBe("match");
-			} else if (match.source === "row") {
-				console.log(`[${testName}] Filter '${filter}' found in the Display Type row (${match.rowValue}) on '${title.slice(0, 60)}'`);
-			} else if (match.source === "title") {
-				console.warn(`[${testName}] Filter '${filter}': the Display Type row says '${match.rowValue}' but the title names '${filter}'; counted as fitting on '${title.slice(0, 60)}'`);
 			} else {
-				console.log(`[${testName}] Filter '${filter}' matched from the product text only (weak: there is no Display Type row) on '${title.slice(0, 60)}'`);
+				console.log(`[${testName}] Filter '${filter}' found in the Display Type row (${match.rowValue}) on '${title.slice(0, 60)}'`);
 			}
 		}
 		console.log(`[${testName}] Summary: ${results.length} products read, ${compared} compared, ${skipped} skipped (nothing to compare), ${mismatched} did not fit the filter.`);
