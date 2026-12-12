@@ -1,0 +1,2 @@
+[Mobile: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'iphone 18 pro max (512 gb) - glacier'; not counting it as a mismatch
+[Mobile: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'nokia 300 charge 2g keypad mobile phone|3700 mah battery | reverse charging|4-in-1 charging cable|strong torch|phonepe upi |1‑year replacement guarantee|type-c charging | green'; not counting it as a mismatch

@@ -1,0 +1,559 @@
+2026-12-12 10:37:34.472 INFO  [Test] Started 'Tablet: verifyingProcessorSpeedFilterFunctionality ' (project: chromium, attempt 1 of 2, worker 1)
+2026-12-12 10:37:35.791 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 10:37:42.875 INFO  [GenericUtility] In the left navigation: 'CPU Speed'
+2026-12-12 10:37:43.469 INFO  [GenericUtility] 'CPU Speed': the options settled at 5 option(s)
+2026-12-12 10:37:43.469 INFO  [RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+
+2026-12-12 10:37:43.471 INFO  [SharedFilterFlows] ============ FILTER 'CPU Speed': 5 option(s) on the page, checking 5 (url: www.amazon.in/s?k=Tablet, title: 'Amazon.in : Tablet') ============
+2026-12-12 10:37:44.066 INFO  [GenericUtility] 'CPU Speed': the options settled at 5 option(s)
+
+2026-12-12 10:37:44.070 INFO  [SharedFilterFlows] ============ OPTION 1 of 5: 'Up to 1.4 GHz' ============
+2026-12-12 10:37:45.071 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' clicked; waiting for it to show as selected
+2026-12-12 10:37:45.706 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' APPLIED in 1.6s: it shows as selected
+2026-12-12 10:37:46.224 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:37:46.224 INFO  [SharedFilterFlows] 'Up to 1.4 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:37:46.294 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:48.228 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 1: product tab opened
+2026-12-12 10:37:50.002 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 1: product page loaded (www.amazon.in/IKALL-N11-Tablet-Quad-Core-Processor/dp/B0DP5215CG/ref=sr_1_1)
+2026-12-12 10:37:50.083 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 1: all 4 sections found after 0.1s
+2026-12-12 10:37:50.273 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 1: text read (characters: title 135, key features 122, about 980, tech details 2938)
+2026-12-12 10:37:50.307 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 1: product tab closed
+2026-12-12 10:37:50.307 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:37:50.440 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:51.547 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 2: product tab opened
+2026-12-12 10:37:53.424 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 2: product page loaded (www.amazon.in/IKALL-Pro-Android-Storage-Lightweight/dp/B0H1RCSFSK/ref=sr_1_2)
+2026-12-12 10:37:53.494 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 2: all 4 sections found after 0.1s
+2026-12-12 10:37:53.760 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 2: text read (characters: title 122, key features 125, about 1090, tech details 2597)
+2026-12-12 10:37:53.809 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 2: product tab closed
+2026-12-12 10:37:53.809 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:37:53.943 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:55.878 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 3: product tab opened
+2026-12-12 10:37:57.394 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 3: product page loaded (www.amazon.in/IKALL-N7-Internal-Lightweight-Streaming/dp/B0H8JK6CHG/ref=sr_1_3)
+2026-12-12 10:37:57.436 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 3: all 4 sections found after 0.0s
+2026-12-12 10:37:57.517 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 3: text read (characters: title 179, key features 115, about 1660, tech details 2568)
+2026-12-12 10:37:57.525 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 3: product tab closed
+2026-12-12 10:37:57.525 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:37:57.609 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:58.869 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 4: product tab opened
+2026-12-12 10:38:00.461 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 4: product page loaded (www.amazon.in/IKALL-N12-Android-3000mAh-Battery/dp/B0G823JLBV/ref=sr_1_4)
+2026-12-12 10:38:00.527 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 4: all 4 sections found after 0.1s
+2026-12-12 10:38:00.601 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 4: text read (characters: title 187, key features 131, about 1441, tech details 3030)
+2026-12-12 10:38:00.604 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 4: product tab closed
+2026-12-12 10:38:00.604 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:00.695 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:01.857 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 5: product tab opened
+2026-12-12 10:38:03.488 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 5: product page loaded (www.amazon.in/IKALL-N7-Pro-Expandable-Entertainment/dp/B0H8JGNRB4/ref=sr_1_5)
+2026-12-12 10:38:03.534 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 5: all 4 sections found after 0.0s
+2026-12-12 10:38:03.650 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 5: text read (characters: title 175, key features 119, about 1547, tech details 2580)
+2026-12-12 10:38:03.657 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 5: product tab closed
+2026-12-12 10:38:03.657 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:03.736 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:04.875 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 6: product tab opened
+2026-12-12 10:38:06.290 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 6: product page loaded (www.amazon.in/Apple-Standard-Glass-Wi-Fi-128GB/dp/B0HPBSF2Z1/ref=sr_1_6)
+2026-12-12 10:38:06.321 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 6: all 4 sections found after 0.0s
+2026-12-12 10:38:06.385 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 6: text read (characters: title 57, key features 151, about 1755, tech details 679)
+2026-12-12 10:38:06.389 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 6: product tab closed
+2026-12-12 10:38:06.389 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:06.497 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:07.640 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 7: product tab opened
+2026-12-12 10:38:09.038 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 7: product page loaded (www.amazon.in/IKALL-N12-Lightweight-Entertainment-Learning/dp/B0HGGC8Z8D/ref=sr_1_7)
+2026-12-12 10:38:09.055 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 7: all 4 sections found after 0.0s
+2026-12-12 10:38:09.416 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 7: text read (characters: title 164, key features 118, about 979, tech details 2482)
+2026-12-12 10:38:09.439 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 7: product tab closed
+2026-12-12 10:38:09.439 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:09.548 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:10.586 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 8: product tab opened
+2026-12-12 10:38:12.012 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 8: product page loaded (www.amazon.in/Apple-Standard-Glass-Wi-Fi-128GB/dp/B0HPBQNPYY/ref=sr_1_8)
+2026-12-12 10:38:12.028 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 8: all 4 sections found after 0.0s
+2026-12-12 10:38:12.265 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 8: text read (characters: title 56, key features 151, about 1755, tech details 681)
+2026-12-12 10:38:12.279 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 8: product tab closed
+2026-12-12 10:38:12.280 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:12.373 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:13.731 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 9: product tab opened
+2026-12-12 10:38:15.547 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 9: product page loaded (www.amazon.in/IKALL-N11-Pro-Tablet-Display/dp/B0F4K27HBJ/ref=sr_1_9)
+2026-12-12 10:38:15.598 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 9: all 4 sections found after 0.1s
+2026-12-12 10:38:15.673 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 9: text read (characters: title 122, key features 141, about 964, tech details 3053)
+2026-12-12 10:38:15.677 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 9: product tab closed
+2026-12-12 10:38:15.677 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:15.755 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:17.620 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 10: product tab opened
+2026-12-12 10:38:19.628 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 10: product page loaded (www.amazon.in/IKALL-N8-Android-Tablet-Entertainment/dp/B0H4GZY96W/ref=sr_1_10)
+2026-12-12 10:38:19.742 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 10: all 4 sections found after 0.1s
+2026-12-12 10:38:19.838 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 10: text read (characters: title 188, key features 121, about 951, tech details 2742)
+2026-12-12 10:38:19.844 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 10: product tab closed
+2026-12-12 10:38:19.844 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:19.925 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:21.213 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 11: product tab opened
+2026-12-12 10:38:22.753 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 11: product page loaded (www.amazon.in/IKALL-N12-Pro-Performance-Portable/dp/B0GZBDCHP6/ref=sr_1_11)
+2026-12-12 10:38:22.859 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 11: all 4 sections found after 0.1s
+2026-12-12 10:38:22.984 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 11: text read (characters: title 169, key features 122, about 1441, tech details 2833)
+2026-12-12 10:38:22.996 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 11: product tab closed
+2026-12-12 10:38:22.996 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:23.077 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:24.221 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 12: product tab opened
+2026-12-12 10:38:25.790 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 12: product page loaded (www.amazon.in/Skytel-801-Tablet-Wi-Fi-Calling/dp/B00HV7AY6K/ref=sr_1_12)
+2026-12-12 10:38:25.896 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 12: all 4 sections found after 0.1s
+2026-12-12 10:38:26.002 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 12: text read (characters: title 53, key features 116, about 628, tech details 1466)
+2026-12-12 10:38:26.010 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 12: product tab closed
+2026-12-12 10:38:26.010 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:26.116 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:27.241 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 13: product tab opened
+2026-12-12 10:38:28.822 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 13: product page loaded (www.amazon.in/IKALL-N7-Lightweight-Learning-Entertainment/dp/B0HGG68TRK/ref=sr_1_13)
+2026-12-12 10:38:29.150 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 13: all 4 sections found after 0.3s
+2026-12-12 10:38:29.212 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 13: text read (characters: title 170, key features 121, about 992, tech details 2514)
+2026-12-12 10:38:29.225 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 13: product tab closed
+2026-12-12 10:38:29.225 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:29.303 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:30.380 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 14: product tab opened
+2026-12-12 10:38:32.638 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 14: product page loaded (www.amazon.in/IKALL-N12-Pro-Lightweight-Entertainment/dp/B0GZGM6664/ref=sr_1_14)
+2026-12-12 10:38:33.047 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 14: all 4 sections found after 0.4s
+2026-12-12 10:38:33.170 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 14: text read (characters: title 191, key features 122, about 1347, tech details 2860)
+2026-12-12 10:38:33.176 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 14: product tab closed
+2026-12-12 10:38:33.176 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:33.317 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:34.798 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 15: product tab opened
+2026-12-12 10:38:36.610 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 15: product page loaded (www.amazon.in/Apple-Standard-Glass-Wi-Fi-256GB/dp/B0HPBWG8GG/ref=sr_1_15)
+2026-12-12 10:38:36.649 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 15: all 4 sections found after 0.0s
+2026-12-12 10:38:36.686 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 15: text read (characters: title 56, key features 151, about 1755, tech details 681)
+2026-12-12 10:38:36.695 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 15: product tab closed
+2026-12-12 10:38:36.695 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:36.769 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:38.670 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 16: product tab opened
+2026-12-12 10:38:40.209 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 16: product page loaded (www.amazon.in/Apple-Standard-Glass-Wi-Fi-Cellular/dp/B0HPBRC18F/ref=sr_1_16)
+2026-12-12 10:38:40.244 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 16: all 4 sections found after 0.0s
+2026-12-12 10:38:40.277 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 16: text read (characters: title 67, key features 151, about 1755, tech details 681)
+2026-12-12 10:38:40.468 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 16: product tab closed
+2026-12-12 10:38:40.469 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:41.402 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' cleared; it no longer shows as selected
+2026-12-12 10:38:41.403 INFO  [SharedFilterFlows] 'Up to 1.4 GHz' finished in 57.3s: 16 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:38:43.594 INFO  [GenericUtility] 'CPU Speed': the options settled at 5 option(s)
+
+2026-12-12 10:38:43.670 INFO  [SharedFilterFlows] ============ OPTION 2 of 5: '1.5 to 1.9 GHz' ============
+2026-12-12 10:38:45.810 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' clicked; waiting for it to show as selected
+2026-12-12 10:38:47.437 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' APPLIED in 3.8s: it shows as selected
+2026-12-12 10:38:47.956 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:38:47.957 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:38:48.055 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:49.931 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 1: product tab opened
+2026-12-12 10:38:52.306 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 1: product page loaded (www.amazon.in/Lenovo-Display-Expandable-Speakers-Android/dp/B0FDWFRC48/ref=sr_1_1)
+2026-12-12 10:38:52.637 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 1: all 4 sections found after 0.3s
+2026-12-12 10:38:53.057 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 1: text read (characters: title 177, key features 132, about 1850, tech details 3261)
+2026-12-12 10:38:53.085 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 1: product tab closed
+2026-12-12 10:38:53.085 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:53.192 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:54.263 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 2: product tab opened
+2026-12-12 10:38:56.456 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 2: product page loaded (www.amazon.in/IWEGGO-expandable-quad-core-processor-keyboard/dp/B0CTH1JX6P/ref=sr_1_2)
+2026-12-12 10:38:56.551 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 2: all 4 sections found after 0.1s
+2026-12-12 10:38:56.664 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 2: text read (characters: title 193, key features 125, about 1619, tech details 2820)
+2026-12-12 10:38:56.729 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 2: product tab closed
+2026-12-12 10:38:56.729 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:56.807 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:57.658 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 3: product tab opened
+2026-12-12 10:38:59.027 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 3: product page loaded (www.amazon.in/Acer-TAB-V9-22-Display-MediaTek/dp/B0HK7J5BSC/ref=sr_1_3)
+2026-12-12 10:38:59.066 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 3: all 4 sections found after 0.0s
+2026-12-12 10:38:59.476 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 3: text read (characters: title 158, key features 134, about 1235, tech details 2339)
+2026-12-12 10:38:59.500 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 3: product tab closed
+2026-12-12 10:38:59.500 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:59.580 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:00.779 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 4: product tab opened
+2026-12-12 10:39:02.918 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 4: product page loaded (www.amazon.in/Android-Expandable-keyboard-Quad-core-Processor/dp/B0C45D5C8Q/ref=sr_1_4)
+2026-12-12 10:39:03.033 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 4: all 4 sections found after 0.1s
+2026-12-12 10:39:03.150 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 4: text read (characters: title 168, key features 126, about 1857, tech details 2741)
+2026-12-12 10:39:03.166 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 4: product tab closed
+2026-12-12 10:39:03.166 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:03.256 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:04.406 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 5: product tab opened
+2026-12-12 10:39:06.407 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 5: product page loaded (www.amazon.in/Android-Keyboard-Expandable-Octa-core-Processor/dp/B0F1FHS8Z8/ref=sr_1_5)
+2026-12-12 10:39:06.496 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 5: all 4 sections found after 0.1s
+2026-12-12 10:39:06.590 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 5: text read (characters: title 197, key features 124, about 1641, tech details 2500)
+2026-12-12 10:39:06.595 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 5: product tab closed
+2026-12-12 10:39:06.595 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:06.662 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:07.801 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 6: product tab opened
+2026-12-12 10:39:10.006 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 6: product page loaded (www.amazon.in/Samsung-Galaxy-Display-Storage-Tablet/dp/B0F29P9CKJ/ref=sr_1_6)
+2026-12-12 10:39:10.109 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 6: all 4 sections found after 0.1s
+2026-12-12 10:39:10.386 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 6: text read (characters: title 175, key features 160, about 1547, tech details 3767)
+2026-12-12 10:39:10.390 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 6: product tab closed
+2026-12-12 10:39:10.390 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:10.459 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:11.595 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 7: product tab opened
+2026-12-12 10:39:13.566 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 7: product page loaded (www.amazon.in/Android-Keyboard-Capacitive-Quad-Core-Processor/dp/B0CGHYT4HD/ref=sr_1_7)
+2026-12-12 10:39:13.600 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 7: all 4 sections found after 0.0s
+2026-12-12 10:39:13.661 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 7: text read (characters: title 160, key features 126, about 1604, tech details 2758)
+2026-12-12 10:39:13.663 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 7: product tab closed
+2026-12-12 10:39:13.663 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:13.735 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:14.876 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 8: product tab opened
+2026-12-12 10:39:16.669 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 8: product page loaded (www.amazon.in/Expansion-Quad-Core-Processor-1024x600-Bluetooth/dp/B0F1D41YQL/ref=sr_1_8)
+2026-12-12 10:39:16.713 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 8: all 4 sections found after 0.0s
+2026-12-12 10:39:16.869 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 8: text read (characters: title 169, key features 128, about 1430, tech details 2364)
+2026-12-12 10:39:17.124 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 8: product tab closed
+2026-12-12 10:39:17.124 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:17.194 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:18.350 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 9: product tab opened
+2026-12-12 10:39:19.834 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 9: product page loaded (www.amazon.in/Android-Oct-core-Processor-Bluetooth-Extended/dp/B0DK3BJZ82/ref=sr_1_9)
+2026-12-12 10:39:19.918 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 9: all 4 sections found after 0.1s
+2026-12-12 10:39:19.975 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 9: text read (characters: title 162, key features 134, about 727, tech details 2711)
+2026-12-12 10:39:19.978 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 9: product tab closed
+2026-12-12 10:39:19.978 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:20.044 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:21.169 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 10: product tab opened
+2026-12-12 10:39:22.823 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 10: product page loaded (www.amazon.in/CUPEISI-Expandable-Quad-Core-Processor-Touchscreen/dp/B0BFWFC7TX/ref=sr_1_10)
+2026-12-12 10:39:22.861 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 10: all 4 sections found after 0.0s
+2026-12-12 10:39:22.965 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 10: text read (characters: title 147, key features 126, about 378, tech details 2621)
+2026-12-12 10:39:22.970 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 10: product tab closed
+2026-12-12 10:39:22.970 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:23.063 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:24.191 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 11: product tab opened
+2026-12-12 10:39:26.383 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 11: product page loaded (www.amazon.in/Samsung-Galaxy-Display-Storage-Tablet/dp/B0F29N1Q43/ref=sr_1_11)
+2026-12-12 10:39:26.416 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 11: all 4 sections found after 0.0s
+2026-12-12 10:39:26.556 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 11: text read (characters: title 163, key features 152, about 1493, tech details 3494)
+2026-12-12 10:39:26.565 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 11: product tab closed
+2026-12-12 10:39:26.565 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:26.633 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:27.755 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 12: product tab opened
+2026-12-12 10:39:29.570 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 12: product page loaded (www.amazon.in/NEWISION-Android-Expandable-6000mAh-Battery/dp/B0DXJVPF2S/ref=sr_1_12)
+2026-12-12 10:39:29.719 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 12: all 4 sections found after 0.1s
+2026-12-12 10:39:30.124 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 12: text read (characters: title 56, key features 126, about 1782, tech details 2588)
+2026-12-12 10:39:30.159 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 12: product tab closed
+2026-12-12 10:39:30.159 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:30.227 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:31.359 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 13: product tab opened
+2026-12-12 10:39:33.289 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 13: product page loaded (www.amazon.in/IWEGGO-Android-Expandable-Computer-Processor/dp/B0CCRTB5ST/ref=sr_1_13)
+2026-12-12 10:39:33.330 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 13: all 4 sections found after 0.0s
+2026-12-12 10:39:33.408 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 13: text read (characters: title 181, key features 125, about 1820, tech details 2713)
+2026-12-12 10:39:33.413 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 13: product tab closed
+2026-12-12 10:39:33.413 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:33.477 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:34.623 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 14: product tab opened
+2026-12-12 10:39:36.742 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 14: product page loaded (www.amazon.in/Samsung-Galaxy-Display-Storage-Tablet/dp/B0F29PNF67/ref=sr_1_14)
+2026-12-12 10:39:36.841 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 14: all 4 sections found after 0.1s
+2026-12-12 10:39:36.901 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 14: text read (characters: title 169, key features 152, about 1493, tech details 3504)
+2026-12-12 10:39:36.913 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 14: product tab closed
+2026-12-12 10:39:36.913 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:37.010 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:38.144 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 15: product tab opened
+2026-12-12 10:39:40.081 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 15: product page loaded (www.amazon.in/HOTTABLET-Tablet-Android-Protective-Bluetooth/dp/B0F3XDB7G6/ref=sr_1_15)
+2026-12-12 10:39:40.114 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 15: all 4 sections found after 0.0s
+2026-12-12 10:39:40.200 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 15: text read (characters: title 136, key features 132, about 1198, tech details 3024)
+2026-12-12 10:39:40.211 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 15: product tab closed
+2026-12-12 10:39:40.211 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:40.276 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:41.410 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 16: product tab opened
+2026-12-12 10:39:43.256 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 16: product page loaded (www.amazon.in/Samsung-Galaxy-Display-Storage-Tablet/dp/B0F29MBRP2/ref=sr_1_16)
+2026-12-12 10:39:43.283 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 16: all 4 sections found after 0.0s
+2026-12-12 10:39:43.396 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 16: text read (characters: title 167, key features 152, about 1493, tech details 3501)
+2026-12-12 10:39:43.400 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 16: product tab closed
+2026-12-12 10:39:43.400 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:45.628 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' cleared; it no longer shows as selected
+2026-12-12 10:39:45.628 INFO  [SharedFilterFlows] '1.5 to 1.9 GHz' finished in 62.0s: 32 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:39:46.565 INFO  [GenericUtility] 'CPU Speed': the options settled at 5 option(s)
+
+2026-12-12 10:39:46.634 INFO  [SharedFilterFlows] ============ OPTION 3 of 5: '2 to 2.4 GHz' ============
+2026-12-12 10:39:48.700 INFO  [SharedFilterFlows] '2 to 2.4 GHz' clicked; waiting for it to show as selected
+2026-12-12 10:39:49.761 INFO  [SharedFilterFlows] '2 to 2.4 GHz' APPLIED in 3.1s: it shows as selected
+2026-12-12 10:39:50.326 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:39:50.326 INFO  [SharedFilterFlows] '2 to 2.4 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:39:50.502 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:52.497 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 1: product tab opened
+2026-12-12 10:39:54.749 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 1: product page loaded (www.amazon.in/Samsung-Smartchoice-Display-Storage-Speakers/dp/B0G1BS9S4Q/ref=sr_1_1)
+2026-12-12 10:39:55.069 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 1: all 4 sections found after 0.3s
+2026-12-12 10:39:55.790 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 1: text read (characters: title 145, key features 156, about 1396, tech details 3723)
+2026-12-12 10:39:55.834 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 1: product tab closed
+2026-12-12 10:39:55.834 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:55.942 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:56.811 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 2: product tab opened
+2026-12-12 10:39:59.136 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 2: product page loaded (www.amazon.in/Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_2)
+2026-12-12 10:39:59.210 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 2: all 4 sections found after 0.1s
+2026-12-12 10:39:59.363 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 2: text read (characters: title 176, key features 122, about 1701, tech details 2479)
+2026-12-12 10:39:59.381 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 2: product tab closed
+2026-12-12 10:39:59.381 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:59.467 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:00.591 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 3: product tab opened
+2026-12-12 10:40:02.668 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 3: product page loaded (www.amazon.in/OnePlus-11-inch-Speakers-9340mAh-Battery/dp/B0HCTHQRVJ/ref=sr_1_3)
+2026-12-12 10:40:02.772 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 3: all 4 sections found after 0.1s
+2026-12-12 10:40:02.964 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 3: text read (characters: title 121, key features 131, about 795, tech details 3105)
+2026-12-12 10:40:03.007 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 3: product tab closed
+2026-12-12 10:40:03.007 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:03.133 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:04.474 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 4: product tab opened
+2026-12-12 10:40:06.722 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 4: product page loaded (www.amazon.in/Lenovo-Smartchoice-Keyboard-Resolution-Dimensity/dp/B0H2FD3L97/ref=sr_1_4)
+2026-12-12 10:40:06.806 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 4: all 4 sections found after 0.1s
+2026-12-12 10:40:07.100 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 4: text read (characters: title 198, key features 129, about 2627, tech details 3568)
+2026-12-12 10:40:07.206 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 4: product tab closed
+2026-12-12 10:40:07.206 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:07.320 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:08.107 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 5: product tab opened
+2026-12-12 10:40:10.093 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 5: product page loaded (www.amazon.in/Lenovo-Smartchoice-Expandable-MediaTek-Dimensity/dp/B0HBBGL6C2/ref=sr_1_5)
+2026-12-12 10:40:10.161 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 5: all 4 sections found after 0.1s
+2026-12-12 10:40:10.288 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 5: text read (characters: title 168, key features 129, about 2871, tech details 3442)
+2026-12-12 10:40:10.297 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 5: product tab closed
+2026-12-12 10:40:10.297 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:10.404 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:11.523 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 6: product tab opened
+2026-12-12 10:40:13.672 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 6: product page loaded (www.amazon.in/Samsung-Galaxy-Display-Refresh-Storage/dp/B0FNWNZZ1B/ref=sr_1_6)
+2026-12-12 10:40:13.840 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 6: all 4 sections found after 0.2s
+2026-12-12 10:40:14.188 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 6: text read (characters: title 142, key features 162, about 946, tech details 3680)
+2026-12-12 10:40:14.194 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 6: product tab closed
+2026-12-12 10:40:14.194 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:14.293 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:15.427 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 7: product tab opened
+2026-12-12 10:40:17.651 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 7: product page loaded (www.amazon.in/Samsung-Galaxy-Display-Storage-Tablet/dp/B0FQJNCX67/ref=sr_1_7)
+2026-12-12 10:40:17.717 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 7: all 4 sections found after 0.1s
+2026-12-12 10:40:17.846 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 7: text read (characters: title 110, key features 154, about 587, tech details 3422)
+2026-12-12 10:40:17.851 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 7: product tab closed
+2026-12-12 10:40:17.851 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:17.991 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:19.152 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 8: product tab opened
+2026-12-12 10:40:21.081 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 8: product page loaded (www.amazon.in/Acer-Display-Speakers-Expandable-Calling/dp/B0HH92WJ7M/ref=sr_1_8)
+2026-12-12 10:40:21.165 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 8: all 4 sections found after 0.1s
+2026-12-12 10:40:21.260 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 8: text read (characters: title 115, key features 137, about 1187, tech details 3696)
+2026-12-12 10:40:21.265 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 8: product tab closed
+2026-12-12 10:40:21.265 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:21.375 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:22.532 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 9: product tab opened
+2026-12-12 10:40:25.124 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 9: product page loaded (www.amazon.in/Redmi-Mediatek-8-7-Inc-Bluetooth-Speakers/dp/B0DHPM9GWB/ref=sr_1_9)
+2026-12-12 10:40:25.245 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 9: all 4 sections found after 0.1s
+2026-12-12 10:40:25.312 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 9: text read (characters: title 199, key features 146, about 504, tech details 2427)
+2026-12-12 10:40:25.316 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 9: product tab closed
+2026-12-12 10:40:25.316 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:25.441 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:26.587 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 10: product tab opened
+2026-12-12 10:40:28.239 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 10: product page loaded (www.amazon.in/Acer-PureVoice-Speakers-Expandable-Fingerprint/dp/B0HK7XKYNR/ref=sr_1_10)
+2026-12-12 10:40:28.262 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 10: all 4 sections found after 0.0s
+2026-12-12 10:40:28.393 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 10: text read (characters: title 171, key features 136, about 1359, tech details 3250)
+2026-12-12 10:40:28.568 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 10: product tab closed
+2026-12-12 10:40:28.568 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:28.721 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:29.882 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 11: product tab opened
+2026-12-12 10:40:32.282 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 11: product page loaded (www.amazon.in/Redmi-Pad-Wi-Fi-Cellular-AI-Enabled/dp/B0FBRY7X7Y/ref=sr_1_11)
+2026-12-12 10:40:32.382 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 11: all 4 sections found after 0.1s
+2026-12-12 10:40:32.828 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 11: text read (characters: title 163, key features 148, about 776, tech details 3380)
+2026-12-12 10:40:32.860 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 11: product tab closed
+2026-12-12 10:40:32.860 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:32.952 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:34.108 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 12: product tab opened
+2026-12-12 10:40:36.199 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 12: product page loaded (www.amazon.in/Lenovo-Smartchoice-Resolution-MediaTek-Dimensity/dp/B0FJG3CT42/ref=sr_1_12)
+2026-12-12 10:40:36.279 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 12: all 4 sections found after 0.1s
+2026-12-12 10:40:36.477 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 12: text read (characters: title 197, key features 129, about 2110, tech details 3554)
+2026-12-12 10:40:36.511 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 12: product tab closed
+2026-12-12 10:40:36.511 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:36.632 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:37.762 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 13: product tab opened
+2026-12-12 10:40:39.557 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 13: product page loaded (www.amazon.in/IKALL-N19-Expandable-Octa-Core-Processor/dp/B0HBQDFHSV/ref=sr_1_13)
+2026-12-12 10:40:39.797 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 13: all 4 sections found after 0.2s
+2026-12-12 10:40:39.969 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 13: text read (characters: title 200, key features 119, about 1349, tech details 2419)
+2026-12-12 10:40:39.982 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 13: product tab closed
+2026-12-12 10:40:39.982 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:40.085 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:41.180 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 14: product tab opened
+2026-12-12 10:40:43.072 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 14: product page loaded (www.amazon.in/Lenovo-Display-Calling-Expandable-Speakers/dp/B0FJ87YTMY/ref=sr_1_14)
+2026-12-12 10:40:43.134 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 14: all 4 sections found after 0.1s
+2026-12-12 10:40:43.331 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 14: text read (characters: title 188, key features 132, about 1850, tech details 3356)
+2026-12-12 10:40:43.342 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 14: product tab closed
+2026-12-12 10:40:43.342 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:43.454 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:45.339 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 15: product tab opened
+2026-12-12 10:40:47.532 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 15: product page loaded (www.amazon.in/Samsung-Dynamic-Display-Storage-Moonstone/dp/B0DHH97DM5/ref=sr_1_15)
+2026-12-12 10:40:47.845 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 15: all 4 sections found after 0.3s
+2026-12-12 10:40:48.282 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 15: text read (characters: title 159, key features 149, about 443, tech details 3794)
+2026-12-12 10:40:48.308 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 15: product tab closed
+2026-12-12 10:40:48.308 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:48.458 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:49.757 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 16: product tab opened
+2026-12-12 10:40:51.899 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 16: product page loaded (www.amazon.in/Lenovo-Smartchoice-Resolution-Snapdragon-10200mAh/dp/B0GWHYQW77/ref=sr_1_16)
+2026-12-12 10:40:52.060 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 16: all 4 sections found after 0.2s
+2026-12-12 10:40:52.440 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 16: text read (characters: title 200, key features 138, about 1967, tech details 3773)
+2026-12-12 10:40:52.463 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 16: product tab closed
+2026-12-12 10:40:52.463 INFO  [SharedFilterFlows] '2 to 2.4 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:55.102 INFO  [SharedFilterFlows] '2 to 2.4 GHz' cleared; it no longer shows as selected
+2026-12-12 10:40:55.102 INFO  [SharedFilterFlows] '2 to 2.4 GHz' finished in 68.5s: 48 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:40:56.150 INFO  [GenericUtility] 'CPU Speed': the options settled at 5 option(s)
+
+2026-12-12 10:40:56.218 INFO  [SharedFilterFlows] ============ OPTION 4 of 5: '2.5 to 2.9 GHz' ============
+2026-12-12 10:40:57.657 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' clicked; waiting for it to show as selected
+2026-12-12 10:40:58.938 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' APPLIED in 2.7s: it shows as selected
+2026-12-12 10:40:59.463 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:40:59.463 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:40:59.581 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:01.875 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 1: product tab opened
+2026-12-12 10:41:03.485 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 1: product page loaded (www.amazon.in/DOMO-SL40-2C-Expandable-Foundation/dp/B0HH2THNG1/ref=sr_1_1)
+2026-12-12 10:41:03.526 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 1: all 4 sections found after 0.0s
+2026-12-12 10:41:04.017 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 1: text read (characters: title 191, key features 139, about 432, tech details 2756)
+2026-12-12 10:41:04.036 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 1: product tab closed
+2026-12-12 10:41:04.036 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:04.134 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:05.228 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 2: product tab opened
+2026-12-12 10:41:07.528 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 2: product page loaded (www.amazon.in/Lenovo-Smartchoice-Brightness-Expandable-Dimensity/dp/B0H5C6STCH/ref=sr_1_2)
+2026-12-12 10:41:07.660 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 2: all 4 sections found after 0.1s
+2026-12-12 10:41:08.171 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 2: text read (characters: title 200, key features 137, about 2207, tech details 3362)
+2026-12-12 10:41:08.197 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 2: product tab closed
+2026-12-12 10:41:08.198 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:08.281 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:09.153 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 3: product tab opened
+2026-12-12 10:41:11.399 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 3: product page loaded (www.amazon.in/Lenovo-Brightness-Expandable-MediaTek-Dimensity/dp/B0G2RXPMMG/ref=sr_1_3)
+2026-12-12 10:41:11.537 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 3: all 4 sections found after 0.1s
+2026-12-12 10:41:12.099 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 3: text read (characters: title 200, key features 136, about 626, tech details 3717)
+2026-12-12 10:41:12.122 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 3: product tab closed
+2026-12-12 10:41:12.122 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:12.197 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:13.360 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 4: product tab opened
+2026-12-12 10:41:15.741 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 4: product page loaded (www.amazon.in/DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0GWM9X76Q/ref=sr_1_4)
+2026-12-12 10:41:15.794 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 4: all 4 sections found after 0.1s
+2026-12-12 10:41:16.362 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 4: text read (characters: title 140, key features 136, about 432, tech details 2959)
+2026-12-12 10:41:16.387 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 4: product tab closed
+2026-12-12 10:41:16.387 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:16.467 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:17.475 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 5: product tab opened
+2026-12-12 10:41:19.053 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 5: product page loaded (www.amazon.in/DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0HCC649HZ/ref=sr_1_5)
+2026-12-12 10:41:19.084 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 5: all 4 sections found after 0.0s
+2026-12-12 10:41:19.248 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 5: text read (characters: title 136, key features 136, about 432, tech details 2766)
+2026-12-12 10:41:19.261 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 5: product tab closed
+2026-12-12 10:41:19.261 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:19.415 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:20.658 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 6: product tab opened
+2026-12-12 10:41:22.415 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 6: product page loaded (www.amazon.in/DOMO-SL40-1C-Expandable-Octa-Core/dp/B0HSC7R6YS/ref=sr_1_6)
+2026-12-12 10:41:22.472 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 6: all 4 sections found after 0.1s
+2026-12-12 10:41:22.914 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 6: text read (characters: title 188, key features 137, about 432, tech details 2767)
+2026-12-12 10:41:22.928 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 6: product tab closed
+2026-12-12 10:41:22.928 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:23.083 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:24.065 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 7: product tab opened
+2026-12-12 10:41:25.786 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 7: product page loaded (www.amazon.in/DOMO-SL40-1C-Competitive-Octa-Core/dp/B0HF7SXY7P/ref=sr_1_7)
+2026-12-12 10:41:25.837 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 7: all 4 sections found after 0.1s
+2026-12-12 10:41:26.250 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 7: text read (characters: title 183, key features 137, about 432, tech details 2965)
+2026-12-12 10:41:26.278 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 7: product tab closed
+2026-12-12 10:41:26.278 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:26.377 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:27.469 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 8: product tab opened
+2026-12-12 10:41:29.087 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 8: product page loaded (www.amazon.in/DOMO-SL40-2C-Foundation-Bluetooth_Grey/dp/B0HMX71ST6/ref=sr_1_8)
+2026-12-12 10:41:29.119 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 8: all 4 sections found after 0.0s
+2026-12-12 10:41:29.549 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 8: text read (characters: title 186, key features 134, about 432, tech details 2685)
+2026-12-12 10:41:29.577 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 8: product tab closed
+2026-12-12 10:41:29.577 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:29.669 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:30.645 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 9: product tab opened
+2026-12-12 10:41:32.211 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 9: product page loaded (www.amazon.in/DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0HK7VZJYS/ref=sr_1_9)
+2026-12-12 10:41:32.305 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 9: all 4 sections found after 0.1s
+2026-12-12 10:41:32.397 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 9: text read (characters: title 138, key features 136, about 432, tech details 2769)
+2026-12-12 10:41:32.402 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 9: product tab closed
+2026-12-12 10:41:32.402 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:32.477 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:33.691 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 10: product tab opened
+2026-12-12 10:41:35.160 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 10: product page loaded (www.amazon.in/IKALL-N20-11-Inch-Octa-Core-Processor/dp/B0HKNDHLRB/ref=sr_1_10)
+2026-12-12 10:41:35.190 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 10: all 4 sections found after 0.0s
+2026-12-12 10:41:35.765 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 10: text read (characters: title 194, key features 135, about 1150, tech details 2748)
+2026-12-12 10:41:35.781 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 10: product tab closed
+2026-12-12 10:41:35.781 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:35.861 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:36.984 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 11: product tab opened
+2026-12-12 10:41:38.696 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 11: product page loaded (www.amazon.in/Lenovo-Brightness-MediaTek-Dimensity-10200mAh/dp/B0HK8C4V36/ref=sr_1_11)
+2026-12-12 10:41:38.730 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 11: all 4 sections found after 0.0s
+2026-12-12 10:41:39.184 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 11: text read (characters: title 200, key features 135, about 2225, tech details 2888)
+2026-12-12 10:41:39.263 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 11: product tab closed
+2026-12-12 10:41:39.263 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:39.419 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:40.545 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 12: product tab opened
+2026-12-12 10:41:42.468 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 12: product page loaded (www.amazon.in/Google-Pixel-Tablet-Controls-Long-Lasting/dp/B0C1SHGHSZ/ref=sr_1_12)
+2026-12-12 10:41:42.559 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 12: all 4 sections found after 0.1s
+2026-12-12 10:41:42.663 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 12: text read (characters: title 139, key features 163, about 1422, tech details 3104)
+2026-12-12 10:41:42.708 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 12: product tab closed
+2026-12-12 10:41:42.708 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:42.849 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:43.999 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 13: product tab opened
+2026-12-12 10:41:45.597 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 13: product page loaded (www.amazon.in/Lenovo-Keyboard-Brightness-Expandable-Dimensity/dp/B0HHRKYRQF/ref=sr_1_13)
+2026-12-12 10:41:45.617 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 13: all 4 sections found after 0.0s
+2026-12-12 10:41:46.076 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 13: text read (characters: title 200, key features 136, about 2703, tech details 2872)
+2026-12-12 10:41:46.091 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 13: product tab closed
+2026-12-12 10:41:46.091 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:46.259 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:47.380 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 14: product tab opened
+2026-12-12 10:41:49.322 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 14: product page loaded (www.amazon.in/Lenovo-Expandable-Certified-Octa-Core-ZACH0070IN/dp/B0CJ3431XX/ref=sr_1_14)
+2026-12-12 10:41:49.359 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 14: all 4 sections found after 0.0s
+2026-12-12 10:41:49.566 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 14: text read (characters: title 200, key features 123, about 270, tech details 3334)
+2026-12-12 10:41:49.587 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 14: product tab closed
+2026-12-12 10:41:49.587 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:49.695 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:50.735 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 15: product tab opened
+2026-12-12 10:41:52.424 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 15: product page loaded (www.amazon.in/BOOX-Note-Max-Notebook-Frontlight/dp/B0DNJYSFQL/ref=sr_1_15)
+2026-12-12 10:41:52.478 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 15: all 4 sections found after 0.1s
+2026-12-12 10:41:52.582 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 15: text read (characters: title 86, key features 120, about 1005, tech details 2304)
+2026-12-12 10:41:52.586 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 15: product tab closed
+2026-12-12 10:41:52.586 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:52.672 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:54.551 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 16: product tab opened
+2026-12-12 10:41:56.294 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 16: product page loaded (www.amazon.in/ONERugged-Industrial-P10J-Capacitive-Computer/dp/B0DHZ3GS4H/ref=sr_1_16)
+2026-12-12 10:41:56.314 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 16: all 4 sections found after 0.0s
+2026-12-12 10:41:56.653 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 16: text read (characters: title 177, key features 129, about 1801, tech details 3144)
+2026-12-12 10:41:56.719 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 16: product tab closed
+2026-12-12 10:41:56.719 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:58.777 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' cleared; it no longer shows as selected
+2026-12-12 10:41:58.777 INFO  [SharedFilterFlows] '2.5 to 2.9 GHz' finished in 62.6s: 64 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:41:59.644 INFO  [GenericUtility] 'CPU Speed': the options settled at 5 option(s)
+
+2026-12-12 10:41:59.703 INFO  [SharedFilterFlows] ============ OPTION 5 of 5: '4 GHz & above' ============
+2026-12-12 10:42:00.840 INFO  [SharedFilterFlows] '4 GHz & above' clicked; waiting for it to show as selected
+2026-12-12 10:42:01.654 INFO  [SharedFilterFlows] '4 GHz & above' APPLIED in 2.0s: it shows as selected
+2026-12-12 10:42:02.161 INFO  [RunConfig] Products (cron run): limit all, 8 on the page, using 8
+2026-12-12 10:42:02.161 INFO  [SharedFilterFlows] '4 GHz & above': 8 product(s) listed, reading 8 product page(s)
+2026-12-12 10:42:02.225 INFO  [SharedFilterFlows] '4 GHz & above' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:03.945 INFO  [SharedFilterFlows] '4 GHz & above' product 1: product tab opened
+2026-12-12 10:42:05.526 INFO  [SharedFilterFlows] '4 GHz & above' product 1: product page loaded (www.amazon.in/Samsung-14-6-inch-Speakers-Hexagonal-Included/dp/B0HKJZYR2Y/ref=sr_1_1)
+2026-12-12 10:42:05.548 INFO  [SharedFilterFlows] '4 GHz & above' product 1: all 4 sections found after 0.0s
+2026-12-12 10:42:05.604 INFO  [SharedFilterFlows] '4 GHz & above' product 1: text read (characters: title 156, key features 163, about 1744, tech details 3752)
+2026-12-12 10:42:05.606 INFO  [SharedFilterFlows] '4 GHz & above' product 1: product tab closed
+2026-12-12 10:42:05.606 INFO  [SharedFilterFlows] '4 GHz & above' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:05.669 INFO  [SharedFilterFlows] '4 GHz & above' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:06.817 INFO  [SharedFilterFlows] '4 GHz & above' product 2: product tab opened
+2026-12-12 10:42:08.405 INFO  [SharedFilterFlows] '4 GHz & above' product 2: product page loaded (www.amazon.in/Samsung-12-6-inch-Speakers-Hexagonal-Included/dp/B0HKJZFTH6/ref=sr_1_2)
+2026-12-12 10:42:08.424 INFO  [SharedFilterFlows] '4 GHz & above' product 2: all 4 sections found after 0.0s
+2026-12-12 10:42:08.492 INFO  [SharedFilterFlows] '4 GHz & above' product 2: text read (characters: title 151, key features 158, about 1726, tech details 3773)
+2026-12-12 10:42:08.495 INFO  [SharedFilterFlows] '4 GHz & above' product 2: product tab closed
+2026-12-12 10:42:08.495 INFO  [SharedFilterFlows] '4 GHz & above' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:08.558 INFO  [SharedFilterFlows] '4 GHz & above' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:09.671 INFO  [SharedFilterFlows] '4 GHz & above' product 3: product tab opened
+2026-12-12 10:42:11.319 INFO  [SharedFilterFlows] '4 GHz & above' product 3: product page loaded (www.amazon.in/iQOO-Snapdragon-Processor-Personalized-Features/dp/B0HCBBMV3V/ref=sr_1_3)
+2026-12-12 10:42:11.386 INFO  [SharedFilterFlows] '4 GHz & above' product 3: all 4 sections found after 0.1s
+2026-12-12 10:42:11.487 INFO  [SharedFilterFlows] '4 GHz & above' product 3: text read (characters: title 171, key features 136, about 1158, tech details 3343)
+2026-12-12 10:42:11.494 INFO  [SharedFilterFlows] '4 GHz & above' product 3: product tab closed
+2026-12-12 10:42:11.494 INFO  [SharedFilterFlows] '4 GHz & above' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:11.560 INFO  [SharedFilterFlows] '4 GHz & above' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:12.664 INFO  [SharedFilterFlows] '4 GHz & above' product 4: product tab opened
+2026-12-12 10:42:14.285 INFO  [SharedFilterFlows] '4 GHz & above' product 4: product page loaded (www.amazon.in/Microsoft-Surface-Pro-Snapdragon-Touchscreen/dp/B0H8PXCNBK/ref=sr_1_4)
+2026-12-12 10:42:14.321 INFO  [SharedFilterFlows] '4 GHz & above' product 4: all 4 sections found after 0.0s
+2026-12-12 10:42:14.417 INFO  [SharedFilterFlows] '4 GHz & above' product 4: text read (characters: title 200, key features 133, about 1460, tech details 2931)
+2026-12-12 10:42:14.422 INFO  [SharedFilterFlows] '4 GHz & above' product 4: product tab closed
+2026-12-12 10:42:14.422 INFO  [SharedFilterFlows] '4 GHz & above' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:14.487 INFO  [SharedFilterFlows] '4 GHz & above' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:15.599 INFO  [SharedFilterFlows] '4 GHz & above' product 5: product tab opened
+2026-12-12 10:42:17.335 INFO  [SharedFilterFlows] '4 GHz & above' product 5: product page loaded (www.amazon.in/Microsoft-Surface-Pro-Snapdragon-Touchscreen/dp/B0H8Q3QLTR/ref=sr_1_5)
+2026-12-12 10:42:17.360 INFO  [SharedFilterFlows] '4 GHz & above' product 5: all 4 sections found after 0.0s
+2026-12-12 10:42:17.409 INFO  [SharedFilterFlows] '4 GHz & above' product 5: text read (characters: title 200, key features 133, about 1460, tech details 2884)
+2026-12-12 10:42:17.415 INFO  [SharedFilterFlows] '4 GHz & above' product 5: product tab closed
+2026-12-12 10:42:17.415 INFO  [SharedFilterFlows] '4 GHz & above' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:17.482 INFO  [SharedFilterFlows] '4 GHz & above' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:18.478 INFO  [SharedFilterFlows] '4 GHz & above' product 6: product tab opened
+2026-12-12 10:42:20.075 INFO  [SharedFilterFlows] '4 GHz & above' product 6: product page loaded (www.amazon.in/paitanry-Tablet-Kids-Android-15/dp/B0F25Y2MMP/ref=sr_1_6)
+2026-12-12 10:42:20.108 INFO  [SharedFilterFlows] '4 GHz & above' product 6: all 4 sections found after 0.0s
+2026-12-12 10:42:20.539 INFO  [SharedFilterFlows] '4 GHz & above' product 6: text read (characters: title 145, key features 144, about 188, tech details 2295)
+2026-12-12 10:42:20.548 INFO  [SharedFilterFlows] '4 GHz & above' product 6: product tab closed
+2026-12-12 10:42:20.548 INFO  [SharedFilterFlows] '4 GHz & above' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:20.615 INFO  [SharedFilterFlows] '4 GHz & above' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:22.350 INFO  [SharedFilterFlows] '4 GHz & above' product 7: product tab opened
+2026-12-12 10:42:23.801 INFO  [SharedFilterFlows] '4 GHz & above' product 7: product page loaded (www.amazon.in/paitanry-Tablet-Kids-10-1-Android/dp/B0F261D8QM/ref=sr_1_7)
+2026-12-12 10:42:23.819 INFO  [SharedFilterFlows] '4 GHz & above' product 7: all 4 sections found after 0.0s
+2026-12-12 10:42:24.206 INFO  [SharedFilterFlows] '4 GHz & above' product 7: text read (characters: title 145, key features 144, about 188, tech details 2290)
+2026-12-12 10:42:24.265 INFO  [SharedFilterFlows] '4 GHz & above' product 7: product tab closed
+2026-12-12 10:42:24.265 INFO  [SharedFilterFlows] '4 GHz & above' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:24.333 INFO  [SharedFilterFlows] '4 GHz & above' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:25.490 INFO  [SharedFilterFlows] '4 GHz & above' product 8: product tab opened
+2026-12-12 10:42:26.809 INFO  [SharedFilterFlows] '4 GHz & above' product 8: product page loaded (www.amazon.in/GPD-Handheld-370-LPDDR5X-Bluetooth/dp/B0DT9Y9F44/ref=sr_1_8)
+2026-12-12 10:42:26.826 INFO  [SharedFilterFlows] '4 GHz & above' product 8: all 4 sections found after 0.0s
+2026-12-12 10:42:27.175 INFO  [SharedFilterFlows] '4 GHz & above' product 8: text read (characters: title 180, key features 286, about 1623, tech details 2504)
+2026-12-12 10:42:27.213 INFO  [SharedFilterFlows] '4 GHz & above' product 8: product tab closed
+2026-12-12 10:42:27.213 INFO  [SharedFilterFlows] '4 GHz & above' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:29.364 INFO  [SharedFilterFlows] '4 GHz & above' cleared; it no longer shows as selected
+2026-12-12 10:42:29.364 INFO  [SharedFilterFlows] '4 GHz & above' finished in 29.7s: 72 product result(s) so far, 0 of this option's products not read
+
+2026-12-12 10:42:29.364 INFO  [SharedFilterFlows] ============ FILTER 'CPU Speed' DONE in 286.5s: 72 product result(s), 0 not read; options not applied: none ============
+2026-12-12 10:42:29.378 INFO  [Test] Finished 'Tablet: verifyingProcessorSpeedFilterFunctionality ': passed (expected passed) in 294683 ms

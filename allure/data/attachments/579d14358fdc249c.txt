@@ -1,0 +1,87 @@
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=2CWDI9AA8YF7Q&sprefix=laptop%2Caps%2C263; reloading in 2000 ms (1/5)
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 0
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 1
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 2
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 4
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 5
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 6
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 7
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 8
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 9
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 10
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 11
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Service unavailable (503) page detected at https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo4ODk5MDYyNjEwNTkwMDMxOjE3OTcwNzI5OTA6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTEzNTEwODU3NDAzMjo6Mjo6&url=%2FApple-2026-MacBook-Laptop-chip%2Fdp%2FB0GR1JWX1G%2Fref%3Dsxin_25_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D2CWDI9AA8YF7Q%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0GR1JWX1G%26pd_rd_r%3Dc69679e4-c4f3-445c-ac14-bdcd6098b948%26pd_rd_w%3D49GO0%26pd_rd_wg%3Dyw0eT%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DK1WDTGY8ACAT4WJGVTVP%26qid%3D1797072990%26refinements%3Dp_n_g-1001660211111%253A49894966031%26rnid%3D49894961031%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C263%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DigHiJHaGNu%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=igHiJHaGNu&sp_cr=ZAZ; reloading in 2000 ms (1/5)
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Service unavailable (503) page detected at https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo4ODk5MDYyNjEwNTkwMDMxOjE3OTcwNzI5OTA6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTQxNDUxNzYxNDYzMjo6Mzo6&url=%2FLenovo-Smartchoice-ThinkBook-22BGA028IG-Fingerprint%2Fdp%2FB0HKJQDMJT%2Fref%3Dsxin_25_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D2CWDI9AA8YF7Q%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0HKJQDMJT%26pd_rd_r%3Dc69679e4-c4f3-445c-ac14-bdcd6098b948%26pd_rd_w%3D49GO0%26pd_rd_wg%3Dyw0eT%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DK1WDTGY8ACAT4WJGVTVP%26qid%3D1797072990%26refinements%3Dp_n_g-1001660211111%253A49894966031%26rnid%3D49894961031%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C263%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Db8tNSt29iG%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=b8tNSt29iG&sp_cr=ZAZ; reloading in 2000 ms (1/5)
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Failed to open product index 16 for filter value -> 1 to 1.59 GHz (attempt 1 of 2) — TimeoutError: browserContext.waitForEvent: Timeout 5000ms exceeded while waiting for event "page"
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Failed to open product index 16 for filter value -> 1 to 1.59 GHz (attempt 2 of 2) — TimeoutError: browserContext.waitForEvent: Timeout 5000ms exceeded while waiting for event "page"
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 17
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 18
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 19
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 20
+Failed to fetch 'techDetails' for filter value -> 1 to 1.59 GHz and index -> 21
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 0
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 1
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 2
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 3
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 4
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 5
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 6
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 7
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 8
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 9
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 10
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 11
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 12
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 13
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 14
+Failed to fetch 'techDetails' for filter value -> 1.60 to 1.79 GHz and index -> 15
+Failed to fetch 'techDetails' for filter value -> 1.80 to 1.99 GHz and index -> 0
+Failed to fetch 'techDetails' for filter value -> 1.80 to 1.99 GHz and index -> 1
+Failed to fetch 'techDetails' for filter value -> 1.80 to 1.99 GHz and index -> 2
+Failed to fetch 'techDetails' for filter value -> 1.80 to 1.99 GHz and index -> 4
+Failed to fetch 'techDetails' for filter value -> 1.80 to 1.99 GHz and index -> 6
+Failed to fetch 'techDetails' for filter value -> 1.80 to 1.99 GHz and index -> 9
+Failed to fetch 'techDetails' for filter value -> 1.80 to 1.99 GHz and index -> 14
+Failed to fetch 'techDetails' for filter value -> 3.00 to 3.49 GHz and index -> 0
+Failed to fetch 'techDetails' for filter value -> 3.00 to 3.49 GHz and index -> 1
+Failed to fetch 'techDetails' for filter value -> 3.00 to 3.49 GHz and index -> 4
+Failed to fetch 'techDetails' for filter value -> 3.00 to 3.49 GHz and index -> 6
+Failed to fetch 'techDetails' for filter value -> 3.00 to 3.49 GHz and index -> 9
+Failed to fetch 'techDetails' for filter value -> 3.00 to 3.49 GHz and index -> 10
+Failed to fetch 'techDetails' for filter value -> 3.00 to 3.49 GHz and index -> 11
+Failed to fetch 'techDetails' for filter value -> 3.00 to 3.49 GHz and index -> 12
+Failed to fetch 'techDetails' for filter value -> 3.00 to 3.49 GHz and index -> 13
+Failed to fetch 'techDetails' for filter value -> 3.00 to 3.49 GHz and index -> 14
+Failed to fetch 'techDetails' for filter value -> 3.00 to 3.49 GHz and index -> 15
+Failed to fetch 'techDetails' for filter value -> 3.50 to 3.99 GHz and index -> 2
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Product details were not captured for filter '1 to 1.59 GHz'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1 to 1.59 ghz' on product 'bellaluz b410 laptop | 14.1" hd display | 8gb ddr4 ram | 256gb storage| intel n4100 quad-core processor with uhd 4k graphics | windows 11 pro | 1 + 3 yr warranty | thin & light laptop for office use'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1 to 1.59 ghz' on product 'acer aspire 3 laptop a325-45 | 15.6" (39.62 cm) hd display | intel celeron n4500 | 8gb lpddr4 ram | 256gb ssd | windows 11 home | intel uhd graphics | pure silver | 1.7 kg'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1 to 1.59 ghz' on product 'apple 2026 macbook neo 13″ laptop with a18 pro chip: built for ai and apple intelligence, liquid retina display, 8gb unified memory, 256gb ssd storage, 1080p facetime hd camera; indigo'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1 to 1.59 ghz' on product 'acer aspire one a114-45 14-inch lightweight laptop (35.56 cm) intel celeron n4500, 12gb high-speed ram, 512gb ultra-fast ssd, intel, windows 11 home, ms office 2024, elegant silver, 1 year warranty'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1 to 1.59 ghz' on product 'acer aspire lite, 13th gen intel core i3-1305u, 8gb ram, 512gb ssd, fhd, 15.6"/39.62cm, windows 11 home, steel gray, 1.59kg, al15-53, metal body, thin and light premium, laptop'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1 to 1.59 ghz' on product 'acer aspire 3 (2026), intel celeron dual core n4500 - (8 gb/256 gb ssd/intel uhd graphics/windows 11 home) thin and light laptop/11.6" hd/steel grey/1.0 kg/ms office 2024'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Mismatch found for filter '1 to 1.59 ghz' on product 'lenovo smartchoice thinkbook 14x, core ultra 5 226v, 16gb ram, 512gb ssd, wuxga ips 14”(35.56cm),win11, lunagrey, 0.99kg, 22bga028ig, fingerprint,backlit,400 nits,1y onsite warranty, ai powered laptop' (row says: 2.1 ghz)
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1 to 1.59 ghz' on product 'apple 2026 macbook neo 13" laptop with a18 pro chip: built for ai and apple intelligence, liquid retina display, 8gb unified memory, 512gb ssd storage, 1080p facetime hd camera, touch id; citrus'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.60 to 1.79 ghz' on product 'acer travellite tl05-41m 15.6"/39.62 cm premium thin & light laptop, amd ryzen 3 5400u, 16gb ram, 256gb ssd,full hd amd radeon graphics, windows 11 home, ms office 2024, black,3 year warranty'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.60 to 1.79 ghz' on product 'acer travellite business laptop, 13th gen, intel core i3-1305u processor (windows 11 home/16 gb ram/512 gb ssd) tl14-52m with 35.5 cm (14") full hd display, 1.34 kg'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.60 to 1.79 ghz' on product '𝗛𝗣𝗲𝗹𝗶𝘁𝗲𝗯𝗼𝗼𝗸model 840 g7 business laptop | intei i5 10th gen | 8gb ram - 256gb ssd | 14" fhd display | ultra slim silver body | win 10 | a+ condition (refab)'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.60 to 1.79 ghz' on product '𝗛𝗣𝗣𝗿𝗼𝗯𝗼𝗼𝗸model 640 g2 business laptop | intei i5 6th gen | 8gb ram | 256gb ssd | wifi | webcam | win10 (refab)'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.60 to 1.79 ghz' on product 'acer one 14 14.0" (35.56 cm) premium lightweight laptop, amd ryzen 3, 8gb ram (upgradable up to 32gb), 256gb ultra-fast ssd, windows 11, ms office 2024, radeon graphics, matte black, 3 years warranty'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.60 to 1.79 ghz' on product 'acer travellite tl04-51m 14"/35.56 cm premium thin & light laptop, intel core i3-1305u,16gb ram, 256gb ssd, 14-inch display, windows 11, ms office 2024, black,metal body, 3-year warranty'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.60 to 1.79 ghz' on product 'hp 15, intel core 5 120u (8gb ddr4, 512gb ssd) fhd, anti-glare, micro-edge, 15.6''/39.6cm, win11, m365 basic(1yr), offic24, silver,1.65kg, fd1444tu, fhd camera w/privacy shutter, backlit laptop'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.60 to 1.79 ghz' on product 'msi katana 15 hx, intel 14th gen. i7-14650hx, 40cm fhd 144hz gaming laptop (16gb/512gb nvme ssd/windows 11 home/nvidia geforce rtx 5050 gddr7 8gb, black/2.4kg) b14wek-111in'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.80 to 1.99 ghz' on product '𝗗𝗲𝗹𝗹laptop 5310 | 𝗜𝗡𝗧𝗘𝗟core i5 10th gen | 8gb ram - 256gb ssd |13.3 inch full hd display | win 10 | 3 months seller warranty laptop (pre-owned & tested)'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.80 to 1.99 ghz' on product '𝗗𝗲𝗹𝗹laptop 5410 model| 𝗜𝗡𝗧𝗘𝗟i5 10th gen | 8gb ddr4 ram | 256gb ssd | hd graphics 620 | 14" fhd display | win 10 | 3 months seller warranty (pre-owned & tested)'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.80 to 1.99 ghz' on product '𝗟𝗲𝗻𝗼𝘃𝗼model t480 laptop | 𝗜𝗡𝗧𝗘𝗟i5 8th gen | 8gb ram - 256gb ssd |14-inch fhd display | win 10 | a+ condition (pre-owned & tested)'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.80 to 1.99 ghz' on product '𝗟𝗲𝗻𝗼𝘃𝗼model t450 laptop | 𝗜𝗻𝘁𝗲𝗹i5 5th gen processor | 8gb ram, 256gb ssd | 14-inch display | win 10 | a+ condition laptop (refab)'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.80 to 1.99 ghz' on product 'msi cyborg 15, intel 2nd series. core 7 240h, 40cm fhd 144hz gaming laptop (16gb/512gb nvme ssd/windows 11 home/nvidia geforce rtx 3050, gddr6 6gb/translucent black/1.98kg) a2rudx-110in'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '1.80 to 1.99 ghz' on product 'msi thin 15, intel 13th gen. i7-13620h, 40cm fhd 144hz gaming laptop (16gb/512gb nvme ssd/windows 11 home/nvidia geforce rtx 3050, gddr6 4gb/cosmos gray/1.86kg) b13uc-124in'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '3.00 to 3.49 ghz' on product 'hp 15 (2026), amd ryzen 3 quad core 7335u - (8 gb ddr5/512 gb ssd/amd radeon 660m graphics/windows 11 pro) thin and light business laptop/15.6" fhd/fingerprint/silver/copilot key/1.5 kg/mso 2024'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '3.00 to 3.49 ghz' on product 'hp 15 (2026), amd ryzen 3 quad core 7335u - (8 gb ddr5/512 gb ssd/amd radeon 660m graphics/windows 11 pro) thin and light business laptop/15.6" hd display/silver/copilot key/1.5 kg/mso 2024'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '3.00 to 3.49 ghz' on product '𝗗𝗲𝗹𝗹model 5300 touch laptop |core i5 8th gen | 8gb ram | 256gb ssd | 13.3” fhd display | win 10 | business laptop | seller warranty | (pre-owned & tested)'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '3.00 to 3.49 ghz' on product 'hp professional 15 (2026) 250r g10, intel (i3 14th gen) core 3 100u - (8 gb ddr5/512 gb ssd/windows 11 pro) thin & light business laptop/15.6" fhd/fingerprint/silver/copilot/1.5 kg/mso 2024'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '3.00 to 3.49 ghz' on product 'alketron 15.6-inch laptop, 16gb ram, 512gb ssd, intel processor with uhd 4k graphics, wi-fi 6, bluetooth 5.2, windows 11 pro + ms office(lifetime), 1+3 year warranty (standard plus edition 2026 model)'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '3.00 to 3.49 ghz' on product 'hp professional 15 (2026), intel (i3 14th gen) core 3 100u - (8 gb ddr5/512 gb ssd/intel uhd graphics) - thin & light business laptop/15.6" fhd/silver/1.5kg'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '3.00 to 3.49 ghz' on product '𝗗𝗲𝗹𝗹laptop model 5470 𝗖𝗲𝗹𝗲𝗿𝗼𝗻 | 4gb ram | 128gb ssd | 14” fhd display | seller warranty | a+ condition (refab)'; not counting it as a mismatch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter '3.00 to 3.49 ghz' on product 'hp professional 15 (2026), intel (i3 14th gen) core 3 100u - (8 gb ddr5/512 gb ssd/intel uhd graphics/windows 11 home) thin & light business laptop/15.6" fhd/fingerprint/silver/copilot/1.5 kg/mso 2024'; not counting it as a mismatch

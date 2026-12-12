@@ -1,0 +1,111 @@
+2026-12-12 11:00:31.649 INFO  [Test] Started 'Laptop: Brands filter, checked on the cards' (project: chromium, worker 0)
+
+2026-12-12 11:00:31.962 INFO  [CardChecks] ============ RULE: Laptop Brands: every option is applied; the brand, or a known alias of it, is a whole word of the card's title; every judged card must fit ============
+
+2026-12-12 11:00:31.963 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-12 11:00:31.963 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:00:35.640 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-12 11:00:40.741 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=31BD20Q4O6EGQ&sprefix=laptop%2Caps%2C320 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-12 11:00:46.163 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-12 11:00:46.164 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2026-12-12 11:00:46.265 INFO  [GenericUtility] In the left navigation: 'Brands'
+2026-12-12 11:00:46.803 INFO  [GenericUtility] 'Brands': the options settled at 7 option(s)
+2026-12-12 11:00:48.896 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 9 option(s))
+2026-12-12 11:00:48.912 INFO  [CardFilterFlows] 'Brands' options on the page: [HP | Dell | Lenovo | ASUS | Acer | Microsoft | MSI | GIGABYTE | Saco]
+2026-12-12 11:00:48.912 INFO  [RunConfig] Filter options (cron run): limit all, 9 on the page, using 9
+
+2026-12-12 11:00:48.912 INFO  [CardFilterFlows] ============ FILTER 'Brands': checking 9 of 9 option(s) ============
+
+2026-12-12 11:00:48.912 INFO  [CardFilterFlows] ============ OPTION 'HP' (1 of 9) ============
+2026-12-12 11:00:48.912 INFO  [CardFilterFlows] Clicking 'HP'
+2026-12-12 11:00:56.166 INFO  [CardFilterFlows] 'Brands': expanded the list (9 to 7 option(s))
+2026-12-12 11:00:58.051 INFO  [CardFilterFlows] 'HP' applied after 9139 ms: the "Clear" link of the filter shows
+2026-12-12 11:00:59.083 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:00:59.740 INFO  [CardFilterFlows] 'HP': read 16 card(s): 16 with a price, 14 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:00:59.751 INFO  [CardFilterFlows] Clicking "Clear" to remove 'HP'
+2026-12-12 11:01:01.432 INFO  [CardFilterFlows] 'HP' cleared
+
+2026-12-12 11:01:01.432 INFO  [CardFilterFlows] ============ OPTION 'Dell' (2 of 9) ============
+2026-12-12 11:01:01.432 INFO  [CardFilterFlows] Clicking 'Dell'
+2026-12-12 11:01:03.461 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 9 option(s))
+2026-12-12 11:01:05.243 INFO  [CardFilterFlows] 'Dell' applied after 3811 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:06.263 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:06.800 INFO  [CardFilterFlows] 'Dell': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:01:06.807 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Dell'
+2026-12-12 11:01:08.433 INFO  [CardFilterFlows] 'Dell' cleared
+
+2026-12-12 11:01:08.433 INFO  [CardFilterFlows] ============ OPTION 'Lenovo' (3 of 9) ============
+2026-12-12 11:01:08.433 INFO  [CardFilterFlows] Clicking 'Lenovo'
+2026-12-12 11:01:10.524 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 9 option(s))
+2026-12-12 11:01:12.296 INFO  [CardFilterFlows] 'Lenovo' applied after 3863 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:13.313 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:13.858 INFO  [CardFilterFlows] 'Lenovo': read 16 card(s): 16 with a price, 14 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:01:13.866 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Lenovo'
+2026-12-12 11:01:15.582 INFO  [CardFilterFlows] 'Lenovo' cleared
+
+2026-12-12 11:01:15.582 INFO  [CardFilterFlows] ============ OPTION 'ASUS' (4 of 9) ============
+2026-12-12 11:01:15.582 INFO  [CardFilterFlows] Clicking 'ASUS'
+2026-12-12 11:01:17.718 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 9 option(s))
+2026-12-12 11:01:19.534 INFO  [CardFilterFlows] 'ASUS' applied after 3952 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:20.555 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:20.974 INFO  [CardFilterFlows] 'ASUS': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:01:20.981 INFO  [CardFilterFlows] Clicking "Clear" to remove 'ASUS'
+2026-12-12 11:01:22.591 INFO  [CardFilterFlows] 'ASUS' cleared
+
+2026-12-12 11:01:22.591 INFO  [CardFilterFlows] ============ OPTION 'Acer' (5 of 9) ============
+2026-12-12 11:01:22.591 INFO  [CardFilterFlows] Clicking 'Acer'
+2026-12-12 11:01:24.700 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 9 option(s))
+2026-12-12 11:01:26.455 INFO  [CardFilterFlows] 'Acer' applied after 3864 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:27.491 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:28.066 INFO  [CardFilterFlows] 'Acer': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:01:28.074 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Acer'
+2026-12-12 11:01:29.714 INFO  [CardFilterFlows] 'Acer' cleared
+
+2026-12-12 11:01:29.714 INFO  [CardFilterFlows] ============ OPTION 'Microsoft' (6 of 9) ============
+2026-12-12 11:01:29.714 INFO  [CardFilterFlows] Clicking 'Microsoft'
+2026-12-12 11:01:31.881 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 9 option(s))
+2026-12-12 11:01:33.632 INFO  [CardFilterFlows] 'Microsoft' applied after 3918 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:34.650 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:35.137 INFO  [CardFilterFlows] 'Microsoft': read 16 card(s): 15 with a price, 4 with a rating, 14 printing a discount, 14 with a delivery line, 1 with no main offer
+2026-12-12 11:01:35.145 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Microsoft'
+2026-12-12 11:01:36.793 INFO  [CardFilterFlows] 'Microsoft' cleared
+
+2026-12-12 11:01:36.793 INFO  [CardFilterFlows] ============ OPTION 'MSI' (7 of 9) ============
+2026-12-12 11:01:36.793 INFO  [CardFilterFlows] Clicking 'MSI'
+2026-12-12 11:01:38.832 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 9 option(s))
+2026-12-12 11:01:40.587 INFO  [CardFilterFlows] 'MSI' applied after 3794 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:41.613 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:42.241 INFO  [CardFilterFlows] 'MSI': read 16 card(s): 16 with a price, 10 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:01:42.250 INFO  [CardFilterFlows] Clicking "Clear" to remove 'MSI'
+2026-12-12 11:01:43.885 INFO  [CardFilterFlows] 'MSI' cleared
+
+2026-12-12 11:01:43.885 INFO  [CardFilterFlows] ============ OPTION 'GIGABYTE' (8 of 9) ============
+2026-12-12 11:01:43.886 INFO  [CardFilterFlows] Clicking 'GIGABYTE'
+2026-12-12 11:01:45.922 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 9 option(s))
+2026-12-12 11:01:47.632 INFO  [CardFilterFlows] 'GIGABYTE' applied after 3746 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:48.645 INFO  [CardFilterFlows] The cards settled: 3 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:48.727 INFO  [CardFilterFlows] 'GIGABYTE': read 3 card(s): 3 with a price, 2 with a rating, 3 printing a discount, 3 with a delivery line, 0 with no main offer
+2026-12-12 11:01:48.733 INFO  [CardFilterFlows] Clicking "Clear" to remove 'GIGABYTE'
+2026-12-12 11:01:50.335 INFO  [CardFilterFlows] 'GIGABYTE' cleared
+
+2026-12-12 11:01:50.335 INFO  [CardFilterFlows] ============ OPTION 'Saco' (9 of 9) ============
+2026-12-12 11:01:50.335 INFO  [CardFilterFlows] Clicking 'Saco'
+2026-12-12 11:01:52.533 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 9 option(s))
+2026-12-12 11:01:54.285 INFO  [CardFilterFlows] 'Saco' applied after 3950 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:55.312 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:55.813 INFO  [CardFilterFlows] 'Saco': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:01:55.819 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Saco'
+2026-12-12 11:01:57.424 INFO  [CardFilterFlows] 'Saco' cleared
+
+2026-12-12 11:01:57.424 INFO  [CardFilterFlows] ============ FILTER 'Brands' DONE: 9 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-12 11:01:57.426 INFO  [CardChecks] Saved what was read to collected/Laptop__Brands.json
+2026-12-12 11:01:57.430 INFO  [CardChecks] CHECK Laptop Brands 'HP': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:01:57.434 INFO  [CardChecks] CHECK Laptop Brands 'Dell': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:01:57.434 INFO  [CardChecks] CHECK Laptop Brands 'Lenovo': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:01:57.435 INFO  [CardChecks] CHECK Laptop Brands 'ASUS': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:01:57.436 INFO  [CardChecks] CHECK Laptop Brands 'Acer': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:01:57.436 INFO  [CardChecks] CHECK Laptop Brands 'Microsoft': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:01:57.437 INFO  [CardChecks] CHECK Laptop Brands 'MSI': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:01:57.438 INFO  [CardChecks] CHECK Laptop Brands 'GIGABYTE': 3 of 3 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:01:57.438 INFO  [CardChecks] CHECK Laptop Brands 'Saco': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:01:57.440 INFO  [Test] Finished 'Laptop: Brands filter, checked on the cards': passed (expected passed) in 85557 ms

@@ -1,0 +1,46 @@
+2026-12-12 11:04:26.362 INFO  [Test] Started 'Laptop: rating on the card equals the rating on the product page' (project: chromium, worker 2)
+
+2026-12-12 11:04:26.438 INFO  [CardChecks] ============ RULE: Laptop rating: the rating on the card equals the rating on the product page (within 0.1); every judged product page must fit ============
+
+2026-12-12 11:04:26.439 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-12 11:04:26.439 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:04:28.218 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:04:32.886 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-12 11:04:38.034 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+
+2026-12-12 11:04:39.240 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 8 to open, of 15 card(s) given (the limit is 8) ============
+2026-12-12 11:04:39.240 INFO  [ProductPageFlows] Product 1 of 8: B0HJ85P481 'Acer Aspire 3 (2026),AMD Ryzen 3 3200U, 8GB DDR4 RAM/256 SSD, 39.62 cm'
+2026-12-12 11:04:42.946 INFO  [ProductPageFlows] Product B0HJ85P481: the page loaded (amazon.in/dp/B0HJ85P481?th=1)
+2026-12-12 11:04:42.950 INFO  [ProductPageFlows] Product B0HJ85P481: it is a product page (its title is there); reading it
+2026-12-12 11:04:42.958 INFO  [ProductPageFlows] Product B0HJ85P481: rating '4.5 out of 5 stars'
+2026-12-12 11:04:44.968 INFO  [ProductPageFlows] Product 2 of 8: B0HLS25M5T 'HP 15 (2026), AMD Ryzen 3 Quad Core 7335U - (8 GB DDR5/512 GB SSD/AMD '
+2026-12-12 11:04:48.579 INFO  [ProductPageFlows] Product B0HLS25M5T: the page loaded (amazon.in/dp/B0HLS25M5T)
+2026-12-12 11:04:48.584 INFO  [ProductPageFlows] Product B0HLS25M5T: it is a product page (its title is there); reading it
+2026-12-12 11:04:48.591 INFO  [ProductPageFlows] Product B0HLS25M5T: rating '2.8 out of 5 stars'
+2026-12-12 11:04:50.606 INFO  [ProductPageFlows] Product 3 of 8: B0H8S8QYXF 'Acer Smartchoice Aspire One, Intel Core Celeron N4500, 8GB LPDDR4 RAM/'
+2026-12-12 11:04:53.544 INFO  [ProductPageFlows] Product B0H8S8QYXF: the page loaded (amazon.in/dp/B0H8S8QYXF?th=1)
+2026-12-12 11:04:53.550 INFO  [ProductPageFlows] Product B0H8S8QYXF: it is a product page (its title is there); reading it
+2026-12-12 11:04:53.557 INFO  [ProductPageFlows] Product B0H8S8QYXF: rating '2.4 out of 5 stars'
+2026-12-12 11:04:55.571 INFO  [ProductPageFlows] Product 4 of 8: B0H8P1NCMN 'ASUS Vivobook 15 (2026),Intel Core 3 100U,(i3-14th Gen),Intel iGPU,8GB'
+2026-12-12 11:04:59.545 INFO  [ProductPageFlows] Product B0H8P1NCMN: the page loaded (amazon.in/dp/B0H8P1NCMN)
+2026-12-12 11:04:59.551 INFO  [ProductPageFlows] Product B0H8P1NCMN: it is a product page (its title is there); reading it
+2026-12-12 11:04:59.562 INFO  [ProductPageFlows] Product B0H8P1NCMN: rating '4.0 out of 5 stars'
+2026-12-12 11:05:01.579 INFO  [ProductPageFlows] Product 5 of 8: B0D2Y31YX4 'Primebook WiFi (2026) | 4GB RAM, 64GB Storage (Expandable Upto 512GB) '
+2026-12-12 11:05:04.372 INFO  [ProductPageFlows] Product B0D2Y31YX4: the page loaded (amazon.in/dp/B0D2Y31YX4?th=1)
+2026-12-12 11:05:04.378 INFO  [ProductPageFlows] Product B0D2Y31YX4: it is a product page (its title is there); reading it
+2026-12-12 11:05:04.387 INFO  [ProductPageFlows] Product B0D2Y31YX4: rating '4.2 out of 5 stars'
+2026-12-12 11:05:06.398 INFO  [ProductPageFlows] Product 6 of 8: B0H93GYSMW 'Lenovo V14 Laptop, Intel Core i5-13420H 13th Gen Processor, 8GB RAM, 5'
+2026-12-12 11:05:10.257 INFO  [ProductPageFlows] Product B0H93GYSMW: the page loaded (amazon.in/dp/B0H93GYSMW)
+2026-12-12 11:05:10.264 INFO  [ProductPageFlows] Product B0H93GYSMW: it is a product page (its title is there); reading it
+2026-12-12 11:05:10.275 INFO  [ProductPageFlows] Product B0H93GYSMW: rating '4.1 out of 5 stars'
+2026-12-12 11:05:12.291 INFO  [ProductPageFlows] Product 7 of 8: B0HJ2P9R9S 'Acer Aspire 3 Laptop A325-45 | 15.6" (39.62 cm) HD Display | Intel Cel'
+2026-12-12 11:05:15.103 INFO  [ProductPageFlows] Product B0HJ2P9R9S: the page loaded (amazon.in/dp/B0HJ2P9R9S)
+2026-12-12 11:05:15.109 INFO  [ProductPageFlows] Product B0HJ2P9R9S: it is a product page (its title is there); reading it
+2026-12-12 11:05:15.117 INFO  [ProductPageFlows] Product B0HJ2P9R9S: rating '3.0 out of 5 stars'
+2026-12-12 11:05:17.127 INFO  [ProductPageFlows] Product 8 of 8: B0DCSYTVDD 'HP 255 G10 Laptop for Home or Work, 16GB RAM DDR5, 512GB SSD, 15.6" Fu'
+2026-12-12 11:05:20.103 INFO  [ProductPageFlows] Product B0DCSYTVDD: the page loaded (amazon.in/dp/B0DCSYTVDD)
+2026-12-12 11:05:20.110 INFO  [ProductPageFlows] Product B0DCSYTVDD: it is a product page (its title is there); reading it
+2026-12-12 11:05:20.120 INFO  [ProductPageFlows] Product B0DCSYTVDD: rating '4.3 out of 5 stars'
+2026-12-12 11:05:22.140 INFO  [CardChecks] Saved what was read to collected/Laptop__Rating_pages.json
+2026-12-12 11:05:22.140 INFO  [CardChecks] CHECK Laptop card rating against product page: 8 of 8 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:05:22.141 INFO  [Test] Finished 'Laptop: rating on the card equals the rating on the product page': passed (expected passed) in 55780 ms

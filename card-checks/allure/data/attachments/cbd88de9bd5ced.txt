@@ -1,0 +1,2 @@
+[RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+Speaker Pay on Delivery card on the product pages: 16 of 16 fit, 0 show no value

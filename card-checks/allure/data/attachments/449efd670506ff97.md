@@ -1,0 +1,3302 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: CardFilterChecks.spec.ts >> Speaker: Brands filter, checked on the cards
+- Location: tests/CardFilterChecks.spec.ts:41:7
+
+# Error details
+
+```
+Error: Speaker Brands 'Ahuja': the share that fits must be at least 1. Not fitting: SPEAKERS 300W VX-300
+
+expect(received).toBeGreaterThanOrEqual(expected)
+
+Expected: >= 1
+Received:    0.9375
+```
+
+```
+Error: Speaker Brands 'LG': the share that fits must be at least 1. Not fitting: XBOOM Go Portable Bluetooth Speaker
+
+expect(received).toBeGreaterThanOrEqual(expected)
+
+Expected: >= 1
+Received:    0.9090909090909091
+```
+
+```
+Error: Speaker Brands 'UBON': the share that fits must be at least 1. Not fitting: J8 Air Hook Wtih Environmental Noise Cancellation 
+
+expect(received).toBeGreaterThanOrEqual(expected)
+
+Expected: >= 1
+Received:    0.9090909090909091
+```
+
+```
+Error: Speaker Brands 'KEF': the share that fits must be at least 1. Not fitting: P1 Desk Pad Black | KW1 Wireless Subwoofer Adapter Kit, KW1TXRX
+
+expect(received).toBeGreaterThanOrEqual(expected)
+
+Expected: >= 1
+Received:    0.875
+```
+
+```
+Error: Speaker Brands 'Jabra': the share that fits must be at least 1. Not fitting: Speak 410 for PCOffice Speakerphone
+
+expect(received).toBeGreaterThanOrEqual(expected)
+
+Expected: >= 1
+Received:    0.9375
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - navigation "Shortcuts menu" [ref=f5e3]:
+      - heading "Skip to" [level=2] [ref=f5e4]
+      - list "Skip to" [ref=f5e5]:
+        - listitem [ref=f5e6]:
+          - link "main content" [ref=f5e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+        - listitem [ref=f5e8]:
+          - link "Results" [ref=f5e9] [cursor=pointer]:
+            - /url: .s-asin a:has(h2)
+      - separator [aria-hidden] [ref=f5e10]
+      - heading "Keyboard shortcuts" [level=2] [ref=f5e11]
+      - list "Keyboard shortcuts" [ref=f5e12]:
+        - listitem [ref=f5e13]:
+          - link "Search, alt, forward slash" [ref=f5e14] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f5e15]:
+              - generic [ref=f5e16]: Search
+              - generic [ref=f5e17]:
+                - generic [ref=f5e18]: alt
+                - generic [ref=f5e19]: +
+                - generic [ref=f5e20]: /
+        - listitem [ref=f5e21]:
+          - link "Cart, shift, alt, c" [ref=f5e22] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f5e23]:
+              - generic [ref=f5e24]: Cart
+              - generic [ref=f5e25]:
+                - generic [ref=f5e26]: shift
+                - generic [ref=f5e27]: +
+                - generic [ref=f5e28]: alt
+                - generic [ref=f5e29]: +
+                - generic [ref=f5e30]: C
+        - listitem [ref=f5e31]:
+          - link "Home, shift, alt, h" [ref=f5e32] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f5e33]:
+              - generic [ref=f5e34]: Home
+              - generic [ref=f5e35]:
+                - generic [ref=f5e36]: shift
+                - generic [ref=f5e37]: +
+                - generic [ref=f5e38]: alt
+                - generic [ref=f5e39]: +
+                - generic [ref=f5e40]: H
+        - listitem [ref=f5e41]:
+          - link "Your orders, shift, alt, o" [ref=f5e42] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f5e43]:
+              - generic [ref=f5e44]: Orders
+              - generic [ref=f5e45]:
+                - generic [ref=f5e46]: shift
+                - generic [ref=f5e47]: +
+                - generic [ref=f5e48]: alt
+                - generic [ref=f5e49]: +
+                - generic [ref=f5e50]: O
+        - listitem [ref=f5e51]:
+          - button "Show/hide shortcuts, shift, alt, z" [ref=f5e52] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f5e53]:
+              - generic [ref=f5e54]: Show/Hide shortcuts
+              - generic [ref=f5e55]:
+                - generic [ref=f5e56]: shift
+                - generic [ref=f5e57]: +
+                - generic [ref=f5e58]: alt
+                - generic [ref=f5e59]: +
+                - generic [ref=f5e60]: Z
+      - generic [ref=f5e61]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=f5e67]:
+      - navigation "Primary" [ref=f5e68]:
+        - generic [ref=f5e69]:
+          - generic [ref=f5e70]:
+            - link "Amazon.in" [ref=f5e72] [cursor=pointer]:
+              - /url: /ref=nav_logo
+              - generic: .in
+            - button "Delivering to Mumbai 400001 Update location" [ref=f5e75] [cursor=pointer]:
+              - generic [ref=f5e77]:
+                - generic [ref=f5e78]: Delivering to Mumbai 400001
+                - generic [ref=f5e79]: Update location
+          - search [ref=f5e82]:
+            - generic [ref=f5e85]:
+              - generic [ref=f5e86]: All
+              - combobox "Select the department you want to search in" [ref=f5e89] [cursor=pointer]:
+                - option "All Categories" [selected]
+                - option "Alexa Skills"
+                - option "Amazon Devices"
+                - option "Amazon Fashion"
+                - option "Amazon Fresh Meat"
+                - option "Amazon Pharmacy"
+                - option "Appliances"
+                - option "Apps & Games"
+                - option "Audible Audiobooks"
+                - option "Baby"
+                - option "Beauty"
+                - option "Books"
+                - option "Car & Motorbike"
+                - option "Clothing & Accessories"
+                - option "Collectibles"
+                - option "Computers & Accessories"
+                - option "Deals"
+                - option "Electronics"
+                - option "Furniture"
+                - option "Garden & Outdoors"
+                - option "Gift Cards"
+                - option "Grocery & Gourmet Foods"
+                - option "Health & Personal Care"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Jewellery"
+                - option "Kindle Store"
+                - option "Luggage & Bags"
+                - option "Luxury Beauty"
+                - option "Movies & TV Shows"
+                - option "MP3 Music"
+                - option "Music"
+                - option "Musical Instruments"
+                - option "Office Products"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Shoes & Handbags"
+                - option "Software"
+                - option "Sports, Fitness & Outdoors"
+                - option "Subscribe & Save"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Under ₹500"
+                - option "Video Games"
+                - option "Watches"
+            - searchbox "Search Amazon.in" [ref=f5e92]: Speaker
+            - generic "Go" [ref=f5e95] [cursor=pointer]:
+              - button "Go" [ref=f5e96]
+          - generic [ref=f5e98]:
+            - generic [ref=f5e99]:
+              - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=f5e100] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+                - generic [ref=f5e103]:
+                  - img "India" [ref=f5e104]
+                  - generic [ref=f5e105]: EN
+              - button "Expand to Change Language or Country" [ref=f5e106] [cursor=pointer]
+            - generic [ref=f5e107]:
+              - link "Hello, sign in Account & Lists" [ref=f5e108] [cursor=pointer]:
+                - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%3Fk%3DSpeaker%26crid%3D63OSTSQTGQ1L%26sprefix%3Dspeaker%252Caps%252C205%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=f5e109]: Hello, sign in
+                - generic [ref=f5e111]: Account & Lists
+              - button "Expand Account and Lists" [ref=f5e112] [cursor=pointer]
+            - link "Returns & Orders" [ref=f5e113] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=f5e114]: Returns
+              - generic [ref=f5e115]: "& Orders"
+            - link "0 items in cart" [ref=f5e116] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [aria-hidden] [ref=f5e118]: "0"
+              - generic [aria-hidden] [ref=f5e121]: Cart
+        - generic [ref=f5e122]:
+          - button "Open All Categories Menu" [ref=f5e124] [cursor=pointer]:
+            - generic [ref=f5e126]: All
+          - list [ref=f5e130]:
+            - listitem [ref=f5e131]:
+              - link "Amazon Pay" [ref=f5e133] [cursor=pointer]:
+                - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+            - listitem [ref=f5e134]:
+              - link "Mobiles" [ref=f5e136] [cursor=pointer]:
+                - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+            - listitem [ref=f5e137]:
+              - link "Today's Deals" [ref=f5e139] [cursor=pointer]:
+                - /url: /deals?ref_=nav_cs_gb
+            - listitem [ref=f5e140]:
+              - link "Coupons" [ref=f5e142] [cursor=pointer]:
+                - /url: /coupons?ref_=nav_cs_coupons
+            - listitem [ref=f5e143]:
+              - link "Flights" [ref=f5e145] [cursor=pointer]:
+                - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+            - listitem [ref=f5e146]:
+              - link "Customer Service" [ref=f5e148] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+            - listitem [ref=f5e149]:
+              - link "Bestsellers" [ref=f5e151] [cursor=pointer]:
+                - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+            - listitem [ref=f5e152]:
+              - link "New Releases" [ref=f5e154] [cursor=pointer]:
+                - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+            - listitem [ref=f5e155]:
+              - link "Fashion" [ref=f5e157] [cursor=pointer]:
+                - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+            - listitem [ref=f5e158]:
+              - link "Electronics" [ref=f5e160] [cursor=pointer]:
+                - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+            - listitem [ref=f5e161]:
+              - link "Computers" [ref=f5e163] [cursor=pointer]:
+                - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+            - listitem [ref=f5e164]:
+              - link "Books" [ref=f5e166] [cursor=pointer]:
+                - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+            - listitem [ref=f5e167]:
+              - link "Kindle eBooks" [ref=f5e169] [cursor=pointer]:
+                - /url: /Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+            - listitem [ref=f5e170]:
+              - link "Car & Motorbike" [ref=f5e172] [cursor=pointer]:
+                - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+            - listitem [ref=f5e173]:
+              - link "Home & Kitchen" [ref=f5e175] [cursor=pointer]:
+                - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+            - listitem [ref=f5e176]:
+              - link "Video Games" [ref=f5e178] [cursor=pointer]:
+                - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+            - listitem [ref=f5e179]:
+              - link "Fresh Meat" [ref=f5e181] [cursor=pointer]:
+                - /url: /freshmeat?ref_=nav_cs_fm
+            - listitem [ref=f5e182]:
+              - link "Grocery & Gourmet Foods" [ref=f5e184] [cursor=pointer]:
+                - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+            - listitem [ref=f5e185]:
+              - link "Sports, Fitness & Outdoors" [ref=f5e187] [cursor=pointer]:
+                - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+            - listitem [ref=f5e188]:
+              - link "Pet Supplies" [ref=f5e190] [cursor=pointer]:
+                - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+            - listitem [ref=f5e191]:
+              - link "Baby" [ref=f5e193] [cursor=pointer]:
+                - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+            - listitem [ref=f5e194]:
+              - link "Gift Cards" [ref=f5e196] [cursor=pointer]:
+                - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+            - listitem [ref=f5e197]:
+              - link "Custom Products" [ref=f5e199] [cursor=pointer]:
+                - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+            - listitem [ref=f5e200]:
+              - link "Toys & Games" [ref=f5e202] [cursor=pointer]:
+                - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+            - listitem [ref=f5e203]:
+              - link "Audible" [ref=f5e205] [cursor=pointer]:
+                - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+            - listitem [ref=f5e206]:
+              - link "Home Improvement" [ref=f5e208] [cursor=pointer]:
+                - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+            - listitem [ref=f5e209]:
+              - link "Subscribe & Save" [ref=f5e211] [cursor=pointer]:
+                - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+            - listitem [ref=f5e212]:
+              - link "Beauty & Personal Care" [ref=f5e214] [cursor=pointer]:
+                - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+            - listitem [ref=f5e215]:
+              - generic [ref=f5e216]:
+                - link "Prime" [ref=f5e217] [cursor=pointer]:
+                  - /url: /prime?ref_=nav_cs_primelink_nonmember
+                - button "Prime Details" [ref=f5e218] [cursor=pointer]
+            - listitem [ref=f5e219]:
+              - link "AmazonBasics" [ref=f5e221] [cursor=pointer]:
+                - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+          - link [ref=f5e225] [cursor=pointer]:
+            - /url: /gp/video/ssoredirect/?ie=UTF8&pvp=%2Fdetail%2Famzn1.dv.gti.74741fc7-d42b-4189-bebb-2735a371c05b%3Fref_%3Ddvm_crs_in_s_gw_swm_dk_np_nayinavi&ref_=nav_swm_dvm_crs_in_s_gw_swm_dk_np_nayinavi&pf_rd_p=cd2504f0-b111-4cdc-a427-e89bc8451442&pf_rd_s=nav-sitewide-msg&pf_rd_t=4201&pf_rd_i=navbar-4201&pf_rd_m=A21TJRUUN4KGV&pf_rd_r=682MZ7SKQT8FM8MP9DH3
+        - dialog [ref=f5e226]
+    - generic [ref=f5e228]:
+      - heading [level=1] [ref=f5e231]:
+        - generic [ref=f5e232]:
+          - heading "1-16 of over 20,000 results for \"Speaker\"" [level=2] [ref=f5e237]
+          - generic [ref=f5e242]:
+            - generic [aria-hidden] [ref=f5e243]: "Sort by:"
+            - combobox "Sort by:" [ref=f5e244]:
+              - option "Featured" [selected]
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low"'
+              - option "Avg. Customer Review"
+              - option "Newest Arrivals"
+              - option "Best Sellers"
+            - generic [aria-hidden] [ref=f5e247] [cursor=pointer]: Sort by:Featured
+      - generic [ref=f5e249]:
+        - generic [ref=f5e251]:
+          - generic [ref=f5e253]:
+            - generic [ref=f5e257]:
+              - link "Sponsored ad from Luminous Edge. \"Luminous Brighter Celebrations.\" Shop Luminous Edge." [ref=f5e258] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kE9u00AYxdVWQAkgqixalB1ZZFE6ydiZxE6RVc3YTuImOImdP2031tSeJKap7XombZpFbsCGPUJC3IQzFLHkEBwApUVILHirn97T06fvZfzt73e_fjzOvsCy1D92BgMbtRrD_Ia0vztmUbjwyK3feHNJbN5R-s3BO3S4aw0CZJsyAajdS1Ik15bguoydZzKqFlG1qKhFeLbpkvNtbPabpmO52b3Mk4DxCxEn2ecD2zH1TsO2zkwj92Ejs71OPCrG2af0ki7jqBhGuVf8HMyjcByyAHBGU38KEjphQMo_YpFn2fsyPwdiyi5ZAPx4NmO-COMI_DkCfJoGHCQ0jARLgR9HgkVCfk0cbBue3mm3Tb1vdWzXc7vYabVNzzDdVr_TzR9lNuDO158fP919M3J7dC5iwBOaXswYmHIKBBNpyPMvZQglKCkVVUVyBUnylmU7h1t6V9_vZN8aBOtJ3QIKXpGrB03wivSurerCxf9qRSYr0lsRfA-T3I4-MReN42sfh8ZyvkCa_GUz83lzKkTCD0ulm5ub4t-RSlzEKeOl9TAliCQdG7IOsGnoANWhCXC5jIGEkFRToGrqZu3ovuClbKy5xMNQLpdVpEqW2ak2lMGwXG64AMNaTYWwgoa2PbJs2RjBdiEJvDTwktk0SDVRmHLq-akXBhoszBKP8jDiGoF11CInzW71gMBmZXR62h6dHty7ykm9efyAhnFGeg9Y70s9tO5fzVl6q7kJoxcsXRt8FgvtP9MXQo0mvEDXP9Bl5eq9fGt3nd9bON2A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F041CAD2C-AEDC-4F0E-A33A-14419708ECE9%3Fstore_ref%3DSB_A02338481IEO6G7UV33GS-A09980054VNNWIN2DW0L%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F4KBXHP6%2CB0H5WYYLWY%2CB0F4K7XFHJ%2CB0F4KDDZBQ%2CB0F4KFT1Q4%26lp_query%3DSpeaker%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_bkgd&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+              - generic [ref=f5e259]:
+                - generic [ref=f5e261]:
+                  - link "Luminous Edge" [ref=f5e263] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kE9u00AYxdVWQAkgqixalB1ZZFE6ydiZxE6RVc3YTuImOImdP2031tSeJKap7XombZpFbsCGPUJC3IQzFLHkEBwApUVILHirn97T06fvZfzt73e_fjzOvsCy1D92BgMbtRrD_Ia0vztmUbjwyK3feHNJbN5R-s3BO3S4aw0CZJsyAajdS1Ik15bguoydZzKqFlG1qKhFeLbpkvNtbPabpmO52b3Mk4DxCxEn2ecD2zH1TsO2zkwj92Ejs71OPCrG2af0ki7jqBhGuVf8HMyjcByyAHBGU38KEjphQMo_YpFn2fsyPwdiyi5ZAPx4NmO-COMI_DkCfJoGHCQ0jARLgR9HgkVCfk0cbBue3mm3Tb1vdWzXc7vYabVNzzDdVr_TzR9lNuDO158fP919M3J7dC5iwBOaXswYmHIKBBNpyPMvZQglKCkVVUVyBUnylmU7h1t6V9_vZN8aBOtJ3QIKXpGrB03wivSurerCxf9qRSYr0lsRfA-T3I4-MReN42sfh8ZyvkCa_GUz83lzKkTCD0ulm5ub4t-RSlzEKeOl9TAliCQdG7IOsGnoANWhCXC5jIGEkFRToGrqZu3ovuClbKy5xMNQLpdVpEqW2ak2lMGwXG64AMNaTYWwgoa2PbJs2RjBdiEJvDTwktk0SDVRmHLq-akXBhoszBKP8jDiGoF11CInzW71gMBmZXR62h6dHty7ykm9efyAhnFGeg9Y70s9tO5fzVl6q7kJoxcsXRt8FgvtP9MXQo0mvEDXP9Bl5eq9fGt3nd9bON2A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F041CAD2C-AEDC-4F0E-A33A-14419708ECE9%3Fstore_ref%3DSB_A02338481IEO6G7UV33GS-A09980054VNNWIN2DW0L%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F4KBXHP6%2CB0H5WYYLWY%2CB0F4K7XFHJ%2CB0F4KDDZBQ%2CB0F4KFT1Q4%26lp_query%3DSpeaker%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_logo&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                    - img "Luminous Edge" [ref=f5e265]
+                  - generic [ref=f5e267]:
+                    - link "Luminous Brighter Celebrations" [ref=f5e268] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kE9u00AYxdVWQAkgqixalB1ZZFE6ydiZxE6RVc3YTuImOImdP2031tSeJKap7XombZpFbsCGPUJC3IQzFLHkEBwApUVILHirn97T06fvZfzt73e_fjzOvsCy1D92BgMbtRrD_Ia0vztmUbjwyK3feHNJbN5R-s3BO3S4aw0CZJsyAajdS1Ik15bguoydZzKqFlG1qKhFeLbpkvNtbPabpmO52b3Mk4DxCxEn2ecD2zH1TsO2zkwj92Ejs71OPCrG2af0ki7jqBhGuVf8HMyjcByyAHBGU38KEjphQMo_YpFn2fsyPwdiyi5ZAPx4NmO-COMI_DkCfJoGHCQ0jARLgR9HgkVCfk0cbBue3mm3Tb1vdWzXc7vYabVNzzDdVr_TzR9lNuDO158fP919M3J7dC5iwBOaXswYmHIKBBNpyPMvZQglKCkVVUVyBUnylmU7h1t6V9_vZN8aBOtJ3QIKXpGrB03wivSurerCxf9qRSYr0lsRfA-T3I4-MReN42sfh8ZyvkCa_GUz83lzKkTCD0ulm5ub4t-RSlzEKeOl9TAliCQdG7IOsGnoANWhCXC5jIGEkFRToGrqZu3ovuClbKy5xMNQLpdVpEqW2ak2lMGwXG64AMNaTYWwgoa2PbJs2RjBdiEJvDTwktk0SDVRmHLq-akXBhoszBKP8jDiGoF11CInzW71gMBmZXR62h6dHty7ykm9efyAhnFGeg9Y70s9tO5fzVl6q7kJoxcsXRt8FgvtP9MXQo0mvEDXP9Bl5eq9fGt3nd9bON2A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F041CAD2C-AEDC-4F0E-A33A-14419708ECE9%3Fstore_ref%3DSB_A02338481IEO6G7UV33GS-A09980054VNNWIN2DW0L%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F4KBXHP6%2CB0H5WYYLWY%2CB0F4K7XFHJ%2CB0F4KDDZBQ%2CB0F4KFT1Q4%26lp_query%3DSpeaker%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_hl&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                      - generic [ref=f5e269]:
+                        - generic [ref=f5e270]: Luminous Brighter Celebrations
+                        - generic [aria-hidden] [ref=f5e271]: Luminous Brighter Celebrations
+                    - generic [ref=f5e272]:
+                      - button "Leave feedback on Sponsored ad" [ref=f5e276] [cursor=pointer]: Sponsored
+                      - generic [ref=f5e278]: "|"
+                      - link "Shop Luminous Edge" [ref=f5e280] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kE9u00AYxdVWQAkgqixalB1ZZFE6ydiZxE6RVc3YTuImOImdP2031tSeJKap7XombZpFbsCGPUJC3IQzFLHkEBwApUVILHirn97T06fvZfzt73e_fjzOvsCy1D92BgMbtRrD_Ia0vztmUbjwyK3feHNJbN5R-s3BO3S4aw0CZJsyAajdS1Ik15bguoydZzKqFlG1qKhFeLbpkvNtbPabpmO52b3Mk4DxCxEn2ecD2zH1TsO2zkwj92Ejs71OPCrG2af0ki7jqBhGuVf8HMyjcByyAHBGU38KEjphQMo_YpFn2fsyPwdiyi5ZAPx4NmO-COMI_DkCfJoGHCQ0jARLgR9HgkVCfk0cbBue3mm3Tb1vdWzXc7vYabVNzzDdVr_TzR9lNuDO158fP919M3J7dC5iwBOaXswYmHIKBBNpyPMvZQglKCkVVUVyBUnylmU7h1t6V9_vZN8aBOtJ3QIKXpGrB03wivSurerCxf9qRSYr0lsRfA-T3I4-MReN42sfh8ZyvkCa_GUz83lzKkTCD0ulm5ub4t-RSlzEKeOl9TAliCQdG7IOsGnoANWhCXC5jIGEkFRToGrqZu3ovuClbKy5xMNQLpdVpEqW2ak2lMGwXG64AMNaTYWwgoa2PbJs2RjBdiEJvDTwktk0SDVRmHLq-akXBhoszBKP8jDiGoF11CInzW71gMBmZXR62h6dHty7ykm9efyAhnFGeg9Y70s9tO5fzVl6q7kJoxcsXRt8FgvtP9MXQo0mvEDXP9Bl5eq9fGt3nd9bON2A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F041CAD2C-AEDC-4F0E-A33A-14419708ECE9%3Fstore_ref%3DSB_A02338481IEO6G7UV33GS-A09980054VNNWIN2DW0L%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F4KBXHP6%2CB0H5WYYLWY%2CB0F4K7XFHJ%2CB0F4KDDZBQ%2CB0F4KFT1Q4%26lp_query%3DSpeaker%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_cta&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                        - generic [ref=f5e283]:
+                          - text: Shop Luminous
+                          - generic [ref=f5e284]: Edge
+                - group [ref=f5e287]:
+                  - generic [ref=f5e289]:
+                    - group [ref=f5e291]:
+                      - list [ref=f5e292]:
+                        - listitem [ref=f5e293]:
+                          - generic [ref=f5e295]:
+                            - link [aria-hidden] [ref=f5e296] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbFVHjhsOu4SYHDpiBdnZoKabZdNoudMECBcxmL820M0BdaEtn-LMceAMvmnjz5pv4DGs8-hA-gPFPTPxOv-Q7_JKvEOa_3v349qD41IDy-NKbTFzUbb8p5-TqyZTF0c7Ht2H75RK7vK-OO5PXqHXiTChybYgB6g3TDEFtDzZnhvcYIqWGlJrarEnX90Y4yBv2uGN7zqh4WnhIGb8RSVp8MnE92-y3XefatkrvcoX8L-MTMS0-IkuyT-JaFJee8wCs42gaMQo4I1k4BymZMSCX77PYd9wq5AEQc7ZkFITJYsFCESUx-HsCQpJRDlISxYJlIExiwWIBX2DPcC3f7Pd6tjl2-u7IHw0Mr9uzfcsedcf9Qfm8kJOOP39__-nui1U6JWuRAJ6S7GbBwJwTIJjIIl5-BiVJlmS10Wwi2EAyPHJcr3VkDsxqv_jKwoaZXjhANQ549YeZccDDjaPsRsb_HPDsgIcHbPwes9KxObN37ctNaETWfr1DOvyYK3zIzYVIeate3263tX-R6rO0TrZ1WsfSBeriq85AOU-pn1E_XcxppovKnBM_zPyI6lJlFVFdVjVVUs8UCCs802UgAw3JLGANDVDYCADSqAQCKCMgwzBsBIoSatK0Eukk5RWSsalO9o3VW3jrDryfCcewzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KBXHP6%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_0_bkgd&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                            - link [ref=f5e298] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbFVHjhsOu4SYHDpiBdnZoKabZdNoudMECBcxmL820M0BdaEtn-LMceAMvmnjz5pv4DGs8-hA-gPFPTPxOv-Q7_JKvEOa_3v349qD41IDy-NKbTFzUbb8p5-TqyZTF0c7Ht2H75RK7vK-OO5PXqHXiTChybYgB6g3TDEFtDzZnhvcYIqWGlJrarEnX90Y4yBv2uGN7zqh4WnhIGb8RSVp8MnE92-y3XefatkrvcoX8L-MTMS0-IkuyT-JaFJee8wCs42gaMQo4I1k4BymZMSCX77PYd9wq5AEQc7ZkFITJYsFCESUx-HsCQpJRDlISxYJlIExiwWIBX2DPcC3f7Pd6tjl2-u7IHw0Mr9uzfcsedcf9Qfm8kJOOP39__-nui1U6JWuRAJ6S7GbBwJwTIJjIIl5-BiVJlmS10Wwi2EAyPHJcr3VkDsxqv_jKwoaZXjhANQ549YeZccDDjaPsRsb_HPDsgIcHbPwes9KxObN37ctNaETWfr1DOvyYK3zIzYVIeate3263tX-R6rO0TrZ1WsfSBeriq85AOU-pn1E_XcxppovKnBM_zPyI6lJlFVFdVjVVUs8UCCs802UgAw3JLGANDVDYCADSqAQCKCMgwzBsBIoSatK0Eukk5RWSsalO9o3VW3jrDryfCcewzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KBXHP6%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_0_img&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                              - img "Luminous Edge GO 1500 Portable Power Station + In-Built Bluetooth Speaker | 1200W Output | 1120 Wh | Powers Multiple Devices | 90 min Fast Charging | 90W Audio System | 2 Mics Available | 5 Y Warranty" [ref=f5e301]
+                            - generic [ref=f5e303]:
+                              - link [aria-hidden] [ref=f5e304] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbFVHjhsOu4SYHDpiBdnZoKabZdNoudMECBcxmL820M0BdaEtn-LMceAMvmnjz5pv4DGs8-hA-gPFPTPxOv-Q7_JKvEOa_3v349qD41IDy-NKbTFzUbb8p5-TqyZTF0c7Ht2H75RK7vK-OO5PXqHXiTChybYgB6g3TDEFtDzZnhvcYIqWGlJrarEnX90Y4yBv2uGN7zqh4WnhIGb8RSVp8MnE92-y3XefatkrvcoX8L-MTMS0-IkuyT-JaFJee8wCs42gaMQo4I1k4BymZMSCX77PYd9wq5AEQc7ZkFITJYsFCESUx-HsCQpJRDlISxYJlIExiwWIBX2DPcC3f7Pd6tjl2-u7IHw0Mr9uzfcsedcf9Qfm8kJOOP39__-nui1U6JWuRAJ6S7GbBwJwTIJjIIl5-BiVJlmS10Wwi2EAyPHJcr3VkDsxqv_jKwoaZXjhANQ549YeZccDDjaPsRsb_HPDsgIcHbPwes9KxObN37ctNaETWfr1DOvyYK3zIzYVIeate3263tX-R6rO0TrZ1WsfSBeriq85AOU-pn1E_XcxppovKnBM_zPyI6lJlFVFdVjVVUs8UCCs802UgAw3JLGANDVDYCADSqAQCKCMgwzBsBIoSatK0Eukk5RWSsalO9o3VW3jrDryfCcewzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KBXHP6%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_0_bkgd&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                              - link "Luminous Edge GO 1500 Portable Power Station + In-Built Bluetooth Speaker | 1200W Output | 1120 Wh | Powers Multiple Devices | 90 min Fast Charging | 90W Audio System | 2 Mics Available | 5 Y Warranty" [ref=f5e307] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbFVHjhsOu4SYHDpiBdnZoKabZdNoudMECBcxmL820M0BdaEtn-LMceAMvmnjz5pv4DGs8-hA-gPFPTPxOv-Q7_JKvEOa_3v349qD41IDy-NKbTFzUbb8p5-TqyZTF0c7Ht2H75RK7vK-OO5PXqHXiTChybYgB6g3TDEFtDzZnhvcYIqWGlJrarEnX90Y4yBv2uGN7zqh4WnhIGb8RSVp8MnE92-y3XefatkrvcoX8L-MTMS0-IkuyT-JaFJee8wCs42gaMQo4I1k4BymZMSCX77PYd9wq5AEQc7ZkFITJYsFCESUx-HsCQpJRDlISxYJlIExiwWIBX2DPcC3f7Pd6tjl2-u7IHw0Mr9uzfcsedcf9Qfm8kJOOP39__-nui1U6JWuRAJ6S7GbBwJwTIJjIIl5-BiVJlmS10Wwi2EAyPHJcr3VkDsxqv_jKwoaZXjhANQ549YeZccDDjaPsRsb_HPDsgIcHbPwes9KxObN37ctNaETWfr1DOvyYK3zIzYVIeate3263tX-R6rO0TrZ1WsfSBeriq85AOU-pn1E_XcxppovKnBM_zPyI6lJlFVFdVjVVUs8UCCs802UgAw3JLGANDVDYCADSqAQCKCMgwzBsBIoSatK0Eukk5RWSsalO9o3VW3jrDryfCcewzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KBXHP6%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_0_title&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                                - generic [ref=f5e308]:
+                                  - generic [ref=f5e309]: Luminous Edge GO 1500 Portable Power Station + In-Built Bluetooth Speaker | 1200W Output | 1120 Wh | Powers Multiple Devices | 90 min Fast Charging | 90W Audio System | 2 Mics Available | 5 Y Warranty
+                                  - generic [aria-hidden] [ref=f5e310]: Luminous Edge GO 1500 Portable Power Station + In-…
+                              - link "Rated 4.4 out of 5 stars by 8 reviews. Go to review section." [ref=f5e311] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbFVHjhsOu4SYHDpiBdnZoKabZdNoudMECBcxmL820M0BdaEtn-LMceAMvmnjz5pv4DGs8-hA-gPFPTPxOv-Q7_JKvEOa_3v349qD41IDy-NKbTFzUbb8p5-TqyZTF0c7Ht2H75RK7vK-OO5PXqHXiTChybYgB6g3TDEFtDzZnhvcYIqWGlJrarEnX90Y4yBv2uGN7zqh4WnhIGb8RSVp8MnE92-y3XefatkrvcoX8L-MTMS0-IkuyT-JaFJee8wCs42gaMQo4I1k4BymZMSCX77PYd9wq5AEQc7ZkFITJYsFCESUx-HsCQpJRDlISxYJlIExiwWIBX2DPcC3f7Pd6tjl2-u7IHw0Mr9uzfcsedcf9Qfm8kJOOP39__-nui1U6JWuRAJ6S7GbBwJwTIJjIIl5-BiVJlmS10Wwi2EAyPHJcr3VkDsxqv_jKwoaZXjhANQ549YeZccDDjaPsRsb_HPDsgIcHbPwes9KxObN37ctNaETWfr1DOvyYK3zIzYVIeate3263tX-R6rO0TrZ1WsfSBeriq85AOU-pn1E_XcxppovKnBM_zPyI6lJlFVFdVjVVUs8UCCs802UgAw3JLGANDVDYCADSqAQCKCMgwzBsBIoSatK0Eukk5RWSsalO9o3VW3jrDryfCcewzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KBXHP6%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_0_rating&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab#customerReviews
+                                - generic [ref=f5e312]:
+                                  - generic [ref=f5e313]: "4.4"
+                                  - generic [ref=f5e314]: 4.4 out of 5 stars.
+                                  - generic [ref=f5e316]: (8)
+                              - link "₹1,01,559.00" [ref=f5e318] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbFVHjhsOu4SYHDpiBdnZoKabZdNoudMECBcxmL820M0BdaEtn-LMceAMvmnjz5pv4DGs8-hA-gPFPTPxOv-Q7_JKvEOa_3v349qD41IDy-NKbTFzUbb8p5-TqyZTF0c7Ht2H75RK7vK-OO5PXqHXiTChybYgB6g3TDEFtDzZnhvcYIqWGlJrarEnX90Y4yBv2uGN7zqh4WnhIGb8RSVp8MnE92-y3XefatkrvcoX8L-MTMS0-IkuyT-JaFJee8wCs42gaMQo4I1k4BymZMSCX77PYd9wq5AEQc7ZkFITJYsFCESUx-HsCQpJRDlISxYJlIExiwWIBX2DPcC3f7Pd6tjl2-u7IHw0Mr9uzfcsedcf9Qfm8kJOOP39__-nui1U6JWuRAJ6S7GbBwJwTIJjIIl5-BiVJlmS10Wwi2EAyPHJcr3VkDsxqv_jKwoaZXjhANQ549YeZccDDjaPsRsb_HPDsgIcHbPwes9KxObN37ctNaETWfr1DOvyYK3zIzYVIeate3263tX-R6rO0TrZ1WsfSBeriq85AOU-pn1E_XcxppovKnBM_zPyI6lJlFVFdVjVVUs8UCCs802UgAw3JLGANDVDYCADSqAQCKCMgwzBsBIoSatK0Eukk5RWSsalO9o3VW3jrDryfCcewzg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KBXHP6%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_0_price&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                                - generic [ref=f5e320]:
+                                  - generic [ref=f5e321]: ₹1,01,559.00
+                                  - generic [aria-hidden] [ref=f5e322]:
+                                    - text: ₹
+                                    - generic [ref=f5e323]:
+                                      - text: 1,01,559
+                                      - generic [ref=f5e324]: .
+                                    - text: "00"
+                              - generic [ref=f5e325]: "M.R.P: ₹2,07,000.00"
+                        - listitem [ref=f5e328]:
+                          - generic [ref=f5e330]:
+                            - link [aria-hidden] [ref=f5e331] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MblUWNGw67hpscOGCGtrNTCphm05YKXbBAC27YSzPtDG1dKKUz_FkOvIEXTbx58018hjUefQgfwPgnJn6nX_IdfslXCPJf7358e1B8okFpfOlMJjbqdd6Uc1L1dEaTeOfpt0HnxUK32UAZdyevUevUmhBkm1AHqD9KMwSbe7A515xHENVrqF5TGjXx-p6r-3nNHHdNx3KLZ4WHhLIbvkyLjye2YxqDjm1dm-3Su1wh_8t4mM-Kx3iB98ukFielZ8wH6ySexZQARnEWRCDFIQVS-T5NPMuuQuYDHtEFJSBYzuc04PEyAX9PQIAzwkCK44TTDATLhNOEw-e6o9ltzxj0-6Yxtga267lDzen1Ta9tur3xYFi-KOTEk8_f33-6-9IuneE1XwKW4uxmTkHEMOCUZzErP4WiKImSIjcaCMpIgkeW7bSOjKFRHRRftnXNSF9ZQNEO-uoPoXbQRxurvnO1_zno4UEfHXTt9whLJ0Zo7jqXm0CL2_v1DqnwY67wIRdxnrKWIGy329q_SEKYCngrEEEXu_LVdNq_ml6kxMuIl84jkqm8EjHsBZkXE1WsrGKiSkpTEZXzOoQVlqkSgKCJJOpTuQkIlH2AmkQEPpQQkGAQyH69HjTFWSVWccoqOKMzFe_l1Vt4aw-dny6dsSQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5WYYLWY%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_1_bkgd&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                            - link [ref=f5e333] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MblUWNGw67hpscOGCGtrNTCphm05YKXbBAC27YSzPtDG1dKKUz_FkOvIEXTbx58018hjUefQgfwPgnJn6nX_IdfslXCPJf7358e1B8okFpfOlMJjbqdd6Uc1L1dEaTeOfpt0HnxUK32UAZdyevUevUmhBkm1AHqD9KMwSbe7A515xHENVrqF5TGjXx-p6r-3nNHHdNx3KLZ4WHhLIbvkyLjye2YxqDjm1dm-3Su1wh_8t4mM-Kx3iB98ukFielZ8wH6ySexZQARnEWRCDFIQVS-T5NPMuuQuYDHtEFJSBYzuc04PEyAX9PQIAzwkCK44TTDATLhNOEw-e6o9ltzxj0-6Yxtga267lDzen1Ta9tur3xYFi-KOTEk8_f33-6-9IuneE1XwKW4uxmTkHEMOCUZzErP4WiKImSIjcaCMpIgkeW7bSOjKFRHRRftnXNSF9ZQNEO-uoPoXbQRxurvnO1_zno4UEfHXTt9whLJ0Zo7jqXm0CL2_v1DqnwY67wIRdxnrKWIGy329q_SEKYCngrEEEXu_LVdNq_ml6kxMuIl84jkqm8EjHsBZkXE1WsrGKiSkpTEZXzOoQVlqkSgKCJJOpTuQkIlH2AmkQEPpQQkGAQyH69HjTFWSVWccoqOKMzFe_l1Vt4aw-dny6dsSQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5WYYLWY%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_1_img&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                              - img "Luminous Edge Go Soundbox 1100 Portable Power Station| Built-In 90W Speaker, Woofer, 1 Wireless Mic, SOS Light, 08 Ports, 470.4Wh LiFePO4 Battery 10 Yrs Life| 500W AC Output, 5Yrs Replacement Warranty" [ref=f5e336]
+                            - generic [ref=f5e338]:
+                              - link [aria-hidden] [ref=f5e339] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MblUWNGw67hpscOGCGtrNTCphm05YKXbBAC27YSzPtDG1dKKUz_FkOvIEXTbx58018hjUefQgfwPgnJn6nX_IdfslXCPJf7358e1B8okFpfOlMJjbqdd6Uc1L1dEaTeOfpt0HnxUK32UAZdyevUevUmhBkm1AHqD9KMwSbe7A515xHENVrqF5TGjXx-p6r-3nNHHdNx3KLZ4WHhLIbvkyLjye2YxqDjm1dm-3Su1wh_8t4mM-Kx3iB98ukFielZ8wH6ySexZQARnEWRCDFIQVS-T5NPMuuQuYDHtEFJSBYzuc04PEyAX9PQIAzwkCK44TTDATLhNOEw-e6o9ltzxj0-6Yxtga267lDzen1Ta9tur3xYFi-KOTEk8_f33-6-9IuneE1XwKW4uxmTkHEMOCUZzErP4WiKImSIjcaCMpIgkeW7bSOjKFRHRRftnXNSF9ZQNEO-uoPoXbQRxurvnO1_zno4UEfHXTt9whLJ0Zo7jqXm0CL2_v1DqnwY67wIRdxnrKWIGy329q_SEKYCngrEEEXu_LVdNq_ml6kxMuIl84jkqm8EjHsBZkXE1WsrGKiSkpTEZXzOoQVlqkSgKCJJOpTuQkIlH2AmkQEPpQQkGAQyH69HjTFWSVWccoqOKMzFe_l1Vt4aw-dny6dsSQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5WYYLWY%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_1_bkgd&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                              - link "Luminous Edge Go Soundbox 1100 Portable Power Station| Built-In 90W Speaker, Woofer, 1 Wireless Mic, SOS Light, 08 Ports, 470.4Wh LiFePO4 Battery 10 Yrs Life| 500W AC Output, 5Yrs Replacement Warranty" [ref=f5e342] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MblUWNGw67hpscOGCGtrNTCphm05YKXbBAC27YSzPtDG1dKKUz_FkOvIEXTbx58018hjUefQgfwPgnJn6nX_IdfslXCPJf7358e1B8okFpfOlMJjbqdd6Uc1L1dEaTeOfpt0HnxUK32UAZdyevUevUmhBkm1AHqD9KMwSbe7A515xHENVrqF5TGjXx-p6r-3nNHHdNx3KLZ4WHhLIbvkyLjye2YxqDjm1dm-3Su1wh_8t4mM-Kx3iB98ukFielZ8wH6ySexZQARnEWRCDFIQVS-T5NPMuuQuYDHtEFJSBYzuc04PEyAX9PQIAzwkCK44TTDATLhNOEw-e6o9ltzxj0-6Yxtga267lDzen1Ta9tur3xYFi-KOTEk8_f33-6-9IuneE1XwKW4uxmTkHEMOCUZzErP4WiKImSIjcaCMpIgkeW7bSOjKFRHRRftnXNSF9ZQNEO-uoPoXbQRxurvnO1_zno4UEfHXTt9whLJ0Zo7jqXm0CL2_v1DqnwY67wIRdxnrKWIGy329q_SEKYCngrEEEXu_LVdNq_ml6kxMuIl84jkqm8EjHsBZkXE1WsrGKiSkpTEZXzOoQVlqkSgKCJJOpTuQkIlH2AmkQEPpQQkGAQyH69HjTFWSVWccoqOKMzFe_l1Vt4aw-dny6dsSQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5WYYLWY%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_1_title&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                                - generic [ref=f5e343]:
+                                  - generic [ref=f5e344]: Luminous Edge Go Soundbox 1100 Portable Power Station| Built-In 90W Speaker, Woofer, 1 Wireless Mic, SOS Light, 08 Ports, 470.4Wh LiFePO4 Battery 10 Yrs Life| 500W AC Output, 5Yrs Replacement Warranty
+                                  - generic [aria-hidden] [ref=f5e345]: Luminous Edge Go Soundbox 1100 Portable Power Station…
+                              - link "₹54,999.00" [ref=f5e347] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MblUWNGw67hpscOGCGtrNTCphm05YKXbBAC27YSzPtDG1dKKUz_FkOvIEXTbx58018hjUefQgfwPgnJn6nX_IdfslXCPJf7358e1B8okFpfOlMJjbqdd6Uc1L1dEaTeOfpt0HnxUK32UAZdyevUevUmhBkm1AHqD9KMwSbe7A515xHENVrqF5TGjXx-p6r-3nNHHdNx3KLZ4WHhLIbvkyLjye2YxqDjm1dm-3Su1wh_8t4mM-Kx3iB98ukFielZ8wH6ySexZQARnEWRCDFIQVS-T5NPMuuQuYDHtEFJSBYzuc04PEyAX9PQIAzwkCK44TTDATLhNOEw-e6o9ltzxj0-6Yxtga267lDzen1Ta9tur3xYFi-KOTEk8_f33-6-9IuneE1XwKW4uxmTkHEMOCUZzErP4WiKImSIjcaCMpIgkeW7bSOjKFRHRRftnXNSF9ZQNEO-uoPoXbQRxurvnO1_zno4UEfHXTt9whLJ0Zo7jqXm0CL2_v1DqnwY67wIRdxnrKWIGy329q_SEKYCngrEEEXu_LVdNq_ml6kxMuIl84jkqm8EjHsBZkXE1WsrGKiSkpTEZXzOoQVlqkSgKCJJOpTuQkIlH2AmkQEPpQQkGAQyH69HjTFWSVWccoqOKMzFe_l1Vt4aw-dny6dsSQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5WYYLWY%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_1_price&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                                - generic [ref=f5e349]:
+                                  - generic [ref=f5e350]: ₹54,999.00
+                                  - generic [aria-hidden] [ref=f5e351]:
+                                    - text: ₹
+                                    - generic [ref=f5e352]:
+                                      - text: 54,999
+                                      - generic [ref=f5e353]: .
+                                    - text: "00"
+                              - generic [ref=f5e354]: "M.R.P: ₹1,09,990.00"
+                        - listitem [aria-hidden] [ref=f5e357]:
+                          - generic [ref=f5e359]:
+                            - link [aria-hidden] [ref=f5e360] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWGAObQ-nFDDNpDeggC0UMJPZNKc9B1oHSuk5XIYFb-BGE3fufBOfYYxLH8IHMF5i4rf6k2_xJ18-PP169-Pbg8JTDUqTnjedOqjfeVPKSZXzGU3iva_fhp2XS91hrjLpTl-j1rk9JcixoA7QYJRmCDYPYFvTvMcQ1auoXlUaVfH63lgPTjVr0rU8e1y4yD8klN3wVVp4MnU8y3A7jn1tmcV3ufzpL-NjPis8wkt8WCXVOCk-ZwHYJPEspgQwirMwAimeUyCV7tPEt50KZAHgEV1SAsLVYkFDHq8S8PcEhDgjDKQ4TjjNQLhKOE04fKF7mmP6hjsYWMbEdp2xPx5qXn9g-aY17k_cYekynxPPPn9__-nui1m8wBu-AizF2c2CgohhwCnPYlZ6BkVREiVFbjQQlJEET2zHa50YQ6PiFl6ZumakbRso2lFf_2GuHfXR1q7vx9r_HPX5UR8dde33mBfPjLm17_S2oRabh80eqfBjLv8hF3GespYg7Ha76r9IwjwV8E4ggi62UV-5and7lynxM-Kni4hkKi9HDPth5sdEFcvrmKiS0lREpVaHsMwyVQI10EQSDajcBATKAUBNIoIASghIMAzloF4Pm-KsHKs4ZWWc0ZmKD_L6Lbx1ht5PCZuwzw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4K7XFHJ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_2_bkgd&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                            - link [ref=f5e362] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWGAObQ-nFDDNpDeggC0UMJPZNKc9B1oHSuk5XIYFb-BGE3fufBOfYYxLH8IHMF5i4rf6k2_xJ18-PP169-Pbg8JTDUqTnjedOqjfeVPKSZXzGU3iva_fhp2XS91hrjLpTl-j1rk9JcixoA7QYJRmCDYPYFvTvMcQ1auoXlUaVfH63lgPTjVr0rU8e1y4yD8klN3wVVp4MnU8y3A7jn1tmcV3ufzpL-NjPis8wkt8WCXVOCk-ZwHYJPEspgQwirMwAimeUyCV7tPEt50KZAHgEV1SAsLVYkFDHq8S8PcEhDgjDKQ4TjjNQLhKOE04fKF7mmP6hjsYWMbEdp2xPx5qXn9g-aY17k_cYekynxPPPn9__-nui1m8wBu-AizF2c2CgohhwCnPYlZ6BkVREiVFbjQQlJEET2zHa50YQ6PiFl6ZumakbRso2lFf_2GuHfXR1q7vx9r_HPX5UR8dde33mBfPjLm17_S2oRabh80eqfBjLv8hF3GespYg7Ha76r9IwjwV8E4ggi62UV-5and7lynxM-Kni4hkKi9HDPth5sdEFcvrmKiS0lREpVaHsMwyVQI10EQSDajcBATKAUBNIoIASghIMAzloF4Pm-KsHKs4ZWWc0ZmKD_L6Lbx1ht5PCZuwzw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4K7XFHJ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_2_img&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                            - generic [ref=f5e367]:
+                              - link [aria-hidden] [ref=f5e368] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWGAObQ-nFDDNpDeggC0UMJPZNKc9B1oHSuk5XIYFb-BGE3fufBOfYYxLH8IHMF5i4rf6k2_xJ18-PP169-Pbg8JTDUqTnjedOqjfeVPKSZXzGU3iva_fhp2XS91hrjLpTl-j1rk9JcixoA7QYJRmCDYPYFvTvMcQ1auoXlUaVfH63lgPTjVr0rU8e1y4yD8klN3wVVp4MnU8y3A7jn1tmcV3ufzpL-NjPis8wkt8WCXVOCk-ZwHYJPEspgQwirMwAimeUyCV7tPEt50KZAHgEV1SAsLVYkFDHq8S8PcEhDgjDKQ4TjjNQLhKOE04fKF7mmP6hjsYWMbEdp2xPx5qXn9g-aY17k_cYekynxPPPn9__-nui1m8wBu-AizF2c2CgohhwCnPYlZ6BkVREiVFbjQQlJEET2zHa50YQ6PiFl6ZumakbRso2lFf_2GuHfXR1q7vx9r_HPX5UR8dde33mBfPjLm17_S2oRabh80eqfBjLv8hF3GespYg7Ha76r9IwjwV8E4ggi62UV-5and7lynxM-Kni4hkKi9HDPth5sdEFcvrmKiS0lREpVaHsMwyVQI10EQSDajcBATKAUBNIoIASghIMAzloF4Pm-KsHKs4ZWWc0ZmKD_L6Lbx1ht5PCZuwzw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4K7XFHJ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_2_bkgd&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                              - link [ref=f5e371] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWGAObQ-nFDDNpDeggC0UMJPZNKc9B1oHSuk5XIYFb-BGE3fufBOfYYxLH8IHMF5i4rf6k2_xJ18-PP169-Pbg8JTDUqTnjedOqjfeVPKSZXzGU3iva_fhp2XS91hrjLpTl-j1rk9JcixoA7QYJRmCDYPYFvTvMcQ1auoXlUaVfH63lgPTjVr0rU8e1y4yD8klN3wVVp4MnU8y3A7jn1tmcV3ufzpL-NjPis8wkt8WCXVOCk-ZwHYJPEspgQwirMwAimeUyCV7tPEt50KZAHgEV1SAsLVYkFDHq8S8PcEhDgjDKQ4TjjNQLhKOE04fKF7mmP6hjsYWMbEdp2xPx5qXn9g-aY17k_cYekynxPPPn9__-nui1m8wBu-AizF2c2CgohhwCnPYlZ6BkVREiVFbjQQlJEET2zHa50YQ6PiFl6ZumakbRso2lFf_2GuHfXR1q7vx9r_HPX5UR8dde33mBfPjLm17_S2oRabh80eqfBjLv8hF3GespYg7Ha76r9IwjwV8E4ggi62UV-5and7lynxM-Kni4hkKi9HDPth5sdEFcvrmKiS0lREpVaHsMwyVQI10EQSDajcBATKAUBNIoIASghIMAzloF4Pm-KsHKs4ZWWc0ZmKD_L6Lbx1ht5PCZuwzw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4K7XFHJ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_2_title&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                                - generic [ref=f5e372]:
+                                  - generic [ref=f5e373]: Luminous Edge GO P1200 Portable Power Station | 800W Output | 864 Wh | Fast Charging | Powers Multiple Devices | for Campers, Outdoor Shoot, Travel, Outdoor Parties, & Home Back-up | 5 Year Warranty
+                                  - generic [aria-hidden] [ref=f5e374]: Luminous Edge GO P1200 Portable Power Station | 800…
+                              - link [ref=f5e375] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWGAObQ-nFDDNpDeggC0UMJPZNKc9B1oHSuk5XIYFb-BGE3fufBOfYYxLH8IHMF5i4rf6k2_xJ18-PP169-Pbg8JTDUqTnjedOqjfeVPKSZXzGU3iva_fhp2XS91hrjLpTl-j1rk9JcixoA7QYJRmCDYPYFvTvMcQ1auoXlUaVfH63lgPTjVr0rU8e1y4yD8klN3wVVp4MnU8y3A7jn1tmcV3ufzpL-NjPis8wkt8WCXVOCk-ZwHYJPEspgQwirMwAimeUyCV7tPEt50KZAHgEV1SAsLVYkFDHq8S8PcEhDgjDKQ4TjjNQLhKOE04fKF7mmP6hjsYWMbEdp2xPx5qXn9g-aY17k_cYekynxPPPn9__-nui1m8wBu-AizF2c2CgohhwCnPYlZ6BkVREiVFbjQQlJEET2zHa50YQ6PiFl6ZumakbRso2lFf_2GuHfXR1q7vx9r_HPX5UR8dde33mBfPjLm17_S2oRabh80eqfBjLv8hF3GespYg7Ha76r9IwjwV8E4ggi62UV-5and7lynxM-Kni4hkKi9HDPth5sdEFcvrmKiS0lREpVaHsMwyVQI10EQSDajcBATKAUBNIoIASghIMAzloF4Pm-KsHKs4ZWWc0ZmKD_L6Lbx1ht5PCZuwzw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4K7XFHJ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_2_rating&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab#customerReviews
+                                - generic [ref=f5e376]:
+                                  - generic [ref=f5e377]: "4.4"
+                                  - generic [ref=f5e378]: 4.4 out of 5 stars.
+                                  - generic [ref=f5e380]: (4)
+                              - link [ref=f5e382] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWGAObQ-nFDDNpDeggC0UMJPZNKc9B1oHSuk5XIYFb-BGE3fufBOfYYxLH8IHMF5i4rf6k2_xJ18-PP169-Pbg8JTDUqTnjedOqjfeVPKSZXzGU3iva_fhp2XS91hrjLpTl-j1rk9JcixoA7QYJRmCDYPYFvTvMcQ1auoXlUaVfH63lgPTjVr0rU8e1y4yD8klN3wVVp4MnU8y3A7jn1tmcV3ufzpL-NjPis8wkt8WCXVOCk-ZwHYJPEspgQwirMwAimeUyCV7tPEt50KZAHgEV1SAsLVYkFDHq8S8PcEhDgjDKQ4TjjNQLhKOE04fKF7mmP6hjsYWMbEdp2xPx5qXn9g-aY17k_cYekynxPPPn9__-nui1m8wBu-AizF2c2CgohhwCnPYlZ6BkVREiVFbjQQlJEET2zHa50YQ6PiFl6ZumakbRso2lFf_2GuHfXR1q7vx9r_HPX5UR8dde33mBfPjLm17_S2oRabh80eqfBjLv8hF3GespYg7Ha76r9IwjwV8E4ggi62UV-5and7lynxM-Kni4hkKi9HDPth5sdEFcvrmKiS0lREpVaHsMwyVQI10EQSDajcBATKAUBNIoIASghIMAzloF4Pm-KsHKs4ZWWc0ZmKD_L6Lbx1ht5PCZuwzw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4K7XFHJ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_2_price&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                                - generic [ref=f5e384]:
+                                  - generic [ref=f5e385]: ₹60,979.00
+                                  - generic [aria-hidden] [ref=f5e386]:
+                                    - text: ₹
+                                    - generic [ref=f5e387]:
+                                      - text: 60,979
+                                      - generic [ref=f5e388]: .
+                                    - text: "00"
+                              - generic [ref=f5e389]: "M.R.P: ₹1,38,000.00"
+                        - listitem [aria-hidden] [ref=f5e392]:
+                          - generic [ref=f5e394]:
+                            - link [aria-hidden] [ref=f5e395] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbdUWNGw67hpscOGCGtrMDpZhm02m7bBcsUMADl2baGUpdaEtn-LMceAMvmnjz5pv4DGs8-hA-gPFPTPxOv-Q7_JKvGB5_vfvx7UHpqQGV8bU3mbio23lTKSi10xlL4p2Pb8POyyV2eV8dX01eo_apM6HItSEGqDfMcgS1PdicG95jiJp11Kyrrbo8vTfCwbFhj69szxmVzooPKeM3Is1KTyauZ5v9jutMbav8rlA8_mV8ImalR2RJ9mlSj5Pycx6AdRLPYkYBZyQP5yAjEQNK5T5LfMetQR4AMWdLRkGYLhYsFHGagL8nICQ55SAjcSJYDsI0ESwR8AX2DNfyzX6vZ5tjp--O_NHA8Lo927fsUXfcH1QuigX55PP395_uvljlM7IWKeAZyW8WDMw5AYKJPOaVZ1CWFVlRG60Wgg2kwCPH9dpH5sCs9UuvLGyY2aUDVOOAV3-IjAMebpzmbmT8zwFHBzw8YOP3iMonZmTvOteb0Iit_XqHdPixUPxQmAuR8bYkbbfb-r9IUpRJZCtRCcuXqGtZUzy8yKifUz9bzGmui-qcEz_M_ZjqcnUVU11RNVVWz5sQVnmuKwABDSksYA0NUNgIANKoDAKoIKDAMGwEzWaoybNqrJOMV0nOZjrZN1Zv4a078H4CD9mw3g&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KDDZBQ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-4-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_3_bkgd&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                            - link [ref=f5e397] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbdUWNGw67hpscOGCGtrMDpZhm02m7bBcsUMADl2baGUpdaEtn-LMceAMvmnjz5pv4DGs8-hA-gPFPTPxOv-Q7_JKvGB5_vfvx7UHpqQGV8bU3mbio23lTKSi10xlL4p2Pb8POyyV2eV8dX01eo_apM6HItSEGqDfMcgS1PdicG95jiJp11Kyrrbo8vTfCwbFhj69szxmVzooPKeM3Is1KTyauZ5v9jutMbav8rlA8_mV8ImalR2RJ9mlSj5Pycx6AdRLPYkYBZyQP5yAjEQNK5T5LfMetQR4AMWdLRkGYLhYsFHGagL8nICQ55SAjcSJYDsI0ESwR8AX2DNfyzX6vZ5tjp--O_NHA8Lo927fsUXfcH1QuigX55PP395_uvljlM7IWKeAZyW8WDMw5AYKJPOaVZ1CWFVlRG60Wgg2kwCPH9dpH5sCs9UuvLGyY2aUDVOOAV3-IjAMebpzmbmT8zwFHBzw8YOP3iMonZmTvOteb0Iit_XqHdPixUPxQmAuR8bYkbbfb-r9IUpRJZCtRCcuXqGtZUzy8yKifUz9bzGmui-qcEz_M_ZjqcnUVU11RNVVWz5sQVnmuKwABDSksYA0NUNgIANKoDAKoIKDAMGwEzWaoybNqrJOMV0nOZjrZN1Zv4a078H4CD9mw3g&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KDDZBQ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-4-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_3_img&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                            - generic [ref=f5e402]:
+                              - link [aria-hidden] [ref=f5e403] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbdUWNGw67hpscOGCGtrMDpZhm02m7bBcsUMADl2baGUpdaEtn-LMceAMvmnjz5pv4DGs8-hA-gPFPTPxOv-Q7_JKvGB5_vfvx7UHpqQGV8bU3mbio23lTKSi10xlL4p2Pb8POyyV2eV8dX01eo_apM6HItSEGqDfMcgS1PdicG95jiJp11Kyrrbo8vTfCwbFhj69szxmVzooPKeM3Is1KTyauZ5v9jutMbav8rlA8_mV8ImalR2RJ9mlSj5Pycx6AdRLPYkYBZyQP5yAjEQNK5T5LfMetQR4AMWdLRkGYLhYsFHGagL8nICQ55SAjcSJYDsI0ESwR8AX2DNfyzX6vZ5tjp--O_NHA8Lo927fsUXfcH1QuigX55PP395_uvljlM7IWKeAZyW8WDMw5AYKJPOaVZ1CWFVlRG60Wgg2kwCPH9dpH5sCs9UuvLGyY2aUDVOOAV3-IjAMebpzmbmT8zwFHBzw8YOP3iMonZmTvOteb0Iit_XqHdPixUPxQmAuR8bYkbbfb-r9IUpRJZCtRCcuXqGtZUzy8yKifUz9bzGmui-qcEz_M_ZjqcnUVU11RNVVWz5sQVnmuKwABDSksYA0NUNgIANKoDAKoIKDAMGwEzWaoybNqrJOMV0nOZjrZN1Zv4a078H4CD9mw3g&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KDDZBQ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-4-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_3_bkgd&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                              - link [ref=f5e406] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbdUWNGw67hpscOGCGtrMDpZhm02m7bBcsUMADl2baGUpdaEtn-LMceAMvmnjz5pv4DGs8-hA-gPFPTPxOv-Q7_JKvGB5_vfvx7UHpqQGV8bU3mbio23lTKSi10xlL4p2Pb8POyyV2eV8dX01eo_apM6HItSEGqDfMcgS1PdicG95jiJp11Kyrrbo8vTfCwbFhj69szxmVzooPKeM3Is1KTyauZ5v9jutMbav8rlA8_mV8ImalR2RJ9mlSj5Pycx6AdRLPYkYBZyQP5yAjEQNK5T5LfMetQR4AMWdLRkGYLhYsFHGagL8nICQ55SAjcSJYDsI0ESwR8AX2DNfyzX6vZ5tjp--O_NHA8Lo927fsUXfcH1QuigX55PP395_uvljlM7IWKeAZyW8WDMw5AYKJPOaVZ1CWFVlRG60Wgg2kwCPH9dpH5sCs9UuvLGyY2aUDVOOAV3-IjAMebpzmbmT8zwFHBzw8YOP3iMonZmTvOteb0Iit_XqHdPixUPxQmAuR8bYkbbfb-r9IUpRJZCtRCcuXqGtZUzy8yKifUz9bzGmui-qcEz_M_ZjqcnUVU11RNVVWz5sQVnmuKwABDSksYA0NUNgIANKoDAKoIKDAMGwEzWaoybNqrJOMV0nOZjrZN1Zv4a078H4CD9mw3g&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KDDZBQ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-4-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_3_title&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                                - generic [ref=f5e407]:
+                                  - generic [ref=f5e408]: Luminous Edge GO P700 Portable Power Station | 500W Output | 288 Wh | Fast Charging | Powers Multiple Devices | For Campers, Outdoor Shoot, Travel, Outdoor Parties, & Home Back-up | 5 Year Warranty
+                                  - generic [aria-hidden] [ref=f5e409]: Luminous Edge GO P700 Portable Power Station | 500…
+                              - link [ref=f5e410] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbdUWNGw67hpscOGCGtrMDpZhm02m7bBcsUMADl2baGUpdaEtn-LMceAMvmnjz5pv4DGs8-hA-gPFPTPxOv-Q7_JKvGB5_vfvx7UHpqQGV8bU3mbio23lTKSi10xlL4p2Pb8POyyV2eV8dX01eo_apM6HItSEGqDfMcgS1PdicG95jiJp11Kyrrbo8vTfCwbFhj69szxmVzooPKeM3Is1KTyauZ5v9jutMbav8rlA8_mV8ImalR2RJ9mlSj5Pycx6AdRLPYkYBZyQP5yAjEQNK5T5LfMetQR4AMWdLRkGYLhYsFHGagL8nICQ55SAjcSJYDsI0ESwR8AX2DNfyzX6vZ5tjp--O_NHA8Lo927fsUXfcH1QuigX55PP395_uvljlM7IWKeAZyW8WDMw5AYKJPOaVZ1CWFVlRG60Wgg2kwCPH9dpH5sCs9UuvLGyY2aUDVOOAV3-IjAMebpzmbmT8zwFHBzw8YOP3iMonZmTvOteb0Iit_XqHdPixUPxQmAuR8bYkbbfb-r9IUpRJZCtRCcuXqGtZUzy8yKifUz9bzGmui-qcEz_M_ZjqcnUVU11RNVVWz5sQVnmuKwABDSksYA0NUNgIANKoDAKoIKDAMGwEzWaoybNqrJOMV0nOZjrZN1Zv4a078H4CD9mw3g&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KDDZBQ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-4-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_3_rating&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab#customerReviews
+                                - generic [ref=f5e411]:
+                                  - generic [ref=f5e412]: "3.7"
+                                  - generic [ref=f5e413]: 3.7 out of 5 stars.
+                                  - generic [ref=f5e415]: (16)
+                              - link [ref=f5e417] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbdUWNGw67hpscOGCGtrMDpZhm02m7bBcsUMADl2baGUpdaEtn-LMceAMvmnjz5pv4DGs8-hA-gPFPTPxOv-Q7_JKvGB5_vfvx7UHpqQGV8bU3mbio23lTKSi10xlL4p2Pb8POyyV2eV8dX01eo_apM6HItSEGqDfMcgS1PdicG95jiJp11Kyrrbo8vTfCwbFhj69szxmVzooPKeM3Is1KTyauZ5v9jutMbav8rlA8_mV8ImalR2RJ9mlSj5Pycx6AdRLPYkYBZyQP5yAjEQNK5T5LfMetQR4AMWdLRkGYLhYsFHGagL8nICQ55SAjcSJYDsI0ESwR8AX2DNfyzX6vZ5tjp--O_NHA8Lo927fsUXfcH1QuigX55PP395_uvljlM7IWKeAZyW8WDMw5AYKJPOaVZ1CWFVlRG60Wgg2kwCPH9dpH5sCs9UuvLGyY2aUDVOOAV3-IjAMebpzmbmT8zwFHBzw8YOP3iMonZmTvOteb0Iit_XqHdPixUPxQmAuR8bYkbbfb-r9IUpRJZCtRCcuXqGtZUzy8yKifUz9bzGmui-qcEz_M_ZjqcnUVU11RNVVWz5sQVnmuKwABDSksYA0NUNgIANKoDAKoIKDAMGwEzWaoybNqrJOMV0nOZjrZN1Zv4a078H4CD9mw3g&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KDDZBQ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-4-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_3_price&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                                - generic [ref=f5e419]:
+                                  - generic [ref=f5e420]: ₹27,749.00
+                                  - generic [aria-hidden] [ref=f5e421]:
+                                    - text: ₹
+                                    - generic [ref=f5e422]:
+                                      - text: 27,749
+                                      - generic [ref=f5e423]: .
+                                    - text: "00"
+                              - generic [ref=f5e424]: "M.R.P: ₹78,000.00"
+                        - listitem [aria-hidden] [ref=f5e427]:
+                          - generic [ref=f5e429]:
+                            - link [aria-hidden] [ref=f5e430] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbdUWNGw67hpscOGCGtrNTSjHNpi2F7YIF2uJhL820M7R1oZTO8Gc58AZeNPHmzTfxGdZ49CF8AOOfmPidfsl3-CVfOTr-evfj24PKUx1K_pU7nTpo0H9TK0mN0xnN0l1g3Eb9lwvDYSPFv5y-Rp1Te0qQY0EDoOEkLxBU92BzrruPIWo1UauptJvi9T3PCI91y7-0XNurnJUfEspu-DKvPJk6rmWO-o59bXWr70rl418mwHxWeYQXeL_MmmlWfc5CsM7SWUoJYBQXUQJyHFMg1e7TLLCdBmQh4AldUAKi5XxOI54uM_D3BES4IAzkOM04LUC0zDjNOHxhuLrTDczRcGiZvj1yvMAb6-5gaAVdyxv4o3HtolwSTz5_f__p7ku3eobXfAlYjoubOQUJw4BTXqSs9gyKoiRKitxuIygjCR7Zjts5MsdmY1R51TV0M-_ZQNEPxuoPsX4wJhu7tfP0_zkY8cGYHAz994irJ2Zs7fpXm0hPu_v1DmnwY6n8oZRwnrOOIGy32-a_SEKcC3grEMEQe2jQ86UJushJUJAgnyek0Hg9YTiIiiAlmlhfpUSTFFURlfMWhHVWaBKQgYokGlJZBQTKIUAqEUEIJQQkGEVy2GpFqjirpxrOWR0XdKbhvbx6C2-dsfsTAG6wug&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KFT1Q4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-5-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_4_bkgd&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                            - link [ref=f5e432] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbdUWNGw67hpscOGCGtrNTSjHNpi2F7YIF2uJhL820M7R1oZTO8Gc58AZeNPHmzTfxGdZ49CF8AOOfmPidfsl3-CVfOTr-evfj24PKUx1K_pU7nTpo0H9TK0mN0xnN0l1g3Eb9lwvDYSPFv5y-Rp1Te0qQY0EDoOEkLxBU92BzrruPIWo1UauptJvi9T3PCI91y7-0XNurnJUfEspu-DKvPJk6rmWO-o59bXWr70rl418mwHxWeYQXeL_MmmlWfc5CsM7SWUoJYBQXUQJyHFMg1e7TLLCdBmQh4AldUAKi5XxOI54uM_D3BES4IAzkOM04LUC0zDjNOHxhuLrTDczRcGiZvj1yvMAb6-5gaAVdyxv4o3HtolwSTz5_f__p7ku3eobXfAlYjoubOQUJw4BTXqSs9gyKoiRKitxuIygjCR7Zjts5MsdmY1R51TV0M-_ZQNEPxuoPsX4wJhu7tfP0_zkY8cGYHAz994irJ2Zs7fpXm0hPu_v1DmnwY6n8oZRwnrOOIGy32-a_SEKcC3grEMEQe2jQ86UJushJUJAgnyek0Hg9YTiIiiAlmlhfpUSTFFURlfMWhHVWaBKQgYokGlJZBQTKIUAqEUEIJQQkGEVy2GpFqjirpxrOWR0XdKbhvbx6C2-dsfsTAG6wug&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KFT1Q4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-5-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_4_img&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                            - generic [ref=f5e437]:
+                              - link [aria-hidden] [ref=f5e438] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbdUWNGw67hpscOGCGtrNTSjHNpi2F7YIF2uJhL820M7R1oZTO8Gc58AZeNPHmzTfxGdZ49CF8AOOfmPidfsl3-CVfOTr-evfj24PKUx1K_pU7nTpo0H9TK0mN0xnN0l1g3Eb9lwvDYSPFv5y-Rp1Te0qQY0EDoOEkLxBU92BzrruPIWo1UauptJvi9T3PCI91y7-0XNurnJUfEspu-DKvPJk6rmWO-o59bXWr70rl418mwHxWeYQXeL_MmmlWfc5CsM7SWUoJYBQXUQJyHFMg1e7TLLCdBmQh4AldUAKi5XxOI54uM_D3BES4IAzkOM04LUC0zDjNOHxhuLrTDczRcGiZvj1yvMAb6-5gaAVdyxv4o3HtolwSTz5_f__p7ku3eobXfAlYjoubOQUJw4BTXqSs9gyKoiRKitxuIygjCR7Zjts5MsdmY1R51TV0M-_ZQNEPxuoPsX4wJhu7tfP0_zkY8cGYHAz994irJ2Zs7fpXm0hPu_v1DmnwY6n8oZRwnrOOIGy32-a_SEKcC3grEMEQe2jQ86UJushJUJAgnyek0Hg9YTiIiiAlmlhfpUSTFFURlfMWhHVWaBKQgYokGlJZBQTKIUAqEUEIJQQkGEVy2GpFqjirpxrOWR0XdKbhvbx6C2-dsfsTAG6wug&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KFT1Q4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-5-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_4_bkgd&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                              - link [ref=f5e441] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbdUWNGw67hpscOGCGtrNTSjHNpi2F7YIF2uJhL820M7R1oZTO8Gc58AZeNPHmzTfxGdZ49CF8AOOfmPidfsl3-CVfOTr-evfj24PKUx1K_pU7nTpo0H9TK0mN0xnN0l1g3Eb9lwvDYSPFv5y-Rp1Te0qQY0EDoOEkLxBU92BzrruPIWo1UauptJvi9T3PCI91y7-0XNurnJUfEspu-DKvPJk6rmWO-o59bXWr70rl418mwHxWeYQXeL_MmmlWfc5CsM7SWUoJYBQXUQJyHFMg1e7TLLCdBmQh4AldUAKi5XxOI54uM_D3BES4IAzkOM04LUC0zDjNOHxhuLrTDczRcGiZvj1yvMAb6-5gaAVdyxv4o3HtolwSTz5_f__p7ku3eobXfAlYjoubOQUJw4BTXqSs9gyKoiRKitxuIygjCR7Zjts5MsdmY1R51TV0M-_ZQNEPxuoPsX4wJhu7tfP0_zkY8cGYHAz994irJ2Zs7fpXm0hPu_v1DmnwY6n8oZRwnrOOIGy32-a_SEKcC3grEMEQe2jQ86UJushJUJAgnyek0Hg9YTiIiiAlmlhfpUSTFFURlfMWhHVWaBKQgYokGlJZBQTKIUAqEUEIJQQkGEVy2GpFqjirpxrOWR0XdKbhvbx6C2-dsfsTAG6wug&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KFT1Q4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-5-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_4_title&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                                - generic [ref=f5e442]:
+                                  - generic [ref=f5e443]: Luminous Edge GO P1000 Portable Power Station | 800W Output | 576 Wh | Fast Charging | Powers Multiple Devices | For Campers, Outdoor Shoot, Travel, Outdoor Parties, & Home Back-up | 5 Year Warranty
+                                  - generic [aria-hidden] [ref=f5e444]: Luminous Edge GO P1000 Portable Power Station | 800…
+                              - link [ref=f5e445] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbdUWNGw67hpscOGCGtrNTSjHNpi2F7YIF2uJhL820M7R1oZTO8Gc58AZeNPHmzTfxGdZ49CF8AOOfmPidfsl3-CVfOTr-evfj24PKUx1K_pU7nTpo0H9TK0mN0xnN0l1g3Eb9lwvDYSPFv5y-Rp1Te0qQY0EDoOEkLxBU92BzrruPIWo1UauptJvi9T3PCI91y7-0XNurnJUfEspu-DKvPJk6rmWO-o59bXWr70rl418mwHxWeYQXeL_MmmlWfc5CsM7SWUoJYBQXUQJyHFMg1e7TLLCdBmQh4AldUAKi5XxOI54uM_D3BES4IAzkOM04LUC0zDjNOHxhuLrTDczRcGiZvj1yvMAb6-5gaAVdyxv4o3HtolwSTz5_f__p7ku3eobXfAlYjoubOQUJw4BTXqSs9gyKoiRKitxuIygjCR7Zjts5MsdmY1R51TV0M-_ZQNEPxuoPsX4wJhu7tfP0_zkY8cGYHAz994irJ2Zs7fpXm0hPu_v1DmnwY6n8oZRwnrOOIGy32-a_SEKcC3grEMEQe2jQ86UJushJUJAgnyek0Hg9YTiIiiAlmlhfpUSTFFURlfMWhHVWaBKQgYokGlJZBQTKIUAqEUEIJQQkGEVy2GpFqjirpxrOWR0XdKbhvbx6C2-dsfsTAG6wug&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KFT1Q4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-5-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_4_rating&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab#customerReviews
+                                - generic [ref=f5e446]:
+                                  - generic [ref=f5e447]: "4.3"
+                                  - generic [ref=f5e448]: 4.3 out of 5 stars.
+                                  - generic [ref=f5e450]: (16)
+                              - link [ref=f5e452] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkM-O0kAAh4MbdUWNGw67hpscOGCGtrNTSjHNpi2F7YIF2uJhL820M7R1oZTO8Gc58AZeNPHmzTfxGdZ49CF8AOOfmPidfsl3-CVfOTr-evfj24PKUx1K_pU7nTpo0H9TK0mN0xnN0l1g3Eb9lwvDYSPFv5y-Rp1Te0qQY0EDoOEkLxBU92BzrruPIWo1UauptJvi9T3PCI91y7-0XNurnJUfEspu-DKvPJk6rmWO-o59bXWr70rl418mwHxWeYQXeL_MmmlWfc5CsM7SWUoJYBQXUQJyHFMg1e7TLLCdBmQh4AldUAKi5XxOI54uM_D3BES4IAzkOM04LUC0zDjNOHxhuLrTDczRcGiZvj1yvMAb6-5gaAVdyxv4o3HtolwSTz5_f__p7ku3eobXfAlYjoubOQUJw4BTXqSs9gyKoiRKitxuIygjCR7Zjts5MsdmY1R51TV0M-_ZQNEPxuoPsX4wJhu7tfP0_zkY8cGYHAz994irJ2Zs7fpXm0hPu_v1DmnwY6n8oZRwnrOOIGy32-a_SEKcC3grEMEQe2jQ86UJushJUJAgnyek0Hg9YTiIiiAlmlhfpUSTFFURlfMWhHVWaBKQgYokGlJZBQTKIUAqEUEIJQQkGEVy2GpFqjirpxrOWR0XdKbhvbx6C2-dsfsTAG6wug&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KFT1Q4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-5-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx_s_sparkle_sbtcd_asin_4_price&pd_rd_w=PuDyi&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=bcBBm&pd_rd_r=0667994a-ed7a-4949-a66f-418682ab49ab
+                                - generic [ref=f5e454]:
+                                  - generic [ref=f5e455]: ₹39,699.00
+                                  - generic [aria-hidden] [ref=f5e456]:
+                                    - text: ₹
+                                    - generic [ref=f5e457]:
+                                      - text: 39,699
+                                      - generic [ref=f5e458]: .
+                                    - text: "00"
+                              - generic [ref=f5e459]: "M.R.P: ₹1,23,000.00"
+                    - button "Next page" [ref=f5e463] [cursor=pointer]
+            - generic [ref=f5e470]:
+              - text: Showing products near you, with fast delivery
+              - link "See all products, across price ranges." [ref=f5e471] [cursor=pointer]:
+                - /url: /s?k=Speaker&dc&crid=63OSTSQTGQ1L&nsdOptOutParam=true&qid=1797073618&sprefix=speaker%2Caps%2C205&ref=sr_ex_p_123_0
+            - generic [ref=f5e473]:
+              - generic [ref=f5e476]:
+                - heading "Results" [level=2] [ref=f5e477]
+                - generic [ref=f5e478]: Check each product page for other buying options.
+              - generic:
+                - list:
+                  - listitem [ref=f5e479]:
+                    - generic [ref=f5e485]:
+                      - generic [ref=f5e487]:
+                        - generic "Amazon's Choice" [ref=f5e490]:
+                          - group "Amazon's Choice for \"Speaker\"" [ref=f5e493]:
+                            - generic [ref=f5e495]: Amazon's Choice
+                        - link [aria-hidden] [ref=f5e499] [cursor=pointer]:
+                          - /url: /Dubstep-Pop-1400-Wireless-Playtime/dp/B0FHHQQNZY/ref=sr_1_1?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-1
+                      - generic [ref=f5e504]:
+                        - link [ref=f5e506] [cursor=pointer]:
+                          - /url: /Dubstep-Pop-1400-Wireless-Playtime/dp/B0FHHQQNZY/ref=sr_1_1?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-1
+                          - heading "Dubstep Pop 1400 Portable Bluetooth Speaker | 14W Loud Sound, Deep Bass with XBASS, 16 Hrs Playtime, TWS Stereo Pairing, 52mm Driver, Splash-Resistant, Carry Strap (Black)" [level=2] [ref=f5e507]
+                        - generic [ref=f5e508]:
+                          - generic [ref=f5e509]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=f5e511] [cursor=pointer]:
+                              - generic [ref=f5e513]: 4.2 out of 5 stars
+                            - link "3,955 ratings" [ref=f5e515] [cursor=pointer]:
+                              - /url: /Dubstep-Pop-1400-Wireless-Playtime/dp/B0FHHQQNZY/ref=sr_1_1?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-1#customerReviews
+                              - text: (3.9K)
+                          - generic [ref=f5e516]: 5K+ bought in past month
+                        - generic [ref=f5e519]:
+                          - generic [ref=f5e520]:
+                            - generic [ref=f5e522]:
+                              - generic [ref=f5e523]: Price, product page
+                              - 'link "₹649 M.R.P: ₹6,999 M.R.P: ₹6,999" [ref=f5e524] [cursor=pointer]':
+                                - /url: /Dubstep-Pop-1400-Wireless-Playtime/dp/B0FHHQQNZY/ref=sr_1_1?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-1
+                                - generic [ref=f5e525]:
+                                  - generic [ref=f5e526]: ₹649
+                                  - generic [aria-hidden] [ref=f5e527]: ₹649
+                                - generic [ref=f5e528]: "M.R.P: ₹6,999"
+                                - generic [ref=f5e529]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e530]:
+                                    - generic [ref=f5e531]: ₹6,999
+                                    - text: ₹6,999
+                              - text: (91% off)
+                            - generic [ref=f5e535]:
+                              - generic [ref=f5e536]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e537]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e540]:
+                            - generic [ref=f5e541]: FREE delivery Mon, 14 Dec
+                            - generic [ref=f5e543]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f5e558] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e559]
+                            - generic [aria-hidden] [ref=f5e560]: Add to cart
+                          - group "colours available" [ref=f5e562]:
+                            - list [ref=f5e563]:
+                              - generic [ref=f5e564]:
+                                - listitem:
+                                  - link "D-Black":
+                                    - /url: /Dubstep-Pop-1400-Wireless-Playtime/dp/B0FHHQQNZY/ref=cs_sr_dp_1?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-1
+                                    - generic [ref=f5e565] [cursor=pointer]
+                              - generic [ref=f5e567]:
+                                - listitem:
+                                  - link "B-Black":
+                                    - /url: /Dubstep-Pop-1400-Wireless-Playtime/dp/B0H6F68G4W/ref=cs_sr_dp_2?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-1
+                                    - generic [ref=f5e568] [cursor=pointer]
+                              - generic [ref=f5e570]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /Dubstep-Pop-1400-Wireless-Playtime/dp/B0FCFWGB8V/ref=cs_sr_dp_3?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-1
+                                    - generic [ref=f5e571] [cursor=pointer]
+                              - generic [ref=f5e573]:
+                                - listitem:
+                                  - link "Blue":
+                                    - /url: /Dubstep-Pop-1400-Wireless-Playtime/dp/B0H7XGZZKX/ref=cs_sr_dp_4?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-1
+                                    - generic [ref=f5e574] [cursor=pointer]
+                              - generic [ref=f5e576]:
+                                - listitem:
+                                  - link "Dark Grey":
+                                    - /url: /Dubstep-Pop-1400-Wireless-Playtime/dp/B0DBJ1L1SH/ref=cs_sr_dp_5?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-1
+                                    - generic [ref=f5e577] [cursor=pointer]
+                              - generic [ref=f5e579]:
+                                - listitem:
+                                  - link "Grey":
+                                    - /url: /Dubstep-Pop-1400-Wireless-Playtime/dp/B0FFDDDJVW/ref=cs_sr_dp_6?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-1
+                                    - generic [ref=f5e580] [cursor=pointer]
+                            - link "+2 other colors/patterns" [ref=f5e583] [cursor=pointer]:
+                              - /url: /Dubstep-Pop-1400-Wireless-Playtime/dp/B0FHHQQNZY/ref=cs_sr_dp_n?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-1
+                              - text: "+2"
+                  - listitem [ref=f5e586]:
+                    - generic [ref=f5e592]:
+                      - link [aria-hidden] [ref=f5e598] [cursor=pointer]:
+                        - /url: /JAMPOD-Mini-Electroplating-Controlled-Charge-Multicolor/dp/B0GHHVS81T/ref=sr_1_2?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-2
+                      - generic [ref=f5e603]:
+                        - link [ref=f5e605] [cursor=pointer]:
+                          - /url: /JAMPOD-Mini-Electroplating-Controlled-Charge-Multicolor/dp/B0GHHVS81T/ref=sr_1_2?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-2
+                          - heading "Jbl Mini Bluetooth Speaker Ultra Wireless Speaker with Heavy Metal Electroplating | Round Mini Speaker, Power Button Controlled, Long Battery Backup & Quick Charge-Multicolor" [level=2] [ref=f5e606]
+                        - generic [ref=f5e607]:
+                          - generic [ref=f5e608]:
+                            - text: "2.7"
+                            - button "2.7 out of 5 stars, rating details" [ref=f5e610] [cursor=pointer]:
+                              - generic [ref=f5e612]: 2.7 out of 5 stars
+                            - link "277 ratings" [ref=f5e614] [cursor=pointer]:
+                              - /url: /JAMPOD-Mini-Electroplating-Controlled-Charge-Multicolor/dp/B0GHHVS81T/ref=sr_1_2?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-2#customerReviews
+                              - text: (277)
+                          - generic [ref=f5e615]: 1K+ bought in past month
+                        - generic [ref=f5e618]:
+                          - generic [ref=f5e619]:
+                            - generic [ref=f5e621]:
+                              - generic [ref=f5e622]: Price, product page
+                              - 'link "₹299 M.R.P: ₹1,599 M.R.P: ₹1,599" [ref=f5e623] [cursor=pointer]':
+                                - /url: /JAMPOD-Mini-Electroplating-Controlled-Charge-Multicolor/dp/B0GHHVS81T/ref=sr_1_2?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-2
+                                - generic [ref=f5e624]:
+                                  - generic [ref=f5e625]: ₹299
+                                  - generic [aria-hidden] [ref=f5e626]: ₹299
+                                - generic [ref=f5e627]: "M.R.P: ₹1,599"
+                                - generic [ref=f5e628]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e629]:
+                                    - generic [ref=f5e630]: ₹1,599
+                                    - text: ₹1,599
+                              - text: (81% off)
+                            - generic [ref=f5e634]:
+                              - generic [ref=f5e635]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e636]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e639]:
+                            - generic [ref=f5e640]: FREE delivery Mon, 14 Dec on ₹499 of items shipped by Amazon
+                            - generic [ref=f5e642]: Or fastest delivery Tomorrow, 13 Dec
+                          - generic [ref=f5e657] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e658]
+                            - generic [aria-hidden] [ref=f5e659]: Add to cart
+                  - listitem [ref=f5e662]:
+                    - generic [ref=f5e668]:
+                      - link [aria-hidden] [ref=f5e674] [cursor=pointer]:
+                        - /url: /ZEBRONICS-35-Portable-Bluetooth-Radiators/dp/B0DJ3FFC8R/ref=sr_1_3?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-3
+                      - generic [ref=f5e679]:
+                        - generic [ref=f5e680]:
+                          - link [ref=f5e681] [cursor=pointer]:
+                            - /url: /ZEBRONICS-35-Portable-Bluetooth-Radiators/dp/B0DJ3FFC8R/ref=sr_1_3?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-3
+                            - heading "ZEBRONICS Astra 35 Portable Speaker, 16W, Upto 8H Backup, Passive Radiators" [level=2] [ref=f5e682]
+                          - generic "Dual 5.2cm Drivers, TWS, BT v5.3, AUX, USB, mSD, Call Function, Media & Volume Control, RGB LED Lights, Built-in Battery" [ref=f5e684]
+                        - generic [ref=f5e685]:
+                          - generic [ref=f5e686]:
+                            - text: "4.0"
+                            - button "4.0 out of 5 stars, rating details" [ref=f5e688] [cursor=pointer]:
+                              - generic [ref=f5e690]: 4.0 out of 5 stars
+                            - link "3,949 ratings" [ref=f5e692] [cursor=pointer]:
+                              - /url: /ZEBRONICS-35-Portable-Bluetooth-Radiators/dp/B0DJ3FFC8R/ref=sr_1_3?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-3#customerReviews
+                              - text: (3.9K)
+                          - generic [ref=f5e693]: 5K+ bought in past month
+                        - generic [ref=f5e696]:
+                          - generic [ref=f5e697]:
+                            - generic [ref=f5e699]:
+                              - generic [ref=f5e700]: Price, product page
+                              - 'link "₹999 M.R.P: ₹1,899 M.R.P: ₹1,899" [ref=f5e701] [cursor=pointer]':
+                                - /url: /ZEBRONICS-35-Portable-Bluetooth-Radiators/dp/B0DJ3FFC8R/ref=sr_1_3?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-3
+                                - generic [ref=f5e702]:
+                                  - generic [ref=f5e703]: ₹999
+                                  - generic [aria-hidden] [ref=f5e704]: ₹999
+                                - generic [ref=f5e705]: "M.R.P: ₹1,899"
+                                - generic [ref=f5e706]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e707]:
+                                    - generic [ref=f5e708]: ₹1,899
+                                    - text: ₹1,899
+                              - text: (47% off)
+                            - generic [ref=f5e712]:
+                              - generic [ref=f5e713]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e714]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e717]:
+                            - generic [ref=f5e718]: FREE delivery Tue, 15 Dec
+                            - generic [ref=f5e720]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f5e735] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e736]
+                            - generic [aria-hidden] [ref=f5e737]: Add to cart
+            - generic [ref=f5e742]:
+              - link "Sponsored ad from Luminous Edge. \"Luminous Brighter Celebrations.\" Shop Luminous Edge." [ref=f5e743] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu2kAUVRK1TekrYpFKdEdVFlEGxvZgQyqrGj8AB2oD5pGwGRl7Ypw4tvE4CWHBR3TfXb-glfoD_YZUXfYj-gFVQlopZ3V07j33cXLu9s-bP78e519gnhsc9odDE7Wbo-IGt7d7QqNgQTKGQ1sSLXvq-6fWR3awm5iD1tK000nPUNpcMz3H3rzX6z_jkVhGYlmqleFk01am21gftPS-Yedf5554lJ1lcZJ_PjT7umo1TWOia4WvG7m39xXCqJO6M5LQ1I1DJ6MkiMIgomSaneSfOufOMo7KQVR4w6bADR3GAhesLWDdCBKu-IhGxDD3qmwKshk9px5w4zCkbhbEEbjkwf0u4Dqpx0DiBFFGU-DGUUajjH-n9LGpEdXqdHR1YFimTQyzY5g66RgjnWi63R5Y3aKY24A7X35_-nzzQyu8_DdyfUTxFQ8hBzmpWqshvoo4fssw-wdbalfds_LvNQWrScMAEl4p8zV8vFJ6l4a4sPFDrBR_pfRWCr4jfmFH9fVF8_DSxYG2vFggmf--mfu2OcuyhB1UKldXV-X_KVVYFqeUVRLHpxWIOBVrvAqwrqkANaAOsCBgwCHE1SVY01W9_uHOQFJ6ItsKwZAXhBqqcYZuiU1pOBKEpg0wrNdrEFbRyDTHhslrY9gpJR5JPZKEMy-Vs9KMOcRNSeDJsBQmxGFBxGQFNlBbOWp1xX0Ftqrj4-PO-Hj_TpWOGq3DNdW0idJb08aA66Fb__yCpteynVDnjKa3AgvjTH6YeIl5CXE84qfxRSILEPI8lOpVBDlRQKVAdhJWcm7_cpbV-Sl_bXb7fwFiTe_J&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F041CAD2C-AEDC-4F0E-A33A-14419708ECE9%3Fstore_ref%3DSB_A02338481IEO6G7UV33GS-A09980054VNNWIN2DW0L%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F4KBXHP6%2CB0H5WYYLWY%2CB0F4K7XFHJ%2CB0F4KDDZBQ%2CB0F4KFT1Q4%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300220795401634%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_bkgd&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+              - generic [ref=f5e744]:
+                - generic [ref=f5e746]:
+                  - link "Luminous Edge" [ref=f5e748] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu2kAUVRK1TekrYpFKdEdVFlEGxvZgQyqrGj8AB2oD5pGwGRl7Ypw4tvE4CWHBR3TfXb-glfoD_YZUXfYj-gFVQlopZ3V07j33cXLu9s-bP78e519gnhsc9odDE7Wbo-IGt7d7QqNgQTKGQ1sSLXvq-6fWR3awm5iD1tK000nPUNpcMz3H3rzX6z_jkVhGYlmqleFk01am21gftPS-Yedf5554lJ1lcZJ_PjT7umo1TWOia4WvG7m39xXCqJO6M5LQ1I1DJ6MkiMIgomSaneSfOufOMo7KQVR4w6bADR3GAhesLWDdCBKu-IhGxDD3qmwKshk9px5w4zCkbhbEEbjkwf0u4Dqpx0DiBFFGU-DGUUajjH-n9LGpEdXqdHR1YFimTQyzY5g66RgjnWi63R5Y3aKY24A7X35_-nzzQyu8_DdyfUTxFQ8hBzmpWqshvoo4fssw-wdbalfds_LvNQWrScMAEl4p8zV8vFJ6l4a4sPFDrBR_pfRWCr4jfmFH9fVF8_DSxYG2vFggmf--mfu2OcuyhB1UKldXV-X_KVVYFqeUVRLHpxWIOBVrvAqwrqkANaAOsCBgwCHE1SVY01W9_uHOQFJ6ItsKwZAXhBqqcYZuiU1pOBKEpg0wrNdrEFbRyDTHhslrY9gpJR5JPZKEMy-Vs9KMOcRNSeDJsBQmxGFBxGQFNlBbOWp1xX0Ftqrj4-PO-Hj_TpWOGq3DNdW0idJb08aA66Fb__yCpteynVDnjKa3AgvjTH6YeIl5CXE84qfxRSILEPI8lOpVBDlRQKVAdhJWcm7_cpbV-Sl_bXb7fwFiTe_J&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F041CAD2C-AEDC-4F0E-A33A-14419708ECE9%3Fstore_ref%3DSB_A02338481IEO6G7UV33GS-A09980054VNNWIN2DW0L%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F4KBXHP6%2CB0H5WYYLWY%2CB0F4K7XFHJ%2CB0F4KDDZBQ%2CB0F4KFT1Q4%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300220795401634%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_logo&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                    - img "Luminous Edge" [ref=f5e750]
+                  - generic [ref=f5e752]:
+                    - link "Luminous Brighter Celebrations" [ref=f5e753] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu2kAUVRK1TekrYpFKdEdVFlEGxvZgQyqrGj8AB2oD5pGwGRl7Ypw4tvE4CWHBR3TfXb-glfoD_YZUXfYj-gFVQlopZ3V07j33cXLu9s-bP78e519gnhsc9odDE7Wbo-IGt7d7QqNgQTKGQ1sSLXvq-6fWR3awm5iD1tK000nPUNpcMz3H3rzX6z_jkVhGYlmqleFk01am21gftPS-Yedf5554lJ1lcZJ_PjT7umo1TWOia4WvG7m39xXCqJO6M5LQ1I1DJ6MkiMIgomSaneSfOufOMo7KQVR4w6bADR3GAhesLWDdCBKu-IhGxDD3qmwKshk9px5w4zCkbhbEEbjkwf0u4Dqpx0DiBFFGU-DGUUajjH-n9LGpEdXqdHR1YFimTQyzY5g66RgjnWi63R5Y3aKY24A7X35_-nzzQyu8_DdyfUTxFQ8hBzmpWqshvoo4fssw-wdbalfds_LvNQWrScMAEl4p8zV8vFJ6l4a4sPFDrBR_pfRWCr4jfmFH9fVF8_DSxYG2vFggmf--mfu2OcuyhB1UKldXV-X_KVVYFqeUVRLHpxWIOBVrvAqwrqkANaAOsCBgwCHE1SVY01W9_uHOQFJ6ItsKwZAXhBqqcYZuiU1pOBKEpg0wrNdrEFbRyDTHhslrY9gpJR5JPZKEMy-Vs9KMOcRNSeDJsBQmxGFBxGQFNlBbOWp1xX0Ftqrj4-PO-Hj_TpWOGq3DNdW0idJb08aA66Fb__yCpteynVDnjKa3AgvjTH6YeIl5CXE84qfxRSILEPI8lOpVBDlRQKVAdhJWcm7_cpbV-Sl_bXb7fwFiTe_J&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F041CAD2C-AEDC-4F0E-A33A-14419708ECE9%3Fstore_ref%3DSB_A02338481IEO6G7UV33GS-A09980054VNNWIN2DW0L%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F4KBXHP6%2CB0H5WYYLWY%2CB0F4K7XFHJ%2CB0F4KDDZBQ%2CB0F4KFT1Q4%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300220795401634%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_hl&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                      - generic [ref=f5e754]:
+                        - generic [ref=f5e755]: Luminous Brighter Celebrations
+                        - generic [aria-hidden] [ref=f5e756]: Luminous Brighter Celebrations
+                    - generic [ref=f5e757]:
+                      - button "Leave feedback on Sponsored ad" [ref=f5e761] [cursor=pointer]: Sponsored
+                      - generic [ref=f5e763]: "|"
+                      - link "Shop Luminous Edge" [ref=f5e765] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu2kAUVRK1TekrYpFKdEdVFlEGxvZgQyqrGj8AB2oD5pGwGRl7Ypw4tvE4CWHBR3TfXb-glfoD_YZUXfYj-gFVQlopZ3V07j33cXLu9s-bP78e519gnhsc9odDE7Wbo-IGt7d7QqNgQTKGQ1sSLXvq-6fWR3awm5iD1tK000nPUNpcMz3H3rzX6z_jkVhGYlmqleFk01am21gftPS-Yedf5554lJ1lcZJ_PjT7umo1TWOia4WvG7m39xXCqJO6M5LQ1I1DJ6MkiMIgomSaneSfOufOMo7KQVR4w6bADR3GAhesLWDdCBKu-IhGxDD3qmwKshk9px5w4zCkbhbEEbjkwf0u4Dqpx0DiBFFGU-DGUUajjH-n9LGpEdXqdHR1YFimTQyzY5g66RgjnWi63R5Y3aKY24A7X35_-nzzQyu8_DdyfUTxFQ8hBzmpWqshvoo4fssw-wdbalfds_LvNQWrScMAEl4p8zV8vFJ6l4a4sPFDrBR_pfRWCr4jfmFH9fVF8_DSxYG2vFggmf--mfu2OcuyhB1UKldXV-X_KVVYFqeUVRLHpxWIOBVrvAqwrqkANaAOsCBgwCHE1SVY01W9_uHOQFJ6ItsKwZAXhBqqcYZuiU1pOBKEpg0wrNdrEFbRyDTHhslrY9gpJR5JPZKEMy-Vs9KMOcRNSeDJsBQmxGFBxGQFNlBbOWp1xX0Ftqrj4-PO-Hj_TpWOGq3DNdW0idJb08aA66Fb__yCpteynVDnjKa3AgvjTH6YeIl5CXE84qfxRSILEPI8lOpVBDlRQKVAdhJWcm7_cpbV-Sl_bXb7fwFiTe_J&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F041CAD2C-AEDC-4F0E-A33A-14419708ECE9%3Fstore_ref%3DSB_A02338481IEO6G7UV33GS-A09980054VNNWIN2DW0L%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F4KBXHP6%2CB0H5WYYLWY%2CB0F4K7XFHJ%2CB0F4KDDZBQ%2CB0F4KFT1Q4%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300220795401634%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_cta&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                        - generic [ref=f5e768]:
+                          - text: Shop Luminous
+                          - generic [ref=f5e769]: Edge
+                - group [ref=f5e773]:
+                  - group [ref=f5e777]:
+                    - list [ref=f5e778]:
+                      - listitem [ref=f5e779]:
+                        - generic [ref=f5e781]:
+                          - link [aria-hidden] [ref=f5e782] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFz6M6UFTGPa0oEO2EILkwmbm9t7b0vH0pbeCsiCh9DEnTufwFfwGca49CF8ABMZTTyrk5yf78sp4-PvN79-3Ks81kRheuHOZrY07F_WSkLjNKBJtIUF02JPkR3PD8Nr5w3rnmb2dLCzvXw-sfSh0M-XGllNJu5DUZKbktxU2k1-fsfT_WPNnA5M1_Iqz8r3CWVvizSrPJrZrmk4fduam73q11L5xa0CGUU5XsCM5jiNUUFhlMRRQqFfBJUHaIl2adKMkupz5gMcI8YiDA4RcDCCTKjdpQm07EaL-aBY0CUlAKdxTHERpQlYi-D2FsAoJwxkKEoKmgOcJgVNCvGl7mp2DxrOaGQaU8uxPWjZI8s24ci6NGHP9IZTZ1yTyyX-5MvPD59vvvWqT_5WHp6oPRV5XuAFpdVuS2JLEsQjy3a7R8bYaDiVVz1dM7JzCyjaXl8dEGp7fbK25K2n_Y-9Hu71yV7X_pCwemKE5rZ_scZa1Nu920qq-KlU_lhaFEXGuhy32Wya_1biwoxDG45wOn8uDfWrwVh-nRGYE5jFC5KrRX3BEMQ5jIjK11cRUQWlo_DKmSyKdZarAhBAJyASlbEM-OBMBJIg-KCDfAxIQDoKITxGhNQjFWWsjnIaqGjXWl2L7-2x-xtoQL8c&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KBXHP6%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_0_bkgd&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                          - link [ref=f5e784] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFz6M6UFTGPa0oEO2EILkwmbm9t7b0vH0pbeCsiCh9DEnTufwFfwGca49CF8ABMZTTyrk5yf78sp4-PvN79-3Ks81kRheuHOZrY07F_WSkLjNKBJtIUF02JPkR3PD8Nr5w3rnmb2dLCzvXw-sfSh0M-XGllNJu5DUZKbktxU2k1-fsfT_WPNnA5M1_Iqz8r3CWVvizSrPJrZrmk4fduam73q11L5xa0CGUU5XsCM5jiNUUFhlMRRQqFfBJUHaIl2adKMkupz5gMcI8YiDA4RcDCCTKjdpQm07EaL-aBY0CUlAKdxTHERpQlYi-D2FsAoJwxkKEoKmgOcJgVNCvGl7mp2DxrOaGQaU8uxPWjZI8s24ci6NGHP9IZTZ1yTyyX-5MvPD59vvvWqT_5WHp6oPRV5XuAFpdVuS2JLEsQjy3a7R8bYaDiVVz1dM7JzCyjaXl8dEGp7fbK25K2n_Y-9Hu71yV7X_pCwemKE5rZ_scZa1Nu920qq-KlU_lhaFEXGuhy32Wya_1biwoxDG45wOn8uDfWrwVh-nRGYE5jFC5KrRX3BEMQ5jIjK11cRUQWlo_DKmSyKdZarAhBAJyASlbEM-OBMBJIg-KCDfAxIQDoKITxGhNQjFWWsjnIaqGjXWl2L7-2x-xtoQL8c&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KBXHP6%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_0_img&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                            - img "Luminous Edge GO 1500 Portable Power Station + In-Built Bluetooth Speaker | 1200W Output | 1120 Wh | Powers Multiple Devices | 90 min Fast Charging | 90W Audio System | 2 Mics Available | 5 Y Warranty" [ref=f5e787]
+                          - generic [ref=f5e788]:
+                            - link [aria-hidden] [ref=f5e789] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFz6M6UFTGPa0oEO2EILkwmbm9t7b0vH0pbeCsiCh9DEnTufwFfwGca49CF8ABMZTTyrk5yf78sp4-PvN79-3Ks81kRheuHOZrY07F_WSkLjNKBJtIUF02JPkR3PD8Nr5w3rnmb2dLCzvXw-sfSh0M-XGllNJu5DUZKbktxU2k1-fsfT_WPNnA5M1_Iqz8r3CWVvizSrPJrZrmk4fduam73q11L5xa0CGUU5XsCM5jiNUUFhlMRRQqFfBJUHaIl2adKMkupz5gMcI8YiDA4RcDCCTKjdpQm07EaL-aBY0CUlAKdxTHERpQlYi-D2FsAoJwxkKEoKmgOcJgVNCvGl7mp2DxrOaGQaU8uxPWjZI8s24ci6NGHP9IZTZ1yTyyX-5MvPD59vvvWqT_5WHp6oPRV5XuAFpdVuS2JLEsQjy3a7R8bYaDiVVz1dM7JzCyjaXl8dEGp7fbK25K2n_Y-9Hu71yV7X_pCwemKE5rZ_scZa1Nu920qq-KlU_lhaFEXGuhy32Wya_1biwoxDG45wOn8uDfWrwVh-nRGYE5jFC5KrRX3BEMQ5jIjK11cRUQWlo_DKmSyKdZarAhBAJyASlbEM-OBMBJIg-KCDfAxIQDoKITxGhNQjFWWsjnIaqGjXWl2L7-2x-xtoQL8c&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KBXHP6%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_0_bkgd&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                            - link "Luminous Edge GO 1500 Portable Power Station + In-Built Bluetooth Speaker | 1200W Output | 1120 Wh | Powers Multiple Devices | 90 min Fast Charging | 90W Audio System | 2 Mics Available | 5 Y Warranty" [ref=f5e791] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFz6M6UFTGPa0oEO2EILkwmbm9t7b0vH0pbeCsiCh9DEnTufwFfwGca49CF8ABMZTTyrk5yf78sp4-PvN79-3Ks81kRheuHOZrY07F_WSkLjNKBJtIUF02JPkR3PD8Nr5w3rnmb2dLCzvXw-sfSh0M-XGllNJu5DUZKbktxU2k1-fsfT_WPNnA5M1_Iqz8r3CWVvizSrPJrZrmk4fduam73q11L5xa0CGUU5XsCM5jiNUUFhlMRRQqFfBJUHaIl2adKMkupz5gMcI8YiDA4RcDCCTKjdpQm07EaL-aBY0CUlAKdxTHERpQlYi-D2FsAoJwxkKEoKmgOcJgVNCvGl7mp2DxrOaGQaU8uxPWjZI8s24ci6NGHP9IZTZ1yTyyX-5MvPD59vvvWqT_5WHp6oPRV5XuAFpdVuS2JLEsQjy3a7R8bYaDiVVz1dM7JzCyjaXl8dEGp7fbK25K2n_Y-9Hu71yV7X_pCwemKE5rZ_scZa1Nu920qq-KlU_lhaFEXGuhy32Wya_1biwoxDG45wOn8uDfWrwVh-nRGYE5jFC5KrRX3BEMQ5jIjK11cRUQWlo_DKmSyKdZarAhBAJyASlbEM-OBMBJIg-KCDfAxIQDoKITxGhNQjFWWsjnIaqGjXWl2L7-2x-xtoQL8c&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KBXHP6%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_0_title&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                              - generic [ref=f5e792]:
+                                - generic [ref=f5e793]: Luminous Edge GO 1500 Portable Power Station + In-Built Bluetooth Speaker | 1200W Output | 1120 Wh | Powers Multiple Devices | 90 min Fast Charging | 90W Audio System | 2 Mics Available | 5 Y Warranty
+                                - generic [aria-hidden] [ref=f5e794]: Luminous Edge GO 1500 Portable Power Station + In-Built Bluetooth Speaker | 1200W Output | 1120 Wh | P…
+                            - link "Rated 4.4 out of 5 stars by 8 reviews. Go to review section." [ref=f5e795] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFz6M6UFTGPa0oEO2EILkwmbm9t7b0vH0pbeCsiCh9DEnTufwFfwGca49CF8ABMZTTyrk5yf78sp4-PvN79-3Ks81kRheuHOZrY07F_WSkLjNKBJtIUF02JPkR3PD8Nr5w3rnmb2dLCzvXw-sfSh0M-XGllNJu5DUZKbktxU2k1-fsfT_WPNnA5M1_Iqz8r3CWVvizSrPJrZrmk4fduam73q11L5xa0CGUU5XsCM5jiNUUFhlMRRQqFfBJUHaIl2adKMkupz5gMcI8YiDA4RcDCCTKjdpQm07EaL-aBY0CUlAKdxTHERpQlYi-D2FsAoJwxkKEoKmgOcJgVNCvGl7mp2DxrOaGQaU8uxPWjZI8s24ci6NGHP9IZTZ1yTyyX-5MvPD59vvvWqT_5WHp6oPRV5XuAFpdVuS2JLEsQjy3a7R8bYaDiVVz1dM7JzCyjaXl8dEGp7fbK25K2n_Y-9Hu71yV7X_pCwemKE5rZ_scZa1Nu920qq-KlU_lhaFEXGuhy32Wya_1biwoxDG45wOn8uDfWrwVh-nRGYE5jFC5KrRX3BEMQ5jIjK11cRUQWlo_DKmSyKdZarAhBAJyASlbEM-OBMBJIg-KCDfAxIQDoKITxGhNQjFWWsjnIaqGjXWl2L7-2x-xtoQL8c&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KBXHP6%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_0_rating&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed#customerReviews
+                              - generic [ref=f5e796]:
+                                - generic [ref=f5e797]: "4.4"
+                                - generic [ref=f5e798]: 4.4 out of 5 stars.
+                                - generic [ref=f5e800]: "8"
+                            - link "₹1,01,559.00" [ref=f5e802] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFz6M6UFTGPa0oEO2EILkwmbm9t7b0vH0pbeCsiCh9DEnTufwFfwGca49CF8ABMZTTyrk5yf78sp4-PvN79-3Ks81kRheuHOZrY07F_WSkLjNKBJtIUF02JPkR3PD8Nr5w3rnmb2dLCzvXw-sfSh0M-XGllNJu5DUZKbktxU2k1-fsfT_WPNnA5M1_Iqz8r3CWVvizSrPJrZrmk4fduam73q11L5xa0CGUU5XsCM5jiNUUFhlMRRQqFfBJUHaIl2adKMkupz5gMcI8YiDA4RcDCCTKjdpQm07EaL-aBY0CUlAKdxTHERpQlYi-D2FsAoJwxkKEoKmgOcJgVNCvGl7mp2DxrOaGQaU8uxPWjZI8s24ci6NGHP9IZTZ1yTyyX-5MvPD59vvvWqT_5WHp6oPRV5XuAFpdVuS2JLEsQjy3a7R8bYaDiVVz1dM7JzCyjaXl8dEGp7fbK25K2n_Y-9Hu71yV7X_pCwemKE5rZ_scZa1Nu920qq-KlU_lhaFEXGuhy32Wya_1biwoxDG45wOn8uDfWrwVh-nRGYE5jFC5KrRX3BEMQ5jIjK11cRUQWlo_DKmSyKdZarAhBAJyASlbEM-OBMBJIg-KCDfAxIQDoKITxGhNQjFWWsjnIaqGjXWl2L7-2x-xtoQL8c&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KBXHP6%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_0_price&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                              - generic [ref=f5e804]:
+                                - generic [ref=f5e805]: ₹1,01,559.00
+                                - generic [aria-hidden] [ref=f5e806]:
+                                  - text: ₹
+                                  - generic [ref=f5e807]:
+                                    - text: 1,01,559
+                                    - generic [ref=f5e808]: .
+                                  - text: "00"
+                            - generic [ref=f5e809]: "M.R.P: ₹2,07,000.00"
+                      - listitem [ref=f5e812]:
+                        - generic [ref=f5e814]:
+                          - link [aria-hidden] [ref=f5e815] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UGfybsBgT3GFkQXKhvVNawDSmLRU6YAstzAQ2N7f3XkrHUkpvBWTBQ2jizp1P4Cv4DGNc-hA-gImMJp7VSc7P9-XkyfH3m18_7hUeaVAcXbjjsS31OpelnFg5m7E43KKMa5GnyI7nB8G184a3zhJ71N3ZXjodWnpP7KQLja6GQ_cBlOSqJFeVRlWY3vF0_1gzR13TtbzC0_x9yvjbbJkUHo5t1zScjm1NzXbxay7__FZBnOGUzFHCUrKMcMZQGEdhzJCfzQoneIF3y7gaxsVn3AckwpyHBBwi4GAEiVi6y2Jk2ZU690E2ZwtGAVlGESNZuIzBGoLbW4DglHKQ4DDOWArIMs5YnMEXuqvZbWQ4_b5pjCzH9pBl9y3bRH3r0kRt0-uNnEFJzueE0y8_P3y--dYuPv5beXii9AQKgiiISr3RkGBdEuGRZbutI2NgVJzCy7auGclrCyjaXl8dEGh7fbi25K2n_Y-9Huz14V7X_pCgeGoE5rZzsSZa2N6920oq_JTLf8zNsyzhrVpts9lU_61UC5Ia3tRoTRe69avJpH81eZVQlFKURHOaqll5zjEiKQqpKpRXIVVFpakIyrkMYZmnqgggaM6oxGQiA2F2DoEkij5oYp8AOqNNhVKBYErLoYoTXsYpm6l4V19dw_f2wP0NjRa_cg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5WYYLWY%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_1_bkgd&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                          - link [ref=f5e817] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UGfybsBgT3GFkQXKhvVNawDSmLRU6YAstzAQ2N7f3XkrHUkpvBWTBQ2jizp1P4Cv4DGNc-hA-gImMJp7VSc7P9-XkyfH3m18_7hUeaVAcXbjjsS31OpelnFg5m7E43KKMa5GnyI7nB8G184a3zhJ71N3ZXjodWnpP7KQLja6GQ_cBlOSqJFeVRlWY3vF0_1gzR13TtbzC0_x9yvjbbJkUHo5t1zScjm1NzXbxay7__FZBnOGUzFHCUrKMcMZQGEdhzJCfzQoneIF3y7gaxsVn3AckwpyHBBwi4GAEiVi6y2Jk2ZU690E2ZwtGAVlGESNZuIzBGoLbW4DglHKQ4DDOWArIMs5YnMEXuqvZbWQ4_b5pjCzH9pBl9y3bRH3r0kRt0-uNnEFJzueE0y8_P3y--dYuPv5beXii9AQKgiiISr3RkGBdEuGRZbutI2NgVJzCy7auGclrCyjaXl8dEGh7fbi25K2n_Y-9Huz14V7X_pCgeGoE5rZzsSZa2N6920oq_JTLf8zNsyzhrVpts9lU_61UC5Ia3tRoTRe69avJpH81eZVQlFKURHOaqll5zjEiKQqpKpRXIVVFpakIyrkMYZmnqgggaM6oxGQiA2F2DoEkij5oYp8AOqNNhVKBYErLoYoTXsYpm6l4V19dw_f2wP0NjRa_cg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5WYYLWY%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_1_img&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                            - img "Luminous Edge Go Soundbox 1100 Portable Power Station| Built-In 90W Speaker, Woofer, 1 Wireless Mic, SOS Light, 08 Ports, 470.4Wh LiFePO4 Battery 10 Yrs Life| 500W AC Output, 5Yrs Replacement Warranty" [ref=f5e820]
+                          - generic [ref=f5e821]:
+                            - link [aria-hidden] [ref=f5e822] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UGfybsBgT3GFkQXKhvVNawDSmLRU6YAstzAQ2N7f3XkrHUkpvBWTBQ2jizp1P4Cv4DGNc-hA-gImMJp7VSc7P9-XkyfH3m18_7hUeaVAcXbjjsS31OpelnFg5m7E43KKMa5GnyI7nB8G184a3zhJ71N3ZXjodWnpP7KQLja6GQ_cBlOSqJFeVRlWY3vF0_1gzR13TtbzC0_x9yvjbbJkUHo5t1zScjm1NzXbxay7__FZBnOGUzFHCUrKMcMZQGEdhzJCfzQoneIF3y7gaxsVn3AckwpyHBBwi4GAEiVi6y2Jk2ZU690E2ZwtGAVlGESNZuIzBGoLbW4DglHKQ4DDOWArIMs5YnMEXuqvZbWQ4_b5pjCzH9pBl9y3bRH3r0kRt0-uNnEFJzueE0y8_P3y--dYuPv5beXii9AQKgiiISr3RkGBdEuGRZbutI2NgVJzCy7auGclrCyjaXl8dEGh7fbi25K2n_Y-9Huz14V7X_pCgeGoE5rZzsSZa2N6920oq_JTLf8zNsyzhrVpts9lU_61UC5Ia3tRoTRe69avJpH81eZVQlFKURHOaqll5zjEiKQqpKpRXIVVFpakIyrkMYZmnqgggaM6oxGQiA2F2DoEkij5oYp8AOqNNhVKBYErLoYoTXsYpm6l4V19dw_f2wP0NjRa_cg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5WYYLWY%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_1_bkgd&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                            - link "Luminous Edge Go Soundbox 1100 Portable Power Station| Built-In 90W Speaker, Woofer, 1 Wireless Mic, SOS Light, 08 Ports, 470.4Wh LiFePO4 Battery 10 Yrs Life| 500W AC Output, 5Yrs Replacement Warranty" [ref=f5e824] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UGfybsBgT3GFkQXKhvVNawDSmLRU6YAstzAQ2N7f3XkrHUkpvBWTBQ2jizp1P4Cv4DGNc-hA-gImMJp7VSc7P9-XkyfH3m18_7hUeaVAcXbjjsS31OpelnFg5m7E43KKMa5GnyI7nB8G184a3zhJ71N3ZXjodWnpP7KQLja6GQ_cBlOSqJFeVRlWY3vF0_1gzR13TtbzC0_x9yvjbbJkUHo5t1zScjm1NzXbxay7__FZBnOGUzFHCUrKMcMZQGEdhzJCfzQoneIF3y7gaxsVn3AckwpyHBBwi4GAEiVi6y2Jk2ZU690E2ZwtGAVlGESNZuIzBGoLbW4DglHKQ4DDOWArIMs5YnMEXuqvZbWQ4_b5pjCzH9pBl9y3bRH3r0kRt0-uNnEFJzueE0y8_P3y--dYuPv5beXii9AQKgiiISr3RkGBdEuGRZbutI2NgVJzCy7auGclrCyjaXl8dEGh7fbi25K2n_Y-9Huz14V7X_pCgeGoE5rZzsSZa2N6920oq_JTLf8zNsyzhrVpts9lU_61UC5Ia3tRoTRe69avJpH81eZVQlFKURHOaqll5zjEiKQqpKpRXIVVFpakIyrkMYZmnqgggaM6oxGQiA2F2DoEkij5oYp8AOqNNhVKBYErLoYoTXsYpm6l4V19dw_f2wP0NjRa_cg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5WYYLWY%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_1_title&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                              - generic [ref=f5e825]:
+                                - generic [ref=f5e826]: Luminous Edge Go Soundbox 1100 Portable Power Station| Built-In 90W Speaker, Woofer, 1 Wireless Mic, SOS Light, 08 Ports, 470.4Wh LiFePO4 Battery 10 Yrs Life| 500W AC Output, 5Yrs Replacement Warranty
+                                - generic [aria-hidden] [ref=f5e827]: Luminous Edge Go Soundbox 1100 Portable Power Station| Built-In 90W Speaker, Woofer, 1 Wireless Mic, SOS Light, 0…
+                            - link "₹54,999.00" [ref=f5e829] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UGfybsBgT3GFkQXKhvVNawDSmLRU6YAstzAQ2N7f3XkrHUkpvBWTBQ2jizp1P4Cv4DGNc-hA-gImMJp7VSc7P9-XkyfH3m18_7hUeaVAcXbjjsS31OpelnFg5m7E43KKMa5GnyI7nB8G184a3zhJ71N3ZXjodWnpP7KQLja6GQ_cBlOSqJFeVRlWY3vF0_1gzR13TtbzC0_x9yvjbbJkUHo5t1zScjm1NzXbxay7__FZBnOGUzFHCUrKMcMZQGEdhzJCfzQoneIF3y7gaxsVn3AckwpyHBBwi4GAEiVi6y2Jk2ZU690E2ZwtGAVlGESNZuIzBGoLbW4DglHKQ4DDOWArIMs5YnMEXuqvZbWQ4_b5pjCzH9pBl9y3bRH3r0kRt0-uNnEFJzueE0y8_P3y--dYuPv5beXii9AQKgiiISr3RkGBdEuGRZbutI2NgVJzCy7auGclrCyjaXl8dEGh7fbi25K2n_Y-9Huz14V7X_pCgeGoE5rZzsSZa2N6920oq_JTLf8zNsyzhrVpts9lU_61UC5Ia3tRoTRe69avJpH81eZVQlFKURHOaqll5zjEiKQqpKpRXIVVFpakIyrkMYZmnqgggaM6oxGQiA2F2DoEkij5oYp8AOqNNhVKBYErLoYoTXsYpm6l4V19dw_f2wP0NjRa_cg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5WYYLWY%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_1_price&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                              - generic [ref=f5e831]:
+                                - generic [ref=f5e832]: ₹54,999.00
+                                - generic [aria-hidden] [ref=f5e833]:
+                                  - text: ₹
+                                  - generic [ref=f5e834]:
+                                    - text: 54,999
+                                    - generic [ref=f5e835]: .
+                                  - text: "00"
+                            - generic [ref=f5e836]: "M.R.P: ₹1,09,990.00"
+                      - listitem [ref=f5e839]:
+                        - generic [ref=f5e841]:
+                          - link [aria-hidden] [ref=f5e842] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFz6Q2kB05i2FChgCy0zmbC5ub33UjqWtvRWQBY8hCbu3PkEvoLPMMalD-EDmMho4lmd5Px8X04Rn36_-fXjXumxJgqzoXtxYUuj_mWlINTOFzQOdzBnWuQpsuP5QXDtvGGd89SeDfa2l82nlj4S-tlKI-vp1H0oSnJdkutKq87P73i6f6qZs4HpWl7pWfE-oextnqSlRxe2axpO37bmZrf8tVB8catARlGGlzClGU4ilFMYxlEYU-jni9IDtEL7JK6Hcfk58wGOEGMhBscIOBpBKlTu0hhadq3JfJAv6YoSgJMoojgPkxhsRHB7C2CUEQZSFMY5zQBO4pzGufhSdzW7Cw1nPDaNmeXYHrTssWWbcGxdmrBreqOZM6nIxQJ_9uXnh88337rlJ38rj09Unoo8L_CC0my1JLEpCeKJZbudE2Ni1JzSq66uGWnPAop20NdHBNpBn24seedp_-OgBwd9etC1PyQonxmBuesPN1gLu_t3O0kVPxWKHwvLPE9Zh-O2223930pckHJoyxFO53vSSLnqDYavUwIzAtNoSTI1ry4ZgjiDIVH56jokqqC0FV5pyKJYZZkqgAZoL4hEZSwDftEQgSQIPmgjHwOyIG2FEB4jQqqhilJWRRldqGjfXF-L7-2J-xtoFL8d&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4K7XFHJ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_2_bkgd&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                          - link [ref=f5e844] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFz6Q2kB05i2FChgCy0zmbC5ub33UjqWtvRWQBY8hCbu3PkEvoLPMMalD-EDmMho4lmd5Px8X04Rn36_-fXjXumxJgqzoXtxYUuj_mWlINTOFzQOdzBnWuQpsuP5QXDtvGGd89SeDfa2l82nlj4S-tlKI-vp1H0oSnJdkutKq87P73i6f6qZs4HpWl7pWfE-oextnqSlRxe2axpO37bmZrf8tVB8catARlGGlzClGU4ilFMYxlEYU-jni9IDtEL7JK6Hcfk58wGOEGMhBscIOBpBKlTu0hhadq3JfJAv6YoSgJMoojgPkxhsRHB7C2CUEQZSFMY5zQBO4pzGufhSdzW7Cw1nPDaNmeXYHrTssWWbcGxdmrBreqOZM6nIxQJ_9uXnh88337rlJ38rj09Unoo8L_CC0my1JLEpCeKJZbudE2Ni1JzSq66uGWnPAop20NdHBNpBn24seedp_-OgBwd9etC1PyQonxmBuesPN1gLu_t3O0kVPxWKHwvLPE9Zh-O2223930pckHJoyxFO53vSSLnqDYavUwIzAtNoSTI1ry4ZgjiDIVH56jokqqC0FV5pyKJYZZkqgAZoL4hEZSwDftEQgSQIPmgjHwOyIG2FEB4jQqqhilJWRRldqGjfXF-L7-2J-xtoFL8d&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4K7XFHJ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_2_img&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                            - img "Luminous Edge GO P1200 Portable Power Station | 800W Output | 864 Wh | Fast Charging | Powers Multiple Devices | for Campers, Outdoor Shoot, Travel, Outdoor Parties, & Home Back-up | 5 Year Warranty" [ref=f5e847]
+                          - generic [ref=f5e848]:
+                            - link [aria-hidden] [ref=f5e849] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFz6Q2kB05i2FChgCy0zmbC5ub33UjqWtvRWQBY8hCbu3PkEvoLPMMalD-EDmMho4lmd5Px8X04Rn36_-fXjXumxJgqzoXtxYUuj_mWlINTOFzQOdzBnWuQpsuP5QXDtvGGd89SeDfa2l82nlj4S-tlKI-vp1H0oSnJdkutKq87P73i6f6qZs4HpWl7pWfE-oextnqSlRxe2axpO37bmZrf8tVB8catARlGGlzClGU4ilFMYxlEYU-jni9IDtEL7JK6Hcfk58wGOEGMhBscIOBpBKlTu0hhadq3JfJAv6YoSgJMoojgPkxhsRHB7C2CUEQZSFMY5zQBO4pzGufhSdzW7Cw1nPDaNmeXYHrTssWWbcGxdmrBreqOZM6nIxQJ_9uXnh88337rlJ38rj09Unoo8L_CC0my1JLEpCeKJZbudE2Ni1JzSq66uGWnPAop20NdHBNpBn24seedp_-OgBwd9etC1PyQonxmBuesPN1gLu_t3O0kVPxWKHwvLPE9Zh-O2223930pckHJoyxFO53vSSLnqDYavUwIzAtNoSTI1ry4ZgjiDIVH56jokqqC0FV5pyKJYZZkqgAZoL4hEZSwDftEQgSQIPmgjHwOyIG2FEB4jQqqhilJWRRldqGjfXF-L7-2J-xtoFL8d&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4K7XFHJ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_2_bkgd&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                            - link "Luminous Edge GO P1200 Portable Power Station | 800W Output | 864 Wh | Fast Charging | Powers Multiple Devices | for Campers, Outdoor Shoot, Travel, Outdoor Parties, & Home Back-up | 5 Year Warranty" [ref=f5e851] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFz6Q2kB05i2FChgCy0zmbC5ub33UjqWtvRWQBY8hCbu3PkEvoLPMMalD-EDmMho4lmd5Px8X04Rn36_-fXjXumxJgqzoXtxYUuj_mWlINTOFzQOdzBnWuQpsuP5QXDtvGGd89SeDfa2l82nlj4S-tlKI-vp1H0oSnJdkutKq87P73i6f6qZs4HpWl7pWfE-oextnqSlRxe2axpO37bmZrf8tVB8catARlGGlzClGU4ilFMYxlEYU-jni9IDtEL7JK6Hcfk58wGOEGMhBscIOBpBKlTu0hhadq3JfJAv6YoSgJMoojgPkxhsRHB7C2CUEQZSFMY5zQBO4pzGufhSdzW7Cw1nPDaNmeXYHrTssWWbcGxdmrBreqOZM6nIxQJ_9uXnh88337rlJ38rj09Unoo8L_CC0my1JLEpCeKJZbudE2Ni1JzSq66uGWnPAop20NdHBNpBn24seedp_-OgBwd9etC1PyQonxmBuesPN1gLu_t3O0kVPxWKHwvLPE9Zh-O2223930pckHJoyxFO53vSSLnqDYavUwIzAtNoSTI1ry4ZgjiDIVH56jokqqC0FV5pyKJYZZkqgAZoL4hEZSwDftEQgSQIPmgjHwOyIG2FEB4jQqqhilJWRRldqGjfXF-L7-2J-xtoFL8d&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4K7XFHJ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_2_title&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                              - generic [ref=f5e852]:
+                                - generic [ref=f5e853]: Luminous Edge GO P1200 Portable Power Station | 800W Output | 864 Wh | Fast Charging | Powers Multiple Devices | for Campers, Outdoor Shoot, Travel, Outdoor Parties, & Home Back-up | 5 Year Warranty
+                                - generic [aria-hidden] [ref=f5e854]: Luminous Edge GO P1200 Portable Power Station | 800W Output | 864 Wh | Fast Charging | Powers Multiple…
+                            - link "Rated 4.4 out of 5 stars by 4 reviews. Go to review section." [ref=f5e855] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFz6Q2kB05i2FChgCy0zmbC5ub33UjqWtvRWQBY8hCbu3PkEvoLPMMalD-EDmMho4lmd5Px8X04Rn36_-fXjXumxJgqzoXtxYUuj_mWlINTOFzQOdzBnWuQpsuP5QXDtvGGd89SeDfa2l82nlj4S-tlKI-vp1H0oSnJdkutKq87P73i6f6qZs4HpWl7pWfE-oextnqSlRxe2axpO37bmZrf8tVB8catARlGGlzClGU4ilFMYxlEYU-jni9IDtEL7JK6Hcfk58wGOEGMhBscIOBpBKlTu0hhadq3JfJAv6YoSgJMoojgPkxhsRHB7C2CUEQZSFMY5zQBO4pzGufhSdzW7Cw1nPDaNmeXYHrTssWWbcGxdmrBreqOZM6nIxQJ_9uXnh88337rlJ38rj09Unoo8L_CC0my1JLEpCeKJZbudE2Ni1JzSq66uGWnPAop20NdHBNpBn24seedp_-OgBwd9etC1PyQonxmBuesPN1gLu_t3O0kVPxWKHwvLPE9Zh-O2223930pckHJoyxFO53vSSLnqDYavUwIzAtNoSTI1ry4ZgjiDIVH56jokqqC0FV5pyKJYZZkqgAZoL4hEZSwDftEQgSQIPmgjHwOyIG2FEB4jQqqhilJWRRldqGjfXF-L7-2J-xtoFL8d&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4K7XFHJ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_2_rating&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed#customerReviews
+                              - generic [ref=f5e856]:
+                                - generic [ref=f5e857]: "4.4"
+                                - generic [ref=f5e858]: 4.4 out of 5 stars.
+                                - generic [ref=f5e860]: "4"
+                            - link "₹60,979.00" [ref=f5e862] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFz6Q2kB05i2FChgCy0zmbC5ub33UjqWtvRWQBY8hCbu3PkEvoLPMMalD-EDmMho4lmd5Px8X04Rn36_-fXjXumxJgqzoXtxYUuj_mWlINTOFzQOdzBnWuQpsuP5QXDtvGGd89SeDfa2l82nlj4S-tlKI-vp1H0oSnJdkutKq87P73i6f6qZs4HpWl7pWfE-oextnqSlRxe2axpO37bmZrf8tVB8catARlGGlzClGU4ilFMYxlEYU-jni9IDtEL7JK6Hcfk58wGOEGMhBscIOBpBKlTu0hhadq3JfJAv6YoSgJMoojgPkxhsRHB7C2CUEQZSFMY5zQBO4pzGufhSdzW7Cw1nPDaNmeXYHrTssWWbcGxdmrBreqOZM6nIxQJ_9uXnh88337rlJ38rj09Unoo8L_CC0my1JLEpCeKJZbudE2Ni1JzSq66uGWnPAop20NdHBNpBn24seedp_-OgBwd9etC1PyQonxmBuesPN1gLu_t3O0kVPxWKHwvLPE9Zh-O2223930pckHJoyxFO53vSSLnqDYavUwIzAtNoSTI1ry4ZgjiDIVH56jokqqC0FV5pyKJYZZkqgAZoL4hEZSwDftEQgSQIPmgjHwOyIG2FEB4jQqqhilJWRRldqGjfXF-L7-2J-xtoFL8d&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4K7XFHJ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_2_price&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                              - generic [ref=f5e864]:
+                                - generic [ref=f5e865]: ₹60,979.00
+                                - generic [aria-hidden] [ref=f5e866]:
+                                  - text: ₹
+                                  - generic [ref=f5e867]:
+                                    - text: 60,979
+                                    - generic [ref=f5e868]: .
+                                  - text: "00"
+                            - generic [ref=f5e869]: "M.R.P: ₹1,38,000.00"
+                      - listitem [ref=f5e872]:
+                        - generic [ref=f5e874]:
+                          - link [aria-hidden] [ref=f5e875] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuO0lAYDk7UEW8TFmOCO4wsSA69TGkB05jehumALbQwCzYnp-eclo6lLT0VkAUPoYk7dz6Br-AzjHHpQ_gAJjKa-K2-5Lv8f74qPv5-8-vHvdpjTRSml95s5kjDwVWjIrROQ5rGW1gyLfEV2fWDKLp237D-ae5ML3aOX8wntj4UBsVSI6vJxHsoSnJbkttKt83P7_h6cKxZ0wvLs_3as-p9QtnbMstrj2aOZxnuwLHnlln_Wqm-uFUgo6jAC5jTAmcJKimM0yROKQzKsPYALdEuS9txWn_OAoATxFiMwSECDkaQC427NIW20-qwAJQLuqQE4CxJKC7jLAVrEdzeAhgVhIEcxWlJC4CztKRpKb7UPc0xoeGORpYxtV3Hh7Yzsh0LjuwrC5qWP5y644ZcrfAnX35--Hzzzaw_-Vt5eKLxVOR5gReUTrcriR1JEI9sx-sfGWOj5dZembpm5Oc2ULS9vjog0vb6ZG3LW1_7H3s92uuTva79IVH9xIis7eByjbXY3L3bSqr4qVL9WFmUZc76HLfZbNr_VuKinEMbjnA6fy4NTXOuT17nBBYE5smCFGrZXDAEcQFjovLNVUxUQekpvHImi2KTFaoAJNALiURlLAM-PBOBJAgB6KEAAxKSnkIIjxEhzVhFOWuigoYq2nVW1-J7Z-z9Bm5Svyw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KDDZBQ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-4-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_3_bkgd&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                          - link [ref=f5e877] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuO0lAYDk7UEW8TFmOCO4wsSA69TGkB05jehumALbQwCzYnp-eclo6lLT0VkAUPoYk7dz6Br-AzjHHpQ_gAJjKa-K2-5Lv8f74qPv5-8-vHvdpjTRSml95s5kjDwVWjIrROQ5rGW1gyLfEV2fWDKLp237D-ae5ML3aOX8wntj4UBsVSI6vJxHsoSnJbkttKt83P7_h6cKxZ0wvLs_3as-p9QtnbMstrj2aOZxnuwLHnlln_Wqm-uFUgo6jAC5jTAmcJKimM0yROKQzKsPYALdEuS9txWn_OAoATxFiMwSECDkaQC427NIW20-qwAJQLuqQE4CxJKC7jLAVrEdzeAhgVhIEcxWlJC4CztKRpKb7UPc0xoeGORpYxtV3Hh7Yzsh0LjuwrC5qWP5y644ZcrfAnX35--Hzzzaw_-Vt5eKLxVOR5gReUTrcriR1JEI9sx-sfGWOj5dZembpm5Oc2ULS9vjog0vb6ZG3LW1_7H3s92uuTva79IVH9xIis7eByjbXY3L3bSqr4qVL9WFmUZc76HLfZbNr_VuKinEMbjnA6fy4NTXOuT17nBBYE5smCFGrZXDAEcQFjovLNVUxUQekpvHImi2KTFaoAJNALiURlLAM-PBOBJAgB6KEAAxKSnkIIjxEhzVhFOWuigoYq2nVW1-J7Z-z9Bm5Svyw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KDDZBQ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-4-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_3_img&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                            - img "Luminous Edge GO P700 Portable Power Station | 500W Output | 288 Wh | Fast Charging | Powers Multiple Devices | For Campers, Outdoor Shoot, Travel, Outdoor Parties, & Home Back-up | 5 Year Warranty" [ref=f5e880]
+                          - generic [ref=f5e881]:
+                            - link [aria-hidden] [ref=f5e882] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuO0lAYDk7UEW8TFmOCO4wsSA69TGkB05jehumALbQwCzYnp-eclo6lLT0VkAUPoYk7dz6Br-AzjHHpQ_gAJjKa-K2-5Lv8f74qPv5-8-vHvdpjTRSml95s5kjDwVWjIrROQ5rGW1gyLfEV2fWDKLp237D-ae5ML3aOX8wntj4UBsVSI6vJxHsoSnJbkttKt83P7_h6cKxZ0wvLs_3as-p9QtnbMstrj2aOZxnuwLHnlln_Wqm-uFUgo6jAC5jTAmcJKimM0yROKQzKsPYALdEuS9txWn_OAoATxFiMwSECDkaQC427NIW20-qwAJQLuqQE4CxJKC7jLAVrEdzeAhgVhIEcxWlJC4CztKRpKb7UPc0xoeGORpYxtV3Hh7Yzsh0LjuwrC5qWP5y644ZcrfAnX35--Hzzzaw_-Vt5eKLxVOR5gReUTrcriR1JEI9sx-sfGWOj5dZembpm5Oc2ULS9vjog0vb6ZG3LW1_7H3s92uuTva79IVH9xIis7eByjbXY3L3bSqr4qVL9WFmUZc76HLfZbNr_VuKinEMbjnA6fy4NTXOuT17nBBYE5smCFGrZXDAEcQFjovLNVUxUQekpvHImi2KTFaoAJNALiURlLAM-PBOBJAgB6KEAAxKSnkIIjxEhzVhFOWuigoYq2nVW1-J7Z-z9Bm5Svyw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KDDZBQ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-4-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_3_bkgd&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                            - link "Luminous Edge GO P700 Portable Power Station | 500W Output | 288 Wh | Fast Charging | Powers Multiple Devices | For Campers, Outdoor Shoot, Travel, Outdoor Parties, & Home Back-up | 5 Year Warranty" [ref=f5e884] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuO0lAYDk7UEW8TFmOCO4wsSA69TGkB05jehumALbQwCzYnp-eclo6lLT0VkAUPoYk7dz6Br-AzjHHpQ_gAJjKa-K2-5Lv8f74qPv5-8-vHvdpjTRSml95s5kjDwVWjIrROQ5rGW1gyLfEV2fWDKLp237D-ae5ML3aOX8wntj4UBsVSI6vJxHsoSnJbkttKt83P7_h6cKxZ0wvLs_3as-p9QtnbMstrj2aOZxnuwLHnlln_Wqm-uFUgo6jAC5jTAmcJKimM0yROKQzKsPYALdEuS9txWn_OAoATxFiMwSECDkaQC427NIW20-qwAJQLuqQE4CxJKC7jLAVrEdzeAhgVhIEcxWlJC4CztKRpKb7UPc0xoeGORpYxtV3Hh7Yzsh0LjuwrC5qWP5y644ZcrfAnX35--Hzzzaw_-Vt5eKLxVOR5gReUTrcriR1JEI9sx-sfGWOj5dZembpm5Oc2ULS9vjog0vb6ZG3LW1_7H3s92uuTva79IVH9xIis7eByjbXY3L3bSqr4qVL9WFmUZc76HLfZbNr_VuKinEMbjnA6fy4NTXOuT17nBBYE5smCFGrZXDAEcQFjovLNVUxUQekpvHImi2KTFaoAJNALiURlLAM-PBOBJAgB6KEAAxKSnkIIjxEhzVhFOWuigoYq2nVW1-J7Z-z9Bm5Svyw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KDDZBQ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-4-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_3_title&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                              - generic [ref=f5e885]:
+                                - generic [ref=f5e886]: Luminous Edge GO P700 Portable Power Station | 500W Output | 288 Wh | Fast Charging | Powers Multiple Devices | For Campers, Outdoor Shoot, Travel, Outdoor Parties, & Home Back-up | 5 Year Warranty
+                                - generic [aria-hidden] [ref=f5e887]: Luminous Edge GO P700 Portable Power Station | 500W Output | 288 Wh | Fast Charging | Powers Multiple…
+                            - link "Rated 3.7 out of 5 stars by 16 reviews. Go to review section." [ref=f5e888] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuO0lAYDk7UEW8TFmOCO4wsSA69TGkB05jehumALbQwCzYnp-eclo6lLT0VkAUPoYk7dz6Br-AzjHHpQ_gAJjKa-K2-5Lv8f74qPv5-8-vHvdpjTRSml95s5kjDwVWjIrROQ5rGW1gyLfEV2fWDKLp237D-ae5ML3aOX8wntj4UBsVSI6vJxHsoSnJbkttKt83P7_h6cKxZ0wvLs_3as-p9QtnbMstrj2aOZxnuwLHnlln_Wqm-uFUgo6jAC5jTAmcJKimM0yROKQzKsPYALdEuS9txWn_OAoATxFiMwSECDkaQC427NIW20-qwAJQLuqQE4CxJKC7jLAVrEdzeAhgVhIEcxWlJC4CztKRpKb7UPc0xoeGORpYxtV3Hh7Yzsh0LjuwrC5qWP5y644ZcrfAnX35--Hzzzaw_-Vt5eKLxVOR5gReUTrcriR1JEI9sx-sfGWOj5dZembpm5Oc2ULS9vjog0vb6ZG3LW1_7H3s92uuTva79IVH9xIis7eByjbXY3L3bSqr4qVL9WFmUZc76HLfZbNr_VuKinEMbjnA6fy4NTXOuT17nBBYE5smCFGrZXDAEcQFjovLNVUxUQekpvHImi2KTFaoAJNALiURlLAM-PBOBJAgB6KEAAxKSnkIIjxEhzVhFOWuigoYq2nVW1-J7Z-z9Bm5Svyw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KDDZBQ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-4-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_3_rating&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed#customerReviews
+                              - generic [ref=f5e889]:
+                                - generic [ref=f5e890]: "3.7"
+                                - generic [ref=f5e891]: 3.7 out of 5 stars.
+                                - generic [ref=f5e893]: "16"
+                            - link "₹27,749.00" [ref=f5e895] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuO0lAYDk7UEW8TFmOCO4wsSA69TGkB05jehumALbQwCzYnp-eclo6lLT0VkAUPoYk7dz6Br-AzjHHpQ_gAJjKa-K2-5Lv8f74qPv5-8-vHvdpjTRSml95s5kjDwVWjIrROQ5rGW1gyLfEV2fWDKLp237D-ae5ML3aOX8wntj4UBsVSI6vJxHsoSnJbkttKt83P7_h6cKxZ0wvLs_3as-p9QtnbMstrj2aOZxnuwLHnlln_Wqm-uFUgo6jAC5jTAmcJKimM0yROKQzKsPYALdEuS9txWn_OAoATxFiMwSECDkaQC427NIW20-qwAJQLuqQE4CxJKC7jLAVrEdzeAhgVhIEcxWlJC4CztKRpKb7UPc0xoeGORpYxtV3Hh7Yzsh0LjuwrC5qWP5y644ZcrfAnX35--Hzzzaw_-Vt5eKLxVOR5gReUTrcriR1JEI9sx-sfGWOj5dZembpm5Oc2ULS9vjog0vb6ZG3LW1_7H3s92uuTva79IVH9xIis7eByjbXY3L3bSqr4qVL9WFmUZc76HLfZbNr_VuKinEMbjnA6fy4NTXOuT17nBBYE5smCFGrZXDAEcQFjovLNVUxUQekpvHImi2KTFaoAJNALiURlLAM-PBOBJAgB6KEAAxKSnkIIjxEhzVhFOWuigoYq2nVW1-J7Z-z9Bm5Svyw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KDDZBQ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-4-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_3_price&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                              - generic [ref=f5e897]:
+                                - generic [ref=f5e898]: ₹27,749.00
+                                - generic [aria-hidden] [ref=f5e899]:
+                                  - text: ₹
+                                  - generic [ref=f5e900]:
+                                    - text: 27,749
+                                    - generic [ref=f5e901]: .
+                                  - text: "00"
+                            - generic [ref=f5e902]: "M.R.P: ₹78,000.00"
+                      - listitem [ref=f5e905]:
+                        - generic [ref=f5e907]:
+                          - link [aria-hidden] [ref=f5e908] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFxo75QWMI1pS2E6YAttZxZsbm7vvZSOpS29FZAFD6GJO3c-ga_gM4xx6UP4ACYymnhWJzk_35dTJsffb379uFd5rEHRv3AvL21pNLyqlcTG6Zwl0RYVXIs9RXa8IAyvnTe8d5rZ_vnO9vLZ1NJH4jBfanQ1nboPoSQ3JbmpdJrC7I6nB8ea6Z-bruVVnpXvU8bfFmlWeXRpu6bhDG1rZvarX0vlF7cK4gznZIEylpM0xgVDURJHCUNBMa88wEu8S5NmlFSf8wCQGHMeEXCIgIMRZGLtLkuQZTfaPADFgi0ZBSSNY0aKKE3AGoLbW4DgnHKQ4SgpWA5ImhQsKeBL3dXsPjKc8dg0fMuxPWTZY8s20di6MlHf9Ea-M6nJ5ZJw8uXnh8833_rVJ38rD0_UnkJBEAVRaXc6EmxLIjyybLd3ZEyMhlN51dc1IxtYQNH2-uqAUNvr07Ulbz3tf-z1cK9P97r2h4TVEyM0t8OLNdGi_u7dVlLhp1L5Y2lRFBnvtVqbzab5b6VWmLXwpkVbujCQRgNfnEqvM4pyirJ4QXO1qC84RiRHEVWF-iqiqqh0FUE5kyGs81wVQRt051RiMpGBMD-DQBLFAHRxQACd065CqUAwpfVIxRmv45zNVbxrr67he3vi_gZe578I&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KFT1Q4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-5-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_4_bkgd&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                          - link [ref=f5e910] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFxo75QWMI1pS2E6YAttZxZsbm7vvZSOpS29FZAFD6GJO3c-ga_gM4xx6UP4ACYymnhWJzk_35dTJsffb379uFd5rEHRv3AvL21pNLyqlcTG6Zwl0RYVXIs9RXa8IAyvnTe8d5rZ_vnO9vLZ1NJH4jBfanQ1nboPoSQ3JbmpdJrC7I6nB8ea6Z-bruVVnpXvU8bfFmlWeXRpu6bhDG1rZvarX0vlF7cK4gznZIEylpM0xgVDURJHCUNBMa88wEu8S5NmlFSf8wCQGHMeEXCIgIMRZGLtLkuQZTfaPADFgi0ZBSSNY0aKKE3AGoLbW4DgnHKQ4SgpWA5ImhQsKeBL3dXsPjKc8dg0fMuxPWTZY8s20di6MlHf9Ea-M6nJ5ZJw8uXnh8833_rVJ38rD0_UnkJBEAVRaXc6EmxLIjyybLd3ZEyMhlN51dc1IxtYQNH2-uqAUNvr07Ulbz3tf-z1cK9P97r2h4TVEyM0t8OLNdGi_u7dVlLhp1L5Y2lRFBnvtVqbzab5b6VWmLXwpkVbujCQRgNfnEqvM4pyirJ4QXO1qC84RiRHEVWF-iqiqqh0FUE5kyGs81wVQRt051RiMpGBMD-DQBLFAHRxQACd065CqUAwpfVIxRmv45zNVbxrr67he3vi_gZe578I&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KFT1Q4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-5-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_4_img&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                            - img "Luminous Edge GO P1000 Portable Power Station | 800W Output | 576 Wh | Fast Charging | Powers Multiple Devices | For Campers, Outdoor Shoot, Travel, Outdoor Parties, & Home Back-up | 5 Year Warranty" [ref=f5e913]
+                          - generic [ref=f5e914]:
+                            - link [aria-hidden] [ref=f5e915] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFxo75QWMI1pS2E6YAttZxZsbm7vvZSOpS29FZAFD6GJO3c-ga_gM4xx6UP4ACYymnhWJzk_35dTJsffb379uFd5rEHRv3AvL21pNLyqlcTG6Zwl0RYVXIs9RXa8IAyvnTe8d5rZ_vnO9vLZ1NJH4jBfanQ1nboPoSQ3JbmpdJrC7I6nB8ea6Z-bruVVnpXvU8bfFmlWeXRpu6bhDG1rZvarX0vlF7cK4gznZIEylpM0xgVDURJHCUNBMa88wEu8S5NmlFSf8wCQGHMeEXCIgIMRZGLtLkuQZTfaPADFgi0ZBSSNY0aKKE3AGoLbW4DgnHKQ4SgpWA5ImhQsKeBL3dXsPjKc8dg0fMuxPWTZY8s20di6MlHf9Ea-M6nJ5ZJw8uXnh8833_rVJ38rD0_UnkJBEAVRaXc6EmxLIjyybLd3ZEyMhlN51dc1IxtYQNH2-uqAUNvr07Ulbz3tf-z1cK9P97r2h4TVEyM0t8OLNdGi_u7dVlLhp1L5Y2lRFBnvtVqbzab5b6VWmLXwpkVbujCQRgNfnEqvM4pyirJ4QXO1qC84RiRHEVWF-iqiqqh0FUE5kyGs81wVQRt051RiMpGBMD-DQBLFAHRxQACd065CqUAwpfVIxRmv45zNVbxrr67he3vi_gZe578I&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KFT1Q4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-5-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_4_bkgd&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                            - link "Luminous Edge GO P1000 Portable Power Station | 800W Output | 576 Wh | Fast Charging | Powers Multiple Devices | For Campers, Outdoor Shoot, Travel, Outdoor Parties, & Home Back-up | 5 Year Warranty" [ref=f5e917] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFxo75QWMI1pS2E6YAttZxZsbm7vvZSOpS29FZAFD6GJO3c-ga_gM4xx6UP4ACYymnhWJzk_35dTJsffb379uFd5rEHRv3AvL21pNLyqlcTG6Zwl0RYVXIs9RXa8IAyvnTe8d5rZ_vnO9vLZ1NJH4jBfanQ1nboPoSQ3JbmpdJrC7I6nB8ea6Z-bruVVnpXvU8bfFmlWeXRpu6bhDG1rZvarX0vlF7cK4gznZIEylpM0xgVDURJHCUNBMa88wEu8S5NmlFSf8wCQGHMeEXCIgIMRZGLtLkuQZTfaPADFgi0ZBSSNY0aKKE3AGoLbW4DgnHKQ4SgpWA5ImhQsKeBL3dXsPjKc8dg0fMuxPWTZY8s20di6MlHf9Ea-M6nJ5ZJw8uXnh8833_rVJ38rD0_UnkJBEAVRaXc6EmxLIjyybLd3ZEyMhlN51dc1IxtYQNH2-uqAUNvr07Ulbz3tf-z1cK9P97r2h4TVEyM0t8OLNdGi_u7dVlLhp1L5Y2lRFBnvtVqbzab5b6VWmLXwpkVbujCQRgNfnEqvM4pyirJ4QXO1qC84RiRHEVWF-iqiqqh0FUE5kyGs81wVQRt051RiMpGBMD-DQBLFAHRxQACd065CqUAwpfVIxRmv45zNVbxrr67he3vi_gZe578I&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KFT1Q4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-5-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_4_title&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                              - generic [ref=f5e918]:
+                                - generic [ref=f5e919]: Luminous Edge GO P1000 Portable Power Station | 800W Output | 576 Wh | Fast Charging | Powers Multiple Devices | For Campers, Outdoor Shoot, Travel, Outdoor Parties, & Home Back-up | 5 Year Warranty
+                                - generic [aria-hidden] [ref=f5e920]: Luminous Edge GO P1000 Portable Power Station | 800W Output | 576 Wh | Fast Charging | Powers Multiple…
+                            - link "Rated 4.3 out of 5 stars by 16 reviews. Go to review section." [ref=f5e921] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFxo75QWMI1pS2E6YAttZxZsbm7vvZSOpS29FZAFD6GJO3c-ga_gM4xx6UP4ACYymnhWJzk_35dTJsffb379uFd5rEHRv3AvL21pNLyqlcTG6Zwl0RYVXIs9RXa8IAyvnTe8d5rZ_vnO9vLZ1NJH4jBfanQ1nboPoSQ3JbmpdJrC7I6nB8ea6Z-bruVVnpXvU8bfFmlWeXRpu6bhDG1rZvarX0vlF7cK4gznZIEylpM0xgVDURJHCUNBMa88wEu8S5NmlFSf8wCQGHMeEXCIgIMRZGLtLkuQZTfaPADFgi0ZBSSNY0aKKE3AGoLbW4DgnHKQ4SgpWA5ImhQsKeBL3dXsPjKc8dg0fMuxPWTZY8s20di6MlHf9Ea-M6nJ5ZJw8uXnh8833_rVJ38rD0_UnkJBEAVRaXc6EmxLIjyybLd3ZEyMhlN51dc1IxtYQNH2-uqAUNvr07Ulbz3tf-z1cK9P97r2h4TVEyM0t8OLNdGi_u7dVlLhp1L5Y2lRFBnvtVqbzab5b6VWmLXwpkVbujCQRgNfnEqvM4pyirJ4QXO1qC84RiRHEVWF-iqiqqh0FUE5kyGs81wVQRt051RiMpGBMD-DQBLFAHRxQACd065CqUAwpfVIxRmv45zNVbxrr67he3vi_gZe578I&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KFT1Q4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-5-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_4_rating&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed#customerReviews
+                              - generic [ref=f5e922]:
+                                - generic [ref=f5e923]: "4.3"
+                                - generic [ref=f5e924]: 4.3 out of 5 stars.
+                                - generic [ref=f5e926]: "16"
+                            - link "₹39,699.00" [ref=f5e928] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkFxo75QWMI1pS2E6YAttZxZsbm7vvZSOpS29FZAFD6GJO3c-ga_gM4xx6UP4ACYymnhWJzk_35dTJsffb379uFd5rEHRv3AvL21pNLyqlcTG6Zwl0RYVXIs9RXa8IAyvnTe8d5rZ_vnO9vLZ1NJH4jBfanQ1nboPoSQ3JbmpdJrC7I6nB8ea6Z-bruVVnpXvU8bfFmlWeXRpu6bhDG1rZvarX0vlF7cK4gznZIEylpM0xgVDURJHCUNBMa88wEu8S5NmlFSf8wCQGHMeEXCIgIMRZGLtLkuQZTfaPADFgi0ZBSSNY0aKKE3AGoLbW4DgnHKQ4SgpWA5ImhQsKeBL3dXsPjKc8dg0fMuxPWTZY8s20di6MlHf9Ea-M6nJ5ZJw8uXnh8833_rVJ38rD0_UnkJBEAVRaXc6EmxLIjyybLd3ZEyMhlN51dc1IxtYQNH2-uqAUNvr07Ulbz3tf-z1cK9P97r2h4TVEyM0t8OLNdGi_u7dVlLhp1L5Y2lRFBnvtVqbzab5b6VWmLXwpkVbujCQRgNfnEqvM4pyirJ4QXO1qC84RiRHEVWF-iqiqqh0FUE5kyGs81wVQRt051RiMpGBMD-DQBLFAHRxQACd065CqUAwpfVIxRmv45zNVbxrr67he3vi_gZe578I&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0F4KFT1Q4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073622%26sr%3D1-5-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3Daz5qj2yNPR&ref_=sbx__sbtcd2_asin_4_price&pd_rd_w=FPfbo&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=fdPIH&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+                              - generic [ref=f5e930]:
+                                - generic [ref=f5e931]: ₹39,699.00
+                                - generic [aria-hidden] [ref=f5e932]:
+                                  - text: ₹
+                                  - generic [ref=f5e933]:
+                                    - text: 39,699
+                                    - generic [ref=f5e934]: .
+                                  - text: "00"
+                            - generic [ref=f5e935]: "M.R.P: ₹1,23,000.00"
+            - generic [ref=f5e939]:
+              - heading "More results" [level=2] [ref=f5e943]
+              - generic:
+                - list:
+                  - listitem [ref=f5e944]:
+                    - generic [ref=f5e950]:
+                      - link [aria-hidden] [ref=f5e956] [cursor=pointer]:
+                        - /url: /Zebronics-Portable-Bluetooth-Playback-Radiator/dp/B0GSF8FB2X/ref=sr_1_4?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-4
+                      - generic [ref=f5e961]:
+                        - link [ref=f5e963] [cursor=pointer]:
+                          - /url: /Zebronics-Portable-Bluetooth-Playback-Radiator/dp/B0GSF8FB2X/ref=sr_1_4?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-4
+                          - heading "Zebronics 2026 Launch Portable Bluetooth Speaker, 5W RMS, Up to 10Hrs Playback, Passive Radiator, TWS, BT v5.4, USB & mSD, 9 RGB Modes, Splash Proof, Type-C Charging (Sonic POD 15)" [level=2] [ref=f5e964]
+                        - generic [ref=f5e965]:
+                          - generic [ref=f5e966]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=f5e968] [cursor=pointer]:
+                              - generic [ref=f5e970]: 4.2 out of 5 stars
+                            - link "916 ratings" [ref=f5e972] [cursor=pointer]:
+                              - /url: /Zebronics-Portable-Bluetooth-Playback-Radiator/dp/B0GSF8FB2X/ref=sr_1_4?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-4#customerReviews
+                              - text: (916)
+                          - generic [ref=f5e973]: 2K+ bought in past month
+                        - generic [ref=f5e976]:
+                          - generic [ref=f5e977]:
+                            - generic [ref=f5e979]:
+                              - generic [ref=f5e980]: Price, product page
+                              - 'link "₹699 M.R.P: ₹1,799 M.R.P: ₹1,799" [ref=f5e981] [cursor=pointer]':
+                                - /url: /Zebronics-Portable-Bluetooth-Playback-Radiator/dp/B0GSF8FB2X/ref=sr_1_4?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-4
+                                - generic [ref=f5e982]:
+                                  - generic [ref=f5e983]: ₹699
+                                  - generic [aria-hidden] [ref=f5e984]: ₹699
+                                - generic [ref=f5e985]: "M.R.P: ₹1,799"
+                                - generic [ref=f5e986]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e987]:
+                                    - generic [ref=f5e988]: ₹1,799
+                                    - text: ₹1,799
+                              - text: (61% off)
+                            - generic [ref=f5e992]:
+                              - generic [ref=f5e993]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e994]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e995]: FREE delivery Thu, 17 Dec
+                          - generic [ref=f5e1013] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e1014]
+                            - generic [aria-hidden] [ref=f5e1015]: Add to cart
+                  - listitem [ref=f5e1018]:
+                    - generic [ref=f5e1024]:
+                      - link [aria-hidden] [ref=f5e1030] [cursor=pointer]:
+                        - /url: /HAMMER-Bluetooth-Speaker-Pairing-Playtime/dp/B0GMD8G6HY/ref=sr_1_5?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-5
+                      - generic [ref=f5e1035]:
+                        - link [ref=f5e1037] [cursor=pointer]:
+                          - /url: /HAMMER-Bluetooth-Speaker-Pairing-Playtime/dp/B0GMD8G6HY/ref=sr_1_5?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-5
+                          - heading "HAMMER Drop X1 5W Bluetooth Speaker with Twin Pairing, Bluetooth v6.0, 32 Hours Playtime, 52mm Drivers (Beige)" [level=2] [ref=f5e1038]
+                        - generic [ref=f5e1039]:
+                          - generic [ref=f5e1040]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=f5e1042] [cursor=pointer]:
+                              - generic [ref=f5e1044]: 4.2 out of 5 stars
+                            - link "790 ratings" [ref=f5e1046] [cursor=pointer]:
+                              - /url: /HAMMER-Bluetooth-Speaker-Pairing-Playtime/dp/B0GMD8G6HY/ref=sr_1_5?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-5#customerReviews
+                              - text: (790)
+                          - generic [ref=f5e1047]: 1K+ bought in past month
+                        - generic [ref=f5e1050]:
+                          - generic [ref=f5e1051]:
+                            - generic [ref=f5e1053]:
+                              - generic [ref=f5e1054]: Price, product page
+                              - 'link "₹599 M.R.P: ₹3,499 M.R.P: ₹3,499" [ref=f5e1055] [cursor=pointer]':
+                                - /url: /HAMMER-Bluetooth-Speaker-Pairing-Playtime/dp/B0GMD8G6HY/ref=sr_1_5?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-5
+                                - generic [ref=f5e1056]:
+                                  - generic [ref=f5e1057]: ₹599
+                                  - generic [aria-hidden] [ref=f5e1058]: ₹599
+                                - generic [ref=f5e1059]: "M.R.P: ₹3,499"
+                                - generic [ref=f5e1060]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e1061]:
+                                    - generic [ref=f5e1062]: ₹3,499
+                                    - text: ₹3,499
+                              - text: (83% off)
+                            - generic [ref=f5e1066]:
+                              - generic [ref=f5e1067]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e1068]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e1069]: FREE delivery Tue, 15 Dec
+                          - generic [ref=f5e1087] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e1088]
+                            - generic [aria-hidden] [ref=f5e1089]: Add to cart
+                          - group "colours available" [ref=f5e1091]:
+                            - list [ref=f5e1092]:
+                              - generic [ref=f5e1093]:
+                                - listitem:
+                                  - link "Beige":
+                                    - /url: /HAMMER-Bluetooth-Speaker-Pairing-Playtime/dp/B0GMD8G6HY/ref=cs_sr_dp_1?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-5
+                                    - generic [ref=f5e1094] [cursor=pointer]
+                              - generic [ref=f5e1096]:
+                                - listitem:
+                                  - link "Green":
+                                    - /url: /HAMMER-Bluetooth-Speaker-Pairing-Playtime/dp/B0GMDNKHP5/ref=cs_sr_dp_2?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-5
+                                    - generic [ref=f5e1097] [cursor=pointer]
+                  - listitem [ref=f5e1101]:
+                    - generic [ref=f5e1107]:
+                      - link [aria-hidden] [ref=f5e1113] [cursor=pointer]:
+                        - /url: /Zebronics-Zeb-County-Bluetooth-Speaker-Function/dp/B07YNV41FT/ref=sr_1_6?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-6
+                      - generic [ref=f5e1118]:
+                        - link [ref=f5e1120] [cursor=pointer]:
+                          - /url: /Zebronics-Zeb-County-Bluetooth-Speaker-Function/dp/B07YNV41FT/ref=sr_1_6?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-6
+                          - heading "Zebronics ZEB-COUNTY 3W Wireless Bluetooth Portable Speaker With Supporting Carry Handle, USB, SD Card, AUX, FM & Call Function. (Black)" [level=2] [ref=f5e1121]
+                        - generic [ref=f5e1122]:
+                          - generic [ref=f5e1123]:
+                            - text: "3.8"
+                            - button "3.8 out of 5 stars, rating details" [ref=f5e1125] [cursor=pointer]:
+                              - generic [ref=f5e1127]: 3.8 out of 5 stars
+                            - link "33,482 ratings" [ref=f5e1129] [cursor=pointer]:
+                              - /url: /Zebronics-Zeb-County-Bluetooth-Speaker-Function/dp/B07YNV41FT/ref=sr_1_6?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-6#customerReviews
+                              - text: (33.4K)
+                          - generic [ref=f5e1130]: 2K+ bought in past month
+                        - generic [ref=f5e1133]:
+                          - generic [ref=f5e1134]:
+                            - generic [ref=f5e1136]:
+                              - generic [ref=f5e1137]: Price, product page
+                              - 'link "₹474 M.R.P: ₹999 M.R.P: ₹999" [ref=f5e1138] [cursor=pointer]':
+                                - /url: /Zebronics-Zeb-County-Bluetooth-Speaker-Function/dp/B07YNV41FT/ref=sr_1_6?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-6
+                                - generic [ref=f5e1139]:
+                                  - generic [ref=f5e1140]: ₹474
+                                  - generic [aria-hidden] [ref=f5e1141]: ₹474
+                                - generic [ref=f5e1142]: "M.R.P: ₹999"
+                                - generic [ref=f5e1143]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e1144]:
+                                    - generic [ref=f5e1145]: ₹999
+                                    - text: ₹999
+                              - text: (53% off)
+                            - generic [ref=f5e1149]:
+                              - generic [ref=f5e1150]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e1151]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e1152]: FREE delivery Tue, 15 Dec on ₹499 of items shipped by Amazon
+                          - generic [ref=f5e1170] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e1171]
+                            - generic [aria-hidden] [ref=f5e1172]: Add to cart
+                  - listitem [ref=f5e1175]:
+                    - generic [ref=f5e1181]:
+                      - link [aria-hidden] [ref=f5e1187] [cursor=pointer]:
+                        - /url: /TAS1400BL-Wireless-Bluetooth-Radiator-Rechargable/dp/B0F8W3VKDZ/ref=sr_1_7?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-7
+                      - generic [ref=f5e1192]:
+                        - link [ref=f5e1194] [cursor=pointer]:
+                          - /url: /TAS1400BL-Wireless-Bluetooth-Radiator-Rechargable/dp/B0F8W3VKDZ/ref=sr_1_7?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-7
+                          - heading "PHILIPS Audio TAS1400BL Wireless Bluetooth Speaker with Deep Bass, Passive Radiator, 12W Sound Output, 1200mAh Rechargable Battery, RGB Light Modes, 10H Playtime, Supports TF/USB/BT Modes (Blue)" [level=2] [ref=f5e1195]
+                        - generic [ref=f5e1196]:
+                          - generic [ref=f5e1197]:
+                            - text: "4.0"
+                            - button "4.0 out of 5 stars, rating details" [ref=f5e1199] [cursor=pointer]:
+                              - generic [ref=f5e1201]: 4.0 out of 5 stars
+                            - link "985 ratings" [ref=f5e1203] [cursor=pointer]:
+                              - /url: /TAS1400BL-Wireless-Bluetooth-Radiator-Rechargable/dp/B0F8W3VKDZ/ref=sr_1_7?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-7#customerReviews
+                              - text: (985)
+                          - generic [ref=f5e1204]: 1K+ bought in past month
+                        - generic [ref=f5e1207]:
+                          - generic [ref=f5e1208]:
+                            - link "Limited time deal" [ref=f5e1210] [cursor=pointer]:
+                              - /url: /deals
+                            - generic [ref=f5e1216]:
+                              - generic [ref=f5e1217]: Price, product page
+                              - 'link "₹1,099 M.R.P: ₹2,599 M.R.P: ₹2,599" [ref=f5e1218] [cursor=pointer]':
+                                - /url: /TAS1400BL-Wireless-Bluetooth-Radiator-Rechargable/dp/B0F8W3VKDZ/ref=sr_1_7?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-7
+                                - generic [ref=f5e1219]:
+                                  - generic [ref=f5e1220]: ₹1,099
+                                  - generic [aria-hidden] [ref=f5e1221]: ₹1,099
+                                - generic [ref=f5e1222]: "M.R.P: ₹2,599"
+                                - generic [ref=f5e1223]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e1224]:
+                                    - generic [ref=f5e1225]: ₹2,599
+                                    - text: ₹2,599
+                              - text: (58% off)
+                            - generic [ref=f5e1229]:
+                              - generic [ref=f5e1230]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e1231]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e1232]: FREE delivery Tue, 15 Dec
+                          - generic [ref=f5e1250] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e1251]
+                            - generic [aria-hidden] [ref=f5e1252]: Add to cart
+                          - group "colours available" [ref=f5e1254]:
+                            - list [ref=f5e1255]:
+                              - generic [ref=f5e1256]:
+                                - listitem:
+                                  - link "Blue":
+                                    - /url: /TAS1400BL-Wireless-Bluetooth-Radiator-Rechargable/dp/B0F8W3VKDZ/ref=cs_sr_dp_1?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-7
+                                    - generic [ref=f5e1257] [cursor=pointer]
+                              - generic [ref=f5e1259]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /TAS1400BL-Wireless-Bluetooth-Radiator-Rechargable/dp/B0F8W13YTS/ref=cs_sr_dp_2?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-7
+                                    - generic [ref=f5e1260] [cursor=pointer]
+                              - generic [ref=f5e1262]:
+                                - listitem:
+                                  - link "Green":
+                                    - /url: /TAS1400BL-Wireless-Bluetooth-Radiator-Rechargable/dp/B0F8W3KX6J/ref=cs_sr_dp_3?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-7
+                                    - generic [ref=f5e1263] [cursor=pointer]
+                  - listitem [ref=f5e1267]:
+                    - generic [ref=f5e1273]:
+                      - link [aria-hidden] [ref=f5e1279] [cursor=pointer]:
+                        - /url: /Portronics-Wireless-Bluetooth-Portable-Playtime/dp/B0DNFV8YQB/ref=sr_1_8?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-8
+                      - generic [ref=f5e1284]:
+                        - link [ref=f5e1286] [cursor=pointer]:
+                          - /url: /Portronics-Wireless-Bluetooth-Portable-Playtime/dp/B0DNFV8YQB/ref=sr_1_8?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-8
+                          - heading "Portronics Apollo One 20W Wireless Bluetooth Portable Speaker with Wireless Karaoke Mic, 5 Hour Playtime, RGB LED Light, Bluetooth V5.3, Easy Grab Handle, USB/AUX in/TF Card, Type C Charging(Black)" [level=2] [ref=f5e1287]
+                        - generic [ref=f5e1288]:
+                          - generic [ref=f5e1289]:
+                            - text: "4.1"
+                            - button "4.1 out of 5 stars, rating details" [ref=f5e1291] [cursor=pointer]:
+                              - generic [ref=f5e1293]: 4.1 out of 5 stars
+                            - link "2,426 ratings" [ref=f5e1295] [cursor=pointer]:
+                              - /url: /Portronics-Wireless-Bluetooth-Portable-Playtime/dp/B0DNFV8YQB/ref=sr_1_8?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-8#customerReviews
+                              - text: (2.4K)
+                          - generic [ref=f5e1296]: 500+ bought in past month
+                        - generic [ref=f5e1299]:
+                          - generic [ref=f5e1300]:
+                            - generic [ref=f5e1302]:
+                              - generic [ref=f5e1303]: Price, product page
+                              - 'link "₹1,099 M.R.P: ₹2,499 M.R.P: ₹2,499" [ref=f5e1304] [cursor=pointer]':
+                                - /url: /Portronics-Wireless-Bluetooth-Portable-Playtime/dp/B0DNFV8YQB/ref=sr_1_8?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-8
+                                - generic [ref=f5e1305]:
+                                  - generic [ref=f5e1306]: ₹1,099
+                                  - generic [aria-hidden] [ref=f5e1307]: ₹1,099
+                                - generic [ref=f5e1308]: "M.R.P: ₹2,499"
+                                - generic [ref=f5e1309]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e1310]:
+                                    - generic [ref=f5e1311]: ₹2,499
+                                    - text: ₹2,499
+                              - text: (56% off)
+                            - generic [ref=f5e1315]:
+                              - generic [ref=f5e1316]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e1317]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e1320]:
+                            - generic [ref=f5e1321]: FREE delivery Mon, 14 Dec
+                            - generic [ref=f5e1323]: Or fastest delivery Tomorrow, 13 Dec
+                          - generic [ref=f5e1338] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e1339]
+                            - generic [aria-hidden] [ref=f5e1340]: Add to cart
+                  - listitem [ref=f5e1343]:
+                    - generic [ref=f5e1349]:
+                      - link [aria-hidden] [ref=f5e1355] [cursor=pointer]:
+                        - /url: /ZEBRONICS-90-Portable-Wireless-Bluetooth/dp/B0C6QY4TTP/ref=sr_1_9?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-9
+                      - generic [ref=f5e1360]:
+                        - link [ref=f5e1362] [cursor=pointer]:
+                          - /url: /ZEBRONICS-90-Portable-Wireless-Bluetooth/dp/B0C6QY4TTP/ref=sr_1_9?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-9
+                          - heading "ZEBRONICS Sound Feast 90 10W Output, Portable Wireless Speaker with Bluetooth v5.0, TWS, 6.3mm with Wired Mic, USB, mSD, AUX, Mobile Holder and RGB Lights" [level=2] [ref=f5e1363]
+                        - generic [ref=f5e1364]:
+                          - generic [ref=f5e1365]:
+                            - text: "3.8"
+                            - button "3.8 out of 5 stars, rating details" [ref=f5e1367] [cursor=pointer]:
+                              - generic [ref=f5e1369]: 3.8 out of 5 stars
+                            - link "1,782 ratings" [ref=f5e1371] [cursor=pointer]:
+                              - /url: /ZEBRONICS-90-Portable-Wireless-Bluetooth/dp/B0C6QY4TTP/ref=sr_1_9?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-9#customerReviews
+                              - text: (1.7K)
+                          - generic [ref=f5e1372]: 1K+ bought in past month
+                        - generic [ref=f5e1375]:
+                          - generic [ref=f5e1376]:
+                            - link "Limited time deal" [ref=f5e1378] [cursor=pointer]:
+                              - /url: /deals
+                            - generic [ref=f5e1384]:
+                              - generic [ref=f5e1385]: Price, product page
+                              - 'link "₹799 M.R.P: ₹1,699 M.R.P: ₹1,699" [ref=f5e1386] [cursor=pointer]':
+                                - /url: /ZEBRONICS-90-Portable-Wireless-Bluetooth/dp/B0C6QY4TTP/ref=sr_1_9?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-9
+                                - generic [ref=f5e1387]:
+                                  - generic [ref=f5e1388]: ₹799
+                                  - generic [aria-hidden] [ref=f5e1389]: ₹799
+                                - generic [ref=f5e1390]: "M.R.P: ₹1,699"
+                                - generic [ref=f5e1391]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e1392]:
+                                    - generic [ref=f5e1393]: ₹1,699
+                                    - text: ₹1,699
+                              - text: (53% off)
+                            - generic [ref=f5e1397]:
+                              - generic [ref=f5e1398]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e1399]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e1400]: FREE delivery Mon, 14 Dec
+                          - generic [ref=f5e1418] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e1419]
+                            - generic [aria-hidden] [ref=f5e1420]: Add to cart
+                  - listitem [ref=f5e1423]:
+                    - generic [ref=f5e1429]:
+                      - link [aria-hidden] [ref=f5e1435] [cursor=pointer]:
+                        - /url: /JBL-Essential-Bluetooth-Rechargeable-Waterproof/dp/B0B3XX8P9C/ref=sr_1_10?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-10
+                      - generic [ref=f5e1440]:
+                        - link [ref=f5e1442] [cursor=pointer]:
+                          - /url: /JBL-Essential-Bluetooth-Rechargeable-Waterproof/dp/B0B3XX8P9C/ref=sr_1_10?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-10
+                          - heading "JBL Flip Essential 2, Wireless Portable Bluetooth Speaker with Deep Base, IPX7 Water & Dustproof (Without Mic, Black)" [level=2] [ref=f5e1443]
+                        - generic [ref=f5e1444]:
+                          - generic [ref=f5e1445]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=f5e1447] [cursor=pointer]:
+                              - generic [ref=f5e1449]: 4.3 out of 5 stars
+                            - link "10,205 ratings" [ref=f5e1451] [cursor=pointer]:
+                              - /url: /JBL-Essential-Bluetooth-Rechargeable-Waterproof/dp/B0B3XX8P9C/ref=sr_1_10?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-10#customerReviews
+                              - text: (10.2K)
+                          - generic [ref=f5e1452]: 1K+ bought in past month
+                        - generic [ref=f5e1455]:
+                          - generic [ref=f5e1456]:
+                            - generic [ref=f5e1458]:
+                              - generic [ref=f5e1459]: Price, product page
+                              - 'link "₹4,799 M.R.P: ₹9,999 M.R.P: ₹9,999" [ref=f5e1460] [cursor=pointer]':
+                                - /url: /JBL-Essential-Bluetooth-Rechargeable-Waterproof/dp/B0B3XX8P9C/ref=sr_1_10?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-10
+                                - generic [ref=f5e1461]:
+                                  - generic [ref=f5e1462]: ₹4,799
+                                  - generic [aria-hidden] [ref=f5e1463]: ₹4,799
+                                - generic [ref=f5e1464]: "M.R.P: ₹9,999"
+                                - generic [ref=f5e1465]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e1466]:
+                                    - generic [ref=f5e1467]: ₹9,999
+                                    - text: ₹9,999
+                              - text: (52% off)
+                            - generic [ref=f5e1471]:
+                              - generic [ref=f5e1472]: Save extra with No Cost EMI
+                              - generic [aria-hidden] [ref=f5e1473]: Save extra with No Cost EMI
+                          - generic [ref=f5e1476]:
+                            - generic [ref=f5e1477]: FREE delivery Mon, 14 Dec
+                            - generic [ref=f5e1479]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f5e1494] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e1495]
+                            - generic [aria-hidden] [ref=f5e1496]: Add to cart
+                  - listitem [ref=f5e1499]:
+                    - generic [ref=f5e1505]:
+                      - link [aria-hidden] [ref=f5e1511] [cursor=pointer]:
+                        - /url: /Portronics-SoundDrum-Portable-Bluetooth-Inbuilt-FM/dp/B095HBHKHB/ref=sr_1_11?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-11
+                      - generic [ref=f5e1516]:
+                        - link [ref=f5e1518] [cursor=pointer]:
+                          - /url: /Portronics-SoundDrum-Portable-Bluetooth-Inbuilt-FM/dp/B095HBHKHB/ref=sr_1_11?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-11
+                          - heading "Portronics SoundDrum 1 12W TWS Portable Bluetooth Speaker with Powerful Bass, Bluetooth 5.3V, 360° Surround Sound, USB Drive in, Type C Fast Charging(Black)" [level=2] [ref=f5e1519]
+                        - generic [ref=f5e1520]:
+                          - generic [ref=f5e1521]:
+                            - text: "4.1"
+                            - button "4.1 out of 5 stars, rating details" [ref=f5e1523] [cursor=pointer]:
+                              - generic [ref=f5e1525]: 4.1 out of 5 stars
+                            - link "14,663 ratings" [ref=f5e1527] [cursor=pointer]:
+                              - /url: /Portronics-SoundDrum-Portable-Bluetooth-Inbuilt-FM/dp/B095HBHKHB/ref=sr_1_11?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-11#customerReviews
+                              - text: (14.6K)
+                          - generic [ref=f5e1528]: 1K+ bought in past month
+                        - generic [ref=f5e1531]:
+                          - generic [ref=f5e1532]:
+                            - generic [ref=f5e1534]:
+                              - generic [ref=f5e1535]: Price, product page
+                              - 'link "₹937 M.R.P: ₹2,499 M.R.P: ₹2,499" [ref=f5e1536] [cursor=pointer]':
+                                - /url: /Portronics-SoundDrum-Portable-Bluetooth-Inbuilt-FM/dp/B095HBHKHB/ref=sr_1_11?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-11
+                                - generic [ref=f5e1537]:
+                                  - generic [ref=f5e1538]: ₹937
+                                  - generic [aria-hidden] [ref=f5e1539]: ₹937
+                                - generic [ref=f5e1540]: "M.R.P: ₹2,499"
+                                - generic [ref=f5e1541]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e1542]:
+                                    - generic [ref=f5e1543]: ₹2,499
+                                    - text: ₹2,499
+                              - text: (63% off)
+                            - generic [ref=f5e1547]:
+                              - generic [ref=f5e1548]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e1549]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e1550]: FREE delivery 17 - 19 Dec
+                          - generic [ref=f5e1568] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e1569]
+                            - generic [aria-hidden] [ref=f5e1570]: Add to cart
+                          - group "colours available" [ref=f5e1572]:
+                            - list [ref=f5e1573]:
+                              - generic [ref=f5e1574]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /Portronics-SoundDrum-Portable-Bluetooth-Inbuilt-FM/dp/B095HBHKHB/ref=cs_sr_dp_1?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-11
+                                    - generic [ref=f5e1575] [cursor=pointer]
+                              - generic [ref=f5e1577]:
+                                - listitem:
+                                  - link "Blue":
+                                    - /url: /Portronics-SoundDrum-Portable-Bluetooth-Inbuilt-FM/dp/B097D69GJ1/ref=cs_sr_dp_2?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-11
+                                    - generic [ref=f5e1578] [cursor=pointer]
+                              - generic [ref=f5e1580]:
+                                - listitem:
+                                  - link "Green":
+                                    - /url: /Portronics-SoundDrum-Portable-Bluetooth-Inbuilt-FM/dp/B09H4DVF43/ref=cs_sr_dp_3?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-11
+                                    - generic [ref=f5e1581] [cursor=pointer]
+                              - generic [ref=f5e1583]:
+                                - listitem:
+                                  - link "Orange":
+                                    - /url: /Portronics-SoundDrum-Portable-Bluetooth-Inbuilt-FM/dp/B09H4DZS2Z/ref=cs_sr_dp_4?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-11
+                                    - generic [ref=f5e1584] [cursor=pointer]
+            - generic [ref=f5e1595]:
+              - link "Sponsored video; click to navigate to featured product page. Schneider ENERZA HP60 Wireless Portable Home Audio Speaker | 60W Triple-Driver 360° Sound | Wooden Acoustic Enclosure with Bluetooth 5.4 | Splashproof | Vintage Classic Design - Black" [ref=f5e1599] [cursor=pointer]:
+                - /url: https://aax-eu-zaz.amazon.in/x/c/JFW0hvCtveOoj5wGIXCp6l4AAAGiae9UigoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICCXXQSo/clv1c_ek-YBPHXKrTWXmxhtw-AI08zcTmXqtL453DFd3rGG2H49G2T0hGb9_XDU5Flu0eqxbS5IQA2zNai_t3lmJUQlyP132ySmgiN97k9VpuNwEgHzRn8M4o105yR5eBOBuJz1HeR7bJW16IvoP-yH_fz-OJYIN6LnrVqkNaI7hVK_MZfXHEflgCWTdgJ5EUG5IU_NJbWVQgeXl2YdefztFKM3FIbXDctjcS6jrz0qn4NEnyJjijHU-nR0LJ_SRevmOSSPuzrhiB7oWZxa0MqwTKxZMdnAEqvSLth69110u6d9Ght6IYv9KUPddVP59drdtycQ3tlYSRXJJKSWGmYT9QybDsEbA7D_ggsln29PcVFgvVqSVpcDeiqNJhS-HX5qmiJkS0SQSd--XBtlLFeZXSi9lWcw-q4KZnGW0CC6fMAykh0X9e0mDU266fLgpd2D6eDc7VshMK_IIelMh_OoG2l9u-RkHalxcXO0C80LAHVXZLLgAQQxkXF__FbxlVL5MidAloHEuABoOINVSQEeYY78-zIdGtSNxVJxthrZ4O3dHkSsAQN-IECHOljpvngOIF4MY-l3WdMydmgPRpZePT8nHpJkagaebu9btuATIVX0k_vQ0e3L3TPrAkuyTIyIrWWqJzENLMtAoWTFkJT2sl7c41iyGNlmuNrkoIlEZAyAoF0NU5DAS-jHktZcB4Sa0iXloeMp-CLcJLYSRwoYTp9MQdxpJJyBNwYyC1IGQ3c_HUSFXE0uxVI9rteRR_YD0fr04Zm8508ywrF9j7QMmcFm9JRVy987SqoZT2v9M8Pwl8WLUYYVZvMZCiKKS9PSLFpksEY4s0pCDOtdBo3lRSjsQ82EFMTLqrGjTp2-6U4JD_SM5-ni0BjvQxIm1wWNvTlNCmSP3XGmwmQ3k5MggFUwrFy-yBNs1XgAMDTAcsZe5uxyXo0hStlE5Ikna7zI3iylJYigKZndfoVdeCRZtjYWIrT-lFWNk5ocheLlrJR1CvmhERQL5dQ5h0iEJW-j0cn5acrTiYZFMrQfK1Ix0MQRsK3qUa8IOAt7h6MmSEbnwGfFWGKRggy34JAweIXc7DfGyYpX58HYXETNN0-J2h_wDBJJ031oMaLbYcPAFwLXn52bYEyXf-DGVqhZFO4S_mym5TR0wQxUkg1qEaBQzr6wSUTRvBtElPst70bgTXhDImTxDt5NfL_R4MxeovlQWttAV0DpErV0iz-wViN0t9sAq9KzvYLTOR7FVqsG1NYeaoGcq2TgRc1zIoMn7yeu5rScam3zg7orWecvEUQmxhWpqZkAXRJgtyOXCknHgV-uaew4Gftc2k49tGoU-DO2NVfNPMS9KzRrdZRH0yPEAtuQp_WF_NZj-PceZpCSrRZp1RPYo0JSbhdB0dPA-mq7PcgMEy9TQVE8vJROiYWOvHKR-LTm1X2GMuUyOROZy0sv6DHjKdv6i03UBwasn0Pkr3dskRIMkcXreFqFgeJLe8qojhleseHjVUGqY430YfXmhwuMKm9z_Mtlrrb6r3_utE37G1IZdP6hAW-JQ91C885NfjvJL9T2ktwkO-eKvirJYHP8RgEYjHJtiSiPEcyHW_iMt7rNchD6Qf9Szcqa3lOQpzz-oBYZI5fyc-9S8-20re5Y0KzVrR7GHNwpEQgkK5O641Wlj9YV5BioBl62Mz8GqvqAKz8oF-18Wn-IJmsJsIgJLbxoq1_AeIHn4IZdVwRrdxY/https://www.amazon.in/dp/B0H5X4Z82B?aref=Ei8BY5K0TV&pd_rd_i=B0H5X4Z82B&pf_rd_p=99dedbe4-593f-43df-83ad-e695f25cb916&pd_rd_wg=fdPIH&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_w=DFdE1&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed
+              - generic [ref=f5e1609]:
+                - link [aria-hidden] [ref=f5e1615] [cursor=pointer]:
+                  - /url: https://aax-eu-zaz.amazon.in/x/c/JFW0hvCtveOoj5wGIXCp6l4AAAGiae9UigoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICCXXQSo/clv1c_ek-YBPHXKrTWXmxhtw-AI08zcTmXqtL453DFd3rGG2H49G2T0hGb9_XDU5Flu0eqxbS5IQA2zNai_t3lmJUQlyP132ySmgiN97k9VpuNwEgHzRn8M4o105yR5eBOBuJz1HeR7bJW16IvoP-yH_fz-OJYIN6LnrVqkNaI7hVK_MZfXHEflgCWTdgJ5EUG5IU_NJbWVQgeXl2YdefztFKM3FIbXDctjcS6jrz0qn4NEnyJjijHU-nR0LJ_SRevmOSSPuzrhiB7oWZxa0MqwTKxZMdnAEqvSLth69110u6d9Ght6IYv9KUPddVP59drdtycQ3tlYSRXJJKSWGmYT9QybDsEbA7D_ggsln29PcVFgvVqSVpcDeiqNJhS-HX5qmiJkS0SQSd--XBtlLFeZXSi9lWcw-q4KZnGW0CC6fMAykh0X9e0mDU266fLgpd2D6eDc7VshMK_IIelMh_OoG2l9u-RkHalxcXO0C80LAHVXZLLgAQQxkXF__FbxlVL5MidAloHEuABoOINVSQEeYY78-zIdGtSNxVJxthrZ4O3dHkSsAQN-IECHOljpvngOIF4MY-l3WdMydmgPRpZePT8nHpJkagaebu9btuATIVX0k_vQ0e3L3TPrAkuyTIyIrWWqJzENLMtAoWTFkJT2sl7c41iyGNlmuNrkoIlEZAyAoF0NU5DAS-jHktZcB4Sa0iXloeMp-CLcJLYSRwoYTp9MQdxpJJyBNwYyC1IGQ3c_HUSFXE0uxVI9rteRR_YD0fr04Zm8508ywrF9j7QMmcFm9JRVy987SqoZT2v9M8Pwl8WLUYYVZvMZCiKKS9PSLFpksEY4s0pCDOtdBo3lRSjsQ82EFMTLqrGjTp2-6U4JD_SM5-ni0BjvQxIm1wWNvTlNCmSP3XGmwmQ3k5MggFUwrFy-yBNs1XgAMDTAcsZe5uxyXo0hStlE5Ikna7zI3iylJYigKZndfoVdeCRZtjYWIrT-lFWNk5ocheLlrJR1CvmhERQL5dQ5h0iEJW-j0cn5acrTiYZFMrQfK1Ix0MQRsK3qUa8IOAt7h6MmSEbnwGfFWGKRggy34JAweIXc7DfGyYpX58HYXETNN0-J2h_wDBJJ031oMaLbYcPAFwLXn52bYEyXf-DGVqhZFO4S_mym5TR0wQxUkg1qEaBQzr6wSUTRvBtElPst70bgTXhDImTxDt5NfL_R4MxeovlQWttAV0DpErV0iz-wViN0t9sAq9KzvYLTOR7FVqsG1NYeaoGcq2TgRc1zIoMn7yeu5rScam3zg7orWecvEUQmxhWpqZkAXRJgtyOXCknHgV-uaew4Gftc2k49tGoU-DO2NVfNPMS9KzRrdZRH0yPEAtuQp_WF_NZj-PceZpCSrRZp1RPYo0JSbhdB0dPA-mq7PcgMEy9TQVE8vJROiYWOvHKR-LTm1X2GMuUyOROZy0sv6DHjKdv6i03UBwasn0Pkr3dskRIMkcXreFqFgeJLe8qojhleseHjVUGqY430YfXmhwuMKm9z_Mtlrrb6r3_utE37G1IZdP6hAW-JQ91C885NfjvJL9T2ktwkO-eKvirJYHP8RgEYjHJtiSiPEcyHW_iMt7rNchD6Qf9Szcqa3lOQpzz-oBYZI5fyc-9S8-20re5Y0KzVrR7GHNwpEQgkK5O641Wlj9YV5BioBl62Mz8GqvqAKz8oF-18Wn-IJmsJsIgJLbxoq1_AeIHn4IZdVwRrdxY/https://www.amazon.in/Schneider-ENERZA-HP60-Triple-Driver-Splashproof/dp/B0H5X4Z82B/ref=sxin_25_sbv_search_btf?aref=Ei8BY5K0TV&content-id=amzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916%3Aamzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916&crid=63OSTSQTGQ1L&cv_ct_cx=Speaker&keywords=Speaker&pd_rd_i=B0H5X4Z82B&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed&pd_rd_w=DFdE1&pd_rd_wg=fdPIH&pf_rd_p=99dedbe4-593f-43df-83ad-e695f25cb916&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&qid=1797073621&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=speaker%2Caps%2C205&sr=1-1-9131241a-a358-4619-a7b8-0f5a65d91d81
+                - generic [ref=f5e1620]:
+                  - generic [ref=f5e1621]:
+                    - generic [ref=f5e1622]: Sponsored
+                    - link [ref=f5e1626] [cursor=pointer]:
+                      - /url: https://aax-eu-zaz.amazon.in/x/c/JFW0hvCtveOoj5wGIXCp6l4AAAGiae9UigoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICCXXQSo/clv1c_ek-YBPHXKrTWXmxhtw-AI08zcTmXqtL453DFd3rGG2H49G2T0hGb9_XDU5Flu0eqxbS5IQA2zNai_t3lmJUQlyP132ySmgiN97k9VpuNwEgHzRn8M4o105yR5eBOBuJz1HeR7bJW16IvoP-yH_fz-OJYIN6LnrVqkNaI7hVK_MZfXHEflgCWTdgJ5EUG5IU_NJbWVQgeXl2YdefztFKM3FIbXDctjcS6jrz0qn4NEnyJjijHU-nR0LJ_SRevmOSSPuzrhiB7oWZxa0MqwTKxZMdnAEqvSLth69110u6d9Ght6IYv9KUPddVP59drdtycQ3tlYSRXJJKSWGmYT9QybDsEbA7D_ggsln29PcVFgvVqSVpcDeiqNJhS-HX5qmiJkS0SQSd--XBtlLFeZXSi9lWcw-q4KZnGW0CC6fMAykh0X9e0mDU266fLgpd2D6eDc7VshMK_IIelMh_OoG2l9u-RkHalxcXO0C80LAHVXZLLgAQQxkXF__FbxlVL5MidAloHEuABoOINVSQEeYY78-zIdGtSNxVJxthrZ4O3dHkSsAQN-IECHOljpvngOIF4MY-l3WdMydmgPRpZePT8nHpJkagaebu9btuATIVX0k_vQ0e3L3TPrAkuyTIyIrWWqJzENLMtAoWTFkJT2sl7c41iyGNlmuNrkoIlEZAyAoF0NU5DAS-jHktZcB4Sa0iXloeMp-CLcJLYSRwoYTp9MQdxpJJyBNwYyC1IGQ3c_HUSFXE0uxVI9rteRR_YD0fr04Zm8508ywrF9j7QMmcFm9JRVy987SqoZT2v9M8Pwl8WLUYYVZvMZCiKKS9PSLFpksEY4s0pCDOtdBo3lRSjsQ82EFMTLqrGjTp2-6U4JD_SM5-ni0BjvQxIm1wWNvTlNCmSP3XGmwmQ3k5MggFUwrFy-yBNs1XgAMDTAcsZe5uxyXo0hStlE5Ikna7zI3iylJYigKZndfoVdeCRZtjYWIrT-lFWNk5ocheLlrJR1CvmhERQL5dQ5h0iEJW-j0cn5acrTiYZFMrQfK1Ix0MQRsK3qUa8IOAt7h6MmSEbnwGfFWGKRggy34JAweIXc7DfGyYpX58HYXETNN0-J2h_wDBJJ031oMaLbYcPAFwLXn52bYEyXf-DGVqhZFO4S_mym5TR0wQxUkg1qEaBQzr6wSUTRvBtElPst70bgTXhDImTxDt5NfL_R4MxeovlQWttAV0DpErV0iz-wViN0t9sAq9KzvYLTOR7FVqsG1NYeaoGcq2TgRc1zIoMn7yeu5rScam3zg7orWecvEUQmxhWpqZkAXRJgtyOXCknHgV-uaew4Gftc2k49tGoU-DO2NVfNPMS9KzRrdZRH0yPEAtuQp_WF_NZj-PceZpCSrRZp1RPYo0JSbhdB0dPA-mq7PcgMEy9TQVE8vJROiYWOvHKR-LTm1X2GMuUyOROZy0sv6DHjKdv6i03UBwasn0Pkr3dskRIMkcXreFqFgeJLe8qojhleseHjVUGqY430YfXmhwuMKm9z_Mtlrrb6r3_utE37G1IZdP6hAW-JQ91C885NfjvJL9T2ktwkO-eKvirJYHP8RgEYjHJtiSiPEcyHW_iMt7rNchD6Qf9Szcqa3lOQpzz-oBYZI5fyc-9S8-20re5Y0KzVrR7GHNwpEQgkK5O641Wlj9YV5BioBl62Mz8GqvqAKz8oF-18Wn-IJmsJsIgJLbxoq1_AeIHn4IZdVwRrdxY/https://www.amazon.in/Schneider-ENERZA-HP60-Triple-Driver-Splashproof/dp/B0H5X4Z82B/ref=sxin_25_sbv_search_btf?aref=Ei8BY5K0TV&content-id=amzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916%3Aamzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916&crid=63OSTSQTGQ1L&cv_ct_cx=Speaker&keywords=Speaker&pd_rd_i=B0H5X4Z82B&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed&pd_rd_w=DFdE1&pd_rd_wg=fdPIH&pf_rd_p=99dedbe4-593f-43df-83ad-e695f25cb916&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&qid=1797073621&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=speaker%2Caps%2C205&sr=1-1-9131241a-a358-4619-a7b8-0f5a65d91d81
+                      - heading "Schneider ENERZA HP60 Wireless Portable Home Audio Speaker | 60W Triple-Driver 360° Sound | Wooden Acoustic Enclosure with Bluetooth 5.4 | Splashproof | Vintage Classic Design - Black" [level=2] [ref=f5e1627]
+                  - generic [ref=f5e1629]:
+                    - text: "4.4"
+                    - button "4.4 out of 5 stars, rating details" [ref=f5e1631] [cursor=pointer]:
+                      - generic [ref=f5e1633]: 4.4 out of 5 stars
+                    - link "24 ratings" [ref=f5e1635] [cursor=pointer]:
+                      - /url: https://aax-eu-zaz.amazon.in/x/c/JFW0hvCtveOoj5wGIXCp6l4AAAGiae9UigoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICCXXQSo/clv1c_ek-YBPHXKrTWXmxhtw-AI08zcTmXqtL453DFd3rGG2H49G2T0hGb9_XDU5Flu0eqxbS5IQA2zNai_t3lmJUQlyP132ySmgiN97k9VpuNwEgHzRn8M4o105yR5eBOBuJz1HeR7bJW16IvoP-yH_fz-OJYIN6LnrVqkNaI7hVK_MZfXHEflgCWTdgJ5EUG5IU_NJbWVQgeXl2YdefztFKM3FIbXDctjcS6jrz0qn4NEnyJjijHU-nR0LJ_SRevmOSSPuzrhiB7oWZxa0MqwTKxZMdnAEqvSLth69110u6d9Ght6IYv9KUPddVP59drdtycQ3tlYSRXJJKSWGmYT9QybDsEbA7D_ggsln29PcVFgvVqSVpcDeiqNJhS-HX5qmiJkS0SQSd--XBtlLFeZXSi9lWcw-q4KZnGW0CC6fMAykh0X9e0mDU266fLgpd2D6eDc7VshMK_IIelMh_OoG2l9u-RkHalxcXO0C80LAHVXZLLgAQQxkXF__FbxlVL5MidAloHEuABoOINVSQEeYY78-zIdGtSNxVJxthrZ4O3dHkSsAQN-IECHOljpvngOIF4MY-l3WdMydmgPRpZePT8nHpJkagaebu9btuATIVX0k_vQ0e3L3TPrAkuyTIyIrWWqJzENLMtAoWTFkJT2sl7c41iyGNlmuNrkoIlEZAyAoF0NU5DAS-jHktZcB4Sa0iXloeMp-CLcJLYSRwoYTp9MQdxpJJyBNwYyC1IGQ3c_HUSFXE0uxVI9rteRR_YD0fr04Zm8508ywrF9j7QMmcFm9JRVy987SqoZT2v9M8Pwl8WLUYYVZvMZCiKKS9PSLFpksEY4s0pCDOtdBo3lRSjsQ82EFMTLqrGjTp2-6U4JD_SM5-ni0BjvQxIm1wWNvTlNCmSP3XGmwmQ3k5MggFUwrFy-yBNs1XgAMDTAcsZe5uxyXo0hStlE5Ikna7zI3iylJYigKZndfoVdeCRZtjYWIrT-lFWNk5ocheLlrJR1CvmhERQL5dQ5h0iEJW-j0cn5acrTiYZFMrQfK1Ix0MQRsK3qUa8IOAt7h6MmSEbnwGfFWGKRggy34JAweIXc7DfGyYpX58HYXETNN0-J2h_wDBJJ031oMaLbYcPAFwLXn52bYEyXf-DGVqhZFO4S_mym5TR0wQxUkg1qEaBQzr6wSUTRvBtElPst70bgTXhDImTxDt5NfL_R4MxeovlQWttAV0DpErV0iz-wViN0t9sAq9KzvYLTOR7FVqsG1NYeaoGcq2TgRc1zIoMn7yeu5rScam3zg7orWecvEUQmxhWpqZkAXRJgtyOXCknHgV-uaew4Gftc2k49tGoU-DO2NVfNPMS9KzRrdZRH0yPEAtuQp_WF_NZj-PceZpCSrRZp1RPYo0JSbhdB0dPA-mq7PcgMEy9TQVE8vJROiYWOvHKR-LTm1X2GMuUyOROZy0sv6DHjKdv6i03UBwasn0Pkr3dskRIMkcXreFqFgeJLe8qojhleseHjVUGqY430YfXmhwuMKm9z_Mtlrrb6r3_utE37G1IZdP6hAW-JQ91C885NfjvJL9T2ktwkO-eKvirJYHP8RgEYjHJtiSiPEcyHW_iMt7rNchD6Qf9Szcqa3lOQpzz-oBYZI5fyc-9S8-20re5Y0KzVrR7GHNwpEQgkK5O641Wlj9YV5BioBl62Mz8GqvqAKz8oF-18Wn-IJmsJsIgJLbxoq1_AeIHn4IZdVwRrdxY/https://www.amazon.in/Schneider-ENERZA-HP60-Triple-Driver-Splashproof/dp/B0H5X4Z82B/ref=sxin_25_sbv_search_btf?aref=Ei8BY5K0TV&content-id=amzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916%3Aamzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916&crid=63OSTSQTGQ1L&cv_ct_cx=Speaker&keywords=Speaker&pd_rd_i=B0H5X4Z82B&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed&pd_rd_w=DFdE1&pd_rd_wg=fdPIH&pf_rd_p=99dedbe4-593f-43df-83ad-e695f25cb916&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&qid=1797073621&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=speaker%2Caps%2C205&sr=1-1-9131241a-a358-4619-a7b8-0f5a65d91d81#customerReviews
+                      - text: (24)
+                  - generic [ref=f5e1638]:
+                    - generic [ref=f5e1641]:
+                      - generic [ref=f5e1642]: Price, product page
+                      - 'link "₹16,990 M.R.P: ₹35,990 M.R.P: ₹35,990" [ref=f5e1643] [cursor=pointer]':
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JFW0hvCtveOoj5wGIXCp6l4AAAGiae9UigoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDIgICCXXQSo/clv1c_ek-YBPHXKrTWXmxhtw-AI08zcTmXqtL453DFd3rGG2H49G2T0hGb9_XDU5Flu0eqxbS5IQA2zNai_t3lmJUQlyP132ySmgiN97k9VpuNwEgHzRn8M4o105yR5eBOBuJz1HeR7bJW16IvoP-yH_fz-OJYIN6LnrVqkNaI7hVK_MZfXHEflgCWTdgJ5EUG5IU_NJbWVQgeXl2YdefztFKM3FIbXDctjcS6jrz0qn4NEnyJjijHU-nR0LJ_SRevmOSSPuzrhiB7oWZxa0MqwTKxZMdnAEqvSLth69110u6d9Ght6IYv9KUPddVP59drdtycQ3tlYSRXJJKSWGmYT9QybDsEbA7D_ggsln29PcVFgvVqSVpcDeiqNJhS-HX5qmiJkS0SQSd--XBtlLFeZXSi9lWcw-q4KZnGW0CC6fMAykh0X9e0mDU266fLgpd2D6eDc7VshMK_IIelMh_OoG2l9u-RkHalxcXO0C80LAHVXZLLgAQQxkXF__FbxlVL5MidAloHEuABoOINVSQEeYY78-zIdGtSNxVJxthrZ4O3dHkSsAQN-IECHOljpvngOIF4MY-l3WdMydmgPRpZePT8nHpJkagaebu9btuATIVX0k_vQ0e3L3TPrAkuyTIyIrWWqJzENLMtAoWTFkJT2sl7c41iyGNlmuNrkoIlEZAyAoF0NU5DAS-jHktZcB4Sa0iXloeMp-CLcJLYSRwoYTp9MQdxpJJyBNwYyC1IGQ3c_HUSFXE0uxVI9rteRR_YD0fr04Zm8508ywrF9j7QMmcFm9JRVy987SqoZT2v9M8Pwl8WLUYYVZvMZCiKKS9PSLFpksEY4s0pCDOtdBo3lRSjsQ82EFMTLqrGjTp2-6U4JD_SM5-ni0BjvQxIm1wWNvTlNCmSP3XGmwmQ3k5MggFUwrFy-yBNs1XgAMDTAcsZe5uxyXo0hStlE5Ikna7zI3iylJYigKZndfoVdeCRZtjYWIrT-lFWNk5ocheLlrJR1CvmhERQL5dQ5h0iEJW-j0cn5acrTiYZFMrQfK1Ix0MQRsK3qUa8IOAt7h6MmSEbnwGfFWGKRggy34JAweIXc7DfGyYpX58HYXETNN0-J2h_wDBJJ031oMaLbYcPAFwLXn52bYEyXf-DGVqhZFO4S_mym5TR0wQxUkg1qEaBQzr6wSUTRvBtElPst70bgTXhDImTxDt5NfL_R4MxeovlQWttAV0DpErV0iz-wViN0t9sAq9KzvYLTOR7FVqsG1NYeaoGcq2TgRc1zIoMn7yeu5rScam3zg7orWecvEUQmxhWpqZkAXRJgtyOXCknHgV-uaew4Gftc2k49tGoU-DO2NVfNPMS9KzRrdZRH0yPEAtuQp_WF_NZj-PceZpCSrRZp1RPYo0JSbhdB0dPA-mq7PcgMEy9TQVE8vJROiYWOvHKR-LTm1X2GMuUyOROZy0sv6DHjKdv6i03UBwasn0Pkr3dskRIMkcXreFqFgeJLe8qojhleseHjVUGqY430YfXmhwuMKm9z_Mtlrrb6r3_utE37G1IZdP6hAW-JQ91C885NfjvJL9T2ktwkO-eKvirJYHP8RgEYjHJtiSiPEcyHW_iMt7rNchD6Qf9Szcqa3lOQpzz-oBYZI5fyc-9S8-20re5Y0KzVrR7GHNwpEQgkK5O641Wlj9YV5BioBl62Mz8GqvqAKz8oF-18Wn-IJmsJsIgJLbxoq1_AeIHn4IZdVwRrdxY/https://www.amazon.in/Schneider-ENERZA-HP60-Triple-Driver-Splashproof/dp/B0H5X4Z82B/ref=sxin_25_sbv_search_btf?aref=Ei8BY5K0TV&content-id=amzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916%3Aamzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916&crid=63OSTSQTGQ1L&cv_ct_cx=Speaker&keywords=Speaker&pd_rd_i=B0H5X4Z82B&pd_rd_r=dedfe1a5-ef9a-4759-9233-f5778fa142ed&pd_rd_w=DFdE1&pd_rd_wg=fdPIH&pf_rd_p=99dedbe4-593f-43df-83ad-e695f25cb916&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&qid=1797073621&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=speaker%2Caps%2C205&sr=1-1-9131241a-a358-4619-a7b8-0f5a65d91d81
+                        - generic [ref=f5e1644]:
+                          - generic [ref=f5e1645]: ₹16,990
+                          - generic [aria-hidden] [ref=f5e1646]: ₹16,990
+                        - generic [ref=f5e1647]: "M.R.P: ₹35,990"
+                        - generic [ref=f5e1648]:
+                          - text: "M.R.P:"
+                          - generic [ref=f5e1649]:
+                            - generic [ref=f5e1650]: ₹35,990
+                            - text: ₹35,990
+                      - text: (53% off)
+                    - generic [ref=f5e1653]:
+                      - generic [ref=f5e1654]: FREE delivery Mon, 14 Dec
+                      - generic [ref=f5e1656]: Or fastest delivery Tomorrow, 13 Dec
+            - generic [ref=f5e1659]:
+              - heading "More results" [level=2] [ref=f5e1663]
+              - generic:
+                - list:
+                  - listitem [ref=f5e1664]:
+                    - generic [ref=f5e1670]:
+                      - link [aria-hidden] [ref=f5e1676] [cursor=pointer]:
+                        - /url: /boAt-Signature-Resistant-Assistant-Bluetooth/dp/B0H26HF7FW/ref=sr_1_12?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-12
+                      - generic [ref=f5e1681]:
+                        - link [ref=f5e1683] [cursor=pointer]:
+                          - /url: /boAt-Signature-Resistant-Assistant-Bluetooth/dp/B0H26HF7FW/ref=sr_1_12?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-12
+                          - heading "boAt Stone 900 w/ 80W Signature Sound, Up to 15 Hours Playtime, IPX5 Resistant, Type-C Charging, TWS Feature, Built-in Mic, Voice Assistant Portable Wireless Bluetooth Speaker (Graphite Black)" [level=2] [ref=f5e1684]
+                        - generic [ref=f5e1685]:
+                          - generic [ref=f5e1686]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=f5e1688] [cursor=pointer]:
+                              - generic [ref=f5e1690]: 4.2 out of 5 stars
+                            - link "985 ratings" [ref=f5e1692] [cursor=pointer]:
+                              - /url: /boAt-Signature-Resistant-Assistant-Bluetooth/dp/B0H26HF7FW/ref=sr_1_12?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-12#customerReviews
+                              - text: (985)
+                          - generic [ref=f5e1693]: 300+ bought in past month
+                        - generic [ref=f5e1696]:
+                          - generic [ref=f5e1697]:
+                            - generic [ref=f5e1699]:
+                              - generic [ref=f5e1700]: Price, product page
+                              - 'link "₹3,799 M.R.P: ₹17,990 M.R.P: ₹17,990" [ref=f5e1701] [cursor=pointer]':
+                                - /url: /boAt-Signature-Resistant-Assistant-Bluetooth/dp/B0H26HF7FW/ref=sr_1_12?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-12
+                                - generic [ref=f5e1702]:
+                                  - generic [ref=f5e1703]: ₹3,799
+                                  - generic [aria-hidden] [ref=f5e1704]: ₹3,799
+                                - generic [ref=f5e1705]: "M.R.P: ₹17,990"
+                                - generic [ref=f5e1706]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e1707]:
+                                    - generic [ref=f5e1708]: ₹17,990
+                                    - text: ₹17,990
+                              - text: (79% off)
+                            - generic [ref=f5e1712]:
+                              - generic [ref=f5e1713]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e1714]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e1717]:
+                            - generic [ref=f5e1718]: FREE delivery Mon, 14 Dec
+                            - generic [ref=f5e1720]: Or fastest delivery Tomorrow, 13 Dec
+                          - generic [ref=f5e1735] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e1736]
+                            - generic [aria-hidden] [ref=f5e1737]: Add to cart
+                          - group "colours available" [ref=f5e1739]:
+                            - list [ref=f5e1740]:
+                              - generic [ref=f5e1741]:
+                                - listitem:
+                                  - link "Graphite Black":
+                                    - /url: /boAt-Signature-Resistant-Assistant-Bluetooth/dp/B0H26HF7FW/ref=cs_sr_dp_1?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-12
+                                    - generic [ref=f5e1742] [cursor=pointer]
+                              - generic [ref=f5e1744]:
+                                - listitem:
+                                  - link "Camo Black":
+                                    - /url: /boAt-Signature-Resistant-Assistant-Bluetooth/dp/B0CG6LP1MS/ref=cs_sr_dp_2?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-12
+                                    - generic [ref=f5e1745] [cursor=pointer]
+                              - generic [ref=f5e1747]:
+                                - listitem:
+                                  - link "Knight Black":
+                                    - /url: /boAt-Signature-Resistant-Assistant-Bluetooth/dp/B0H364W168/ref=cs_sr_dp_3?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-12
+                                    - generic [ref=f5e1748] [cursor=pointer]
+                  - listitem [ref=f5e1752]:
+                    - generic [ref=f5e1758]:
+                      - link [aria-hidden] [ref=f5e1764] [cursor=pointer]:
+                        - /url: /Zebronics-Zeb-Fame-Multi-Speakers-Control/dp/B07L3NDN24/ref=sr_1_13?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-13
+                      - generic [ref=f5e1769]:
+                        - link [ref=f5e1771] [cursor=pointer]:
+                          - /url: /Zebronics-Zeb-Fame-Multi-Speakers-Control/dp/B07L3NDN24/ref=sr_1_13?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-13
+                          - heading "ZEBRONICS Fame, 2.0 USB Computer Speakers, 5 Watts, USB Powered, AUX, Volume Control Pod for PC, Laptops, Desktop" [level=2] [ref=f5e1772]
+                        - generic [ref=f5e1773]:
+                          - generic [ref=f5e1774]:
+                            - text: "4.0"
+                            - button "4.0 out of 5 stars, rating details" [ref=f5e1776] [cursor=pointer]:
+                              - generic [ref=f5e1778]: 4.0 out of 5 stars
+                            - link "13,240 ratings" [ref=f5e1780] [cursor=pointer]:
+                              - /url: /Zebronics-Zeb-Fame-Multi-Speakers-Control/dp/B07L3NDN24/ref=sr_1_13?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-13#customerReviews
+                              - text: (13.2K)
+                          - generic [ref=f5e1781]: 1K+ bought in past month
+                        - generic [ref=f5e1784]:
+                          - generic [ref=f5e1785]:
+                            - generic [ref=f5e1787]:
+                              - generic [ref=f5e1788]: Price, product page
+                              - 'link "₹422 M.R.P: ₹849 M.R.P: ₹849" [ref=f5e1789] [cursor=pointer]':
+                                - /url: /Zebronics-Zeb-Fame-Multi-Speakers-Control/dp/B07L3NDN24/ref=sr_1_13?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-13
+                                - generic [ref=f5e1790]:
+                                  - generic [ref=f5e1791]: ₹422
+                                  - generic [aria-hidden] [ref=f5e1792]: ₹422
+                                - generic [ref=f5e1793]: "M.R.P: ₹849"
+                                - generic [ref=f5e1794]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e1795]:
+                                    - generic [ref=f5e1796]: ₹849
+                                    - text: ₹849
+                              - text: (50% off)
+                            - generic [ref=f5e1800]:
+                              - generic [ref=f5e1801]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e1802]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e1805]:
+                            - generic [ref=f5e1806]: FREE delivery Mon, 14 Dec on ₹499 of items shipped by Amazon
+                            - generic [ref=f5e1808]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f5e1823] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e1824]
+                            - generic [aria-hidden] [ref=f5e1825]: Add to cart
+                  - listitem [ref=f5e1828]:
+                    - generic [ref=f5e1834]:
+                      - link [aria-hidden] [ref=f5e1840] [cursor=pointer]:
+                        - /url: /heetipuk-Wireless-Bluetooth-Electroplating-Controlled/dp/B0HDR8DRFZ/ref=sr_1_14?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-14
+                      - generic [ref=f5e1845]:
+                        - link [ref=f5e1847] [cursor=pointer]:
+                          - /url: /heetipuk-Wireless-Bluetooth-Electroplating-Controlled/dp/B0HDR8DRFZ/ref=sr_1_14?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-14
+                          - heading "Mini Wireless Bluetooth Speaker with Heavy Metal Electroplating | Round Mini Speaker, Power Button Controlled, Long Battery Backup & Quick Charge (Black)" [level=2] [ref=f5e1848]
+                        - generic [ref=f5e1849]:
+                          - generic [ref=f5e1850]:
+                            - text: "4.4"
+                            - button "4.4 out of 5 stars, rating details" [ref=f5e1852] [cursor=pointer]:
+                              - generic [ref=f5e1854]: 4.4 out of 5 stars
+                            - link "963 ratings" [ref=f5e1856] [cursor=pointer]:
+                              - /url: /heetipuk-Wireless-Bluetooth-Electroplating-Controlled/dp/B0HDR8DRFZ/ref=sr_1_14?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-14#customerReviews
+                              - text: (963)
+                          - generic [ref=f5e1857]: 500+ bought in past month
+                        - generic [ref=f5e1860]:
+                          - generic [ref=f5e1861]:
+                            - generic [ref=f5e1863]:
+                              - generic [ref=f5e1864]: Price, product page
+                              - 'link "₹278 M.R.P: ₹599 M.R.P: ₹599" [ref=f5e1865] [cursor=pointer]':
+                                - /url: /heetipuk-Wireless-Bluetooth-Electroplating-Controlled/dp/B0HDR8DRFZ/ref=sr_1_14?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-14
+                                - generic [ref=f5e1866]:
+                                  - generic [ref=f5e1867]: ₹278
+                                  - generic [aria-hidden] [ref=f5e1868]: ₹278
+                                - generic [ref=f5e1869]: "M.R.P: ₹599"
+                                - generic [ref=f5e1870]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e1871]:
+                                    - generic [ref=f5e1872]: ₹599
+                                    - text: ₹599
+                              - text: (54% off)
+                            - generic [ref=f5e1876]:
+                              - generic [ref=f5e1877]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e1878]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e1881]:
+                            - img "Bazaar" [ref=f5e1884]
+                            - generic [ref=f5e1885]: FREE delivery Thu, 17 Dec
+                          - generic [ref=f5e1900] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e1901]
+                            - generic [aria-hidden] [ref=f5e1902]: Add to cart
+                          - group "colours available" [ref=f5e1904]:
+                            - list [ref=f5e1905]:
+                              - generic [ref=f5e1906]:
+                                - listitem:
+                                  - link "black":
+                                    - /url: /heetipuk-Wireless-Bluetooth-Electroplating-Controlled/dp/B0HDR8DRFZ/ref=cs_sr_dp_1?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-14
+                                    - generic [ref=f5e1907] [cursor=pointer]
+                              - generic [ref=f5e1909]:
+                                - listitem:
+                                  - link "white":
+                                    - /url: /heetipuk-Wireless-Bluetooth-Electroplating-Controlled/dp/B0DB56Z8PQ/ref=cs_sr_dp_2?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-14
+                                    - generic [ref=f5e1910] [cursor=pointer]
+                  - listitem [ref=f5e1914]:
+                    - generic [ref=f5e1920]:
+                      - generic [ref=f5e1922]:
+                        - group "Best sellerin Outdoor Speakers" [ref=f5e1928]:
+                          - generic "Best seller" [ref=f5e1930]
+                        - link [aria-hidden] [ref=f5e1934] [cursor=pointer]:
+                          - /url: /Outdoor-Hi-Quality-Playback-Waterproof-Wireless/dp/B0H1RFPVC1/ref=sr_1_15?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-15
+                      - generic [ref=f5e1939]:
+                        - link [ref=f5e1941] [cursor=pointer]:
+                          - /url: /Outdoor-Hi-Quality-Playback-Waterproof-Wireless/dp/B0H1RFPVC1/ref=sr_1_15?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-15
+                          - heading "Xiaomi Sound Outdoor Speaker (Green) | |30W Hi-Quality Speaker with Mic|Upto 12hrs Playback Time|IP67 Waterproof & Type C|Wireless Stereo Pairing| Outdoor & Travel Purpose" [level=2] [ref=f5e1942]
+                        - generic [ref=f5e1943]:
+                          - generic [ref=f5e1944]:
+                            - text: "4.5"
+                            - button "4.5 out of 5 stars, rating details" [ref=f5e1946] [cursor=pointer]:
+                              - generic [ref=f5e1948]: 4.5 out of 5 stars
+                            - link "1,931 ratings" [ref=f5e1950] [cursor=pointer]:
+                              - /url: /Outdoor-Hi-Quality-Playback-Waterproof-Wireless/dp/B0H1RFPVC1/ref=sr_1_15?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-15#customerReviews
+                              - text: (1.9K)
+                          - generic [ref=f5e1951]: 200+ bought in past month
+                        - generic [ref=f5e1954]:
+                          - generic [ref=f5e1955]:
+                            - generic [ref=f5e1957]:
+                              - generic [ref=f5e1958]: Price, product page
+                              - 'link "₹4,499 M.R.P: ₹6,999 M.R.P: ₹6,999" [ref=f5e1959] [cursor=pointer]':
+                                - /url: /Outdoor-Hi-Quality-Playback-Waterproof-Wireless/dp/B0H1RFPVC1/ref=sr_1_15?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-15
+                                - generic [ref=f5e1960]:
+                                  - generic [ref=f5e1961]: ₹4,499
+                                  - generic [aria-hidden] [ref=f5e1962]: ₹4,499
+                                - generic [ref=f5e1963]: "M.R.P: ₹6,999"
+                                - generic [ref=f5e1964]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e1965]:
+                                    - generic [ref=f5e1966]: ₹6,999
+                                    - text: ₹6,999
+                              - text: (36% off)
+                            - generic [ref=f5e1970]:
+                              - generic [ref=f5e1971]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f5e1972]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f5e1975]:
+                            - generic [ref=f5e1976]: FREE delivery Mon, 14 Dec
+                            - generic [ref=f5e1978]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f5e1993] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e1994]
+                            - generic [aria-hidden] [ref=f5e1995]: Add to cart
+                          - generic [ref=f5e1997]:
+                            - text: More Buying Choices₹4,350
+                            - link "(3 new offers)" [ref=f5e1999] [cursor=pointer]:
+                              - /url: /gp/offer-listing/B0H1RFPVC1/ref=sr_1_15_olp?keywords=Speaker&crid=63OSTSQTGQ1L&sprefix=speaker%2Caps%2C205&dib_tag=se&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&qid=1797073621&sr=8-15
+                          - group "colours available" [ref=f5e2001]:
+                            - list [ref=f5e2002]:
+                              - generic [ref=f5e2003]:
+                                - listitem:
+                                  - link "Green":
+                                    - /url: /Outdoor-Hi-Quality-Playback-Waterproof-Wireless/dp/B0H1RFPVC1/ref=cs_sr_dp_1?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-15
+                                    - generic [ref=f5e2004] [cursor=pointer]
+                              - generic [ref=f5e2006]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /Outdoor-Hi-Quality-Playback-Waterproof-Wireless/dp/B0DY1BW5Q3/ref=cs_sr_dp_2?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-15
+                                    - generic [ref=f5e2007] [cursor=pointer]
+                              - generic [ref=f5e2009]:
+                                - listitem:
+                                  - link "Gold":
+                                    - /url: /Outdoor-Hi-Quality-Playback-Waterproof-Wireless/dp/B0H1RD7GTK/ref=cs_sr_dp_3?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-15
+                                    - generic [ref=f5e2010] [cursor=pointer]
+                              - generic [ref=f5e2012]:
+                                - listitem:
+                                  - link "Red":
+                                    - /url: /Outdoor-Hi-Quality-Playback-Waterproof-Wireless/dp/B0DY19MFFB/ref=cs_sr_dp_4?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-15
+                                    - generic [ref=f5e2013] [cursor=pointer]
+                  - listitem [ref=f5e2017]:
+                    - generic [ref=f5e2023]:
+                      - link [aria-hidden] [ref=f5e2029] [cursor=pointer]:
+                        - /url: /Wireless-Bluetooth-Waterproof-Dustproof-Hands-Free/dp/B0CXL4FQBK/ref=sr_1_16?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-16
+                      - generic [ref=f5e2034]:
+                        - link [ref=f5e2036] [cursor=pointer]:
+                          - /url: /Wireless-Bluetooth-Waterproof-Dustproof-Hands-Free/dp/B0CXL4FQBK/ref=sr_1_16?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-16
+                          - heading "Sony ULT Field 1 Wireless 30W Bluetooth Speaker, 12hrs Playtime, Massive Bass, Hands Free Calling, IP67 Water, Dust & Rustproof, Sound Connect App-Black" [level=2] [ref=f5e2037]
+                        - generic [ref=f5e2038]:
+                          - generic [ref=f5e2039]:
+                            - text: "4.4"
+                            - button "4.4 out of 5 stars, rating details" [ref=f5e2041] [cursor=pointer]:
+                              - generic [ref=f5e2043]: 4.4 out of 5 stars
+                            - link "3,129 ratings" [ref=f5e2045] [cursor=pointer]:
+                              - /url: /Wireless-Bluetooth-Waterproof-Dustproof-Hands-Free/dp/B0CXL4FQBK/ref=sr_1_16?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-16#customerReviews
+                              - text: (3.1K)
+                          - generic [ref=f5e2046]: 200+ bought in past month
+                        - generic [ref=f5e2049]:
+                          - generic [ref=f5e2050]:
+                            - generic [ref=f5e2052]:
+                              - generic [ref=f5e2053]: Price, product page
+                              - 'link "₹8,900 M.R.P: ₹16,990 M.R.P: ₹16,990" [ref=f5e2054] [cursor=pointer]':
+                                - /url: /Wireless-Bluetooth-Waterproof-Dustproof-Hands-Free/dp/B0CXL4FQBK/ref=sr_1_16?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-16
+                                - generic [ref=f5e2055]:
+                                  - generic [ref=f5e2056]: ₹8,900
+                                  - generic [aria-hidden] [ref=f5e2057]: ₹8,900
+                                - generic [ref=f5e2058]: "M.R.P: ₹16,990"
+                                - generic [ref=f5e2059]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f5e2060]:
+                                    - generic [ref=f5e2061]: ₹16,990
+                                    - text: ₹16,990
+                              - text: (48% off)
+                            - generic [ref=f5e2065]:
+                              - generic [ref=f5e2066]: 10% Off on select cards
+                              - generic [aria-hidden] [ref=f5e2067]: 10% Off on select cards
+                          - generic [ref=f5e2070]:
+                            - generic [ref=f5e2071]: FREE delivery Mon, 14 Dec
+                            - generic [ref=f5e2073]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f5e2088] [cursor=pointer]:
+                            - button "Add to cart" [ref=f5e2089]
+                            - generic [aria-hidden] [ref=f5e2090]: Add to cart
+                          - group "colours available" [ref=f5e2092]:
+                            - list [ref=f5e2093]:
+                              - generic [ref=f5e2094]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /Wireless-Bluetooth-Waterproof-Dustproof-Hands-Free/dp/B0CXL4FQBK/ref=cs_sr_dp_1?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-16
+                                    - generic [ref=f5e2095] [cursor=pointer]
+                              - generic [ref=f5e2097]:
+                                - listitem:
+                                  - link "ULT Field 1 Blue":
+                                    - /url: /Wireless-Bluetooth-Waterproof-Dustproof-Hands-Free/dp/B0HF6FY9H6/ref=cs_sr_dp_2?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-16
+                                    - generic [ref=f5e2098] [cursor=pointer]
+                              - generic [ref=f5e2100]:
+                                - listitem:
+                                  - link "ULT Field 1 Grey":
+                                    - /url: /Wireless-Bluetooth-Waterproof-Dustproof-Hands-Free/dp/B0CXL5KTBD/ref=cs_sr_dp_3?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-16
+                                    - generic [ref=f5e2101] [cursor=pointer]
+                              - generic [ref=f5e2103]:
+                                - listitem:
+                                  - link "ULT Field 1 Orange":
+                                    - /url: /Wireless-Bluetooth-Waterproof-Dustproof-Hands-Free/dp/B0CXKSCY1G/ref=cs_sr_dp_4?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-16
+                                    - generic [ref=f5e2104] [cursor=pointer]
+                              - generic [ref=f5e2106]:
+                                - listitem:
+                                  - link "ULT Field 1 White":
+                                    - /url: /Wireless-Bluetooth-Waterproof-Dustproof-Hands-Free/dp/B0CXKV7WMJ/ref=cs_sr_dp_5?crid=63OSTSQTGQ1L&dib=eyJ2IjoiMSJ9.MqSDDHqtdb_gzl3G7QxJmrcD6ol9t981aqW3X2Rx-SXklMWR3UAJnHUgh0SEPfYsWzOMbdWCDhr7PzrLhZKeahOVhwep-9gzHyA0-2QHb0-UZo3Vvdgo3lVKob2fDYVmUzCbesBkaY0is-5uAc_A4dRwiiS6VNRO6qYgkBgyzLB8rHigySrtc2DwYs9OrNX-GU4EaBAX3HwwGMmnwbM-qzJtHYTdcTlIBs6onVGCRyY.KrM-H7kz41lKM_6Xx3UaJbDLZVmk2XP5zb7sWG1Bx3c&dib_tag=se&keywords=Speaker&qid=1797073621&sprefix=speaker%2Caps%2C205&sr=8-16
+                                    - generic [ref=f5e2107] [cursor=pointer]
+            - generic [ref=f5e2118]:
+              - link "Sponsored video; click to navigate to featured product page. Sonos Move 2 | Portable Speaker, Wi-Fi, Bluetooth, 24-Hour Battery - Black | Drop Resistant | Charging Base Included | IP56 Water & Dust Resistant | Auto Trueplay™ Tuning | Line-in Ready" [ref=f5e2122] [cursor=pointer]:
+                - /url: https://aax-eu-zaz.amazon.in/x/c/JDO1g0Rgy8JmfgZj2WCyi5sAAAGiae9UjwoAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICA786q4/clv1c_ek-wBPHXLUbXTiwjtL6Lydo9P6sZPFPcUD4BD0aZ2YoR43CU2FpiJuqvO5MgrAwwCWPZkLh_j-vjoWlCKZ0k5Mz5Vs_Gv9nk-_4kRzTCu3bIcJb-SyTxyy97aEVyAC7RdxgW10jL7w5hiA3ybl5A5B0TZDMENGbqkfiwzjO2DN7_2O4bbqStzcQCzhn67UaXAcB9tZhw43aB9XZHv02Ymvo6Ln8-B_ST3QRK4H37Rj_GBWs8Y6kcGmgD8Ziz7oKPT1smlU4MzbfdjTodeBwr7hO_a61_bt1_5_hIb3nuwxIxnqOjSbMMxLJFW2YO0lgivxq_4te_kvLjdKPuBVDlrEFkSskTBp99Kd583GpkacD6JON9evfQKRW5cq4aLZnEvbsCStXi_KKy38cbWKwVWNCB85D8n6t16ODLjcLYgrCLwbSAN_6ELdhTXdvdCF58Hnkori6X6fm898TrnNmKLixaWOvlBw5_enquU9dj0mF58WAUgjMg768k3Qy0L267dFhh6LrDoTqu8Hp7L3Oo2J3Bpr8SRgNYlntIIx9w6siN9wxzvO5Kh9glVgqOadcPVAlNrG7EjOIz5tH82Ai2Bu6GL9HGGFjmJngAsIF4V-T6juFmQF77oNLWm1HPEdkLZ449pGtYsCHx4VKMM1xiszPROZynxwGAog5L8MzZ3b-NhG-_nQzOHblvbA82Pq-QNf-Jf5V_sI7PAmy1SjY3XHZO7lgBc9I2kch4J8wQUelKZAuV8wdqIYg8oeZSQ4ZkCk6DxWjjQQ3qcUGWhJcqml4oTv_6HcedJMmjO8x5aGDOof464fzyhPtSRmlYrj6z8PbN-o2AVX_-frht0NVqjDSCheAT-IrbtbuyPD-dBxyv8DRxmABSovnxYc37lbDe5GfkH4-4DFmJ1mIRRTlZ9UTpzLBXPzIR7miQN14i5lB1bcBSr6kNeVfbTlA3RtT_99N2W5-fSq48YguFOGP5Sm2Bmo9wdNNbVG0lU-5yjPVrfRoV9kDym9lY_47dSI69h4fjqL47nt8uxgVBXP2dXZzRfGWH3wgGKfrFCn4TY_m1AFJWlQlgfwez4iZCOxQEZgz3AKdjZo2JcE-w0PDjBJ0p0VsfE-VQmyLyIDB58uL-4VkOwyog15jlG9BFSQjZl3B-RAajB_Hbe61fl1TcaRBY9Sn0iFoQxIro-6cQdOln-ewE0gV8noWsn2UtEQAGUIunKJ9bqGjv0gsFaCCNfPKXTBAb1ew34o6exdWZ9yd9nhO23SUL72jLUp0uAi-AlUiq8UKlymtHJBsW97Hvnt_sAWadcVkdG_N7UPyBhDw7LztIlBj5K10BFhTlpz_DgHXgke6KJ1bP9Sq3Qo6_gbuGeRNkYov3-Ojw-Hf6G58cbEievvNi0WkRpY7WuiJX5g8ZjL1hyxKYUPmz_GJ-Lh856HsNaDkgJ-b4TeX0OwTZ_ku5fmx5rbEg30UkXfOjpASqpYBhTmMLoECgrY0m4I4jZWL3qJWqZ9ZWwNz4XeiZuc7wP33u78PrM6rBGv9jgeIbHDy91T84eA5-yIa64CZ4wy63v9QPvCsUsbkm8zVWdUrsypmTSFVEL_c5RUdTxEpx8FXp2GYASu6rKdWBIDb_skVKJ_XVHFmzAEoBTT4CXBc_ABg6LQIkPRqmFN-S4fseyp6kRLWs-Qwb90WrH0IF65w_kMYQd9tKt1CDFfr5v0-qYAjrcGu-S9AJy_Lo1Ju4xdyfFXe_NXo3y4zJzw/https://www.amazon.in/dp/B0CHFQ8SWH?aref=W01maVsksQ&pd_rd_i=B0CHFQ8SWH&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pd_rd_wg=ZtQQN&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_w=1Ujpm&pd_rd_r=b221706a-b2e6-4e6a-8a5b-443c8a2e4330
+              - generic [ref=f5e2132]:
+                - link [aria-hidden] [ref=f5e2138] [cursor=pointer]:
+                  - /url: https://aax-eu-zaz.amazon.in/x/c/JDO1g0Rgy8JmfgZj2WCyi5sAAAGiae9UjwoAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICA786q4/clv1c_ek-wBPHXLUbXTiwjtL6Lydo9P6sZPFPcUD4BD0aZ2YoR43CU2FpiJuqvO5MgrAwwCWPZkLh_j-vjoWlCKZ0k5Mz5Vs_Gv9nk-_4kRzTCu3bIcJb-SyTxyy97aEVyAC7RdxgW10jL7w5hiA3ybl5A5B0TZDMENGbqkfiwzjO2DN7_2O4bbqStzcQCzhn67UaXAcB9tZhw43aB9XZHv02Ymvo6Ln8-B_ST3QRK4H37Rj_GBWs8Y6kcGmgD8Ziz7oKPT1smlU4MzbfdjTodeBwr7hO_a61_bt1_5_hIb3nuwxIxnqOjSbMMxLJFW2YO0lgivxq_4te_kvLjdKPuBVDlrEFkSskTBp99Kd583GpkacD6JON9evfQKRW5cq4aLZnEvbsCStXi_KKy38cbWKwVWNCB85D8n6t16ODLjcLYgrCLwbSAN_6ELdhTXdvdCF58Hnkori6X6fm898TrnNmKLixaWOvlBw5_enquU9dj0mF58WAUgjMg768k3Qy0L267dFhh6LrDoTqu8Hp7L3Oo2J3Bpr8SRgNYlntIIx9w6siN9wxzvO5Kh9glVgqOadcPVAlNrG7EjOIz5tH82Ai2Bu6GL9HGGFjmJngAsIF4V-T6juFmQF77oNLWm1HPEdkLZ449pGtYsCHx4VKMM1xiszPROZynxwGAog5L8MzZ3b-NhG-_nQzOHblvbA82Pq-QNf-Jf5V_sI7PAmy1SjY3XHZO7lgBc9I2kch4J8wQUelKZAuV8wdqIYg8oeZSQ4ZkCk6DxWjjQQ3qcUGWhJcqml4oTv_6HcedJMmjO8x5aGDOof464fzyhPtSRmlYrj6z8PbN-o2AVX_-frht0NVqjDSCheAT-IrbtbuyPD-dBxyv8DRxmABSovnxYc37lbDe5GfkH4-4DFmJ1mIRRTlZ9UTpzLBXPzIR7miQN14i5lB1bcBSr6kNeVfbTlA3RtT_99N2W5-fSq48YguFOGP5Sm2Bmo9wdNNbVG0lU-5yjPVrfRoV9kDym9lY_47dSI69h4fjqL47nt8uxgVBXP2dXZzRfGWH3wgGKfrFCn4TY_m1AFJWlQlgfwez4iZCOxQEZgz3AKdjZo2JcE-w0PDjBJ0p0VsfE-VQmyLyIDB58uL-4VkOwyog15jlG9BFSQjZl3B-RAajB_Hbe61fl1TcaRBY9Sn0iFoQxIro-6cQdOln-ewE0gV8noWsn2UtEQAGUIunKJ9bqGjv0gsFaCCNfPKXTBAb1ew34o6exdWZ9yd9nhO23SUL72jLUp0uAi-AlUiq8UKlymtHJBsW97Hvnt_sAWadcVkdG_N7UPyBhDw7LztIlBj5K10BFhTlpz_DgHXgke6KJ1bP9Sq3Qo6_gbuGeRNkYov3-Ojw-Hf6G58cbEievvNi0WkRpY7WuiJX5g8ZjL1hyxKYUPmz_GJ-Lh856HsNaDkgJ-b4TeX0OwTZ_ku5fmx5rbEg30UkXfOjpASqpYBhTmMLoECgrY0m4I4jZWL3qJWqZ9ZWwNz4XeiZuc7wP33u78PrM6rBGv9jgeIbHDy91T84eA5-yIa64CZ4wy63v9QPvCsUsbkm8zVWdUrsypmTSFVEL_c5RUdTxEpx8FXp2GYASu6rKdWBIDb_skVKJ_XVHFmzAEoBTT4CXBc_ABg6LQIkPRqmFN-S4fseyp6kRLWs-Qwb90WrH0IF65w_kMYQd9tKt1CDFfr5v0-qYAjrcGu-S9AJy_Lo1Ju4xdyfFXe_NXo3y4zJzw/https://www.amazon.in/Sonos-Portable-Speaker-Bluetooth-24-Hour/dp/B0CHFQ8SWH/ref=sxbs_sbv_search_btf?aref=W01maVsksQ&content-id=amzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644%3Aamzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644&crid=63OSTSQTGQ1L&cv_ct_cx=Speaker&keywords=Speaker&pd_rd_i=B0CHFQ8SWH&pd_rd_r=b221706a-b2e6-4e6a-8a5b-443c8a2e4330&pd_rd_w=1Ujpm&pd_rd_wg=ZtQQN&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&qid=1797073621&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=speaker%2Caps%2C205&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+                - generic [ref=f5e2143]:
+                  - generic [ref=f5e2144]:
+                    - generic [ref=f5e2145]: Sponsored
+                    - link [ref=f5e2149] [cursor=pointer]:
+                      - /url: https://aax-eu-zaz.amazon.in/x/c/JDO1g0Rgy8JmfgZj2WCyi5sAAAGiae9UjwoAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICA786q4/clv1c_ek-wBPHXLUbXTiwjtL6Lydo9P6sZPFPcUD4BD0aZ2YoR43CU2FpiJuqvO5MgrAwwCWPZkLh_j-vjoWlCKZ0k5Mz5Vs_Gv9nk-_4kRzTCu3bIcJb-SyTxyy97aEVyAC7RdxgW10jL7w5hiA3ybl5A5B0TZDMENGbqkfiwzjO2DN7_2O4bbqStzcQCzhn67UaXAcB9tZhw43aB9XZHv02Ymvo6Ln8-B_ST3QRK4H37Rj_GBWs8Y6kcGmgD8Ziz7oKPT1smlU4MzbfdjTodeBwr7hO_a61_bt1_5_hIb3nuwxIxnqOjSbMMxLJFW2YO0lgivxq_4te_kvLjdKPuBVDlrEFkSskTBp99Kd583GpkacD6JON9evfQKRW5cq4aLZnEvbsCStXi_KKy38cbWKwVWNCB85D8n6t16ODLjcLYgrCLwbSAN_6ELdhTXdvdCF58Hnkori6X6fm898TrnNmKLixaWOvlBw5_enquU9dj0mF58WAUgjMg768k3Qy0L267dFhh6LrDoTqu8Hp7L3Oo2J3Bpr8SRgNYlntIIx9w6siN9wxzvO5Kh9glVgqOadcPVAlNrG7EjOIz5tH82Ai2Bu6GL9HGGFjmJngAsIF4V-T6juFmQF77oNLWm1HPEdkLZ449pGtYsCHx4VKMM1xiszPROZynxwGAog5L8MzZ3b-NhG-_nQzOHblvbA82Pq-QNf-Jf5V_sI7PAmy1SjY3XHZO7lgBc9I2kch4J8wQUelKZAuV8wdqIYg8oeZSQ4ZkCk6DxWjjQQ3qcUGWhJcqml4oTv_6HcedJMmjO8x5aGDOof464fzyhPtSRmlYrj6z8PbN-o2AVX_-frht0NVqjDSCheAT-IrbtbuyPD-dBxyv8DRxmABSovnxYc37lbDe5GfkH4-4DFmJ1mIRRTlZ9UTpzLBXPzIR7miQN14i5lB1bcBSr6kNeVfbTlA3RtT_99N2W5-fSq48YguFOGP5Sm2Bmo9wdNNbVG0lU-5yjPVrfRoV9kDym9lY_47dSI69h4fjqL47nt8uxgVBXP2dXZzRfGWH3wgGKfrFCn4TY_m1AFJWlQlgfwez4iZCOxQEZgz3AKdjZo2JcE-w0PDjBJ0p0VsfE-VQmyLyIDB58uL-4VkOwyog15jlG9BFSQjZl3B-RAajB_Hbe61fl1TcaRBY9Sn0iFoQxIro-6cQdOln-ewE0gV8noWsn2UtEQAGUIunKJ9bqGjv0gsFaCCNfPKXTBAb1ew34o6exdWZ9yd9nhO23SUL72jLUp0uAi-AlUiq8UKlymtHJBsW97Hvnt_sAWadcVkdG_N7UPyBhDw7LztIlBj5K10BFhTlpz_DgHXgke6KJ1bP9Sq3Qo6_gbuGeRNkYov3-Ojw-Hf6G58cbEievvNi0WkRpY7WuiJX5g8ZjL1hyxKYUPmz_GJ-Lh856HsNaDkgJ-b4TeX0OwTZ_ku5fmx5rbEg30UkXfOjpASqpYBhTmMLoECgrY0m4I4jZWL3qJWqZ9ZWwNz4XeiZuc7wP33u78PrM6rBGv9jgeIbHDy91T84eA5-yIa64CZ4wy63v9QPvCsUsbkm8zVWdUrsypmTSFVEL_c5RUdTxEpx8FXp2GYASu6rKdWBIDb_skVKJ_XVHFmzAEoBTT4CXBc_ABg6LQIkPRqmFN-S4fseyp6kRLWs-Qwb90WrH0IF65w_kMYQd9tKt1CDFfr5v0-qYAjrcGu-S9AJy_Lo1Ju4xdyfFXe_NXo3y4zJzw/https://www.amazon.in/Sonos-Portable-Speaker-Bluetooth-24-Hour/dp/B0CHFQ8SWH/ref=sxbs_sbv_search_btf?aref=W01maVsksQ&content-id=amzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644%3Aamzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644&crid=63OSTSQTGQ1L&cv_ct_cx=Speaker&keywords=Speaker&pd_rd_i=B0CHFQ8SWH&pd_rd_r=b221706a-b2e6-4e6a-8a5b-443c8a2e4330&pd_rd_w=1Ujpm&pd_rd_wg=ZtQQN&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&qid=1797073621&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=speaker%2Caps%2C205&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+                      - heading "Sonos Move 2 | Portable Speaker, Wi-Fi, Bluetooth, 24-Hour Battery - Black | Drop Resistant | Charging Base Included | IP56 Water & Dust Resistant | Auto Trueplay™ Tuning | Line-in Ready" [level=2] [ref=f5e2150]
+                  - generic [ref=f5e2152]:
+                    - text: "4.6"
+                    - button "4.6 out of 5 stars, rating details" [ref=f5e2154] [cursor=pointer]:
+                      - generic [ref=f5e2156]: 4.6 out of 5 stars
+                    - link "345 ratings" [ref=f5e2158] [cursor=pointer]:
+                      - /url: https://aax-eu-zaz.amazon.in/x/c/JDO1g0Rgy8JmfgZj2WCyi5sAAAGiae9UjwoAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICA786q4/clv1c_ek-wBPHXLUbXTiwjtL6Lydo9P6sZPFPcUD4BD0aZ2YoR43CU2FpiJuqvO5MgrAwwCWPZkLh_j-vjoWlCKZ0k5Mz5Vs_Gv9nk-_4kRzTCu3bIcJb-SyTxyy97aEVyAC7RdxgW10jL7w5hiA3ybl5A5B0TZDMENGbqkfiwzjO2DN7_2O4bbqStzcQCzhn67UaXAcB9tZhw43aB9XZHv02Ymvo6Ln8-B_ST3QRK4H37Rj_GBWs8Y6kcGmgD8Ziz7oKPT1smlU4MzbfdjTodeBwr7hO_a61_bt1_5_hIb3nuwxIxnqOjSbMMxLJFW2YO0lgivxq_4te_kvLjdKPuBVDlrEFkSskTBp99Kd583GpkacD6JON9evfQKRW5cq4aLZnEvbsCStXi_KKy38cbWKwVWNCB85D8n6t16ODLjcLYgrCLwbSAN_6ELdhTXdvdCF58Hnkori6X6fm898TrnNmKLixaWOvlBw5_enquU9dj0mF58WAUgjMg768k3Qy0L267dFhh6LrDoTqu8Hp7L3Oo2J3Bpr8SRgNYlntIIx9w6siN9wxzvO5Kh9glVgqOadcPVAlNrG7EjOIz5tH82Ai2Bu6GL9HGGFjmJngAsIF4V-T6juFmQF77oNLWm1HPEdkLZ449pGtYsCHx4VKMM1xiszPROZynxwGAog5L8MzZ3b-NhG-_nQzOHblvbA82Pq-QNf-Jf5V_sI7PAmy1SjY3XHZO7lgBc9I2kch4J8wQUelKZAuV8wdqIYg8oeZSQ4ZkCk6DxWjjQQ3qcUGWhJcqml4oTv_6HcedJMmjO8x5aGDOof464fzyhPtSRmlYrj6z8PbN-o2AVX_-frht0NVqjDSCheAT-IrbtbuyPD-dBxyv8DRxmABSovnxYc37lbDe5GfkH4-4DFmJ1mIRRTlZ9UTpzLBXPzIR7miQN14i5lB1bcBSr6kNeVfbTlA3RtT_99N2W5-fSq48YguFOGP5Sm2Bmo9wdNNbVG0lU-5yjPVrfRoV9kDym9lY_47dSI69h4fjqL47nt8uxgVBXP2dXZzRfGWH3wgGKfrFCn4TY_m1AFJWlQlgfwez4iZCOxQEZgz3AKdjZo2JcE-w0PDjBJ0p0VsfE-VQmyLyIDB58uL-4VkOwyog15jlG9BFSQjZl3B-RAajB_Hbe61fl1TcaRBY9Sn0iFoQxIro-6cQdOln-ewE0gV8noWsn2UtEQAGUIunKJ9bqGjv0gsFaCCNfPKXTBAb1ew34o6exdWZ9yd9nhO23SUL72jLUp0uAi-AlUiq8UKlymtHJBsW97Hvnt_sAWadcVkdG_N7UPyBhDw7LztIlBj5K10BFhTlpz_DgHXgke6KJ1bP9Sq3Qo6_gbuGeRNkYov3-Ojw-Hf6G58cbEievvNi0WkRpY7WuiJX5g8ZjL1hyxKYUPmz_GJ-Lh856HsNaDkgJ-b4TeX0OwTZ_ku5fmx5rbEg30UkXfOjpASqpYBhTmMLoECgrY0m4I4jZWL3qJWqZ9ZWwNz4XeiZuc7wP33u78PrM6rBGv9jgeIbHDy91T84eA5-yIa64CZ4wy63v9QPvCsUsbkm8zVWdUrsypmTSFVEL_c5RUdTxEpx8FXp2GYASu6rKdWBIDb_skVKJ_XVHFmzAEoBTT4CXBc_ABg6LQIkPRqmFN-S4fseyp6kRLWs-Qwb90WrH0IF65w_kMYQd9tKt1CDFfr5v0-qYAjrcGu-S9AJy_Lo1Ju4xdyfFXe_NXo3y4zJzw/https://www.amazon.in/Sonos-Portable-Speaker-Bluetooth-24-Hour/dp/B0CHFQ8SWH/ref=sxbs_sbv_search_btf?aref=W01maVsksQ&content-id=amzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644%3Aamzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644&crid=63OSTSQTGQ1L&cv_ct_cx=Speaker&keywords=Speaker&pd_rd_i=B0CHFQ8SWH&pd_rd_r=b221706a-b2e6-4e6a-8a5b-443c8a2e4330&pd_rd_w=1Ujpm&pd_rd_wg=ZtQQN&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&qid=1797073621&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=speaker%2Caps%2C205&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55#customerReviews
+                      - text: (345)
+                  - generic [ref=f5e2161]:
+                    - generic [ref=f5e2162]:
+                      - generic [ref=f5e2164]:
+                        - generic [ref=f5e2165]: Price, product page
+                        - link "₹44,999" [ref=f5e2166] [cursor=pointer]:
+                          - /url: https://aax-eu-zaz.amazon.in/x/c/JDO1g0Rgy8JmfgZj2WCyi5sAAAGiae9UjwoAAAH2AQBvbm9fdHhuX2JpZDQgICBvbm9fdHhuX2ltcDIgICA786q4/clv1c_ek-wBPHXLUbXTiwjtL6Lydo9P6sZPFPcUD4BD0aZ2YoR43CU2FpiJuqvO5MgrAwwCWPZkLh_j-vjoWlCKZ0k5Mz5Vs_Gv9nk-_4kRzTCu3bIcJb-SyTxyy97aEVyAC7RdxgW10jL7w5hiA3ybl5A5B0TZDMENGbqkfiwzjO2DN7_2O4bbqStzcQCzhn67UaXAcB9tZhw43aB9XZHv02Ymvo6Ln8-B_ST3QRK4H37Rj_GBWs8Y6kcGmgD8Ziz7oKPT1smlU4MzbfdjTodeBwr7hO_a61_bt1_5_hIb3nuwxIxnqOjSbMMxLJFW2YO0lgivxq_4te_kvLjdKPuBVDlrEFkSskTBp99Kd583GpkacD6JON9evfQKRW5cq4aLZnEvbsCStXi_KKy38cbWKwVWNCB85D8n6t16ODLjcLYgrCLwbSAN_6ELdhTXdvdCF58Hnkori6X6fm898TrnNmKLixaWOvlBw5_enquU9dj0mF58WAUgjMg768k3Qy0L267dFhh6LrDoTqu8Hp7L3Oo2J3Bpr8SRgNYlntIIx9w6siN9wxzvO5Kh9glVgqOadcPVAlNrG7EjOIz5tH82Ai2Bu6GL9HGGFjmJngAsIF4V-T6juFmQF77oNLWm1HPEdkLZ449pGtYsCHx4VKMM1xiszPROZynxwGAog5L8MzZ3b-NhG-_nQzOHblvbA82Pq-QNf-Jf5V_sI7PAmy1SjY3XHZO7lgBc9I2kch4J8wQUelKZAuV8wdqIYg8oeZSQ4ZkCk6DxWjjQQ3qcUGWhJcqml4oTv_6HcedJMmjO8x5aGDOof464fzyhPtSRmlYrj6z8PbN-o2AVX_-frht0NVqjDSCheAT-IrbtbuyPD-dBxyv8DRxmABSovnxYc37lbDe5GfkH4-4DFmJ1mIRRTlZ9UTpzLBXPzIR7miQN14i5lB1bcBSr6kNeVfbTlA3RtT_99N2W5-fSq48YguFOGP5Sm2Bmo9wdNNbVG0lU-5yjPVrfRoV9kDym9lY_47dSI69h4fjqL47nt8uxgVBXP2dXZzRfGWH3wgGKfrFCn4TY_m1AFJWlQlgfwez4iZCOxQEZgz3AKdjZo2JcE-w0PDjBJ0p0VsfE-VQmyLyIDB58uL-4VkOwyog15jlG9BFSQjZl3B-RAajB_Hbe61fl1TcaRBY9Sn0iFoQxIro-6cQdOln-ewE0gV8noWsn2UtEQAGUIunKJ9bqGjv0gsFaCCNfPKXTBAb1ew34o6exdWZ9yd9nhO23SUL72jLUp0uAi-AlUiq8UKlymtHJBsW97Hvnt_sAWadcVkdG_N7UPyBhDw7LztIlBj5K10BFhTlpz_DgHXgke6KJ1bP9Sq3Qo6_gbuGeRNkYov3-Ojw-Hf6G58cbEievvNi0WkRpY7WuiJX5g8ZjL1hyxKYUPmz_GJ-Lh856HsNaDkgJ-b4TeX0OwTZ_ku5fmx5rbEg30UkXfOjpASqpYBhTmMLoECgrY0m4I4jZWL3qJWqZ9ZWwNz4XeiZuc7wP33u78PrM6rBGv9jgeIbHDy91T84eA5-yIa64CZ4wy63v9QPvCsUsbkm8zVWdUrsypmTSFVEL_c5RUdTxEpx8FXp2GYASu6rKdWBIDb_skVKJ_XVHFmzAEoBTT4CXBc_ABg6LQIkPRqmFN-S4fseyp6kRLWs-Qwb90WrH0IF65w_kMYQd9tKt1CDFfr5v0-qYAjrcGu-S9AJy_Lo1Ju4xdyfFXe_NXo3y4zJzw/https://www.amazon.in/Sonos-Portable-Speaker-Bluetooth-24-Hour/dp/B0CHFQ8SWH/ref=sxbs_sbv_search_btf?aref=W01maVsksQ&content-id=amzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644%3Aamzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644&crid=63OSTSQTGQ1L&cv_ct_cx=Speaker&keywords=Speaker&pd_rd_i=B0CHFQ8SWH&pd_rd_r=b221706a-b2e6-4e6a-8a5b-443c8a2e4330&pd_rd_w=1Ujpm&pd_rd_wg=ZtQQN&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&qid=1797073621&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=speaker%2Caps%2C205&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+                          - generic [ref=f5e2167]:
+                            - generic [ref=f5e2168]: ₹44,999
+                            - generic [aria-hidden] [ref=f5e2169]: ₹44,999
+                      - generic [ref=f5e2173]:
+                        - generic [ref=f5e2174]: Save extra with No Cost EMI
+                        - generic [aria-hidden] [ref=f5e2175]: Save extra with No Cost EMI
+                    - generic [ref=f5e2176]: FREE delivery Wed, 16 Dec
+            - generic [ref=f5e2186]:
+              - generic "Related searches in Speaker" [ref=f5e2187]:
+                - heading "Related searches" [level=2] [ref=f5e2190]
+              - list [ref=f5e2192]:
+                - generic [ref=f5e2193]:
+                  - listitem [ref=f5e2194]:
+                    - link "speaker jbl" [ref=f5e2196] [cursor=pointer]:
+                      - /url: /s?k=speaker+jbl&ref=rsl_sug_0_0&pd_rd_w=abndG&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=ZtQQN&pd_rd_r=b221706a-b2e6-4e6a-8a5b-443c8a2e4330&qid=1797073621
+                  - listitem [ref=f5e2202]:
+                    - link "speaker box" [ref=f5e2204] [cursor=pointer]:
+                      - /url: /s?k=speaker+box&ref=rsl_sug_0_3&pd_rd_w=abndG&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=ZtQQN&pd_rd_r=b221706a-b2e6-4e6a-8a5b-443c8a2e4330&qid=1797073621
+                - generic [ref=f5e2210]:
+                  - listitem [ref=f5e2211]:
+                    - link "speakers for pc" [ref=f5e2213] [cursor=pointer]:
+                      - /url: /s?k=speakers+for+pc&ref=rsl_sug_0_1&pd_rd_w=abndG&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=ZtQQN&pd_rd_r=b221706a-b2e6-4e6a-8a5b-443c8a2e4330&qid=1797073621
+                  - listitem [ref=f5e2219]:
+                    - link "home theatre" [ref=f5e2221] [cursor=pointer]:
+                      - /url: /s?k=home+theatre&ref=rsl_sug_0_4&pd_rd_w=abndG&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=ZtQQN&pd_rd_r=b221706a-b2e6-4e6a-8a5b-443c8a2e4330&qid=1797073621
+                - generic [ref=f5e2227]:
+                  - listitem [ref=f5e2228]:
+                    - link "boat speakers" [ref=f5e2230] [cursor=pointer]:
+                      - /url: /s?k=boat+speakers&ref=rsl_sug_0_2&pd_rd_w=abndG&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=ZtQQN&pd_rd_r=b221706a-b2e6-4e6a-8a5b-443c8a2e4330&qid=1797073621
+                  - listitem [ref=f5e2236]:
+                    - link "speaker with mic" [ref=f5e2238] [cursor=pointer]:
+                      - /url: /s?k=speaker+with+mic&ref=rsl_sug_0_5&pd_rd_w=abndG&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=ZtQQN&pd_rd_r=b221706a-b2e6-4e6a-8a5b-443c8a2e4330&qid=1797073621
+            - navigation "pagination" [ref=f5e2246]:
+              - list [ref=f5e2248]:
+                - listitem [ref=f5e2249]:
+                  - button "Previous" [disabled] [ref=f5e2251]
+                - listitem [ref=f5e2254]:
+                  - button "Page 1" [ref=f5e2256]: "1"
+                - listitem [ref=f5e2257]:
+                  - button "Go to page 2" [ref=f5e2259] [cursor=pointer]: "2"
+                - listitem [ref=f5e2260]:
+                  - button "Go to page 3" [ref=f5e2262] [cursor=pointer]: "3"
+                - listitem [aria-hidden] [ref=f5e2263]:
+                  - img [aria-hidden] [ref=f5e2266]: ...
+                - listitem [ref=f5e2268]:
+                  - button "20" [disabled] [ref=f5e2270]
+                - listitem [ref=f5e2271]:
+                  - button "Go to next page, page 2" [ref=f5e2273] [cursor=pointer]: Next
+            - generic [ref=f5e2279]:
+              - generic [ref=f5e2280]:
+                - heading "Brands related to your search" [ref=f5e2281]
+                - button "Leave feedback on Sponsored ad" [ref=f5e2286] [cursor=pointer]: Sponsored
+              - list [ref=f5e2291]:
+                - listitem [ref=f5e2292]:
+                  - generic [ref=f5e2293]:
+                    - link [aria-hidden] [ref=f5e2294] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUMtu00AAVFseJTwU5VCkHCORQ6VN1uv1q8hCfoS8WufhNKi9WBt747hNbHd3k4YeckTiisQP8DNcuYD4Be6cEUp5SDCn0YxGM5pCuP_l8_ev90qPLSSNOsPTUw93m-PKjnR4MKVpsg4uTsbLVKR42Go20wjiowPj6rzfvXCP-ZiSltcDXF7etAbDhwirNazWNL0Gz3d9e7JvNUatxrDtl54W7keUX4osLz069YYNp9f02ucNt_x2p7C_dYKJmJYekAW5ydJakpafzTgBjIbZYkHTiIgkSwGnbJWEFHBKWDgDEzGt3KVp0PYO0WI5FwmYMJJGIGSUiGRFwe9GEBIWcZCTJBWUgTBLBU0FKp7YTiD3_ePAbfjdUa9f0Qo7sPjjzacP3z7eKRf_pLdD5JzPK08QhBJWDFXRFARVtNf2hkd7Tt857JWeu7bl5C_bQLM29tUvxNbGHqza6tq3_sXGjjf2YGNbtyQuF524sW52VqGVuDfLNTbR-93Cu92ZEDk_qtevr69rf4-pc5Exyus5iWlddbCiQ1cCimtbALuOAQzdNYBmQc2AhoEbBn5xGwgYnZq-HVgQSYoGkXSClYEHu4oLsQ4saCiSqstIGaNmx-n0znxfruZRwKIgn88iZorqjJMgZEESmQaUdIw1FaLqPA8IT1Ju2lCTX3m-gUZb7WpJ2WvTzym5pGwr8HkmzP8PrfIoD0gUxCxb5iaCEEkYIl2SEVSriUlyXiXb2fPJWCZKpMb-T2zs11M&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F6C4580D1-5DBA-4DC9-98D9-7A0790994E94%3Fstore_ref%3DSB_A02157021M45QN0K5D048-A095168325V2GJCJOYSS3%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D9018447602%26lp_asins%3DB073WNS92T%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20021402813206%26i%3Daps%26aref%3DlbV3a5d6gS&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=E3g3N&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=a0X7A&pd_rd_r=c522205f-920a-4dcf-9db9-9de1938d19aa
+                    - generic:
+                      - generic:
+                        - link [ref=f5e2295] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUMtu00AAVFseJTwU5VCkHCORQ6VN1uv1q8hCfoS8WufhNKi9WBt747hNbHd3k4YeckTiisQP8DNcuYD4Be6cEUp5SDCn0YxGM5pCuP_l8_ev90qPLSSNOsPTUw93m-PKjnR4MKVpsg4uTsbLVKR42Go20wjiowPj6rzfvXCP-ZiSltcDXF7etAbDhwirNazWNL0Gz3d9e7JvNUatxrDtl54W7keUX4osLz069YYNp9f02ucNt_x2p7C_dYKJmJYekAW5ydJakpafzTgBjIbZYkHTiIgkSwGnbJWEFHBKWDgDEzGt3KVp0PYO0WI5FwmYMJJGIGSUiGRFwe9GEBIWcZCTJBWUgTBLBU0FKp7YTiD3_ePAbfjdUa9f0Qo7sPjjzacP3z7eKRf_pLdD5JzPK08QhBJWDFXRFARVtNf2hkd7Tt857JWeu7bl5C_bQLM29tUvxNbGHqza6tq3_sXGjjf2YGNbtyQuF524sW52VqGVuDfLNTbR-93Cu92ZEDk_qtevr69rf4-pc5Exyus5iWlddbCiQ1cCimtbALuOAQzdNYBmQc2AhoEbBn5xGwgYnZq-HVgQSYoGkXSClYEHu4oLsQ4saCiSqstIGaNmx-n0znxfruZRwKIgn88iZorqjJMgZEESmQaUdIw1FaLqPA8IT1Ju2lCTX3m-gUZb7WpJ2WvTzym5pGwr8HkmzP8PrfIoD0gUxCxb5iaCEEkYIl2SEVSriUlyXiXb2fPJWCZKpMb-T2zs11M&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F6C4580D1-5DBA-4DC9-98D9-7A0790994E94%3Fstore_ref%3DSB_A02157021M45QN0K5D048-A095168325V2GJCJOYSS3%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D9018447602%26lp_asins%3DB073WNS92T%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20021402813206%26i%3Daps%26aref%3DlbV3a5d6gS&ref_=sbx_be_s_3psl_mbd_mb0_asin&pd_rd_w=E3g3N&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=a0X7A&pd_rd_r=c522205f-920a-4dcf-9db9-9de1938d19aa
+                          - img "Sponsored ad from Mackie. \"Your Search For Studio Monitors Ends Here.\" Shop Mackie." [ref=f5e2296]
+                        - generic:
+                          - link [aria-hidden]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUMtu00AAVFseJTwU5VCkHCORQ6VN1uv1q8hCfoS8WufhNKi9WBt747hNbHd3k4YeckTiisQP8DNcuYD4Be6cEUp5SDCn0YxGM5pCuP_l8_ev90qPLSSNOsPTUw93m-PKjnR4MKVpsg4uTsbLVKR42Go20wjiowPj6rzfvXCP-ZiSltcDXF7etAbDhwirNazWNL0Gz3d9e7JvNUatxrDtl54W7keUX4osLz069YYNp9f02ucNt_x2p7C_dYKJmJYekAW5ydJakpafzTgBjIbZYkHTiIgkSwGnbJWEFHBKWDgDEzGt3KVp0PYO0WI5FwmYMJJGIGSUiGRFwe9GEBIWcZCTJBWUgTBLBU0FKp7YTiD3_ePAbfjdUa9f0Qo7sPjjzacP3z7eKRf_pLdD5JzPK08QhBJWDFXRFARVtNf2hkd7Tt857JWeu7bl5C_bQLM29tUvxNbGHqza6tq3_sXGjjf2YGNbtyQuF524sW52VqGVuDfLNTbR-93Cu92ZEDk_qtevr69rf4-pc5Exyus5iWlddbCiQ1cCimtbALuOAQzdNYBmQc2AhoEbBn5xGwgYnZq-HVgQSYoGkXSClYEHu4oLsQ4saCiSqstIGaNmx-n0znxfruZRwKIgn88iZorqjJMgZEESmQaUdIw1FaLqPA8IT1Ju2lCTX3m-gUZb7WpJ2WvTzym5pGwr8HkmzP8PrfIoD0gUxCxb5iaCEEkYIl2SEVSriUlyXiXb2fPJWCZKpMb-T2zs11M&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F6C4580D1-5DBA-4DC9-98D9-7A0790994E94%3Fstore_ref%3DSB_A02157021M45QN0K5D048-A095168325V2GJCJOYSS3%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D9018447602%26lp_asins%3DB073WNS92T%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20021402813206%26i%3Daps%26aref%3DlbV3a5d6gS&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=E3g3N&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=a0X7A&pd_rd_r=c522205f-920a-4dcf-9db9-9de1938d19aa
+                          - generic:
+                            - generic:
+                              - link "Mackie" [ref=f5e2297] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUMtu00AAVFseJTwU5VCkHCORQ6VN1uv1q8hCfoS8WufhNKi9WBt747hNbHd3k4YeckTiisQP8DNcuYD4Be6cEUp5SDCn0YxGM5pCuP_l8_ev90qPLSSNOsPTUw93m-PKjnR4MKVpsg4uTsbLVKR42Go20wjiowPj6rzfvXCP-ZiSltcDXF7etAbDhwirNazWNL0Gz3d9e7JvNUatxrDtl54W7keUX4osLz069YYNp9f02ucNt_x2p7C_dYKJmJYekAW5ydJakpafzTgBjIbZYkHTiIgkSwGnbJWEFHBKWDgDEzGt3KVp0PYO0WI5FwmYMJJGIGSUiGRFwe9GEBIWcZCTJBWUgTBLBU0FKp7YTiD3_ePAbfjdUa9f0Qo7sPjjzacP3z7eKRf_pLdD5JzPK08QhBJWDFXRFARVtNf2hkd7Tt857JWeu7bl5C_bQLM29tUvxNbGHqza6tq3_sXGjjf2YGNbtyQuF524sW52VqGVuDfLNTbR-93Cu92ZEDk_qtevr69rf4-pc5Exyus5iWlddbCiQ1cCimtbALuOAQzdNYBmQc2AhoEbBn5xGwgYnZq-HVgQSYoGkXSClYEHu4oLsQ4saCiSqstIGaNmx-n0znxfruZRwKIgn88iZorqjJMgZEESmQaUdIw1FaLqPA8IT1Ju2lCTX3m-gUZb7WpJ2WvTzym5pGwr8HkmzP8PrfIoD0gUxCxb5iaCEEkYIl2SEVSriUlyXiXb2fPJWCZKpMb-T2zs11M&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F6C4580D1-5DBA-4DC9-98D9-7A0790994E94%3Fstore_ref%3DSB_A02157021M45QN0K5D048-A095168325V2GJCJOYSS3%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D9018447602%26lp_asins%3DB073WNS92T%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20021402813206%26i%3Daps%26aref%3DlbV3a5d6gS&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=E3g3N&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=a0X7A&pd_rd_r=c522205f-920a-4dcf-9db9-9de1938d19aa
+                                - img "Mackie" [ref=f5e2298]
+                              - link "Your Search For Studio Monitors Ends Here." [ref=f5e2299] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUMtu00AAVFseJTwU5VCkHCORQ6VN1uv1q8hCfoS8WufhNKi9WBt747hNbHd3k4YeckTiisQP8DNcuYD4Be6cEUp5SDCn0YxGM5pCuP_l8_ev90qPLSSNOsPTUw93m-PKjnR4MKVpsg4uTsbLVKR42Go20wjiowPj6rzfvXCP-ZiSltcDXF7etAbDhwirNazWNL0Gz3d9e7JvNUatxrDtl54W7keUX4osLz069YYNp9f02ucNt_x2p7C_dYKJmJYekAW5ydJakpafzTgBjIbZYkHTiIgkSwGnbJWEFHBKWDgDEzGt3KVp0PYO0WI5FwmYMJJGIGSUiGRFwe9GEBIWcZCTJBWUgTBLBU0FKp7YTiD3_ePAbfjdUa9f0Qo7sPjjzacP3z7eKRf_pLdD5JzPK08QhBJWDFXRFARVtNf2hkd7Tt857JWeu7bl5C_bQLM29tUvxNbGHqza6tq3_sXGjjf2YGNbtyQuF524sW52VqGVuDfLNTbR-93Cu92ZEDk_qtevr69rf4-pc5Exyus5iWlddbCiQ1cCimtbALuOAQzdNYBmQc2AhoEbBn5xGwgYnZq-HVgQSYoGkXSClYEHu4oLsQ4saCiSqstIGaNmx-n0znxfruZRwKIgn88iZorqjJMgZEESmQaUdIw1FaLqPA8IT1Ju2lCTX3m-gUZb7WpJ2WvTzym5pGwr8HkmzP8PrfIoD0gUxCxb5iaCEEkYIl2SEVSriUlyXiXb2fPJWCZKpMb-T2zs11M&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F6C4580D1-5DBA-4DC9-98D9-7A0790994E94%3Fstore_ref%3DSB_A02157021M45QN0K5D048-A095168325V2GJCJOYSS3%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D9018447602%26lp_asins%3DB073WNS92T%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20021402813206%26i%3Daps%26aref%3DlbV3a5d6gS&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=E3g3N&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=a0X7A&pd_rd_r=c522205f-920a-4dcf-9db9-9de1938d19aa
+                                - generic [ref=f5e2300]:
+                                  - generic [ref=f5e2301]: Your Search For Studio Monitors Ends Here.
+                                  - generic [aria-hidden] [ref=f5e2302]: Your Search For Studio Monitors Ends Here.
+                              - link "Shop Mackie" [ref=f5e2303] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUMtu00AAVFseJTwU5VCkHCORQ6VN1uv1q8hCfoS8WufhNKi9WBt747hNbHd3k4YeckTiisQP8DNcuYD4Be6cEUp5SDCn0YxGM5pCuP_l8_ev90qPLSSNOsPTUw93m-PKjnR4MKVpsg4uTsbLVKR42Go20wjiowPj6rzfvXCP-ZiSltcDXF7etAbDhwirNazWNL0Gz3d9e7JvNUatxrDtl54W7keUX4osLz069YYNp9f02ucNt_x2p7C_dYKJmJYekAW5ydJakpafzTgBjIbZYkHTiIgkSwGnbJWEFHBKWDgDEzGt3KVp0PYO0WI5FwmYMJJGIGSUiGRFwe9GEBIWcZCTJBWUgTBLBU0FKp7YTiD3_ePAbfjdUa9f0Qo7sPjjzacP3z7eKRf_pLdD5JzPK08QhBJWDFXRFARVtNf2hkd7Tt857JWeu7bl5C_bQLM29tUvxNbGHqza6tq3_sXGjjf2YGNbtyQuF524sW52VqGVuDfLNTbR-93Cu92ZEDk_qtevr69rf4-pc5Exyus5iWlddbCiQ1cCimtbALuOAQzdNYBmQc2AhoEbBn5xGwgYnZq-HVgQSYoGkXSClYEHu4oLsQ4saCiSqstIGaNmx-n0znxfruZRwKIgn88iZorqjJMgZEESmQaUdIw1FaLqPA8IT1Ju2lCTX3m-gUZb7WpJ2WvTzym5pGwr8HkmzP8PrfIoD0gUxCxb5iaCEEkYIl2SEVSriUlyXiXb2fPJWCZKpMb-T2zs11M&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F6C4580D1-5DBA-4DC9-98D9-7A0790994E94%3Fstore_ref%3DSB_A02157021M45QN0K5D048-A095168325V2GJCJOYSS3%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D9018447602%26lp_asins%3DB073WNS92T%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20021402813206%26i%3Daps%26aref%3DlbV3a5d6gS&ref_=sbx_be_s_3psl_mbd_mb0_cta&pd_rd_w=E3g3N&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=a0X7A&pd_rd_r=c522205f-920a-4dcf-9db9-9de1938d19aa
+                                - generic [ref=f5e2306]:
+                                  - text: Shop
+                                  - generic [ref=f5e2307]: Mackie
+                - listitem [ref=f5e2310]:
+                  - generic [ref=f5e2311]:
+                    - link [aria-hidden] [ref=f5e2312] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUMtu2kAAVBK1TWmrIg6pxBGpHKIurN8mlVV5bSCQBIgNJOFiLfYCbsBedpdHckC59tJTpf5IvqL3Vv2QfkBF-pDaOY1mNJrRZML9b19_fH-ce2HLUrfp9Xot9aTeL-xIhwcjksTr4P1Zf5GIRPWO6_UkgurRQXfVs2-GFM674bx3OV_3z0rLY9t7Jqt6SdVLhlmCg10fDfftave46jX83KvMk4jwa5HS3PNey6s67XqrMai6-Q87mf2tEwzFKPcUz_BtmpTiJP96wjFgJExnM5JEWMRpAjhhyzgkgBPMwgkYilHhEUmCRutQni2mIgZDhpMIhIxgES8J-N0IQswiDiiOE0EYCNNEkETI2TPkBErHPw3cqn_SbXcKZmZHyt7f3X38cu_ms3_S2yEK5dPCSwVCqCuyrCk6rCi6vNdoeUd7Tsc5bOfeush2aK0BDHuD5r8wtjfofNnQ1779LzZovEHnG2Q_kHE-64yr63pzGdqxe7tYq5b8eTfzaXciBOVH5fJqtSr9fabMRcoIL1M8JmVVs11oqCpwnZoJVF02AaogCcg1x5RkyTShqb17CASMjCwfBTaUFMlQVHSqNa8Mrd26aPeADXW5YhhQ7l509Pqg329eGnaRRgGLAjqdRMwSxQnHQciCOLJgcUoDzOOEWwi6XsfxtP7JGwRrev-8onXcrT1fEHZj-ZTga8K2Ap-mwvr_0iKPaICjYMzSBbUUCCVVk4wKNAyoqMXYwpQX8XZ4s-kpztV6Vhn8BI-V2Qk&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F45AD0744-DCF8-4628-B9B1-2FC812188085%3Fstore_ref%3DSB_A0131734BL5JY75ONWOU-A06297702TWP6GZVVJX7A%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DRPCR5VK%2CB0F6VQ95PD%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300145179077034%26i%3Daps%26aref%3DJJR3CYxm9Z&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=E3g3N&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=a0X7A&pd_rd_r=c522205f-920a-4dcf-9db9-9de1938d19aa
+                    - generic:
+                      - generic:
+                        - link [ref=f5e2313] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUMtu2kAAVBK1TWmrIg6pxBGpHKIurN8mlVV5bSCQBIgNJOFiLfYCbsBedpdHckC59tJTpf5IvqL3Vv2QfkBF-pDaOY1mNJrRZML9b19_fH-ce2HLUrfp9Xot9aTeL-xIhwcjksTr4P1Zf5GIRPWO6_UkgurRQXfVs2-GFM674bx3OV_3z0rLY9t7Jqt6SdVLhlmCg10fDfftave46jX83KvMk4jwa5HS3PNey6s67XqrMai6-Q87mf2tEwzFKPcUz_BtmpTiJP96wjFgJExnM5JEWMRpAjhhyzgkgBPMwgkYilHhEUmCRutQni2mIgZDhpMIhIxgES8J-N0IQswiDiiOE0EYCNNEkETI2TPkBErHPw3cqn_SbXcKZmZHyt7f3X38cu_ms3_S2yEK5dPCSwVCqCuyrCk6rCi6vNdoeUd7Tsc5bOfeush2aK0BDHuD5r8wtjfofNnQ1779LzZovEHnG2Q_kHE-64yr63pzGdqxe7tYq5b8eTfzaXciBOVH5fJqtSr9fabMRcoIL1M8JmVVs11oqCpwnZoJVF02AaogCcg1x5RkyTShqb17CASMjCwfBTaUFMlQVHSqNa8Mrd26aPeADXW5YhhQ7l509Pqg329eGnaRRgGLAjqdRMwSxQnHQciCOLJgcUoDzOOEWwi6XsfxtP7JGwRrev-8onXcrT1fEHZj-ZTga8K2Ap-mwvr_0iKPaICjYMzSBbUUCCVVk4wKNAyoqMXYwpQX8XZ4s-kpztV6Vhn8BI-V2Qk&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F45AD0744-DCF8-4628-B9B1-2FC812188085%3Fstore_ref%3DSB_A0131734BL5JY75ONWOU-A06297702TWP6GZVVJX7A%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DRPCR5VK%2CB0F6VQ95PD%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300145179077034%26i%3Daps%26aref%3DJJR3CYxm9Z&ref_=sbx_be_s_3psl_mbd_mb1_asin&pd_rd_w=E3g3N&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=a0X7A&pd_rd_r=c522205f-920a-4dcf-9db9-9de1938d19aa
+                          - img "Sponsored ad from Wembley. \"Sing away boredom with our karaoke range.\" Shop Wembley." [ref=f5e2314]
+                        - generic:
+                          - link [aria-hidden]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUMtu2kAAVBK1TWmrIg6pxBGpHKIurN8mlVV5bSCQBIgNJOFiLfYCbsBedpdHckC59tJTpf5IvqL3Vv2QfkBF-pDaOY1mNJrRZML9b19_fH-ce2HLUrfp9Xot9aTeL-xIhwcjksTr4P1Zf5GIRPWO6_UkgurRQXfVs2-GFM674bx3OV_3z0rLY9t7Jqt6SdVLhlmCg10fDfftave46jX83KvMk4jwa5HS3PNey6s67XqrMai6-Q87mf2tEwzFKPcUz_BtmpTiJP96wjFgJExnM5JEWMRpAjhhyzgkgBPMwgkYilHhEUmCRutQni2mIgZDhpMIhIxgES8J-N0IQswiDiiOE0EYCNNEkETI2TPkBErHPw3cqn_SbXcKZmZHyt7f3X38cu_ms3_S2yEK5dPCSwVCqCuyrCk6rCi6vNdoeUd7Tsc5bOfeush2aK0BDHuD5r8wtjfofNnQ1779LzZovEHnG2Q_kHE-64yr63pzGdqxe7tYq5b8eTfzaXciBOVH5fJqtSr9fabMRcoIL1M8JmVVs11oqCpwnZoJVF02AaogCcg1x5RkyTShqb17CASMjCwfBTaUFMlQVHSqNa8Mrd26aPeADXW5YhhQ7l509Pqg329eGnaRRgGLAjqdRMwSxQnHQciCOLJgcUoDzOOEWwi6XsfxtP7JGwRrev-8onXcrT1fEHZj-ZTga8K2Ap-mwvr_0iKPaICjYMzSBbUUCCVVk4wKNAyoqMXYwpQX8XZ4s-kpztV6Vhn8BI-V2Qk&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F45AD0744-DCF8-4628-B9B1-2FC812188085%3Fstore_ref%3DSB_A0131734BL5JY75ONWOU-A06297702TWP6GZVVJX7A%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DRPCR5VK%2CB0F6VQ95PD%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300145179077034%26i%3Daps%26aref%3DJJR3CYxm9Z&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=E3g3N&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=a0X7A&pd_rd_r=c522205f-920a-4dcf-9db9-9de1938d19aa
+                          - generic:
+                            - generic:
+                              - link "Wembley" [ref=f5e2315] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUMtu2kAAVBK1TWmrIg6pxBGpHKIurN8mlVV5bSCQBIgNJOFiLfYCbsBedpdHckC59tJTpf5IvqL3Vv2QfkBF-pDaOY1mNJrRZML9b19_fH-ce2HLUrfp9Xot9aTeL-xIhwcjksTr4P1Zf5GIRPWO6_UkgurRQXfVs2-GFM674bx3OV_3z0rLY9t7Jqt6SdVLhlmCg10fDfftave46jX83KvMk4jwa5HS3PNey6s67XqrMai6-Q87mf2tEwzFKPcUz_BtmpTiJP96wjFgJExnM5JEWMRpAjhhyzgkgBPMwgkYilHhEUmCRutQni2mIgZDhpMIhIxgES8J-N0IQswiDiiOE0EYCNNEkETI2TPkBErHPw3cqn_SbXcKZmZHyt7f3X38cu_ms3_S2yEK5dPCSwVCqCuyrCk6rCi6vNdoeUd7Tsc5bOfeush2aK0BDHuD5r8wtjfofNnQ1779LzZovEHnG2Q_kHE-64yr63pzGdqxe7tYq5b8eTfzaXciBOVH5fJqtSr9fabMRcoIL1M8JmVVs11oqCpwnZoJVF02AaogCcg1x5RkyTShqb17CASMjCwfBTaUFMlQVHSqNa8Mrd26aPeADXW5YhhQ7l509Pqg329eGnaRRgGLAjqdRMwSxQnHQciCOLJgcUoDzOOEWwi6XsfxtP7JGwRrev-8onXcrT1fEHZj-ZTga8K2Ap-mwvr_0iKPaICjYMzSBbUUCCVVk4wKNAyoqMXYwpQX8XZ4s-kpztV6Vhn8BI-V2Qk&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F45AD0744-DCF8-4628-B9B1-2FC812188085%3Fstore_ref%3DSB_A0131734BL5JY75ONWOU-A06297702TWP6GZVVJX7A%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DRPCR5VK%2CB0F6VQ95PD%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300145179077034%26i%3Daps%26aref%3DJJR3CYxm9Z&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=E3g3N&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=a0X7A&pd_rd_r=c522205f-920a-4dcf-9db9-9de1938d19aa
+                                - img "Wembley" [ref=f5e2316]
+                              - link "Sing away boredom with our karaoke range" [ref=f5e2317] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUMtu2kAAVBK1TWmrIg6pxBGpHKIurN8mlVV5bSCQBIgNJOFiLfYCbsBedpdHckC59tJTpf5IvqL3Vv2QfkBF-pDaOY1mNJrRZML9b19_fH-ce2HLUrfp9Xot9aTeL-xIhwcjksTr4P1Zf5GIRPWO6_UkgurRQXfVs2-GFM674bx3OV_3z0rLY9t7Jqt6SdVLhlmCg10fDfftave46jX83KvMk4jwa5HS3PNey6s67XqrMai6-Q87mf2tEwzFKPcUz_BtmpTiJP96wjFgJExnM5JEWMRpAjhhyzgkgBPMwgkYilHhEUmCRutQni2mIgZDhpMIhIxgES8J-N0IQswiDiiOE0EYCNNEkETI2TPkBErHPw3cqn_SbXcKZmZHyt7f3X38cu_ms3_S2yEK5dPCSwVCqCuyrCk6rCi6vNdoeUd7Tsc5bOfeush2aK0BDHuD5r8wtjfofNnQ1779LzZovEHnG2Q_kHE-64yr63pzGdqxe7tYq5b8eTfzaXciBOVH5fJqtSr9fabMRcoIL1M8JmVVs11oqCpwnZoJVF02AaogCcg1x5RkyTShqb17CASMjCwfBTaUFMlQVHSqNa8Mrd26aPeADXW5YhhQ7l509Pqg329eGnaRRgGLAjqdRMwSxQnHQciCOLJgcUoDzOOEWwi6XsfxtP7JGwRrev-8onXcrT1fEHZj-ZTga8K2Ap-mwvr_0iKPaICjYMzSBbUUCCVVk4wKNAyoqMXYwpQX8XZ4s-kpztV6Vhn8BI-V2Qk&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F45AD0744-DCF8-4628-B9B1-2FC812188085%3Fstore_ref%3DSB_A0131734BL5JY75ONWOU-A06297702TWP6GZVVJX7A%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DRPCR5VK%2CB0F6VQ95PD%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300145179077034%26i%3Daps%26aref%3DJJR3CYxm9Z&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=E3g3N&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=a0X7A&pd_rd_r=c522205f-920a-4dcf-9db9-9de1938d19aa
+                                - generic [ref=f5e2318]:
+                                  - generic [ref=f5e2319]: Sing away boredom with our karaoke range
+                                  - generic [aria-hidden] [ref=f5e2320]: Sing away boredom with our karaoke range
+                              - link "Shop Wembley" [ref=f5e2321] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdUMtu2kAAVBK1TWmrIg6pxBGpHKIurN8mlVV5bSCQBIgNJOFiLfYCbsBedpdHckC59tJTpf5IvqL3Vv2QfkBF-pDaOY1mNJrRZML9b19_fH-ce2HLUrfp9Xot9aTeL-xIhwcjksTr4P1Zf5GIRPWO6_UkgurRQXfVs2-GFM674bx3OV_3z0rLY9t7Jqt6SdVLhlmCg10fDfftave46jX83KvMk4jwa5HS3PNey6s67XqrMai6-Q87mf2tEwzFKPcUz_BtmpTiJP96wjFgJExnM5JEWMRpAjhhyzgkgBPMwgkYilHhEUmCRutQni2mIgZDhpMIhIxgES8J-N0IQswiDiiOE0EYCNNEkETI2TPkBErHPw3cqn_SbXcKZmZHyt7f3X38cu_ms3_S2yEK5dPCSwVCqCuyrCk6rCi6vNdoeUd7Tsc5bOfeush2aK0BDHuD5r8wtjfofNnQ1779LzZovEHnG2Q_kHE-64yr63pzGdqxe7tYq5b8eTfzaXciBOVH5fJqtSr9fabMRcoIL1M8JmVVs11oqCpwnZoJVF02AaogCcg1x5RkyTShqb17CASMjCwfBTaUFMlQVHSqNa8Mrd26aPeADXW5YhhQ7l509Pqg329eGnaRRgGLAjqdRMwSxQnHQciCOLJgcUoDzOOEWwi6XsfxtP7JGwRrev-8onXcrT1fEHZj-ZTga8K2Ap-mwvr_0iKPaICjYMzSBbUUCCVVk4wKNAyoqMXYwpQX8XZ4s-kpztV6Vhn8BI-V2Qk&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F45AD0744-DCF8-4628-B9B1-2FC812188085%3Fstore_ref%3DSB_A0131734BL5JY75ONWOU-A06297702TWP6GZVVJX7A%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0DRPCR5VK%2CB0F6VQ95PD%26lp_query%3DSpeaker%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300145179077034%26i%3Daps%26aref%3DJJR3CYxm9Z&ref_=sbx_be_s_3psl_mbd_mb1_cta&pd_rd_w=E3g3N&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=VKC3V8PXSVQ88S91NJ0J&pd_rd_wg=a0X7A&pd_rd_r=c522205f-920a-4dcf-9db9-9de1938d19aa
+                                - generic [ref=f5e2324]:
+                                  - text: Shop
+                                  - generic [ref=f5e2325]: Wembley
+            - generic [ref=f5e2333]:
+              - heading "Need help?" [level=2] [ref=f5e2336]
+              - generic [ref=f5e2337]:
+                - link "Visit the help section" [ref=f5e2338] [cursor=pointer]:
+                  - /url: /gp/help/customer/display.html?nodeId=201889520
+                - text: or
+                - link "contact us" [ref=f5e2339] [cursor=pointer]:
+                  - /url: /gp/help/customer/contact-us
+          - link "Go back to filtering menu" [ref=f5e2340] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForFilterOptions"
+        - dialog "Filters" [ref=f5e2341]:
+          - generic [ref=f5e2342]:
+            - link "Skip to main search results" [ref=f5e2343] [cursor=pointer]:
+              - /url: "#s-skipLinkTargetForMainSearchResults"
+            - generic [ref=f5e2349]:
+              - group [ref=f5e2350]:
+                - heading "Popular Shopping Ideas" [level=2] [ref=f5e2351]
+                - list [ref=f5e2352]:
+                  - listitem [ref=f5e2353]:
+                    - link "Bass" [ref=f5e2355] [cursor=pointer]:
+                      - /url: /s?k=speaker+sony+bass&ref=sr_nr_p_rag_integrated_qb_0
+                  - listitem [ref=f5e2356]:
+                    - link "Party" [ref=f5e2358] [cursor=pointer]:
+                      - /url: /s?k=party+speaker&ref=sr_nr_p_rag_integrated_qb_1
+                  - listitem [ref=f5e2359]:
+                    - link "Mini" [ref=f5e2361] [cursor=pointer]:
+                      - /url: /s?k=tiny+speaker&ref=sr_nr_p_rag_integrated_qb_2
+                  - listitem [ref=f5e2362]:
+                    - link "Computer" [ref=f5e2364] [cursor=pointer]:
+                      - /url: /s?k=computer+speaker&ref=sr_nr_p_rag_integrated_qb_3
+              - separator [aria-hidden] [ref=f5e2365]
+              - group [ref=f5e2366]:
+                - heading "Delivery Day" [level=2] [ref=f5e2367]
+                - list "Delivery Day" [ref=f5e2368]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2369]:
+                    - link "Apply the filter Get It by Tomorrow to narrow results" [ref=f5e2371] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_90%3A6741118031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6741116031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_90_1&ds=v1%3AzxY%2B4ojLMhhp2PBPPC3%2FkGmbFwQXTallLym1jVN1aQk
+                      - checkbox [aria-hidden] [ref=f5e2374]
+                      - text: Get It by Tomorrow
+                  - listitem "Popular Shopping Ideas" [ref=f5e2376]:
+                    - link "Apply the filter Get It in 2 Days to narrow results" [ref=f5e2378] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_90%3A20912642031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6741116031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_90_2&ds=v1%3AQwj2CDzZNGCLF%2BfR2qyqJ%2BHZ9OmtpfvyUD3e9UUULB0
+                      - checkbox [aria-hidden] [ref=f5e2381]
+                      - text: Get It in 2 Days
+                - heading "Eligible for Free Delivery" [level=2] [ref=f5e2383]
+                - list "Eligible for Free Delivery" [ref=f5e2384]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2385]:
+                    - link "Apply the filter Free Shipping to narrow results" [ref=f5e2387] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=205563694031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AycXD7ojQ7PJKDd8GM0OCNvADtTffKKDD3LXbf%2BlR7Js
+                      - checkbox [aria-hidden] [ref=f5e2390]
+                      - text: Free Shipping
+                      - generic [ref=f5e2392]: Get FREE Shipping on eligible orders shipped by Amazon
+              - group [ref=f5e2393]:
+                - heading "Customer Reviews" [level=2] [ref=f5e2394]
+                - list "Customer Reviews" [ref=f5e2395]:
+                  - listitem [ref=f5e2396]:
+                    - link "Apply the filter 4 Stars & Up to narrow results" [ref=f5e2399] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_72%3A1318476031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1318475031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_72_1&ds=v1%3AqGfQpz8tEKtgEvbCB0BYQ6%2BobdjDU6arobxZ4ae3r6M
+                      - generic [ref=f5e2400]: 4 Stars
+                      - text: "& Up"
+              - group [ref=f5e2402]:
+                - heading "Brands" [level=2] [ref=f5e2403]
+                - list "Brands" [ref=f5e2404]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2405]:
+                    - link "Apply the filter JBL to narrow results" [ref=f5e2407] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_123%3A233043&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=91049095031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_123_1&ds=v1%3AG0jQ4KaNXxCFQwI00iO8ClCJf2OY%2BbcJLczjr8IFX%2Fw
+                      - checkbox [aria-hidden] [ref=f5e2410]
+                      - text: JBL
+                  - listitem "Popular Shopping Ideas" [ref=f5e2412]:
+                    - link "Apply the filter boAt to narrow results" [ref=f5e2414] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_123%3A214020&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=91049095031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_123_2&ds=v1%3AmRtClrs68h3PEj8mxpK6x4N6k9XZmeSC1F62Mn%2FNEvY
+                      - checkbox [aria-hidden] [ref=f5e2417]
+                      - text: boAt
+                  - listitem "Popular Shopping Ideas" [ref=f5e2419]:
+                    - link "Apply the filter Bose to narrow results" [ref=f5e2421] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_123%3A264616&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=91049095031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_123_3&ds=v1%3ApqUzXGsoNVjn4py1w%2B2880R7kOZR5Px4gzt0PaO6V%2Fw
+                      - checkbox [aria-hidden] [ref=f5e2424]
+                      - text: Bose
+                  - listitem "Popular Shopping Ideas" [ref=f5e2426]:
+                    - link "Apply the filter Sony to narrow results" [ref=f5e2428] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_123%3A237204&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=91049095031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_123_4&ds=v1%3A0nJw5cwoRMd2Rm3hVxYyw6kpfn1suMY%2FmQ6WxLI8otM
+                      - checkbox [aria-hidden] [ref=f5e2431]
+                      - text: Sony
+                  - listitem "Popular Shopping Ideas" [ref=f5e2433]:
+                    - link "Apply the filter ZEBRONICS to narrow results" [ref=f5e2435] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_123%3A396324&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=91049095031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_123_5&ds=v1%3ATzufRS5WEf2%2FdM4wtCO7eXAP7vTfW%2FMDNlQjLVSdIng
+                      - checkbox [aria-hidden] [ref=f5e2438]
+                      - text: ZEBRONICS
+                  - listitem "Popular Shopping Ideas" [ref=f5e2440]:
+                    - link "Apply the filter Portronics to narrow results" [ref=f5e2442] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_123%3A415162&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=91049095031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_123_6&ds=v1%3AgFm8Fsr3MbS5HiQb0BlECvF5RMSBehimLBX5d0dNpiU
+                      - checkbox [aria-hidden] [ref=f5e2445]
+                      - text: Portronics
+                  - listitem "Popular Shopping Ideas" [ref=f5e2447]:
+                    - link "Apply the filter PHILIPS to narrow results" [ref=f5e2449] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_123%3A195698&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=91049095031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_123_7&ds=v1%3AbWzZ6K8uiGUBvYbPN1qWDFTSwwWOs7474vCbuXnbUqo
+                      - checkbox [aria-hidden] [ref=f5e2452]
+                      - text: PHILIPS
+                  - listitem [ref=f5e2454]:
+                    - button "See more, Brands" [ref=f5e2457] [cursor=pointer]: See more
+              - group [ref=f5e2459]:
+                - generic [ref=f5e2460]:
+                  - generic [ref=f5e2461]: Price
+                  - generic [ref=f5e2464]:
+                    - generic [ref=f5e2465]:
+                      - generic [ref=f5e2466]: ₹88
+                      - generic [aria-hidden] [ref=f5e2467]: –
+                      - generic [ref=f5e2468]: ₹250,000+
+                    - generic [ref=f5e2471]:
+                      - generic:
+                        - slider "Minimum price": "0"
+                      - generic [ref=f5e2472]:
+                        - slider "Maximum price": "190"
+                - list [ref=f5e2473]:
+                  - listitem [ref=f5e2474]:
+                    - link "Up to ₹600" [ref=f5e2476] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_36%3A-60000&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1318502031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_36_1&ds=v1%3Aeyef2krM6v0NTX47q%2FAOz9yCkoaELJuEKXAV4RpERXg
+                  - listitem [ref=f5e2477]:
+                    - link "₹600 - ₹1,000" [ref=f5e2479] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_36%3A60000-100000&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1318502031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_36_2&ds=v1%3A3Nz4hGNq%2FTJieQMOQjsG0cSWdBumCFciiIia99CaU%2Bc
+                  - listitem [ref=f5e2480]:
+                    - link "₹1,000 - ₹4,800" [ref=f5e2482] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_36%3A100000-480000&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1318502031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_36_3&ds=v1%3AF%2BWV1vEqpHfCjy09qWzzprYBGSmiWxk3XY97PVGcVus
+                  - listitem [ref=f5e2483]:
+                    - link "Over ₹4,800" [ref=f5e2485] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_36%3A480000-&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1318502031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_36_4&ds=v1%3ARdAsvQaSoIU4JiihH81i6pSHF0u1S18wu78HoX7bID4
+                - heading "Deals & Discounts" [level=2] [ref=f5e2486]
+                - list "Deals & Discounts" [ref=f5e2487]:
+                  - listitem [ref=f5e2488]:
+                    - link "All Discounts" [ref=f5e2490] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_deal_type%3A26921226031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=26921223031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_deal_type_1&ds=v1%3AXU%2Bt80mpR37iVVnk3dGjBIsh2y5YpSjj3QCxjfU8x5Q
+                  - listitem [ref=f5e2491]:
+                    - link "Buy More, Save More" [ref=f5e2493] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_deal_type%3A210770213031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=26921223031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_deal_type_2&ds=v1%3AMTFp4TzBcFcZ4QWsALw5DFRpi5w3G5uU5Og%2BlZ3MFA4
+                  - listitem [ref=f5e2494]:
+                    - link "Coupons" [ref=f5e2496] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_deal_type%3A210770212031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=26921223031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_deal_type_3&ds=v1%3Arbx7v3UtFrw5W7%2BjpvgXg3c%2BcScBGVlBf8mopL78Kcs
+                  - listitem [ref=f5e2497]:
+                    - link "Today's Deals" [ref=f5e2499] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_deal_type%3A26921224031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=26921223031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_deal_type_4&ds=v1%3A7u4ffmvLdAe0viOZGTF13GzqjGJM8jDGQkCJn%2FTuWnE
+              - group [ref=f5e2500]:
+                - heading "Discount" [level=2] [ref=f5e2501]
+                - list "Discount" [ref=f5e2502]:
+                  - listitem [ref=f5e2503]:
+                    - link "10% Off or more" [ref=f5e2505] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_pct-off-with-tax%3A2665399031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=2665398031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3AMSnwDD%2FgBaT5TvsPPbpSPc4s0dOh0odmWnaRAcOiKRE
+                  - listitem [ref=f5e2506]:
+                    - link "25% Off or more" [ref=f5e2508] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_pct-off-with-tax%3A2665400031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=2665398031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_pct-off-with-tax_2&ds=v1%3AaAYtUOKTy1xTHDScf5B84mSibvb46LLPF8gcUDnXN6k
+                  - listitem [ref=f5e2509]:
+                    - link "35% Off or more" [ref=f5e2511] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_pct-off-with-tax%3A2665402031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=2665398031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_pct-off-with-tax_3&ds=v1%3AWpz583uhuKNdW1Dd6teV%2BcYWbe44xXhNXreqc25FvwQ
+                  - listitem [ref=f5e2512]:
+                    - link "50% Off or more" [ref=f5e2514] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_pct-off-with-tax%3A2665401031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=2665398031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_pct-off-with-tax_4&ds=v1%3AgHVuEovhmET6rD3zUxvlP0s3UISm0ZQxKnlBXFKJNfU
+                  - listitem [ref=f5e2515]:
+                    - link "60% Off or more" [ref=f5e2517] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_pct-off-with-tax%3A27060456031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=2665398031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_pct-off-with-tax_5&ds=v1%3Aj6z2UldRUx9wQm%2BTKVE3z5Fc2b8FZj1qUP%2F8S%2FpGXKg
+                  - listitem [ref=f5e2518]:
+                    - link "70% Off or more" [ref=f5e2520] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_pct-off-with-tax%3A27060457031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=2665398031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_pct-off-with-tax_6&ds=v1%3AmuWzbnTkJtsTby0pU58%2Biy75oVwttjRoNAuoCJIpAbc
+              - group [ref=f5e2521]:
+                - heading "Material" [level=2] [ref=f5e2522]
+                - list "Material" [ref=f5e2523]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2524]:
+                    - link "Apply the filter Acrylonitrile Butadiene Styrene (ABS) to narrow results" [ref=f5e2526] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015529621111%3A100694705031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100694615031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015529621111_1&ds=v1%3AALnKIE3QTvkQRz2iWephxlaLCeF9h6FnDJQHboQpXw8
+                      - checkbox [aria-hidden] [ref=f5e2529]
+                      - text: Acrylonitrile Butadiene Styrene (ABS)
+                  - listitem "Popular Shopping Ideas" [ref=f5e2531]:
+                    - link "Apply the filter Aluminum to narrow results" [ref=f5e2533] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015529621111%3A100694704031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100694615031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015529621111_2&ds=v1%3AuyN%2BHWKWeErCxOpiGUcIbAEey3IeqqWIZQtiGPff6m4
+                      - checkbox [aria-hidden] [ref=f5e2536]
+                      - text: Aluminum
+                  - listitem "Popular Shopping Ideas" [ref=f5e2538]:
+                    - link "Apply the filter Metal to narrow results" [ref=f5e2540] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015529621111%3A100694706031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100694615031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015529621111_3&ds=v1%3AQNoIA%2B3tucbSsZDvoIEgwS5Mhca2EzT3AVEdCjat69E
+                      - checkbox [aria-hidden] [ref=f5e2543]
+                      - text: Metal
+                  - listitem "Popular Shopping Ideas" [ref=f5e2545]:
+                    - link "Apply the filter Plastic to narrow results" [ref=f5e2547] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015529621111%3A100694702031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100694615031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015529621111_4&ds=v1%3AiGaUxmYf9jYR%2FaXHDRfwKGfnalXTlODFFg8KoyRk8To
+                      - checkbox [aria-hidden] [ref=f5e2550]
+                      - text: Plastic
+                  - listitem "Popular Shopping Ideas" [ref=f5e2552]:
+                    - link "Apply the filter Polycarbonate (PC) to narrow results" [ref=f5e2554] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015529621111%3A100694699031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100694615031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015529621111_5&ds=v1%3AIRBtljDZfqvQuqywor9vUcKgNomDeofssGS%2Bj3b5Dp4
+                      - checkbox [aria-hidden] [ref=f5e2557]
+                      - text: Polycarbonate (PC)
+                  - listitem "Popular Shopping Ideas" [ref=f5e2559]:
+                    - link "Apply the filter Thermoplastic Polyurethane (TPU) to narrow results" [ref=f5e2561] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015529621111%3A100694703031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100694615031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015529621111_6&ds=v1%3ATBsptqanaMXIVoiNFaQzSXfMdlAW1k0jLNlrQkoFf9E
+                      - checkbox [aria-hidden] [ref=f5e2564]
+                      - text: Thermoplastic Polyurethane (TPU)
+                  - listitem "Popular Shopping Ideas" [ref=f5e2566]:
+                    - link "Apply the filter Wood to narrow results" [ref=f5e2568] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015529621111%3A100694700031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100694615031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015529621111_7&ds=v1%3AbcP5fpFsziljm1FPNzMF72kZeUnZU%2B4l2S1YBR1Bfmg
+                      - checkbox [aria-hidden] [ref=f5e2571]
+                      - text: Wood
+              - group [ref=f5e2573]:
+                - heading "Colour" [level=2] [ref=f5e2574]
+                - list "Colour" [ref=f5e2575]:
+                  - listitem [ref=f5e2576]:
+                    - generic:
+                      - link "Apply the filter Beige to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631643031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_1&ds=v1%3AdrYRJfs5MXUwdTbMI1Dk8SW3pHX6dTYkkNqWXzfHHaw
+                        - generic [ref=f5e2577] [cursor=pointer]
+                  - listitem [ref=f5e2578]:
+                    - generic:
+                      - link "Apply the filter Black to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631644031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_2&ds=v1%3AiaVVaV3su2W35HruKN1yncQkmLlasTsJoLx6w%2BzFMWg
+                        - generic [ref=f5e2579] [cursor=pointer]
+                  - listitem [ref=f5e2580]:
+                    - generic:
+                      - link "Apply the filter Blue to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631645031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_3&ds=v1%3AODdCDW%2B7Gk%2F3qo%2F7iluHRyBGiJ5wXKwWsZ1OCVuM0S8
+                        - generic [ref=f5e2581] [cursor=pointer]
+                  - listitem [ref=f5e2582]:
+                    - generic:
+                      - link "Apply the filter Brown to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631646031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_4&ds=v1%3ADM2qxZqQNU0lCaICqKSmwwMi3OnPmjbrVbZKZmjNPWE
+                        - generic [ref=f5e2583] [cursor=pointer]
+                  - listitem [ref=f5e2584]:
+                    - generic:
+                      - link "Apply the filter Gold to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631647031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_5&ds=v1%3A8rENOf3wxBmYPSD62WcbebSMxeozTAt5SKpE5T5cjdc
+                        - generic [ref=f5e2585] [cursor=pointer]
+                  - listitem [ref=f5e2586]:
+                    - generic:
+                      - link "Apply the filter Green to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631648031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_6&ds=v1%3AC%2BuMBzvrNvCZ%2BG22ZcBFXLSfIoKYMu52DOU6hItyL6U
+                        - generic [ref=f5e2587] [cursor=pointer]
+                  - listitem [ref=f5e2588]:
+                    - generic:
+                      - link "Apply the filter Grey to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631649031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_7&ds=v1%3AVVPdVdNTQnzI3jhdeuJfyo4O8nn7r%2BOOOwRFCKhsz4A
+                        - generic [ref=f5e2589] [cursor=pointer]
+                  - listitem [ref=f5e2590]:
+                    - generic:
+                      - link "Apply the filter Multicoloured to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631650031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_8&ds=v1%3Ai8cUcZKXMfJsJ7l%2FCypz8Oo4GJEGXmskRcSd3gfpxKY
+                        - generic [ref=f5e2591] [cursor=pointer]
+                  - listitem [ref=f5e2592]:
+                    - generic:
+                      - link "Apply the filter Off-White to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631651031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_9&ds=v1%3AjLYrQH4BdC7NcWpyHAUO5W9dOGzIamoG3WNEDSA7SCs
+                        - generic [ref=f5e2593] [cursor=pointer]
+                  - listitem [ref=f5e2594]:
+                    - generic:
+                      - link "Apply the filter Orange to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631652031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_10&ds=v1%3AJ2maZozSwO%2BB2IJ1qI7CvdLHO%2BgPZlGp60DkWKMuGPk
+                        - generic [ref=f5e2595] [cursor=pointer]
+                  - listitem [ref=f5e2596]:
+                    - generic:
+                      - link "Apply the filter Pink to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631653031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_11&ds=v1%3ATGJt1j65fhDPCVTsWkD0QbXsLGpG9tzKTFFN20SzsZs
+                        - generic [ref=f5e2597] [cursor=pointer]
+                  - listitem [ref=f5e2598]:
+                    - generic:
+                      - link "Apply the filter Purple to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631654031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_12&ds=v1%3A3Fb5LQlQRi1NST14WkfrLNcX8uAq6W%2Fw30nUVpRBAJg
+                        - generic [ref=f5e2599] [cursor=pointer]
+                  - listitem [ref=f5e2600]:
+                    - generic:
+                      - link "Apply the filter Red to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631655031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_13&ds=v1%3Au4%2FLSIsywa8Gm%2FFVz3TLBMr41rlrnyuFUsoQhZTdzKI
+                        - generic [ref=f5e2601] [cursor=pointer]
+                  - listitem [ref=f5e2602]:
+                    - generic:
+                      - link "Apply the filter Silver to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631656031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_14&ds=v1%3A%2FOJ5FtKoZlkmQBIcnK7DFLkBJg32YPI3ysEM4XNy8jk
+                        - generic [ref=f5e2603] [cursor=pointer]
+                  - listitem [ref=f5e2604]:
+                    - generic:
+                      - link "Apply the filter Transparent to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631657031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_15&ds=v1%3AtN7zBKCJB1mqgEakvhZiFbgLMYDCMAGBa4yqDqw28xQ
+                        - generic [ref=f5e2605] [cursor=pointer]
+                  - listitem [ref=f5e2606]:
+                    - generic:
+                      - link "Apply the filter Turquoise to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631658031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_16&ds=v1%3AKV2mlwWzANATaXo4tQUF%2FDjvkqoFel59hiGozZqNL%2FA
+                        - generic [ref=f5e2607] [cursor=pointer]
+                  - listitem [ref=f5e2608]:
+                    - generic:
+                      - link "Apply the filter White to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631659031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_17&ds=v1%3AlyShCwSjQzBh01Sr4hu12Ran2YeZ69ehjI5VF6BZyWw
+                        - generic [ref=f5e2609] [cursor=pointer]
+                  - listitem [ref=f5e2610]:
+                    - generic:
+                      - link "Apply the filter Yellow to narrow results":
+                        - /url: /s?k=Speaker&rh=p_n_g-1004151068091%3A6631660031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=6631642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004151068091_18&ds=v1%3AL%2BqBHxvndFY44Nf7AA4ZVhykSTin%2BwtKVkWuHkywNEI
+                        - generic [ref=f5e2611] [cursor=pointer]
+              - group [ref=f5e2612]:
+                - heading "Pay On Delivery" [level=2] [ref=f5e2613]
+                - list "Pay On Delivery" [ref=f5e2614]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2615]:
+                    - link "Apply the filter Eligible for Pay On Delivery to narrow results" [ref=f5e2617] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_is_cod_eligible%3A4931671031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=4931670031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3AAlleOMCBZeTCn82kA6LDArCWbQk%2BDx%2FrJ5F2Gd66psw
+                      - checkbox [aria-hidden] [ref=f5e2620]
+                      - text: Eligible for Pay On Delivery
+              - group [ref=f5e2622]:
+                - heading "Computers & Accessories Brands" [level=2] [ref=f5e2623]
+                - list "Computers & Accessories Brands" [ref=f5e2624]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2625]:
+                    - link "Apply the filter Top Brands to narrow results" [ref=f5e2627] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_format_browse-bin%3A30678576031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30678571031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AXec1AoSqtXdzFSiaWUwALOeZ3Q2m4oA5n3GZgd5S3WE
+                      - checkbox [aria-hidden] [ref=f5e2630]
+                      - text: Top Brands
+              - group [ref=f5e2632]:
+                - heading "Seller" [level=2] [ref=f5e2633]
+                - list "Seller" [ref=f5e2634]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2635]:
+                    - link "Apply the filter PKG PVT Ltd to narrow results" [ref=f5e2637] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_6%3AA2G7VR2EVUNH7V&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1318474031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_6_1&ds=v1%3AswCCbweZM44tbuiTsVPhggcPyo7y4qLIzUAJqB%2BNQ4E
+                      - checkbox [aria-hidden] [ref=f5e2640]
+                      - text: PKG PVT Ltd
+                  - listitem "Popular Shopping Ideas" [ref=f5e2642]:
+                    - link "Apply the filter BuyGlobal_Store to narrow results" [ref=f5e2644] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_6%3AA368CFGDO8H247&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1318474031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_6_2&ds=v1%3A5DhFDISVPB%2B%2Fkutw6XVw4j%2B64dAAXmRQ1GP1Y6CP6F4
+                      - checkbox [aria-hidden] [ref=f5e2647]
+                      - text: BuyGlobal_Store
+                  - listitem [ref=f5e2649]:
+                    - button "See more, Seller" [ref=f5e2652] [cursor=pointer]: See more
+              - group [ref=f5e2654]:
+                - heading "Availability" [level=2] [ref=f5e2655]
+                - list "Availability" [ref=f5e2656]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2657]:
+                    - link "Apply the filter Include Out of Stock to narrow results" [ref=f5e2659] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_availability%3A1318485031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1318483031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_availability_2&ds=v1%3AC1rq%2Fi0rH5Mg6ysKEz4zARGUc%2B7J7pKTnL4Gz46H%2Fw4
+                      - checkbox [aria-hidden] [ref=f5e2662]
+                      - text: Include Out of Stock
+              - group [ref=f5e2664]:
+                - heading "Item Condition" [level=2] [ref=f5e2665]
+                - list "Item Condition" [ref=f5e2666]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2667]:
+                    - link "Apply the filter New to narrow results" [ref=f5e2669] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_condition-type%3A8609960031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=8609959031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_condition-type_1&ds=v1%3AvMY4As4e5%2B1SKpSt7SnAmc3eDWraxWtPtceteRaWof0
+                      - checkbox [aria-hidden] [ref=f5e2672]
+                      - text: New
+              - group [ref=f5e2674]:
+                - heading "Count" [level=2] [ref=f5e2675]
+                - list "Count" [ref=f5e2676]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2677]:
+                    - link "Apply the filter 1 to narrow results" [ref=f5e2679] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015530142111%3A100714192031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100714180031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015530142111_1&ds=v1%3A6xNeQiOQpdpT4CFAs%2B1HEiLrKKslxZscndLJlmxTQfE
+                      - checkbox [aria-hidden] [ref=f5e2682]
+                      - text: "1"
+                  - listitem "Popular Shopping Ideas" [ref=f5e2684]:
+                    - link "Apply the filter 2 to narrow results" [ref=f5e2686] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015530142111%3A100714191031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100714180031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015530142111_2&ds=v1%3A1SB3SY3fCNb%2BWn5KlhKSkqEJ4vnSQzPsmbCAWtpSGxU
+                      - checkbox [aria-hidden] [ref=f5e2689]
+                      - text: "2"
+                  - listitem "Popular Shopping Ideas" [ref=f5e2691]:
+                    - link "Apply the filter 3 & above to narrow results" [ref=f5e2693] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015530142111%3A100714190031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100714180031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015530142111_3&ds=v1%3AnrEoTkxXuSLdati%2BuhABOI1JC74cbtU%2BNsSR2Pp6m%2FM
+                      - checkbox [aria-hidden] [ref=f5e2696]
+                      - text: 3 & above
+              - group [ref=f5e2698]:
+                - heading "Features" [level=2] [ref=f5e2699]
+                - list "Features" [ref=f5e2700]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2701]:
+                    - link "Apply the filter Portable to narrow results" [ref=f5e2703] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003294157111%3A94199610031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28430907031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003294157111_1&ds=v1%3AsHrx7z6BHEqQ1od9c9glh83F247%2B8LOl93WMS%2BEVmCo
+                      - checkbox [aria-hidden] [ref=f5e2706]
+                      - text: Portable
+                  - listitem "Popular Shopping Ideas" [ref=f5e2708]:
+                    - link "Apply the filter Lightweight to narrow results" [ref=f5e2710] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003294157111%3A94199607031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28430907031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003294157111_2&ds=v1%3A2KGITOLl2s5ijKSc1wOJ9TCcltduOit6b6F2IOof9Hs
+                      - checkbox [aria-hidden] [ref=f5e2713]
+                      - text: Lightweight
+                  - listitem "Popular Shopping Ideas" [ref=f5e2715]:
+                    - link "Apply the filter Bass Boost to narrow results" [ref=f5e2717] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003294157111%3A28430913031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28430907031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003294157111_3&ds=v1%3AEFrN7qnXJM37WBIhmyYbURP6G4jylXFKzg8lc82eBQo
+                      - checkbox [aria-hidden] [ref=f5e2720]
+                      - text: Bass Boost
+                  - listitem "Popular Shopping Ideas" [ref=f5e2722]:
+                    - link "Apply the filter Built In Microphone to narrow results" [ref=f5e2724] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003294157111%3A28430910031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28430907031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003294157111_4&ds=v1%3AklyQH8KnMkKqLBUzYikhafWJYGVvq9unS77P15s%2FpOU
+                      - checkbox [aria-hidden] [ref=f5e2727]
+                      - text: Built In Microphone
+                  - listitem "Popular Shopping Ideas" [ref=f5e2729]:
+                    - link "Apply the filter Hi Res Audio to narrow results" [ref=f5e2731] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003294157111%3A28430915031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28430907031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003294157111_5&ds=v1%3A%2BGIYkkWVStaeGfkQhfqpnc236AI2T3l%2Ba5OR528lIq4
+                      - checkbox [aria-hidden] [ref=f5e2734]
+                      - text: Hi Res Audio
+                  - listitem "Popular Shopping Ideas" [ref=f5e2736]:
+                    - link "Apply the filter USB Port to narrow results" [ref=f5e2738] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003294157111%3A28430916031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28430907031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003294157111_6&ds=v1%3AkZP0sNT50umigRWQ3OUjXPNd2ne4Rk0bydHAXrD%2BEJw
+                      - checkbox [aria-hidden] [ref=f5e2741]
+                      - text: USB Port
+                  - listitem "Popular Shopping Ideas" [ref=f5e2743]:
+                    - link "Apply the filter Waterproof to narrow results" [ref=f5e2745] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003294157111%3A28430911031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28430907031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003294157111_7&ds=v1%3AYcH0cnq1PabD319ouHJFDCiA6XWwzLs%2FNoNr5MlfE5s
+                      - checkbox [aria-hidden] [ref=f5e2748]
+                      - text: Waterproof
+                  - listitem [ref=f5e2750]:
+                    - button "See more, Features" [ref=f5e2753] [cursor=pointer]: See more
+              - group [ref=f5e2755]:
+                - heading "New Arrivals" [level=2] [ref=f5e2756]
+                - list "New Arrivals" [ref=f5e2757]:
+                  - listitem [ref=f5e2758]:
+                    - link "Last 30 days" [ref=f5e2760] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_date_first_available_absolute%3A1318487031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1318486031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_date_first_available_absolute_1&ds=v1%3AfUhwZz%2BvHszUZ%2Fpq%2BUM2r0rssRQgcWHdCknCjzq9R3Y
+                  - listitem [ref=f5e2761]:
+                    - link "Last 90 days" [ref=f5e2763] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_date_first_available_absolute%3A1318488031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1318486031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_date_first_available_absolute_2&ds=v1%3ACTIY%2FFPYu8C8tvuUGPGlEy4UI9lpific2wonuCVL23s
+              - group [ref=f5e2764]:
+                - heading "Battery Life" [level=2] [ref=f5e2765]
+                - list "Battery Life" [ref=f5e2766]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2767]:
+                    - link "Apply the filter Up to 4.9 h to narrow results" [ref=f5e2769] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003477791111%3A42062252031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=42062028031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003477791111_1&ds=v1%3AO1KqBxzdMcVIE%2FD4Y6%2BDbjnnZyKbjH5N8Q6wlovN3sw
+                      - checkbox [aria-hidden] [ref=f5e2772]
+                      - text: Up to 4.9 h
+                  - listitem "Popular Shopping Ideas" [ref=f5e2774]:
+                    - link "Apply the filter 5 to 7.9 h to narrow results" [ref=f5e2776] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003477791111%3A42062250031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=42062028031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003477791111_2&ds=v1%3AhAAkMwGu1lRoyWe%2FkzAQlOZ2S48WNTdGIy%2FK8fqW6xI
+                      - checkbox [aria-hidden] [ref=f5e2779]
+                      - text: 5 to 7.9 h
+                  - listitem "Popular Shopping Ideas" [ref=f5e2781]:
+                    - link "Apply the filter 8 to 10.9 h to narrow results" [ref=f5e2783] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003477791111%3A42062251031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=42062028031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003477791111_3&ds=v1%3Ab0bujpJIKYziFRqtbqHmfwJ%2BYnaViuYehZPD1rY%2F0ng
+                      - checkbox [aria-hidden] [ref=f5e2786]
+                      - text: 8 to 10.9 h
+                  - listitem "Popular Shopping Ideas" [ref=f5e2788]:
+                    - link "Apply the filter 11 to 13.9 h to narrow results" [ref=f5e2790] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003477791111%3A42062249031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=42062028031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003477791111_4&ds=v1%3Aw8ph4%2Frv%2B9QEeGPvfbG%2BVYGRBqZYCL8oHRY0Qr96XQk
+                      - checkbox [aria-hidden] [ref=f5e2793]
+                      - text: 11 to 13.9 h
+                  - listitem "Popular Shopping Ideas" [ref=f5e2795]:
+                    - link "Apply the filter 14 h & above to narrow results" [ref=f5e2797] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003477791111%3A42062248031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=42062028031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003477791111_5&ds=v1%3A7xvESYfil%2BOh%2BP0rM7BCBTNVAo490WPCQVQzjiWk1I4
+                      - checkbox [aria-hidden] [ref=f5e2800]
+                      - text: 14 h & above
+              - group [ref=f5e2802]:
+                - heading "Maximum Range" [level=2] [ref=f5e2803]
+                - list "Maximum Range" [ref=f5e2804]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2805]:
+                    - link "Apply the filter Up to 8.9 m to narrow results" [ref=f5e2807] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003556973111%3A59301811031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=59301569031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003556973111_1&ds=v1%3APSf0noOeaf5NXym6aB8K22%2BqVi%2Fn2GgEx0GMjJ0Wknk
+                      - checkbox [aria-hidden] [ref=f5e2810]
+                      - text: Up to 8.9 m
+                  - listitem "Popular Shopping Ideas" [ref=f5e2812]:
+                    - link "Apply the filter 9.0 to 9.9 m to narrow results" [ref=f5e2814] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003556973111%3A59301809031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=59301569031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003556973111_2&ds=v1%3AyeI6Ru03qe75J8vqUct%2B5upz9cl%2F%2B48JwkxVngxmVOA
+                      - checkbox [aria-hidden] [ref=f5e2817]
+                      - text: 9.0 to 9.9 m
+                  - listitem "Popular Shopping Ideas" [ref=f5e2819]:
+                    - link "Apply the filter 10.0 m & above to narrow results" [ref=f5e2821] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003556973111%3A59301815031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=59301569031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003556973111_3&ds=v1%3ApZEkQsoyugZxq1Dma7SHqWqcZMcJ7EavzkdfM1JFq7k
+                      - checkbox [aria-hidden] [ref=f5e2824]
+                      - text: 10.0 m & above
+              - group [ref=f5e2826]:
+                - heading "Smart Home Compatibility" [level=2] [ref=f5e2827]
+                - list "Smart Home Compatibility" [ref=f5e2828]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2829]:
+                    - link "Apply the filter Not Smart Home Compatible to narrow results" [ref=f5e2831] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101017804805111%3A219099460031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=219099458031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101017804805111_1&ds=v1%3ASJgqFND8FhtG82%2Fxsypv%2BmBtXub5taY6OU9PARUHTM4
+                      - checkbox [aria-hidden] [ref=f5e2834]
+                      - text: Not Smart Home Compatible
+                  - listitem "Popular Shopping Ideas" [ref=f5e2836]:
+                    - link "Apply the filter Smart Home Compatible to narrow results" [ref=f5e2838] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101017804805111%3A219099459031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=219099458031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101017804805111_2&ds=v1%3ANMZOvrr8IoHZOmNRR0HMZLrfuVq2UpfKB4uU5A85qmU
+                      - checkbox [aria-hidden] [ref=f5e2841]
+                      - text: Smart Home Compatible
+              - group [ref=f5e2843]:
+                - heading "Bluetooth Range" [level=2] [ref=f5e2844]
+                - list "Bluetooth Range" [ref=f5e2845]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2846]:
+                    - link "Apply the filter Up to 9.9 m to narrow results" [ref=f5e2848] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542522111%3A100641161031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100641149031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542522111_1&ds=v1%3AKISIxjknusre0Fk5FtE1BrHUefT1xYkZKeu77juOgok
+                      - checkbox [aria-hidden] [ref=f5e2851]
+                      - text: Up to 9.9 m
+                  - listitem "Popular Shopping Ideas" [ref=f5e2853]:
+                    - link "Apply the filter 10 m & above to narrow results" [ref=f5e2855] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542522111%3A100641162031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100641149031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542522111_2&ds=v1%3AeS7r09%2FvR4oWMaLOha4p%2F0p0IyhkUjaMhkozQaPvxzw
+                      - checkbox [aria-hidden] [ref=f5e2858]
+                      - text: 10 m & above
+              - group [ref=f5e2860]:
+                - heading "Depth" [level=2] [ref=f5e2861]
+                - list "Depth" [ref=f5e2862]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2863]:
+                    - link "Apply the filter Up to 17.9 cm to narrow results" [ref=f5e2865] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003383308111%3A30466382031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30466341031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003383308111_1&ds=v1%3AEfH1F4fR0Ed5lMjfg6AB7HOoMG4LN%2ByeOiltiET35bg
+                      - checkbox [aria-hidden] [ref=f5e2868]
+                      - text: Up to 17.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e2870]:
+                    - link "Apply the filter 18 to 32.9 cm to narrow results" [ref=f5e2872] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003383308111%3A30466384031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30466341031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003383308111_2&ds=v1%3AgngRPiB3XuCri3Wej9HuQto6AIpH7CzntsDb5BXmgFE
+                      - checkbox [aria-hidden] [ref=f5e2875]
+                      - text: 18 to 32.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e2877]:
+                    - link "Apply the filter 33 to 47.9 cm to narrow results" [ref=f5e2879] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003383308111%3A30466385031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30466341031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003383308111_3&ds=v1%3AwLH8LFlFCAZsQnsrT0x4FqiDNNnN%2BWTSsAvtSprZQrM
+                      - checkbox [aria-hidden] [ref=f5e2882]
+                      - text: 33 to 47.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e2884]:
+                    - link "Apply the filter 48 cm & above to narrow results" [ref=f5e2886] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003383308111%3A30466383031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30466341031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003383308111_4&ds=v1%3AuGzWKX3p72pDFMaV%2Fn%2F3NnHuURYiJoE0Rl%2F8qQT142w
+                      - checkbox [aria-hidden] [ref=f5e2889]
+                      - text: 48 cm & above
+              - group [ref=f5e2891]:
+                - heading "Control Method" [level=2] [ref=f5e2892]
+                - list "Control Method" [ref=f5e2893]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2894]:
+                    - link "Apply the filter App to narrow results" [ref=f5e2896] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101014851235111%3A88225747031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=88225669031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101014851235111_1&ds=v1%3AgpaVBCbfWxHjIFPxS6Lav7pLbBLNKfzxnTz6yk7g0GU
+                      - checkbox [aria-hidden] [ref=f5e2899]
+                      - text: App
+                  - listitem "Popular Shopping Ideas" [ref=f5e2901]:
+                    - link "Apply the filter Push Button to narrow results" [ref=f5e2903] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101014851235111%3A207314587031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=88225669031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101014851235111_2&ds=v1%3AXHo1qij60H0xtcrl%2BOIsWEHshRjcmM7WYhpiSBrI8f0
+                      - checkbox [aria-hidden] [ref=f5e2906]
+                      - text: Push Button
+                  - listitem "Popular Shopping Ideas" [ref=f5e2908]:
+                    - link "Apply the filter Remote to narrow results" [ref=f5e2910] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101014851235111%3A88225748031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=88225669031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101014851235111_3&ds=v1%3AQAhc8rpEtS%2FilC3Yng4nYtU4Dy9ckEBFEfYwzDaGETE
+                      - checkbox [aria-hidden] [ref=f5e2913]
+                      - text: Remote
+                  - listitem "Popular Shopping Ideas" [ref=f5e2915]:
+                    - link "Apply the filter Touch to narrow results" [ref=f5e2917] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101014851235111%3A88225750031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=88225669031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101014851235111_4&ds=v1%3AeMTz46upzri4tm%2Bt2RBvyvwwAAktGGQ%2BkhJufH5yLIM
+                      - checkbox [aria-hidden] [ref=f5e2920]
+                      - text: Touch
+                  - listitem "Popular Shopping Ideas" [ref=f5e2922]:
+                    - link "Apply the filter Voice to narrow results" [ref=f5e2924] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101014851235111%3A88225749031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=88225669031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101014851235111_5&ds=v1%3A2HYyQO5tSRjWieA4owKUXTF4vg5w00BTSHzWwZk8FEQ
+                      - checkbox [aria-hidden] [ref=f5e2927]
+                      - text: Voice
+              - group [ref=f5e2929]:
+                - heading "Purpose" [level=2] [ref=f5e2930]
+                - list "Purpose" [ref=f5e2931]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2932]:
+                    - link "Apply the filter Music Listening to narrow results" [ref=f5e2934] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101016695301111%3A210771020031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=207253130031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101016695301111_1&ds=v1%3AL7LFmWJQD%2FuRQ%2FekR3Z5JLuIScr%2F5%2FO01s2do5M5s10
+                      - checkbox [aria-hidden] [ref=f5e2937]
+                      - text: Music Listening
+                  - listitem "Popular Shopping Ideas" [ref=f5e2939]:
+                    - link "Apply the filter Watching TV to narrow results" [ref=f5e2941] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101016695301111%3A207253131031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=207253130031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101016695301111_2&ds=v1%3A9IW7mYa5Nep7Fzd%2FJClcD3RSXWRwUU7CelEKm7v9aN0
+                      - checkbox [aria-hidden] [ref=f5e2944]
+                      - text: Watching TV
+                  - listitem "Popular Shopping Ideas" [ref=f5e2946]:
+                    - link "Apply the filter Gaming to narrow results" [ref=f5e2948] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101016695301111%3A207253132031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=207253130031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101016695301111_3&ds=v1%3AtsfgBcW6ajY5ZrmX3HVQexDy8fdj0EuGN8t0V3Jpyb8
+                      - checkbox [aria-hidden] [ref=f5e2951]
+                      - text: Gaming
+                  - listitem "Popular Shopping Ideas" [ref=f5e2953]:
+                    - link "Apply the filter Showering to narrow results" [ref=f5e2955] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101016695301111%3A207253133031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=207253130031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101016695301111_4&ds=v1%3Ax75eMYgWJVSBaCAjUHvaPuzJyqUXPM2IqnBMlOtY%2F%2Fs
+                      - checkbox [aria-hidden] [ref=f5e2958]
+                      - text: Showering
+                  - listitem "Popular Shopping Ideas" [ref=f5e2960]:
+                    - link "Apply the filter Traveling to narrow results" [ref=f5e2962] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101016695301111%3A210771021031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=207253130031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101016695301111_5&ds=v1%3A%2B8Ju0eEsjuc5JjQgRu9gEJrCXOJF2zVgPD9a9rpX9b0
+                      - checkbox [aria-hidden] [ref=f5e2965]
+                      - text: Traveling
+              - group [ref=f5e2967]:
+                - heading "Weight" [level=2] [ref=f5e2968]
+                - list "Weight" [ref=f5e2969]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e2970]:
+                    - link "Apply the filter Up to 449 g to narrow results" [ref=f5e2972] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015529145111%3A100619474031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100619456031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015529145111_1&ds=v1%3AElzhJNibQgDa22gTyUtZv24xnWbKUscrwurYlBP6OxA
+                      - checkbox [aria-hidden] [ref=f5e2975]
+                      - text: Up to 449 g
+                  - listitem "Popular Shopping Ideas" [ref=f5e2977]:
+                    - link "Apply the filter 450 to 899 g to narrow results" [ref=f5e2979] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015529145111%3A100619477031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100619456031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015529145111_2&ds=v1%3AM7AMRomxVVXxnckNNpNSQvjGbKbd4mtoYnPZNa%2F2cM4
+                      - checkbox [aria-hidden] [ref=f5e2982]
+                      - text: 450 to 899 g
+                  - listitem "Popular Shopping Ideas" [ref=f5e2984]:
+                    - link "Apply the filter 900 to 1,499 g to narrow results" [ref=f5e2986] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015529145111%3A100619475031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100619456031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015529145111_3&ds=v1%3ApJd%2BJTLxdn1BikCkTN8zEPeCm9SGAj0O6oXe3f%2BPDQY
+                      - checkbox [aria-hidden] [ref=f5e2989]
+                      - text: 900 to 1,499 g
+                  - listitem "Popular Shopping Ideas" [ref=f5e2991]:
+                    - link "Apply the filter 1,500 g & above to narrow results" [ref=f5e2993] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015529145111%3A100619476031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100619456031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015529145111_4&ds=v1%3AH6eMfxINdYm8Zw6h%2FWo5Q%2BnA6fQuQzg1xOjUGYtigfk
+                      - checkbox [aria-hidden] [ref=f5e2996]
+                      - text: 1,500 g & above
+              - group [ref=f5e2998]:
+                - heading "Width" [level=2] [ref=f5e2999]
+                - list "Width" [ref=f5e3000]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3001]:
+                    - link "Apply the filter Up to 14.9 cm to narrow results" [ref=f5e3003] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003387363111%3A30466379031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30466340031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003387363111_1&ds=v1%3ABMX8P83FL8K6acgrA33DXDzeorDWxkreSIGqxBDYAa8
+                      - checkbox [aria-hidden] [ref=f5e3006]
+                      - text: Up to 14.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3008]:
+                    - link "Apply the filter 15 to 29.9 cm to narrow results" [ref=f5e3010] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003387363111%3A30466380031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30466340031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003387363111_2&ds=v1%3AixLXm1w4Jmz9JPIMnb%2Fog1%2FMPaZOtGVeGwQLILEG3E0
+                      - checkbox [aria-hidden] [ref=f5e3013]
+                      - text: 15 to 29.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3015]:
+                    - link "Apply the filter 30 to 45.9 cm to narrow results" [ref=f5e3017] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003387363111%3A30466381031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30466340031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003387363111_3&ds=v1%3AGm%2B56Y7R%2B7%2BGRmBcb1Tua3XzMsdI99m13Dva87jflZA
+                      - checkbox [aria-hidden] [ref=f5e3020]
+                      - text: 30 to 45.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3022]:
+                    - link "Apply the filter 46 cm & above to narrow results" [ref=f5e3024] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003387363111%3A30466378031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30466340031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003387363111_4&ds=v1%3AxRgWnuboYn7TdHMjhTPR%2BibIhbCnBhwQUIRSb4pj%2FYk
+                      - checkbox [aria-hidden] [ref=f5e3027]
+                      - text: 46 cm & above
+              - group [ref=f5e3029]:
+                - heading "Max Power Output" [level=2] [ref=f5e3030]
+                - list "Max Power Output" [ref=f5e3031]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3032]:
+                    - link "Apply the filter Up to 69 W to narrow results" [ref=f5e3034] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003542899111%3A58785324031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=58785322031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003542899111_1&ds=v1%3AecNMUQs4k5ay6xNH34kE0WI0S%2Fzov0WT7pWr0DLF6x0
+                      - checkbox [aria-hidden] [ref=f5e3037]
+                      - text: Up to 69 W
+                  - listitem "Popular Shopping Ideas" [ref=f5e3039]:
+                    - link "Apply the filter 70 to 134 W to narrow results" [ref=f5e3041] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003542899111%3A58785327031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=58785322031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003542899111_2&ds=v1%3A2Vt2saWJkL1pr%2FgfBdg7g2abp8gWekasd%2FLOu%2FNgw0k
+                      - checkbox [aria-hidden] [ref=f5e3044]
+                      - text: 70 to 134 W
+                  - listitem "Popular Shopping Ideas" [ref=f5e3046]:
+                    - link "Apply the filter 135 to 199 W to narrow results" [ref=f5e3048] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003542899111%3A58785325031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=58785322031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003542899111_3&ds=v1%3AJlyyEnvXfJWZ5gGbeFz%2BJ6sBkqh0CL%2F3GaPP%2FwAPP4M
+                      - checkbox [aria-hidden] [ref=f5e3051]
+                      - text: 135 to 199 W
+                  - listitem "Popular Shopping Ideas" [ref=f5e3053]:
+                    - link "Apply the filter 200 W & Above to narrow results" [ref=f5e3055] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003542899111%3A58785326031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=58785322031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003542899111_4&ds=v1%3AvJ7esD3pdrv2%2F%2FibEzrie2Ws%2F0yWvngT2tJdAQ%2BOQeg
+                      - checkbox [aria-hidden] [ref=f5e3058]
+                      - text: 200 W & Above
+              - group [ref=f5e3060]:
+                - heading "Subwoofer Connectivity Technology" [level=2] [ref=f5e3061]
+                - list "Subwoofer Connectivity Technology" [ref=f5e3062]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3063]:
+                    - link "Apply the filter Wired to narrow results" [ref=f5e3065] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101014800668111%3A88307733031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=88307732031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101014800668111_1&ds=v1%3AhwxOHHSfETnJ5ZR6m5jVAy%2FaOomv5lOyxriHf3LQcks
+                      - checkbox [aria-hidden] [ref=f5e3068]
+                      - text: Wired
+                  - listitem "Popular Shopping Ideas" [ref=f5e3070]:
+                    - link "Apply the filter Wireless to narrow results" [ref=f5e3072] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101014800668111%3A88307734031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=88307732031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101014800668111_2&ds=v1%3AmEqBISAwAUDoMLlhniKVL63wqUaahDTtK0MBtOB8PzE
+                      - checkbox [aria-hidden] [ref=f5e3075]
+                      - text: Wireless
+              - group [ref=f5e3077]:
+                - heading "Input Voltage" [level=2] [ref=f5e3078]
+                - list "Input Voltage" [ref=f5e3079]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3080]:
+                    - link "Apply the filter Up to 4.9 V to narrow results" [ref=f5e3082] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542791111%3A100642296031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100642241031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542791111_1&ds=v1%3A09RvYwtBQ1cJJxC%2Bbvfz5nIo7WTmbBV4sTzehAnV47g
+                      - checkbox [aria-hidden] [ref=f5e3085]
+                      - text: Up to 4.9 V
+                  - listitem "Popular Shopping Ideas" [ref=f5e3087]:
+                    - link "Apply the filter 5 to 8.9 V to narrow results" [ref=f5e3089] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542791111%3A100642291031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100642241031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542791111_2&ds=v1%3AdHLjINWMTez1ROJbXyEsH8vlab8C1szXFs7DrCx9Ajc
+                      - checkbox [aria-hidden] [ref=f5e3092]
+                      - text: 5 to 8.9 V
+                  - listitem "Popular Shopping Ideas" [ref=f5e3094]:
+                    - link "Apply the filter 9 to 12.9 V to narrow results" [ref=f5e3096] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542791111%3A100642294031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100642241031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542791111_3&ds=v1%3Aem2LNN3w%2FYttVzFVId8dFwIxWnXdEeau1ALrHNlWqdA
+                      - checkbox [aria-hidden] [ref=f5e3099]
+                      - text: 9 to 12.9 V
+                  - listitem "Popular Shopping Ideas" [ref=f5e3101]:
+                    - link "Apply the filter 13 V & above to narrow results" [ref=f5e3103] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542791111%3A100642292031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100642241031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542791111_4&ds=v1%3AwGbvIgGrVd4thwa%2F37bmJm7tSnky8905%2FBEDOpoVydc
+                      - checkbox [aria-hidden] [ref=f5e3106]
+                      - text: 13 V & above
+              - group [ref=f5e3108]:
+                - heading "Audio Output Mode" [level=2] [ref=f5e3109]
+                - list "Audio Output Mode" [ref=f5e3110]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3111]:
+                    - link "Apply the filter Mono to narrow results" [ref=f5e3113] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1002987461111%3A27063513031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=27063511031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1002987461111_1&ds=v1%3A4LNzpG9Cm6HvJUenVLfjMSMyTRVjsCrDuGyTWHE%2FlUY
+                      - checkbox [aria-hidden] [ref=f5e3116]
+                      - text: Mono
+                  - listitem "Popular Shopping Ideas" [ref=f5e3118]:
+                    - link "Apply the filter Stereo to narrow results" [ref=f5e3120] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1002987461111%3A27063512031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=27063511031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1002987461111_2&ds=v1%3Ak9n6tWH%2Bjf3GS1eSeV93KD00vmchrsxUfOqXZ7R1LdA
+                      - checkbox [aria-hidden] [ref=f5e3123]
+                      - text: Stereo
+                  - listitem "Popular Shopping Ideas" [ref=f5e3125]:
+                    - link "Apply the filter Surround to narrow results" [ref=f5e3127] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1002987461111%3A27063514031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=27063511031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1002987461111_3&ds=v1%3AlQsmBVmV0OKTJ7EeUJgjC8UbvDLmTlqrVRf71ozikNw
+                      - checkbox [aria-hidden] [ref=f5e3130]
+                      - text: Surround
+              - group [ref=f5e3132]:
+                - heading "Height" [level=2] [ref=f5e3133]
+                - list "Height" [ref=f5e3134]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3135]:
+                    - link "Apply the filter Up to 12.9 cm to narrow results" [ref=f5e3137] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003387139111%3A30466374031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30466339031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003387139111_1&ds=v1%3Ar7IgYEw95dHhoxcEAK%2FGJ630SPTk%2FwHZOaiTGrT65jY
+                      - checkbox [aria-hidden] [ref=f5e3140]
+                      - text: Up to 12.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3142]:
+                    - link "Apply the filter 13 to 22.9 cm to narrow results" [ref=f5e3144] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003387139111%3A30466376031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30466339031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003387139111_2&ds=v1%3Av%2F%2FPBlBXG85BCj%2BcdWcm%2BZ68R1Wd0%2BnOzkzL1UmMMig
+                      - checkbox [aria-hidden] [ref=f5e3147]
+                      - text: 13 to 22.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3149]:
+                    - link "Apply the filter 23 to 32.9 cm to narrow results" [ref=f5e3151] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003387139111%3A30466377031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30466339031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003387139111_3&ds=v1%3ACIXBZYN8APjifHi2RH1Ca2VTRAU497tSShubd0XPxhg
+                      - checkbox [aria-hidden] [ref=f5e3154]
+                      - text: 23 to 32.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3156]:
+                    - link "Apply the filter 33 cm & above to narrow results" [ref=f5e3158] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003387139111%3A30466375031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=30466339031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003387139111_4&ds=v1%3A134GNZFqJXou%2BEB9amNnuNBysbM8u%2BJPXHjhjFM1SvQ
+                      - checkbox [aria-hidden] [ref=f5e3161]
+                      - text: 33 cm & above
+              - group [ref=f5e3163]:
+                - heading "Is Waterproof" [level=2] [ref=f5e3164]
+                - list "Is Waterproof" [ref=f5e3165]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3166]:
+                    - link "Apply the filter False to narrow results" [ref=f5e3168] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015406674111%3A99977854031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=99977852031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015406674111_1&ds=v1%3ApdQFPxjmddN9PrNGNWhWYQkyjo24NmQoC1hRMEHqAoM
+                      - checkbox [aria-hidden] [ref=f5e3171]
+                      - text: "False"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3173]:
+                    - link "Apply the filter True to narrow results" [ref=f5e3175] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015406674111%3A99977853031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=99977852031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015406674111_2&ds=v1%3Azypeyph%2B3YkbNYUyAPEZXgD6TGzSJsFhcM2BTnpPDkw
+                      - checkbox [aria-hidden] [ref=f5e3178]
+                      - text: "True"
+              - group [ref=f5e3180]:
+                - heading "Wattage" [level=2] [ref=f5e3181]
+                - list "Wattage" [ref=f5e3182]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3183]:
+                    - link "Apply the filter Up to 99 Watt to narrow results" [ref=f5e3185] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_feature_browse-bin%3A1485019031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1485018031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3Ac6%2BjTTgYNXNJMFfh3Pd8TOfKViJpgFODKSLTTvvS9p0
+                      - checkbox [aria-hidden] [ref=f5e3188]
+                      - text: Up to 99 Watt
+                  - listitem "Popular Shopping Ideas" [ref=f5e3190]:
+                    - link "Apply the filter 100 - 199 Watt to narrow results" [ref=f5e3192] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_feature_browse-bin%3A1485020031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1485018031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3APPlJMqWQ0iol6v9QW8%2FsHRE8Cn8TQmOGSE27IAlqyqA
+                      - checkbox [aria-hidden] [ref=f5e3195]
+                      - text: 100 - 199 Watt
+                  - listitem "Popular Shopping Ideas" [ref=f5e3197]:
+                    - link "Apply the filter 200 - 499 Watt to narrow results" [ref=f5e3199] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_feature_browse-bin%3A1485021031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1485018031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3AcDeZEqREwtp8iRZsouuMuHwESNKjqIpDE52zNnyoojs
+                      - checkbox [aria-hidden] [ref=f5e3202]
+                      - text: 200 - 499 Watt
+                  - listitem "Popular Shopping Ideas" [ref=f5e3204]:
+                    - link "Apply the filter 500 - 799 Watt to narrow results" [ref=f5e3206] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_feature_browse-bin%3A1485022031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1485018031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_feature_browse-bin_4&ds=v1%3AhMZDxP9ZZdFLN0jRBiUdSZUBD0NwP%2FmF2eQjpqz8wes
+                      - checkbox [aria-hidden] [ref=f5e3209]
+                      - text: 500 - 799 Watt
+                  - listitem "Popular Shopping Ideas" [ref=f5e3211]:
+                    - link "Apply the filter 800 Watt & more to narrow results" [ref=f5e3213] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_feature_browse-bin%3A1485023031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=1485018031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_feature_browse-bin_5&ds=v1%3AlYZAbtqBzhla1lp6p7SrSj30RJRMfrz39Noo%2F%2BFr7kk
+                      - checkbox [aria-hidden] [ref=f5e3216]
+                      - text: 800 Watt & more
+              - group [ref=f5e3218]:
+                - heading "Impedance" [level=2] [ref=f5e3219]
+                - list "Impedance" [ref=f5e3220]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3221]:
+                    - link "Apply the filter Up to 3.9 kΩ to narrow results" [ref=f5e3223] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101014799326111%3A85896185031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=85896175031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101014799326111_1&ds=v1%3AazF%2FH3oxLB8SF16AQlAzh0h6m50lICQtIeq1KWSh%2FCU
+                      - checkbox [aria-hidden] [ref=f5e3226]
+                      - text: Up to 3.9 kΩ
+                  - listitem "Popular Shopping Ideas" [ref=f5e3228]:
+                    - link "Apply the filter 4.0 to 5.9 kΩ to narrow results" [ref=f5e3230] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101014799326111%3A85896184031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=85896175031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101014799326111_2&ds=v1%3AKacS%2FEsIEFEsCHVvmOA1Yw8QbSsQXdTN0k4WQnZ%2BXoc
+                      - checkbox [aria-hidden] [ref=f5e3233]
+                      - text: 4.0 to 5.9 kΩ
+                  - listitem "Popular Shopping Ideas" [ref=f5e3235]:
+                    - link "Apply the filter 6.0 to 7.9 kΩ to narrow results" [ref=f5e3237] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101014799326111%3A85896182031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=85896175031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101014799326111_3&ds=v1%3ACUd8XgvA5vwQ0m35IHIm0yQt4TlnudlWbMyVGtm8aig
+                      - checkbox [aria-hidden] [ref=f5e3240]
+                      - text: 6.0 to 7.9 kΩ
+                  - listitem "Popular Shopping Ideas" [ref=f5e3242]:
+                    - link "Apply the filter 8.0 kΩ & above to narrow results" [ref=f5e3244] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101014799326111%3A85896183031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=85896175031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101014799326111_4&ds=v1%3A%2BeW2UpUW%2B5r%2Fm3T7gdw9nRy97YIOSYnL%2BKw1WetFgwg
+                      - checkbox [aria-hidden] [ref=f5e3247]
+                      - text: 8.0 kΩ & above
+              - group [ref=f5e3249]:
+                - heading "Enclosure" [level=2] [ref=f5e3250]
+                - list "Enclosure" [ref=f5e3251]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3252]:
+                    - link "Apply the filter Ported to narrow results" [ref=f5e3254] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101017247650111%3A213395440031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=213395439031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101017247650111_1&ds=v1%3Am%2FwzSViL3rsVF56zknXELSsWcgmfM%2Fe7kfVWhB0XvGs
+                      - checkbox [aria-hidden] [ref=f5e3257]
+                      - text: Ported
+                  - listitem "Popular Shopping Ideas" [ref=f5e3259]:
+                    - link "Apply the filter Sealed to narrow results" [ref=f5e3261] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101017247650111%3A213395441031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=213395439031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101017247650111_2&ds=v1%3Ac0kAr7jWJc5jBSu%2FPXwoEWHDw2we3pu8%2BsKm3N8%2BXP8
+                      - checkbox [aria-hidden] [ref=f5e3264]
+                      - text: Sealed
+              - group [ref=f5e3266]:
+                - heading "Woofer Diameter" [level=2] [ref=f5e3267]
+                - list "Woofer Diameter" [ref=f5e3268]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3269]:
+                    - link "Apply the filter Up to 9 cm to narrow results" [ref=f5e3271] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015528668111%3A100618706031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100618642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015528668111_1&ds=v1%3ApNGVZKqfy5hPTIW%2F%2BbvuSlxq1VGj4U7XXOPStfVYMgg
+                      - checkbox [aria-hidden] [ref=f5e3274]
+                      - text: Up to 9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3276]:
+                    - link "Apply the filter 10 to 14 cm to narrow results" [ref=f5e3278] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015528668111%3A100618708031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100618642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015528668111_2&ds=v1%3AEo2dqD67Xb4%2BJ2rHvdq%2F2KJixFXBjMZrAX7B872xqtE
+                      - checkbox [aria-hidden] [ref=f5e3281]
+                      - text: 10 to 14 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3283]:
+                    - link "Apply the filter 15 to 19 cm to narrow results" [ref=f5e3285] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015528668111%3A100618711031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100618642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015528668111_3&ds=v1%3Ahb05NAvaa5Dq9WPrXGQR%2FO4VcXIjo9Wu4Ku07N3DOqQ
+                      - checkbox [aria-hidden] [ref=f5e3288]
+                      - text: 15 to 19 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3290]:
+                    - link "Apply the filter 20 to 24 cm to narrow results" [ref=f5e3292] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015528668111%3A100618709031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100618642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015528668111_4&ds=v1%3A5mYJGpEfb4lPUeCAK%2FutVkvKsAUIlCo6jKtpS69HSQI
+                      - checkbox [aria-hidden] [ref=f5e3295]
+                      - text: 20 to 24 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3297]:
+                    - link "Apply the filter 25 cm & above to narrow results" [ref=f5e3299] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015528668111%3A100618705031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100618642031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015528668111_5&ds=v1%3ADF72k%2BwACV90VdaFjCkpfUVQvpIvxgVRI2kIZPdP8mU
+                      - checkbox [aria-hidden] [ref=f5e3302]
+                      - text: 25 cm & above
+              - group [ref=f5e3304]:
+                - heading "Number of Power Levels" [level=2] [ref=f5e3305]
+                - list "Number of Power Levels" [ref=f5e3306]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3307]:
+                    - link "Apply the filter 1 to narrow results" [ref=f5e3309] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015532340111%3A100621675031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100621604031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015532340111_1&ds=v1%3A1VluDRFYhWq6C1REPAYnmEEvNEDgxDFn1P84sOWGwPg
+                      - checkbox [aria-hidden] [ref=f5e3312]
+                      - text: "1"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3314]:
+                    - link "Apply the filter 2 to narrow results" [ref=f5e3316] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015532340111%3A100621673031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100621604031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015532340111_2&ds=v1%3Aa%2BJ8eLm0p%2BFkQL0yGrC6bBtXFVImWt8kCLuAgBt%2BADg
+                      - checkbox [aria-hidden] [ref=f5e3319]
+                      - text: "2"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3321]:
+                    - link "Apply the filter 3 & above to narrow results" [ref=f5e3323] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015532340111%3A100621674031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100621604031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015532340111_3&ds=v1%3A7ey54E%2BkX1Z2iAc54Q6CeyR7FY6wNZrLca4v1fznJKo
+                      - checkbox [aria-hidden] [ref=f5e3326]
+                      - text: 3 & above
+              - group [ref=f5e3328]:
+                - heading "Water Resistance Level" [level=2] [ref=f5e3329]
+                - list "Water Resistance Level" [ref=f5e3330]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3331]:
+                    - link "Apply the filter Moisture Resistant to narrow results" [ref=f5e3333] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003224566111%3A210780340031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28061076031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003224566111_1&ds=v1%3AfwGLzHbsOE0mSQVgHJvu4WZytxufKZz6q3JZnlQJUbg
+                      - checkbox [aria-hidden] [ref=f5e3336]
+                      - text: Moisture Resistant
+                  - listitem "Popular Shopping Ideas" [ref=f5e3338]:
+                    - link "Apply the filter Not Water Resistant to narrow results" [ref=f5e3340] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003224566111%3A28061135031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28061076031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003224566111_2&ds=v1%3AnTYSNl20cOl9I4ZFyTYjpm%2FTTugzZslGLSHee%2FmYrb4
+                      - checkbox [aria-hidden] [ref=f5e3343]
+                      - text: Not Water Resistant
+                  - listitem "Popular Shopping Ideas" [ref=f5e3345]:
+                    - link "Apply the filter Water Repellent to narrow results" [ref=f5e3347] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003224566111%3A28220652031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28061076031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003224566111_3&ds=v1%3AavMPT37yEjcPQ8xdsAujtkq5blHZDYGVf3j2EXZXInk
+                      - checkbox [aria-hidden] [ref=f5e3350]
+                      - text: Water Repellent
+                  - listitem "Popular Shopping Ideas" [ref=f5e3352]:
+                    - link "Apply the filter Water Resistant to narrow results" [ref=f5e3354] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003224566111%3A28061134031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28061076031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003224566111_4&ds=v1%3AJ1W1bqLC3HDcZgLH9bLXwfbokfzUY9K4SdG20BKOqs0
+                      - checkbox [aria-hidden] [ref=f5e3357]
+                      - text: Water Resistant
+                  - listitem "Popular Shopping Ideas" [ref=f5e3359]:
+                    - link "Apply the filter Waterproof to narrow results" [ref=f5e3361] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003224566111%3A28061133031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28061076031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003224566111_5&ds=v1%3ANygmS%2Fer4K38B6rItwZfSonU9lCbOqW8JWsHVTvEdDU
+                      - checkbox [aria-hidden] [ref=f5e3364]
+                      - text: Waterproof
+              - group [ref=f5e3366]:
+                - heading "Connectivity" [level=2] [ref=f5e3367]
+                - list "Connectivity" [ref=f5e3368]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3369]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=f5e3371] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003339321111%3A28435764031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435754031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003339321111_1&ds=v1%3AoinsA3GD%2FR6AugdC3hmdnUIFbk7QY67JIOQLUbPba5E
+                      - checkbox [aria-hidden] [ref=f5e3374]
+                      - text: Bluetooth
+                  - listitem "Popular Shopping Ideas" [ref=f5e3376]:
+                    - link "Apply the filter Auxiliary to narrow results" [ref=f5e3378] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003339321111%3A28435758031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435754031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003339321111_2&ds=v1%3Ao3Bn8rltREjoTmaxxIRQNGlucWl7FSpz2eC8fguyYZo
+                      - checkbox [aria-hidden] [ref=f5e3381]
+                      - text: Auxiliary
+                  - listitem "Popular Shopping Ideas" [ref=f5e3383]:
+                    - link "Apply the filter USB to narrow results" [ref=f5e3385] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003339321111%3A28435759031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435754031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003339321111_3&ds=v1%3AuMRTjMAoBBur9l5fe%2B6ME%2BvD98S0ZlGw2rx9kMwOtpA
+                      - checkbox [aria-hidden] [ref=f5e3388]
+                      - text: USB
+                  - listitem "Popular Shopping Ideas" [ref=f5e3390]:
+                    - link "Apply the filter HDMI to narrow results" [ref=f5e3392] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003339321111%3A28435756031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435754031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003339321111_4&ds=v1%3AIlpEvKNSYZUqDBQ8zxbYvfzkCjKJfs1HSdFIhycF0o8
+                      - checkbox [aria-hidden] [ref=f5e3395]
+                      - text: HDMI
+                  - listitem "Popular Shopping Ideas" [ref=f5e3397]:
+                    - link "Apply the filter Optical to narrow results" [ref=f5e3399] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003339321111%3A28435763031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435754031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003339321111_5&ds=v1%3Awuvn%2Fl56nHlnR5EkVQn%2FXAVNdUv0xR%2BK7LmhsrccS%2Fo
+                      - checkbox [aria-hidden] [ref=f5e3402]
+                      - text: Optical
+                  - listitem "Popular Shopping Ideas" [ref=f5e3404]:
+                    - link "Apply the filter RCA to narrow results" [ref=f5e3406] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003339321111%3A28435765031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435754031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003339321111_6&ds=v1%3ApAiVFwOv%2BJteAAb4QLq5CoVOiP3XOjst5sVVf2c0JaU
+                      - checkbox [aria-hidden] [ref=f5e3409]
+                      - text: RCA
+                  - listitem "Popular Shopping Ideas" [ref=f5e3411]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=f5e3413] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003339321111%3A28435761031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435754031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003339321111_7&ds=v1%3Auf%2BBtTsk63bBW%2Byz0kdMyjYvvf14PQhrrHfTtnTySLE
+                      - checkbox [aria-hidden] [ref=f5e3416]
+                      - text: Wi-Fi
+                  - listitem [ref=f5e3418]:
+                    - button "See more, Connectivity" [ref=f5e3421] [cursor=pointer]: See more
+              - group [ref=f5e3423]:
+                - heading "Number of Microphones" [level=2] [ref=f5e3424]
+                - list "Number of Microphones" [ref=f5e3425]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3426]:
+                    - link "Apply the filter 1 to narrow results" [ref=f5e3428] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015521265111%3A100615079031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100615010031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015521265111_1&ds=v1%3APl7zZ61z7xrA48DQJA%2F5zSU1WfVRsp34ydk1nw12bCo
+                      - checkbox [aria-hidden] [ref=f5e3431]
+                      - text: "1"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3433]:
+                    - link "Apply the filter 2 to narrow results" [ref=f5e3435] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015521265111%3A100615077031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100615010031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015521265111_2&ds=v1%3Aq7fehdK%2BjWEMo%2BR9Setnn38ozV7rrsBt%2B2lWkZoLGlE
+                      - checkbox [aria-hidden] [ref=f5e3438]
+                      - text: "2"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3440]:
+                    - link "Apply the filter 3 & above to narrow results" [ref=f5e3442] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015521265111%3A100615082031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100615010031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015521265111_3&ds=v1%3A70sDRuDKV%2B%2B11O38cocooblK4Gza4%2BVHf5CQbjwniEI
+                      - checkbox [aria-hidden] [ref=f5e3445]
+                      - text: 3 & above
+              - group [ref=f5e3447]:
+                - heading "Age Range" [level=2] [ref=f5e3448]
+                - list "Age Range" [ref=f5e3449]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3450]:
+                    - link "Apply the filter Kid to narrow results" [ref=f5e3452] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015680628111%3A203313271031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=203313270031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015680628111_1&ds=v1%3Ao8FS9ct5uoQdi2dG%2BmCx5GzWtIUSE%2FapyjVIsqHE%2FPM
+                      - checkbox [aria-hidden] [ref=f5e3455]
+                      - text: Kid
+                  - listitem "Popular Shopping Ideas" [ref=f5e3457]:
+                    - link "Apply the filter Teen to narrow results" [ref=f5e3459] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015680628111%3A203313272031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=203313270031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015680628111_2&ds=v1%3AuYudofrvb5Zm6pUBA5UORS9ii0cCnbJJs92ee4PsUQ8
+                      - checkbox [aria-hidden] [ref=f5e3462]
+                      - text: Teen
+                  - listitem "Popular Shopping Ideas" [ref=f5e3464]:
+                    - link "Apply the filter Adult to narrow results" [ref=f5e3466] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015680628111%3A203313273031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=203313270031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015680628111_3&ds=v1%3Ap9CACGQ80%2But1w2BrOMgu1FcG54T3PtiVOCYgAKzRuA
+                      - checkbox [aria-hidden] [ref=f5e3469]
+                      - text: Adult
+              - group [ref=f5e3471]:
+                - heading "Frequency Response" [level=2] [ref=f5e3472]
+                - list "Frequency Response" [ref=f5e3473]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3474]:
+                    - link "Apply the filter Up to 99 kHz to narrow results" [ref=f5e3476] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003556959111%3A59301823031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=59301573031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003556959111_1&ds=v1%3AJiUmVXN%2FlXZ68gAd8HjTMhsDBwIdY06LXMRCas36zkQ
+                      - checkbox [aria-hidden] [ref=f5e3479]
+                      - text: Up to 99 kHz
+                  - listitem "Popular Shopping Ideas" [ref=f5e3481]:
+                    - link "Apply the filter 100 to 199 kHz to narrow results" [ref=f5e3483] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003556959111%3A59301829031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=59301573031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003556959111_2&ds=v1%3AhFkb0DI%2BOXpd19bzL%2FopQ80sNG5%2BbD886JX17%2FEdK6Q
+                      - checkbox [aria-hidden] [ref=f5e3486]
+                      - text: 100 to 199 kHz
+                  - listitem "Popular Shopping Ideas" [ref=f5e3488]:
+                    - link "Apply the filter 200 to 299 kHz to narrow results" [ref=f5e3490] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003556959111%3A59301826031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=59301573031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003556959111_3&ds=v1%3AGhWfB4ACRLy9QuJv8p2w8QRI2IQKRmcJ3zoN8hIWRGM
+                      - checkbox [aria-hidden] [ref=f5e3493]
+                      - text: 200 to 299 kHz
+                  - listitem "Popular Shopping Ideas" [ref=f5e3495]:
+                    - link "Apply the filter 300 kHz & above to narrow results" [ref=f5e3497] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003556959111%3A59301818031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=59301573031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003556959111_4&ds=v1%3AeSKtE1%2BiHLg2zg8Z3pFYB11vJ1%2B7OpLmaiTEEUv0oD0
+                      - checkbox [aria-hidden] [ref=f5e3500]
+                      - text: 300 kHz & above
+              - group [ref=f5e3502]:
+                - heading "Speaker Type" [level=2] [ref=f5e3503]
+                - list "Speaker Type" [ref=f5e3504]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3505]:
+                    - link "Apply the filter 3D to narrow results" [ref=f5e3507] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015575471111%3A100766899031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100766819031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015575471111_1&ds=v1%3AH539MgAoLIza0lZM6dru1KXb2hxAHrlu8%2BO7H5zpQgw
+                      - checkbox [aria-hidden] [ref=f5e3510]
+                      - text: 3D
+                  - listitem "Popular Shopping Ideas" [ref=f5e3512]:
+                    - link "Apply the filter Atmospheric to narrow results" [ref=f5e3514] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015575471111%3A100766896031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100766819031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015575471111_2&ds=v1%3A74J01IVoZ%2FYeJflPat%2Bpz8i%2Buy33XWhKfDzdtsVsUyw
+                      - checkbox [aria-hidden] [ref=f5e3517]
+                      - text: Atmospheric
+                  - listitem "Popular Shopping Ideas" [ref=f5e3519]:
+                    - link "Apply the filter Bookshelf to narrow results" [ref=f5e3521] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015575471111%3A100766906031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100766819031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015575471111_3&ds=v1%3ALuwvPNMj2vaju8buW3HSlWXMP1G80n5DqScFMpW%2BqAY
+                      - checkbox [aria-hidden] [ref=f5e3524]
+                      - text: Bookshelf
+                  - listitem "Popular Shopping Ideas" [ref=f5e3526]:
+                    - link "Apply the filter Center Channel to narrow results" [ref=f5e3528] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015575471111%3A100766904031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100766819031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015575471111_4&ds=v1%3Ah2zrMtQp31FoExHZXZKc1EDibmjBGOPS9dLarJSSKdI
+                      - checkbox [aria-hidden] [ref=f5e3531]
+                      - text: Center Channel
+                  - listitem "Popular Shopping Ideas" [ref=f5e3533]:
+                    - link "Apply the filter Coaxial to narrow results" [ref=f5e3535] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015575471111%3A100766902031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100766819031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015575471111_5&ds=v1%3AkNIyUGjEibRfC5yGKhNZatPC4eDFPK64Pfld78RxqRg
+                      - checkbox [aria-hidden] [ref=f5e3538]
+                      - text: Coaxial
+                  - listitem "Popular Shopping Ideas" [ref=f5e3540]:
+                    - link "Apply the filter Component to narrow results" [ref=f5e3542] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015575471111%3A100766900031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100766819031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015575471111_6&ds=v1%3AW8YvuM3PSDdV5k2eNnlnoGGFAm%2BeYJYnXngDlhp%2FrSg
+                      - checkbox [aria-hidden] [ref=f5e3545]
+                      - text: Component
+                  - listitem "Popular Shopping Ideas" [ref=f5e3547]:
+                    - link "Apply the filter Monitor to narrow results" [ref=f5e3549] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015575471111%3A100766911031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100766819031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015575471111_7&ds=v1%3AGa3JWLfEuvROHzHudUNdkW1Yg9lpNceHp6tEQfRsx8Q
+                      - checkbox [aria-hidden] [ref=f5e3552]
+                      - text: Monitor
+                  - listitem [ref=f5e3554]:
+                    - button "See more, Speaker Type" [ref=f5e3557] [cursor=pointer]: See more
+              - group [ref=f5e3559]:
+                - heading "Mounting Type" [level=2] [ref=f5e3560]
+                - list "Mounting Type" [ref=f5e3561]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3562]:
+                    - link "Apply the filter Wall Mount to narrow results" [ref=f5e3564] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293803111%3A28435872031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435870031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293803111_1&ds=v1%3Apta98CU4vIETx6PUBzD4WEvlLm%2F1iNYRckhFUvM%2FNhs
+                      - checkbox [aria-hidden] [ref=f5e3567]
+                      - text: Wall Mount
+                  - listitem "Popular Shopping Ideas" [ref=f5e3569]:
+                    - link "Apply the filter Tabletop Mount to narrow results" [ref=f5e3571] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293803111%3A77182724031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435870031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293803111_2&ds=v1%3Ad9TVFetEJ%2F%2BFWqgF0Fx7xz4kd9mUbalui0spNmCyN7c
+                      - checkbox [aria-hidden] [ref=f5e3574]
+                      - text: Tabletop Mount
+                  - listitem "Popular Shopping Ideas" [ref=f5e3576]:
+                    - link "Apply the filter Floor Standing to narrow results" [ref=f5e3578] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293803111%3A28435873031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435870031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293803111_3&ds=v1%3AAUaQVonWiKwJvNoVS5EzrqeREx2TKEKh0DDnIcbTtFc
+                      - checkbox [aria-hidden] [ref=f5e3581]
+                      - text: Floor Standing
+                  - listitem "Popular Shopping Ideas" [ref=f5e3583]:
+                    - link "Apply the filter Ceiling Mount to narrow results" [ref=f5e3585] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293803111%3A28435874031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435870031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293803111_4&ds=v1%3AE1bsFZWjKgbXH3RJmH%2B7MVLS6wXBR4tDf21CTF6wf%2Fg
+                      - checkbox [aria-hidden] [ref=f5e3588]
+                      - text: Ceiling Mount
+                  - listitem "Popular Shopping Ideas" [ref=f5e3590]:
+                    - link "Apply the filter Door Mount to narrow results" [ref=f5e3592] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293803111%3A77182723031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435870031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293803111_5&ds=v1%3ATTfszkXktoh0Yd%2B8KJ72JrVewE5U8M3PlSujYPztJSs
+                      - checkbox [aria-hidden] [ref=f5e3595]
+                      - text: Door Mount
+                  - listitem "Popular Shopping Ideas" [ref=f5e3597]:
+                    - link "Apply the filter Flush Mount to narrow results" [ref=f5e3599] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293803111%3A28435875031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435870031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293803111_6&ds=v1%3AjzoLR7ASWeykSmLBPwz6c6%2FGKE2Hm%2BgMVBbN3sCUzvY
+                      - checkbox [aria-hidden] [ref=f5e3602]
+                      - text: Flush Mount
+                  - listitem "Popular Shopping Ideas" [ref=f5e3604]:
+                    - link "Apply the filter Handlebar Mount to narrow results" [ref=f5e3606] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293803111%3A28435871031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435870031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293803111_7&ds=v1%3ABSb7qx15rJYN591ETOGcdJ6I327%2BUkqd4PSfszdri%2FA
+                      - checkbox [aria-hidden] [ref=f5e3609]
+                      - text: Handlebar Mount
+                  - listitem "Popular Shopping Ideas" [ref=f5e3611]:
+                    - link "Apply the filter Shelf Mount to narrow results" [ref=f5e3613] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293803111%3A77182722031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435870031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293803111_8&ds=v1%3Ar28XXIVz7Zx5CI1BMYLNCHKIaZ2eS2KPjPLcjXy4WhI
+                      - checkbox [aria-hidden] [ref=f5e3616]
+                      - text: Shelf Mount
+                  - listitem "Popular Shopping Ideas" [ref=f5e3618]:
+                    - link "Apply the filter Rack Mount to narrow results" [ref=f5e3620] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293803111%3A224780635031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435870031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293803111_9&ds=v1%3AQ1t6lbkK7LHqNL0Y%2FyJR7iTjJSRNnuZ2rN8ZvQMoqiE
+                      - checkbox [aria-hidden] [ref=f5e3623]
+                      - text: Rack Mount
+                  - listitem "Popular Shopping Ideas" [ref=f5e3625]:
+                    - link "Apply the filter Under-Seat to narrow results" [ref=f5e3627] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293803111%3A224780633031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28435870031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293803111_10&ds=v1%3Ai%2FDrI8I0sVyKkBYNim%2FYTBXcgnG4gaK5tBilnyEmU%2FA
+                      - checkbox [aria-hidden] [ref=f5e3630]
+                      - text: Under-Seat
+              - group [ref=f5e3632]:
+                - heading "Subwoofer Diameter" [level=2] [ref=f5e3633]
+                - list "Subwoofer Diameter" [ref=f5e3634]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3635]:
+                    - link "Apply the filter 15 to 19 cm to narrow results" [ref=f5e3637] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_feature_two_browse-bin%3A213267985031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=213267973031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_feature_two_browse-bin_1&ds=v1%3AK0eZ3Y%2FpWnt5MFL44MpyABfFhHtzl0tUryumLScT2ho
+                      - checkbox [aria-hidden] [ref=f5e3640]
+                      - text: 15 to 19 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3642]:
+                    - link "Apply the filter 20 to 24 cm to narrow results" [ref=f5e3644] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_feature_two_browse-bin%3A213267974031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=213267973031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_feature_two_browse-bin_2&ds=v1%3AuwcrMC7hvKak5HJszh4o9BB3I2UkxY%2Fsq%2FZMqrcAfI8
+                      - checkbox [aria-hidden] [ref=f5e3647]
+                      - text: 20 to 24 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3649]:
+                    - link "Apply the filter 25 to 29 cm to narrow results" [ref=f5e3651] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_feature_two_browse-bin%3A213267986031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=213267973031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_feature_two_browse-bin_3&ds=v1%3AMXb7iccOb3NzL8hrkQ4tgXQuz7OokBRS3dckQ02d20w
+                      - checkbox [aria-hidden] [ref=f5e3654]
+                      - text: 25 to 29 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3656]:
+                    - link "Apply the filter Up to 14 cm to narrow results" [ref=f5e3658] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_feature_two_browse-bin%3A213267987031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=213267973031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_feature_two_browse-bin_4&ds=v1%3AlTte3nWqLFhiyns3ArvxEcGMAyAs%2BVyuo2zscjytSrM
+                      - checkbox [aria-hidden] [ref=f5e3661]
+                      - text: Up to 14 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3663]:
+                    - link "Apply the filter 15.0 to 22.9 cm to narrow results" [ref=f5e3665] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_feature_two_browse-bin%3A213267980031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=213267973031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_feature_two_browse-bin_5&ds=v1%3AsQWam4NffN8VRgPU0llYW3WPNTEP8NnKr4gS3p6R63Y
+                      - checkbox [aria-hidden] [ref=f5e3668]
+                      - text: 15.0 to 22.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3670]:
+                    - link "Apply the filter 23.0 to 29.9 cm to narrow results" [ref=f5e3672] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_feature_two_browse-bin%3A213267981031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=213267973031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_feature_two_browse-bin_6&ds=v1%3AcCioOXxi%2Fh4LtG%2FySzsxJowUVI65X%2FES%2Bs5JGpvyLlY
+                      - checkbox [aria-hidden] [ref=f5e3675]
+                      - text: 23.0 to 29.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3677]:
+                    - link "Apply the filter 30 cm & above to narrow results" [ref=f5e3679] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_feature_two_browse-bin%3A213267983031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=213267973031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_feature_two_browse-bin_7&ds=v1%3A0C0QLUNWnZaaT%2FYO%2BKcjnuq9eElrRgovmpTSqSB%2FgsQ
+                      - checkbox [aria-hidden] [ref=f5e3682]
+                      - text: 30 cm & above
+              - group [ref=f5e3684]:
+                - heading "Tweeter Diameter" [level=2] [ref=f5e3685]
+                - list "Tweeter Diameter" [ref=f5e3686]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3687]:
+                    - link "Apply the filter Up to 2.9 cm to narrow results" [ref=f5e3689] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015528228111%3A100617691031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100617666031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015528228111_1&ds=v1%3AWXBI%2F6vHrHhN2kqRAFAC2%2FeLePkM22WPUYny%2FDtKvDc
+                      - checkbox [aria-hidden] [ref=f5e3692]
+                      - text: Up to 2.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3694]:
+                    - link "Apply the filter 3 to 4.9 cm to narrow results" [ref=f5e3696] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015528228111%3A100617690031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100617666031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015528228111_2&ds=v1%3AaIRM8kFrw2WWHBv5YebTxnR30PMMgw93IO0ZerRwjGo
+                      - checkbox [aria-hidden] [ref=f5e3699]
+                      - text: 3 to 4.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3701]:
+                    - link "Apply the filter 5 to 7.9 cm to narrow results" [ref=f5e3703] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015528228111%3A100617688031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100617666031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015528228111_3&ds=v1%3A9C58b1Ytjy2gUpR2xdbgLvdAbusbujitIyq218AZvWU
+                      - checkbox [aria-hidden] [ref=f5e3706]
+                      - text: 5 to 7.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3708]:
+                    - link "Apply the filter 8 cm & above to narrow results" [ref=f5e3710] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015528228111%3A100617689031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100617666031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015528228111_4&ds=v1%3A4q1DWNebdJCFJF0b9efQbjttRvxFO6bS4bZjqD4ksJY
+                      - checkbox [aria-hidden] [ref=f5e3713]
+                      - text: 8 cm & above
+              - group [ref=f5e3715]:
+                - heading "Audio Driver Size" [level=2] [ref=f5e3716]
+                - list "Audio Driver Size" [ref=f5e3717]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3718]:
+                    - link "Apply the filter Up to 14 cm to narrow results" [ref=f5e3720] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542025111%3A100639843031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639766031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542025111_1&ds=v1%3AqdKVDp2g%2BD1AAzt%2BS3Z7owkgL8i3C8%2BHmaW88qn66po
+                      - checkbox [aria-hidden] [ref=f5e3723]
+                      - text: Up to 14 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3725]:
+                    - link "Apply the filter 15 to 19 cm to narrow results" [ref=f5e3727] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542025111%3A100639845031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639766031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542025111_2&ds=v1%3AKrermYvIMsTRyw7LVJT0ZxobQTe5R6piquX%2BEP2dZ6E
+                      - checkbox [aria-hidden] [ref=f5e3730]
+                      - text: 15 to 19 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3732]:
+                    - link "Apply the filter 20 to 24 cm to narrow results" [ref=f5e3734] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542025111%3A100639842031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639766031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542025111_3&ds=v1%3AZ41Kgv4IjdV8oHv4Kox08OvdWgmhrK51LtZGCm7EmLE
+                      - checkbox [aria-hidden] [ref=f5e3737]
+                      - text: 20 to 24 cm
+                  - listitem "Popular Shopping Ideas" [ref=f5e3739]:
+                    - link "Apply the filter 30 cm & above to narrow results" [ref=f5e3741] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542025111%3A100639844031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639766031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542025111_4&ds=v1%3AFmU1dMkmkzZACWzpkcdZxqHvjr6V4BmEP%2BVTfgbfbQs
+                      - checkbox [aria-hidden] [ref=f5e3744]
+                      - text: 30 cm & above
+              - group [ref=f5e3746]:
+                - heading "Country of Origin" [level=2] [ref=f5e3747]
+                - list "Country of Origin" [ref=f5e3748]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3749]:
+                    - link "Apply the filter India to narrow results" [ref=f5e3751] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_country_of_origin-bin%3AIN&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=215263484031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_country_of_origin-bin_1&ds=v1%3AjAw0URC8KIUqQ0MxEHLHQWc%2Fw5hwZlFKWhbHwlrMPxE
+                      - checkbox [aria-hidden] [ref=f5e3754]
+                      - text: India
+                  - listitem "Popular Shopping Ideas" [ref=f5e3756]:
+                    - link "Apply the filter United States to narrow results" [ref=f5e3758] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_country_of_origin-bin%3AUS&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=215263484031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_country_of_origin-bin_2&ds=v1%3A0nmeWoHO3w4sWa6wi65vNrZIT%2Bxi%2Bw6dKAdrO%2FmxFRM
+                      - checkbox [aria-hidden] [ref=f5e3761]
+                      - text: United States
+                  - listitem "Popular Shopping Ideas" [ref=f5e3763]:
+                    - link "Apply the filter China to narrow results" [ref=f5e3765] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_country_of_origin-bin%3ACN&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=215263484031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_country_of_origin-bin_3&ds=v1%3AEdOw%2Bnv54RsG8v94ytz%2BHUDY6a06w3tWOZI%2Fx11jmME
+                      - checkbox [aria-hidden] [ref=f5e3768]
+                      - text: China
+                  - listitem "Popular Shopping Ideas" [ref=f5e3770]:
+                    - link "Apply the filter Hong Kong to narrow results" [ref=f5e3772] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_country_of_origin-bin%3AHK&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=215263484031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_country_of_origin-bin_4&ds=v1%3A9A5MpBXk7xlJmLAiQ0BzCYUynWXNReeGImbAxJiLZig
+                      - checkbox [aria-hidden] [ref=f5e3775]
+                      - text: Hong Kong
+                  - listitem "Popular Shopping Ideas" [ref=f5e3777]:
+                    - link "Apply the filter Vietnam to narrow results" [ref=f5e3779] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_country_of_origin-bin%3AVN&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=215263484031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_country_of_origin-bin_5&ds=v1%3AtkE9Kb7tavxKurCY5NH6NbUwDN0doiN4HhS7jOytTGM
+                      - checkbox [aria-hidden] [ref=f5e3782]
+                      - text: Vietnam
+                  - listitem [ref=f5e3784]:
+                    - button "See more, Country of Origin" [ref=f5e3787] [cursor=pointer]: See more
+              - group [ref=f5e3789]:
+                - heading "Audio Driver Type" [level=2] [ref=f5e3790]
+                - list "Audio Driver Type" [ref=f5e3791]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3792]:
+                    - link "Apply the filter Balanced Armature Driver to narrow results" [ref=f5e3794] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542269111%3A100639836031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639765031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542269111_1&ds=v1%3AdSFwsdN9Fkl3gdiQaYrJSxzWJHIMg8Haxz3sfHs8Nn4
+                      - checkbox [aria-hidden] [ref=f5e3797]
+                      - text: Balanced Armature Driver
+                  - listitem "Popular Shopping Ideas" [ref=f5e3799]:
+                    - link "Apply the filter Bass Driver to narrow results" [ref=f5e3801] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542269111%3A212238265031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639765031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542269111_2&ds=v1%3AkfdK2Z1CIgXFrPhS3JONTzXrnCFsigIqZzgFvfjtCY0
+                      - checkbox [aria-hidden] [ref=f5e3804]
+                      - text: Bass Driver
+                  - listitem "Popular Shopping Ideas" [ref=f5e3806]:
+                    - link "Apply the filter Bone Conduction Driver to narrow results" [ref=f5e3808] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542269111%3A100639838031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639765031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542269111_3&ds=v1%3AO5QmjcT8hG%2FtgmhT7wK3WxHMy1csQMajXt36nwCghW8
+                      - checkbox [aria-hidden] [ref=f5e3811]
+                      - text: Bone Conduction Driver
+                  - listitem "Popular Shopping Ideas" [ref=f5e3813]:
+                    - link "Apply the filter Custom Driver to narrow results" [ref=f5e3815] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542269111%3A212238264031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639765031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542269111_4&ds=v1%3AK0rQOmVaGFAfuHiszFzupzEE9i7PzcrxbIOfpPA41ps
+                      - checkbox [aria-hidden] [ref=f5e3818]
+                      - text: Custom Driver
+                  - listitem "Popular Shopping Ideas" [ref=f5e3820]:
+                    - link "Apply the filter DLC Driver to narrow results" [ref=f5e3822] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542269111%3A212238266031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639765031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542269111_5&ds=v1%3AEEu%2F8jW7cFU9WDv0MNlHEV3Y6oGALT1VdJNfIcaqdzQ
+                      - checkbox [aria-hidden] [ref=f5e3825]
+                      - text: DLC Driver
+                  - listitem "Popular Shopping Ideas" [ref=f5e3827]:
+                    - link "Apply the filter Dynamic Driver to narrow results" [ref=f5e3829] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542269111%3A100639834031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639765031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542269111_6&ds=v1%3AuDrX%2BBIZp7KzgFvzliydo%2BAvBhBCG%2FOOCh2J6DodCGA
+                      - checkbox [aria-hidden] [ref=f5e3832]
+                      - text: Dynamic Driver
+                  - listitem "Popular Shopping Ideas" [ref=f5e3834]:
+                    - link "Apply the filter Hybrid Driver to narrow results" [ref=f5e3836] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542269111%3A100639839031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639765031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542269111_7&ds=v1%3AncmddggeamA473z1FuvGUua0u7He5w7EHswHE6GhYzQ
+                      - checkbox [aria-hidden] [ref=f5e3839]
+                      - text: Hybrid Driver
+                  - listitem "Popular Shopping Ideas" [ref=f5e3841]:
+                    - link "Apply the filter Mid Range Driver to narrow results" [ref=f5e3843] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542269111%3A212238263031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639765031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542269111_8&ds=v1%3Anx9HwSwj23oeok2qeAyPAGewVSCTjMHgkUHxLEMNPAs
+                      - checkbox [aria-hidden] [ref=f5e3846]
+                      - text: Mid Range Driver
+                  - listitem "Popular Shopping Ideas" [ref=f5e3848]:
+                    - link "Apply the filter Piezoelectric Driver to narrow results" [ref=f5e3850] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542269111%3A100639837031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639765031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542269111_9&ds=v1%3ARa4kj%2ByVPqqwWo1vHLnqwJI7AdZapbHni8FHlteJ66M
+                      - checkbox [aria-hidden] [ref=f5e3853]
+                      - text: Piezoelectric Driver
+                  - listitem "Popular Shopping Ideas" [ref=f5e3855]:
+                    - link "Apply the filter Planar Magnetic Driver to narrow results" [ref=f5e3857] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-101015542269111%3A100639835031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=100639765031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-101015542269111_10&ds=v1%3AqEWDWX%2FST%2FXWT7GriAbUCxaua%2BqufPXms%2FWNbpEQ%2FjI
+                      - checkbox [aria-hidden] [ref=f5e3860]
+                      - text: Planar Magnetic Driver
+              - group [ref=f5e3862]:
+                - heading "Channel Configuration" [level=2] [ref=f5e3863]
+                - list "Channel Configuration" [ref=f5e3864]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3865]:
+                    - link "Apply the filter 2.0 to narrow results" [ref=f5e3867] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293181111%3A28467290031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28467267031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293181111_1&ds=v1%3A%2B5whEgQtwkvAtXogTasIlR5fz72ah7DMLwHz8BvLTmY
+                      - checkbox [aria-hidden] [ref=f5e3870]
+                      - text: "2.0"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3872]:
+                    - link "Apply the filter 1.0 to narrow results" [ref=f5e3874] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293181111%3A28467268031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28467267031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293181111_2&ds=v1%3AclID65s%2BPWj7tMumfpL5iZDZahV0lsEbyCjDZsuUm1w
+                      - checkbox [aria-hidden] [ref=f5e3877]
+                      - text: "1.0"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3879]:
+                    - link "Apply the filter 2.1 to narrow results" [ref=f5e3881] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293181111%3A28467277031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28467267031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293181111_3&ds=v1%3AvtsXPvKPujFyqSm5zzPaFUnZtN9FFJVid0bTyG6LxrY
+                      - checkbox [aria-hidden] [ref=f5e3884]
+                      - text: "2.1"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3886]:
+                    - link "Apply the filter 1.1 to narrow results" [ref=f5e3888] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293181111%3A28467291031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28467267031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293181111_4&ds=v1%3Afla7qStAMme83Gurn2aDvhk7XK3bdGXtshV9dacvjvU
+                      - checkbox [aria-hidden] [ref=f5e3891]
+                      - text: "1.1"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3893]:
+                    - link "Apply the filter 2.2 to narrow results" [ref=f5e3895] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293181111%3A28467276031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28467267031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293181111_5&ds=v1%3AWdbKnLJ2r%2Fzky8TgGKNR3GIkwBKQ0uQL6%2FdQAv%2F%2BoOY
+                      - checkbox [aria-hidden] [ref=f5e3898]
+                      - text: "2.2"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3900]:
+                    - link "Apply the filter 2.3 to narrow results" [ref=f5e3902] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293181111%3A28467279031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28467267031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293181111_6&ds=v1%3AqmYVSfdb5MtyTvfxhetkLBauZ4AoXI0ejlYve98Lloc
+                      - checkbox [aria-hidden] [ref=f5e3905]
+                      - text: "2.3"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3907]:
+                    - link "Apply the filter 3.0 to narrow results" [ref=f5e3909] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1003293181111%3A28467281031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=28467267031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1003293181111_7&ds=v1%3Ag2zYmGV7iawu4tN2Kn4cK6m4kDt4G1Y5awfIK%2F6oZek
+                      - checkbox [aria-hidden] [ref=f5e3912]
+                      - text: "3.0"
+                  - listitem [ref=f5e3914]:
+                    - button "See more, Channel Configuration" [ref=f5e3917] [cursor=pointer]: See more
+              - group [ref=f5e3919]:
+                - heading "Model Year" [level=2] [ref=f5e3920]
+                - list "Model Year" [ref=f5e3921]:
+                  - listitem "Popular Shopping Ideas" [ref=f5e3922]:
+                    - link "Apply the filter 2026 to narrow results" [ref=f5e3924] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1004218864091%3A14354459031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=14354437031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004218864091_1&ds=v1%3AMYUiNjDEL2sYYpeEUfgEC5%2F7lPITyStO%2BEe1DcyDPcY
+                      - checkbox [aria-hidden] [ref=f5e3927]
+                      - text: "2026"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3929]:
+                    - link "Apply the filter 2025 to narrow results" [ref=f5e3931] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1004218864091%3A14354458031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=14354437031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004218864091_2&ds=v1%3AUUPF4WKDtWAWqmlVYIUzkkAKEUd%2FmosWL778gEWapic
+                      - checkbox [aria-hidden] [ref=f5e3934]
+                      - text: "2025"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3936]:
+                    - link "Apply the filter 2024 to narrow results" [ref=f5e3938] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1004218864091%3A14354457031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=14354437031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004218864091_3&ds=v1%3AL11J4g4JEHWfy9v3NXzgp0aSo0lx6%2BNLfXexK0rN2Js
+                      - checkbox [aria-hidden] [ref=f5e3941]
+                      - text: "2024"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3943]:
+                    - link "Apply the filter 2023 to narrow results" [ref=f5e3945] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1004218864091%3A14354456031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=14354437031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004218864091_4&ds=v1%3AiqzBk3x0HtlBtauAxa1PpNnD3n0bUtO4EgvwQCcHAo8
+                      - checkbox [aria-hidden] [ref=f5e3948]
+                      - text: "2023"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3950]:
+                    - link "Apply the filter 2022 to narrow results" [ref=f5e3952] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1004218864091%3A14354455031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=14354437031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004218864091_5&ds=v1%3ANZGg3msTlJA%2B%2BM%2B5gMSMlM5%2F03gKBQJidu6T%2B58eM54
+                      - checkbox [aria-hidden] [ref=f5e3955]
+                      - text: "2022"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3957]:
+                    - link "Apply the filter 2021 to narrow results" [ref=f5e3959] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1004218864091%3A14354454031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=14354437031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004218864091_6&ds=v1%3AMsv8ClvAOqRiJ9nuZiuChLA5plO6uCFE57TP%2FSqqEXg
+                      - checkbox [aria-hidden] [ref=f5e3962]
+                      - text: "2021"
+                  - listitem "Popular Shopping Ideas" [ref=f5e3964]:
+                    - link "Apply the filter 2020 to narrow results" [ref=f5e3966] [cursor=pointer]:
+                      - /url: /s?k=Speaker&rh=p_n_g-1004218864091%3A14354453031&dc&crid=63OSTSQTGQ1L&qid=1797073621&rnid=14354437031&sprefix=speaker%2Caps%2C205&ref=sr_nr_p_n_g-1004218864091_7&ds=v1%3Ax%2F2m%2BAtdUqpgAUOAa8w24z1D2k827MfOUQ8mBfVCiYQ
+                      - checkbox [aria-hidden] [ref=f5e3969]
+                      - text: "2020"
+                  - listitem [ref=f5e3971]:
+                    - button "See more, Model Year" [ref=f5e3974] [cursor=pointer]: See more
+    - complementary "Your recently viewed items and featured recommendations" [ref=f5e3976]:
+      - generic [ref=f5e3984]:
+        - heading "See personalized recommendations" [level=2] [ref=f5e3985]
+        - link "Sign in" [ref=f5e3988] [cursor=pointer]:
+          - /url: https://www.amazon.in/ap/signin?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fref%3Drhf_sign_in&openid.assoc_handle=inflex&openid.pape.max_auth_age=0
+        - generic [ref=f5e3989]:
+          - text: New customer?
+          - link "Start here." [ref=f5e3990] [cursor=pointer]:
+            - /url: https://www.amazon.in/ap/register?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fref%3Drhf_sign_in&openid.assoc_handle=inflex
+    - generic [ref=f5e3991]:
+      - button "Back to top" [ref=f5e3992] [cursor=pointer]
+      - generic [ref=f5e3994]:
+        - generic [ref=f5e3995]:
+          - heading "Get to Know Us" [level=6] [ref=f5e3996]
+          - list [ref=f5e3997]:
+            - listitem [ref=f5e3998]:
+              - link "About Amazon" [ref=f5e3999] [cursor=pointer]:
+                - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f5e4000]:
+              - link "Careers" [ref=f5e4001] [cursor=pointer]:
+                - /url: https://amazon.jobs
+            - listitem [ref=f5e4002]:
+              - link "Press Releases" [ref=f5e4003] [cursor=pointer]:
+                - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f5e4004]:
+              - link "Amazon Science" [ref=f5e4005] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=f5e4007]:
+          - heading "Connect with Us" [level=6] [ref=f5e4008]
+          - list [ref=f5e4009]:
+            - listitem [ref=f5e4010]:
+              - link "Facebook" [ref=f5e4011] [cursor=pointer]:
+                - /url: https://www.facebook.com/AmazonIN
+            - listitem [ref=f5e4012]:
+              - link "Twitter" [ref=f5e4013] [cursor=pointer]:
+                - /url: https://x.com/AmazonIN
+            - listitem [ref=f5e4014]:
+              - link "Instagram" [ref=f5e4015] [cursor=pointer]:
+                - /url: https://www.instagram.com/amazondotin
+        - generic [ref=f5e4017]:
+          - heading "Make Money with Us" [level=6] [ref=f5e4018]
+          - list [ref=f5e4019]:
+            - listitem [ref=f5e4020]:
+              - link "Sell on Amazon" [ref=f5e4021] [cursor=pointer]:
+                - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+            - listitem [ref=f5e4022]:
+              - link "Sell under Amazon Accelerator" [ref=f5e4023] [cursor=pointer]:
+                - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+            - listitem [ref=f5e4024]:
+              - link "Protect and Build Your Brand" [ref=f5e4025] [cursor=pointer]:
+                - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+            - listitem [ref=f5e4026]:
+              - link "Amazon Global Selling" [ref=f5e4027] [cursor=pointer]:
+                - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+            - listitem [ref=f5e4028]:
+              - link "Supply to Amazon" [ref=f5e4029] [cursor=pointer]:
+                - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+            - listitem [ref=f5e4030]:
+              - link "Become an Affiliate" [ref=f5e4031] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+            - listitem [ref=f5e4032]:
+              - link "Fulfilment by Amazon" [ref=f5e4033] [cursor=pointer]:
+                - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+            - listitem [ref=f5e4034]:
+              - link "Advertise Your Products" [ref=f5e4035] [cursor=pointer]:
+                - /url: https://advertising.amazon.in/?ref=Amz.in
+            - listitem [ref=f5e4036]:
+              - link "Amazon Pay on Merchants" [ref=f5e4037] [cursor=pointer]:
+                - /url: https://www.amazonpay.in/merchant?ref_=footer_mm_apay
+        - generic [ref=f5e4039]:
+          - heading "Let Us Help You" [level=6] [ref=f5e4040]
+          - list [ref=f5e4041]:
+            - listitem [ref=f5e4042]:
+              - link "Your Account" [ref=f5e4043] [cursor=pointer]:
+                - /url: /gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=f5e4044]:
+              - link "Returns Centre" [ref=f5e4045] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=f5e4046]:
+              - link "Recalls and Product Safety Alerts" [ref=f5e4047] [cursor=pointer]:
+                - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+            - listitem [ref=f5e4048]:
+              - link "100% Purchase Protection" [ref=f5e4049] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+            - listitem [ref=f5e4050]:
+              - link "Amazon App Download" [ref=f5e4051] [cursor=pointer]:
+                - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+            - listitem [ref=f5e4052]:
+              - link "Help" [ref=f5e4053] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+      - generic [ref=f5e4055]:
+        - link "Amazon India Home" [ref=f5e4058] [cursor=pointer]:
+          - /url: /ref=footer_logo
+        - generic [ref=f5e4061]:
+          - generic [ref=f5e4062]:
+            - link "Choose a language for shopping. Current selection is English." [ref=f5e4063] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=f5e4065]: English
+            - button "Expand to Change Language or Country" [ref=f5e4066] [cursor=pointer]
+          - button "Choose a country/region for shopping. The current selection is India." [ref=f5e4067] [cursor=pointer]:
+            - generic [ref=f5e4069]: India
+      - generic "More on Amazon" [ref=f5e4070]:
+        - generic "More on Amazon" [ref=f5e4071]:
+          - list [ref=f5e4072]:
+            - listitem [ref=f5e4073]:
+              - link [ref=f5e4074] [cursor=pointer]:
+                - /url: https://www.abebooks.com/
+                - heading "AbeBooks" [level=5] [ref=f5e4075]
+                - generic [ref=f5e4076]: Books, art& collectibles
+            - listitem [aria-hidden] [ref=f5e4077]
+            - listitem [ref=f5e4078]:
+              - link [ref=f5e4079] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=f5e4080]
+                - generic [ref=f5e4081]: Scalable CloudComputing Services
+            - listitem [aria-hidden] [ref=f5e4082]
+            - listitem [ref=f5e4083]:
+              - link [ref=f5e4084] [cursor=pointer]:
+                - /url: https://www.audible.in/
+                - heading "Audible" [level=5] [ref=f5e4085]
+                - generic [ref=f5e4086]: DownloadAudio Books
+            - listitem [aria-hidden] [ref=f5e4087]
+            - listitem [ref=f5e4088]:
+              - link [ref=f5e4089] [cursor=pointer]:
+                - /url: https://www.imdb.com/
+                - heading "IMDb" [level=5] [ref=f5e4090]
+                - generic [ref=f5e4091]: Movies, TV& Celebrities
+          - list [ref=f5e4092]:
+            - listitem [ref=f5e4093]:
+              - link [ref=f5e4094] [cursor=pointer]:
+                - /url: https://www.shopbop.com/
+                - heading "Shopbop" [level=5] [ref=f5e4095]
+                - generic [ref=f5e4096]: DesignerFashion Brands
+            - listitem [aria-hidden] [ref=f5e4097]
+            - listitem [ref=f5e4098]:
+              - link [ref=f5e4099] [cursor=pointer]:
+                - /url: /business?ref=footer_aingw
+                - heading "Amazon Business" [level=5] [ref=f5e4100]
+                - generic [ref=f5e4101]: Everything ForYour Business
+            - listitem [aria-hidden] [ref=f5e4102]
+            - listitem [ref=f5e4103]:
+              - link "Amazon Music Stream millions of songs" [ref=f5e4104] [cursor=pointer]:
+                - /url: /music/player?ref=footer_apm
+                - heading "Amazon Music" [level=5] [ref=f5e4105]
+                - generic [ref=f5e4106]: Stream millions of songs
+            - listitem [aria-hidden] [ref=f5e4107]
+            - listitem [aria-hidden] [ref=f5e4108]
+      - generic [ref=f5e4109]:
+        - list [ref=f5e4110]:
+          - listitem [ref=f5e4111]:
+            - link "Conditions of Use & Sale" [ref=f5e4112] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+          - listitem [ref=f5e4113]:
+            - link "Privacy Notice" [ref=f5e4114] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+          - listitem [ref=f5e4115]:
+            - link "Interest-Based Ads" [ref=f5e4116] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+        - generic [ref=f5e4117]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=f5e4119]:
+      - iframe [ref=f7e2]
+  - status
+```
+
+# Test source
+
+```ts
+  154 | 			const found = highestOff(card.cardText);
+  155 | 			if (found === null) return "no value";
+  156 | 			const fits: boolean = found.percent >= firstNumber(option) - discountBuffer();
+  157 | 			if (fits) log.info(`Discount '${option}': ${card.asin} fits on "${found.phrase}"`);
+  158 | 			return fits ? "fits" : "does not fit";
+  159 | 		},
+  160 | 	},
+  161 | ];
+  162 | 
+  163 | // The price of the card is inside the range. A side that is open (null) has no limit.
+  164 | export function priceVerdict(card: Card, min: number | null, max: number | null): Judged {
+  165 | 	const price: number = firstNumber(card.price);
+  166 | 	const what: string = `${card.title.slice(0, 40)} ${card.price}`;
+  167 | 	if (Number.isNaN(price)) return { what, verdict: "no value" };
+  168 | 	return { what, verdict: (min === null || price >= min) && (max === null || price <= max) ? "fits" : "does not fit" };
+  169 | }
+  170 | 
+  171 | // The card agrees with itself: (M.R.P. - price) / M.R.P. rounds to the printed percent. A card that does not print all three is not judged.
+  172 | export function selfCheckVerdict(card: Card): Judged {
+  173 | 	const price: number = firstNumber(card.price);
+  174 | 	const mrp: number = firstNumber(card.mrp);
+  175 | 	const printed: number = firstNumber(card.discount);
+  176 | 	if ([price, mrp, printed].some(Number.isNaN)) return { what: card.title.slice(0, 40), verdict: "no value" };
+  177 | 	return { what: `${card.title.slice(0, 40)} price ${price}, M.R.P. ${mrp}, printed ${printed}%`, verdict: Math.abs(Math.round((mrp - price) / mrp * 100) - printed) <= 1 ? "fits" : "does not fit" };
+  178 | }
+  179 | 
+  180 | 
+  181 | // ---- Facts checked on the product pages ----
+  182 | 
+  183 | // The filter is applied, so the product page must show the label (Pay on Delivery, Top Brand). The exception is a page that says the
+  184 | // product cannot be shipped to the chosen location: it has no such label whatever the filter says, so it is not judged.
+  185 | export function badgeVerdict(product: BadgeFacts, option: string): Judged {
+  186 | 	const what: string = `${product.asin} (${option})`;
+  187 | 	if (product.problem !== "" || (product.badge === "" && product.cannotShip)) return { what, verdict: "no value" };
+  188 | 	return { what, verdict: product.badge !== "" ? "fits" : "does not fit" };
+  189 | }
+  190 | 
+  191 | // The product is sold by the option's seller, in the buy box or in another offer.
+  192 | export function sellerVerdict(product: SellerFacts, option: string): Judged {
+  193 | 	const sold: boolean = (product.seller !== "" && sameSeller(product.seller, option)) || product.offerSellers.some((seller) => sameSeller(seller, option));
+  194 | 	const noSeller: boolean = product.seller === "" && product.offerSellers.length === 0;
+  195 | 	return { what: `${product.asin} (${option}, page shows '${product.seller}')`, verdict: product.problem !== "" || noSeller ? "no value" : sold ? "fits" : "does not fit" };
+  196 | }
+  197 | 
+  198 | // The rating on the card and on the product page: both print "N out of 5 stars", and a difference of one tenth is rounding.
+  199 | export function ratingVerdict(product: RatingFacts, cardRatingText: string): Judged {
+  200 | 	const cardRating: number = firstNumber(cardRatingText);
+  201 | 	const pageRating: number = firstNumber(product.rating);
+  202 | 	if (product.problem !== "" || Number.isNaN(cardRating) || Number.isNaN(pageRating)) return { what: product.asin, verdict: "no value" };
+  203 | 	return { what: `${product.asin} card ${cardRating}, page ${pageRating}`, verdict: Math.abs(cardRating - pageRating) <= 0.1001 ? "fits" : "does not fit" };
+  204 | }
+  205 | 
+  206 | 
+  207 | // ---- Reporting and saving ----
+  208 | 
+  209 | // What is missing when an item shows nothing to judge, for the checks where that is a failure (CARD_NO_VALUE_FAILS_<KEY>).
+  210 | const NO_VALUE_REASON: Partial<Record<CheckKey, string>> = {
+  211 | 	PRICE: "the card shows no price",
+  212 | 	DISCOUNT: "the card shows no discount ('NN% off' nowhere in its text)",
+  213 | 	SELF_CHECK: "the card does not show all of price, M.R.P. and printed discount",
+  214 | };
+  215 | 
+  216 | // When the setting for the check says so, an item with "no value" becomes "does not fit" and its text says what is missing.
+  217 | export function applyNoValuePolicy(key: CheckKey, items: Judged[]): Judged[] {
+  218 | 	if (!noValueFails(key)) return items;
+  219 | 	const reason: string = NO_VALUE_REASON[key] ?? "the page shows nothing to judge";
+  220 | 	return items.map((item) => item.verdict === "no value" ? { what: `${item.what} [${reason}]`, verdict: "does not fit" } : item);
+  221 | }
+  222 | 
+  223 | // Counts the judged items and fails (softly, so every check of the test is reported) when the share that fits is under the threshold of the check.
+  224 | // When nothing could be judged (an empty list, or every item shows no value) the check fails too, unless CARD_NOTHING_JUDGED=inconclusive:
+  225 | // then it is marked "inconclusive" on the test and does not fail.
+  226 | export function checkShare(label: string, allItems: Judged[], key: CheckKey): void {
+  227 | 	const threshold: number = thresholdOf(key);
+  228 | 	const items: Judged[] = applyNoValuePolicy(key, allItems);
+  229 | 	const fits: number = items.filter((item) => item.verdict === "fits").length;
+  230 | 	const misfits: string[] = items.filter((item) => item.verdict === "does not fit").map((item) => item.what);
+  231 | 	// Counted on what was read, before the policy, so the items that show nothing are not hidden when the policy turns them into misfits.
+  232 | 	const noValue: number = allItems.filter((item) => item.verdict === "no value").length;
+  233 | 	const noValueNote: string = noValue > 0 && noValueFails(key) ? ` (counted as not fitting)` : "";
+  234 | 	const judged: number = fits + misfits.length;
+  235 | 	console.log(`${label}: ${fits} of ${judged} fit, ${noValue} show no value${noValueNote}${misfits.length > 0 ? `; do not fit: ${misfits.join(" | ")}` : ""}`);
+  236 | 
+  237 | 	// The same in the test's log, with the items that were not judged: what fits, what does not, and what could not be told.
+  238 | 	log.info(`CHECK ${label}: ${fits} of ${judged} judged fit (needs at least ${threshold}), ${noValue} show no value${noValueNote}`);
+  239 | 	if (misfits.length > 0) log.warn(`${label}: do not fit: ${misfits.join(" | ")}`);
+  240 | 	const unjudged: string[] = items.filter((item) => item.verdict === "no value").map((item) => item.what); // empty when the policy counts them as misfits
+  241 | 	if (unjudged.length > 0) log.info(`${label}: not judged (no value): ${unjudged.slice(0, 10).join(" | ")}${unjudged.length > 10 ? ` | ... and ${unjudged.length - 10} more` : ""}`);
+  242 | 
+  243 | 	if (judged === 0) {
+  244 | 		const message: string = `${label}: nothing could be judged (${items.length} item(s) read, ${noValue} show no value)`;
+  245 | 		if (nothingJudgedIsInconclusive()) {
+  246 | 			log.warn(`${message}, so the check is marked inconclusive (CARD_NOTHING_JUDGED=inconclusive)`);
+  247 | 			test.info().annotations.push({ type: "inconclusive", description: message });
+  248 | 		} else {
+  249 | 			log.warn(`${message}, so the check fails`);
+  250 | 			expect.soft(false, message).toBe(true);
+  251 | 		}
+  252 | 		return;
+  253 | 	}
+> 254 | 	expect.soft(fits / judged, `${label}: the share that fits must be at least ${threshold}. Not fitting: ${misfits.join(" | ")}`).toBeGreaterThanOrEqual(threshold);
+      |                                                                                                                                 ^ Error: Speaker Brands 'Jabra': the share that fits must be at least 1. Not fitting: Speak 410 for PCOffice Speakerphone
+  255 | }
+  256 | 
+  257 | // Saves what was read as collected/<search term>__<name>.json, before any check, so it is kept even when a check fails.
+  258 | export function saveCollected(searchTerm: string, name: string, data: unknown): void {
+  259 | 	const folder: string = process.env.COLLECT_DIR ?? "collected";
+  260 | 	const file: string = path.join(folder, `${searchTerm}__${name.replace(/\s+/g, "_")}.json`);
+  261 | 	fs.mkdirSync(folder, { recursive: true });
+  262 | 	fs.writeFileSync(file, JSON.stringify({ searchTerm, name, collectedAt: new Date().toISOString(), data }, null, 1));
+  263 | 	log.info(`Saved what was read to ${file}`);
+  264 | }
+  265 | 
+  266 | // The Seller test does not fail, so its result goes to the log: per option how many products are sold by that seller, and which are not.
+  267 | export function logSellerResult(label: string, option: string, judged: Judged[]): void {
+  268 | 	const count = (verdict: Verdict): number => judged.filter((item) => item.verdict === verdict).length;
+  269 | 	log.info(`CHECK ${label} '${option}': ${count("fits")} of ${judged.length} product(s) sold by that seller, ${count("does not fit")} sold by another, ${count("no value")} unread or with no seller (reported, not failed)`);
+  270 | 	const different: string[] = judged.filter((item) => item.verdict === "does not fit").map((item) => item.what);
+  271 | 	if (different.length > 0) log.warn(`${label} '${option}': seller mismatch: ${different.join(" | ")}`);
+  272 | }
+  273 | 
+  274 | // Says in the test's log which rule the test applies, so the rest of the log can be read against it.
+  275 | export function logRule(rule: string): void {
+  276 | 	log.section(`RULE: ${rule}`);
+  277 | }
+  278 | 
+```

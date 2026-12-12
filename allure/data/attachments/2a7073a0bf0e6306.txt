@@ -1,0 +1,4 @@
+[Tablet: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter 'up to 1.4 ghz' on product 'apple ipad mini, standard glass, wi-fi, 128gb - starlight'; not counting it as a mismatch
+[Tablet: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter 'up to 1.4 ghz' on product 'apple ipad mini, standard glass, wi-fi, 128gb - midnight'; not counting it as a mismatch
+[Tablet: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter 'up to 1.4 ghz' on product 'apple ipad mini, standard glass, wi-fi, 256gb - midnight'; not counting it as a mismatch
+[Tablet: verifyingProcessorSpeedFilterFunctionality ] No usable Processor Speed row for filter 'up to 1.4 ghz' on product 'apple ipad mini, standard glass, wi-fi + cellular, 128gb - midnight'; not counting it as a mismatch

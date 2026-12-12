@@ -1,0 +1,59 @@
+2026-12-12 11:08:20.712 INFO  [Test] Started 'Speaker: Price range filter, checked on the cards' (project: chromium, worker 3)
+
+2026-12-12 11:08:20.811 INFO  [CardChecks] ============ RULE: Speaker Price: every range is applied; the URL and both sliders show the range, and every card price is inside it; every judged card must fit ============
+
+2026-12-12 11:08:20.812 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2026-12-12 11:08:20.813 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:08:22.535 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:08:27.017 INFO  [CardFilterFlows] Searching for 'Speaker'
+2026-12-12 11:08:32.002 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Speaker)
+2026-12-12 11:08:32.547 INFO  [GenericUtility] 'Price': the options settled at 5 option(s)
+2026-12-12 11:08:32.553 INFO  [RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+
+2026-12-12 11:08:32.553 INFO  [CardFilterFlows] ============ FILTER 'Price': checking up to 5 range(s) ============
+
+2026-12-12 11:08:32.566 INFO  [CardFilterFlows] ============ PRICE RANGE 'Up to ₹600' (position 1 of 5) ============
+2026-12-12 11:08:32.566 INFO  [CardFilterFlows] 'Up to ₹600': its link says no minimum to 60000 paise; clicking it
+2026-12-12 11:08:35.427 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:08:35.934 INFO  [CardFilterFlows] 'Up to ₹600': the URL shows '-60000' (expected '-60000'), the sliders read '₹98' to '₹600'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:08:35.937 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Up to ₹600'
+2026-12-12 11:08:37.555 INFO  [CardFilterFlows] 'Up to ₹600' cleared
+
+2026-12-12 11:08:37.569 INFO  [CardFilterFlows] ============ PRICE RANGE '₹600 - ₹1,000' (position 2 of 5) ============
+2026-12-12 11:08:37.569 INFO  [CardFilterFlows] '₹600 - ₹1,000': its link says from 60000 paise to 100000 paise; clicking it
+2026-12-12 11:08:40.460 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:08:40.954 INFO  [CardFilterFlows] '₹600 - ₹1,000': the URL shows '60000-100000' (expected '60000-100000'), the sliders read '₹600' to '₹1,000'; read 16 card(s): 15 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 1 with no main offer
+2026-12-12 11:08:40.956 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹600 - ₹1,000'
+2026-12-12 11:08:42.616 INFO  [CardFilterFlows] '₹600 - ₹1,000' cleared
+
+2026-12-12 11:08:42.631 INFO  [CardFilterFlows] ============ PRICE RANGE '₹1,000 - ₹2,300' (position 3 of 5) ============
+2026-12-12 11:08:42.631 INFO  [CardFilterFlows] '₹1,000 - ₹2,300': its link says from 100000 paise to 230000 paise; clicking it
+2026-12-12 11:08:45.494 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:08:45.982 INFO  [CardFilterFlows] '₹1,000 - ₹2,300': the URL shows '100000-230000' (expected '100000-230000'), the sliders read '₹1,000' to '₹2,300'; read 16 card(s): 15 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 1 with no main offer
+2026-12-12 11:08:45.985 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹1,000 - ₹2,300'
+2026-12-12 11:08:47.622 INFO  [CardFilterFlows] '₹1,000 - ₹2,300' cleared
+
+2026-12-12 11:08:47.633 INFO  [CardFilterFlows] ============ PRICE RANGE '₹2,300 - ₹4,900' (position 4 of 5) ============
+2026-12-12 11:08:47.633 INFO  [CardFilterFlows] '₹2,300 - ₹4,900': its link says from 230000 paise to 490000 paise; clicking it
+2026-12-12 11:08:50.482 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:08:51.142 INFO  [CardFilterFlows] '₹2,300 - ₹4,900': the URL shows '230000-490000' (expected '230000-490000'), the sliders read '₹2,300' to '₹4,900'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:08:51.145 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹2,300 - ₹4,900'
+2026-12-12 11:08:52.760 INFO  [CardFilterFlows] '₹2,300 - ₹4,900' cleared
+
+2026-12-12 11:08:52.770 INFO  [CardFilterFlows] ============ PRICE RANGE 'Over ₹4,900' (position 5 of 5) ============
+2026-12-12 11:08:52.770 INFO  [CardFilterFlows] 'Over ₹4,900': its link says from 490000 paise to no maximum; clicking it
+2026-12-12 11:08:55.577 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:08:56.090 INFO  [CardFilterFlows] 'Over ₹4,900': the URL shows '490000-' (expected '490000-'), the sliders read '₹4,900' to '₹629,200+'; read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:08:56.092 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Over ₹4,900'
+2026-12-12 11:08:57.760 INFO  [CardFilterFlows] 'Over ₹4,900' cleared
+
+2026-12-12 11:08:57.760 INFO  [CardFilterFlows] ============ FILTER 'Price' DONE: 5 range(s) read, not applied: none ============
+2026-12-12 11:08:57.761 INFO  [CardChecks] Saved what was read to collected/Speaker__Price.json
+2026-12-12 11:08:57.766 INFO  [CardChecks] CHECK Speaker Price 'Up to ₹600': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:08:57.770 INFO  [CardFilterChecks] Price '₹600 - ₹1,000': 1 card(s) with no main offer are not judged: Dubstep Pop1600 Wireless Bluetooth Speak
+2026-12-12 11:08:57.770 INFO  [CardChecks] CHECK Speaker Price '₹600 - ₹1,000': 15 of 15 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:08:57.771 INFO  [CardFilterChecks] Price '₹1,000 - ₹2,300': 1 card(s) with no main offer are not judged: boAt Stone 352 Pro/Stone 358 Pro w/ 14W
+2026-12-12 11:08:57.772 INFO  [CardChecks] CHECK Speaker Price '₹1,000 - ₹2,300': 15 of 15 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:08:57.773 INFO  [CardChecks] CHECK Speaker Price '₹2,300 - ₹4,900': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:08:57.774 INFO  [CardChecks] CHECK Speaker Price 'Over ₹4,900': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:08:57.775 INFO  [Test] Finished 'Speaker: Price range filter, checked on the cards': passed (expected passed) in 37006 ms

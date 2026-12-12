@@ -1,0 +1,95 @@
+2026-12-12 11:00:37.172 INFO  [Test] Started 'Headphones: Top Brands filter, checked on the product pages' (project: chromium, worker 1)
+
+2026-12-12 11:00:37.609 INFO  [CardChecks] ============ RULE: Headphones Top Brands: the filter is applied; each product page read must show the Top Brand card; every judged product page must fit ============
+
+2026-12-12 11:00:37.611 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-12 11:00:37.611 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:00:39.470 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:00:44.087 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-12 11:00:48.980 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=1BCZUFT49RULK&sprefix=headphones%2Caps%2C202 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-12 11:00:54.915 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-12 11:00:54.916 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Headphones)
+2026-12-12 11:00:55.620 INFO  [GenericUtility] 'Electronic Accessories Brands': the options settled at 2 option(s)
+2026-12-12 11:00:55.654 INFO  [CardFilterFlows] 'Electronic Accessories Brands' options on the page: [Made for Amazon | Top Brands]
+2026-12-12 11:00:55.655 INFO  [RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+
+2026-12-12 11:00:55.655 INFO  [CardFilterFlows] ============ FILTER 'Electronic Accessories Brands': checking 1 of 2 option(s), only [Top Brands] was asked for ============
+
+2026-12-12 11:00:55.655 INFO  [CardFilterFlows] ============ OPTION 'Top Brands' (1 of 1) ============
+2026-12-12 11:00:55.655 INFO  [CardFilterFlows] Clicking 'Top Brands'
+2026-12-12 11:00:57.699 INFO  [CardFilterFlows] 'Top Brands' applied after 2044 ms: the "Clear" link of the filter shows
+2026-12-12 11:00:58.732 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:00:59.793 INFO  [CardFilterFlows] 'Top Brands': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:00:59.811 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Top Brands'
+2026-12-12 11:01:01.564 INFO  [CardFilterFlows] 'Top Brands' cleared
+
+2026-12-12 11:01:01.564 INFO  [CardFilterFlows] ============ FILTER 'Electronic Accessories Brands' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-12 11:01:01.570 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-12 11:01:01.570 INFO  [ProductPageFlows] Product 1 of 16: B0B1PXM75C 'Noise Two Wireless On Ear Headphones with 50 Hours Playtime, Low Laten'
+2026-12-12 11:01:04.565 INFO  [ProductPageFlows] Product B0B1PXM75C: the page loaded (amazon.in/dp/B0B1PXM75C?th=1)
+2026-12-12 11:01:04.569 INFO  [ProductPageFlows] Product B0B1PXM75C: it is a product page (its title is there); reading it
+2026-12-12 11:01:04.610 INFO  [ProductPageFlows] Product B0B1PXM75C: Top Brand card 'Top Brand'
+2026-12-12 11:01:06.628 INFO  [ProductPageFlows] Product 2 of 16: B09B5CPV71 'Zebronics Thunder (2026 Upgrade) Wireless Headphones, BT v6.0, True 60'
+2026-12-12 11:01:09.930 INFO  [ProductPageFlows] Product B09B5CPV71: the page loaded (amazon.in/dp/B09B5CPV71?th=1)
+2026-12-12 11:01:09.933 INFO  [ProductPageFlows] Product B09B5CPV71: it is a product page (its title is there); reading it
+2026-12-12 11:01:09.976 INFO  [ProductPageFlows] Product B09B5CPV71: Top Brand card 'Top Brand'
+2026-12-12 11:01:11.989 INFO  [ProductPageFlows] Product 3 of 16: B0BS1RT9S2 'Sony WH-CH520 Wireless Bluetooth Headphones On Ear with Mic, Up to 50H'
+2026-12-12 11:01:15.114 INFO  [ProductPageFlows] Product B0BS1RT9S2: the page loaded (amazon.in/dp/B0BS1RT9S2?th=1)
+2026-12-12 11:01:15.118 INFO  [ProductPageFlows] Product B0BS1RT9S2: it is a product page (its title is there); reading it
+2026-12-12 11:01:15.168 INFO  [ProductPageFlows] Product B0BS1RT9S2: Top Brand card 'Top Brand'
+2026-12-12 11:01:17.181 INFO  [ProductPageFlows] Product 4 of 16: B0B4G44RFS 'Zebronics Zeb-Storm On Ear Wired Headphone with 3.5mm Jack, Built in M'
+2026-12-12 11:01:20.187 INFO  [ProductPageFlows] Product B0B4G44RFS: the page loaded (amazon.in/dp/B0B4G44RFS?th=1)
+2026-12-12 11:01:20.191 INFO  [ProductPageFlows] Product B0B4G44RFS: it is a product page (its title is there); reading it
+2026-12-12 11:01:20.231 INFO  [ProductPageFlows] Product B0B4G44RFS: Top Brand card 'Top Brand'
+2026-12-12 11:01:22.242 INFO  [ProductPageFlows] Product 5 of 16: B088FLHXJX 'ZEBRONICS Duke (2026 Upgrade) Wireless Headphone, BT v5.3, Upto 60 hrs'
+2026-12-12 11:01:25.166 INFO  [ProductPageFlows] Product B088FLHXJX: the page loaded (amazon.in/dp/B088FLHXJX?th=1)
+2026-12-12 11:01:25.170 INFO  [ProductPageFlows] Product B088FLHXJX: it is a product page (its title is there); reading it
+2026-12-12 11:01:25.210 INFO  [ProductPageFlows] Product B088FLHXJX: Top Brand card 'Top Brand'
+2026-12-12 11:01:27.222 INFO  [ProductPageFlows] Product 6 of 16: B0F9YWD4Z3 'GOBOULT Soniq Over Ear Bluetooth Headphones with 70H Playtime, 40mm Ba'
+2026-12-12 11:01:29.847 INFO  [ProductPageFlows] Product B0F9YWD4Z3: the page loaded (amazon.in/dp/B0F9YWD4Z3?th=1)
+2026-12-12 11:01:29.851 INFO  [ProductPageFlows] Product B0F9YWD4Z3: it is a product page (its title is there); reading it
+2026-12-12 11:01:29.897 INFO  [ProductPageFlows] Product B0F9YWD4Z3: Top Brand card 'Top Brand'
+2026-12-12 11:01:31.913 INFO  [ProductPageFlows] Product 7 of 16: B0B5RMKMJL 'Zebronics Jet PRO Premium Wired Gaming On Ear Headphone with LED for H'
+2026-12-12 11:01:34.888 INFO  [ProductPageFlows] Product B0B5RMKMJL: the page loaded (amazon.in/dp/B0B5RMKMJL?th=1)
+2026-12-12 11:01:34.893 INFO  [ProductPageFlows] Product B0B5RMKMJL: it is a product page (its title is there); reading it
+2026-12-12 11:01:34.927 INFO  [ProductPageFlows] Product B0B5RMKMJL: Top Brand card 'Top Brand'
+2026-12-12 11:01:36.939 INFO  [ProductPageFlows] Product 8 of 16: B08QTYYNDN 'JBL Tune 510BT, On Ear Wireless Headphones with Mic, up to 40 Hours Pl'
+2026-12-12 11:01:40.065 INFO  [ProductPageFlows] Product B08QTYYNDN: the page loaded (amazon.in/dp/B08QTYYNDN?th=1)
+2026-12-12 11:01:40.069 INFO  [ProductPageFlows] Product B08QTYYNDN: it is a product page (its title is there); reading it
+2026-12-12 11:01:40.117 INFO  [ProductPageFlows] Product B08QTYYNDN: Top Brand card 'Top Brand'
+2026-12-12 11:01:42.132 INFO  [ProductPageFlows] Product 9 of 16: B0GH39VKKG 'CMF BY Nothing Over Ear Headphone Pro, Hi-Res+LDAC|100hrs Playback|40d'
+2026-12-12 11:01:45.594 INFO  [ProductPageFlows] Product B0GH39VKKG: the page loaded (amazon.in/dp/B0GH39VKKG?th=1)
+2026-12-12 11:01:45.598 INFO  [ProductPageFlows] Product B0GH39VKKG: it is a product page (its title is there); reading it
+2026-12-12 11:01:45.646 INFO  [ProductPageFlows] Product B0GH39VKKG: Top Brand card 'Top Brand'
+2026-12-12 11:01:47.661 INFO  [ProductPageFlows] Product 10 of 16: B0CWVX1GNX 'Sony ULT Wear WH-ULT900N Noise Cancellation Wireless Bluetooth Over Ea'
+2026-12-12 11:01:50.659 INFO  [ProductPageFlows] Product B0CWVX1GNX: the page loaded (amazon.in/dp/B0CWVX1GNX?th=1)
+2026-12-12 11:01:50.667 INFO  [ProductPageFlows] Product B0CWVX1GNX: it is a product page (its title is there); reading it
+2026-12-12 11:01:50.753 INFO  [ProductPageFlows] Product B0CWVX1GNX: Top Brand card 'Top Brand'
+2026-12-12 11:01:52.777 INFO  [ProductPageFlows] Product 11 of 16: B09R24HMNW 'ZEBRONICS Bro 3.5Mm Wired in Ear Earphones, in-Line Mic, Deep Bass, 1.'
+2026-12-12 11:01:57.014 INFO  [ProductPageFlows] Product B09R24HMNW: the page loaded (amazon.in/dp/B09R24HMNW?th=1)
+2026-12-12 11:01:57.022 INFO  [ProductPageFlows] Product B09R24HMNW: it is a product page (its title is there); reading it
+2026-12-12 11:01:57.106 INFO  [ProductPageFlows] Product B09R24HMNW: Top Brand card 'Top Brand'
+2026-12-12 11:01:59.124 INFO  [ProductPageFlows] Product 12 of 16: B0BZP2H373 'Sony WH-1000XM5 Best Active Noise Cancelling Wireless Bluetooth Over E'
+2026-12-12 11:02:03.451 INFO  [ProductPageFlows] Product B0BZP2H373: the page loaded (amazon.in/dp/B0BZP2H373?th=1)
+2026-12-12 11:02:03.460 INFO  [ProductPageFlows] Product B0BZP2H373: it is a product page (its title is there); reading it
+2026-12-12 11:02:03.617 INFO  [ProductPageFlows] Product B0BZP2H373: Top Brand card 'Top Brand'
+2026-12-12 11:02:05.642 INFO  [ProductPageFlows] Product 13 of 16: B0BS1QCFHX 'Sony WH-CH720N Active Noise Cancellation Wireless Bluetooth Over Ear H'
+2026-12-12 11:02:09.108 INFO  [ProductPageFlows] Product B0BS1QCFHX: the page loaded (amazon.in/dp/B0BS1QCFHX?th=1)
+2026-12-12 11:02:09.114 INFO  [ProductPageFlows] Product B0BS1QCFHX: it is a product page (its title is there); reading it
+2026-12-12 11:02:09.180 INFO  [ProductPageFlows] Product B0BS1QCFHX: Top Brand card 'Top Brand'
+2026-12-12 11:02:11.208 INFO  [ProductPageFlows] Product 14 of 16: B00Y4ORQ46 'Logitech H111 Wired On Ear Headphones with Mic Black'
+2026-12-12 11:02:15.421 INFO  [ProductPageFlows] Product B00Y4ORQ46: the page loaded (amazon.in/dp/B00Y4ORQ46?th=1)
+2026-12-12 11:02:15.433 INFO  [ProductPageFlows] Product B00Y4ORQ46: it is a product page (its title is there); reading it
+2026-12-12 11:02:15.531 INFO  [ProductPageFlows] Product B00Y4ORQ46: Top Brand card 'Top Brand'
+2026-12-12 11:02:17.555 INFO  [ProductPageFlows] Product 15 of 16: B0F3PQHWTZ 'Sony WH-1000XM6 The Best Wireless Noise Canceling Headphones, HD NC Pr'
+2026-12-12 11:02:21.940 INFO  [ProductPageFlows] Product B0F3PQHWTZ: the page loaded (amazon.in/dp/B0F3PQHWTZ?th=1)
+2026-12-12 11:02:21.960 INFO  [ProductPageFlows] Product B0F3PQHWTZ: it is a product page (its title is there); reading it
+2026-12-12 11:02:22.172 INFO  [ProductPageFlows] Product B0F3PQHWTZ: Top Brand card 'Top Brand'
+2026-12-12 11:02:24.189 INFO  [ProductPageFlows] Product 16 of 16: B074ZF7PVZ 'boAt Bassheads 900 Wired On Ear Headphones with Mic (Carbon Black)'
+2026-12-12 11:02:28.348 INFO  [ProductPageFlows] Product B074ZF7PVZ: the page loaded (amazon.in/dp/B074ZF7PVZ?th=1)
+2026-12-12 11:02:28.356 INFO  [ProductPageFlows] Product B074ZF7PVZ: it is a product page (its title is there); reading it
+2026-12-12 11:02:28.450 INFO  [ProductPageFlows] Product B074ZF7PVZ: Top Brand card 'Top Brand'
+2026-12-12 11:02:30.465 INFO  [CardChecks] Saved what was read to collected/Headphones__Top_Brands_pages.json
+2026-12-12 11:02:30.465 INFO  [CardChecks] CHECK Headphones Top Brand card on the product pages: 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:02:30.473 INFO  [Test] Finished 'Headphones: Top Brands filter, checked on the product pages': passed (expected passed) in 112959 ms

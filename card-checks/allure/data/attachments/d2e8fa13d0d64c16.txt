@@ -1,0 +1,7 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+Headphones Price 'Up to ₹400': 16 of 16 fit, 0 show no value
+Headphones Price '₹400 - ₹700': 16 of 16 fit, 0 show no value
+Headphones Price '₹700 - ₹1,300': 16 of 16 fit, 0 show no value
+Headphones Price '₹1,300 - ₹4,000': 16 of 16 fit, 0 show no value
+Headphones Price 'Over ₹4,000': 15 of 16 fit, 0 show no value; do not fit: Sony WH-CH520 Wireless Bluetooth Headpho ₹3,990

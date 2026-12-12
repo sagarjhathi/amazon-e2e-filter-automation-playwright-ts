@@ -1,0 +1,494 @@
+2026-12-12 10:37:34.414 INFO  [Test] Started 'Tablet: verifyingDisplayTypeFilterFunctionality ' (project: chromium, attempt 1 of 2, worker 0)
+2026-12-12 10:37:35.806 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 10:37:42.781 INFO  [GenericUtility] In the left navigation: 'Display Type'
+2026-12-12 10:37:43.345 INFO  [GenericUtility] 'displaytype': the options settled at 4 option(s)
+2026-12-12 10:37:43.346 INFO  [RunConfig] Filter options (cron run): limit all, 4 on the page, using 4
+
+2026-12-12 10:37:43.348 INFO  [SharedFilterFlows] ============ FILTER 'displaytype': 4 option(s) on the page, checking 4 (url: www.amazon.in/s?k=Tablet, title: 'Amazon.in : Tablet') ============
+2026-12-12 10:37:43.955 INFO  [GenericUtility] 'displaytype': the options settled at 4 option(s)
+
+2026-12-12 10:37:43.958 INFO  [SharedFilterFlows] ============ OPTION 1 of 4: 'AMOLED' ============
+2026-12-12 10:37:44.965 INFO  [SharedFilterFlows] 'AMOLED' clicked; waiting for it to show as selected
+2026-12-12 10:37:45.473 INFO  [SharedFilterFlows] 'AMOLED' APPLIED in 1.5s: it shows as selected
+2026-12-12 10:37:45.991 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:37:45.991 INFO  [SharedFilterFlows] 'AMOLED': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:37:46.069 INFO  [SharedFilterFlows] 'AMOLED' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:47.854 INFO  [SharedFilterFlows] 'AMOLED' product 1: product tab opened
+2026-12-12 10:37:50.003 INFO  [SharedFilterFlows] 'AMOLED' product 1: product page loaded (www.amazon.in/Motorola-Inches-Display-Wi-Fi-Blue/dp/B0GGZNTXC4/ref=sr_1_1_mod_primary_new)
+2026-12-12 10:37:50.078 INFO  [SharedFilterFlows] 'AMOLED' product 1: all 4 sections found after 0.1s
+2026-12-12 10:37:50.346 INFO  [SharedFilterFlows] 'AMOLED' product 1: text read (characters: title 74, key features 123, about 241, tech details 1882)
+2026-12-12 10:37:50.395 INFO  [SharedFilterFlows] 'AMOLED' product 1: product tab closed
+2026-12-12 10:37:50.395 INFO  [SharedFilterFlows] 'AMOLED' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:37:50.507 INFO  [SharedFilterFlows] 'AMOLED' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:51.643 INFO  [SharedFilterFlows] 'AMOLED' product 2: product tab opened
+2026-12-12 10:37:53.854 INFO  [SharedFilterFlows] 'AMOLED' product 2: product page loaded (www.amazon.in/Motorola-Pad-60-Neo-Pantone/dp/B0FVXV5Z8W/ref=sr_1_2)
+2026-12-12 10:37:53.994 INFO  [SharedFilterFlows] 'AMOLED' product 2: all 4 sections found after 0.1s
+2026-12-12 10:37:54.100 INFO  [SharedFilterFlows] 'AMOLED' product 2: text read (characters: title 93, key features 138, about 720, tech details 2359)
+2026-12-12 10:37:54.105 INFO  [SharedFilterFlows] 'AMOLED' product 2: product tab closed
+2026-12-12 10:37:54.105 INFO  [SharedFilterFlows] 'AMOLED' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:37:54.213 INFO  [SharedFilterFlows] 'AMOLED' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:56.097 INFO  [SharedFilterFlows] 'AMOLED' product 3: product tab opened
+2026-12-12 10:37:57.734 INFO  [SharedFilterFlows] 'AMOLED' product 3: product page loaded (www.amazon.in/realme-11-5-inch-Inspiration-Green/dp/B0FDL6FNLZ/ref=sr_1_3)
+2026-12-12 10:37:57.752 INFO  [SharedFilterFlows] 'AMOLED' product 3: all 4 sections found after 0.0s
+2026-12-12 10:37:57.858 INFO  [SharedFilterFlows] 'AMOLED' product 3: text read (characters: title 66, key features 135, about 2466, tech details 3420)
+2026-12-12 10:37:57.920 INFO  [SharedFilterFlows] 'AMOLED' product 3: product tab closed
+2026-12-12 10:37:57.920 INFO  [SharedFilterFlows] 'AMOLED' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:37:57.986 INFO  [SharedFilterFlows] 'AMOLED' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:59.269 INFO  [SharedFilterFlows] 'AMOLED' product 4: product tab opened
+2026-12-12 10:38:00.999 INFO  [SharedFilterFlows] 'AMOLED' product 4: product page loaded (www.amazon.in/Lenovo-Tab-K11-Expandable-Refresh/dp/B0DGQKT6FS/ref=sr_1_4)
+2026-12-12 10:38:01.025 INFO  [SharedFilterFlows] 'AMOLED' product 4: all 4 sections found after 0.0s
+2026-12-12 10:38:01.149 INFO  [SharedFilterFlows] 'AMOLED' product 4: text read (characters: title 192, key features 125, about 53, tech details 3052)
+2026-12-12 10:38:01.154 INFO  [SharedFilterFlows] 'AMOLED' product 4: product tab closed
+2026-12-12 10:38:01.154 INFO  [SharedFilterFlows] 'AMOLED' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:01.231 INFO  [SharedFilterFlows] 'AMOLED' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:02.343 INFO  [SharedFilterFlows] 'AMOLED' product 5: product tab opened
+2026-12-12 10:38:03.796 INFO  [SharedFilterFlows] 'AMOLED' product 5: product page loaded (www.amazon.in/Lenovo-Smartchoice-Keyboard-Resolution-Kaspersky/dp/B0FTZ78KML/ref=sr_1_5)
+2026-12-12 10:38:03.830 INFO  [SharedFilterFlows] 'AMOLED' product 5: all 4 sections found after 0.0s
+2026-12-12 10:38:04.103 INFO  [SharedFilterFlows] 'AMOLED' product 5: text read (characters: title 169, key features 136, about 841, tech details 1252)
+2026-12-12 10:38:04.113 INFO  [SharedFilterFlows] 'AMOLED' product 5: product tab closed
+2026-12-12 10:38:04.113 INFO  [SharedFilterFlows] 'AMOLED' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:04.194 INFO  [SharedFilterFlows] 'AMOLED' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:05.243 INFO  [SharedFilterFlows] 'AMOLED' product 6: product tab opened
+2026-12-12 10:38:06.938 INFO  [SharedFilterFlows] 'AMOLED' product 6: product page loaded (www.amazon.in/Lenovo-Smartchoice-Brightness-Expandable-Kaspersky/dp/B0FTSQQ5YY/ref=sr_1_6)
+2026-12-12 10:38:07.049 INFO  [SharedFilterFlows] 'AMOLED' product 6: all 4 sections found after 0.1s
+2026-12-12 10:38:07.121 INFO  [SharedFilterFlows] 'AMOLED' product 6: text read (characters: title 187, key features 143, about 590, tech details 1917)
+2026-12-12 10:38:07.123 INFO  [SharedFilterFlows] 'AMOLED' product 6: product tab closed
+2026-12-12 10:38:07.123 INFO  [SharedFilterFlows] 'AMOLED' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:07.228 INFO  [SharedFilterFlows] 'AMOLED' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:08.206 INFO  [SharedFilterFlows] 'AMOLED' product 7: product tab opened
+2026-12-12 10:38:09.978 INFO  [SharedFilterFlows] 'AMOLED' product 7: product page loaded (www.amazon.in/VekfulPC-Tablet-Android-keyboard-Widevine/dp/B0FKYNG7F8/ref=sr_1_7)
+2026-12-12 10:38:10.031 INFO  [SharedFilterFlows] 'AMOLED' product 7: all 4 sections found after 0.1s
+2026-12-12 10:38:10.150 INFO  [SharedFilterFlows] 'AMOLED' product 7: text read (characters: title 147, key features 122, about 2133, tech details 2339)
+2026-12-12 10:38:10.179 INFO  [SharedFilterFlows] 'AMOLED' product 7: product tab closed
+2026-12-12 10:38:10.179 INFO  [SharedFilterFlows] 'AMOLED' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:10.274 INFO  [SharedFilterFlows] 'AMOLED' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:11.386 INFO  [SharedFilterFlows] 'AMOLED' product 8: product tab opened
+2026-12-12 10:38:13.088 INFO  [SharedFilterFlows] 'AMOLED' product 8: product page loaded (www.amazon.in/SAMSUNG-Android-Durability-Included-Platinum/dp/B0D854JR3R/ref=sr_1_8)
+2026-12-12 10:38:13.110 INFO  [SharedFilterFlows] 'AMOLED' product 8: all 4 sections found after 0.0s
+2026-12-12 10:38:13.231 INFO  [SharedFilterFlows] 'AMOLED' product 8: text read (characters: title 191, key features 134, about 1123, tech details 2695)
+2026-12-12 10:38:13.234 INFO  [SharedFilterFlows] 'AMOLED' product 8: product tab closed
+2026-12-12 10:38:13.234 INFO  [SharedFilterFlows] 'AMOLED' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:13.296 INFO  [SharedFilterFlows] 'AMOLED' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:14.134 INFO  [SharedFilterFlows] 'AMOLED' product 9: product tab opened
+2026-12-12 10:38:16.095 INFO  [SharedFilterFlows] 'AMOLED' product 9: product page loaded (www.amazon.in/iQOO-Snapdragon-Processor-Personalized-Features/dp/B0HCBBMV3V/ref=sr_1_9)
+2026-12-12 10:38:16.125 INFO  [SharedFilterFlows] 'AMOLED' product 9: all 4 sections found after 0.0s
+2026-12-12 10:38:16.241 INFO  [SharedFilterFlows] 'AMOLED' product 9: text read (characters: title 171, key features 136, about 1158, tech details 3343)
+2026-12-12 10:38:16.276 INFO  [SharedFilterFlows] 'AMOLED' product 9: product tab closed
+2026-12-12 10:38:16.276 INFO  [SharedFilterFlows] 'AMOLED' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:16.374 INFO  [SharedFilterFlows] 'AMOLED' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:17.485 INFO  [SharedFilterFlows] 'AMOLED' product 10: product tab opened
+2026-12-12 10:38:19.570 INFO  [SharedFilterFlows] 'AMOLED' product 10: product page loaded (www.amazon.in/Drumstone-%F0%9D%91%BE%F0%9D%92%82%F0%9D%92%93%F0%9D%92%93%F0%9D%92%82%F0%9D%92%8F%F0%9D%92%95%F0%9D%92%9A-LearningTablet-Educational-Pre-Installed/dp/B0G4CQC1RY/ref=sr_1_10)
+2026-12-12 10:38:19.614 INFO  [SharedFilterFlows] 'AMOLED' product 10: all 4 sections found after 0.0s
+2026-12-12 10:38:19.681 INFO  [SharedFilterFlows] 'AMOLED' product 10: text read (characters: title 200, key features 149, about 721, tech details 1348)
+2026-12-12 10:38:19.691 INFO  [SharedFilterFlows] 'AMOLED' product 10: product tab closed
+2026-12-12 10:38:19.691 INFO  [SharedFilterFlows] 'AMOLED' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:19.824 INFO  [SharedFilterFlows] 'AMOLED' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:20.836 INFO  [SharedFilterFlows] 'AMOLED' product 11: product tab opened
+2026-12-12 10:38:22.513 INFO  [SharedFilterFlows] 'AMOLED' product 11: product page loaded (www.amazon.in/Drumstone-%F0%9D%92%80%F0%9D%92%86%F0%9D%92%82%F0%9D%92%93%F0%9D%92%94-%F0%9D%91%BE%F0%9D%92%82%F0%9D%92%93%F0%9D%92%93%F0%9D%92%82%F0%9D%92%8F%F0%9D%92%95%F0%9D%92%9A-Educational-Protective/dp/B0G4CLQ751/ref=sr_1_11)
+2026-12-12 10:38:22.548 INFO  [SharedFilterFlows] 'AMOLED' product 11: all 4 sections found after 0.0s
+2026-12-12 10:38:22.918 INFO  [SharedFilterFlows] 'AMOLED' product 11: text read (characters: title 193, key features 170, about 1042, tech details 968)
+2026-12-12 10:38:22.928 INFO  [SharedFilterFlows] 'AMOLED' product 11: product tab closed
+2026-12-12 10:38:22.928 INFO  [SharedFilterFlows] 'AMOLED' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:23.009 INFO  [SharedFilterFlows] 'AMOLED' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:24.223 INFO  [SharedFilterFlows] 'AMOLED' product 12: product tab opened
+2026-12-12 10:38:25.663 INFO  [SharedFilterFlows] 'AMOLED' product 12: product page loaded (www.amazon.in/Helix-Tempered-Glass-Samsung-Galaxy/dp/B017RGLJYK/ref=sr_1_12)
+2026-12-12 10:38:25.683 INFO  [SharedFilterFlows] 'AMOLED' product 12: all 4 sections found after 0.0s
+2026-12-12 10:38:26.070 INFO  [SharedFilterFlows] 'AMOLED' product 12: text read (characters: title 50, key features 124, about 126, tech details 842)
+2026-12-12 10:38:26.083 INFO  [SharedFilterFlows] 'AMOLED' product 12: product tab closed
+2026-12-12 10:38:26.083 INFO  [SharedFilterFlows] 'AMOLED' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:26.158 INFO  [SharedFilterFlows] 'AMOLED' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:27.969 INFO  [SharedFilterFlows] 'AMOLED' product 13: product tab opened
+2026-12-12 10:38:29.328 INFO  [SharedFilterFlows] 'AMOLED' product 13: product page loaded (www.amazon.in/EVNCOM-Compatible-Mi-Pad-Pro/dp/B0HC7LNXNG/ref=sr_1_13)
+2026-12-12 10:38:29.361 INFO  [SharedFilterFlows] 'AMOLED' product 13: all 4 sections found after 0.0s
+2026-12-12 10:38:29.728 INFO  [SharedFilterFlows] 'AMOLED' product 13: text read (characters: title 118, key features 99, about 643, tech details 670)
+2026-12-12 10:38:29.741 INFO  [SharedFilterFlows] 'AMOLED' product 13: product tab closed
+2026-12-12 10:38:29.742 INFO  [SharedFilterFlows] 'AMOLED' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:29.809 INFO  [SharedFilterFlows] 'AMOLED' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:31.016 INFO  [SharedFilterFlows] 'AMOLED' product 14: product tab opened
+2026-12-12 10:38:32.458 INFO  [SharedFilterFlows] 'AMOLED' product 14: product page loaded (www.amazon.in/AMGO-APPLIANCES-Quad-Core-Bluetooth-Learning/dp/B0GF2T639T/ref=sr_1_14)
+2026-12-12 10:38:32.492 INFO  [SharedFilterFlows] 'AMOLED' product 14: all 4 sections found after 0.0s
+2026-12-12 10:38:33.077 INFO  [SharedFilterFlows] 'AMOLED' product 14: text read (characters: title 129, key features 119, about 949, tech details 2072)
+2026-12-12 10:38:33.100 INFO  [SharedFilterFlows] 'AMOLED' product 14: product tab closed
+2026-12-12 10:38:33.100 INFO  [SharedFilterFlows] 'AMOLED' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:33.184 INFO  [SharedFilterFlows] 'AMOLED' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:34.272 INFO  [SharedFilterFlows] 'AMOLED' product 15: product tab opened
+2026-12-12 10:38:35.847 INFO  [SharedFilterFlows] 'AMOLED' product 15: product page loaded (www.amazon.in/OPPO-8-8-inch-Eye-Comfort-SUPERVOOC-Snapdragon/dp/B0HPNBJJ42/ref=sr_1_15)
+2026-12-12 10:38:35.869 INFO  [SharedFilterFlows] 'AMOLED' product 15: all 4 sections found after 0.0s
+2026-12-12 10:38:35.942 INFO  [SharedFilterFlows] 'AMOLED' product 15: text read (characters: title 57, key features 136, about 1069, tech details 2359)
+2026-12-12 10:38:35.951 INFO  [SharedFilterFlows] 'AMOLED' product 15: product tab closed
+2026-12-12 10:38:35.951 INFO  [SharedFilterFlows] 'AMOLED' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:36.021 INFO  [SharedFilterFlows] 'AMOLED' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:37.933 INFO  [SharedFilterFlows] 'AMOLED' product 16: product tab opened
+2026-12-12 10:38:39.421 INFO  [SharedFilterFlows] 'AMOLED' product 16: product page loaded (www.amazon.in/OPPO-Display-Lavender-OPD2516-Version/dp/B0HPTH8N46/ref=sr_1_16)
+2026-12-12 10:38:39.468 INFO  [SharedFilterFlows] 'AMOLED' product 16: all 4 sections found after 0.0s
+2026-12-12 10:38:40.071 INFO  [SharedFilterFlows] 'AMOLED' product 16: text read (characters: title 97, key features 121, about 713, tech details 1525)
+2026-12-12 10:38:40.095 INFO  [SharedFilterFlows] 'AMOLED' product 16: product tab closed
+2026-12-12 10:38:40.095 INFO  [SharedFilterFlows] 'AMOLED' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:42.357 INFO  [SharedFilterFlows] 'AMOLED' cleared; it no longer shows as selected
+2026-12-12 10:38:42.357 INFO  [SharedFilterFlows] 'AMOLED' finished in 58.4s: 16 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:38:43.332 INFO  [GenericUtility] 'displaytype': the options settled at 4 option(s)
+
+2026-12-12 10:38:43.392 INFO  [SharedFilterFlows] ============ OPTION 2 of 4: 'IPS' ============
+2026-12-12 10:38:44.368 INFO  [SharedFilterFlows] 'IPS' clicked; waiting for it to show as selected
+2026-12-12 10:38:45.207 INFO  [SharedFilterFlows] 'IPS' APPLIED in 1.8s: it shows as selected
+2026-12-12 10:38:45.721 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:38:45.721 INFO  [SharedFilterFlows] 'IPS': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:38:45.786 INFO  [SharedFilterFlows] 'IPS' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:46.972 INFO  [SharedFilterFlows] 'IPS' product 1: product tab opened
+2026-12-12 10:38:48.908 INFO  [SharedFilterFlows] 'IPS' product 1: product page loaded (www.amazon.in/Acer-Display-Speakers-Expandable-Fingerprint/dp/B0H9KQSHKK/ref=sr_1_1)
+2026-12-12 10:38:48.972 INFO  [SharedFilterFlows] 'IPS' product 1: all 4 sections found after 0.1s
+2026-12-12 10:38:49.164 INFO  [SharedFilterFlows] 'IPS' product 1: text read (characters: title 161, key features 139, about 1029, tech details 3243)
+2026-12-12 10:38:49.174 INFO  [SharedFilterFlows] 'IPS' product 1: product tab closed
+2026-12-12 10:38:49.174 INFO  [SharedFilterFlows] 'IPS' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:49.265 INFO  [SharedFilterFlows] 'IPS' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:50.329 INFO  [SharedFilterFlows] 'IPS' product 2: product tab opened
+2026-12-12 10:38:52.136 INFO  [SharedFilterFlows] 'IPS' product 2: product page loaded (www.amazon.in/Moto-Pad-60-Neo-Pantone/dp/B0HDHXXV2Y/ref=sr_1_2_mod_primary_new)
+2026-12-12 10:38:52.185 INFO  [SharedFilterFlows] 'IPS' product 2: all 4 sections found after 0.0s
+2026-12-12 10:38:52.265 INFO  [SharedFilterFlows] 'IPS' product 2: text read (characters: title 57, key features 141, about 1174, tech details 3886)
+2026-12-12 10:38:52.270 INFO  [SharedFilterFlows] 'IPS' product 2: product tab closed
+2026-12-12 10:38:52.270 INFO  [SharedFilterFlows] 'IPS' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:52.415 INFO  [SharedFilterFlows] 'IPS' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:53.314 INFO  [SharedFilterFlows] 'IPS' product 3: product tab opened
+2026-12-12 10:38:55.178 INFO  [SharedFilterFlows] 'IPS' product 3: product page loaded (www.amazon.in/Moto-Pad-60-Neo-Pantone/dp/B0HDHXW4ZY/ref=sr_1_3_mod_primary_new)
+2026-12-12 10:38:55.218 INFO  [SharedFilterFlows] 'IPS' product 3: all 4 sections found after 0.0s
+2026-12-12 10:38:55.294 INFO  [SharedFilterFlows] 'IPS' product 3: text read (characters: title 57, key features 148, about 2464, tech details 3990)
+2026-12-12 10:38:55.304 INFO  [SharedFilterFlows] 'IPS' product 3: product tab closed
+2026-12-12 10:38:55.304 INFO  [SharedFilterFlows] 'IPS' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:55.381 INFO  [SharedFilterFlows] 'IPS' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:56.516 INFO  [SharedFilterFlows] 'IPS' product 4: product tab opened
+2026-12-12 10:38:57.977 INFO  [SharedFilterFlows] 'IPS' product 4: product page loaded (www.amazon.in/Acer-TAB-V9-22-Display-MediaTek/dp/B0HK7J5BSC/ref=sr_1_4)
+2026-12-12 10:38:58.340 INFO  [SharedFilterFlows] 'IPS' product 4: all 4 sections found after 0.4s
+2026-12-12 10:38:58.487 INFO  [SharedFilterFlows] 'IPS' product 4: text read (characters: title 158, key features 134, about 1235, tech details 2339)
+2026-12-12 10:38:58.512 INFO  [SharedFilterFlows] 'IPS' product 4: product tab closed
+2026-12-12 10:38:58.512 INFO  [SharedFilterFlows] 'IPS' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:58.628 INFO  [SharedFilterFlows] 'IPS' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:59.758 INFO  [SharedFilterFlows] 'IPS' product 5: product tab opened
+2026-12-12 10:39:01.523 INFO  [SharedFilterFlows] 'IPS' product 5: product page loaded (www.amazon.in/Acer-PureVoice-Speakers-Expandable-Fingerprint/dp/B0HK7XKYNR/ref=sr_1_5)
+2026-12-12 10:39:01.546 INFO  [SharedFilterFlows] 'IPS' product 5: all 4 sections found after 0.0s
+2026-12-12 10:39:01.973 INFO  [SharedFilterFlows] 'IPS' product 5: text read (characters: title 171, key features 136, about 1359, tech details 3250)
+2026-12-12 10:39:02.034 INFO  [SharedFilterFlows] 'IPS' product 5: product tab closed
+2026-12-12 10:39:02.034 INFO  [SharedFilterFlows] 'IPS' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:02.210 INFO  [SharedFilterFlows] 'IPS' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:03.359 INFO  [SharedFilterFlows] 'IPS' product 6: product tab opened
+2026-12-12 10:39:05.294 INFO  [SharedFilterFlows] 'IPS' product 6: product page loaded (www.amazon.in/Acer-Keyboard-Speakers-Expandable-Fingerprint/dp/B0H9KQJTZX/ref=sr_1_6)
+2026-12-12 10:39:05.346 INFO  [SharedFilterFlows] 'IPS' product 6: all 4 sections found after 0.1s
+2026-12-12 10:39:05.498 INFO  [SharedFilterFlows] 'IPS' product 6: text read (characters: title 184, key features 139, about 1211, tech details 3415)
+2026-12-12 10:39:05.511 INFO  [SharedFilterFlows] 'IPS' product 6: product tab closed
+2026-12-12 10:39:05.512 INFO  [SharedFilterFlows] 'IPS' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:05.623 INFO  [SharedFilterFlows] 'IPS' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:06.764 INFO  [SharedFilterFlows] 'IPS' product 7: product tab opened
+2026-12-12 10:39:08.640 INFO  [SharedFilterFlows] 'IPS' product 7: product page loaded (www.amazon.in/Acer-Keyboard-PureVoice-Expandable-Fingerprint/dp/B0HK7FFLMS/ref=sr_1_7)
+2026-12-12 10:39:08.678 INFO  [SharedFilterFlows] 'IPS' product 7: all 4 sections found after 0.0s
+2026-12-12 10:39:09.195 INFO  [SharedFilterFlows] 'IPS' product 7: text read (characters: title 193, key features 136, about 1359, tech details 3339)
+2026-12-12 10:39:09.270 INFO  [SharedFilterFlows] 'IPS' product 7: product tab closed
+2026-12-12 10:39:09.271 INFO  [SharedFilterFlows] 'IPS' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:09.350 INFO  [SharedFilterFlows] 'IPS' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:10.486 INFO  [SharedFilterFlows] 'IPS' product 8: product tab opened
+2026-12-12 10:39:12.363 INFO  [SharedFilterFlows] 'IPS' product 8: product page loaded (www.amazon.in/Moto-Pad-60-Neo-Pantone/dp/B0H41QD38X/ref=sr_1_8)
+2026-12-12 10:39:12.408 INFO  [SharedFilterFlows] 'IPS' product 8: all 4 sections found after 0.0s
+2026-12-12 10:39:12.535 INFO  [SharedFilterFlows] 'IPS' product 8: text read (characters: title 57, key features 141, about 1174, tech details 3934)
+2026-12-12 10:39:12.538 INFO  [SharedFilterFlows] 'IPS' product 8: product tab closed
+2026-12-12 10:39:12.538 INFO  [SharedFilterFlows] 'IPS' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:12.639 INFO  [SharedFilterFlows] 'IPS' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:13.666 INFO  [SharedFilterFlows] 'IPS' product 9: product tab opened
+2026-12-12 10:39:15.439 INFO  [SharedFilterFlows] 'IPS' product 9: product page loaded (www.amazon.in/Acer-Keyboard-Speakers-Expandable-Fingerprint/dp/B0H9KPYDKQ/ref=sr_1_9)
+2026-12-12 10:39:15.501 INFO  [SharedFilterFlows] 'IPS' product 9: all 4 sections found after 0.1s
+2026-12-12 10:39:15.558 INFO  [SharedFilterFlows] 'IPS' product 9: text read (characters: title 185, key features 139, about 1211, tech details 3396)
+2026-12-12 10:39:15.567 INFO  [SharedFilterFlows] 'IPS' product 9: product tab closed
+2026-12-12 10:39:15.567 INFO  [SharedFilterFlows] 'IPS' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:15.636 INFO  [SharedFilterFlows] 'IPS' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:16.574 INFO  [SharedFilterFlows] 'IPS' product 10: product tab opened
+2026-12-12 10:39:18.219 INFO  [SharedFilterFlows] 'IPS' product 10: product page loaded (www.amazon.in/Motorola-Pad-60-Neo-Dimensity/dp/B0HK7N1GR5/ref=sr_1_10)
+2026-12-12 10:39:18.237 INFO  [SharedFilterFlows] 'IPS' product 10: all 4 sections found after 0.0s
+2026-12-12 10:39:18.845 INFO  [SharedFilterFlows] 'IPS' product 10: text read (characters: title 109, key features 138, about 593, tech details 2687)
+2026-12-12 10:39:18.869 INFO  [SharedFilterFlows] 'IPS' product 10: product tab closed
+2026-12-12 10:39:18.869 INFO  [SharedFilterFlows] 'IPS' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:18.943 INFO  [SharedFilterFlows] 'IPS' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:20.123 INFO  [SharedFilterFlows] 'IPS' product 11: product tab opened
+2026-12-12 10:39:22.279 INFO  [SharedFilterFlows] 'IPS' product 11: product page loaded (www.amazon.in/ascrecem-Childrens-Expandable-Parental-Educational/dp/B0FVDM7HPL/ref=sr_1_11)
+2026-12-12 10:39:22.337 INFO  [SharedFilterFlows] 'IPS' product 11: all 4 sections found after 0.1s
+2026-12-12 10:39:22.495 INFO  [SharedFilterFlows] 'IPS' product 11: text read (characters: title 198, key features 127, about 2338, tech details 2644)
+2026-12-12 10:39:22.505 INFO  [SharedFilterFlows] 'IPS' product 11: product tab closed
+2026-12-12 10:39:22.505 INFO  [SharedFilterFlows] 'IPS' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:22.586 INFO  [SharedFilterFlows] 'IPS' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:23.709 INFO  [SharedFilterFlows] 'IPS' product 12: product tab opened
+2026-12-12 10:39:25.493 INFO  [SharedFilterFlows] 'IPS' product 12: product page loaded (www.amazon.in/Acer-PureVoice-Speakers-Expandable-Fingerprint/dp/B0HK7JG6RH/ref=sr_1_12)
+2026-12-12 10:39:25.555 INFO  [SharedFilterFlows] 'IPS' product 12: all 4 sections found after 0.1s
+2026-12-12 10:39:26.135 INFO  [SharedFilterFlows] 'IPS' product 12: text read (characters: title 187, key features 136, about 1359, tech details 3272)
+2026-12-12 10:39:26.175 INFO  [SharedFilterFlows] 'IPS' product 12: product tab closed
+2026-12-12 10:39:26.175 INFO  [SharedFilterFlows] 'IPS' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:26.240 INFO  [SharedFilterFlows] 'IPS' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:27.371 INFO  [SharedFilterFlows] 'IPS' product 13: product tab opened
+2026-12-12 10:39:29.162 INFO  [SharedFilterFlows] 'IPS' product 13: product page loaded (www.amazon.in/Azeyou-Upgraded-Octa-core-Processors-Touchscreen/dp/B0DJQRL517/ref=sr_1_13)
+2026-12-12 10:39:29.204 INFO  [SharedFilterFlows] 'IPS' product 13: all 4 sections found after 0.0s
+2026-12-12 10:39:29.290 INFO  [SharedFilterFlows] 'IPS' product 13: text read (characters: title 142, key features 120, about 1713, tech details 2786)
+2026-12-12 10:39:29.677 INFO  [SharedFilterFlows] 'IPS' product 13: product tab closed
+2026-12-12 10:39:29.678 INFO  [SharedFilterFlows] 'IPS' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:29.858 INFO  [SharedFilterFlows] 'IPS' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:30.993 INFO  [SharedFilterFlows] 'IPS' product 14: product tab opened
+2026-12-12 10:39:32.900 INFO  [SharedFilterFlows] 'IPS' product 14: product page loaded (www.amazon.in/HOTTABLET-Tablet-Android-Protective-Bluetooth/dp/B0F3XDB7G6/ref=sr_1_14)
+2026-12-12 10:39:32.946 INFO  [SharedFilterFlows] 'IPS' product 14: all 4 sections found after 0.0s
+2026-12-12 10:39:33.033 INFO  [SharedFilterFlows] 'IPS' product 14: text read (characters: title 136, key features 132, about 1198, tech details 3024)
+2026-12-12 10:39:33.050 INFO  [SharedFilterFlows] 'IPS' product 14: product tab closed
+2026-12-12 10:39:33.050 INFO  [SharedFilterFlows] 'IPS' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:33.122 INFO  [SharedFilterFlows] 'IPS' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:34.232 INFO  [SharedFilterFlows] 'IPS' product 15: product tab opened
+2026-12-12 10:39:36.117 INFO  [SharedFilterFlows] 'IPS' product 15: product page loaded (www.amazon.in/MediaTek-G99-Octa-Core-Widevine-67500mAh/dp/B0F1SJ8DF3/ref=sr_1_15)
+2026-12-12 10:39:36.168 INFO  [SharedFilterFlows] 'IPS' product 15: all 4 sections found after 0.1s
+2026-12-12 10:39:36.796 INFO  [SharedFilterFlows] 'IPS' product 15: text read (characters: title 188, key features 124, about 1401, tech details 2435)
+2026-12-12 10:39:36.834 INFO  [SharedFilterFlows] 'IPS' product 15: product tab closed
+2026-12-12 10:39:36.834 INFO  [SharedFilterFlows] 'IPS' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:36.912 INFO  [SharedFilterFlows] 'IPS' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:38.053 INFO  [SharedFilterFlows] 'IPS' product 16: product tab opened
+2026-12-12 10:39:39.747 INFO  [SharedFilterFlows] 'IPS' product 16: product page loaded (www.amazon.in/IRA-Duo-Pro-5G-Accessories/dp/B0DGLMT627/ref=sr_1_16)
+2026-12-12 10:39:39.771 INFO  [SharedFilterFlows] 'IPS' product 16: all 4 sections found after 0.0s
+2026-12-12 10:39:39.884 INFO  [SharedFilterFlows] 'IPS' product 16: text read (characters: title 171, key features 140, about 1151, tech details 2896)
+2026-12-12 10:39:39.892 INFO  [SharedFilterFlows] 'IPS' product 16: product tab closed
+2026-12-12 10:39:39.893 INFO  [SharedFilterFlows] 'IPS' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:42.194 INFO  [SharedFilterFlows] 'IPS' cleared; it no longer shows as selected
+2026-12-12 10:39:42.194 INFO  [SharedFilterFlows] 'IPS' finished in 58.8s: 32 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:39:43.337 INFO  [GenericUtility] 'displaytype': the options settled at 4 option(s)
+
+2026-12-12 10:39:43.409 INFO  [SharedFilterFlows] ============ OPTION 3 of 4: 'LCD' ============
+2026-12-12 10:39:44.837 INFO  [SharedFilterFlows] 'LCD' clicked; waiting for it to show as selected
+2026-12-12 10:39:46.413 INFO  [SharedFilterFlows] 'LCD' APPLIED in 3.0s: it shows as selected
+2026-12-12 10:39:46.978 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:39:46.978 INFO  [SharedFilterFlows] 'LCD': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:39:47.285 INFO  [SharedFilterFlows] 'LCD' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:49.172 INFO  [SharedFilterFlows] 'LCD' product 1: product tab opened
+2026-12-12 10:39:51.251 INFO  [SharedFilterFlows] 'LCD' product 1: product page loaded (www.amazon.in/Samsung-Smartchoice-Display-Storage-Speakers/dp/B0G1BS9S4Q/ref=sr_1_1)
+2026-12-12 10:39:51.328 INFO  [SharedFilterFlows] 'LCD' product 1: all 4 sections found after 0.1s
+2026-12-12 10:39:51.445 INFO  [SharedFilterFlows] 'LCD' product 1: text read (characters: title 145, key features 156, about 1396, tech details 3723)
+2026-12-12 10:39:51.482 INFO  [SharedFilterFlows] 'LCD' product 1: product tab closed
+2026-12-12 10:39:51.482 INFO  [SharedFilterFlows] 'LCD' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:51.576 INFO  [SharedFilterFlows] 'LCD' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:52.782 INFO  [SharedFilterFlows] 'LCD' product 2: product tab opened
+2026-12-12 10:39:54.339 INFO  [SharedFilterFlows] 'LCD' product 2: product page loaded (www.amazon.in/DOMO-SL40-2C-Expandable-Foundation/dp/B0HH2THNG1/ref=sr_1_2)
+2026-12-12 10:39:54.371 INFO  [SharedFilterFlows] 'LCD' product 2: all 4 sections found after 0.0s
+2026-12-12 10:39:55.032 INFO  [SharedFilterFlows] 'LCD' product 2: text read (characters: title 191, key features 139, about 432, tech details 2756)
+2026-12-12 10:39:55.063 INFO  [SharedFilterFlows] 'LCD' product 2: product tab closed
+2026-12-12 10:39:55.063 INFO  [SharedFilterFlows] 'LCD' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:55.187 INFO  [SharedFilterFlows] 'LCD' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:56.146 INFO  [SharedFilterFlows] 'LCD' product 3: product tab opened
+2026-12-12 10:39:58.170 INFO  [SharedFilterFlows] 'LCD' product 3: product page loaded (www.amazon.in/Lenovo-Display-Expandable-Speakers-Android/dp/B0FDWFRC48/ref=sr_1_3)
+2026-12-12 10:39:58.235 INFO  [SharedFilterFlows] 'LCD' product 3: all 4 sections found after 0.1s
+2026-12-12 10:39:58.551 INFO  [SharedFilterFlows] 'LCD' product 3: text read (characters: title 177, key features 132, about 1850, tech details 3261)
+2026-12-12 10:39:58.990 INFO  [SharedFilterFlows] 'LCD' product 3: product tab closed
+2026-12-12 10:39:58.990 INFO  [SharedFilterFlows] 'LCD' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:59.123 INFO  [SharedFilterFlows] 'LCD' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:00.711 INFO  [SharedFilterFlows] 'LCD' product 4: product tab opened
+2026-12-12 10:40:02.890 INFO  [SharedFilterFlows] 'LCD' product 4: product page loaded (www.amazon.in/OnePlus-Display-VisionTM-Refresh-Speakers/dp/B0G4QQNK1K/ref=sr_1_4)
+2026-12-12 10:40:02.970 INFO  [SharedFilterFlows] 'LCD' product 4: all 4 sections found after 0.1s
+2026-12-12 10:40:03.151 INFO  [SharedFilterFlows] 'LCD' product 4: text read (characters: title 121, key features 133, about 1390, tech details 3337)
+2026-12-12 10:40:03.162 INFO  [SharedFilterFlows] 'LCD' product 4: product tab closed
+2026-12-12 10:40:03.162 INFO  [SharedFilterFlows] 'LCD' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:03.262 INFO  [SharedFilterFlows] 'LCD' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:04.391 INFO  [SharedFilterFlows] 'LCD' product 5: product tab opened
+2026-12-12 10:40:05.977 INFO  [SharedFilterFlows] 'LCD' product 5: product page loaded (www.amazon.in/DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0GWM9X76Q/ref=sr_1_5)
+2026-12-12 10:40:06.000 INFO  [SharedFilterFlows] 'LCD' product 5: all 4 sections found after 0.0s
+2026-12-12 10:40:06.089 INFO  [SharedFilterFlows] 'LCD' product 5: text read (characters: title 140, key features 136, about 432, tech details 2959)
+2026-12-12 10:40:06.107 INFO  [SharedFilterFlows] 'LCD' product 5: product tab closed
+2026-12-12 10:40:06.107 INFO  [SharedFilterFlows] 'LCD' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:06.279 INFO  [SharedFilterFlows] 'LCD' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:07.444 INFO  [SharedFilterFlows] 'LCD' product 6: product tab opened
+2026-12-12 10:40:09.555 INFO  [SharedFilterFlows] 'LCD' product 6: product page loaded (www.amazon.in/OnePlus-11-inch-Speakers-9340mAh-Battery/dp/B0HCTHQRVJ/ref=sr_1_6)
+2026-12-12 10:40:09.599 INFO  [SharedFilterFlows] 'LCD' product 6: all 4 sections found after 0.0s
+2026-12-12 10:40:09.723 INFO  [SharedFilterFlows] 'LCD' product 6: text read (characters: title 121, key features 131, about 795, tech details 3105)
+2026-12-12 10:40:09.731 INFO  [SharedFilterFlows] 'LCD' product 6: product tab closed
+2026-12-12 10:40:09.731 INFO  [SharedFilterFlows] 'LCD' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:09.838 INFO  [SharedFilterFlows] 'LCD' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:11.005 INFO  [SharedFilterFlows] 'LCD' product 7: product tab opened
+2026-12-12 10:40:13.235 INFO  [SharedFilterFlows] 'LCD' product 7: product page loaded (www.amazon.in/Lenovo-Smartchoice-Keyboard-Resolution-Dimensity/dp/B0H2FD3L97/ref=sr_1_7)
+2026-12-12 10:40:13.284 INFO  [SharedFilterFlows] 'LCD' product 7: all 4 sections found after 0.0s
+2026-12-12 10:40:13.529 INFO  [SharedFilterFlows] 'LCD' product 7: text read (characters: title 198, key features 129, about 2627, tech details 3568)
+2026-12-12 10:40:14.024 INFO  [SharedFilterFlows] 'LCD' product 7: product tab closed
+2026-12-12 10:40:14.024 INFO  [SharedFilterFlows] 'LCD' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:14.130 INFO  [SharedFilterFlows] 'LCD' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:15.261 INFO  [SharedFilterFlows] 'LCD' product 8: product tab opened
+2026-12-12 10:40:17.514 INFO  [SharedFilterFlows] 'LCD' product 8: product page loaded (www.amazon.in/Lenovo-Smartchoice-Expandable-MediaTek-Dimensity/dp/B0HBBGL6C2/ref=sr_1_8)
+2026-12-12 10:40:17.631 INFO  [SharedFilterFlows] 'LCD' product 8: all 4 sections found after 0.1s
+2026-12-12 10:40:18.265 INFO  [SharedFilterFlows] 'LCD' product 8: text read (characters: title 168, key features 129, about 2871, tech details 3442)
+2026-12-12 10:40:18.286 INFO  [SharedFilterFlows] 'LCD' product 8: product tab closed
+2026-12-12 10:40:18.286 INFO  [SharedFilterFlows] 'LCD' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:18.376 INFO  [SharedFilterFlows] 'LCD' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:19.543 INFO  [SharedFilterFlows] 'LCD' product 9: product tab opened
+2026-12-12 10:40:21.551 INFO  [SharedFilterFlows] 'LCD' product 9: product page loaded (www.amazon.in/Samsung-Galaxy-Display-Storage-Tablet/dp/B0FQJNCX67/ref=sr_1_9)
+2026-12-12 10:40:21.582 INFO  [SharedFilterFlows] 'LCD' product 9: all 4 sections found after 0.0s
+2026-12-12 10:40:21.717 INFO  [SharedFilterFlows] 'LCD' product 9: text read (characters: title 110, key features 154, about 587, tech details 3422)
+2026-12-12 10:40:21.722 INFO  [SharedFilterFlows] 'LCD' product 9: product tab closed
+2026-12-12 10:40:21.722 INFO  [SharedFilterFlows] 'LCD' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:21.875 INFO  [SharedFilterFlows] 'LCD' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:23.005 INFO  [SharedFilterFlows] 'LCD' product 10: product tab opened
+2026-12-12 10:40:25.493 INFO  [SharedFilterFlows] 'LCD' product 10: product page loaded (www.amazon.in/Lenovo-Smartchoice-Brightness-Expandable-Dimensity/dp/B0H5C6STCH/ref=sr_1_10)
+2026-12-12 10:40:25.581 INFO  [SharedFilterFlows] 'LCD' product 10: all 4 sections found after 0.1s
+2026-12-12 10:40:26.087 INFO  [SharedFilterFlows] 'LCD' product 10: text read (characters: title 200, key features 137, about 2207, tech details 3362)
+2026-12-12 10:40:26.109 INFO  [SharedFilterFlows] 'LCD' product 10: product tab closed
+2026-12-12 10:40:26.109 INFO  [SharedFilterFlows] 'LCD' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:26.256 INFO  [SharedFilterFlows] 'LCD' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:27.420 INFO  [SharedFilterFlows] 'LCD' product 11: product tab opened
+2026-12-12 10:40:29.055 INFO  [SharedFilterFlows] 'LCD' product 11: product page loaded (www.amazon.in/DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0HCC649HZ/ref=sr_1_11)
+2026-12-12 10:40:29.088 INFO  [SharedFilterFlows] 'LCD' product 11: all 4 sections found after 0.0s
+2026-12-12 10:40:29.643 INFO  [SharedFilterFlows] 'LCD' product 11: text read (characters: title 136, key features 136, about 432, tech details 2766)
+2026-12-12 10:40:29.666 INFO  [SharedFilterFlows] 'LCD' product 11: product tab closed
+2026-12-12 10:40:29.666 INFO  [SharedFilterFlows] 'LCD' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:29.787 INFO  [SharedFilterFlows] 'LCD' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:30.938 INFO  [SharedFilterFlows] 'LCD' product 12: product tab opened
+2026-12-12 10:40:33.293 INFO  [SharedFilterFlows] 'LCD' product 12: product page loaded (www.amazon.in/Redmi-Mediatek-8-7-Inc-Bluetooth-Speakers/dp/B0DHPM9GWB/ref=sr_1_12)
+2026-12-12 10:40:33.431 INFO  [SharedFilterFlows] 'LCD' product 12: all 4 sections found after 0.1s
+2026-12-12 10:40:34.020 INFO  [SharedFilterFlows] 'LCD' product 12: text read (characters: title 199, key features 146, about 504, tech details 2427)
+2026-12-12 10:40:34.061 INFO  [SharedFilterFlows] 'LCD' product 12: product tab closed
+2026-12-12 10:40:34.061 INFO  [SharedFilterFlows] 'LCD' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:34.153 INFO  [SharedFilterFlows] 'LCD' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:35.305 INFO  [SharedFilterFlows] 'LCD' product 13: product tab opened
+2026-12-12 10:40:37.234 INFO  [SharedFilterFlows] 'LCD' product 13: product page loaded (www.amazon.in/Redmi-Pad-Wi-Fi-Cellular-AI-Enabled/dp/B0FBRY7X7Y/ref=sr_1_13)
+2026-12-12 10:40:37.390 INFO  [SharedFilterFlows] 'LCD' product 13: all 4 sections found after 0.2s
+2026-12-12 10:40:37.654 INFO  [SharedFilterFlows] 'LCD' product 13: text read (characters: title 163, key features 148, about 776, tech details 3380)
+2026-12-12 10:40:37.667 INFO  [SharedFilterFlows] 'LCD' product 13: product tab closed
+2026-12-12 10:40:37.667 INFO  [SharedFilterFlows] 'LCD' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:37.795 INFO  [SharedFilterFlows] 'LCD' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:38.936 INFO  [SharedFilterFlows] 'LCD' product 14: product tab opened
+2026-12-12 10:40:41.108 INFO  [SharedFilterFlows] 'LCD' product 14: product page loaded (www.amazon.in/Samsung-Galaxy-Display-Refresh-Storage/dp/B0FNWRZSC5/ref=sr_1_14)
+2026-12-12 10:40:41.185 INFO  [SharedFilterFlows] 'LCD' product 14: all 4 sections found after 0.1s
+2026-12-12 10:40:41.274 INFO  [SharedFilterFlows] 'LCD' product 14: text read (characters: title 145, key features 162, about 944, tech details 3617)
+2026-12-12 10:40:41.296 INFO  [SharedFilterFlows] 'LCD' product 14: product tab closed
+2026-12-12 10:40:41.296 INFO  [SharedFilterFlows] 'LCD' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:41.441 INFO  [SharedFilterFlows] 'LCD' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:42.569 INFO  [SharedFilterFlows] 'LCD' product 15: product tab opened
+2026-12-12 10:40:44.741 INFO  [SharedFilterFlows] 'LCD' product 15: product page loaded (www.amazon.in/Lenovo-Brightness-Expandable-MediaTek-Dimensity/dp/B0G2RXPMMG/ref=sr_1_15)
+2026-12-12 10:40:44.782 INFO  [SharedFilterFlows] 'LCD' product 15: all 4 sections found after 0.0s
+2026-12-12 10:40:44.968 INFO  [SharedFilterFlows] 'LCD' product 15: text read (characters: title 200, key features 136, about 626, tech details 3717)
+2026-12-12 10:40:45.001 INFO  [SharedFilterFlows] 'LCD' product 15: product tab closed
+2026-12-12 10:40:45.001 INFO  [SharedFilterFlows] 'LCD' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:45.098 INFO  [SharedFilterFlows] 'LCD' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:46.264 INFO  [SharedFilterFlows] 'LCD' product 16: product tab opened
+2026-12-12 10:40:48.532 INFO  [SharedFilterFlows] 'LCD' product 16: product page loaded (www.amazon.in/Lenovo-Smartchoice-Resolution-MediaTek-Dimensity/dp/B0FJG3CT42/ref=sr_1_16)
+2026-12-12 10:40:48.697 INFO  [SharedFilterFlows] 'LCD' product 16: all 4 sections found after 0.2s
+2026-12-12 10:40:49.127 INFO  [SharedFilterFlows] 'LCD' product 16: text read (characters: title 197, key features 129, about 2110, tech details 3554)
+2026-12-12 10:40:49.236 INFO  [SharedFilterFlows] 'LCD' product 16: product tab closed
+2026-12-12 10:40:49.236 INFO  [SharedFilterFlows] 'LCD' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:51.951 INFO  [SharedFilterFlows] 'LCD' cleared; it no longer shows as selected
+2026-12-12 10:40:51.951 INFO  [SharedFilterFlows] 'LCD' finished in 68.5s: 48 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:40:53.168 INFO  [GenericUtility] 'displaytype': the options settled at 4 option(s)
+
+2026-12-12 10:40:53.244 INFO  [SharedFilterFlows] ============ OPTION 4 of 4: 'LED' ============
+2026-12-12 10:40:54.391 INFO  [SharedFilterFlows] 'LED' clicked; waiting for it to show as selected
+2026-12-12 10:40:55.886 INFO  [SharedFilterFlows] 'LED' APPLIED in 2.6s: it shows as selected
+2026-12-12 10:40:56.405 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:40:56.405 INFO  [SharedFilterFlows] 'LED': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:40:56.487 INFO  [SharedFilterFlows] 'LED' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:58.280 INFO  [SharedFilterFlows] 'LED' product 1: product tab opened
+2026-12-12 10:41:00.306 INFO  [SharedFilterFlows] 'LED' product 1: product page loaded (www.amazon.in/Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_1)
+2026-12-12 10:41:00.348 INFO  [SharedFilterFlows] 'LED' product 1: all 4 sections found after 0.0s
+2026-12-12 10:41:00.479 INFO  [SharedFilterFlows] 'LED' product 1: text read (characters: title 176, key features 122, about 1701, tech details 2479)
+2026-12-12 10:41:00.483 INFO  [SharedFilterFlows] 'LED' product 1: product tab closed
+2026-12-12 10:41:00.483 INFO  [SharedFilterFlows] 'LED' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:00.552 INFO  [SharedFilterFlows] 'LED' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:01.646 INFO  [SharedFilterFlows] 'LED' product 2: product tab opened
+2026-12-12 10:41:04.049 INFO  [SharedFilterFlows] 'LED' product 2: product page loaded (www.amazon.in/IWEGGO-expandable-quad-core-processor-keyboard/dp/B0CTH1JX6P/ref=sr_1_2)
+2026-12-12 10:41:04.210 INFO  [SharedFilterFlows] 'LED' product 2: all 4 sections found after 0.2s
+2026-12-12 10:41:04.390 INFO  [SharedFilterFlows] 'LED' product 2: text read (characters: title 193, key features 125, about 1619, tech details 2820)
+2026-12-12 10:41:04.394 INFO  [SharedFilterFlows] 'LED' product 2: product tab closed
+2026-12-12 10:41:04.394 INFO  [SharedFilterFlows] 'LED' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:04.471 INFO  [SharedFilterFlows] 'LED' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:05.334 INFO  [SharedFilterFlows] 'LED' product 3: product tab opened
+2026-12-12 10:41:07.422 INFO  [SharedFilterFlows] 'LED' product 3: product page loaded (www.amazon.in/Expandable-Quad-core-Processor-Keyboard-Widevine/dp/B0GD5FR4DJ/ref=sr_1_3)
+2026-12-12 10:41:07.486 INFO  [SharedFilterFlows] 'LED' product 3: all 4 sections found after 0.1s
+2026-12-12 10:41:08.044 INFO  [SharedFilterFlows] 'LED' product 3: text read (characters: title 176, key features 122, about 1701, tech details 2509)
+2026-12-12 10:41:08.141 INFO  [SharedFilterFlows] 'LED' product 3: product tab closed
+2026-12-12 10:41:08.141 INFO  [SharedFilterFlows] 'LED' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:08.238 INFO  [SharedFilterFlows] 'LED' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:09.388 INFO  [SharedFilterFlows] 'LED' product 4: product tab opened
+2026-12-12 10:41:11.475 INFO  [SharedFilterFlows] 'LED' product 4: product page loaded (www.amazon.in/Android-Expandable-keyboard-Quad-core-Processor/dp/B0C45D5C8Q/ref=sr_1_4)
+2026-12-12 10:41:11.566 INFO  [SharedFilterFlows] 'LED' product 4: all 4 sections found after 0.1s
+2026-12-12 10:41:11.741 INFO  [SharedFilterFlows] 'LED' product 4: text read (characters: title 168, key features 126, about 1857, tech details 2741)
+2026-12-12 10:41:11.755 INFO  [SharedFilterFlows] 'LED' product 4: product tab closed
+2026-12-12 10:41:11.755 INFO  [SharedFilterFlows] 'LED' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:11.843 INFO  [SharedFilterFlows] 'LED' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:13.004 INFO  [SharedFilterFlows] 'LED' product 5: product tab opened
+2026-12-12 10:41:15.134 INFO  [SharedFilterFlows] 'LED' product 5: product page loaded (www.amazon.in/Apple-iPad-Air-27-59-11%E2%80%B3/dp/B0GQVHBK9M/ref=sr_1_5)
+2026-12-12 10:41:15.164 INFO  [SharedFilterFlows] 'LED' product 5: all 4 sections found after 0.0s
+2026-12-12 10:41:15.293 INFO  [SharedFilterFlows] 'LED' product 5: text read (characters: title 157, key features 142, about 1207, tech details 2186)
+2026-12-12 10:41:15.326 INFO  [SharedFilterFlows] 'LED' product 5: product tab closed
+2026-12-12 10:41:15.326 INFO  [SharedFilterFlows] 'LED' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:15.413 INFO  [SharedFilterFlows] 'LED' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:16.572 INFO  [SharedFilterFlows] 'LED' product 6: product tab opened
+2026-12-12 10:41:18.893 INFO  [SharedFilterFlows] 'LED' product 6: product page loaded (www.amazon.in/Android-quad-core-processor-capacitive-battery/dp/B0FF27GMY8/ref=sr_1_6)
+2026-12-12 10:41:18.919 INFO  [SharedFilterFlows] 'LED' product 6: all 4 sections found after 0.0s
+2026-12-12 10:41:19.498 INFO  [SharedFilterFlows] 'LED' product 6: text read (characters: title 166, key features 131, about 1711, tech details 2736)
+2026-12-12 10:41:19.527 INFO  [SharedFilterFlows] 'LED' product 6: product tab closed
+2026-12-12 10:41:19.527 INFO  [SharedFilterFlows] 'LED' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:19.615 INFO  [SharedFilterFlows] 'LED' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:20.734 INFO  [SharedFilterFlows] 'LED' product 7: product tab opened
+2026-12-12 10:41:22.861 INFO  [SharedFilterFlows] 'LED' product 7: product page loaded (www.amazon.in/Android-Keyboard-Expandable-Octa-core-Processor/dp/B0F1FHS8Z8/ref=sr_1_7)
+2026-12-12 10:41:22.977 INFO  [SharedFilterFlows] 'LED' product 7: all 4 sections found after 0.1s
+2026-12-12 10:41:23.272 INFO  [SharedFilterFlows] 'LED' product 7: text read (characters: title 197, key features 124, about 1641, tech details 2500)
+2026-12-12 10:41:23.276 INFO  [SharedFilterFlows] 'LED' product 7: product tab closed
+2026-12-12 10:41:23.276 INFO  [SharedFilterFlows] 'LED' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:23.388 INFO  [SharedFilterFlows] 'LED' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:24.546 INFO  [SharedFilterFlows] 'LED' product 8: product tab opened
+2026-12-12 10:41:26.538 INFO  [SharedFilterFlows] 'LED' product 8: product page loaded (www.amazon.in/Acer-Display-Speakers-Expandable-Fingerprint/dp/B0FZT161TL/ref=sr_1_8)
+2026-12-12 10:41:26.581 INFO  [SharedFilterFlows] 'LED' product 8: all 4 sections found after 0.0s
+2026-12-12 10:41:26.791 INFO  [SharedFilterFlows] 'LED' product 8: text read (characters: title 161, key features 139, about 1304, tech details 3189)
+2026-12-12 10:41:26.805 INFO  [SharedFilterFlows] 'LED' product 8: product tab closed
+2026-12-12 10:41:26.805 INFO  [SharedFilterFlows] 'LED' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:26.878 INFO  [SharedFilterFlows] 'LED' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:27.998 INFO  [SharedFilterFlows] 'LED' product 9: product tab opened
+2026-12-12 10:41:29.776 INFO  [SharedFilterFlows] 'LED' product 9: product page loaded (www.amazon.in/Android-Keyboard-Capacitive-Quad-Core-Processor/dp/B0CGHYT4HD/ref=sr_1_9)
+2026-12-12 10:41:29.820 INFO  [SharedFilterFlows] 'LED' product 9: all 4 sections found after 0.0s
+2026-12-12 10:41:29.944 INFO  [SharedFilterFlows] 'LED' product 9: text read (characters: title 160, key features 126, about 1604, tech details 2758)
+2026-12-12 10:41:29.964 INFO  [SharedFilterFlows] 'LED' product 9: product tab closed
+2026-12-12 10:41:29.964 INFO  [SharedFilterFlows] 'LED' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:30.037 INFO  [SharedFilterFlows] 'LED' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:31.163 INFO  [SharedFilterFlows] 'LED' product 10: product tab opened
+2026-12-12 10:41:32.863 INFO  [SharedFilterFlows] 'LED' product 10: product page loaded (www.amazon.in/Lenovo-Expandable-Screen-Refresh-Speaker/dp/B0D4DFVZK9/ref=sr_1_10)
+2026-12-12 10:41:32.884 INFO  [SharedFilterFlows] 'LED' product 10: all 4 sections found after 0.0s
+2026-12-12 10:41:32.980 INFO  [SharedFilterFlows] 'LED' product 10: text read (characters: title 199, key features 127, about 823, tech details 3362)
+2026-12-12 10:41:33.030 INFO  [SharedFilterFlows] 'LED' product 10: product tab closed
+2026-12-12 10:41:33.031 INFO  [SharedFilterFlows] 'LED' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:33.105 INFO  [SharedFilterFlows] 'LED' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:34.137 INFO  [SharedFilterFlows] 'LED' product 11: product tab opened
+2026-12-12 10:41:36.071 INFO  [SharedFilterFlows] 'LED' product 11: product page loaded (www.amazon.in/Expansion-Quad-Core-Processor-1024x600-Bluetooth/dp/B0F1D41YQL/ref=sr_1_11)
+2026-12-12 10:41:36.105 INFO  [SharedFilterFlows] 'LED' product 11: all 4 sections found after 0.0s
+2026-12-12 10:41:36.175 INFO  [SharedFilterFlows] 'LED' product 11: text read (characters: title 169, key features 128, about 1430, tech details 2364)
+2026-12-12 10:41:36.185 INFO  [SharedFilterFlows] 'LED' product 11: product tab closed
+2026-12-12 10:41:36.185 INFO  [SharedFilterFlows] 'LED' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:36.255 INFO  [SharedFilterFlows] 'LED' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:37.167 INFO  [SharedFilterFlows] 'LED' product 12: product tab opened
+2026-12-12 10:41:38.778 INFO  [SharedFilterFlows] 'LED' product 12: product page loaded (www.amazon.in/Processor-Bluetooth-compatible-Computer-Tablets/dp/B0D4DCZSQF/ref=sr_1_12)
+2026-12-12 10:41:38.819 INFO  [SharedFilterFlows] 'LED' product 12: all 4 sections found after 0.0s
+2026-12-12 10:41:39.490 INFO  [SharedFilterFlows] 'LED' product 12: text read (characters: title 128, key features 127, about 1327, tech details 2589)
+2026-12-12 10:41:39.514 INFO  [SharedFilterFlows] 'LED' product 12: product tab closed
+2026-12-12 10:41:39.514 INFO  [SharedFilterFlows] 'LED' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:39.598 INFO  [SharedFilterFlows] 'LED' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:40.887 INFO  [SharedFilterFlows] 'LED' product 13: product tab opened
+2026-12-12 10:41:42.406 INFO  [SharedFilterFlows] 'LED' product 13: product page loaded (www.amazon.in/CUPEISI-Expandable-Quad-Core-Processor-Touchscreen/dp/B0BFWFC7TX/ref=sr_1_13)
+2026-12-12 10:41:42.442 INFO  [SharedFilterFlows] 'LED' product 13: all 4 sections found after 0.0s
+2026-12-12 10:41:42.781 INFO  [SharedFilterFlows] 'LED' product 13: text read (characters: title 147, key features 126, about 378, tech details 2621)
+2026-12-12 10:41:42.877 INFO  [SharedFilterFlows] 'LED' product 13: product tab closed
+2026-12-12 10:41:42.877 INFO  [SharedFilterFlows] 'LED' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:42.950 INFO  [SharedFilterFlows] 'LED' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:43.962 INFO  [SharedFilterFlows] 'LED' product 14: product tab opened
+2026-12-12 10:41:45.780 INFO  [SharedFilterFlows] 'LED' product 14: product page loaded (www.amazon.in/Android-Tablet-Stylus-Display-6000mAh/dp/B0F4X32NYP/ref=sr_1_14)
+2026-12-12 10:41:45.821 INFO  [SharedFilterFlows] 'LED' product 14: all 4 sections found after 0.0s
+2026-12-12 10:41:46.270 INFO  [SharedFilterFlows] 'LED' product 14: text read (characters: title 167, key features 133, about 1410, tech details 2568)
+2026-12-12 10:41:46.321 INFO  [SharedFilterFlows] 'LED' product 14: product tab closed
+2026-12-12 10:41:46.321 INFO  [SharedFilterFlows] 'LED' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:46.399 INFO  [SharedFilterFlows] 'LED' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:47.286 INFO  [SharedFilterFlows] 'LED' product 15: product tab opened
+2026-12-12 10:41:49.182 INFO  [SharedFilterFlows] 'LED' product 15: product page loaded (www.amazon.in/Android-Expansion-Processor-1280x800-Display/dp/B0DX6QPLKJ/ref=sr_1_15)
+2026-12-12 10:41:49.201 INFO  [SharedFilterFlows] 'LED' product 15: all 4 sections found after 0.0s
+2026-12-12 10:41:49.398 INFO  [SharedFilterFlows] 'LED' product 15: text read (characters: title 158, key features 121, about 1638, tech details 2730)
+2026-12-12 10:41:49.428 INFO  [SharedFilterFlows] 'LED' product 15: product tab closed
+2026-12-12 10:41:49.428 INFO  [SharedFilterFlows] 'LED' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:49.525 INFO  [SharedFilterFlows] 'LED' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:50.616 INFO  [SharedFilterFlows] 'LED' product 16: product tab opened
+2026-12-12 10:41:52.720 INFO  [SharedFilterFlows] 'LED' product 16: product page loaded (www.amazon.in/Lenovo-Tab-M11-Octa-Core-Processor/dp/B0CY1S314G/ref=sr_1_16)
+2026-12-12 10:41:52.827 INFO  [SharedFilterFlows] 'LED' product 16: all 4 sections found after 0.1s
+2026-12-12 10:41:53.249 INFO  [SharedFilterFlows] 'LED' product 16: text read (characters: title 200, key features 129, about 880, tech details 3381)
+2026-12-12 10:41:53.345 INFO  [SharedFilterFlows] 'LED' product 16: product tab closed
+2026-12-12 10:41:53.346 INFO  [SharedFilterFlows] 'LED' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:55.780 INFO  [SharedFilterFlows] 'LED' cleared; it no longer shows as selected
+2026-12-12 10:41:55.780 INFO  [SharedFilterFlows] 'LED' finished in 62.5s: 64 product result(s) so far, 0 of this option's products not read
+
+2026-12-12 10:41:55.781 INFO  [SharedFilterFlows] ============ FILTER 'displaytype' DONE in 253.0s: 64 product result(s), 0 not read; options not applied: none ============
+2026-12-12 10:41:55.794 INFO  [Test] Finished 'Tablet: verifyingDisplayTypeFilterFunctionality ': passed (expected passed) in 261096 ms

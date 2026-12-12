@@ -1,0 +1,492 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 4 on the page, using 4
+[RunConfig] Products (cron run): limit all, 21 on the page, using 21
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Retrieved 68 results from applyFilterAndValidateProductsWithResult.
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (64 gb) on 'primebook wifi (2026) | 4gb ram, 64gb storage (expandable up'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (128 gb) on 'neopticon ebook 11.6" hd laptop | best student & office work'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (64 gb) on 'asus chromebook cm1405 (2026), smartchoice, mediatek kompani'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Key Features: brand apple
+model name 13-inch macbook air (m5, 2026)
+screen size 13.6 inches
+colour silver
+cpu model apple m5
+ram memory installed size 16 gb
+operating system mac os
+graphics card description integrated
+cpu speed 1 ghz
+hard disk description ssd
+[Laptop: verifyingStorageCapacityFilterFunctionality ] About: about this item
+might takes flight — macbook air with the m5 chip packs blazing speed and powerful ai capabilities into an incredibly portable design. with apple intelligence, up to 18 hours of battery life and fast ssd storage starting from 512gb, you can work, create and play anywhere life takes you.
+supercharged by m5 — with its faster cpu and unified memory, the m5 chip delivers even more performance and fluidity across apps, making multitasking and creative workflows smooth and responsive. a powerful neural engine and next-generation gpu with neural accelerators give you a powerful platform for ai.
+apple intelligence — apple intelligence is the personal intelligence system that helps you write, express yourself and get things done effortlessly. with groundbreaking privacy protections, it gives you peace of mind that no one else can access your data — not even apple.
+up to 18 hours of battery life — macbook air delivers incredible battery life with amazing performance, so you can power through a full day of work or class without worrying about plugging in.
+a brilliant 34.46 cm (13.6″) display — the liquid retina display supports 1 billion colours. photos and videos pop with rich contrast and sharp detail, and text appears super crisp.
+› see more product details
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Tech Details: color silver
+operating system mac os
+graphics description integrated
+hard disk description ssd
+item weight 1 kg 240 g
+video processor apple
+specific uses for product business, developer, student
+graphics ram type shared
+item dimensions l x w x thickness 21.5l x 30.4w x 1.1th centimeters
+screen size 13.6 inches
+display type led
+maximum display resolution 2560 x 1664 pixels
+display technology led
+display refresh rate in hertz 60
+display maximum resolution 2560 x 1664
+ram memory installed 16 gb
+ram memory technology ddr5
+ram memory maximum size 16 gb
+drivememory storage capacity 1 tb
+battery cell type lithium ion
+lithium battery energy content 53.8 watt hours
+total usb ports 2
+processor type apple m5
+processor speed 1 ghz
+processor count 10
+processor brand apple
+cpu model number m5
+brand name apple
+model name 13-inch macbook air (m5, 2026)
+country of origin china
+model year 2026
+model number mdh84hn/a
+box contents 13-inch macbook air, usb-c power adapter, usb-c to magsafe 3 cable (2m)
+manufacturer apple, apple
+unit count 1 count
+upc 195950687781
+number of items 1
+importer contact information (if applicable) apple india private limited 13th floor, prestige minsk square, municipal no. 6, cubbon road, bengaluru, karnataka - 560001, india
+item type name macbook air
+manufacturer contact information apple
+packer contact information not applicable for apple (always)
+warranty description apple one (1) year limited warranty
+manufacturer part number mdh84hn/a
+best sellers rank #396 in computers & accessories (see top 100 in computers & accessories) #2 in traditional laptops
+asin b0gr177qcs
+customer reviews 4.7 4.7 out of 5 stars (48) var dpacrhasregisteredarclinkclickaction; p.when('a', 'ready').execute(function(a) { if (dpacrhasregisteredarclinkclickaction !== true) { dpacrhasregisteredarclinkclickaction = true; a.declarative( 'acrlink-click-metrics', 'click', { "allowlinkdefault": true }, function (event) { if (window.ue) { ue.count("acrlinkclickcount", (ue.count("acrlinkclickcount") || 0) + 1); } } ); } }); p.when('a', 'cf').execute(function(a) { a.declarative('acrstarslink-click-metrics', 'click', { "allowlinkdefault" : true }, function(event){ if(window.ue) { ue.count("acrstarslinkwithpopoverclickcount", (ue.count("acrstarslinkwithpopoverclickcount") || 0) + 1); } }); }); 4.7 out of 5 stars
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (128 gb) on 'primebook 2 pro (2026) ai laptop | 8gb ram, 128gb ufs storag'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Key Features: brand lenovo
+model name ideapad slim 3
+screen size 15.3 inches
+colour luna grey
+hard disk size 512 gb
+cpu model intel core 3
+ram memory installed size 8 gb
+operating system windows 11 home
+special feature hd audio, memory card slot
+graphics card description integrated
+[Laptop: verifyingStorageCapacityFilterFunctionality ] About: about this item
+processor: intel core 3 304, 5c (1p + 4lpe) / 5t, max turbo up to 4.3ghz, 6mb intel smart cache| npu: up to 15 tops
+display: 15.3" wuxga ips (1920x1200) | 400nits brightness | 60hz refresh rate | anti glare |tuv low blue light certified
+memory and storage: 8gb so-dimm ddr5-5600, max memory up to 32gb ddr5-5600 offering | 512gb ssd m.2 2242 pcie 4.0x4 nvme, max storage support up to two drives, 2x m.2 ssd m.2 2242 ssd up to 1tb
+os and software: windows 11 home single language, english | microsoft 365 basic + office home 2024
+design: 4 side narrow bezel | 1.69 cm ultra thin & 1.63 kg light | non-backlight keyboard | case material: aluminium (top), pc-abs (bottom)
+› see more product details
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Tech Details: color luna grey
+hard drive size 512 gb
+operating system windows 11 home
+other special features of the product hd audio, memory card slot
+graphics description integrated
+graphics co processor integrated intel graphics
+hard disk description ssd
+item weight 1 kg 590 g
+video processor intel
+specific uses for product business, personal, student
+webcam capability yes
+automatic backup software included mso 365 basic, office home 2024, windows 11 home
+form factor thin & light
+hard drive interface pcie x 4
+camera description front
+graphics ram type shared
+warranty type on site
+item dimensions l x w x thickness 34.3l x 23.9w x 1.7th centimeters
+harddisk rotational speed 2242 rpm
+optical device type no optical drive
+video output hdmi
+operating system family windows
+screen size 15.3 inches
+scanner resolution 1080p
+native resolution 1920 x 1200 pixels
+display type lcd
+maximum display resolution 1920 x 1200 pixels
+display technology lcd
+display refresh rate in hertz 60
+maximum display brightness 400 nit
+display maximum resolution 1920 x 1200
+network connectivity technology bluetooth, hdmi, usb, wi-fi
+bluetooth version 5.3
+bluetooth support? yes
+wi-fi generation wi-fi 6
+total usb ports 3
+number of ports 7
+total hdmi port 1
+audio output type headphones, speakers
+speaker description user-facing stereo speakers, 2w x2, optimized with dolby audio
+processor type intel core 3
+processor speed 1.5 ghz
+processor count 5
+processor brand intel
+cpu model number core 3 304
+cpu model speed maximum 4.3 ghz
+cpu l1 cache 6 mb
+brand name lenovo
+model name ideapad slim 3
+country of origin china
+model year 2026
+model number 15iwc11
+box contents laptop, power adapter, user guide
+manufacturer lenovo, one of the below: hefei bitland information technology co.,ltd - no.4088 jiuxiu road national hefei economic & technology development area hefei anhui china lcfc（hefei) electronics technology co., ltd. - no.1-3188,yungu road, hefei export processing zone. anhui province,china tech-com(shanghai) computer co ltd - no.6 ln.58,san-zhuang rd., songjiang epz shanghai, china wistron infocomm (kunshan) co.ltd - 168# first avenue, kunshan export processing zone, kunshan, jiangsu, china compal information technology (kunshan) co., ltd. - address: no. 58, the 1st street, kunshan export processing zone, jiangsu, p.r.o.c. china kunshan hichain storage co. ltd - no. 88 xinxiang road avenue kunshan cbz wujiang hichain warehousing ltd - no.2088 pangjin road, wujiang economic development area, jiangsu, china
+unit count 1.0 count
+number of items 1
+importer contact information lenovo (india) private limited, rbd icon, level 2, doddenakundi village, marathahalli outer ring road, k. r. puram hobli, bangalore 560037, karnataka, india
+item type name laptop
+manufacturer contact information one of the below: hefei bitland information technology co.,ltd - no.4088 jiuxiu road national hefei economic & technology development area hefei anhui china lcfc（hefei) electronics technology co., ltd. - no.1-3188,yungu road, hefei export processing zone. anhui province,china tech-com(shanghai) computer co ltd - no.6 ln.58,san-zhuang rd., songjiang epz shanghai, china wistron infocomm (kunshan) co.ltd - 168# first avenue, kunshan export processing zone, kunshan, jiangsu, china compal information technology (kunshan) co., ltd. - address: no. 58, the 1st street, kunshan export processing zone, jiangsu, p.r.o.c. china kunshan hichain storage co. ltd - no. 88 xinxiang road avenue kunshan cbz wujiang hichain warehousing ltd - no.2088 pangjin road, wujiang economic development area, jiangsu, china
+packer contact information one of the below: hefei bitland information technology co.,ltd - no.4088 jiuxiu road national hefei economic & technology development area hefei anhui china lcfc（hefei) electronics technology co., ltd. - no.1-3188,yungu road, hefei export processing zone. anhui province,china tech-com(shanghai) computer co ltd - no.6 ln.58,san-zhuang rd., songjiang epz shanghai, china wistron infocomm (kunshan) co.ltd - 168# first avenue, kunshan export processing zone, kunshan, jiangsu, china compal information technology (kunshan) co., ltd. - address: no. 58, the 1st street, kunshan export processing zone, jiangsu, p.r.o.c. china kunshan hichain storage co. ltd - no. 88 xinxiang road avenue kunshan cbz wujiang hichain warehousing ltd - no.2088 pangjin road, wujiang economic development area, jiangsu, china
+warranty description 1 year accidental damage protection, 1 year on site warranty, 1 year premium care
+manufacturer part number 83rr00twin
+best sellers rank #13,574 in computers & accessories (see top 100 in computers & accessories) #300 in traditional laptops
+asin b0hkjk4m3g
+customer reviews 4.0 4.0 out of 5 stars (11) var dpacrhasregisteredarclinkclickaction; p.when('a', 'ready').execute(function(a) { if (dpacrhasregisteredarclinkclickaction !== true) { dpacrhasregisteredarclinkclickaction = true; a.declarative( 'acrlink-click-metrics', 'click', { "allowlinkdefault": true }, function (event) { if (window.ue) { ue.count("acrlinkclickcount", (ue.count("acrlinkclickcount") || 0) + 1); } } ); } }); p.when('a', 'cf').execute(function(a) { a.declarative('acrstarslink-click-metrics', 'click', { "allowlinkdefault" : true }, function(event){ if(window.ue) { ue.count("acrstarslinkwithpopoverclickcount", (ue.count("acrstarslinkwithpopoverclickcount") || 0) + 1); } }); }); 4.0 out of 5 stars
+ram memory installed 8 gb
+ram memory technology ddr5
+ram memory maximum size 32 gb
+memory speed 5600 mhz
+system ram type ddr5 ram
+cache memory installed size 6 mb
+ram size 8 gb
+drivememory storage capacity 8 gb
+battery cell type lithium ion
+battery life 12 hours
+lithium battery energy content 50 watt hours
+human interface types touch pad
+keyboard description non-backlight
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Key Features: brand asus
+model name asus tuf gaming a15
+screen size 15.6 inches
+colour graphite black
+hard disk size 512 gb
+cpu model ryzen 7
+ram memory installed size 16 gb
+operating system windows 11 home
+special feature anti-glare(ag) display
+graphics card description dedicated
+[Laptop: verifyingStorageCapacityFilterFunctionality ] About: about this item
+processor, memory & storage : amd ryzen 7 8845hs processor 3.8ghz (24mb cache, up to 5.1 ghz, 8 cores, 16 threads); amd xdna npu up to 16tops | memory : ddr5 16gb ram | storage : 512gb pcie 4.0 nvme m.2 ssd + 100gb cloud storage with microsoft 365 basic for 1 year.
+operating system & software : windows 11 home | software : microsoft office home 2024 for lifetime + microsoft 365 basic with 100gb cloud storage for 1 year.
+display & graphics : 15.6-inch, fhd (1920 x 1080) 16:9, 144hz refresh rate, 250nits brightness, anti-glare(ag) display | graphics : nvidia geforce rtx 3050 laptop gpu - 4gb gddr6 | graphic wattage : up to 1675mhz at 60w (75w with dynamic boost)
+ports & connectivity : 1x usb 3.2 gen 2 type-c with support for displayport (data speed up to 10gbps), 1x rj45 lan port, 3x usb 3.2 gen 1 type-a (data speed up to 5gbps), 1x hdmi 2.1 tmds | connectivity : wi-fi 6(802.11ax) (dual band) 2*2 + bluetooth 5.3 wireless card (*bluetooth version may change with os version different.)
+other features : camera : 720p hd camera | keyboard : backlit chiclet keyboard 1-zone rgb | battery : 48whrs, 3s1p, 3-cell li-ion
+› see more product details
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Tech Details: color graphite black
+hard drive size 512 gb
+operating system windows 11 home
+other special features of the product anti-glare(ag) display
+graphics description dedicated
+hard disk description ssd
+item weight 2 kg 300 g
+video processor nvidia
+specific uses for product gaming
+webcam capability yes
+graphics ram size 4 gb
+form factor notebook
+graphics ram type gddr6
+item dimensions l x w x thickness 35.9l x 25.6w x 2.3th centimeters
+video output hdmi
+operating system family windows
+screen size 15.6 inches
+scanner resolution 1080p
+native resolution 1920 x 1080 pixels
+display type led
+maximum display resolution 1920 x 1080
+display refresh rate in hertz 144
+has color screen yes
+display maximum resolution 1920 x 1080
+ram memory installed 16 gb
+ram memory technology ddr5, ddr5 16gb
+ram memory maximum size 64 gb
+system ram type ddr5 ram
+ram size 16 gb
+drivememory storage capacity 512 gb
+total usb ports 4
+human interface types keyboard
+keyboard description backlit chiclet
+processor type ryzen 7
+processor speed 3.8 ghz
+processor count 8
+processor brand amd
+cpu model number amd ryzen™ 7 8845h processor
+cpu model speed maximum 5.1 ghz
+brand name asus
+model name asus tuf gaming a15
+country of origin china
+model year 2026
+model number fa506ncg-hn192ws
+box contents laptop, power adaptor, user guide, warranty documents
+manufacturer asus, tech front ( chongqing) computer co. ltd, no 18 , zongbao road, shapingba dist,chongquing, china
+unit count 1.0 count
+upc 199291536142
+number of items 1
+importer contact information asus india private limited, 402, supreme chambers, 17/18, shah industrial estate, veera desai road, andheri (west), mumbai 400053, india
+item type name gaming laptop
+manufacturer contact information tech front ( chongqing) computer co. ltd, no 18 , zongbao road, shapingba dist,chongquing, china
+packer contact information tech front ( chongqing) computer co. ltd, no 18 , zongbao road, shapingba dist,chongquing, china
+warranty description this genuine asus laptop comes with 1 year global warranty and onsite domestic warranty from asus covering manufacturing defects & not covering physical damage. register on brand website to activate warranty. for product related queries contact the brand at contact_us on: [ 18002090365 ] or email us at : rc_india@asus.com
+manufacturer part number fa506ncg-hn192ws
+best sellers rank #3,483 in computers & accessories (see top 100 in computers & accessories) #54 in traditional laptops
+asin b0h25x3w7f
+customer reviews 4.3 4.3 out of 5 stars (61) var dpacrhasregisteredarclinkclickaction; p.when('a', 'ready').execute(function(a) { if (dpacrhasregisteredarclinkclickaction !== true) { dpacrhasregisteredarclinkclickaction = true; a.declarative( 'acrlink-click-metrics', 'click', { "allowlinkdefault": true }, function (event) { if (window.ue) { ue.count("acrlinkclickcount", (ue.count("acrlinkclickcount") || 0) + 1); } } ); } }); p.when('a', 'cf').execute(function(a) { a.declarative('acrstarslink-click-metrics', 'click', { "allowlinkdefault" : true }, function(event){ if(window.ue) { ue.count("acrstarslinkwithpopoverclickcount", (ue.count("acrstarslinkwithpopoverclickcount") || 0) + 1); } }); }); 4.3 out of 5 stars
+network connectivity technology bluetooth, ethernet, hdmi, usb, wi-fi
+computer wireless type 802.11ax
+bluetooth support? yes
+battery cell type lithium ion
+lithium battery energy content 48 watt hours
+audio recording yes
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (128 gb) on 'asus chromebook cm1405 (2026), smartchoice, mediatek kompani'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (128 gb) on 'primebook 2 pro (2026) ai laptop | 8gb ram, 128gb ufs storag'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (128 gb) on '𝗗𝗲𝗹𝗹laptop model 5470 𝗖𝗲𝗹𝗲𝗿𝗼𝗻 | 4gb ram | 128gb s'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (128 gb) on 'primebook 3 max (2026) ai laptop | 8gb ram, 128gb storage | '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (128 gb) on 'ebook 11.6" hd laptop | best student & office work laptop | '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (64 gb) on 'asus chromebook cm32 detachable (2026),smartchoice,mediatek '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (32 gb) on 'acer chromebook, intel celeron- n4500 processor, 4gb lpddr4 '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (64 gb) on 'asus chromebook cm1505 (2026), smartchoice, mediatek kompani'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (128 gb) on 'primebook 2 neo (2026) | 8gb ram, 128gb storage (expandable '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (128 gb) on 'primebook 2 max (2026) ai laptop | 8gb ram, 128gb ufs storag'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (128 gb) on 'lenovo ideapad chromebook duet | 11 inch fhd+ 1200p laptop |'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (64 gb) on 'acer chromebook, mediatek kompanio 540 octa-core processor, '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 159 gb' fits the Storage Capacity row (64 gb) on 'acer chromebook, intel celeron- n4500 processor, 4gb lpddr4 '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on 'acer smartchoice aspire one, intel core celeron n4500, 8gb l'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on 'acer aspire 3 (2026),amd ryzen 3 3200u, 8gb ddr4 ram/256 ssd'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on 'bellaluz b410 laptop | 14.1" hd display | 8gb ddr4 ram | 256'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on 'acer aspire 3 laptop a325-45 | 15.6" (39.62 cm) hd display |'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on 'acer aspire 3 laptop a325-42 | 15.6" (39.6 cm) fhd ips displ'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on 'acer aspire 3, amd ryzen 3-5300u, 8gb ram/256gb ssd, 15.6"/3'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on 'acer one 15 smart laptop ao15-41m-g2 (39.62 cm) amd ryzen 3 '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on '𝗗𝗲𝗹𝗹laptop model 5400 business laptop| 𝗜𝗡𝗧𝗘𝗟i5 8th '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on 'primebook 2 max (2026) ai laptop | 8gb ram, 256gb ufs storag'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Key Features: brand hp
+model name g10
+screen size 15.6 inches
+colour grey
+hard disk size 512 gb
+cpu model ryzen 3
+ram memory installed size 16 gb
+operating system windows 11
+special feature anti glare coating, hd audio, memory card slot, numeric keypad
+graphics card description integrated
+[Laptop: verifyingStorageCapacityFilterFunctionality ] About: about this item
+【amd ryzen 3 7335u processor】unleash extraordinary performance with a powerful 4-core architecture and advanced processing capabilities, ensuring effortless handling of demanding tasks and impressive power efficiency for long-lasting endurance.
+【display】15.6" diagonal, fhd (1920 x 1080), ips, anti-glare, micro-edge, 250 nits, 45% ntsc
+memory and storage : 16 gb memory ddr5, 512 gb ssd storage equipped with an amd ryzen 3 quad core 7335u, this laptop ensures smooth and efficient multitasking. with its advanced computing capabilities, it is suitable for processing various tasks without any lag. the 16 gb of ddr5 ram further supports seamless operation, enabling you to run multiple applications simultaneously. whether you are working on complex tasks or simply browsing the web, this laptop delivers consistent and reliable performance.
+【tech specs】2 x superspeed usb type-a, 1 x superspeed usb type-c, 1 x hdmi, 1 x headphone/microphone combo, webcam, wi-fi 6 and bluetooth
+【operating system】windows 11 - get all the features of windows 11 home operating system plus enterprise-grade security, powerful management tools like single sign-on, and enhanced productivity with remote desktop and cortana
+› see more product details
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Tech Details: color grey
+hard drive size 512 gb
+operating system windows 11
+other special features of the product anti glare coating, hd audio, memory card slot, numeric keypad
+graphics description integrated
+graphics co processor amd graphics
+hard disk description ssd
+item weight 1 kg 620 g
+video processor amd
+specific uses for product business
+webcam capability yes
+form factor ultra-portable
+hard drive interface pcie x 4
+graphics ram type ddr5 sdram
+compatible devices external displays, mice, keyboards, storage devices, printers, and other accessories
+warranty type limited
+item dimensions l x w x thickness 40.1l x 25.8w x 2th centimeters
+video output hdmi
+operating system family windows
+screen size 15.6 inches
+scanner resolution 1080p
+native resolution 1920 x 1080 pixels
+display type led
+maximum display resolution 1920 x 1080 pixels
+display technology led
+display refresh rate in hertz 60
+display maximum resolution 1920 x 1080
+ram memory installed 16 gb
+ram memory technology ddr5
+ram memory maximum size 16 gb
+memory speed 3200 mhz
+system ram type ddr5 ram
+ram size 16 gb
+drivememory storage capacity 2 tb
+total usb ports 3
+number of ports 5
+human interface types touch pad
+keyboard description full size
+processor type ryzen 3
+processor speed 4.5 ghz
+processor count 1
+processor brand amd
+cpu model number amd ryzen 3 7330u
+cpu model generation 7th gen
+cpu model speed maximum 4.4 ghz
+brand name hp
+model name g10
+model year 2025
+model number 255
+box contents keyboard
+manufacturer hp, techfront hp sales
+unit count 1 count
+upc 194850752155
+number of items 1
+model series 255 g10
+number of packs 1
+importer contact information techfront hp sales
+item type name laptop
+manufacturer contact information techfront hp sales
+packer contact information techfront hp sales
+warranty description 1 year from invoice date
+manufacturer part number g10
+best sellers rank #5,360 in computers & accessories (see top 100 in computers & accessories) #100 in traditional laptops
+asin b0fdblr2ht
+customer reviews 4.0 4.0 out of 5 stars (65) var dpacrhasregisteredarclinkclickaction; p.when('a', 'ready').execute(function(a) { if (dpacrhasregisteredarclinkclickaction !== true) { dpacrhasregisteredarclinkclickaction = true; a.declarative( 'acrlink-click-metrics', 'click', { "allowlinkdefault": true }, function (event) { if (window.ue) { ue.count("acrlinkclickcount", (ue.count("acrlinkclickcount") || 0) + 1); } } ); } }); p.when('a', 'cf').execute(function(a) { a.declarative('acrstarslink-click-metrics', 'click', { "allowlinkdefault" : true }, function(event){ if(window.ue) { ue.count("acrstarslinkwithpopoverclickcount", (ue.count("acrstarslinkwithpopoverclickcount") || 0) + 1); } }); }); 4.0 out of 5 stars
+network connectivity technology bluetooth, hdmi, usb, wi-fi
+computer wireless type 802.11ax
+bluetooth support? yes
+wi-fi generation wi-fi 6
+battery cell type lithium ion
+battery life 5 hours
+lithium battery energy content 41 watt hours
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on '𝗗𝗲𝗹𝗹model 5300 touch laptop |core i5 8th gen | 8gb ram |'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on 'acer aspire one a114-45 14-inch lightweight laptop (35.56 cm'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on 'acer smartchoice aspire one, intel core celeron n4500, 12gb '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on 'acer travellite tl05-41m 15.6"/39.62 cm premium thin & light'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '250 - 499 gb' fits the Storage Capacity row (256 gb) on 'acer aspire 3 (2026), intel celeron dual core n4500 - (8 gb/'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Key Features: brand hp
+model name hp laptop
+screen size 39.6 centimetres
+colour glacier silver
+hard disk size 512 gb
+cpu model core i5
+ram memory installed size 16 gb
+operating system windows 11 home
+special feature anti glare coating, backlit keyboard, hd audio, lightweight, numeric keypad
+graphics card description integrated
+[Laptop: verifyingStorageCapacityFilterFunctionality ] About: about this item
+processor, memory & storage: intel core i5-1334u (up to 4.6 ghz with intel turbo boost technology, 12 mb l3 cache, 10 cores, 12 threads)| memory: 16 gb ddr4-3200 mt/s (2x 8 gb)| storage: 512 gb pcie gen4 nvme m.2 ssd
+operating system & preinstalled software: windows 11 home single language | ms office home 2024 |1 year microsoft 365 basic free|
+display & graphics: 39.6 cm (15.6") diagonal, fhd (1920 x 1080), micro-edge, anti-glare, 250 nits, 45% ntsc | graphics: intel iris xe graphics
+ports & connectivity :1 usb type-c 5gbps signaling rate (supports data transfer only and does not support charging or external monitors); 2 usb type-a 5gbps signaling rate; 1 ac smart pin; 1 hdmi 1.4b; 1 headphone/microphone combo| connectivity: realtek wi-fi 6 (2x2) and bluetooth 5.3 wireless card (supporting gigabit data rate)
+other features: camera: hp true vision 1080p fhd camera with temporal noise reduction and integrated dual array digital microphones| keyboard: full-size, backlit, soft grey keyboard with numeric keypad| audio: dual speakers
+› see more product details
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Tech Details: color glacier silver
+hard drive size 512 gb
+operating system windows 11 home
+other special features of the product anti glare coating, backlit keyboard, hd audio, lightweight, numeric keypad
+graphics description integrated
+graphics co processor intel uhd graphics
+hard disk description ssd
+item weight 1 kg 590 g
+video processor intel
+specific uses for product business, student
+webcam capability yes
+automatic backup software included microsoft office
+form factor clamshell
+hard drive interface usb
+graphics ram type vram
+compatible devices external display, webcam/microphone
+warranty type limited
+item dimensions l x w x thickness 23.6l x 36w x 1.9th centimeters
+optical device type no
+video output hdmi
+operating system family windows
+screen size 39.6 centimetres
+scanner resolution 1920 x 1080 pixels
+native resolution 1920 x 1080 pixels
+display type led
+maximum display resolution 1920 x 1080 pixels
+display technology led
+display maximum resolution 1920 x 1080
+network connectivity technology ethernet, hdmi, usb
+wireless technology wi-fi
+computer wireless type bluetooth
+bluetooth support? yes
+wi-fi generation wi-fi 6
+battery cell type lithium ion
+battery life 8 hours
+lithium battery energy content 41 watt hours
+human interface types touch pad
+keyboard description full-size, backlit, soft grey keyboard with numeric keypad
+speaker description dual speakers
+processor type core i5
+processor speed 4 ghz
+processor count 10
+processor brand intel
+cpu model number i5-1334u
+cpu model generation 13th generation
+cpu model speed maximum 4.6 ghz
+brand name hp
+model name hp laptop
+model year 2025
+model number fd0577tu
+box contents laptop, power adapter, user manual
+manufacturer hp, techfront china
+unit count 1.0 count
+upc 199251084393
+number of items 1
+importer contact information hp india sales pvt. ltd.
+item type name laptop
+manufacturer contact information techfront china
+packer contact information hp india sales pvt. ltd.
+warranty description 1 year manufacturer warranty on the device from the date of purchase. in case of any technical/product related queries, please call 1800-258-7170 or 1860-258-3079
+manufacturer part number bg6e4pa
+best sellers rank #9,861 in computers & accessories (see top 100 in computers & accessories) #207 in traditional laptops
+asin b0f4r6h3nb
+customer reviews 4.0 4.0 out of 5 stars (492) var dpacrhasregisteredarclinkclickaction; p.when('a', 'ready').execute(function(a) { if (dpacrhasregisteredarclinkclickaction !== true) { dpacrhasregisteredarclinkclickaction = true; a.declarative( 'acrlink-click-metrics', 'click', { "allowlinkdefault": true }, function (event) { if (window.ue) { ue.count("acrlinkclickcount", (ue.count("acrlinkclickcount") || 0) + 1); } } ); } }); p.when('a', 'cf').execute(function(a) { a.declarative('acrstarslink-click-metrics', 'click', { "allowlinkdefault" : true }, function(event){ if(window.ue) { ue.count("acrstarslinkwithpopoverclickcount", (ue.count("acrstarslinkwithpopoverclickcount") || 0) + 1); } }); }); 4.0 out of 5 stars
+ram memory installed 16 gb
+ram memory technology ddr4
+ram memory maximum size 16 gb
+memory speed 3200 mhz
+system ram type ddr4 sdram
+ram size 16 gb
+drivememory storage capacity 512 gb
+available memory slots yes
+total usb ports 3
+hardware interface usb
+number of ports 6
+total hdmi port 1
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'hp 15 (2026), amd ryzen 3 quad core 7335u - (8 gb ddr5/512 g'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'asus vivobook 15 (2026),intel core 3 100u,(i3-14th gen),inte'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'hp 255 g10 laptop for home or work, 16gb ram ddr5, 512gb ssd'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'lenovo v14 laptop, intel core i5-13420h 13th gen processor, '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'lenovo v15 g4 amd ryzen 5 7520u 15.6 inch fhd laptop'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'hp 15 255r g10, amd ryzen 5 7535u hexa core (6 core, 12 thre'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'hp 15 (2026), amd ryzen 3 quad core 7335u - (8 gb ddr5/512 g'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'lenovo 14 (2026) intel core i5 13th gen 13420h - (16 gb ddr5'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'samsung galaxy book4 15.6" full hd screen | intel core i5 13'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'lenovo v15 g4 amd athlon silver 7120u laptop 8gb ddr5 ram, 5'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'acer aspire one,amd ryzen 5 3500u processors, 16gb ddr4 ram/'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'dell 15 (previously inspiron) laptop, 14th gen intel core i3'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'acer aspire 3 (2026),amd ryzen 5 3500u processor, 8gb ddr4 r'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'dell 15 (previously inspiron) laptop, 14th gen intel core i3'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'hp professional 15 (2026), intel (i3 14th gen) core 3 100u -'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '500 - 999 gb' fits the Storage Capacity row (512 gb) on 'hp 15, (i3 14th gen) intel core 3 100u (8gb ddr5, 512gb ssd)'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'dell 15 smartchoice (previously inspiron), intel 13th gen co'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'hp 14 ai pc intel core ultra 7 - (24 gb/1 tb ssd/windows 11 '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'hp hyperx omen 15 smartchoice, amd ryzen 7 8745hx, 8gb-rtx 5'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'hp 14 smartchoice, intel core ultra 5 125h 12 tops, 24gb ddr'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'asus rog strix g16, amd ryzen 9 8940hx, rtx 5070 ti,140w tgp'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'lenovo ideapad slim 3 13th gen core i7-13620h 15.3" (38.8cm)'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'hp 14 smartchoice, intel core ultra 5 125h 12 tops, 24gb ddr'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'msi katana 15, intel 13th gen. i5-13420h, 40cm fhd 144hz gam'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'hp omen, intel core i7-14650hx 14th gen, 8gb rtx 5050, 24gb '
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'lenovo ideapad slim 3, 13th gen intel core i5 13420h, 24gb r'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'hp 15, intel core ultra 5 125h (24gb ddr5, 1tb ssd) fhd, ips'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'hp victus, amd ryzen 7 260, 8gb rtx 5050 gaming laptop,(24gb'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'hp smartchoice omnibook 5 oled (previously pavilion), snapdr'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'hp 15 smartchoice, intel core ultra 5 125h 12 tops, 24gb ddr'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'acer travellite tl05-41m 15.6" lightweight laptop (39.62 cm)'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Filter '1 tb & above' fits the Storage Capacity row (1 tb) on 'msi katana 15 hx intel core i9 14th gen 14900hx (16gb/1tb ss'
+[Laptop: verifyingStorageCapacityFilterFunctionality ] Summary: 68 products read, 68 compared, 0 skipped (nothing to compare), 5 did not fit the filter.

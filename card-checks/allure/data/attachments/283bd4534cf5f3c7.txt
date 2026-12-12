@@ -1,0 +1,46 @@
+2026-12-12 11:03:41.392 INFO  [Test] Started 'Headphones: rating on the card equals the rating on the product page' (project: chromium, worker 2)
+
+2026-12-12 11:03:41.553 INFO  [CardChecks] ============ RULE: Headphones rating: the rating on the card equals the rating on the product page (within 0.1); every judged product page must fit ============
+
+2026-12-12 11:03:41.554 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-12 11:03:41.554 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:03:43.507 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:03:48.152 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-12 11:03:53.217 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Headphones)
+
+2026-12-12 11:03:54.480 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 8 to open, of 16 card(s) given (the limit is 8) ============
+2026-12-12 11:03:54.480 INFO  [ProductPageFlows] Product 1 of 8: B0HNN14N6R 'Wireless Bluetooth 5.0 Over-Ear Headphones with Cushioned Ear Cups, Ad'
+2026-12-12 11:03:58.040 INFO  [ProductPageFlows] Product B0HNN14N6R: the page loaded (amazon.in/dp/B0HNN14N6R?th=1)
+2026-12-12 11:03:58.047 INFO  [ProductPageFlows] Product B0HNN14N6R: it is a product page (its title is there); reading it
+2026-12-12 11:03:58.054 INFO  [ProductPageFlows] Product B0HNN14N6R: rating '1.0 out of 5 stars'
+2026-12-12 11:04:00.072 INFO  [ProductPageFlows] Product 2 of 8: B0HK7XKRZ9 'ZEBRONICS Thunder Neo (2026 Upgrade) Wireless Headphone, BT v6.0, True'
+2026-12-12 11:04:03.875 INFO  [ProductPageFlows] Product B0HK7XKRZ9: the page loaded (amazon.in/dp/B0HK7XKRZ9?th=1)
+2026-12-12 11:04:03.880 INFO  [ProductPageFlows] Product B0HK7XKRZ9: it is a product page (its title is there); reading it
+2026-12-12 11:04:03.887 INFO  [ProductPageFlows] Product B0HK7XKRZ9: rating '4.0 out of 5 stars'
+2026-12-12 11:04:05.900 INFO  [ProductPageFlows] Product 3 of 8: B0FQJGBKCX 'pTron Studio w/ 60Hrs Playtime, Wireless Over-Ear Headphones with HD M'
+2026-12-12 11:04:09.809 INFO  [ProductPageFlows] Product B0FQJGBKCX: the page loaded (amazon.in/dp/B0FQJGBKCX?th=1)
+2026-12-12 11:04:09.816 INFO  [ProductPageFlows] Product B0FQJGBKCX: it is a product page (its title is there); reading it
+2026-12-12 11:04:09.824 INFO  [ProductPageFlows] Product B0FQJGBKCX: rating '3.8 out of 5 stars'
+2026-12-12 11:04:11.842 INFO  [ProductPageFlows] Product 4 of 8: B0HSP1C2R3 'Wireless Bluetooth Headphones with 20 Hours Playtime, Hi-Fi Stereo Sou'
+2026-12-12 11:04:15.467 INFO  [ProductPageFlows] Product B0HSP1C2R3: the page loaded (amazon.in/dp/B0HSP1C2R3)
+2026-12-12 11:04:15.471 INFO  [ProductPageFlows] Product B0HSP1C2R3: it is a product page (its title is there); reading it
+2026-12-12 11:04:15.478 INFO  [ProductPageFlows] Product B0HSP1C2R3: rating '5.0 out of 5 stars'
+2026-12-12 11:04:17.489 INFO  [ProductPageFlows] Product 5 of 8: B0H29V5PRZ 'INVICTO 47 Wireless Bluetooth Headphones Over Ear with Mic (Black)'
+2026-12-12 11:04:21.212 INFO  [ProductPageFlows] Product B0H29V5PRZ: the page loaded (amazon.in/dp/B0H29V5PRZ)
+2026-12-12 11:04:21.222 INFO  [ProductPageFlows] Product B0H29V5PRZ: it is a product page (its title is there); reading it
+2026-12-12 11:04:21.246 INFO  [ProductPageFlows] Product B0H29V5PRZ: rating '3.2 out of 5 stars'
+2026-12-12 11:04:23.265 INFO  [ProductPageFlows] Product 6 of 8: B0FC2W8WJM 'boAt Rockerz 411, 40Ms Low Latency, 40Hrs Battery, 40Mm Drivers, ENx T'
+2026-12-12 11:04:27.178 INFO  [ProductPageFlows] Product B0FC2W8WJM: the page loaded (amazon.in/dp/B0FC2W8WJM?th=1)
+2026-12-12 11:04:27.183 INFO  [ProductPageFlows] Product B0FC2W8WJM: it is a product page (its title is there); reading it
+2026-12-12 11:04:27.190 INFO  [ProductPageFlows] Product B0FC2W8WJM: rating '4.2 out of 5 stars'
+2026-12-12 11:04:29.208 INFO  [ProductPageFlows] Product 7 of 8: B09B5CPV71 'Zebronics Thunder (2026 Upgrade) Wireless Headphones, BT v6.0, True 60'
+2026-12-12 11:04:33.305 INFO  [ProductPageFlows] Product B09B5CPV71: the page loaded (amazon.in/dp/B09B5CPV71?th=1)
+2026-12-12 11:04:33.311 INFO  [ProductPageFlows] Product B09B5CPV71: it is a product page (its title is there); reading it
+2026-12-12 11:04:33.320 INFO  [ProductPageFlows] Product B09B5CPV71: rating '3.8 out of 5 stars'
+2026-12-12 11:04:35.343 INFO  [ProductPageFlows] Product 8 of 8: B0H1MV5JWS 'boAt New Launch Rockerz 421 Gen2 Headphones (Black Sabre)'
+2026-12-12 11:04:39.097 INFO  [ProductPageFlows] Product B0H1MV5JWS: the page loaded (amazon.in/dp/B0H1MV5JWS?th=1)
+2026-12-12 11:04:39.102 INFO  [ProductPageFlows] Product B0H1MV5JWS: it is a product page (its title is there); reading it
+2026-12-12 11:04:39.117 INFO  [ProductPageFlows] Product B0H1MV5JWS: rating '4.0 out of 5 stars'
+2026-12-12 11:04:41.133 INFO  [CardChecks] Saved what was read to collected/Headphones__Rating_pages.json
+2026-12-12 11:04:41.136 INFO  [CardChecks] CHECK Headphones card rating against product page: 8 of 8 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:04:41.150 INFO  [Test] Finished 'Headphones: rating on the card equals the rating on the product page': passed (expected passed) in 59672 ms

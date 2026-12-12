@@ -1,0 +1,283 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 8 on the page, using 8
+[RunConfig] Products (cron run): limit all, 21 on the page, using 21
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 21 on the page, using 21
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Retrieved 137 results from applyFilterAndValidateProductsWithResult.
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (0.03 gb) on 'nokia 105 classic single sim keypad mobile phone with built-'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (128 mb) on 'nokia 2660 flip 4g volte keypad phone with dual sim, dual sc'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (0.13 gb) on 'jio jiobharat v4 4g keypad phone with safety shield feature,'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Key Features: brand apple
+operating system ios
+ram memory installed size 128 gb
+cpu model apple a18
+memory storage capacity 128 gb
+[Mobile: verifyingStorageCapacityFilterFunctionality ] About: about this item
+built for apple intelligence — apple intelligence is the personal intelligence system that helps you write, express yourself and get things done effortlessly. with groundbreaking privacy protections, it gives you peace of mind that no one else can access your data — not even apple.
+take total camera control — camera control gives you an easier way to quickly access camera tools, like zoom or depth of field, so you can take the perfect shot in record time.
+get further and closer — the improved ultra wide camera with autofocus lets you take incredibly detailed macro photos and videos. use the 48mp fusion camera for stunning high-resolution images, and zoom in with the 2x optical-quality telephoto.
+photographic styles — the latest-generation photographic styles give you greater creative flexibility, so you can make every photo even more you. and you can reverse any of those styles anytime you want.
+super-smart a18 chip — a18 jumps two generations ahead of the a16 bionic chip in iphone 15. it enables apple intelligence, powers advanced photo and video features, and supports console-level gaming, with exceptional power efficiency.
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Tech Details: manufacturer ‎apple
+country of origin ‎china
+item model number ‎myec3hn/a
+product dimensions ‎0.78 x 7.16 x 14.76 cm; 170 g
+asin ‎b0dgj7tgdr
+manufacturer apple, apple inc, one apple park way, cupertino, ca 95014, usa. or apple india private limited no.24, 19th floor, concorde tower c, ub city, vittal mallya road, bangalore - 560 047
+packer not applicable for apple (always)
+importer (if applicable) apple india private limited no.24, 19th floor, concorde tower c, ub city, vittal mallya road, bangalore - 560 001
+item weight 170 g
+item dimensions lxwxh 8 x 72 x 148 millimeters
+net quantity 1 count
+included components usb cable
+generic name iphone 16
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Key Features: brand apple
+operating system ios
+ram memory installed size 0.1 gb
+cpu speed 0.1 ghz
+memory storage capacity 512 gb
+[Mobile: verifyingStorageCapacityFilterFunctionality ] About: about this item
+unibody design. for exceptional power — heat-forged aluminium unibody enclosure for the most powerful iphone ever made.
+durable ceramic shield. front and back — ceramic shield protects the back of iphone 17 pro max, making it 4x more resistant to cracks. and the new ceramic shield 2 on the front has 3x better scratch resistance.
+the ultimate pro camera system — with all 48mp rear cameras and 8x optical-quality zoom — the longest zoom ever on an iphone. it’s the equivalent of 8 pro lenses in your pocket.
+18mp center stage front camera — flexible ways to frame your shot. smarter group selfies, dual capture video for simultaneous front and rear recording, and more.
+a19 pro chip. vapour cooled. lightning fast — a19 pro is the most powerful iphone chip yet, delivering up to 40% better sustained performance.
+breakthrough battery life — the unibody design creates massive additional battery capacity, for up to 31 hours of video playback. charge up to 50% in 20 minutes.
+ios — a fresh design with liquid glass. beautiful, delightful and instantly familiar. with a more vibrant lock screen, customisable backgrounds and polls in messages, call screening and more.
+show more
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Tech Details: manufacturer ‎apple
+country of origin ‎india
+item model number ‎mg8m4hn/a
+product dimensions ‎0.87 x 7.19 x 15 cm; 206 g
+asin ‎b0fqfqf6d1
+manufacturer apple, apple inc, one apple park way, cupertino, ca 95014, usa. or apple india private limited 13th floor, prestige minsk square, municipal no. 6, cubbon road, bengaluru, karnataka - 560001, india
+packer not applicable for apple (always)
+importer (if applicable) apple india private limited 13th floor, prestige minsk square, municipal no. 6, cubbon road, bengaluru, karnataka - 560001, india
+item weight 206 g
+item dimensions lxwxh 9 x 72 x 150 millimeters
+net quantity 1 count
+included components usb-c charge cable, iphone 17 pro
+generic name iphone 17 pro
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Key Features: brand oneplus
+operating system android 16, oxygenos 16
+ram memory installed size 16 gb
+cpu speed 3.8 ghz
+memory storage capacity 512 gb
+[Mobile: verifyingStorageCapacityFilterFunctionality ] About: about this item
+world's first snapdragon 8 gen 5 - the oneplus 15r unchains the soul of a dragon. paired with lpddr5x ultra and ufs 4.1, the snapdragon 8 gen 5 is a lightning storm of benchmark-breaking power — every swipe instant, your app explodes open, and 120 fps gaming is truly silky-smooth.
+tri-chips for ultimate performance - with a blazing 165 hz refresh rate, the oneplus 15r features the op gaming core engine, a dedicated g2 wi‑fi chip and a high‑speed touch‑response chip for ultra‑low latency and flawless control.
+impossibly smooth - 165hz display - witness the 165hz, 1.5k flagship display perfected for lightning-fast visuals that flow
+power up not down - our largest-ever 7,400mah battery powers your unplugged life. plus, with bypass charging, you can keep gaming all the way to the victory screen—stay powered up without powering down.
+meet plus mind - the world’s first ai tool built to work seamlessly with gemini. it intelligently captures, organizes, and recalls everything you see, so every idea, date, or detail is always within reach. plan trips, surface information from screenshots, and relive moments effortlessly — all from your mind space app, powered by oneplus ai.
+backed by the industry's most complete ip ratings - with ip66/68/69/69k , the oneplus 15r doesn't even blink at dust storms, and shrugs off powerful water blasts.
+ultra clear photography with detailmax engine. - the oneplus 15r’s camera is powered by our most advanced computational photography engine. pixel-perfect detail, expansive vistas, and crystal-clear portraits breathe with life.
+surf. stream. repeat - from blazing daylight to a midnight low of 1 nit with reduce white point, the tüv rheinland-certified display reduces eye strain and flicker for visuals that wow without worry.
+› see more product details
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Tech Details: operating system android 16, oxygenos 16
+ram memory installed 16 gb
+processor speed 3.8 ghz
+memory storage capacity 512 gb
+color charcoal black
+sim card slot count dual sim
+connector type usb type c
+form factor bar
+biometric security feature fingerprint recognition
+human interface types touchscreen
+sim card size nano
+water resistance level water resistant
+headphones jack usb type c
+product features always on display, built-in gps, dual sim, fast charging support, mobile hotspot capability
+flash memory supported size maximum 512 gb
+front photo sensor resolution 32 mp
+rear facing camera photo sensor resolution 50 mp
+camera description front, rear
+camera flash type led
+optical sensor resolution 50 mp
+number of rear facing cameras 2
+digital zoom 20 x
+number of front cameras 1
+battery capacity 7400
+battery power 7400
+item weight unit of measure 218 g
+item dimensions 16.3 x 7.7 x 0.8 centimeters
+effective video resolution 50 mp
+video capture resolution 4k
+frame rate 165 fps
+screen size unit of measure 6.83 inches
+resolution 2800x1272 pixels
+refresh rate 165
+display type amoled
+maximum display resolution 2800x1272 pixels
+display pixel density 450 pixels per inch (ppi)
+wireless provider unlocked for all carriers
+cellular technology 5g
+network connectivity technology bluetooth, infrared, nfc, usb, wi-fi
+wireless network technology wi-fi
+brand name oneplus
+model year 2026
+box contents phone case, power adapter, sim tray ejector, screen protector, usb cable
+warranty description 1 year manufacturer
+manufacturer oppo mobiles india private limited plot-no.1, sector ecotech-vii, greater, noida, uttar pradesh, india-201306 oneplus customer service contact number：1800 102 8411 whatsapp：+91-9289606888, oppo mobiles india private limited, oppo mobiles india private limited
+model series oneplus 15 series
+unit count 1 count
+importer contact information oppo mobiles india private limited; plot-no.1, sector ecotech-vii, greater, noida, uttar pradesh, india-201306
+item type name smartphone
+manufacturer contact information oppo mobiles india private limited plot-no.1, sector ecotech-vii, greater, noida, uttar pradesh, india-201306 oneplus customer service contact number：1800 102 8411 whatsapp：+91-9289606888, oppo mobiles india private limited
+packer contact information oppo mobiles india private limited; plot-no.1, sector ecotech-vii, greater, noida, uttar pradesh, india-201306
+best sellers rank #337 in electronics (see top 100 in electronics) #23 in smartphones
+asin b0h3kbz4j9
+customer reviews 4.4 4.4 out of 5 stars (451) var dpacrhasregisteredarclinkclickaction; p.when('a', 'ready').execute(function(a) { if (dpacrhasregisteredarclinkclickaction !== true) { dpacrhasregisteredarclinkclickaction = true; a.declarative( 'acrlink-click-metrics', 'click', { "allowlinkdefault": true }, function (event) { if (window.ue) { ue.count("acrlinkclickcount", (ue.count("acrlinkclickcount") || 0) + 1); } } ); } }); p.when('a', 'cf').execute(function(a) { a.declarative('acrstarslink-click-metrics', 'click', { "allowlinkdefault" : true }, function(event){ if(window.ue) { ue.count("acrstarslinkwithpopoverclickcount", (ue.count("acrstarslinkwithpopoverclickcount") || 0) + 1); } }); }); 4.4 out of 5 stars
+phone talk time 73.1 hours
+gps geotagging functionality true
+supported satellite navigation system glonass, gps, galileo, navic
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Key Features: brand apple
+operating system ios
+memory storage capacity 2000 gb
+screen size 6.9 inches
+model name iphone 18 pro max
+[Mobile: verifyingStorageCapacityFilterFunctionality ] About: about this item
+four gorgeous colours. one durable design — built to last with an aluminium unibody design featuring colour-matched back glass for a more uniform look.
+immersive pro display — a 17.42 cm (6.9″) super retina xdr display. brighter. better anti-reflection. promotion up to 120hz.
+durable ceramic shield. front and back — built to last with ceramic shield back — and ceramic shield 2 front, with 3x better scratch resistance than iphone 16 pro.
+ultimate pro camera system — 48mp fusion main camera with variable aperture for improved low-light photos and video and impressive depth of field. custom pro controls. and 8x optical-quality zoom.
+18mp center stage front camera — flexible ways to frame your shot. fit more people in the picture. front and rear dual capture video. and more.
+a20 pro chip with next-generation vapour chamber and dual 16-core neural engine. up to 40% better gpu performance than iphone 17 pro max. purpose-built for ai.
+massive leap in battery life — up to 6 more hours video playback than iphone 17 pro max. up to 29 hours of use per charge. faster wired charging, up to 50% in around 15 minutes with compatible adapter.
+show more
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Tech Details: manufacturer ‎apple
+country of origin ‎china
+item model number ‎mjy44hn/a
+product dimensions ‎0.87 x 7.8 x 16.34 cm; 249 g
+asin ‎b0hj9yrmzy
+manufacturer apple, apple inc, one apple park way, cupertino, ca 95014, usa. or apple india private limited 13th floor, prestige minsk square, municipal no. 6, cubbon road, bengaluru, karnataka - 560001, india
+packer not applicable for apple (always)
+importer (if applicable) apple india private limited 13th floor, prestige minsk square, municipal no. 6, cubbon road, bengaluru, karnataka - 560001, india
+item weight 249 g
+item dimensions lxwxh 9 x 78 x 163 millimeters
+net quantity 1 count
+included components usb-c charge cable, iphone 18 pro max
+generic name iphone
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (0.04 gb) on 'motorola all-new a300-2026 dual sim keypad phone | 2 years r'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (4 mb) on 'nokia 110 power keypad phone |dual sim, camera, long lasting'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (0.01 gb) on 'motorola a100 keypad mobile phone with 2 years replacement w'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (0.04 gb) on 'motorola all-new a300-2026 dual sim keypad phone | 2 years r'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (0.03 gb) on 'nokia all-new 105 dual sim keypad mobile phone with built-in'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (48 mb) on 'easyfone elite 4g phone for senior citizens | loud sound | b'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (4 mb) on 'nokia 123 shield 2g keypad phone, water resistant & resistan'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (0.03 gb) on 'jiobharat b3 4g keypad phone with 6 months free recharge | s'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (32 mb) on 'ikall k3310 keypad mobile phone | i.8 display | 32mb ram, 32'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (4 mb) on 'hmd 100 keypad mobile phone | single sim, long lasting batte'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter 'up to 3.9 gb' fits the Storage Capacity row (1 gb) on 'snexian ringme latest jumbo unique design four sim |keypad m'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'ai+ nova 2 neo 5g smartphone, 128 gb, android 16, 4 gb ram, '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'vivo t4 lite 5g 4gb ram, 64 gb storage, titanium gold | 6.74'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'oppo k14x (icy blue, 4gb ram, 64gb storage) | 50mp camera | '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'ai+ nova 2 neo 5g smartphone, 128 gb, black, android 16, 4 g'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'oppo a6c 4g smartphone 4+128gb brown with no cost emi'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'hmd vibe2 5g (cosmic lavender, 128 gb) (4 gb ram)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'vivo t4 lite 5g charger in the box (titanium gold, 64 gb) (4'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'infinix note 60 pro (solar orange, 8gb ram, 256gb storage) |'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'oppo a6c 4g smartphone 4+128gb white with no cost emi'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'tecno spark go3 pro (basalt titanium, 4gb+128gb) | ip68 & ip'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'ai+ nova 2 neo 5g (black, 64 gb) (4 gb ram)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'realme 9i 5g (metallica gold, 4gb ram, 64gb storage)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'ai+ pulse 2 4g (4gb/128gb storage) green'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'ai+ nova 2 neo 5g smartphone, 64 gb, android 16, 4 gb ram, m'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'jio jiophone prima 2, 4g keypad phone with safety first feat'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '4 gb' fits the Storage Capacity row (4 gb) on 'tecno spark go3 pro (eclipse black, 4gb+128gb) | ip68 & ip69'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'alcatel v3 ultra 5g (hyper blue, 8gb+128gb) | india’s 1st pa'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'motorola edge 70 pro (tailored fabric, pantone titan blue, 8'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'test exclusive_2020_1167 (multi, 3gb ram, 8gb storage)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'samsung galaxy z flip4 5g (graphite, 8gb ram, 128gb storage)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'alcatel v3 ultra 5g (ocean grey, 8gb+128gb) | india’s 1st pa'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'realme 14t 5g 8gb ram 128gb rom (surf green) elegant colors,'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'blackzone bz16 pro maxx (silvery titanium, 64 gb) (8 gb ram)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'kechaoda k112 triple sim keypad mobile phone with inbuilt po'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'blackzone bz16 pro maxx (desert gold, 64 gb) (8 gb ram)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'redmi note 12 pro 5g (glacier blue, 8gb ram, 128gb storage)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'blackzone bz16 pro maxx (orange, 64 gb) (8 gb ram)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'ikall k130 feature phone (1.8” display, dual sim) (blue)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'redmi 12 5g moonstone silver 8gb ram 256gb rom'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'micromax x072 (black)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'lava arc one (black)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '8 gb' fits the Storage Capacity row (8 gb) on 'micromax x090 black mobile 1.77 inch display phone keypad ce'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'lava bold n4 lite (ghost silver, 3gb ram, 32gb storage) | 6.'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'lava bold n4 lite (empire gold, 3gb ram, 32gb storage) | 6.5'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'siavantage pro 10-4g smartphone 4.5" display | 3gb ram 32gb '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'blackberry keyone 32gb bbb100-1 - 4.5" inch factory unlocked'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'peace mi5 pro android smartphone | 4gb ram + 32gb storage | '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'bold s180 mini, 4gb ram, 32gb storage, 3000mah battery, 4.7-'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'siavantage pro -halo 20-4.5 inch display 4g smartphone with '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'xiaomi redmi y2 (black, 3gb ram, 32gb storage)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'peace mini 4 3.75 inch 4g smartphone with 3gb ram 32gb stora'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'htc one m8, amber gold 32gb (at&t)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'siavantage pro 25 smartphone | 3gb ram + 32gb storage | 5.3"'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'lava hero shakti 2026 dual sim keypad mobile phone (with vib'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'nokia all-new 220 4g dual sim keypad mobile phone with built'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'lava a1 tejas dual sim keypad phone with 2'' big display | l'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'lava hero shakti 2026 dual sim keypad mobile phone (with vib'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '32 gb' fits the Storage Capacity row (32 gb) on 'nokia 3210 4g dual sim keypad phone, scan & pay upi payment '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'realme narzo 80 lite 4g (see blue,4gb+64gb) 2026 | 6300mah s'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'realme p4 lite (beach gold, 4gb, 64gb) | 13mp camera | 6.74"'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'realme narzo 100 lite 5g (thunder black,4gb+64gb) | 7000mah '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'zeno 100 lite | unisoc octa-core processor | 2gb + 4gb ram 6'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'motorola g06 power (pantone laurel oak, 4gb ram, 64gb storag'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'samsung galaxy a07 lte (green, 4gb ram, 64gb storage) | 50mp'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'motorola g06 (tapestry, 4gb ram, 64gb storage)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'oneplus n6x | 4gb+64gb | burgundy red | 7000mah battery | po'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'samsung galaxy f07 (green, 64 gb) (4 gb ram)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'iqoo z11 lite 44w 5g (solar flame, 4gb ram, 64gb storage)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'poco c85x 5g smartphone, elite black, 6.9 inch display, 32mp'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'motorola g37 power (pantone nautical blue, 4gb ram, 64gb sto'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'itel zeno 300 | 6000mah mega battery smartphone | 18w type-c'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'oneplus n6 lite 4g | 4gb+64gb | neo green | massive 7000mah '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'oneplus n6x | 4gb+64gb | ice blue | 7000mah battery | power '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '64 gb' fits the Storage Capacity row (64 gb) on 'samsung galaxy a07 lte (light violet, 4gb ram, 64gb storage)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'iqoo z11 lite 44w 5g (midnight blue, 6gb ram, 128gb storage)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'oneplus n6x | 4gb+128gb | ice blue | 7000mah battery | power'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'redmi 15c 5g prime edition (moonlight blue, 6gb + 128gb) | m'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'motorola moto g max smartphone, pantone alaskan blue, 128gb,'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'samsung galaxy f70e 5g (limelight green, 128 gb) (4 gb ram) '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'realme narzo 100 lite 5g (thunder black,4gb+128gb) | 7000mah'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'vivo t5x 5g (cyber green, 6gb ram, 128gb storage) | 50mp ai '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'samsung galaxy f70e 5g (spotlight blue, 128 gb) (4 gb ram) |'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'samsung galaxy s25 fe 5g smartphone with galaxy ai (jetblack'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'karbonn rebel(champagne,4gb+128gb storage)|top notch 7000mah'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'oneplus nord ce6 lite | 8gb+128gb | vivid mint | segment's f'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'motorola g max 5g, 6gb ram, 128gb, snapdragon 6s gen 4, 6.72'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '128 gb' fits the Storage Capacity row (128 gb) on 'tecno pop x 5g (midnight blue, 4gb+128gb) | 6500mah+45w fast'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'apple iphone 17 pro max 256 gb: 17.42 cm (6.9″) display with'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'iphone 18 pro max (256 gb) - glacier'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'redmi note 14 pro+ 5g (spectre blue, 8gb ram, 256gb storage)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'iqoo z11 lite 44w 5g (solar flame, 6gb ram, 256gb storage) |'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'apple iphone 17e 256 gb: 15.40 cm (6.1″) super retina xdr di'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'iphone duo (256 gb) - night sky'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'motorola g67 power 5g (pantone cilantro, 256 gb) (12 gb ram)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'oneplus nord ce6 lite | 8gb+256gb | vivid mint | segment's f'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'iphone 18 pro (256 gb) - glacier'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'motorola edge 70 fusion (pantone country air, 12gb ram, 256g'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'oneplus nord ce6 | 8gb+256gb | fresh blue | snapdragon 7s ge'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'oneplus nord 6 | 8gb+256gb | fresh mint | snapdragon 8s gen '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'oneplus nord ce6 | 8gb+256gb | lunar pearl | snapdragon 7s g'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '256 gb' fits the Storage Capacity row (256 gb) on 'samsung galaxy a56 5g mobile (awesome violet glow, 8gb, 256g'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512 gb) on 'tecno camon 30 premier 5g (snowy silver, 12gb+512gb) | 50 mp'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512 gb) on 'oneplus 15r | 16gb+512gb | charcoal black | world's first sn'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512gb, 512gb (from title/about)) on 'motorola edge 70 fusion 5g (pantone blue surf, 12gb ram, 512'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512 gb) on 'xiaomi 17t (blue,12gb+512gb)|flagship leica cameras|leica ul'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512gb, 512gb, 1tb (from title/about)) on 'samsung galaxy s25 ultra 5g ai smartphone (titanium silverbl'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512 gb) on 'samsung galaxy s23 ultra 5g ai smartphone (green, 12gb, 512g'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512 gb) on 'oppo reno 12 pro 5g (space brown, 512 gb) (12 gb ram)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512 gb) on 'samsung galaxy s25 edge 5g ai smartphone (titanium jetblack,'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512gb (from title/about)) on 'vivo v80 5g (horizon blue, 8gb ram, 512gb storage) with no c'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512 gb) on 'oppo find x8 pro 5g mediatek dimensity 9400 16gb ram 512gb s'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512 gb) on 'realme 13 pro 5g (emerald green,12gb+512gb)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (1024 gb) on 'motorola edge 50 ultra 5g (nordic wood)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512 gb) on 'realme 13 pro 5g (monet gold,12gb+512gb)'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512 gb) on 'samsung galaxy s23 ultra 5g (12gb ram, 512gb storage) (phant'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512 gb) on 'oneplus 13s | snapdragon® 8 elite | smarter with oneplus ai '
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Filter '512 gb & above' fits the Storage Capacity row (512 gb) on 'samsung galaxy s26 plus 5g (cobalt violet, 12gb ram, 512gb s'
+[Mobile: verifyingStorageCapacityFilterFunctionality ] Summary: 137 products read, 125 compared, 12 skipped (nothing to compare), 4 did not fit the filter.

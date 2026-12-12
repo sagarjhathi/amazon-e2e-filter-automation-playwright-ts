@@ -1,0 +1,3253 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: CardFilterChecks.spec.ts >> Headphones: price, M.R.P. and printed discount of each card agree
+- Location: tests/CardFilterChecks.spec.ts:86:55
+
+# Error details
+
+```
+Error: Headphones card self-check: the share that fits must be at least 1. Not fitting: P9 Wireless Bluetooth 5.0 Over Ear Headp [the card does not show all of price, M.R.P. and printed discount]
+
+expect(received).toBeGreaterThanOrEqual(expected)
+
+Expected: >= 1
+Received:    0.9375
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - navigation "Shortcuts menu" [ref=f4e3]:
+      - heading "Skip to" [level=2] [ref=f4e4]
+      - list "Skip to" [ref=f4e5]:
+        - listitem [ref=f4e6]:
+          - link "main content" [ref=f4e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+        - listitem [ref=f4e8]:
+          - link "Results" [ref=f4e9] [cursor=pointer]:
+            - /url: .s-asin a:has(h2)
+      - separator [aria-hidden] [ref=f4e10]
+      - heading "Keyboard shortcuts" [level=2] [ref=f4e11]
+      - list "Keyboard shortcuts" [ref=f4e12]:
+        - listitem [ref=f4e13]:
+          - link "Search, alt, forward slash" [ref=f4e14] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f4e15]:
+              - generic [ref=f4e16]: Search
+              - generic [ref=f4e17]:
+                - generic [ref=f4e18]: alt
+                - generic [ref=f4e19]: +
+                - generic [ref=f4e20]: /
+        - listitem [ref=f4e21]:
+          - link "Cart, shift, alt, c" [ref=f4e22] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f4e23]:
+              - generic [ref=f4e24]: Cart
+              - generic [ref=f4e25]:
+                - generic [ref=f4e26]: shift
+                - generic [ref=f4e27]: +
+                - generic [ref=f4e28]: alt
+                - generic [ref=f4e29]: +
+                - generic [ref=f4e30]: C
+        - listitem [ref=f4e31]:
+          - link "Home, shift, alt, h" [ref=f4e32] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f4e33]:
+              - generic [ref=f4e34]: Home
+              - generic [ref=f4e35]:
+                - generic [ref=f4e36]: shift
+                - generic [ref=f4e37]: +
+                - generic [ref=f4e38]: alt
+                - generic [ref=f4e39]: +
+                - generic [ref=f4e40]: H
+        - listitem [ref=f4e41]:
+          - link "Your orders, shift, alt, o" [ref=f4e42] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f4e43]:
+              - generic [ref=f4e44]: Orders
+              - generic [ref=f4e45]:
+                - generic [ref=f4e46]: shift
+                - generic [ref=f4e47]: +
+                - generic [ref=f4e48]: alt
+                - generic [ref=f4e49]: +
+                - generic [ref=f4e50]: O
+        - listitem [ref=f4e51]:
+          - button "Show/hide shortcuts, shift, alt, z" [ref=f4e52] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f4e53]:
+              - generic [ref=f4e54]: Show/Hide shortcuts
+              - generic [ref=f4e55]:
+                - generic [ref=f4e56]: shift
+                - generic [ref=f4e57]: +
+                - generic [ref=f4e58]: alt
+                - generic [ref=f4e59]: +
+                - generic [ref=f4e60]: Z
+      - generic [ref=f4e61]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=f4e67]:
+      - navigation "Primary" [ref=f4e68]:
+        - generic [ref=f4e69]:
+          - generic [ref=f4e70]:
+            - link "Amazon.in" [ref=f4e72] [cursor=pointer]:
+              - /url: /ref=nav_logo
+              - generic: .in
+            - button "Delivering to Mumbai 400001 Update location" [ref=f4e75] [cursor=pointer]:
+              - generic [ref=f4e77]:
+                - generic [ref=f4e78]: Delivering to Mumbai 400001
+                - generic [ref=f4e79]: Update location
+          - search [ref=f4e82]:
+            - generic [ref=f4e85]:
+              - generic [ref=f4e86]: All
+              - combobox "Select the department you want to search in" [ref=f4e89] [cursor=pointer]:
+                - option "All Categories" [selected]
+                - option "Alexa Skills"
+                - option "Amazon Devices"
+                - option "Amazon Fashion"
+                - option "Amazon Fresh Meat"
+                - option "Amazon Pharmacy"
+                - option "Appliances"
+                - option "Apps & Games"
+                - option "Audible Audiobooks"
+                - option "Baby"
+                - option "Beauty"
+                - option "Books"
+                - option "Car & Motorbike"
+                - option "Clothing & Accessories"
+                - option "Collectibles"
+                - option "Computers & Accessories"
+                - option "Deals"
+                - option "Electronics"
+                - option "Furniture"
+                - option "Garden & Outdoors"
+                - option "Gift Cards"
+                - option "Grocery & Gourmet Foods"
+                - option "Health & Personal Care"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Jewellery"
+                - option "Kindle Store"
+                - option "Luggage & Bags"
+                - option "Luxury Beauty"
+                - option "Movies & TV Shows"
+                - option "MP3 Music"
+                - option "Music"
+                - option "Musical Instruments"
+                - option "Office Products"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Shoes & Handbags"
+                - option "Software"
+                - option "Sports, Fitness & Outdoors"
+                - option "Subscribe & Save"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Under ₹500"
+                - option "Video Games"
+                - option "Watches"
+            - searchbox "Search Amazon.in" [ref=f4e92]: Headphones
+            - generic "Go" [ref=f4e95] [cursor=pointer]:
+              - button "Go" [ref=f4e96]
+          - generic [ref=f4e98]:
+            - generic [ref=f4e99]:
+              - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=f4e100] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+                - generic [ref=f4e103]:
+                  - img "India" [ref=f4e104]
+                  - generic [ref=f4e105]: EN
+              - button "Expand to Change Language or Country" [ref=f4e106] [cursor=pointer]
+            - generic [ref=f4e107]:
+              - link "Hello, sign in Account & Lists" [ref=f4e108] [cursor=pointer]:
+                - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%3Fk%3DHeadphones%26crid%3D1DHC1KDRJC2G5%26sprefix%3Dheadphones%252Caps%252C240%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=f4e109]: Hello, sign in
+                - generic [ref=f4e111]: Account & Lists
+              - button "Expand Account and Lists" [ref=f4e112] [cursor=pointer]
+            - link "Returns & Orders" [ref=f4e113] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=f4e114]: Returns
+              - generic [ref=f4e115]: "& Orders"
+            - link "0 items in cart" [ref=f4e116] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [aria-hidden] [ref=f4e118]: "0"
+              - generic [aria-hidden] [ref=f4e121]: Cart
+        - generic [ref=f4e122]:
+          - button "Open All Categories Menu" [ref=f4e124] [cursor=pointer]:
+            - generic [ref=f4e126]: All
+          - list [ref=f4e130]:
+            - listitem [ref=f4e131]:
+              - link "Amazon Pay" [ref=f4e133] [cursor=pointer]:
+                - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+            - listitem [ref=f4e134]:
+              - link "Mobiles" [ref=f4e136] [cursor=pointer]:
+                - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+            - listitem [ref=f4e137]:
+              - link "Today's Deals" [ref=f4e139] [cursor=pointer]:
+                - /url: /deals?ref_=nav_cs_gb
+            - listitem [ref=f4e140]:
+              - link "Coupons" [ref=f4e142] [cursor=pointer]:
+                - /url: /coupons?ref_=nav_cs_coupons
+            - listitem [ref=f4e143]:
+              - link "Flights" [ref=f4e145] [cursor=pointer]:
+                - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+            - listitem [ref=f4e146]:
+              - link "Customer Service" [ref=f4e148] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+            - listitem [ref=f4e149]:
+              - link "Bestsellers" [ref=f4e151] [cursor=pointer]:
+                - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+            - listitem [ref=f4e152]:
+              - link "New Releases" [ref=f4e154] [cursor=pointer]:
+                - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+            - listitem [ref=f4e155]:
+              - link "Fashion" [ref=f4e157] [cursor=pointer]:
+                - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+            - listitem [ref=f4e158]:
+              - link "Electronics" [ref=f4e160] [cursor=pointer]:
+                - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+            - listitem [ref=f4e161]:
+              - link "Computers" [ref=f4e163] [cursor=pointer]:
+                - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+            - listitem [ref=f4e164]:
+              - link "Books" [ref=f4e166] [cursor=pointer]:
+                - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+            - listitem [ref=f4e167]:
+              - link "Kindle eBooks" [ref=f4e169] [cursor=pointer]:
+                - /url: /Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+            - listitem [ref=f4e170]:
+              - link "Car & Motorbike" [ref=f4e172] [cursor=pointer]:
+                - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+            - listitem [ref=f4e173]:
+              - link "Home & Kitchen" [ref=f4e175] [cursor=pointer]:
+                - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+            - listitem [ref=f4e176]:
+              - link "Video Games" [ref=f4e178] [cursor=pointer]:
+                - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+            - listitem [ref=f4e179]:
+              - link "Fresh Meat" [ref=f4e181] [cursor=pointer]:
+                - /url: /freshmeat?ref_=nav_cs_fm
+            - listitem [ref=f4e182]:
+              - link "Grocery & Gourmet Foods" [ref=f4e184] [cursor=pointer]:
+                - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+            - listitem [ref=f4e185]:
+              - link "Sports, Fitness & Outdoors" [ref=f4e187] [cursor=pointer]:
+                - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+            - listitem [ref=f4e188]:
+              - link "Pet Supplies" [ref=f4e190] [cursor=pointer]:
+                - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+            - listitem [ref=f4e191]:
+              - link "Baby" [ref=f4e193] [cursor=pointer]:
+                - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+            - listitem [ref=f4e194]:
+              - link "Gift Cards" [ref=f4e196] [cursor=pointer]:
+                - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+            - listitem [ref=f4e197]:
+              - link "Custom Products" [ref=f4e199] [cursor=pointer]:
+                - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+            - listitem [ref=f4e200]:
+              - link "Toys & Games" [ref=f4e202] [cursor=pointer]:
+                - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+            - listitem [ref=f4e203]:
+              - link "Audible" [ref=f4e205] [cursor=pointer]:
+                - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+            - listitem [ref=f4e206]:
+              - link "Home Improvement" [ref=f4e208] [cursor=pointer]:
+                - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+            - listitem [ref=f4e209]:
+              - link "Subscribe & Save" [ref=f4e211] [cursor=pointer]:
+                - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+            - listitem [ref=f4e212]:
+              - link "Beauty & Personal Care" [ref=f4e214] [cursor=pointer]:
+                - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+            - listitem [ref=f4e215]:
+              - generic [ref=f4e216]:
+                - link "Prime" [ref=f4e217] [cursor=pointer]:
+                  - /url: /prime?ref_=nav_cs_primelink_nonmember
+                - button "Prime Details" [ref=f4e218] [cursor=pointer]
+            - listitem [ref=f4e219]:
+              - link "AmazonBasics" [ref=f4e221] [cursor=pointer]:
+                - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+          - link [ref=f4e225] [cursor=pointer]:
+            - /url: /gp/video/ssoredirect/?ie=UTF8&pvp=%2Fdetail%2Famzn1.dv.gti.74741fc7-d42b-4189-bebb-2735a371c05b%3Fref_%3Ddvm_crs_in_s_gw_swm_dk_np_nayinavi&ref_=nav_swm_dvm_crs_in_s_gw_swm_dk_np_nayinavi&pf_rd_p=cd2504f0-b111-4cdc-a427-e89bc8451442&pf_rd_s=nav-sitewide-msg&pf_rd_t=4201&pf_rd_i=navbar-4201&pf_rd_m=A21TJRUUN4KGV&pf_rd_r=N0CVYRS90GWSMP4HXVMP
+        - dialog [ref=f4e226]
+    - generic [ref=f4e228]:
+      - heading [level=1] [ref=f4e231]:
+        - generic [ref=f4e232]:
+          - heading "1-16 of over 40,000 results for \"Headphones\"" [level=2] [ref=f4e237]
+          - generic [ref=f4e242]:
+            - generic [aria-hidden] [ref=f4e243]: "Sort by:"
+            - combobox "Sort by:" [ref=f4e244]:
+              - option "Featured" [selected]
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low"'
+              - option "Avg. Customer Review"
+              - option "Newest Arrivals"
+              - option "Best Sellers"
+            - generic [aria-hidden] [ref=f4e247] [cursor=pointer]: Sort by:Featured
+      - generic [ref=f4e249]:
+        - generic [ref=f4e251]:
+          - generic [ref=f4e253]:
+            - generic [ref=f4e257]:
+              - link "Sponsored ad from Noise. \"Wireless on-ear headphones.\" Shop Noise." [ref=f4e258] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kMFu2kAURZVEbVPaqhGLpGJXFiyiDowHg00qK5qxDTFQQwwEwsaa2AN24tjGMyRpFvxBpH5I15W66w903X5IVl1VJFWlLnpXV--9q3d1ct72lx_3P5_mX2EkDdvOaGTLndZJcUPa352xOLxxx6c1o9bzgpP4vJPcNvsHu32Vq5No3JOOzj9AjK5G4VKfzJ0XSK6X5XoZ1ctwujkgZ9vYHB6ZjjXI7-We-YxfiCTNvxzZjqn3WrY1NY3C3UZue71xqZjln9NLepvE5TAuvOFnYBmHs5D5gDOaeQFI6ZwBqfiExa5l7yN-BkTALpkPvCSKmCfCJAZ_ngCPZj4HKQ1jwTLgJbFgsUBviYNtw9V73a6pD62ePXAHfex0uqZrmIPOsNcvHuY24M7n77--3n8zCnt0KRLAU5pdRAwEnALBRBby4msEIVTrUFFkJENZQluW7Rxs6X19v5d_bxCsp00LKHhFFo-a4xU5vrKUkYf_1YrMV-R4RfCDmRd29Ll502pfeTg0bpc3soY-bebuNgMhUn5QqVxfX5f_QqpwkWSMV9ZgKjrSYVWXDSBVmyaQmw0TEKKYAJtYamBiNpBqHj4E3IzNtAFxMYTVOoQKwhayhzZqd62TKcBQgaoCa1Vp2pJIw-jYY_u4lPpu5rtpFPiZJkoBp66XuaGvwVKUupSHMdcIbE3GnWFtOH1HYKs5njRU1Xm0TdLut9aXiyXLPmpHjPppkMSMr2c8SoT2H9ClUKMpL9F1Y2U8sC4WzkKd_AZd9Nsj&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC2C03C4D-13FE-4F9E-BB7E-AEA19ABE928E%3Fstore_ref%3DSB_A00360072AI2NTN2JLIVZ-A070870531ZG1B9DKNWNQ%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GXWKT5TZ%2CB0GFWX988R%2CB0GFWFBJPG%26lp_query%3DHeadphones%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_bkgd&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+              - generic [ref=f4e259]:
+                - generic [ref=f4e261]:
+                  - link "Noise" [ref=f4e263] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kMFu2kAURZVEbVPaqhGLpGJXFiyiDowHg00qK5qxDTFQQwwEwsaa2AN24tjGMyRpFvxBpH5I15W66w903X5IVl1VJFWlLnpXV--9q3d1ct72lx_3P5_mX2EkDdvOaGTLndZJcUPa352xOLxxx6c1o9bzgpP4vJPcNvsHu32Vq5No3JOOzj9AjK5G4VKfzJ0XSK6X5XoZ1ctwujkgZ9vYHB6ZjjXI7-We-YxfiCTNvxzZjqn3WrY1NY3C3UZue71xqZjln9NLepvE5TAuvOFnYBmHs5D5gDOaeQFI6ZwBqfiExa5l7yN-BkTALpkPvCSKmCfCJAZ_ngCPZj4HKQ1jwTLgJbFgsUBviYNtw9V73a6pD62ePXAHfex0uqZrmIPOsNcvHuY24M7n77--3n8zCnt0KRLAU5pdRAwEnALBRBby4msEIVTrUFFkJENZQluW7Rxs6X19v5d_bxCsp00LKHhFFo-a4xU5vrKUkYf_1YrMV-R4RfCDmRd29Ll502pfeTg0bpc3soY-bebuNgMhUn5QqVxfX5f_QqpwkWSMV9ZgKjrSYVWXDSBVmyaQmw0TEKKYAJtYamBiNpBqHj4E3IzNtAFxMYTVOoQKwhayhzZqd62TKcBQgaoCa1Vp2pJIw-jYY_u4lPpu5rtpFPiZJkoBp66XuaGvwVKUupSHMdcIbE3GnWFtOH1HYKs5njRU1Xm0TdLut9aXiyXLPmpHjPppkMSMr2c8SoT2H9ClUKMpL9F1Y2U8sC4WzkKd_AZd9Nsj&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC2C03C4D-13FE-4F9E-BB7E-AEA19ABE928E%3Fstore_ref%3DSB_A00360072AI2NTN2JLIVZ-A070870531ZG1B9DKNWNQ%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GXWKT5TZ%2CB0GFWX988R%2CB0GFWFBJPG%26lp_query%3DHeadphones%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_logo&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                    - img "Noise" [ref=f4e265]
+                  - generic [ref=f4e267]:
+                    - link "Wireless on-ear headphones" [ref=f4e268] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kMFu2kAURZVEbVPaqhGLpGJXFiyiDowHg00qK5qxDTFQQwwEwsaa2AN24tjGMyRpFvxBpH5I15W66w903X5IVl1VJFWlLnpXV--9q3d1ct72lx_3P5_mX2EkDdvOaGTLndZJcUPa352xOLxxx6c1o9bzgpP4vJPcNvsHu32Vq5No3JOOzj9AjK5G4VKfzJ0XSK6X5XoZ1ctwujkgZ9vYHB6ZjjXI7-We-YxfiCTNvxzZjqn3WrY1NY3C3UZue71xqZjln9NLepvE5TAuvOFnYBmHs5D5gDOaeQFI6ZwBqfiExa5l7yN-BkTALpkPvCSKmCfCJAZ_ngCPZj4HKQ1jwTLgJbFgsUBviYNtw9V73a6pD62ePXAHfex0uqZrmIPOsNcvHuY24M7n77--3n8zCnt0KRLAU5pdRAwEnALBRBby4msEIVTrUFFkJENZQluW7Rxs6X19v5d_bxCsp00LKHhFFo-a4xU5vrKUkYf_1YrMV-R4RfCDmRd29Ll502pfeTg0bpc3soY-bebuNgMhUn5QqVxfX5f_QqpwkWSMV9ZgKjrSYVWXDSBVmyaQmw0TEKKYAJtYamBiNpBqHj4E3IzNtAFxMYTVOoQKwhayhzZqd62TKcBQgaoCa1Vp2pJIw-jYY_u4lPpu5rtpFPiZJkoBp66XuaGvwVKUupSHMdcIbE3GnWFtOH1HYKs5njRU1Xm0TdLut9aXiyXLPmpHjPppkMSMr2c8SoT2H9ClUKMpL9F1Y2U8sC4WzkKd_AZd9Nsj&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC2C03C4D-13FE-4F9E-BB7E-AEA19ABE928E%3Fstore_ref%3DSB_A00360072AI2NTN2JLIVZ-A070870531ZG1B9DKNWNQ%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GXWKT5TZ%2CB0GFWX988R%2CB0GFWFBJPG%26lp_query%3DHeadphones%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_hl&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                      - generic [ref=f4e269]:
+                        - generic [ref=f4e270]: Wireless on-ear headphones
+                        - generic [aria-hidden] [ref=f4e271]: Wireless on-ear headphones
+                    - generic [ref=f4e272]:
+                      - button "Leave feedback on Sponsored ad" [ref=f4e276] [cursor=pointer]: Sponsored
+                      - generic [ref=f4e278]: "|"
+                      - generic [ref=f4e279]: Top 10 best-selling brand in audio headphones
+                      - generic [ref=f4e280]: "|"
+                      - link "Shop Noise" [ref=f4e282] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kMFu2kAURZVEbVPaqhGLpGJXFiyiDowHg00qK5qxDTFQQwwEwsaa2AN24tjGMyRpFvxBpH5I15W66w903X5IVl1VJFWlLnpXV--9q3d1ct72lx_3P5_mX2EkDdvOaGTLndZJcUPa352xOLxxx6c1o9bzgpP4vJPcNvsHu32Vq5No3JOOzj9AjK5G4VKfzJ0XSK6X5XoZ1ctwujkgZ9vYHB6ZjjXI7-We-YxfiCTNvxzZjqn3WrY1NY3C3UZue71xqZjln9NLepvE5TAuvOFnYBmHs5D5gDOaeQFI6ZwBqfiExa5l7yN-BkTALpkPvCSKmCfCJAZ_ngCPZj4HKQ1jwTLgJbFgsUBviYNtw9V73a6pD62ePXAHfex0uqZrmIPOsNcvHuY24M7n77--3n8zCnt0KRLAU5pdRAwEnALBRBby4msEIVTrUFFkJENZQluW7Rxs6X19v5d_bxCsp00LKHhFFo-a4xU5vrKUkYf_1YrMV-R4RfCDmRd29Ll502pfeTg0bpc3soY-bebuNgMhUn5QqVxfX5f_QqpwkWSMV9ZgKjrSYVWXDSBVmyaQmw0TEKKYAJtYamBiNpBqHj4E3IzNtAFxMYTVOoQKwhayhzZqd62TKcBQgaoCa1Vp2pJIw-jYY_u4lPpu5rtpFPiZJkoBp66XuaGvwVKUupSHMdcIbE3GnWFtOH1HYKs5njRU1Xm0TdLut9aXiyXLPmpHjPppkMSMr2c8SoT2H9ClUKMpL9F1Y2U8sC4WzkKd_AZd9Nsj&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC2C03C4D-13FE-4F9E-BB7E-AEA19ABE928E%3Fstore_ref%3DSB_A00360072AI2NTN2JLIVZ-A070870531ZG1B9DKNWNQ%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GXWKT5TZ%2CB0GFWX988R%2CB0GFWFBJPG%26lp_query%3DHeadphones%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_cta&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                        - generic [ref=f4e285]:
+                          - text: Shop
+                          - generic [ref=f4e286]: Noise
+                - group [ref=f4e289]:
+                  - generic [ref=f4e291]:
+                    - group [ref=f4e293]:
+                      - list [ref=f4e294]:
+                        - listitem [ref=f4e295]:
+                          - generic [ref=f4e297]:
+                            - link [aria-hidden] [ref=f4e298] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtpS2asSQVGxlYIh0cL4aG6isyF8hDtQmBgJhsc7nw3YgtvEdH8rAP-hUqb-ic6Vu_QOd2x-SqVPVD1XqM73SM7zSUyLFT9_uvz8qP1eRMLpwx2Nb7HWvqgXh5GhOk3jnTa6bRtMh0VVy00vvzgado0GLtabLiSOc37yFKtqM47U-Dd2nSJTqolRHUh3OHgw1v6iao3PTtYbl49LjgLIFT7Pys7HtmrrTta2ZaVTeFUrFX8bDfF5-gm_xXZrU46TykvlgncTzmAaAUZyTCGQ4pECoPqSJZ9kniPmAR_SWBoCkyyUlPE4T8PcEEJwHDGQ4TjjNAUkTThOOXmmuahue7vT7pj6yHHvoDQeq2-ubnmEOeyNnUD0tFeDhx68_Pt9_MSrHeM1TwDKcL5YURAwDTnkes-oLBCFsSVCWRSRCUUAHlu12DvSBfuKU3xiaqmdnFpDVvbb6Q6jutcuNJY-J-j97Ldxrl3tN_T3CyqEemrvuxYaosXG33okK-lAovS9EnGes02hst9v6v0iNMGvgbSNoaLA7nfRGzdHsNAu8PPCyZRTkCq9FDHsk9-JAgbVVHCiC3Jah_LolSjWWKwIQQFsUqE-bbRCgpg_EdgCBjwQRCIiQpi9JpA3ntVjBGavhnM4VeTK0Fit31Zr-BPwkspU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GXWKT5TZ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_0_bkgd&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                            - link [ref=f4e300] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtpS2asSQVGxlYIh0cL4aG6isyF8hDtQmBgJhsc7nw3YgtvEdH8rAP-hUqb-ic6Vu_QOd2x-SqVPVD1XqM73SM7zSUyLFT9_uvz8qP1eRMLpwx2Nb7HWvqgXh5GhOk3jnTa6bRtMh0VVy00vvzgado0GLtabLiSOc37yFKtqM47U-Dd2nSJTqolRHUh3OHgw1v6iao3PTtYbl49LjgLIFT7Pys7HtmrrTta2ZaVTeFUrFX8bDfF5-gm_xXZrU46TykvlgncTzmAaAUZyTCGQ4pECoPqSJZ9kniPmAR_SWBoCkyyUlPE4T8PcEEJwHDGQ4TjjNAUkTThOOXmmuahue7vT7pj6yHHvoDQeq2-ubnmEOeyNnUD0tFeDhx68_Pt9_MSrHeM1TwDKcL5YURAwDTnkes-oLBCFsSVCWRSRCUUAHlu12DvSBfuKU3xiaqmdnFpDVvbb6Q6jutcuNJY-J-j97Ldxrl3tN_T3CyqEemrvuxYaosXG33okK-lAovS9EnGes02hst9v6v0iNMGvgbSNoaLA7nfRGzdHsNAu8PPCyZRTkCq9FDHsk9-JAgbVVHCiC3Jah_LolSjWWKwIQQFsUqE-bbRCgpg_EdgCBjwQRCIiQpi9JpA3ntVjBGavhnM4VeTK0Fit31Zr-BPwkspU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GXWKT5TZ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_0_img&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                              - img "Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Burgundy)" [ref=f4e303]
+                            - generic [ref=f4e305]:
+                              - link [aria-hidden] [ref=f4e306] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtpS2asSQVGxlYIh0cL4aG6isyF8hDtQmBgJhsc7nw3YgtvEdH8rAP-hUqb-ic6Vu_QOd2x-SqVPVD1XqM73SM7zSUyLFT9_uvz8qP1eRMLpwx2Nb7HWvqgXh5GhOk3jnTa6bRtMh0VVy00vvzgado0GLtabLiSOc37yFKtqM47U-Dd2nSJTqolRHUh3OHgw1v6iao3PTtYbl49LjgLIFT7Pys7HtmrrTta2ZaVTeFUrFX8bDfF5-gm_xXZrU46TykvlgncTzmAaAUZyTCGQ4pECoPqSJZ9kniPmAR_SWBoCkyyUlPE4T8PcEEJwHDGQ4TjjNAUkTThOOXmmuahue7vT7pj6yHHvoDQeq2-ubnmEOeyNnUD0tFeDhx68_Pt9_MSrHeM1TwDKcL5YURAwDTnkes-oLBCFsSVCWRSRCUUAHlu12DvSBfuKU3xiaqmdnFpDVvbb6Q6jutcuNJY-J-j97Ldxrl3tN_T3CyqEemrvuxYaosXG33okK-lAovS9EnGes02hst9v6v0iNMGvgbSNoaLA7nfRGzdHsNAu8PPCyZRTkCq9FDHsk9-JAgbVVHCiC3Jah_LolSjWWKwIQQFsUqE-bbRCgpg_EdgCBjwQRCIiQpi9JpA3ntVjBGavhnM4VeTK0Fit31Zr-BPwkspU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GXWKT5TZ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_0_bkgd&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                              - link "Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Burgundy)" [ref=f4e309] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtpS2asSQVGxlYIh0cL4aG6isyF8hDtQmBgJhsc7nw3YgtvEdH8rAP-hUqb-ic6Vu_QOd2x-SqVPVD1XqM73SM7zSUyLFT9_uvz8qP1eRMLpwx2Nb7HWvqgXh5GhOk3jnTa6bRtMh0VVy00vvzgado0GLtabLiSOc37yFKtqM47U-Dd2nSJTqolRHUh3OHgw1v6iao3PTtYbl49LjgLIFT7Pys7HtmrrTta2ZaVTeFUrFX8bDfF5-gm_xXZrU46TykvlgncTzmAaAUZyTCGQ4pECoPqSJZ9kniPmAR_SWBoCkyyUlPE4T8PcEEJwHDGQ4TjjNAUkTThOOXmmuahue7vT7pj6yHHvoDQeq2-ubnmEOeyNnUD0tFeDhx68_Pt9_MSrHeM1TwDKcL5YURAwDTnkes-oLBCFsSVCWRSRCUUAHlu12DvSBfuKU3xiaqmdnFpDVvbb6Q6jutcuNJY-J-j97Ldxrl3tN_T3CyqEemrvuxYaosXG33okK-lAovS9EnGes02hst9v6v0iNMGvgbSNoaLA7nfRGzdHsNAu8PPCyZRTkCq9FDHsk9-JAgbVVHCiC3Jah_LolSjWWKwIQQFsUqE-bbRCgpg_EdgCBjwQRCIiQpi9JpA3ntVjBGavhnM4VeTK0Fit31Zr-BPwkspU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GXWKT5TZ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_0_title&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                                - generic [ref=f4e310]:
+                                  - generic [ref=f4e311]: Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Burgundy)
+                                  - generic [aria-hidden] [ref=f4e312]: Noise Newly Launched Airwave Max 2 Wireless On-Ear Head…
+                              - link "Rated 4.1 out of 5 stars by 378 reviews. Go to review section." [ref=f4e313] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtpS2asSQVGxlYIh0cL4aG6isyF8hDtQmBgJhsc7nw3YgtvEdH8rAP-hUqb-ic6Vu_QOd2x-SqVPVD1XqM73SM7zSUyLFT9_uvz8qP1eRMLpwx2Nb7HWvqgXh5GhOk3jnTa6bRtMh0VVy00vvzgado0GLtabLiSOc37yFKtqM47U-Dd2nSJTqolRHUh3OHgw1v6iao3PTtYbl49LjgLIFT7Pys7HtmrrTta2ZaVTeFUrFX8bDfF5-gm_xXZrU46TykvlgncTzmAaAUZyTCGQ4pECoPqSJZ9kniPmAR_SWBoCkyyUlPE4T8PcEEJwHDGQ4TjjNAUkTThOOXmmuahue7vT7pj6yHHvoDQeq2-ubnmEOeyNnUD0tFeDhx68_Pt9_MSrHeM1TwDKcL5YURAwDTnkes-oLBCFsSVCWRSRCUUAHlu12DvSBfuKU3xiaqmdnFpDVvbb6Q6jutcuNJY-J-j97Ldxrl3tN_T3CyqEemrvuxYaosXG33okK-lAovS9EnGes02hst9v6v0iNMGvgbSNoaLA7nfRGzdHsNAu8PPCyZRTkCq9FDHsk9-JAgbVVHCiC3Jah_LolSjWWKwIQQFsUqE-bbRCgpg_EdgCBjwQRCIiQpi9JpA3ntVjBGavhnM4VeTK0Fit31Zr-BPwkspU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GXWKT5TZ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_0_rating&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e#customerReviews
+                                - generic [ref=f4e314]:
+                                  - generic [ref=f4e315]: "4.1"
+                                  - generic [ref=f4e316]: 4.1 out of 5 stars.
+                                  - generic [ref=f4e318]: (378)
+                              - link "₹1,699.00" [ref=f4e320] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtpS2asSQVGxlYIh0cL4aG6isyF8hDtQmBgJhsc7nw3YgtvEdH8rAP-hUqb-ic6Vu_QOd2x-SqVPVD1XqM73SM7zSUyLFT9_uvz8qP1eRMLpwx2Nb7HWvqgXh5GhOk3jnTa6bRtMh0VVy00vvzgado0GLtabLiSOc37yFKtqM47U-Dd2nSJTqolRHUh3OHgw1v6iao3PTtYbl49LjgLIFT7Pys7HtmrrTta2ZaVTeFUrFX8bDfF5-gm_xXZrU46TykvlgncTzmAaAUZyTCGQ4pECoPqSJZ9kniPmAR_SWBoCkyyUlPE4T8PcEEJwHDGQ4TjjNAUkTThOOXmmuahue7vT7pj6yHHvoDQeq2-ubnmEOeyNnUD0tFeDhx68_Pt9_MSrHeM1TwDKcL5YURAwDTnkes-oLBCFsSVCWRSRCUUAHlu12DvSBfuKU3xiaqmdnFpDVvbb6Q6jutcuNJY-J-j97Ldxrl3tN_T3CyqEemrvuxYaosXG33okK-lAovS9EnGes02hst9v6v0iNMGvgbSNoaLA7nfRGzdHsNAu8PPCyZRTkCq9FDHsk9-JAgbVVHCiC3Jah_LolSjWWKwIQQFsUqE-bbRCgpg_EdgCBjwQRCIiQpi9JpA3ntVjBGavhnM4VeTK0Fit31Zr-BPwkspU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GXWKT5TZ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_0_price&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                                - generic [ref=f4e322]:
+                                  - generic [ref=f4e323]: ₹1,699.00
+                                  - generic [aria-hidden] [ref=f4e324]:
+                                    - text: ₹
+                                    - generic [ref=f4e325]:
+                                      - text: 1,699
+                                      - generic [ref=f4e326]: .
+                                    - text: "00"
+                              - generic [ref=f4e327]: "M.R.P: ₹2,999.00"
+                        - listitem [ref=f4e330]:
+                          - generic [ref=f4e332]:
+                            - link [aria-hidden] [ref=f4e333] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtpS2asSQVGxlYEA6OF-NbaisyF8QB2oTA4Fksc7nw3ZCbOM7QpSBf9CpUn9F50rd-gc6tz8kU6eqH6rUZ3qlZ3ilp0LKn77df39Ufa4hYXrizWaOOByc1UtC82BJ0-TWn593zI5L4rP0cpjd9ce9g7HClMVq7grHl2-hhm5mycZYRN5TJEotUWohqQUvHkz0oKxZ02PLsyfVw8rjkLIrnuXVZzPHswx34NgXlll7V6qUfxkf82X1Cb7Gd1naStLaSxaATZosExoCRnFBYpDjiAKh_pCmvu00EQsAj-k1DQHJVitKeJKl4O8JILgIGchxknJaAJKlnKYcvdI9zTF9wx2NLGNqu87En4w1bziyfNOaDKfuuH5UKcH9j19_fL7_YtYO8YZngOW4uFpREDMMOOVFwuovEIRQkaAsi0iEooD2bMfr7Rljo-lW35i6ZuR9G8jaTl__IdJ2-umNLc-I9j87Pdrppztd-z2i2r4RWbeDkxuiJebd5lZU0YdS5X0p5jxnvXZ7u922_kVqR3kbb9thW4eD_nzRVRTvKA_9IvTzVRwWKm_EDPuk8JNQhY11EqqC3JWh_FoRpQYrVAEg0BUFGtBOF4SoEwCxG0IQIEEEAiKkE0gS6cJlI1Fxzhq4oEtVnk_sq7W3VhY_AeBVslU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWX988R%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_1_bkgd&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                            - link [ref=f4e335] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtpS2asSQVGxlYEA6OF-NbaisyF8QB2oTA4Fksc7nw3ZCbOM7QpSBf9CpUn9F50rd-gc6tz8kU6eqH6rUZ3qlZ3ilp0LKn77df39Ufa4hYXrizWaOOByc1UtC82BJ0-TWn593zI5L4rP0cpjd9ce9g7HClMVq7grHl2-hhm5mycZYRN5TJEotUWohqQUvHkz0oKxZ02PLsyfVw8rjkLIrnuXVZzPHswx34NgXlll7V6qUfxkf82X1Cb7Gd1naStLaSxaATZosExoCRnFBYpDjiAKh_pCmvu00EQsAj-k1DQHJVitKeJKl4O8JILgIGchxknJaAJKlnKYcvdI9zTF9wx2NLGNqu87En4w1bziyfNOaDKfuuH5UKcH9j19_fL7_YtYO8YZngOW4uFpREDMMOOVFwuovEIRQkaAsi0iEooD2bMfr7Rljo-lW35i6ZuR9G8jaTl__IdJ2-umNLc-I9j87Pdrppztd-z2i2r4RWbeDkxuiJebd5lZU0YdS5X0p5jxnvXZ7u922_kVqR3kbb9thW4eD_nzRVRTvKA_9IvTzVRwWKm_EDPuk8JNQhY11EqqC3JWh_FoRpQYrVAEg0BUFGtBOF4SoEwCxG0IQIEEEAiKkE0gS6cJlI1Fxzhq4oEtVnk_sq7W3VhY_AeBVslU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWX988R%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_1_img&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                              - img "Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Serene Blue)" [ref=f4e338]
+                            - generic [ref=f4e340]:
+                              - link [aria-hidden] [ref=f4e341] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtpS2asSQVGxlYEA6OF-NbaisyF8QB2oTA4Fksc7nw3ZCbOM7QpSBf9CpUn9F50rd-gc6tz8kU6eqH6rUZ3qlZ3ilp0LKn77df39Ufa4hYXrizWaOOByc1UtC82BJ0-TWn593zI5L4rP0cpjd9ce9g7HClMVq7grHl2-hhm5mycZYRN5TJEotUWohqQUvHkz0oKxZ02PLsyfVw8rjkLIrnuXVZzPHswx34NgXlll7V6qUfxkf82X1Cb7Gd1naStLaSxaATZosExoCRnFBYpDjiAKh_pCmvu00EQsAj-k1DQHJVitKeJKl4O8JILgIGchxknJaAJKlnKYcvdI9zTF9wx2NLGNqu87En4w1bziyfNOaDKfuuH5UKcH9j19_fL7_YtYO8YZngOW4uFpREDMMOOVFwuovEIRQkaAsi0iEooD2bMfr7Rljo-lW35i6ZuR9G8jaTl__IdJ2-umNLc-I9j87Pdrppztd-z2i2r4RWbeDkxuiJebd5lZU0YdS5X0p5jxnvXZ7u922_kVqR3kbb9thW4eD_nzRVRTvKA_9IvTzVRwWKm_EDPuk8JNQhY11EqqC3JWh_FoRpQYrVAEg0BUFGtBOF4SoEwCxG0IQIEEEAiKkE0gS6cJlI1Fxzhq4oEtVnk_sq7W3VhY_AeBVslU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWX988R%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_1_bkgd&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                              - link "Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Serene Blue)" [ref=f4e344] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtpS2asSQVGxlYEA6OF-NbaisyF8QB2oTA4Fksc7nw3ZCbOM7QpSBf9CpUn9F50rd-gc6tz8kU6eqH6rUZ3qlZ3ilp0LKn77df39Ufa4hYXrizWaOOByc1UtC82BJ0-TWn593zI5L4rP0cpjd9ce9g7HClMVq7grHl2-hhm5mycZYRN5TJEotUWohqQUvHkz0oKxZ02PLsyfVw8rjkLIrnuXVZzPHswx34NgXlll7V6qUfxkf82X1Cb7Gd1naStLaSxaATZosExoCRnFBYpDjiAKh_pCmvu00EQsAj-k1DQHJVitKeJKl4O8JILgIGchxknJaAJKlnKYcvdI9zTF9wx2NLGNqu87En4w1bziyfNOaDKfuuH5UKcH9j19_fL7_YtYO8YZngOW4uFpREDMMOOVFwuovEIRQkaAsi0iEooD2bMfr7Rljo-lW35i6ZuR9G8jaTl__IdJ2-umNLc-I9j87Pdrppztd-z2i2r4RWbeDkxuiJebd5lZU0YdS5X0p5jxnvXZ7u922_kVqR3kbb9thW4eD_nzRVRTvKA_9IvTzVRwWKm_EDPuk8JNQhY11EqqC3JWh_FoRpQYrVAEg0BUFGtBOF4SoEwCxG0IQIEEEAiKkE0gS6cJlI1Fxzhq4oEtVnk_sq7W3VhY_AeBVslU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWX988R%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_1_title&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                                - generic [ref=f4e345]:
+                                  - generic [ref=f4e346]: Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Serene Blue)
+                                  - generic [aria-hidden] [ref=f4e347]: Noise Newly Launched Airwave Max 2 Wireless On-Ear Head…
+                              - link "Rated 4.1 out of 5 stars by 378 reviews. Go to review section." [ref=f4e348] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtpS2asSQVGxlYEA6OF-NbaisyF8QB2oTA4Fksc7nw3ZCbOM7QpSBf9CpUn9F50rd-gc6tz8kU6eqH6rUZ3qlZ3ilp0LKn77df39Ufa4hYXrizWaOOByc1UtC82BJ0-TWn593zI5L4rP0cpjd9ce9g7HClMVq7grHl2-hhm5mycZYRN5TJEotUWohqQUvHkz0oKxZ02PLsyfVw8rjkLIrnuXVZzPHswx34NgXlll7V6qUfxkf82X1Cb7Gd1naStLaSxaATZosExoCRnFBYpDjiAKh_pCmvu00EQsAj-k1DQHJVitKeJKl4O8JILgIGchxknJaAJKlnKYcvdI9zTF9wx2NLGNqu87En4w1bziyfNOaDKfuuH5UKcH9j19_fL7_YtYO8YZngOW4uFpREDMMOOVFwuovEIRQkaAsi0iEooD2bMfr7Rljo-lW35i6ZuR9G8jaTl__IdJ2-umNLc-I9j87Pdrppztd-z2i2r4RWbeDkxuiJebd5lZU0YdS5X0p5jxnvXZ7u922_kVqR3kbb9thW4eD_nzRVRTvKA_9IvTzVRwWKm_EDPuk8JNQhY11EqqC3JWh_FoRpQYrVAEg0BUFGtBOF4SoEwCxG0IQIEEEAiKkE0gS6cJlI1Fxzhq4oEtVnk_sq7W3VhY_AeBVslU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWX988R%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_1_rating&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e#customerReviews
+                                - generic [ref=f4e349]:
+                                  - generic [ref=f4e350]: "4.1"
+                                  - generic [ref=f4e351]: 4.1 out of 5 stars.
+                                  - generic [ref=f4e353]: (378)
+                              - link "₹1,699.00" [ref=f4e355] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtpS2asSQVGxlYEA6OF-NbaisyF8QB2oTA4Fksc7nw3ZCbOM7QpSBf9CpUn9F50rd-gc6tz8kU6eqH6rUZ3qlZ3ilp0LKn77df39Ufa4hYXrizWaOOByc1UtC82BJ0-TWn593zI5L4rP0cpjd9ce9g7HClMVq7grHl2-hhm5mycZYRN5TJEotUWohqQUvHkz0oKxZ02PLsyfVw8rjkLIrnuXVZzPHswx34NgXlll7V6qUfxkf82X1Cb7Gd1naStLaSxaATZosExoCRnFBYpDjiAKh_pCmvu00EQsAj-k1DQHJVitKeJKl4O8JILgIGchxknJaAJKlnKYcvdI9zTF9wx2NLGNqu87En4w1bziyfNOaDKfuuH5UKcH9j19_fL7_YtYO8YZngOW4uFpREDMMOOVFwuovEIRQkaAsi0iEooD2bMfr7Rljo-lW35i6ZuR9G8jaTl__IdJ2-umNLc-I9j87Pdrppztd-z2i2r4RWbeDkxuiJebd5lZU0YdS5X0p5jxnvXZ7u922_kVqR3kbb9thW4eD_nzRVRTvKA_9IvTzVRwWKm_EDPuk8JNQhY11EqqC3JWh_FoRpQYrVAEg0BUFGtBOF4SoEwCxG0IQIEEEAiKkE0gS6cJlI1Fxzhq4oEtVnk_sq7W3VhY_AeBVslU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWX988R%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_1_price&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                                - generic [ref=f4e357]:
+                                  - generic [ref=f4e358]: ₹1,699.00
+                                  - generic [aria-hidden] [ref=f4e359]:
+                                    - text: ₹
+                                    - generic [ref=f4e360]:
+                                      - text: 1,699
+                                      - generic [ref=f4e361]: .
+                                    - text: "00"
+                              - generic [ref=f4e362]: "M.R.P: ₹2,999.00"
+                        - listitem [aria-hidden] [ref=f4e365]:
+                          - generic [ref=f4e367]:
+                            - link [aria-hidden] [ref=f4e368] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtilt1YghqdjKwIB0cL4YG6isyF8QA7WJgUCzWOfzYTsQ2_iOEDHwDzpV6q_oXKlb_0Dn9odk6lT1Q5X6TK_0DK_0FMnhp2_33x-VnqtImPTd6dQWB73LSkGoHS9oEt95s7dNo-mQ6DK5HqS77qhzPGqx1nw1c4Tz6zdQRbfTeKPPQ_cpEqW6KNWRVIdXD8aaf6iak3PTtcalk-LjgLIlT7PSs6ntmrrTs60r0yi_KxQPfxkP80XpCb7BuzSpx0n5JfPBJokXMQ0AozgnEchwSIFQeUgTz7JriPmAR_SGBoCkqxUlPE4T8PcEEJwHDGQ4TjjNAUkTThOOXmmuahue7gyHpj6xHHvsjUeqOxianmGOBxNnVDkrFuDRx68_Pt9_MconeMNTwDKcL1cURAwDTnkes8oLBCFsSVCWRSRCUUAHlu12DvSRXnNKrw1N1bOuBWR1r63_EKp77eLWkqdE_Z-9Fu61i72m_h5h-UgPzbte_5aosbHb3IkK-lAovi9EnGes02hst9v6v0iNMGvgbSNoaLDXnXW1_qh3lgVeHnjZKgpyhVcjhj2Se3GgwOo6DhRBbstQPm2JUpXligBOQVsUqE-bbRCgpg_EdgCBjwQRCIiQpi9JpA0X1VjBGavinC4UeTa2lmt33Zr_BOnosmw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWFBJPG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_2_bkgd&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                            - link [ref=f4e370] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtilt1YghqdjKwIB0cL4YG6isyF8QA7WJgUCzWOfzYTsQ2_iOEDHwDzpV6q_oXKlb_0Dn9odk6lT1Q5X6TK_0DK_0FMnhp2_33x-VnqtImPTd6dQWB73LSkGoHS9oEt95s7dNo-mQ6DK5HqS77qhzPGqx1nw1c4Tz6zdQRbfTeKPPQ_cpEqW6KNWRVIdXD8aaf6iak3PTtcalk-LjgLIlT7PSs6ntmrrTs60r0yi_KxQPfxkP80XpCb7BuzSpx0n5JfPBJokXMQ0AozgnEchwSIFQeUgTz7JriPmAR_SGBoCkqxUlPE4T8PcEEJwHDGQ4TjjNAUkTThOOXmmuahue7gyHpj6xHHvsjUeqOxianmGOBxNnVDkrFuDRx68_Pt9_MconeMNTwDKcL1cURAwDTnkes8oLBCFsSVCWRSRCUUAHlu12DvSRXnNKrw1N1bOuBWR1r63_EKp77eLWkqdE_Z-9Fu61i72m_h5h-UgPzbte_5aosbHb3IkK-lAovi9EnGes02hst9v6v0iNMGvgbSNoaLDXnXW1_qh3lgVeHnjZKgpyhVcjhj2Se3GgwOo6DhRBbstQPm2JUpXligBOQVsUqE-bbRCgpg_EdgCBjwQRCIiQpi9JpA0X1VjBGavinC4UeTa2lmt33Zr_BOnosmw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWFBJPG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_2_img&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                            - generic [ref=f4e375]:
+                              - link [aria-hidden] [ref=f4e376] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtilt1YghqdjKwIB0cL4YG6isyF8QA7WJgUCzWOfzYTsQ2_iOEDHwDzpV6q_oXKlb_0Dn9odk6lT1Q5X6TK_0DK_0FMnhp2_33x-VnqtImPTd6dQWB73LSkGoHS9oEt95s7dNo-mQ6DK5HqS77qhzPGqx1nw1c4Tz6zdQRbfTeKPPQ_cpEqW6KNWRVIdXD8aaf6iak3PTtcalk-LjgLIlT7PSs6ntmrrTs60r0yi_KxQPfxkP80XpCb7BuzSpx0n5JfPBJokXMQ0AozgnEchwSIFQeUgTz7JriPmAR_SGBoCkqxUlPE4T8PcEEJwHDGQ4TjjNAUkTThOOXmmuahue7gyHpj6xHHvsjUeqOxianmGOBxNnVDkrFuDRx68_Pt9_MconeMNTwDKcL1cURAwDTnkes8oLBCFsSVCWRSRCUUAHlu12DvSRXnNKrw1N1bOuBWR1r63_EKp77eLWkqdE_Z-9Fu61i72m_h5h-UgPzbte_5aosbHb3IkK-lAovi9EnGes02hst9v6v0iNMGvgbSNoaLDXnXW1_qh3lgVeHnjZKgpyhVcjhj2Se3GgwOo6DhRBbstQPm2JUpXligBOQVsUqE-bbRCgpg_EdgCBjwQRCIiQpi9JpA0X1VjBGavinC4UeTa2lmt33Zr_BOnosmw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWFBJPG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_2_bkgd&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                              - link [ref=f4e379] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtilt1YghqdjKwIB0cL4YG6isyF8QA7WJgUCzWOfzYTsQ2_iOEDHwDzpV6q_oXKlb_0Dn9odk6lT1Q5X6TK_0DK_0FMnhp2_33x-VnqtImPTd6dQWB73LSkGoHS9oEt95s7dNo-mQ6DK5HqS77qhzPGqx1nw1c4Tz6zdQRbfTeKPPQ_cpEqW6KNWRVIdXD8aaf6iak3PTtcalk-LjgLIlT7PSs6ntmrrTs60r0yi_KxQPfxkP80XpCb7BuzSpx0n5JfPBJokXMQ0AozgnEchwSIFQeUgTz7JriPmAR_SGBoCkqxUlPE4T8PcEEJwHDGQ4TjjNAUkTThOOXmmuahue7gyHpj6xHHvsjUeqOxianmGOBxNnVDkrFuDRx68_Pt9_MconeMNTwDKcL1cURAwDTnkes8oLBCFsSVCWRSRCUUAHlu12DvSRXnNKrw1N1bOuBWR1r63_EKp77eLWkqdE_Z-9Fu61i72m_h5h-UgPzbte_5aosbHb3IkK-lAovi9EnGes02hst9v6v0iNMGvgbSNoaLDXnXW1_qh3lgVeHnjZKgpyhVcjhj2Se3GgwOo6DhRBbstQPm2JUpXligBOQVsUqE-bbRCgpg_EdgCBjwQRCIiQpi9JpA0X1VjBGavinC4UeTa2lmt33Zr_BOnosmw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWFBJPG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_2_title&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                                - generic [ref=f4e380]:
+                                  - generic [ref=f4e381]: Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Bold Black)
+                                  - generic [aria-hidden] [ref=f4e382]: Noise Newly Launched Airwave Max 2 Wireless On-Ear Head…
+                              - link [ref=f4e383] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtilt1YghqdjKwIB0cL4YG6isyF8QA7WJgUCzWOfzYTsQ2_iOEDHwDzpV6q_oXKlb_0Dn9odk6lT1Q5X6TK_0DK_0FMnhp2_33x-VnqtImPTd6dQWB73LSkGoHS9oEt95s7dNo-mQ6DK5HqS77qhzPGqx1nw1c4Tz6zdQRbfTeKPPQ_cpEqW6KNWRVIdXD8aaf6iak3PTtcalk-LjgLIlT7PSs6ntmrrTs60r0yi_KxQPfxkP80XpCb7BuzSpx0n5JfPBJokXMQ0AozgnEchwSIFQeUgTz7JriPmAR_SGBoCkqxUlPE4T8PcEEJwHDGQ4TjjNAUkTThOOXmmuahue7gyHpj6xHHvsjUeqOxianmGOBxNnVDkrFuDRx68_Pt9_MconeMNTwDKcL1cURAwDTnkes8oLBCFsSVCWRSRCUUAHlu12DvSRXnNKrw1N1bOuBWR1r63_EKp77eLWkqdE_Z-9Fu61i72m_h5h-UgPzbte_5aosbHb3IkK-lAovi9EnGes02hst9v6v0iNMGvgbSNoaLDXnXW1_qh3lgVeHnjZKgpyhVcjhj2Se3GgwOo6DhRBbstQPm2JUpXligBOQVsUqE-bbRCgpg_EdgCBjwQRCIiQpi9JpA0X1VjBGavinC4UeTa2lmt33Zr_BOnosmw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWFBJPG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_2_rating&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e#customerReviews
+                                - generic [ref=f4e384]:
+                                  - generic [ref=f4e385]: "4.1"
+                                  - generic [ref=f4e386]: 4.1 out of 5 stars.
+                                  - generic [ref=f4e388]: (378)
+                              - link [ref=f4e390] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkD1v2kAAhkWjtilt1YghqdjKwIB0cL4YG6isyF8QA7WJgUCzWOfzYTsQ2_iOEDHwDzpV6q_oXKlb_0Dn9odk6lT1Q5X6TK_0DK_0FMnhp2_33x-VnqtImPTd6dQWB73LSkGoHS9oEt95s7dNo-mQ6DK5HqS77qhzPGqx1nw1c4Tz6zdQRbfTeKPPQ_cpEqW6KNWRVIdXD8aaf6iak3PTtcalk-LjgLIlT7PSs6ntmrrTs60r0yi_KxQPfxkP80XpCb7BuzSpx0n5JfPBJokXMQ0AozgnEchwSIFQeUgTz7JriPmAR_SGBoCkqxUlPE4T8PcEEJwHDGQ4TjjNAUkTThOOXmmuahue7gyHpj6xHHvsjUeqOxianmGOBxNnVDkrFuDRx68_Pt9_MconeMNTwDKcL1cURAwDTnkes8oLBCFsSVCWRSRCUUAHlu12DvSRXnNKrw1N1bOuBWR1r63_EKp77eLWkqdE_Z-9Fu61i72m_h5h-UgPzbte_5aosbHb3IkK-lAovi9EnGes02hst9v6v0iNMGvgbSNoaLDXnXW1_qh3lgVeHnjZKgpyhVcjhj2Se3GgwOo6DhRBbstQPm2JUpXligBOQVsUqE-bbRCgpg_EdgCBjwQRCIiQpi9JpA0X1VjBGavinC4UeTa2lmt33Zr_BOnosmw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWFBJPG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx_s_sparkle_sbtcd_asin_2_price&pd_rd_w=wNOi9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=fiMWc&pd_rd_r=6a381b22-c846-4551-ad1e-b7e69090bc2e
+                                - generic [ref=f4e392]:
+                                  - generic [ref=f4e393]: ₹1,699.00
+                                  - generic [aria-hidden] [ref=f4e394]:
+                                    - text: ₹
+                                    - generic [ref=f4e395]:
+                                      - text: 1,699
+                                      - generic [ref=f4e396]: .
+                                    - text: "00"
+                              - generic [ref=f4e397]: "M.R.P: ₹2,999.00"
+                    - button "Next page" [ref=f4e401] [cursor=pointer]
+            - generic [ref=f4e408]:
+              - text: Showing products near you, with fast delivery
+              - link "See all products, across price ranges." [ref=f4e409] [cursor=pointer]:
+                - /url: /s?k=Headphones&crid=1DHC1KDRJC2G5&nsdOptOutParam=true&sprefix=headphones%2Caps%2C240&ref=nb_sb_noss_2
+            - generic [ref=f4e411]:
+              - generic [ref=f4e414]:
+                - heading "Results" [level=2] [ref=f4e415]
+                - generic [ref=f4e416]: Check each product page for other buying options.
+              - generic:
+                - list:
+                  - listitem [ref=f4e417]:
+                    - generic [ref=f4e423]:
+                      - link [aria-hidden] [ref=f4e429] [cursor=pointer]:
+                        - /url: /Bluetooth-Headphones-Cushioned-Adjustable-Hands-Free/dp/B0HNN14N6R/ref=sr_1_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-1
+                      - generic [ref=f4e434]:
+                        - link [ref=f4e436] [cursor=pointer]:
+                          - /url: /Bluetooth-Headphones-Cushioned-Adjustable-Hands-Free/dp/B0HNN14N6R/ref=sr_1_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-1
+                          - heading "Wireless Bluetooth 5.0 Over-Ear Headphones with Cushioned Ear Cups, Adjustable Headband, Stereo Sound, Hands-Free Calling & Foldable Design for Music, Gaming & Travel (White)" [level=2] [ref=f4e437]
+                        - generic [ref=f4e438]:
+                          - generic [ref=f4e439]:
+                            - text: "1.0"
+                            - button "1.0 out of 5 stars, rating details" [ref=f4e441] [cursor=pointer]:
+                              - generic [ref=f4e443]: 1.0 out of 5 stars
+                            - link "1 ratings" [ref=f4e445] [cursor=pointer]:
+                              - /url: /Bluetooth-Headphones-Cushioned-Adjustable-Hands-Free/dp/B0HNN14N6R/ref=sr_1_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-1#customerReviews
+                              - text: (1)
+                          - generic [ref=f4e446]: 400+ bought in past month
+                        - generic [ref=f4e449]:
+                          - generic [ref=f4e450]:
+                            - generic [ref=f4e452]:
+                              - generic [ref=f4e453]: Price, product page
+                              - 'link "₹499 ( ₹49,900 /100 g) M.R.P: ₹1,299 M.R.P: ₹1,299" [ref=f4e454] [cursor=pointer]':
+                                - /url: /Bluetooth-Headphones-Cushioned-Adjustable-Hands-Free/dp/B0HNN14N6R/ref=sr_1_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-1
+                                - generic [ref=f4e455]:
+                                  - generic [ref=f4e456]: ₹499
+                                  - generic [aria-hidden] [ref=f4e457]: ₹499
+                                - generic [ref=f4e458]:
+                                  - text: (
+                                  - generic [ref=f4e459]:
+                                    - generic [ref=f4e460]: ₹49,900
+                                    - text: ₹49,900
+                                  - text: /100 g)
+                                - generic [ref=f4e461]: "M.R.P: ₹1,299"
+                                - generic [ref=f4e462]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e463]:
+                                    - generic [ref=f4e464]: ₹1,299
+                                    - text: ₹1,299
+                              - text: (62% off)
+                            - generic [ref=f4e468]:
+                              - generic [ref=f4e469]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e470]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e471]: FREE delivery Fri, 18 Dec
+                          - generic [ref=f4e491] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e492]
+                            - generic [aria-hidden] [ref=f4e493]: Add to cart
+                  - listitem [ref=f4e496]:
+                    - generic [ref=f4e502]:
+                      - link [aria-hidden] [ref=f4e508] [cursor=pointer]:
+                        - /url: /ZEBRONICS-Thunder-Neo-Headphone-Assistant/dp/B0HK7XKRZ9/ref=sr_1_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-2
+                      - generic [ref=f4e513]:
+                        - link [ref=f4e515] [cursor=pointer]:
+                          - /url: /ZEBRONICS-Thunder-Neo-Headphone-Assistant/dp/B0HK7XKRZ9/ref=sr_1_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-2
+                          - heading "ZEBRONICS Thunder Neo (2026 Upgrade) Wireless Headphone, BT v6.0, True 50hrs Playback, 40mm Driver, ENC, Rapid Charge, Gaming Mode, Dual Pairing, 3 EQ Modes, AUX, Voice Assistant (Black)" [level=2] [ref=f4e516]
+                        - generic [ref=f4e517]:
+                          - generic [ref=f4e518]:
+                            - text: "4.0"
+                            - button "4.0 out of 5 stars, rating details" [ref=f4e520] [cursor=pointer]:
+                              - generic [ref=f4e522]: 4.0 out of 5 stars
+                            - link "899 ratings" [ref=f4e524] [cursor=pointer]:
+                              - /url: /ZEBRONICS-Thunder-Neo-Headphone-Assistant/dp/B0HK7XKRZ9/ref=sr_1_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-2#customerReviews
+                              - text: (899)
+                          - generic [ref=f4e525]: 3K+ bought in past month
+                        - generic [ref=f4e528]:
+                          - generic [ref=f4e529]:
+                            - generic [ref=f4e531]:
+                              - generic [ref=f4e532]: Price, product page
+                              - 'link "₹699 M.R.P: ₹1,899 M.R.P: ₹1,899" [ref=f4e533] [cursor=pointer]':
+                                - /url: /ZEBRONICS-Thunder-Neo-Headphone-Assistant/dp/B0HK7XKRZ9/ref=sr_1_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-2
+                                - generic [ref=f4e534]:
+                                  - generic [ref=f4e535]: ₹699
+                                  - generic [aria-hidden] [ref=f4e536]: ₹699
+                                - generic [ref=f4e537]: "M.R.P: ₹1,899"
+                                - generic [ref=f4e538]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e539]:
+                                    - generic [ref=f4e540]: ₹1,899
+                                    - text: ₹1,899
+                              - text: (63% off)
+                            - generic [ref=f4e544]:
+                              - generic [ref=f4e545]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e546]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e549]:
+                            - generic [ref=f4e550]: FREE delivery Wed, 16 Dec
+                            - generic [ref=f4e552]: Or fastest delivery Tue, 15 Dec
+                          - generic [ref=f4e567] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e568]
+                            - generic [aria-hidden] [ref=f4e569]: Add to cart
+                          - group "colours available" [ref=f4e571]:
+                            - list [ref=f4e572]:
+                              - generic [ref=f4e573]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /ZEBRONICS-Thunder-Neo-Headphone-Assistant/dp/B0HK7XKRZ9/ref=cs_sr_dp_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-2
+                                    - generic [ref=f4e574] [cursor=pointer]
+                              - generic [ref=f4e576]:
+                                - listitem:
+                                  - link "Black_Neo":
+                                    - /url: /ZEBRONICS-Thunder-Neo-Headphone-Assistant/dp/B0FDPZ868C/ref=cs_sr_dp_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-2
+                                    - generic [ref=f4e577] [cursor=pointer]
+                              - generic [ref=f4e579]:
+                                - listitem:
+                                  - link "Blue":
+                                    - /url: /ZEBRONICS-Thunder-Neo-Headphone-Assistant/dp/B0HK7H7DSD/ref=cs_sr_dp_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-2
+                                    - generic [ref=f4e580] [cursor=pointer]
+                              - generic [ref=f4e582]:
+                                - listitem:
+                                  - link "ORANGE_":
+                                    - /url: /ZEBRONICS-Thunder-Neo-Headphone-Assistant/dp/B0HP1RW39X/ref=cs_sr_dp_4?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-2
+                                    - generic [ref=f4e583] [cursor=pointer]
+                              - generic [ref=f4e585]:
+                                - listitem:
+                                  - link "Silver":
+                                    - /url: /ZEBRONICS-Thunder-Neo-Headphone-Assistant/dp/B0HK7SFX5X/ref=cs_sr_dp_5?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-2
+                                    - generic [ref=f4e586] [cursor=pointer]
+                  - listitem [ref=f4e590]:
+                    - generic [ref=f4e596]:
+                      - generic [ref=f4e598]:
+                        - group "Best sellerin Over-Ear Headphones" [ref=f4e604]:
+                          - generic "Best seller" [ref=f4e606]
+                        - link [aria-hidden] [ref=f4e610] [cursor=pointer]:
+                          - /url: /pTron-Studio-Headphones-Immersive-Dual-Device/dp/B0FQJGBKCX/ref=sr_1_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-3
+                      - generic [ref=f4e615]:
+                        - link [ref=f4e617] [cursor=pointer]:
+                          - /url: /pTron-Studio-Headphones-Immersive-Dual-Device/dp/B0FQJGBKCX/ref=sr_1_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-3
+                          - heading "pTron Studio w/ 60Hrs Playtime, Wireless Over-Ear Headphones with HD Mic, Dual-Device Pairing, Immersive Sound, 40mm Drivers, BT5.4, 3.5mm Aux Port, TF Card Slot & Type-C Fast Charging (Jet Black)" [level=2] [ref=f4e618]
+                        - generic [ref=f4e619]:
+                          - generic [ref=f4e620]:
+                            - text: "3.8"
+                            - button "3.8 out of 5 stars, rating details" [ref=f4e622] [cursor=pointer]:
+                              - generic [ref=f4e624]: 3.8 out of 5 stars
+                            - link "1,087 ratings" [ref=f4e626] [cursor=pointer]:
+                              - /url: /pTron-Studio-Headphones-Immersive-Dual-Device/dp/B0FQJGBKCX/ref=sr_1_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-3#customerReviews
+                              - text: (1K)
+                          - generic [ref=f4e627]: 3K+ bought in past month
+                        - generic [ref=f4e630]:
+                          - generic [ref=f4e631]:
+                            - generic [ref=f4e633]:
+                              - generic [ref=f4e634]: Price, product page
+                              - 'link "₹599 M.R.P: ₹2,599 M.R.P: ₹2,599" [ref=f4e635] [cursor=pointer]':
+                                - /url: /pTron-Studio-Headphones-Immersive-Dual-Device/dp/B0FQJGBKCX/ref=sr_1_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-3
+                                - generic [ref=f4e636]:
+                                  - generic [ref=f4e637]: ₹599
+                                  - generic [aria-hidden] [ref=f4e638]: ₹599
+                                - generic [ref=f4e639]: "M.R.P: ₹2,599"
+                                - generic [ref=f4e640]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e641]:
+                                    - generic [ref=f4e642]: ₹2,599
+                                    - text: ₹2,599
+                              - text: (77% off)
+                            - generic [ref=f4e646]:
+                              - generic [ref=f4e647]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e648]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e651]:
+                            - generic [ref=f4e652]: FREE delivery Mon, 14 Dec
+                            - generic [ref=f4e654]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f4e669] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e670]
+                            - generic [aria-hidden] [ref=f4e671]: Add to cart
+                          - group "colours available" [ref=f4e673]:
+                            - list [ref=f4e674]:
+                              - generic [ref=f4e675]:
+                                - listitem:
+                                  - link "Jet Black":
+                                    - /url: /pTron-Studio-Headphones-Immersive-Dual-Device/dp/B0FQJGBKCX/ref=cs_sr_dp_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-3
+                                    - generic [ref=f4e676] [cursor=pointer]
+                              - generic [ref=f4e678]:
+                                - listitem:
+                                  - link "Beige":
+                                    - /url: /pTron-Studio-Headphones-Immersive-Dual-Device/dp/B0FQJQDPF7/ref=cs_sr_dp_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-3
+                                    - generic [ref=f4e679] [cursor=pointer]
+                              - generic [ref=f4e681]:
+                                - listitem:
+                                  - link "Blue":
+                                    - /url: /pTron-Studio-Headphones-Immersive-Dual-Device/dp/B0FQJNJPPV/ref=cs_sr_dp_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-3
+                                    - generic [ref=f4e682] [cursor=pointer]
+            - generic [ref=f4e688]:
+              - link "Sponsored ad from Noise. \"Wireless on-ear headphones.\" Shop Noise." [ref=f4e689] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu2kAUVRK1TelTLFKJ7qjKIurA2Bgbp7KqGds4BmqCMQGxGQ32BKw4tvE4kGTBv1TqsqsuKnXXH-i6_ZCsuqoS0ko5q6N7z7mPU_B3v_26_v2w-AyJgtd2h0NH6ljH5S1hf--ExeEFuWTdRj5sjCN9Ig3zpn-wp1JnXpWnwkwYW_Gqvxwx8NFbuU9ESa5KclWUq3CyPcDTXWR6h6ZrD4qvCo8Cxk_zJC0-HTquqfcsx56YRunrVuHNXYdwRjN_TlKW-UlEc0bCOApjRqb5SfExPaNXSVwN49JrPgV-RDkPfbCxgI0QpEL5AYuJ7ew3-BTkc3bGAuAnUcT8PExisBTB3S7g0yzgIKVhnLMM-EmcszgX32IXOQbRe92uqXt2zxkQ2-najkm69rFJDHPQ8XpHZbmwBV9--fnn-_UPo_T838jNEeUXIoSwKUNFkUQJSoK4YzvuwY5-pO_3iu8NjPS0ZQMFrfFigxla4_7SVoY-uo81nq1xf43RLZmVXuoz88JqL30UGlfnF5Imft4ufNqe53nKD2q11WpV_Z9SjedJxngtpTNW00Ud1nXJAEK9ZQKppZoAY8UEyESCirCpik3zw62BZOxEG2CCIKzLECoiskXHc8R21z6eAAQV2FRgoy5MLAGrRscZOf1KGpAsIGk0DzItr8w5JX5GwkCDlSgllIcx1zC0xqOO1_Am7zC0WqOx2my6G9rC7SPrRrk4Z9mldshokM6TmPGbGo-SXLufb4UHKaEBmWXJearVIRShoCoqhA2lLlVCjaa8Qm--UEYD-3ThLprjv29m65U&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC2C03C4D-13FE-4F9E-BB7E-AEA19ABE928E%3Fstore_ref%3DSB_A00360072AI2NTN2JLIVZ-A070870531ZG1B9DKNWNQ%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GXWKT5TZ%2CB0GFWX988R%2CB0GFWFBJPG%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300201979005734%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_bkgd&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+              - generic [ref=f4e690]:
+                - generic [ref=f4e692]:
+                  - link "Noise" [ref=f4e694] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu2kAUVRK1TelTLFKJ7qjKIurA2Bgbp7KqGds4BmqCMQGxGQ32BKw4tvE4kGTBv1TqsqsuKnXXH-i6_ZCsuqoS0ko5q6N7z7mPU_B3v_26_v2w-AyJgtd2h0NH6ljH5S1hf--ExeEFuWTdRj5sjCN9Ig3zpn-wp1JnXpWnwkwYW_Gqvxwx8NFbuU9ESa5KclWUq3CyPcDTXWR6h6ZrD4qvCo8Cxk_zJC0-HTquqfcsx56YRunrVuHNXYdwRjN_TlKW-UlEc0bCOApjRqb5SfExPaNXSVwN49JrPgV-RDkPfbCxgI0QpEL5AYuJ7ew3-BTkc3bGAuAnUcT8PExisBTB3S7g0yzgIKVhnLMM-EmcszgX32IXOQbRe92uqXt2zxkQ2-najkm69rFJDHPQ8XpHZbmwBV9--fnn-_UPo_T838jNEeUXIoSwKUNFkUQJSoK4YzvuwY5-pO_3iu8NjPS0ZQMFrfFigxla4_7SVoY-uo81nq1xf43RLZmVXuoz88JqL30UGlfnF5Imft4ufNqe53nKD2q11WpV_Z9SjedJxngtpTNW00Ud1nXJAEK9ZQKppZoAY8UEyESCirCpik3zw62BZOxEG2CCIKzLECoiskXHc8R21z6eAAQV2FRgoy5MLAGrRscZOf1KGpAsIGk0DzItr8w5JX5GwkCDlSgllIcx1zC0xqOO1_Am7zC0WqOx2my6G9rC7SPrRrk4Z9mldshokM6TmPGbGo-SXLufb4UHKaEBmWXJearVIRShoCoqhA2lLlVCjaa8Qm--UEYD-3ThLprjv29m65U&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC2C03C4D-13FE-4F9E-BB7E-AEA19ABE928E%3Fstore_ref%3DSB_A00360072AI2NTN2JLIVZ-A070870531ZG1B9DKNWNQ%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GXWKT5TZ%2CB0GFWX988R%2CB0GFWFBJPG%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300201979005734%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_logo&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                    - img "Noise" [ref=f4e696]
+                  - generic [ref=f4e698]:
+                    - link "Wireless on-ear headphones" [ref=f4e699] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu2kAUVRK1TelTLFKJ7qjKIurA2Bgbp7KqGds4BmqCMQGxGQ32BKw4tvE4kGTBv1TqsqsuKnXXH-i6_ZCsuqoS0ko5q6N7z7mPU_B3v_26_v2w-AyJgtd2h0NH6ljH5S1hf--ExeEFuWTdRj5sjCN9Ig3zpn-wp1JnXpWnwkwYW_Gqvxwx8NFbuU9ESa5KclWUq3CyPcDTXWR6h6ZrD4qvCo8Cxk_zJC0-HTquqfcsx56YRunrVuHNXYdwRjN_TlKW-UlEc0bCOApjRqb5SfExPaNXSVwN49JrPgV-RDkPfbCxgI0QpEL5AYuJ7ew3-BTkc3bGAuAnUcT8PExisBTB3S7g0yzgIKVhnLMM-EmcszgX32IXOQbRe92uqXt2zxkQ2-najkm69rFJDHPQ8XpHZbmwBV9--fnn-_UPo_T838jNEeUXIoSwKUNFkUQJSoK4YzvuwY5-pO_3iu8NjPS0ZQMFrfFigxla4_7SVoY-uo81nq1xf43RLZmVXuoz88JqL30UGlfnF5Imft4ufNqe53nKD2q11WpV_Z9SjedJxngtpTNW00Ud1nXJAEK9ZQKppZoAY8UEyESCirCpik3zw62BZOxEG2CCIKzLECoiskXHc8R21z6eAAQV2FRgoy5MLAGrRscZOf1KGpAsIGk0DzItr8w5JX5GwkCDlSgllIcx1zC0xqOO1_Am7zC0WqOx2my6G9rC7SPrRrk4Z9mldshokM6TmPGbGo-SXLufb4UHKaEBmWXJearVIRShoCoqhA2lLlVCjaa8Qm--UEYD-3ThLprjv29m65U&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC2C03C4D-13FE-4F9E-BB7E-AEA19ABE928E%3Fstore_ref%3DSB_A00360072AI2NTN2JLIVZ-A070870531ZG1B9DKNWNQ%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GXWKT5TZ%2CB0GFWX988R%2CB0GFWFBJPG%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300201979005734%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_hl&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                      - generic [ref=f4e700]:
+                        - generic [ref=f4e701]: Wireless on-ear headphones
+                        - generic [aria-hidden] [ref=f4e702]: Wireless on-ear headphones
+                    - generic [ref=f4e703]:
+                      - button "Leave feedback on Sponsored ad" [ref=f4e707] [cursor=pointer]: Sponsored
+                      - generic [ref=f4e709]: "|"
+                      - generic [ref=f4e710]: Top 10 best-selling brand in audio headphones
+                      - generic [ref=f4e711]: "|"
+                      - link "Shop Noise" [ref=f4e713] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu2kAUVRK1TelTLFKJ7qjKIurA2Bgbp7KqGds4BmqCMQGxGQ32BKw4tvE4kGTBv1TqsqsuKnXXH-i6_ZCsuqoS0ko5q6N7z7mPU_B3v_26_v2w-AyJgtd2h0NH6ljH5S1hf--ExeEFuWTdRj5sjCN9Ig3zpn-wp1JnXpWnwkwYW_Gqvxwx8NFbuU9ESa5KclWUq3CyPcDTXWR6h6ZrD4qvCo8Cxk_zJC0-HTquqfcsx56YRunrVuHNXYdwRjN_TlKW-UlEc0bCOApjRqb5SfExPaNXSVwN49JrPgV-RDkPfbCxgI0QpEL5AYuJ7ew3-BTkc3bGAuAnUcT8PExisBTB3S7g0yzgIKVhnLMM-EmcszgX32IXOQbRe92uqXt2zxkQ2-najkm69rFJDHPQ8XpHZbmwBV9--fnn-_UPo_T838jNEeUXIoSwKUNFkUQJSoK4YzvuwY5-pO_3iu8NjPS0ZQMFrfFigxla4_7SVoY-uo81nq1xf43RLZmVXuoz88JqL30UGlfnF5Imft4ufNqe53nKD2q11WpV_Z9SjedJxngtpTNW00Ud1nXJAEK9ZQKppZoAY8UEyESCirCpik3zw62BZOxEG2CCIKzLECoiskXHc8R21z6eAAQV2FRgoy5MLAGrRscZOf1KGpAsIGk0DzItr8w5JX5GwkCDlSgllIcx1zC0xqOO1_Am7zC0WqOx2my6G9rC7SPrRrk4Z9mldshokM6TmPGbGo-SXLufb4UHKaEBmWXJearVIRShoCoqhA2lLlVCjaa8Qm--UEYD-3ThLprjv29m65U&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC2C03C4D-13FE-4F9E-BB7E-AEA19ABE928E%3Fstore_ref%3DSB_A00360072AI2NTN2JLIVZ-A070870531ZG1B9DKNWNQ%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GXWKT5TZ%2CB0GFWX988R%2CB0GFWFBJPG%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300201979005734%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_cta&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                        - generic [ref=f4e716]:
+                          - text: Shop
+                          - generic [ref=f4e717]: Noise
+                - group [ref=f4e721]:
+                  - group [ref=f4e725]:
+                    - list [ref=f4e726]:
+                      - listitem [ref=f4e727]:
+                        - generic [ref=f4e729]:
+                          - link [aria-hidden] [ref=f4e730] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuO0lAYDk7UGbxNWIwJ7jCyIDm9TWkB05jexA5YhlIGwubk9JxD20ynLe0RcBa8hIlP4cqFiTtfwLU-yKxcmcho4rf6ku_y__mq-PDLj5uf92qPdEn0z7zp1JUH_YtGRWydLGkab-F7OmyzaXuemAt5yjq4d9JFbsQpgRiK8366Ga9nFLz1N94DSVY4WeEkhRMWdyZGcKjb_hvbcya1p9X7hJaXLMtrD6euZ5ujvussbKv-uVJ9fqvAkqICRzCnBc4SxCiM0yROKQzYsnaErtB1lnJxWn9WBgAnqCxjDPYRsDeCXGzcpSl03Fa7DACL6BUlAGdJQjGLsxSsJXB7C2BUkBLkKE4ZLQDOUkZTJr0wPN21oDkaDm3Td0buBDru0HFtOHQubGjZk4E_Om8o1Ypw_On7r68336z647-V-ycaTyRBEDqKoKqyJAuyKB04rtc7MM_N1qj20jJ0M3_tAFXfGas9Qn1njNeOOsX6_9gZ4c4Y7wz9Dwnrx2Zob_tna6zH1vW7raxJHyvVD5WIsbzs8fxms-H-rcSHOY82POENoT-fDfy2v3iVE1gQmCcRKTTWjEoEcQFjognNVUw0Ue2qgnrakZVmWWgiEEF3SWSqYAUIy1MJyKIYgC4KMCBL0lUJETAipBlrKC-bqKBLTZ1NnMuVt-rMfwOH5L8I&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GXWKT5TZ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_0_bkgd&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                          - link [ref=f4e732] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuO0lAYDk7UGbxNWIwJ7jCyIDm9TWkB05jexA5YhlIGwubk9JxD20ynLe0RcBa8hIlP4cqFiTtfwLU-yKxcmcho4rf6ku_y__mq-PDLj5uf92qPdEn0z7zp1JUH_YtGRWydLGkab-F7OmyzaXuemAt5yjq4d9JFbsQpgRiK8366Ga9nFLz1N94DSVY4WeEkhRMWdyZGcKjb_hvbcya1p9X7hJaXLMtrD6euZ5ujvussbKv-uVJ9fqvAkqICRzCnBc4SxCiM0yROKQzYsnaErtB1lnJxWn9WBgAnqCxjDPYRsDeCXGzcpSl03Fa7DACL6BUlAGdJQjGLsxSsJXB7C2BUkBLkKE4ZLQDOUkZTJr0wPN21oDkaDm3Td0buBDru0HFtOHQubGjZk4E_Om8o1Ypw_On7r68336z647-V-ycaTyRBEDqKoKqyJAuyKB04rtc7MM_N1qj20jJ0M3_tAFXfGas9Qn1njNeOOsX6_9gZ4c4Y7wz9Dwnrx2Zob_tna6zH1vW7raxJHyvVD5WIsbzs8fxms-H-rcSHOY82POENoT-fDfy2v3iVE1gQmCcRKTTWjEoEcQFjognNVUw0Ue2qgnrakZVmWWgiEEF3SWSqYAUIy1MJyKIYgC4KMCBL0lUJETAipBlrKC-bqKBLTZ1NnMuVt-rMfwOH5L8I&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GXWKT5TZ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_0_img&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                            - img "Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Burgundy)" [ref=f4e735]
+                          - generic [ref=f4e736]:
+                            - link [aria-hidden] [ref=f4e737] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuO0lAYDk7UGbxNWIwJ7jCyIDm9TWkB05jexA5YhlIGwubk9JxD20ynLe0RcBa8hIlP4cqFiTtfwLU-yKxcmcho4rf6ku_y__mq-PDLj5uf92qPdEn0z7zp1JUH_YtGRWydLGkab-F7OmyzaXuemAt5yjq4d9JFbsQpgRiK8366Ga9nFLz1N94DSVY4WeEkhRMWdyZGcKjb_hvbcya1p9X7hJaXLMtrD6euZ5ujvussbKv-uVJ9fqvAkqICRzCnBc4SxCiM0yROKQzYsnaErtB1lnJxWn9WBgAnqCxjDPYRsDeCXGzcpSl03Fa7DACL6BUlAGdJQjGLsxSsJXB7C2BUkBLkKE4ZLQDOUkZTJr0wPN21oDkaDm3Td0buBDru0HFtOHQubGjZk4E_Om8o1Ypw_On7r68336z647-V-ycaTyRBEDqKoKqyJAuyKB04rtc7MM_N1qj20jJ0M3_tAFXfGas9Qn1njNeOOsX6_9gZ4c4Y7wz9Dwnrx2Zob_tna6zH1vW7raxJHyvVD5WIsbzs8fxms-H-rcSHOY82POENoT-fDfy2v3iVE1gQmCcRKTTWjEoEcQFjognNVUw0Ue2qgnrakZVmWWgiEEF3SWSqYAUIy1MJyKIYgC4KMCBL0lUJETAipBlrKC-bqKBLTZ1NnMuVt-rMfwOH5L8I&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GXWKT5TZ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_0_bkgd&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                            - link "Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Burgundy)" [ref=f4e739] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuO0lAYDk7UGbxNWIwJ7jCyIDm9TWkB05jexA5YhlIGwubk9JxD20ynLe0RcBa8hIlP4cqFiTtfwLU-yKxcmcho4rf6ku_y__mq-PDLj5uf92qPdEn0z7zp1JUH_YtGRWydLGkab-F7OmyzaXuemAt5yjq4d9JFbsQpgRiK8366Ga9nFLz1N94DSVY4WeEkhRMWdyZGcKjb_hvbcya1p9X7hJaXLMtrD6euZ5ujvussbKv-uVJ9fqvAkqICRzCnBc4SxCiM0yROKQzYsnaErtB1lnJxWn9WBgAnqCxjDPYRsDeCXGzcpSl03Fa7DACL6BUlAGdJQjGLsxSsJXB7C2BUkBLkKE4ZLQDOUkZTJr0wPN21oDkaDm3Td0buBDru0HFtOHQubGjZk4E_Om8o1Ypw_On7r68336z647-V-ycaTyRBEDqKoKqyJAuyKB04rtc7MM_N1qj20jJ0M3_tAFXfGas9Qn1njNeOOsX6_9gZ4c4Y7wz9Dwnrx2Zob_tna6zH1vW7raxJHyvVD5WIsbzs8fxms-H-rcSHOY82POENoT-fDfy2v3iVE1gQmCcRKTTWjEoEcQFjognNVUw0Ue2qgnrakZVmWWgiEEF3SWSqYAUIy1MJyKIYgC4KMCBL0lUJETAipBlrKC-bqKBLTZ1NnMuVt-rMfwOH5L8I&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GXWKT5TZ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_0_title&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                              - generic [ref=f4e740]:
+                                - generic [ref=f4e741]: Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Burgundy)
+                                - generic [aria-hidden] [ref=f4e742]: Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency,…
+                            - link "Rated 4.1 out of 5 stars by 378 reviews. Go to review section." [ref=f4e743] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuO0lAYDk7UGbxNWIwJ7jCyIDm9TWkB05jexA5YhlIGwubk9JxD20ynLe0RcBa8hIlP4cqFiTtfwLU-yKxcmcho4rf6ku_y__mq-PDLj5uf92qPdEn0z7zp1JUH_YtGRWydLGkab-F7OmyzaXuemAt5yjq4d9JFbsQpgRiK8366Ga9nFLz1N94DSVY4WeEkhRMWdyZGcKjb_hvbcya1p9X7hJaXLMtrD6euZ5ujvussbKv-uVJ9fqvAkqICRzCnBc4SxCiM0yROKQzYsnaErtB1lnJxWn9WBgAnqCxjDPYRsDeCXGzcpSl03Fa7DACL6BUlAGdJQjGLsxSsJXB7C2BUkBLkKE4ZLQDOUkZTJr0wPN21oDkaDm3Td0buBDru0HFtOHQubGjZk4E_Om8o1Ypw_On7r68336z647-V-ycaTyRBEDqKoKqyJAuyKB04rtc7MM_N1qj20jJ0M3_tAFXfGas9Qn1njNeOOsX6_9gZ4c4Y7wz9Dwnrx2Zob_tna6zH1vW7raxJHyvVD5WIsbzs8fxms-H-rcSHOY82POENoT-fDfy2v3iVE1gQmCcRKTTWjEoEcQFjognNVUw0Ue2qgnrakZVmWWgiEEF3SWSqYAUIy1MJyKIYgC4KMCBL0lUJETAipBlrKC-bqKBLTZ1NnMuVt-rMfwOH5L8I&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GXWKT5TZ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_0_rating&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6#customerReviews
+                              - generic [ref=f4e744]:
+                                - generic [ref=f4e745]: "4.1"
+                                - generic [ref=f4e746]: 4.1 out of 5 stars.
+                                - generic [ref=f4e748]: "378"
+                            - link "₹1,699.00" [ref=f4e750] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuO0lAYDk7UGbxNWIwJ7jCyIDm9TWkB05jexA5YhlIGwubk9JxD20ynLe0RcBa8hIlP4cqFiTtfwLU-yKxcmcho4rf6ku_y__mq-PDLj5uf92qPdEn0z7zp1JUH_YtGRWydLGkab-F7OmyzaXuemAt5yjq4d9JFbsQpgRiK8366Ga9nFLz1N94DSVY4WeEkhRMWdyZGcKjb_hvbcya1p9X7hJaXLMtrD6euZ5ujvussbKv-uVJ9fqvAkqICRzCnBc4SxCiM0yROKQzYsnaErtB1lnJxWn9WBgAnqCxjDPYRsDeCXGzcpSl03Fa7DACL6BUlAGdJQjGLsxSsJXB7C2BUkBLkKE4ZLQDOUkZTJr0wPN21oDkaDm3Td0buBDru0HFtOHQubGjZk4E_Om8o1Ypw_On7r68336z647-V-ycaTyRBEDqKoKqyJAuyKB04rtc7MM_N1qj20jJ0M3_tAFXfGas9Qn1njNeOOsX6_9gZ4c4Y7wz9Dwnrx2Zob_tna6zH1vW7raxJHyvVD5WIsbzs8fxms-H-rcSHOY82POENoT-fDfy2v3iVE1gQmCcRKTTWjEoEcQFjognNVUw0Ue2qgnrakZVmWWgiEEF3SWSqYAUIy1MJyKIYgC4KMCBL0lUJETAipBlrKC-bqKBLTZ1NnMuVt-rMfwOH5L8I&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GXWKT5TZ%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_0_price&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                              - generic [ref=f4e752]:
+                                - generic [ref=f4e753]: ₹1,699.00
+                                - generic [aria-hidden] [ref=f4e754]:
+                                  - text: ₹
+                                  - generic [ref=f4e755]:
+                                    - text: 1,699
+                                    - generic [ref=f4e756]: .
+                                  - text: "00"
+                            - generic [ref=f4e757]: "M.R.P: ₹2,999.00"
+                      - listitem [ref=f4e760]:
+                        - generic [ref=f4e762]:
+                          - link [aria-hidden] [ref=f4e763] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu00AUVaiAEl5VFkUKuyCyiDTx2HXsJMhCfjW4DU7rJE2UzWg8M46turZjD3HoIj-BxFewYoHEjh9gDR_SFSskUpA4qyOdx706VbL_5cfNz3u1x7okTk686dSVTwcXjYrYOgxYEm3Qezbs8GlnHpsLecq7pH_Yw27YVnxxKc4HSXm-njHwdlJ6DyVZactKW1LacHFnbPj7uj15Y3vOuPasep-y4pKnWe3R1PVsczRwnYVt1T9Xqi9uFVQwnJMQZSwnaYw5Q1ESRwlDPg9qD_AVvk6TdpTUnxc-IDEuioiAXQTsjCATG3dZghy31Sl8wEN2xSggaRwzwqM0AWsJ3N4CBOe0ABmOEs5yQNKEs4RLLw1Pdy1kjoZD25w4I3eMHHfouDYaOhc2suzx6WR01lCqFXjw6fuvrzffrPqTv5W7JxpPJQhhV4GqKksylEVpz3G9_p55ZrZGtVeWoZvZsQNUfWusdljqW-N87ahTov-PrbHcGudbQ_9DlvUDc2lvBidrokfW9buNrEkfK9UPlZDzrOgLQlmW7X8rCctMwKVABQMOjmfzXrfrvc4oyinK4pDmGm-GBUYkRxHVYHMVUU1UeypUj7qy0ixyTQQS6AVUZgpRAAyOJCCLog962CeABrSnUgoJprQZaTgrmjhngabOxs7lylt1578BbBW-yA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWX988R%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_1_bkgd&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                          - link [ref=f4e765] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu00AUVaiAEl5VFkUKuyCyiDTx2HXsJMhCfjW4DU7rJE2UzWg8M46turZjD3HoIj-BxFewYoHEjh9gDR_SFSskUpA4qyOdx706VbL_5cfNz3u1x7okTk686dSVTwcXjYrYOgxYEm3Qezbs8GlnHpsLecq7pH_Yw27YVnxxKc4HSXm-njHwdlJ6DyVZactKW1LacHFnbPj7uj15Y3vOuPasep-y4pKnWe3R1PVsczRwnYVt1T9Xqi9uFVQwnJMQZSwnaYw5Q1ESRwlDPg9qD_AVvk6TdpTUnxc-IDEuioiAXQTsjCATG3dZghy31Sl8wEN2xSggaRwzwqM0AWsJ3N4CBOe0ABmOEs5yQNKEs4RLLw1Pdy1kjoZD25w4I3eMHHfouDYaOhc2suzx6WR01lCqFXjw6fuvrzffrPqTv5W7JxpPJQhhV4GqKksylEVpz3G9_p55ZrZGtVeWoZvZsQNUfWusdljqW-N87ahTov-PrbHcGudbQ_9DlvUDc2lvBidrokfW9buNrEkfK9UPlZDzrOgLQlmW7X8rCctMwKVABQMOjmfzXrfrvc4oyinK4pDmGm-GBUYkRxHVYHMVUU1UeypUj7qy0ixyTQQS6AVUZgpRAAyOJCCLog962CeABrSnUgoJprQZaTgrmjhngabOxs7lylt1578BbBW-yA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWX988R%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_1_img&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                            - img "Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Serene Blue)" [ref=f4e768]
+                          - generic [ref=f4e769]:
+                            - link [aria-hidden] [ref=f4e770] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu00AUVaiAEl5VFkUKuyCyiDTx2HXsJMhCfjW4DU7rJE2UzWg8M46turZjD3HoIj-BxFewYoHEjh9gDR_SFSskUpA4qyOdx706VbL_5cfNz3u1x7okTk686dSVTwcXjYrYOgxYEm3Qezbs8GlnHpsLecq7pH_Yw27YVnxxKc4HSXm-njHwdlJ6DyVZactKW1LacHFnbPj7uj15Y3vOuPasep-y4pKnWe3R1PVsczRwnYVt1T9Xqi9uFVQwnJMQZSwnaYw5Q1ESRwlDPg9qD_AVvk6TdpTUnxc-IDEuioiAXQTsjCATG3dZghy31Sl8wEN2xSggaRwzwqM0AWsJ3N4CBOe0ABmOEs5yQNKEs4RLLw1Pdy1kjoZD25w4I3eMHHfouDYaOhc2suzx6WR01lCqFXjw6fuvrzffrPqTv5W7JxpPJQhhV4GqKksylEVpz3G9_p55ZrZGtVeWoZvZsQNUfWusdljqW-N87ahTov-PrbHcGudbQ_9DlvUDc2lvBidrokfW9buNrEkfK9UPlZDzrOgLQlmW7X8rCctMwKVABQMOjmfzXrfrvc4oyinK4pDmGm-GBUYkRxHVYHMVUU1UeypUj7qy0ixyTQQS6AVUZgpRAAyOJCCLog962CeABrSnUgoJprQZaTgrmjhngabOxs7lylt1578BbBW-yA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWX988R%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_1_bkgd&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                            - link "Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Serene Blue)" [ref=f4e772] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu00AUVaiAEl5VFkUKuyCyiDTx2HXsJMhCfjW4DU7rJE2UzWg8M46turZjD3HoIj-BxFewYoHEjh9gDR_SFSskUpA4qyOdx706VbL_5cfNz3u1x7okTk686dSVTwcXjYrYOgxYEm3Qezbs8GlnHpsLecq7pH_Yw27YVnxxKc4HSXm-njHwdlJ6DyVZactKW1LacHFnbPj7uj15Y3vOuPasep-y4pKnWe3R1PVsczRwnYVt1T9Xqi9uFVQwnJMQZSwnaYw5Q1ESRwlDPg9qD_AVvk6TdpTUnxc-IDEuioiAXQTsjCATG3dZghy31Sl8wEN2xSggaRwzwqM0AWsJ3N4CBOe0ABmOEs5yQNKEs4RLLw1Pdy1kjoZD25w4I3eMHHfouDYaOhc2suzx6WR01lCqFXjw6fuvrzffrPqTv5W7JxpPJQhhV4GqKksylEVpz3G9_p55ZrZGtVeWoZvZsQNUfWusdljqW-N87ahTov-PrbHcGudbQ_9DlvUDc2lvBidrokfW9buNrEkfK9UPlZDzrOgLQlmW7X8rCctMwKVABQMOjmfzXrfrvc4oyinK4pDmGm-GBUYkRxHVYHMVUU1UeypUj7qy0ixyTQQS6AVUZgpRAAyOJCCLog962CeABrSnUgoJprQZaTgrmjhngabOxs7lylt1578BbBW-yA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWX988R%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_1_title&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                              - generic [ref=f4e773]:
+                                - generic [ref=f4e774]: Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Serene Blue)
+                                - generic [aria-hidden] [ref=f4e775]: Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency,…
+                            - link "Rated 4.1 out of 5 stars by 378 reviews. Go to review section." [ref=f4e776] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu00AUVaiAEl5VFkUKuyCyiDTx2HXsJMhCfjW4DU7rJE2UzWg8M46turZjD3HoIj-BxFewYoHEjh9gDR_SFSskUpA4qyOdx706VbL_5cfNz3u1x7okTk686dSVTwcXjYrYOgxYEm3Qezbs8GlnHpsLecq7pH_Yw27YVnxxKc4HSXm-njHwdlJ6DyVZactKW1LacHFnbPj7uj15Y3vOuPasep-y4pKnWe3R1PVsczRwnYVt1T9Xqi9uFVQwnJMQZSwnaYw5Q1ESRwlDPg9qD_AVvk6TdpTUnxc-IDEuioiAXQTsjCATG3dZghy31Sl8wEN2xSggaRwzwqM0AWsJ3N4CBOe0ABmOEs5yQNKEs4RLLw1Pdy1kjoZD25w4I3eMHHfouDYaOhc2suzx6WR01lCqFXjw6fuvrzffrPqTv5W7JxpPJQhhV4GqKksylEVpz3G9_p55ZrZGtVeWoZvZsQNUfWusdljqW-N87ahTov-PrbHcGudbQ_9DlvUDc2lvBidrokfW9buNrEkfK9UPlZDzrOgLQlmW7X8rCctMwKVABQMOjmfzXrfrvc4oyinK4pDmGm-GBUYkRxHVYHMVUU1UeypUj7qy0ixyTQQS6AVUZgpRAAyOJCCLog962CeABrSnUgoJprQZaTgrmjhngabOxs7lylt1578BbBW-yA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWX988R%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_1_rating&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6#customerReviews
+                              - generic [ref=f4e777]:
+                                - generic [ref=f4e778]: "4.1"
+                                - generic [ref=f4e779]: 4.1 out of 5 stars.
+                                - generic [ref=f4e781]: "378"
+                            - link "₹1,699.00" [ref=f4e783] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu00AUVaiAEl5VFkUKuyCyiDTx2HXsJMhCfjW4DU7rJE2UzWg8M46turZjD3HoIj-BxFewYoHEjh9gDR_SFSskUpA4qyOdx706VbL_5cfNz3u1x7okTk686dSVTwcXjYrYOgxYEm3Qezbs8GlnHpsLecq7pH_Yw27YVnxxKc4HSXm-njHwdlJ6DyVZactKW1LacHFnbPj7uj15Y3vOuPasep-y4pKnWe3R1PVsczRwnYVt1T9Xqi9uFVQwnJMQZSwnaYw5Q1ESRwlDPg9qD_AVvk6TdpTUnxc-IDEuioiAXQTsjCATG3dZghy31Sl8wEN2xSggaRwzwqM0AWsJ3N4CBOe0ABmOEs5yQNKEs4RLLw1Pdy1kjoZD25w4I3eMHHfouDYaOhc2suzx6WR01lCqFXjw6fuvrzffrPqTv5W7JxpPJQhhV4GqKksylEVpz3G9_p55ZrZGtVeWoZvZsQNUfWusdljqW-N87ahTov-PrbHcGudbQ_9DlvUDc2lvBidrokfW9buNrEkfK9UPlZDzrOgLQlmW7X8rCctMwKVABQMOjmfzXrfrvc4oyinK4pDmGm-GBUYkRxHVYHMVUU1UeypUj7qy0ixyTQQS6AVUZgpRAAyOJCCLog962CeABrSnUgoJprQZaTgrmjhngabOxs7lylt1578BbBW-yA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWX988R%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_1_price&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                              - generic [ref=f4e785]:
+                                - generic [ref=f4e786]: ₹1,699.00
+                                - generic [aria-hidden] [ref=f4e787]:
+                                  - text: ₹
+                                  - generic [ref=f4e788]:
+                                    - text: 1,699
+                                    - generic [ref=f4e789]: .
+                                  - text: "00"
+                            - generic [ref=f4e790]: "M.R.P: ₹2,999.00"
+                      - listitem [ref=f4e793]:
+                        - generic [ref=f4e795]:
+                          - link [aria-hidden] [ref=f4e796] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkNz-UVrANKYtpZbBwhQYCJub23tvSzOdtrRXwFnwEiY-hSsXJu58Adf6ILNyZSKjiWd1kvPzfTllfPzlx83Pe5XHuiROB95s5spn9kWtJDZOA5pEO_ieDlts1lrE5lKesTbunnaQu-IUXwzFhZ1szzdzCt5Ot95DSVY4WeEkhROWdyaGf6xb0zeW50wqz8r3CS0uWZpVHs1czzJHtussrV71c6n84laBBUU5XsGM5jiNEaMwSuIoodBnQeUBukLXacJFSfV54QMco6KIMDhEwMEIMrF2lybQcRutwgdsRa8oATiNY4pZlCZgI4HbWwCjnBQgQ1HCaA5wmjCaMOml4eluD5qj4dAyp87InUDHHTquBYfOhQV71uRsOhrXlHJJOPn0_dfXm2-96pO_lYcnak8lQRDaiqCqsiQLsigdOa7XPTLHZmNUedUzdDPrO0DV98b6gFDfG-cbR51h_X_sjXBvnO8N_Q8JqydmaO3swQbrUe_63U7WpI-l8ofSirGs6PL8drvl_q3EhxmPtjzhDcHuz_vGYGy_zgjMCcziFck1Vl8VCOIcRkQT6uuIaKLaUQW12ZaVepFrImiCTkBkqmAFCEFTArIo-qCDfAxIQDoqIQJGhNQjDWVFHeU00NT5xLlce-v24jd1qL7f&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWFBJPG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_2_bkgd&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                          - link [ref=f4e798] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkNz-UVrANKYtpZbBwhQYCJub23tvSzOdtrRXwFnwEiY-hSsXJu58Adf6ILNyZSKjiWd1kvPzfTllfPzlx83Pe5XHuiROB95s5spn9kWtJDZOA5pEO_ieDlts1lrE5lKesTbunnaQu-IUXwzFhZ1szzdzCt5Ot95DSVY4WeEkhROWdyaGf6xb0zeW50wqz8r3CS0uWZpVHs1czzJHtussrV71c6n84laBBUU5XsGM5jiNEaMwSuIoodBnQeUBukLXacJFSfV54QMco6KIMDhEwMEIMrF2lybQcRutwgdsRa8oATiNY4pZlCZgI4HbWwCjnBQgQ1HCaA5wmjCaMOml4eluD5qj4dAyp87InUDHHTquBYfOhQV71uRsOhrXlHJJOPn0_dfXm2-96pO_lYcnak8lQRDaiqCqsiQLsigdOa7XPTLHZmNUedUzdDPrO0DV98b6gFDfG-cbR51h_X_sjXBvnO8N_Q8JqydmaO3swQbrUe_63U7WpI-l8ofSirGs6PL8drvl_q3EhxmPtjzhDcHuz_vGYGy_zgjMCcziFck1Vl8VCOIcRkQT6uuIaKLaUQW12ZaVepFrImiCTkBkqmAFCEFTArIo-qCDfAxIQDoqIQJGhNQjDWVFHeU00NT5xLlce-v24jd1qL7f&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWFBJPG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_2_img&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                            - img "Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Bold Black)" [ref=f4e801]
+                          - generic [ref=f4e802]:
+                            - link [aria-hidden] [ref=f4e803] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkNz-UVrANKYtpZbBwhQYCJub23tvSzOdtrRXwFnwEiY-hSsXJu58Adf6ILNyZSKjiWd1kvPzfTllfPzlx83Pe5XHuiROB95s5spn9kWtJDZOA5pEO_ieDlts1lrE5lKesTbunnaQu-IUXwzFhZ1szzdzCt5Ot95DSVY4WeEkhROWdyaGf6xb0zeW50wqz8r3CS0uWZpVHs1czzJHtussrV71c6n84laBBUU5XsGM5jiNEaMwSuIoodBnQeUBukLXacJFSfV54QMco6KIMDhEwMEIMrF2lybQcRutwgdsRa8oATiNY4pZlCZgI4HbWwCjnBQgQ1HCaA5wmjCaMOml4eluD5qj4dAyp87InUDHHTquBYfOhQV71uRsOhrXlHJJOPn0_dfXm2-96pO_lYcnak8lQRDaiqCqsiQLsigdOa7XPTLHZmNUedUzdDPrO0DV98b6gFDfG-cbR51h_X_sjXBvnO8N_Q8JqydmaO3swQbrUe_63U7WpI-l8ofSirGs6PL8drvl_q3EhxmPtjzhDcHuz_vGYGy_zgjMCcziFck1Vl8VCOIcRkQT6uuIaKLaUQW12ZaVepFrImiCTkBkqmAFCEFTArIo-qCDfAxIQDoqIQJGhNQjDWVFHeU00NT5xLlce-v24jd1qL7f&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWFBJPG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_2_bkgd&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                            - link "Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Bold Black)" [ref=f4e805] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkNz-UVrANKYtpZbBwhQYCJub23tvSzOdtrRXwFnwEiY-hSsXJu58Adf6ILNyZSKjiWd1kvPzfTllfPzlx83Pe5XHuiROB95s5spn9kWtJDZOA5pEO_ieDlts1lrE5lKesTbunnaQu-IUXwzFhZ1szzdzCt5Ot95DSVY4WeEkhROWdyaGf6xb0zeW50wqz8r3CS0uWZpVHs1czzJHtussrV71c6n84laBBUU5XsGM5jiNEaMwSuIoodBnQeUBukLXacJFSfV54QMco6KIMDhEwMEIMrF2lybQcRutwgdsRa8oATiNY4pZlCZgI4HbWwCjnBQgQ1HCaA5wmjCaMOml4eluD5qj4dAyp87InUDHHTquBYfOhQV71uRsOhrXlHJJOPn0_dfXm2-96pO_lYcnak8lQRDaiqCqsiQLsigdOa7XPTLHZmNUedUzdDPrO0DV98b6gFDfG-cbR51h_X_sjXBvnO8N_Q8JqydmaO3swQbrUe_63U7WpI-l8ofSirGs6PL8drvl_q3EhxmPtjzhDcHuz_vGYGy_zgjMCcziFck1Vl8VCOIcRkQT6uuIaKLaUQW12ZaVepFrImiCTkBkqmAFCEFTArIo-qCDfAxIQDoqIQJGhNQjDWVFHeU00NT5xLlce-v24jd1qL7f&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWFBJPG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_2_title&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                              - generic [ref=f4e806]:
+                                - generic [ref=f4e807]: Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency, Dual Pairing,BT V5.3 (Bold Black)
+                                - generic [aria-hidden] [ref=f4e808]: Noise Newly Launched Airwave Max 2 Wireless On-Ear Headphones with 50H Playtime, 40mm Drivers - Deep Bass, 3 Preset EQ Modes, 40m/s Low Latency,…
+                            - link "Rated 4.1 out of 5 stars by 378 reviews. Go to review section." [ref=f4e809] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkNz-UVrANKYtpZbBwhQYCJub23tvSzOdtrRXwFnwEiY-hSsXJu58Adf6ILNyZSKjiWd1kvPzfTllfPzlx83Pe5XHuiROB95s5spn9kWtJDZOA5pEO_ieDlts1lrE5lKesTbunnaQu-IUXwzFhZ1szzdzCt5Ot95DSVY4WeEkhROWdyaGf6xb0zeW50wqz8r3CS0uWZpVHs1czzJHtussrV71c6n84laBBUU5XsGM5jiNEaMwSuIoodBnQeUBukLXacJFSfV54QMco6KIMDhEwMEIMrF2lybQcRutwgdsRa8oATiNY4pZlCZgI4HbWwCjnBQgQ1HCaA5wmjCaMOml4eluD5qj4dAyp87InUDHHTquBYfOhQV71uRsOhrXlHJJOPn0_dfXm2-96pO_lYcnak8lQRDaiqCqsiQLsigdOa7XPTLHZmNUedUzdDPrO0DV98b6gFDfG-cbR51h_X_sjXBvnO8N_Q8JqydmaO3swQbrUe_63U7WpI-l8ofSirGs6PL8drvl_q3EhxmPtjzhDcHuz_vGYGy_zgjMCcziFck1Vl8VCOIcRkQT6uuIaKLaUQW12ZaVepFrImiCTkBkqmAFCEFTArIo-qCDfAxIQDoqIQJGhNQjDWVFHeU00NT5xLlce-v24jd1qL7f&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWFBJPG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_2_rating&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6#customerReviews
+                              - generic [ref=f4e810]:
+                                - generic [ref=f4e811]: "4.1"
+                                - generic [ref=f4e812]: 4.1 out of 5 stars.
+                                - generic [ref=f4e814]: "378"
+                            - link "₹1,699.00" [ref=f4e816] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2O0lAYDU7UEf8mLMYEdxhZkNz-UVrANKYtpZbBwhQYCJub23tvSzOdtrRXwFnwEiY-hSsXJu58Adf6ILNyZSKjiWd1kvPzfTllfPzlx83Pe5XHuiROB95s5spn9kWtJDZOA5pEO_ieDlts1lrE5lKesTbunnaQu-IUXwzFhZ1szzdzCt5Ot95DSVY4WeEkhROWdyaGf6xb0zeW50wqz8r3CS0uWZpVHs1czzJHtussrV71c6n84laBBUU5XsGM5jiNEaMwSuIoodBnQeUBukLXacJFSfV54QMco6KIMDhEwMEIMrF2lybQcRutwgdsRa8oATiNY4pZlCZgI4HbWwCjnBQgQ1HCaA5wmjCaMOml4eluD5qj4dAyp87InUDHHTquBYfOhQV71uRsOhrXlHJJOPn0_dfXm2-96pO_lYcnak8lQRDaiqCqsiQLsigdOa7XPTLHZmNUedUzdDPrO0DV98b6gFDfG-cbR51h_X_sjXBvnO8N_Q8JqydmaO3swQbrUe_63U7WpI-l8ofSirGs6PL8drvl_q3EhxmPtjzhDcHuz_vGYGy_zgjMCcziFck1Vl8VCOIcRkQT6uuIaKLaUQW12ZaVepFrImiCTkBkqmAFCEFTArIo-qCDfAxIQDoqIQJGhNQjDWVFHeU00NT5xLlce-v24jd1qL7f&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GFWFBJPG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797073846%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3D7WSIkqRq8X&ref_=sbx__sbtcd2_asin_2_price&pd_rd_w=IX23E&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=koip0&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+                              - generic [ref=f4e818]:
+                                - generic [ref=f4e819]: ₹1,699.00
+                                - generic [aria-hidden] [ref=f4e820]:
+                                  - text: ₹
+                                  - generic [ref=f4e821]:
+                                    - text: 1,699
+                                    - generic [ref=f4e822]: .
+                                  - text: "00"
+                            - generic [ref=f4e823]: "M.R.P: ₹2,999.00"
+            - generic [ref=f4e827]:
+              - heading "More results" [level=2] [ref=f4e831]
+              - generic:
+                - list:
+                  - listitem [ref=f4e832]:
+                    - generic [ref=f4e838]:
+                      - link [aria-hidden] [ref=f4e844] [cursor=pointer]:
+                        - /url: /Wireless-Bluetooth-Headphones-Playtime-Available/dp/B0HSP1C2R3/ref=sr_1_4?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-4
+                      - generic [ref=f4e849]:
+                        - link [ref=f4e851] [cursor=pointer]:
+                          - /url: /Wireless-Bluetooth-Headphones-Playtime-Available/dp/B0HSP1C2R3/ref=sr_1_4?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-4
+                          - heading "Wireless Bluetooth Headphones with 20 Hours Playtime, Hi-Fi Stereo Sound, Foldable Design, Built-in Mic, AUX Support for Mobile, Laptop & PC, Available in" [level=2] [ref=f4e852]
+                        - generic [ref=f4e854]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f4e856] [cursor=pointer]:
+                            - generic [ref=f4e858]: 5.0 out of 5 stars
+                          - link "1 ratings" [ref=f4e860] [cursor=pointer]:
+                            - /url: /Wireless-Bluetooth-Headphones-Playtime-Available/dp/B0HSP1C2R3/ref=sr_1_4?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-4#customerReviews
+                            - text: (1)
+                        - generic [ref=f4e863]:
+                          - generic [ref=f4e864]:
+                            - generic [ref=f4e866]:
+                              - generic [ref=f4e867]: Price, product page
+                              - 'link "₹399 ( ₹39,900 /100 g) M.R.P: ₹999 M.R.P: ₹999" [ref=f4e868] [cursor=pointer]':
+                                - /url: /Wireless-Bluetooth-Headphones-Playtime-Available/dp/B0HSP1C2R3/ref=sr_1_4?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-4
+                                - generic [ref=f4e869]:
+                                  - generic [ref=f4e870]: ₹399
+                                  - generic [aria-hidden] [ref=f4e871]: ₹399
+                                - generic [ref=f4e872]:
+                                  - text: (
+                                  - generic [ref=f4e873]:
+                                    - generic [ref=f4e874]: ₹39,900
+                                    - text: ₹39,900
+                                  - text: /100 g)
+                                - generic [ref=f4e875]: "M.R.P: ₹999"
+                                - generic [ref=f4e876]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e877]:
+                                    - generic [ref=f4e878]: ₹999
+                                    - text: ₹999
+                              - text: (60% off)
+                            - generic [ref=f4e882]:
+                              - generic [ref=f4e883]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e884]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e887]:
+                            - img "Bazaar" [ref=f4e890]
+                            - generic [ref=f4e891]: FREE delivery Fri, 18 Dec
+                          - generic [ref=f4e906] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e907]
+                            - generic [aria-hidden] [ref=f4e908]: Add to cart
+                  - listitem [ref=f4e911]:
+                    - generic [ref=f4e917]:
+                      - link [aria-hidden] [ref=f4e923] [cursor=pointer]:
+                        - /url: /INVICTO-47-Wireless-Bluetooth-Headphones/dp/B0H29V5PRZ/ref=sr_1_5?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-5
+                      - generic [ref=f4e928]:
+                        - link [ref=f4e930] [cursor=pointer]:
+                          - /url: /INVICTO-47-Wireless-Bluetooth-Headphones/dp/B0H29V5PRZ/ref=sr_1_5?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-5
+                          - heading "INVICTO 47 Wireless Bluetooth Headphones Over Ear with Mic (Black)" [level=2] [ref=f4e931]
+                        - generic [ref=f4e932]:
+                          - generic [ref=f4e933]:
+                            - text: "3.2"
+                            - button "3.2 out of 5 stars, rating details" [ref=f4e935] [cursor=pointer]:
+                              - generic [ref=f4e937]: 3.2 out of 5 stars
+                            - link "50 ratings" [ref=f4e939] [cursor=pointer]:
+                              - /url: /INVICTO-47-Wireless-Bluetooth-Headphones/dp/B0H29V5PRZ/ref=sr_1_5?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-5#customerReviews
+                              - text: (50)
+                          - generic [ref=f4e940]: 500+ bought in past month
+                        - generic [ref=f4e943]:
+                          - generic [ref=f4e944]:
+                            - generic [ref=f4e946]:
+                              - generic [ref=f4e947]: Price, product page
+                              - 'link "₹299 M.R.P: ₹899 M.R.P: ₹899" [ref=f4e948] [cursor=pointer]':
+                                - /url: /INVICTO-47-Wireless-Bluetooth-Headphones/dp/B0H29V5PRZ/ref=sr_1_5?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-5
+                                - generic [ref=f4e949]:
+                                  - generic [ref=f4e950]: ₹299
+                                  - generic [aria-hidden] [ref=f4e951]: ₹299
+                                - generic [ref=f4e952]: "M.R.P: ₹899"
+                                - generic [ref=f4e953]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e954]:
+                                    - generic [ref=f4e955]: ₹899
+                                    - text: ₹899
+                              - text: (67% off)
+                            - generic [ref=f4e959]:
+                              - generic [ref=f4e960]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e961]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e964]:
+                            - img "Bazaar" [ref=f4e967]
+                            - generic [ref=f4e968]: FREE delivery Thu, 17 Dec
+                          - generic [ref=f4e983] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e984]
+                            - generic [aria-hidden] [ref=f4e985]: Add to cart
+                  - listitem [ref=f4e988]:
+                    - generic [ref=f4e994]:
+                      - generic [ref=f4e996]:
+                        - generic "Amazon's Choice" [ref=f4e999]:
+                          - group "Amazon's Choice for \"Headphones\"" [ref=f4e1002]:
+                            - generic [ref=f4e1004]: Amazon's Choice
+                        - link [aria-hidden] [ref=f4e1008] [cursor=pointer]:
+                          - /url: /boAt-Bluetooth-Headphones-Wireless-Headphone/dp/B0FC2W8WJM/ref=sr_1_6?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-6
+                      - generic [ref=f4e1013]:
+                        - link [ref=f4e1015] [cursor=pointer]:
+                          - /url: /boAt-Bluetooth-Headphones-Wireless-Headphone/dp/B0FC2W8WJM/ref=sr_1_6?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-6
+                          - heading "boAt Rockerz 411, 40Ms Low Latency, 40Hrs Battery, 40Mm Drivers, ENx Tech, App Support, Bluetooth Headphones, Wireless Over Ear Headphone with Mic (Bold Blue)" [level=2] [ref=f4e1016]
+                        - generic [ref=f4e1017]:
+                          - generic [ref=f4e1018]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=f4e1020] [cursor=pointer]:
+                              - generic [ref=f4e1022]: 4.2 out of 5 stars
+                            - link "29,667 ratings" [ref=f4e1024] [cursor=pointer]:
+                              - /url: /boAt-Bluetooth-Headphones-Wireless-Headphone/dp/B0FC2W8WJM/ref=sr_1_6?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-6#customerReviews
+                              - text: (29.6K)
+                          - generic [ref=f4e1025]: 3K+ bought in past month
+                        - generic [ref=f4e1028]:
+                          - generic [ref=f4e1029]:
+                            - generic [ref=f4e1031]:
+                              - generic [ref=f4e1032]: Price, product page
+                              - 'link "₹1,499 M.R.P: ₹2,999 M.R.P: ₹2,999" [ref=f4e1033] [cursor=pointer]':
+                                - /url: /boAt-Bluetooth-Headphones-Wireless-Headphone/dp/B0FC2W8WJM/ref=sr_1_6?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-6
+                                - generic [ref=f4e1034]:
+                                  - generic [ref=f4e1035]: ₹1,499
+                                  - generic [aria-hidden] [ref=f4e1036]: ₹1,499
+                                - generic [ref=f4e1037]: "M.R.P: ₹2,999"
+                                - generic [ref=f4e1038]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e1039]:
+                                    - generic [ref=f4e1040]: ₹2,999
+                                    - text: ₹2,999
+                              - text: (50% off)
+                            - generic [ref=f4e1044]:
+                              - generic [ref=f4e1045]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e1046]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e1047]: FREE delivery Mon, 14 Dec
+                          - generic [ref=f4e1065] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e1066]
+                            - generic [aria-hidden] [ref=f4e1067]: Add to cart
+                          - group "colours available" [ref=f4e1069]:
+                            - list [ref=f4e1070]:
+                              - generic [ref=f4e1071]:
+                                - listitem:
+                                  - link "Bold Blue":
+                                    - /url: /boAt-Bluetooth-Headphones-Wireless-Headphone/dp/B0FC2W8WJM/ref=cs_sr_dp_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-6
+                                    - generic [ref=f4e1072] [cursor=pointer]
+                              - generic [ref=f4e1074]:
+                                - listitem:
+                                  - link "Active Black":
+                                    - /url: /boAt-Bluetooth-Headphones-Wireless-Headphone/dp/B0FC2Y8XYF/ref=cs_sr_dp_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-6
+                                    - generic [ref=f4e1075] [cursor=pointer]
+                  - listitem [ref=f4e1079]:
+                    - generic [ref=f4e1085]:
+                      - link [aria-hidden] [ref=f4e1091] [cursor=pointer]:
+                        - /url: /boAt-Headphones-Signature-Bluetooth-Interface/dp/B0H1MV5JWS/ref=sr_1_7?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-7
+                      - generic [ref=f4e1096]:
+                        - generic [ref=f4e1097]:
+                          - link [ref=f4e1098] [cursor=pointer]:
+                            - /url: /boAt-Headphones-Signature-Bluetooth-Interface/dp/B0H1MV5JWS/ref=sr_1_7?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-7
+                            - heading "boAt New Launch Rockerz 421 Gen2 Headphones (Black Sabre)" [level=2] [ref=f4e1099]
+                          - generic "Up to 60H Playback, 50mm Drivers, Signature Sound, Easy Access Controls, BEAST™ Mode, Bluetooth v5.4, Type-C Interface" [ref=f4e1101]
+                        - generic [ref=f4e1103]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=f4e1105] [cursor=pointer]:
+                            - generic [ref=f4e1107]: 4.0 out of 5 stars
+                          - link "2,836 ratings" [ref=f4e1109] [cursor=pointer]:
+                            - /url: /boAt-Headphones-Signature-Bluetooth-Interface/dp/B0H1MV5JWS/ref=sr_1_7?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-7#customerReviews
+                            - text: (2.8K)
+                        - generic [ref=f4e1112]:
+                          - generic [ref=f4e1113]:
+                            - link "Limited time deal" [ref=f4e1115] [cursor=pointer]:
+                              - /url: /deals
+                            - generic [ref=f4e1121]:
+                              - generic [ref=f4e1122]: Price, product page
+                              - 'link "₹1,199 M.R.P: ₹2,490 M.R.P: ₹2,490" [ref=f4e1123] [cursor=pointer]':
+                                - /url: /boAt-Headphones-Signature-Bluetooth-Interface/dp/B0H1MV5JWS/ref=sr_1_7?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-7
+                                - generic [ref=f4e1124]:
+                                  - generic [ref=f4e1125]: ₹1,199
+                                  - generic [aria-hidden] [ref=f4e1126]: ₹1,199
+                                - generic [ref=f4e1127]: "M.R.P: ₹2,490"
+                                - generic [ref=f4e1128]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e1129]:
+                                    - generic [ref=f4e1130]: ₹2,490
+                                    - text: ₹2,490
+                              - text: (52% off)
+                            - generic [ref=f4e1134]:
+                              - generic [ref=f4e1135]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e1136]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e1137]: FREE delivery Tue, 15 Dec
+                          - generic [ref=f4e1155] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e1156]
+                            - generic [aria-hidden] [ref=f4e1157]: Add to cart
+                          - group "colours available" [ref=f4e1159]:
+                            - list [ref=f4e1160]:
+                              - generic [ref=f4e1161]:
+                                - listitem:
+                                  - link "Sabre Black":
+                                    - /url: /boAt-Headphones-Signature-Bluetooth-Interface/dp/B0H1MV5JWS/ref=cs_sr_dp_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-7
+                                    - generic [ref=f4e1162] [cursor=pointer]
+                              - generic [ref=f4e1164]:
+                                - listitem:
+                                  - link "Blue":
+                                    - /url: /boAt-Headphones-Signature-Bluetooth-Interface/dp/B0F7LY85KB/ref=cs_sr_dp_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-7
+                                    - generic [ref=f4e1165] [cursor=pointer]
+                              - generic [ref=f4e1167]:
+                                - listitem:
+                                  - link "Blue Bold":
+                                    - /url: /boAt-Headphones-Signature-Bluetooth-Interface/dp/B0H1MPGJPD/ref=cs_sr_dp_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-7
+                                    - generic [ref=f4e1168] [cursor=pointer]
+                              - generic [ref=f4e1170]:
+                                - listitem:
+                                  - link "Green":
+                                    - /url: /boAt-Headphones-Signature-Bluetooth-Interface/dp/B0F7LZ2GW2/ref=cs_sr_dp_4?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-7
+                                    - generic [ref=f4e1171] [cursor=pointer]
+                              - generic [ref=f4e1173]:
+                                - listitem:
+                                  - link "Green Sage":
+                                    - /url: /boAt-Headphones-Signature-Bluetooth-Interface/dp/B0H1MNLV4D/ref=cs_sr_dp_5?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-7
+                                    - generic [ref=f4e1174] [cursor=pointer]
+                  - listitem [ref=f4e1178]:
+                    - generic [ref=f4e1184]:
+                      - generic [ref=f4e1186]:
+                        - group "Best sellerin On-Ear Headphones" [ref=f4e1192]:
+                          - generic "Best seller" [ref=f4e1194]
+                        - link [aria-hidden] [ref=f4e1198] [cursor=pointer]:
+                          - /url: /ZEBRONICS-Wireless-Headphones-Playback-Charging/dp/B09B5CPV71/ref=sr_1_8?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-8
+                      - generic [ref=f4e1203]:
+                        - link [ref=f4e1205] [cursor=pointer]:
+                          - /url: /ZEBRONICS-Wireless-Headphones-Playback-Charging/dp/B09B5CPV71/ref=sr_1_8?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-8
+                          - heading "Zebronics Thunder (2026 Upgrade) Wireless Headphones, BT v6.0, True 60 hrs Playback, 40mm Drivers, ENC, Gaming Mode, Dual Pairing, AUX & microSD, Rapid Charging, Call Function (Sea Green)" [level=2] [ref=f4e1206]
+                        - generic [ref=f4e1207]:
+                          - generic [ref=f4e1208]:
+                            - text: "3.8"
+                            - button "3.8 out of 5 stars, rating details" [ref=f4e1210] [cursor=pointer]:
+                              - generic [ref=f4e1212]: 3.8 out of 5 stars
+                            - link "83,602 ratings" [ref=f4e1214] [cursor=pointer]:
+                              - /url: /ZEBRONICS-Wireless-Headphones-Playback-Charging/dp/B09B5CPV71/ref=sr_1_8?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-8#customerReviews
+                              - text: (83.6K)
+                          - generic [ref=f4e1215]: 1K+ bought in past month
+                        - generic [ref=f4e1218]:
+                          - generic [ref=f4e1219]:
+                            - generic [ref=f4e1221]:
+                              - generic [ref=f4e1222]: Price, product page
+                              - 'link "₹757 M.R.P: ₹1,399 M.R.P: ₹1,399" [ref=f4e1223] [cursor=pointer]':
+                                - /url: /ZEBRONICS-Wireless-Headphones-Playback-Charging/dp/B09B5CPV71/ref=sr_1_8?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-8
+                                - generic [ref=f4e1224]:
+                                  - generic [ref=f4e1225]: ₹757
+                                  - generic [aria-hidden] [ref=f4e1226]: ₹757
+                                - generic [ref=f4e1227]: "M.R.P: ₹1,399"
+                                - generic [ref=f4e1228]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e1229]:
+                                    - generic [ref=f4e1230]: ₹1,399
+                                    - text: ₹1,399
+                              - text: (46% off)
+                            - generic [ref=f4e1234]:
+                              - generic [ref=f4e1235]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e1236]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e1239]:
+                            - generic [ref=f4e1240]: FREE delivery Mon, 14 Dec
+                            - generic [ref=f4e1242]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f4e1257] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e1258]
+                            - generic [aria-hidden] [ref=f4e1259]: Add to cart
+                          - group "colours available" [ref=f4e1261]:
+                            - list [ref=f4e1262]:
+                              - generic [ref=f4e1263]:
+                                - listitem:
+                                  - link "Sea Green":
+                                    - /url: /ZEBRONICS-Wireless-Headphones-Playback-Charging/dp/B09B5CPV71/ref=cs_sr_dp_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-8
+                                    - generic [ref=f4e1264] [cursor=pointer]
+                              - generic [ref=f4e1266]:
+                                - listitem:
+                                  - link "Blue (Zeb-Thunder)":
+                                    - /url: /ZEBRONICS-Wireless-Headphones-Playback-Charging/dp/B07L8JTZ4H/ref=cs_sr_dp_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-8
+                                    - generic [ref=f4e1267] [cursor=pointer]
+                              - generic [ref=f4e1269]:
+                                - listitem:
+                                  - link "Brown (Zeb-Thunder)":
+                                    - /url: /ZEBRONICS-Wireless-Headphones-Playback-Charging/dp/B07L8KV2KC/ref=cs_sr_dp_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-8
+                                    - generic [ref=f4e1270] [cursor=pointer]
+                              - generic [ref=f4e1272]:
+                                - listitem:
+                                  - link "Neon Yellow (Zeb-Thunder)":
+                                    - /url: /ZEBRONICS-Wireless-Headphones-Playback-Charging/dp/B09B9SD1QH/ref=cs_sr_dp_4?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-8
+                                    - generic [ref=f4e1273] [cursor=pointer]
+                              - generic [ref=f4e1275]:
+                                - listitem:
+                                  - link "Red (Zeb-Thunder)":
+                                    - /url: /ZEBRONICS-Wireless-Headphones-Playback-Charging/dp/B07L8LTS3J/ref=cs_sr_dp_5?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-8
+                                    - generic [ref=f4e1276] [cursor=pointer]
+                              - generic [ref=f4e1278]:
+                                - listitem:
+                                  - link "Teal Green (Zeb-Thunder)":
+                                    - /url: /ZEBRONICS-Wireless-Headphones-Playback-Charging/dp/B09B5BS6G4/ref=cs_sr_dp_6?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-8
+                                    - generic [ref=f4e1279] [cursor=pointer]
+                            - link "+1 other color/pattern" [ref=f4e1282] [cursor=pointer]:
+                              - /url: /ZEBRONICS-Wireless-Headphones-Playback-Charging/dp/B09B5CPV71/ref=cs_sr_dp_n?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-8
+                              - text: "+1"
+                  - listitem [ref=f4e1285]:
+                    - generic [ref=f4e1291]:
+                      - link [aria-hidden] [ref=f4e1297] [cursor=pointer]:
+                        - /url: /Launched-Noise-Headphones-Playtime-Latency/dp/B0B1PXM75C/ref=sr_1_9?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-9
+                      - generic [ref=f4e1302]:
+                        - link [ref=f4e1304] [cursor=pointer]:
+                          - /url: /Launched-Noise-Headphones-Playtime-Latency/dp/B0B1PXM75C/ref=sr_1_9?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-9
+                          - heading "Noise Two Wireless On Ear Headphones with 50 Hours Playtime, Low Latency(up to 45ms), 4 Play Modes, Dual Pairing, BT v5.3 (Serene Blue)" [level=2] [ref=f4e1305]
+                        - generic [ref=f4e1306]:
+                          - generic [ref=f4e1307]:
+                            - text: "3.6"
+                            - button "3.6 out of 5 stars, rating details" [ref=f4e1309] [cursor=pointer]:
+                              - generic [ref=f4e1311]: 3.6 out of 5 stars
+                            - link "5,233 ratings" [ref=f4e1313] [cursor=pointer]:
+                              - /url: /Launched-Noise-Headphones-Playtime-Latency/dp/B0B1PXM75C/ref=sr_1_9?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-9#customerReviews
+                              - text: (5.2K)
+                          - generic [ref=f4e1314]: 1K+ bought in past month
+                        - generic [ref=f4e1317]:
+                          - generic [ref=f4e1318]:
+                            - generic [ref=f4e1320]:
+                              - generic [ref=f4e1321]: Price, product page
+                              - 'link "₹1,499 M.R.P: ₹4,999 M.R.P: ₹4,999" [ref=f4e1322] [cursor=pointer]':
+                                - /url: /Launched-Noise-Headphones-Playtime-Latency/dp/B0B1PXM75C/ref=sr_1_9?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-9
+                                - generic [ref=f4e1323]:
+                                  - generic [ref=f4e1324]: ₹1,499
+                                  - generic [aria-hidden] [ref=f4e1325]: ₹1,499
+                                - generic [ref=f4e1326]: "M.R.P: ₹4,999"
+                                - generic [ref=f4e1327]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e1328]:
+                                    - generic [ref=f4e1329]: ₹4,999
+                                    - text: ₹4,999
+                              - text: (70% off)
+                            - generic [ref=f4e1333]:
+                              - generic [ref=f4e1334]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e1335]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e1336]: FREE delivery Mon, 14 Dec
+                          - generic [ref=f4e1354] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e1355]
+                            - generic [aria-hidden] [ref=f4e1356]: Add to cart
+                          - group "colours available" [ref=f4e1358]:
+                            - list [ref=f4e1359]:
+                              - generic [ref=f4e1360]:
+                                - listitem:
+                                  - link "Serene Blue":
+                                    - /url: /Launched-Noise-Headphones-Playtime-Latency/dp/B0B1PXM75C/ref=cs_sr_dp_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-9
+                                    - generic [ref=f4e1361] [cursor=pointer]
+                              - generic [ref=f4e1363]:
+                                - listitem:
+                                  - link "Bold Black":
+                                    - /url: /Launched-Noise-Headphones-Playtime-Latency/dp/B0B1PX62WJ/ref=cs_sr_dp_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-9
+                                    - generic [ref=f4e1364] [cursor=pointer]
+                              - generic [ref=f4e1366]:
+                                - listitem:
+                                  - link "Calm White":
+                                    - /url: /Launched-Noise-Headphones-Playtime-Latency/dp/B0B1PW53LT/ref=cs_sr_dp_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-9
+                                    - generic [ref=f4e1367] [cursor=pointer]
+                  - listitem [ref=f4e1371]:
+                    - generic [ref=f4e1377]:
+                      - link [aria-hidden] [ref=f4e1383] [cursor=pointer]:
+                        - /url: /boAt-Headphones-Technology-Multipoint-Connectivity/dp/B0HKMXV1HX/ref=sr_1_10?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-10
+                      - generic [ref=f4e1388]:
+                        - generic [ref=f4e1389]:
+                          - link [ref=f4e1390] [cursor=pointer]:
+                            - /url: /boAt-Headphones-Technology-Multipoint-Connectivity/dp/B0HKMXV1HX/ref=sr_1_10?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-10
+                            - heading "boAt New Launch Rockerz Plus 435 Bluetooth Headphones (Starry Night)" [level=2] [ref=f4e1391]
+                          - generic "Massive 100 Hours Playback, Dual Mics with AI-ENx™ Technology, BEAST™ Mode, Metallic Finish, and Multipoint Connectivity" [ref=f4e1393]
+                        - generic [ref=f4e1394]:
+                          - generic [ref=f4e1395]:
+                            - text: "3.9"
+                            - button "3.9 out of 5 stars, rating details" [ref=f4e1397] [cursor=pointer]:
+                              - generic [ref=f4e1399]: 3.9 out of 5 stars
+                            - link "143 ratings" [ref=f4e1401] [cursor=pointer]:
+                              - /url: /boAt-Headphones-Technology-Multipoint-Connectivity/dp/B0HKMXV1HX/ref=sr_1_10?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-10#customerReviews
+                              - text: (143)
+                          - generic [ref=f4e1402]: 1K+ bought in past month
+                        - generic [ref=f4e1405]:
+                          - generic [ref=f4e1406]:
+                            - generic [ref=f4e1408]:
+                              - generic [ref=f4e1409]: Price, product page
+                              - 'link "₹1,598 M.R.P: ₹2,490 M.R.P: ₹2,490" [ref=f4e1410] [cursor=pointer]':
+                                - /url: /boAt-Headphones-Technology-Multipoint-Connectivity/dp/B0HKMXV1HX/ref=sr_1_10?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-10
+                                - generic [ref=f4e1411]:
+                                  - generic [ref=f4e1412]: ₹1,598
+                                  - generic [aria-hidden] [ref=f4e1413]: ₹1,598
+                                - generic [ref=f4e1414]: "M.R.P: ₹2,490"
+                                - generic [ref=f4e1415]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e1416]:
+                                    - generic [ref=f4e1417]: ₹2,490
+                                    - text: ₹2,490
+                              - text: (36% off)
+                            - generic [ref=f4e1421]:
+                              - generic [ref=f4e1422]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e1423]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e1426]:
+                            - generic [ref=f4e1427]: FREE delivery Mon, 14 Dec
+                            - generic [ref=f4e1429]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f4e1444] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e1445]
+                            - generic [aria-hidden] [ref=f4e1446]: Add to cart
+                          - group "colours available" [ref=f4e1448]:
+                            - list [ref=f4e1449]:
+                              - generic [ref=f4e1450]:
+                                - listitem:
+                                  - link "Starry Night":
+                                    - /url: /boAt-Headphones-Technology-Multipoint-Connectivity/dp/B0HKMXV1HX/ref=cs_sr_dp_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-10
+                                    - generic [ref=f4e1451] [cursor=pointer]
+                              - generic [ref=f4e1453]:
+                                - listitem:
+                                  - link "Champagne Beige":
+                                    - /url: /boAt-Headphones-Technology-Multipoint-Connectivity/dp/B0HKMW9J4B/ref=cs_sr_dp_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-10
+                                    - generic [ref=f4e1454] [cursor=pointer]
+                              - generic [ref=f4e1456]:
+                                - listitem:
+                                  - link "Iris Black":
+                                    - /url: /boAt-Headphones-Technology-Multipoint-Connectivity/dp/B0HKN78HF5/ref=cs_sr_dp_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-10
+                                    - generic [ref=f4e1457] [cursor=pointer]
+                  - listitem [ref=f4e1461]:
+                    - generic [ref=f4e1467]:
+                      - link [aria-hidden] [ref=f4e1473] [cursor=pointer]:
+                        - /url: /BassHeads-Earphones-Signature-Microphone-Assistant/dp/B0G48KWP3C/ref=sr_1_11?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-11
+                      - generic [ref=f4e1478]:
+                        - link [ref=f4e1480] [cursor=pointer]:
+                          - /url: /BassHeads-Earphones-Signature-Microphone-Assistant/dp/B0G48KWP3C/ref=sr_1_11?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-11
+                          - heading "boAt BassHeads 210 Wired Earphones with 10mm Drivers, Signature Sound, in-Line Microphone, 3.5mm Jack, Voice Assistant & 120cm Cable (Active Black)" [level=2] [ref=f4e1481]
+                        - generic [ref=f4e1482]:
+                          - generic [ref=f4e1483]:
+                            - text: "4.0"
+                            - button "4.0 out of 5 stars, rating details" [ref=f4e1485] [cursor=pointer]:
+                              - generic [ref=f4e1487]: 4.0 out of 5 stars
+                            - link "123,305 ratings" [ref=f4e1489] [cursor=pointer]:
+                              - /url: /BassHeads-Earphones-Signature-Microphone-Assistant/dp/B0G48KWP3C/ref=sr_1_11?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-11#customerReviews
+                              - text: (1.2L)
+                          - generic [ref=f4e1490]: 5K+ bought in past month
+                        - generic [ref=f4e1493]:
+                          - generic [ref=f4e1494]:
+                            - generic [ref=f4e1496]:
+                              - generic [ref=f4e1497]: Price, product page
+                              - 'link "₹299 M.R.P: ₹599 M.R.P: ₹599" [ref=f4e1498] [cursor=pointer]':
+                                - /url: /BassHeads-Earphones-Signature-Microphone-Assistant/dp/B0G48KWP3C/ref=sr_1_11?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-11
+                                - generic [ref=f4e1499]:
+                                  - generic [ref=f4e1500]: ₹299
+                                  - generic [aria-hidden] [ref=f4e1501]: ₹299
+                                - generic [ref=f4e1502]: "M.R.P: ₹599"
+                                - generic [ref=f4e1503]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e1504]:
+                                    - generic [ref=f4e1505]: ₹599
+                                    - text: ₹599
+                              - text: (50% off)
+                            - generic [ref=f4e1509]:
+                              - generic [ref=f4e1510]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e1511]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e1514]:
+                            - generic [ref=f4e1515]: FREE delivery Mon, 14 Dec on ₹499 of items shipped by Amazon
+                            - generic [ref=f4e1517]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f4e1532] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e1533]
+                            - generic [aria-hidden] [ref=f4e1534]: Add to cart
+                          - group "colours available" [ref=f4e1536]:
+                            - list [ref=f4e1537]:
+                              - generic [ref=f4e1538]:
+                                - listitem:
+                                  - link "Dark Grey":
+                                    - /url: /BassHeads-Earphones-Signature-Microphone-Assistant/dp/B0G48KWP3C/ref=cs_sr_dp_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-11
+                                    - generic [ref=f4e1539] [cursor=pointer]
+                              - generic [ref=f4e1541]:
+                                - listitem:
+                                  - link "Active Grey":
+                                    - /url: /BassHeads-Earphones-Signature-Microphone-Assistant/dp/B0FM38BDD1/ref=cs_sr_dp_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-11
+                                    - generic [ref=f4e1542] [cursor=pointer]
+                              - generic [ref=f4e1544]:
+                                - listitem:
+                                  - link "Active White":
+                                    - /url: /BassHeads-Earphones-Signature-Microphone-Assistant/dp/B0FM382T4S/ref=cs_sr_dp_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-11
+                                    - generic [ref=f4e1545] [cursor=pointer]
+                              - generic [ref=f4e1547]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /BassHeads-Earphones-Signature-Microphone-Assistant/dp/B01M9C51T9/ref=cs_sr_dp_4?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-11
+                                    - generic [ref=f4e1548] [cursor=pointer]
+                              - generic [ref=f4e1550]:
+                                - listitem:
+                                  - link "Jet Black":
+                                    - /url: /BassHeads-Earphones-Signature-Microphone-Assistant/dp/B0FM3C88PL/ref=cs_sr_dp_5?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-11
+                                    - generic [ref=f4e1551] [cursor=pointer]
+                              - generic [ref=f4e1553]:
+                                - listitem:
+                                  - link "Off White Orange":
+                                    - /url: /BassHeads-Earphones-Signature-Microphone-Assistant/dp/B0FHHFY22M/ref=cs_sr_dp_6?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-11
+                                    - generic [ref=f4e1554] [cursor=pointer]
+                            - link "+1 other color/pattern" [ref=f4e1557] [cursor=pointer]:
+                              - /url: /BassHeads-Earphones-Signature-Microphone-Assistant/dp/B0G48KWP3C/ref=cs_sr_dp_n?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-11
+                              - text: "+1"
+            - generic [ref=f4e1567]:
+              - link "Sponsored video; click to navigate to featured product page. Noise Airwave Max 6 Wireless Bluetooth Headphones (2026 Launch), Hi-Res LDAC Audio, Adaptive ANC 45dB, 120H Battery, Low Latency 80ms, Deep Bass, Over-Ear Noise Cancelling Headphones (Carbon Black)" [ref=f4e1571] [cursor=pointer]:
+                - /url: https://aax-eu-zaz.amazon.in/x/c/JObI5Hb9daxVN3zU7x8hgtgAAAGiafLC7goAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICCzja2q/clv1c_ek-YBPHXUsbWHn2mJrYc8xPAyU13f0M_VeFHG6WWO6P3BvavjN-r8tuoQumm6kfZW8fp3SRSZLho_UBmq8HkYHnvTLX6J8WGul0HxXsPBqYN3ZX66LDAOTA01wmZJHA2x6h6bgbNPmOVDwzmpslrllr0lrhlsfXol9gQTzYnQowOR1uFXkCj2bwFvfK6ERZcn_7Z_KliHU09PJTddcvFbWSITW8TTWx8tOwmuCgqigyVs_h1uPv_3xT7pMk84hjbLowwKEepZ1Ac2jdeGiKsD3DvTIY9lX4RWcZJ-WxHD84_j23xDega7KzgJ2V5-Km5f2itnzSCdzE-xKHDKKIhs1m334QV7000gu2aAKwo_0rW7YNn-klwVp_iJkuZMyvaF0jc3_L0vamcYBWJJ--Z6dooj3oVdVFinx7tuAI-pNzfVKTVto7b9ZB30nN1C70B6gc6PbsIkNUo-h2nqW2TfqomfQ_acjySV47qdERh0rGcX6OlYTMgr-_ovnMkX6CVuGtBoZBoRqPVgI46B0ei-jAs8zStT1oqZty86fbn6PXfaVdHKONtHL5FMZqk9byMzKJlMAUJIIkbndtmgy-JFHblN9HF6NgDv9wFW6THN-tpNMfcLAM4oouE7_bnVEQ0L-SmD-K5nSrCJSvssv5y6gNJwgLa6tQxHzx0TkMGnU2Z6kZk1Zgpww8jkgEDtxkZ-2SPFk6L-sPaUjWP8Ma6r-I3s6mUv8XW7d8FQzv35Rt58WaswQfS0U4NNDsK-mjfxacgbEPyAzb85fo2zM3u5NWixdk20qAcL0Zhv-hJB408Ir_axLuAB5WVemW-wYE7QApuFg2MKpk7Omb9exzaGCkPeugYVTnuzPfoEP3Kc1dcm-P2xgOyYkqk7-ILaetb9_AiEEfUaW_yRhgjxAuss93FtOFYfuxmeu0vmg3PatAKkdERK-X_ArLFUWpiGDrK9ESrmC_lxrQdQA0jfFOmDrz9rJ5rjODwPTxAXyw0LzwO7SyAT4qnyjdPtWdyHYjIgEe9K1STK5IoKPou0yhw04AqH98BCvdMPzEMnT682m5tvBdtuQoYAnggaBOcrTb50c1KQHbqhbF9cvBSmDxf-PZRYiJuam3fTj8BqxJnoO7IVmjS52-qhtTfYoGwWxiU2Gbu28aZkDD3i5jX4_tWfxtQ30BPEvuYUZgmCbDbECJ2LfZVF0ygQvulfIy-Vqzi3QS8POoS0cZf8pwBttrgTtfk8F4wnAFSJrIVHpOjE0n9R2vWb8P5_fIt9uwG7w-Kr82XP0a6kIDyHqS6rp6i76Ik5MNjqzMlBS0_Y8x2mMWG_Ws9k6jB8KHycD-F7HlDxBOxuuHysHeQtzUPRRMq8vltgHljcJxY_xHMjv5hyK7zHnl3Zj9El16lSx2_rmv09HnuaTvruMKD50ypd9w8PDU71GCBOzI59Tdxif2POduOAynUybpArl0NEAZelx3mgPj_OT8s93N3mO6YAb41AL1WER2UKRK8BLSZKZszT9ZDozcRw1j8zx1PoPYzYR5dgSml1rNYrbgkD_mbGMZ9ofvXSbI0PvVPURy9uqKv_hxQ9zZCoy6otGSrAi62xQ88tAH93jwYIb2NWItFsUyosR4PNbcadURFxDqSRSesOY-3HFp86IDsNyHnBtn3zMfvEDFtcVd-nRduMqp5grDWSCQBIbyDCicRKoTrAiuSxNhs43orNCL7QcQ/https://www.amazon.in/dp/B0FS1XYCGF?aref=X3MgzPMfC4&pd_rd_i=B0FS1XYCGF&pf_rd_p=99dedbe4-593f-43df-83ad-e695f25cb916&pd_rd_wg=koip0&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_w=pYiWH&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6
+              - generic [ref=f4e1581]:
+                - link [aria-hidden] [ref=f4e1587] [cursor=pointer]:
+                  - /url: https://aax-eu-zaz.amazon.in/x/c/JObI5Hb9daxVN3zU7x8hgtgAAAGiafLC7goAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICCzja2q/clv1c_ek-YBPHXUsbWHn2mJrYc8xPAyU13f0M_VeFHG6WWO6P3BvavjN-r8tuoQumm6kfZW8fp3SRSZLho_UBmq8HkYHnvTLX6J8WGul0HxXsPBqYN3ZX66LDAOTA01wmZJHA2x6h6bgbNPmOVDwzmpslrllr0lrhlsfXol9gQTzYnQowOR1uFXkCj2bwFvfK6ERZcn_7Z_KliHU09PJTddcvFbWSITW8TTWx8tOwmuCgqigyVs_h1uPv_3xT7pMk84hjbLowwKEepZ1Ac2jdeGiKsD3DvTIY9lX4RWcZJ-WxHD84_j23xDega7KzgJ2V5-Km5f2itnzSCdzE-xKHDKKIhs1m334QV7000gu2aAKwo_0rW7YNn-klwVp_iJkuZMyvaF0jc3_L0vamcYBWJJ--Z6dooj3oVdVFinx7tuAI-pNzfVKTVto7b9ZB30nN1C70B6gc6PbsIkNUo-h2nqW2TfqomfQ_acjySV47qdERh0rGcX6OlYTMgr-_ovnMkX6CVuGtBoZBoRqPVgI46B0ei-jAs8zStT1oqZty86fbn6PXfaVdHKONtHL5FMZqk9byMzKJlMAUJIIkbndtmgy-JFHblN9HF6NgDv9wFW6THN-tpNMfcLAM4oouE7_bnVEQ0L-SmD-K5nSrCJSvssv5y6gNJwgLa6tQxHzx0TkMGnU2Z6kZk1Zgpww8jkgEDtxkZ-2SPFk6L-sPaUjWP8Ma6r-I3s6mUv8XW7d8FQzv35Rt58WaswQfS0U4NNDsK-mjfxacgbEPyAzb85fo2zM3u5NWixdk20qAcL0Zhv-hJB408Ir_axLuAB5WVemW-wYE7QApuFg2MKpk7Omb9exzaGCkPeugYVTnuzPfoEP3Kc1dcm-P2xgOyYkqk7-ILaetb9_AiEEfUaW_yRhgjxAuss93FtOFYfuxmeu0vmg3PatAKkdERK-X_ArLFUWpiGDrK9ESrmC_lxrQdQA0jfFOmDrz9rJ5rjODwPTxAXyw0LzwO7SyAT4qnyjdPtWdyHYjIgEe9K1STK5IoKPou0yhw04AqH98BCvdMPzEMnT682m5tvBdtuQoYAnggaBOcrTb50c1KQHbqhbF9cvBSmDxf-PZRYiJuam3fTj8BqxJnoO7IVmjS52-qhtTfYoGwWxiU2Gbu28aZkDD3i5jX4_tWfxtQ30BPEvuYUZgmCbDbECJ2LfZVF0ygQvulfIy-Vqzi3QS8POoS0cZf8pwBttrgTtfk8F4wnAFSJrIVHpOjE0n9R2vWb8P5_fIt9uwG7w-Kr82XP0a6kIDyHqS6rp6i76Ik5MNjqzMlBS0_Y8x2mMWG_Ws9k6jB8KHycD-F7HlDxBOxuuHysHeQtzUPRRMq8vltgHljcJxY_xHMjv5hyK7zHnl3Zj9El16lSx2_rmv09HnuaTvruMKD50ypd9w8PDU71GCBOzI59Tdxif2POduOAynUybpArl0NEAZelx3mgPj_OT8s93N3mO6YAb41AL1WER2UKRK8BLSZKZszT9ZDozcRw1j8zx1PoPYzYR5dgSml1rNYrbgkD_mbGMZ9ofvXSbI0PvVPURy9uqKv_hxQ9zZCoy6otGSrAi62xQ88tAH93jwYIb2NWItFsUyosR4PNbcadURFxDqSRSesOY-3HFp86IDsNyHnBtn3zMfvEDFtcVd-nRduMqp5grDWSCQBIbyDCicRKoTrAiuSxNhs43orNCL7QcQ/https://www.amazon.in/Noise-Wireless-Bluetooth-Headphones-Cancelling/dp/B0FS1XYCGF/ref=sxin_25_sbv_search_btf?aref=X3MgzPMfC4&content-id=amzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916%3Aamzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916&crid=1DHC1KDRJC2G5&cv_ct_cx=Headphones&keywords=Headphones&pd_rd_i=B0FS1XYCGF&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6&pd_rd_w=pYiWH&pd_rd_wg=koip0&pf_rd_p=99dedbe4-593f-43df-83ad-e695f25cb916&pf_rd_r=N0CVYRS90GWSMP4HXVMP&qid=1797073846&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=headphones%2Caps%2C240&sr=1-1-9131241a-a358-4619-a7b8-0f5a65d91d81
+                - generic [ref=f4e1592]:
+                  - generic [ref=f4e1593]:
+                    - generic [ref=f4e1594]: Sponsored
+                    - link [ref=f4e1598] [cursor=pointer]:
+                      - /url: https://aax-eu-zaz.amazon.in/x/c/JObI5Hb9daxVN3zU7x8hgtgAAAGiafLC7goAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICCzja2q/clv1c_ek-YBPHXUsbWHn2mJrYc8xPAyU13f0M_VeFHG6WWO6P3BvavjN-r8tuoQumm6kfZW8fp3SRSZLho_UBmq8HkYHnvTLX6J8WGul0HxXsPBqYN3ZX66LDAOTA01wmZJHA2x6h6bgbNPmOVDwzmpslrllr0lrhlsfXol9gQTzYnQowOR1uFXkCj2bwFvfK6ERZcn_7Z_KliHU09PJTddcvFbWSITW8TTWx8tOwmuCgqigyVs_h1uPv_3xT7pMk84hjbLowwKEepZ1Ac2jdeGiKsD3DvTIY9lX4RWcZJ-WxHD84_j23xDega7KzgJ2V5-Km5f2itnzSCdzE-xKHDKKIhs1m334QV7000gu2aAKwo_0rW7YNn-klwVp_iJkuZMyvaF0jc3_L0vamcYBWJJ--Z6dooj3oVdVFinx7tuAI-pNzfVKTVto7b9ZB30nN1C70B6gc6PbsIkNUo-h2nqW2TfqomfQ_acjySV47qdERh0rGcX6OlYTMgr-_ovnMkX6CVuGtBoZBoRqPVgI46B0ei-jAs8zStT1oqZty86fbn6PXfaVdHKONtHL5FMZqk9byMzKJlMAUJIIkbndtmgy-JFHblN9HF6NgDv9wFW6THN-tpNMfcLAM4oouE7_bnVEQ0L-SmD-K5nSrCJSvssv5y6gNJwgLa6tQxHzx0TkMGnU2Z6kZk1Zgpww8jkgEDtxkZ-2SPFk6L-sPaUjWP8Ma6r-I3s6mUv8XW7d8FQzv35Rt58WaswQfS0U4NNDsK-mjfxacgbEPyAzb85fo2zM3u5NWixdk20qAcL0Zhv-hJB408Ir_axLuAB5WVemW-wYE7QApuFg2MKpk7Omb9exzaGCkPeugYVTnuzPfoEP3Kc1dcm-P2xgOyYkqk7-ILaetb9_AiEEfUaW_yRhgjxAuss93FtOFYfuxmeu0vmg3PatAKkdERK-X_ArLFUWpiGDrK9ESrmC_lxrQdQA0jfFOmDrz9rJ5rjODwPTxAXyw0LzwO7SyAT4qnyjdPtWdyHYjIgEe9K1STK5IoKPou0yhw04AqH98BCvdMPzEMnT682m5tvBdtuQoYAnggaBOcrTb50c1KQHbqhbF9cvBSmDxf-PZRYiJuam3fTj8BqxJnoO7IVmjS52-qhtTfYoGwWxiU2Gbu28aZkDD3i5jX4_tWfxtQ30BPEvuYUZgmCbDbECJ2LfZVF0ygQvulfIy-Vqzi3QS8POoS0cZf8pwBttrgTtfk8F4wnAFSJrIVHpOjE0n9R2vWb8P5_fIt9uwG7w-Kr82XP0a6kIDyHqS6rp6i76Ik5MNjqzMlBS0_Y8x2mMWG_Ws9k6jB8KHycD-F7HlDxBOxuuHysHeQtzUPRRMq8vltgHljcJxY_xHMjv5hyK7zHnl3Zj9El16lSx2_rmv09HnuaTvruMKD50ypd9w8PDU71GCBOzI59Tdxif2POduOAynUybpArl0NEAZelx3mgPj_OT8s93N3mO6YAb41AL1WER2UKRK8BLSZKZszT9ZDozcRw1j8zx1PoPYzYR5dgSml1rNYrbgkD_mbGMZ9ofvXSbI0PvVPURy9uqKv_hxQ9zZCoy6otGSrAi62xQ88tAH93jwYIb2NWItFsUyosR4PNbcadURFxDqSRSesOY-3HFp86IDsNyHnBtn3zMfvEDFtcVd-nRduMqp5grDWSCQBIbyDCicRKoTrAiuSxNhs43orNCL7QcQ/https://www.amazon.in/Noise-Wireless-Bluetooth-Headphones-Cancelling/dp/B0FS1XYCGF/ref=sxin_25_sbv_search_btf?aref=X3MgzPMfC4&content-id=amzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916%3Aamzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916&crid=1DHC1KDRJC2G5&cv_ct_cx=Headphones&keywords=Headphones&pd_rd_i=B0FS1XYCGF&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6&pd_rd_w=pYiWH&pd_rd_wg=koip0&pf_rd_p=99dedbe4-593f-43df-83ad-e695f25cb916&pf_rd_r=N0CVYRS90GWSMP4HXVMP&qid=1797073846&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=headphones%2Caps%2C240&sr=1-1-9131241a-a358-4619-a7b8-0f5a65d91d81
+                      - heading "Noise Airwave Max 6 Wireless Bluetooth Headphones (2026 Launch), Hi-Res LDAC Audio, Adaptive ANC 45dB, 120H Battery, Low Latency 80ms, Deep Bass, Over-Ear Noise Cancelling Headphones (Carbon Black)" [level=2] [ref=f4e1599]
+                  - generic [ref=f4e1600]:
+                    - generic [ref=f4e1601]:
+                      - text: "4.0"
+                      - button "4.0 out of 5 stars, rating details" [ref=f4e1603] [cursor=pointer]:
+                        - generic [ref=f4e1605]: 4.0 out of 5 stars
+                      - link "149 ratings" [ref=f4e1607] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JObI5Hb9daxVN3zU7x8hgtgAAAGiafLC7goAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICCzja2q/clv1c_ek-YBPHXUsbWHn2mJrYc8xPAyU13f0M_VeFHG6WWO6P3BvavjN-r8tuoQumm6kfZW8fp3SRSZLho_UBmq8HkYHnvTLX6J8WGul0HxXsPBqYN3ZX66LDAOTA01wmZJHA2x6h6bgbNPmOVDwzmpslrllr0lrhlsfXol9gQTzYnQowOR1uFXkCj2bwFvfK6ERZcn_7Z_KliHU09PJTddcvFbWSITW8TTWx8tOwmuCgqigyVs_h1uPv_3xT7pMk84hjbLowwKEepZ1Ac2jdeGiKsD3DvTIY9lX4RWcZJ-WxHD84_j23xDega7KzgJ2V5-Km5f2itnzSCdzE-xKHDKKIhs1m334QV7000gu2aAKwo_0rW7YNn-klwVp_iJkuZMyvaF0jc3_L0vamcYBWJJ--Z6dooj3oVdVFinx7tuAI-pNzfVKTVto7b9ZB30nN1C70B6gc6PbsIkNUo-h2nqW2TfqomfQ_acjySV47qdERh0rGcX6OlYTMgr-_ovnMkX6CVuGtBoZBoRqPVgI46B0ei-jAs8zStT1oqZty86fbn6PXfaVdHKONtHL5FMZqk9byMzKJlMAUJIIkbndtmgy-JFHblN9HF6NgDv9wFW6THN-tpNMfcLAM4oouE7_bnVEQ0L-SmD-K5nSrCJSvssv5y6gNJwgLa6tQxHzx0TkMGnU2Z6kZk1Zgpww8jkgEDtxkZ-2SPFk6L-sPaUjWP8Ma6r-I3s6mUv8XW7d8FQzv35Rt58WaswQfS0U4NNDsK-mjfxacgbEPyAzb85fo2zM3u5NWixdk20qAcL0Zhv-hJB408Ir_axLuAB5WVemW-wYE7QApuFg2MKpk7Omb9exzaGCkPeugYVTnuzPfoEP3Kc1dcm-P2xgOyYkqk7-ILaetb9_AiEEfUaW_yRhgjxAuss93FtOFYfuxmeu0vmg3PatAKkdERK-X_ArLFUWpiGDrK9ESrmC_lxrQdQA0jfFOmDrz9rJ5rjODwPTxAXyw0LzwO7SyAT4qnyjdPtWdyHYjIgEe9K1STK5IoKPou0yhw04AqH98BCvdMPzEMnT682m5tvBdtuQoYAnggaBOcrTb50c1KQHbqhbF9cvBSmDxf-PZRYiJuam3fTj8BqxJnoO7IVmjS52-qhtTfYoGwWxiU2Gbu28aZkDD3i5jX4_tWfxtQ30BPEvuYUZgmCbDbECJ2LfZVF0ygQvulfIy-Vqzi3QS8POoS0cZf8pwBttrgTtfk8F4wnAFSJrIVHpOjE0n9R2vWb8P5_fIt9uwG7w-Kr82XP0a6kIDyHqS6rp6i76Ik5MNjqzMlBS0_Y8x2mMWG_Ws9k6jB8KHycD-F7HlDxBOxuuHysHeQtzUPRRMq8vltgHljcJxY_xHMjv5hyK7zHnl3Zj9El16lSx2_rmv09HnuaTvruMKD50ypd9w8PDU71GCBOzI59Tdxif2POduOAynUybpArl0NEAZelx3mgPj_OT8s93N3mO6YAb41AL1WER2UKRK8BLSZKZszT9ZDozcRw1j8zx1PoPYzYR5dgSml1rNYrbgkD_mbGMZ9ofvXSbI0PvVPURy9uqKv_hxQ9zZCoy6otGSrAi62xQ88tAH93jwYIb2NWItFsUyosR4PNbcadURFxDqSRSesOY-3HFp86IDsNyHnBtn3zMfvEDFtcVd-nRduMqp5grDWSCQBIbyDCicRKoTrAiuSxNhs43orNCL7QcQ/https://www.amazon.in/Noise-Wireless-Bluetooth-Headphones-Cancelling/dp/B0FS1XYCGF/ref=sxin_25_sbv_search_btf?aref=X3MgzPMfC4&content-id=amzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916%3Aamzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916&crid=1DHC1KDRJC2G5&cv_ct_cx=Headphones&keywords=Headphones&pd_rd_i=B0FS1XYCGF&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6&pd_rd_w=pYiWH&pd_rd_wg=koip0&pf_rd_p=99dedbe4-593f-43df-83ad-e695f25cb916&pf_rd_r=N0CVYRS90GWSMP4HXVMP&qid=1797073846&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=headphones%2Caps%2C240&sr=1-1-9131241a-a358-4619-a7b8-0f5a65d91d81#customerReviews
+                        - text: (149)
+                    - generic [ref=f4e1608]: 200+ bought in past month
+                  - generic [ref=f4e1611]:
+                    - generic [ref=f4e1614]:
+                      - generic [ref=f4e1615]: Price, product page
+                      - 'link "₹5,499 M.R.P: ₹6,999 M.R.P: ₹6,999" [ref=f4e1616] [cursor=pointer]':
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JObI5Hb9daxVN3zU7x8hgtgAAAGiafLC7goAAAH2AQBvbm9fdHhuX2JpZDUgICBvbm9fdHhuX2ltcDEgICCzja2q/clv1c_ek-YBPHXUsbWHn2mJrYc8xPAyU13f0M_VeFHG6WWO6P3BvavjN-r8tuoQumm6kfZW8fp3SRSZLho_UBmq8HkYHnvTLX6J8WGul0HxXsPBqYN3ZX66LDAOTA01wmZJHA2x6h6bgbNPmOVDwzmpslrllr0lrhlsfXol9gQTzYnQowOR1uFXkCj2bwFvfK6ERZcn_7Z_KliHU09PJTddcvFbWSITW8TTWx8tOwmuCgqigyVs_h1uPv_3xT7pMk84hjbLowwKEepZ1Ac2jdeGiKsD3DvTIY9lX4RWcZJ-WxHD84_j23xDega7KzgJ2V5-Km5f2itnzSCdzE-xKHDKKIhs1m334QV7000gu2aAKwo_0rW7YNn-klwVp_iJkuZMyvaF0jc3_L0vamcYBWJJ--Z6dooj3oVdVFinx7tuAI-pNzfVKTVto7b9ZB30nN1C70B6gc6PbsIkNUo-h2nqW2TfqomfQ_acjySV47qdERh0rGcX6OlYTMgr-_ovnMkX6CVuGtBoZBoRqPVgI46B0ei-jAs8zStT1oqZty86fbn6PXfaVdHKONtHL5FMZqk9byMzKJlMAUJIIkbndtmgy-JFHblN9HF6NgDv9wFW6THN-tpNMfcLAM4oouE7_bnVEQ0L-SmD-K5nSrCJSvssv5y6gNJwgLa6tQxHzx0TkMGnU2Z6kZk1Zgpww8jkgEDtxkZ-2SPFk6L-sPaUjWP8Ma6r-I3s6mUv8XW7d8FQzv35Rt58WaswQfS0U4NNDsK-mjfxacgbEPyAzb85fo2zM3u5NWixdk20qAcL0Zhv-hJB408Ir_axLuAB5WVemW-wYE7QApuFg2MKpk7Omb9exzaGCkPeugYVTnuzPfoEP3Kc1dcm-P2xgOyYkqk7-ILaetb9_AiEEfUaW_yRhgjxAuss93FtOFYfuxmeu0vmg3PatAKkdERK-X_ArLFUWpiGDrK9ESrmC_lxrQdQA0jfFOmDrz9rJ5rjODwPTxAXyw0LzwO7SyAT4qnyjdPtWdyHYjIgEe9K1STK5IoKPou0yhw04AqH98BCvdMPzEMnT682m5tvBdtuQoYAnggaBOcrTb50c1KQHbqhbF9cvBSmDxf-PZRYiJuam3fTj8BqxJnoO7IVmjS52-qhtTfYoGwWxiU2Gbu28aZkDD3i5jX4_tWfxtQ30BPEvuYUZgmCbDbECJ2LfZVF0ygQvulfIy-Vqzi3QS8POoS0cZf8pwBttrgTtfk8F4wnAFSJrIVHpOjE0n9R2vWb8P5_fIt9uwG7w-Kr82XP0a6kIDyHqS6rp6i76Ik5MNjqzMlBS0_Y8x2mMWG_Ws9k6jB8KHycD-F7HlDxBOxuuHysHeQtzUPRRMq8vltgHljcJxY_xHMjv5hyK7zHnl3Zj9El16lSx2_rmv09HnuaTvruMKD50ypd9w8PDU71GCBOzI59Tdxif2POduOAynUybpArl0NEAZelx3mgPj_OT8s93N3mO6YAb41AL1WER2UKRK8BLSZKZszT9ZDozcRw1j8zx1PoPYzYR5dgSml1rNYrbgkD_mbGMZ9ofvXSbI0PvVPURy9uqKv_hxQ9zZCoy6otGSrAi62xQ88tAH93jwYIb2NWItFsUyosR4PNbcadURFxDqSRSesOY-3HFp86IDsNyHnBtn3zMfvEDFtcVd-nRduMqp5grDWSCQBIbyDCicRKoTrAiuSxNhs43orNCL7QcQ/https://www.amazon.in/Noise-Wireless-Bluetooth-Headphones-Cancelling/dp/B0FS1XYCGF/ref=sxin_25_sbv_search_btf?aref=X3MgzPMfC4&content-id=amzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916%3Aamzn1.sym.99dedbe4-593f-43df-83ad-e695f25cb916&crid=1DHC1KDRJC2G5&cv_ct_cx=Headphones&keywords=Headphones&pd_rd_i=B0FS1XYCGF&pd_rd_r=9003df4e-8f89-44c7-831d-4e9b13f40bf6&pd_rd_w=pYiWH&pd_rd_wg=koip0&pf_rd_p=99dedbe4-593f-43df-83ad-e695f25cb916&pf_rd_r=N0CVYRS90GWSMP4HXVMP&qid=1797073846&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=headphones%2Caps%2C240&sr=1-1-9131241a-a358-4619-a7b8-0f5a65d91d81
+                        - generic [ref=f4e1617]:
+                          - generic [ref=f4e1618]: ₹5,499
+                          - generic [aria-hidden] [ref=f4e1619]: ₹5,499
+                        - generic [ref=f4e1620]: "M.R.P: ₹6,999"
+                        - generic [ref=f4e1621]:
+                          - text: "M.R.P:"
+                          - generic [ref=f4e1622]:
+                            - generic [ref=f4e1623]: ₹6,999
+                            - text: ₹6,999
+                      - text: (21% off)
+                    - generic [ref=f4e1626]:
+                      - generic [ref=f4e1627]: FREE delivery Mon, 14 Dec
+                      - generic [ref=f4e1629]: Or fastest delivery Tomorrow, 13 Dec
+            - generic [ref=f4e1632]:
+              - heading "More results" [level=2] [ref=f4e1636]
+              - generic:
+                - list:
+                  - listitem [ref=f4e1637]:
+                    - generic [ref=f4e1643]:
+                      - link [aria-hidden] [ref=f4e1649] [cursor=pointer]:
+                        - /url: /Sony-Bluetooth-Headphones-Multipoint-Connectivity/dp/B0BS1RT9S2/ref=sr_1_12?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-12
+                      - generic [ref=f4e1654]:
+                        - link [ref=f4e1656] [cursor=pointer]:
+                          - /url: /Sony-Bluetooth-Headphones-Multipoint-Connectivity/dp/B0BS1RT9S2/ref=sr_1_12?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-12
+                          - 'heading "Sony WH-CH520 Wireless Bluetooth Headphones On Ear with Mic, Up to 50Hrs Battery, Quick Charge, DSEE Upscale, Multipoint Connectivity, Voice Assistant, Customized EQ-Blue Model : YY2958" [level=2] [ref=f4e1657]'
+                        - generic [ref=f4e1658]:
+                          - generic [ref=f4e1659]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=f4e1661] [cursor=pointer]:
+                              - generic [ref=f4e1663]: 4.2 out of 5 stars
+                            - link "33,304 ratings" [ref=f4e1665] [cursor=pointer]:
+                              - /url: /Sony-Bluetooth-Headphones-Multipoint-Connectivity/dp/B0BS1RT9S2/ref=sr_1_12?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-12#customerReviews
+                              - text: (33.3K)
+                          - generic [ref=f4e1666]: 1K+ bought in past month
+                        - generic [ref=f4e1669]:
+                          - generic [ref=f4e1670]:
+                            - generic [ref=f4e1672]:
+                              - generic [ref=f4e1673]: Price, product page
+                              - 'link "₹3,990 M.R.P: ₹5,990 M.R.P: ₹5,990" [ref=f4e1674] [cursor=pointer]':
+                                - /url: /Sony-Bluetooth-Headphones-Multipoint-Connectivity/dp/B0BS1RT9S2/ref=sr_1_12?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-12
+                                - generic [ref=f4e1675]:
+                                  - generic [ref=f4e1676]: ₹3,990
+                                  - generic [aria-hidden] [ref=f4e1677]: ₹3,990
+                                - generic [ref=f4e1678]: "M.R.P: ₹5,990"
+                                - generic [ref=f4e1679]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e1680]:
+                                    - generic [ref=f4e1681]: ₹5,990
+                                    - text: ₹5,990
+                              - text: (33% off)
+                            - generic [ref=f4e1685]:
+                              - generic [ref=f4e1686]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e1687]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e1688]: FREE delivery Fri, 18 Dec
+                          - generic [ref=f4e1708] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e1709]
+                            - generic [aria-hidden] [ref=f4e1710]: Add to cart
+                          - group "colours available" [ref=f4e1712]:
+                            - list [ref=f4e1713]:
+                              - generic [ref=f4e1714]:
+                                - listitem:
+                                  - link "Blue":
+                                    - /url: /Sony-Bluetooth-Headphones-Multipoint-Connectivity/dp/B0BS1RT9S2/ref=cs_sr_dp_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-12
+                                    - generic [ref=f4e1715] [cursor=pointer]
+                              - generic [ref=f4e1717]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /Sony-Bluetooth-Headphones-Multipoint-Connectivity/dp/B0BS1PRC4L/ref=cs_sr_dp_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-12
+                                    - generic [ref=f4e1718] [cursor=pointer]
+                              - generic [ref=f4e1720]:
+                                - listitem:
+                                  - link "Pink":
+                                    - /url: /Sony-Bluetooth-Headphones-Multipoint-Connectivity/dp/B0F5PX1JVY/ref=cs_sr_dp_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-12
+                                    - generic [ref=f4e1721] [cursor=pointer]
+                              - generic [ref=f4e1723]:
+                                - listitem:
+                                  - link "Taupe":
+                                    - /url: /Sony-Bluetooth-Headphones-Multipoint-Connectivity/dp/B0BZPK3XFQ/ref=cs_sr_dp_4?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-12
+                                    - generic [ref=f4e1724] [cursor=pointer]
+                              - generic [ref=f4e1726]:
+                                - listitem:
+                                  - link "White":
+                                    - /url: /Sony-Bluetooth-Headphones-Multipoint-Connectivity/dp/B0BS1QB15L/ref=cs_sr_dp_5?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-12
+                                    - generic [ref=f4e1727] [cursor=pointer]
+                              - generic [ref=f4e1729]:
+                                - listitem:
+                                  - link "pink":
+                                    - /url: /Sony-Bluetooth-Headphones-Multipoint-Connectivity/dp/B0F2GNQXFR/ref=cs_sr_dp_6?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-12
+                                    - generic [ref=f4e1730] [cursor=pointer]
+                  - listitem [ref=f4e1734]:
+                    - generic [ref=f4e1740]:
+                      - link [aria-hidden] [ref=f4e1746] [cursor=pointer]:
+                        - /url: /P9-Wireless-Bluetooth-Headphones-Foldable/dp/B0HMCJJWS1/ref=sr_1_13?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-13
+                      - generic [ref=f4e1751]:
+                        - generic [ref=f4e1752]:
+                          - link [ref=f4e1753] [cursor=pointer]:
+                            - /url: /P9-Wireless-Bluetooth-Headphones-Foldable/dp/B0HMCJJWS1/ref=sr_1_13?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-13
+                            - heading "P9 Wireless Bluetooth 5.0 Over Ear Headphones, Foldable Headset" [level=2] [ref=f4e1754]
+                          - generic "20Hrs Playtime, Hi-Fi Deep Bass Stereo Sound, Built-in Mic, Memory Foam Cushions" [ref=f4e1756]
+                        - generic [ref=f4e1757]:
+                          - generic [ref=f4e1758]:
+                            - text: "3.6"
+                            - button "3.6 out of 5 stars, rating details" [ref=f4e1760] [cursor=pointer]:
+                              - generic [ref=f4e1762]: 3.6 out of 5 stars
+                            - link "7 ratings" [ref=f4e1764] [cursor=pointer]:
+                              - /url: /P9-Wireless-Bluetooth-Headphones-Foldable/dp/B0HMCJJWS1/ref=sr_1_13?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-13#customerReviews
+                              - text: (7)
+                          - generic [ref=f4e1765]: 200+ bought in past month
+                        - generic [ref=f4e1768]:
+                          - generic [ref=f4e1769]:
+                            - generic [ref=f4e1771]:
+                              - generic [ref=f4e1772]: Price, product page
+                              - link "₹499 ( ₹49,900 /100 g)" [ref=f4e1773] [cursor=pointer]:
+                                - /url: /P9-Wireless-Bluetooth-Headphones-Foldable/dp/B0HMCJJWS1/ref=sr_1_13?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-13
+                                - generic [ref=f4e1774]:
+                                  - generic [ref=f4e1775]: ₹499
+                                  - generic [aria-hidden] [ref=f4e1776]: ₹499
+                                - generic [ref=f4e1777]:
+                                  - text: (
+                                  - generic [ref=f4e1778]:
+                                    - generic [ref=f4e1779]: ₹49,900
+                                    - text: ₹49,900
+                                  - text: /100 g)
+                            - generic [ref=f4e1782]:
+                              - generic [ref=f4e1783]: You pay ₹474
+                              - text: with coupon
+                          - generic [ref=f4e1784]: FREE delivery Fri, 18 Dec
+                          - generic [ref=f4e1804] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e1805]
+                            - generic [aria-hidden] [ref=f4e1806]: Add to cart
+                          - group "colours available" [ref=f4e1808]:
+                            - list [ref=f4e1809]:
+                              - generic [ref=f4e1810]:
+                                - listitem:
+                                  - link "Silver white":
+                                    - /url: /P9-Wireless-Bluetooth-Headphones-Foldable/dp/B0HMCJJWS1/ref=cs_sr_dp_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-13
+                                    - generic [ref=f4e1811] [cursor=pointer]
+                              - generic [ref=f4e1813]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /P9-Wireless-Bluetooth-Headphones-Foldable/dp/B0HN745VRD/ref=cs_sr_dp_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-13
+                                    - generic [ref=f4e1814] [cursor=pointer]
+                              - generic [ref=f4e1816]:
+                                - listitem:
+                                  - link "green":
+                                    - /url: /P9-Wireless-Bluetooth-Headphones-Foldable/dp/B0HRKKFFDR/ref=cs_sr_dp_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-13
+                                    - generic [ref=f4e1817] [cursor=pointer]
+                  - listitem [ref=f4e1821]:
+                    - generic [ref=f4e1827]:
+                      - link [aria-hidden] [ref=f4e1833] [cursor=pointer]:
+                        - /url: /ZEBRONICS-Zeb-Storm-Microphone-Adjustable-Lightweight/dp/B0B4G44RFS/ref=sr_1_14?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-14
+                      - generic [ref=f4e1838]:
+                        - link [ref=f4e1840] [cursor=pointer]:
+                          - /url: /ZEBRONICS-Zeb-Storm-Microphone-Adjustable-Lightweight/dp/B0B4G44RFS/ref=sr_1_14?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-14
+                          - heading "Zebronics Zeb-Storm On Ear Wired Headphone with 3.5mm Jack, Built in Microphone for Calling, 1.5 Meter Cable, Soft Ear Cushion, Adjustable Headband, Foldable Ear Cups and Lightweight Design (Black)" [level=2] [ref=f4e1841]
+                        - generic [ref=f4e1842]:
+                          - generic [ref=f4e1843]:
+                            - text: "3.7"
+                            - button "3.7 out of 5 stars, rating details" [ref=f4e1845] [cursor=pointer]:
+                              - generic [ref=f4e1847]: 3.7 out of 5 stars
+                            - link "5,204 ratings" [ref=f4e1849] [cursor=pointer]:
+                              - /url: /ZEBRONICS-Zeb-Storm-Microphone-Adjustable-Lightweight/dp/B0B4G44RFS/ref=sr_1_14?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-14#customerReviews
+                              - text: (5.2K)
+                          - generic [ref=f4e1850]: 1K+ bought in past month
+                        - generic [ref=f4e1853]:
+                          - generic [ref=f4e1854]:
+                            - generic [ref=f4e1856]:
+                              - generic [ref=f4e1857]: Price, product page
+                              - 'link "₹499 M.R.P: ₹799 M.R.P: ₹799" [ref=f4e1858] [cursor=pointer]':
+                                - /url: /ZEBRONICS-Zeb-Storm-Microphone-Adjustable-Lightweight/dp/B0B4G44RFS/ref=sr_1_14?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-14
+                                - generic [ref=f4e1859]:
+                                  - generic [ref=f4e1860]: ₹499
+                                  - generic [aria-hidden] [ref=f4e1861]: ₹499
+                                - generic [ref=f4e1862]: "M.R.P: ₹799"
+                                - generic [ref=f4e1863]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e1864]:
+                                    - generic [ref=f4e1865]: ₹799
+                                    - text: ₹799
+                              - text: (38% off)
+                            - generic [ref=f4e1869]:
+                              - generic [ref=f4e1870]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e1871]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e1872]: FREE delivery Mon, 14 Dec
+                          - generic [ref=f4e1890] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e1891]
+                            - generic [aria-hidden] [ref=f4e1892]: Add to cart
+                          - group "colours available" [ref=f4e1894]:
+                            - list [ref=f4e1895]:
+                              - generic [ref=f4e1896]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /ZEBRONICS-Zeb-Storm-Microphone-Adjustable-Lightweight/dp/B0B4G44RFS/ref=cs_sr_dp_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-14
+                                    - generic [ref=f4e1897] [cursor=pointer]
+                              - generic [ref=f4e1899]:
+                                - listitem:
+                                  - link "Blue":
+                                    - /url: /ZEBRONICS-Zeb-Storm-Microphone-Adjustable-Lightweight/dp/B084BVXCBF/ref=cs_sr_dp_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-14
+                                    - generic [ref=f4e1900] [cursor=pointer]
+                              - generic [ref=f4e1902]:
+                                - listitem:
+                                  - link "white":
+                                    - /url: /ZEBRONICS-Zeb-Storm-Microphone-Adjustable-Lightweight/dp/B0CFQVLG49/ref=cs_sr_dp_3?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-14
+                                    - generic [ref=f4e1903] [cursor=pointer]
+                  - listitem [ref=f4e1907]:
+                    - generic [ref=f4e1913]:
+                      - link [aria-hidden] [ref=f4e1919] [cursor=pointer]:
+                        - /url: /boAt-Rockerz-650-Pro-Headphones/dp/B0DV5J28LW/ref=sr_1_15?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-15
+                      - generic [ref=f4e1924]:
+                        - link [ref=f4e1926] [cursor=pointer]:
+                          - /url: /boAt-Rockerz-650-Pro-Headphones/dp/B0DV5J28LW/ref=sr_1_15?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-15
+                          - heading "boAt Rockerz 650 Pro, Touch/Swipe Controls, Dolby Audio, 80Hrs Battery, 2Mics ENx, Fast Charge, App Support, Dual Pair, Bluetooth Over Ear Headphones with Mic (Iris Black)" [level=2] [ref=f4e1927]
+                        - generic [ref=f4e1928]:
+                          - generic [ref=f4e1929]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=f4e1931] [cursor=pointer]:
+                              - generic [ref=f4e1933]: 4.2 out of 5 stars
+                            - link "5,106 ratings" [ref=f4e1935] [cursor=pointer]:
+                              - /url: /boAt-Rockerz-650-Pro-Headphones/dp/B0DV5J28LW/ref=sr_1_15?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-15#customerReviews
+                              - text: (5.1K)
+                          - generic [ref=f4e1936]: 1K+ bought in past month
+                        - generic [ref=f4e1939]:
+                          - generic [ref=f4e1940]:
+                            - generic [ref=f4e1942]:
+                              - generic [ref=f4e1943]: Price, product page
+                              - 'link "₹3,099 M.R.P: ₹8,990 M.R.P: ₹8,990" [ref=f4e1944] [cursor=pointer]':
+                                - /url: /boAt-Rockerz-650-Pro-Headphones/dp/B0DV5J28LW/ref=sr_1_15?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-15
+                                - generic [ref=f4e1945]:
+                                  - generic [ref=f4e1946]: ₹3,099
+                                  - generic [aria-hidden] [ref=f4e1947]: ₹3,099
+                                - generic [ref=f4e1948]: "M.R.P: ₹8,990"
+                                - generic [ref=f4e1949]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e1950]:
+                                    - generic [ref=f4e1951]: ₹8,990
+                                    - text: ₹8,990
+                              - text: (66% off)
+                            - generic [ref=f4e1955]:
+                              - generic [ref=f4e1956]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e1957]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e1960]:
+                            - generic [ref=f4e1961]: FREE delivery Mon, 14 Dec
+                            - generic [ref=f4e1963]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f4e1978] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e1979]
+                            - generic [aria-hidden] [ref=f4e1980]: Add to cart
+                          - group "colours available" [ref=f4e1982]:
+                            - list [ref=f4e1983]:
+                              - generic [ref=f4e1984]:
+                                - listitem:
+                                  - link "Iris Black":
+                                    - /url: /boAt-Rockerz-650-Pro-Headphones/dp/B0DV5J28LW/ref=cs_sr_dp_1?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-15
+                                    - generic [ref=f4e1985] [cursor=pointer]
+                              - generic [ref=f4e1987]:
+                                - listitem:
+                                  - link "Silver Frost":
+                                    - /url: /boAt-Rockerz-650-Pro-Headphones/dp/B0HM3JR8KG/ref=cs_sr_dp_2?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-15
+                                    - generic [ref=f4e1988] [cursor=pointer]
+                  - listitem [ref=f4e1992]:
+                    - generic [ref=f4e1998]:
+                      - link [aria-hidden] [ref=f4e2004] [cursor=pointer]:
+                        - /url: /ZEBRONICS-Zeb-Bro-Earphones-Drivers-Compatible/dp/B09R24HMNW/ref=sr_1_16?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-16
+                      - generic [ref=f4e2009]:
+                        - link [ref=f4e2011] [cursor=pointer]:
+                          - /url: /ZEBRONICS-Zeb-Bro-Earphones-Drivers-Compatible/dp/B09R24HMNW/ref=sr_1_16?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-16
+                          - heading "ZEBRONICS Bro 3.5Mm Wired in Ear Earphones, in-Line Mic, Deep Bass, 1.2M Strong and Long Lasting Cable, Light Weight, Compatible with Mobile | Tablet | Laptop (Blue)" [level=2] [ref=f4e2012]
+                        - generic [ref=f4e2013]:
+                          - generic [ref=f4e2014]:
+                            - text: "3.5"
+                            - button "3.5 out of 5 stars, rating details" [ref=f4e2016] [cursor=pointer]:
+                              - generic [ref=f4e2018]: 3.5 out of 5 stars
+                            - link "15,762 ratings" [ref=f4e2020] [cursor=pointer]:
+                              - /url: /ZEBRONICS-Zeb-Bro-Earphones-Drivers-Compatible/dp/B09R24HMNW/ref=sr_1_16?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-16#customerReviews
+                              - text: (15.7K)
+                          - generic [ref=f4e2021]: 3K+ bought in past month
+                        - generic [ref=f4e2024]:
+                          - generic [ref=f4e2025]:
+                            - generic [ref=f4e2027]:
+                              - generic [ref=f4e2028]: Price, product page
+                              - 'link "₹139 M.R.P: ₹399 M.R.P: ₹399" [ref=f4e2029] [cursor=pointer]':
+                                - /url: /ZEBRONICS-Zeb-Bro-Earphones-Drivers-Compatible/dp/B09R24HMNW/ref=sr_1_16?crid=1DHC1KDRJC2G5&dib=eyJ2IjoiMSJ9.2zM7F_pKXhz0FjT-eBVrihUjl0WVrKjZCX2h8k6BY_OjhTyKZ36oL34hIrA8_qaSuQkaW8iDhYfHSj8i7QsNyiMQYHCQTwH9X3nz-Vl5ymlqMjAjD8EWvq7GlupN1FIsu9oNro6KG1F435zD5JYNnPXdDTofPdZZ8BHbMamI_Pi_n9QSYxQBPcJNvj4sTnqlr4tO4fagnBzkxBoD2CRDKp3rCfB_hRi38wv4NU1yFPs.X6I0e9ZbnwrGCAwGQy_zFlSISoFWup-Q8VU6aA-qmTg&dib_tag=se&keywords=Headphones&qid=1797073846&sprefix=headphones%2Caps%2C240&sr=8-16
+                                - generic [ref=f4e2030]:
+                                  - generic [ref=f4e2031]: ₹139
+                                  - generic [aria-hidden] [ref=f4e2032]: ₹139
+                                - generic [ref=f4e2033]: "M.R.P: ₹399"
+                                - generic [ref=f4e2034]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f4e2035]:
+                                    - generic [ref=f4e2036]: ₹399
+                                    - text: ₹399
+                              - text: (65% off)
+                            - generic [ref=f4e2040]:
+                              - generic [ref=f4e2041]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f4e2042]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f4e2045]:
+                            - generic [ref=f4e2046]: FREE delivery Mon, 14 Dec on ₹499 of items shipped by Amazon
+                            - generic [ref=f4e2048]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f4e2063] [cursor=pointer]:
+                            - button "Add to cart" [ref=f4e2064]
+                            - generic [aria-hidden] [ref=f4e2065]: Add to cart
+            - generic [ref=f4e2075]:
+              - link "Sponsored video; click to navigate to featured product page. Audio Array Smartchoice Professional DJ Headphones|Studio Headphone| 50mmDrivers| 32Ω | 20Hz-20kHz | Dual Detachable Cables, Mic, Controls| BuddyShare Technology | 105dB SPL |Monitoring, Mixing| AH-50" [ref=f4e2079] [cursor=pointer]:
+                - /url: https://aax-eu-zaz.amazon.in/x/c/JEh_NAxI6eq9QWKTMhAMCvwAAAGiafLDAQoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICDSbmiK/clv1c_ek-wBIf3LUbbTg4juU8zGgIJ7U6SK8rt0RWd2u5ZlesFgvpntNeTXl8lwNXqFFWlwL81nL6ht4YdlPRNAno4PCbDTO0xXU6A32V4XpORLiTNfBzYIsptTFCIgtiCILsK34gaq_jjsknahQI-L6ridPTtxUvDglrm8sT283erzooYZVM13uKv0saYhpkWRjC4ybNrFzKpNRNZG3D9fi2C9G2ePwsZ7E6wR0qnvCDvS5CCv3KM7yaf60-ThyavZj8FohofZ2GM65-dEjuHJpOlxc4oJJsXhUFSuveoE1IuaXonYYtCjnRHcjAV8YRyxBE8bZ9Ow2XsMEzLUPH3Ir_pMv-VYfJG2ZVeMfUab4PqSJ3HCEve2rMLHrpKuJ-FANLo8-rDDyvphD1XiVyAIrZ6tNd9xhiEkgDIXyWsww_bw49E34TjGZGLrcVlZpkL4tf9g-n8VNPrjDlCBHXP9EQU8jp8M9VqL4e7yGy1nG82dtYfuLP6ItKajxisTOBVNc711lyJ--sENSTo7dv2v5q7cBAWA33ZO-aJvSAFyOKtxsqKDxWe-M9L06TIaZEuNmTPLx6NpJTJZNIqmdo7bcOoR43LakRmNrCaS3PaXvcbHje63Ga6KAND3E6bz83LZgEWYxF2cn4VkJBDdvBw2iMmuwo0zrES0OoYwbzzrC2F9jA1AVahLYZi3BPladKFlW0tKCddL7mmIVcSjjsrTm3ru0wwuWvvV_YWb5Tk3XYAkieTlPK3FlYL9ngbIwyUxyal2ZiaUynRpaX30deN9jDAs7CktBALgmRQDg2iQr4u1JEOf8U0AByDIJCLNSS5mPnzQJ7CjOimHxqPGD7tiD-QFG79McfTisCbXmNjPVP3weFYr-omzO15GxVkBtaBn3aoQ22MmnFGwTotdAks28-iF50kN38FLLWOo1NGJVujAgGBwxl7YYQJ6nACzlL_cKxorUplndCzNka8wopWj1nwtAgxJ8ED8F-PSD6f-nWp3l-W-HpQw6KruUGHEsUkxqbJKSFa42mfXoa1gHLRBuQqc-y9H3M-NtucYUjnA6SBCNm7IWk1CbPcE-mkhWde1EWLx5Hfz4COQaulbIJOjEmJgI8-ckt5roGpCjytQbtE0PD5oWP5i2s1E1IhbW1jQNI4wwBEOhYPoojpWP-7cVKOo7JHa9byU0uT47EfF7hATGUozNZDtopXlgAftb9_UvuIIW2BFIB3lDjIAHYsKIFUVptf_dmVs9E8gCUaGfzoxkB2sKWccZ84Ej3wCErZZBYWGDTFb8GBpJqGtwaZCOjLzd5u3IF5HcBxCdp_pTtFAcADNWVlwVwgaXXS3ANrSff-jebkZVSe0D01Hv80FlALFz9jEQRH03-1HjGepvV2kjYHI-QGAx3bLRi1lZ0YYAdUE5ZjvHx7yeD4NwaWNun80WDZGiMr_KIxgI3AshBHPZk8rCMavhTybVmo00Tvi_bQ36ToyZXqHmT35GelED4UN9BikomykhECt-T55JJTASX8oaxrz-JRZjdJy7SPSY442U7p5OwGdsE-VpR4D_3f_tmptuordTcuxUwfwpOeptMJOsoL0_-Txpam7LCn6FBWb30NovMcwxsl2ndUezaC2nYe0T3HTH54CMFOe6axE8lL0Huq-A2rO2F5KMDWOLAbfDTQMNRisgygENcJr7o-AQJeuZ0hg1ixLho-kBre3hIDsvDfKADCxfa-RthPNOUjNR-y5MJ9thdxewbzkHkEvN1Sn5nJAROWPw/https://www.amazon.in/dp/B0FG88HVQ8?aref=drKQZrJfhx&pd_rd_i=B0FG88HVQ8&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pd_rd_wg=4ONsN&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_w=dlQQL&pd_rd_r=fce4a6be-c6ad-472c-9b8d-4e8c77ee34c1
+              - generic [ref=f4e2089]:
+                - link [aria-hidden] [ref=f4e2095] [cursor=pointer]:
+                  - /url: https://aax-eu-zaz.amazon.in/x/c/JEh_NAxI6eq9QWKTMhAMCvwAAAGiafLDAQoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICDSbmiK/clv1c_ek-wBIf3LUbbTg4juU8zGgIJ7U6SK8rt0RWd2u5ZlesFgvpntNeTXl8lwNXqFFWlwL81nL6ht4YdlPRNAno4PCbDTO0xXU6A32V4XpORLiTNfBzYIsptTFCIgtiCILsK34gaq_jjsknahQI-L6ridPTtxUvDglrm8sT283erzooYZVM13uKv0saYhpkWRjC4ybNrFzKpNRNZG3D9fi2C9G2ePwsZ7E6wR0qnvCDvS5CCv3KM7yaf60-ThyavZj8FohofZ2GM65-dEjuHJpOlxc4oJJsXhUFSuveoE1IuaXonYYtCjnRHcjAV8YRyxBE8bZ9Ow2XsMEzLUPH3Ir_pMv-VYfJG2ZVeMfUab4PqSJ3HCEve2rMLHrpKuJ-FANLo8-rDDyvphD1XiVyAIrZ6tNd9xhiEkgDIXyWsww_bw49E34TjGZGLrcVlZpkL4tf9g-n8VNPrjDlCBHXP9EQU8jp8M9VqL4e7yGy1nG82dtYfuLP6ItKajxisTOBVNc711lyJ--sENSTo7dv2v5q7cBAWA33ZO-aJvSAFyOKtxsqKDxWe-M9L06TIaZEuNmTPLx6NpJTJZNIqmdo7bcOoR43LakRmNrCaS3PaXvcbHje63Ga6KAND3E6bz83LZgEWYxF2cn4VkJBDdvBw2iMmuwo0zrES0OoYwbzzrC2F9jA1AVahLYZi3BPladKFlW0tKCddL7mmIVcSjjsrTm3ru0wwuWvvV_YWb5Tk3XYAkieTlPK3FlYL9ngbIwyUxyal2ZiaUynRpaX30deN9jDAs7CktBALgmRQDg2iQr4u1JEOf8U0AByDIJCLNSS5mPnzQJ7CjOimHxqPGD7tiD-QFG79McfTisCbXmNjPVP3weFYr-omzO15GxVkBtaBn3aoQ22MmnFGwTotdAks28-iF50kN38FLLWOo1NGJVujAgGBwxl7YYQJ6nACzlL_cKxorUplndCzNka8wopWj1nwtAgxJ8ED8F-PSD6f-nWp3l-W-HpQw6KruUGHEsUkxqbJKSFa42mfXoa1gHLRBuQqc-y9H3M-NtucYUjnA6SBCNm7IWk1CbPcE-mkhWde1EWLx5Hfz4COQaulbIJOjEmJgI8-ckt5roGpCjytQbtE0PD5oWP5i2s1E1IhbW1jQNI4wwBEOhYPoojpWP-7cVKOo7JHa9byU0uT47EfF7hATGUozNZDtopXlgAftb9_UvuIIW2BFIB3lDjIAHYsKIFUVptf_dmVs9E8gCUaGfzoxkB2sKWccZ84Ej3wCErZZBYWGDTFb8GBpJqGtwaZCOjLzd5u3IF5HcBxCdp_pTtFAcADNWVlwVwgaXXS3ANrSff-jebkZVSe0D01Hv80FlALFz9jEQRH03-1HjGepvV2kjYHI-QGAx3bLRi1lZ0YYAdUE5ZjvHx7yeD4NwaWNun80WDZGiMr_KIxgI3AshBHPZk8rCMavhTybVmo00Tvi_bQ36ToyZXqHmT35GelED4UN9BikomykhECt-T55JJTASX8oaxrz-JRZjdJy7SPSY442U7p5OwGdsE-VpR4D_3f_tmptuordTcuxUwfwpOeptMJOsoL0_-Txpam7LCn6FBWb30NovMcwxsl2ndUezaC2nYe0T3HTH54CMFOe6axE8lL0Huq-A2rO2F5KMDWOLAbfDTQMNRisgygENcJr7o-AQJeuZ0hg1ixLho-kBre3hIDsvDfKADCxfa-RthPNOUjNR-y5MJ9thdxewbzkHkEvN1Sn5nJAROWPw/https://www.amazon.in/Audio-Array-AH-50-Professional-20Hz-20kHz/dp/B0FG88HVQ8/ref=sxbs_sbv_search_btf?aref=drKQZrJfhx&content-id=amzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644%3Aamzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644&crid=1DHC1KDRJC2G5&cv_ct_cx=Headphones&keywords=Headphones&pd_rd_i=B0FG88HVQ8&pd_rd_r=fce4a6be-c6ad-472c-9b8d-4e8c77ee34c1&pd_rd_w=dlQQL&pd_rd_wg=4ONsN&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pf_rd_r=N0CVYRS90GWSMP4HXVMP&qid=1797073846&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=headphones%2Caps%2C240&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+                - generic [ref=f4e2100]:
+                  - generic [ref=f4e2101]:
+                    - generic [ref=f4e2102]: Sponsored
+                    - link [ref=f4e2106] [cursor=pointer]:
+                      - /url: https://aax-eu-zaz.amazon.in/x/c/JEh_NAxI6eq9QWKTMhAMCvwAAAGiafLDAQoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICDSbmiK/clv1c_ek-wBIf3LUbbTg4juU8zGgIJ7U6SK8rt0RWd2u5ZlesFgvpntNeTXl8lwNXqFFWlwL81nL6ht4YdlPRNAno4PCbDTO0xXU6A32V4XpORLiTNfBzYIsptTFCIgtiCILsK34gaq_jjsknahQI-L6ridPTtxUvDglrm8sT283erzooYZVM13uKv0saYhpkWRjC4ybNrFzKpNRNZG3D9fi2C9G2ePwsZ7E6wR0qnvCDvS5CCv3KM7yaf60-ThyavZj8FohofZ2GM65-dEjuHJpOlxc4oJJsXhUFSuveoE1IuaXonYYtCjnRHcjAV8YRyxBE8bZ9Ow2XsMEzLUPH3Ir_pMv-VYfJG2ZVeMfUab4PqSJ3HCEve2rMLHrpKuJ-FANLo8-rDDyvphD1XiVyAIrZ6tNd9xhiEkgDIXyWsww_bw49E34TjGZGLrcVlZpkL4tf9g-n8VNPrjDlCBHXP9EQU8jp8M9VqL4e7yGy1nG82dtYfuLP6ItKajxisTOBVNc711lyJ--sENSTo7dv2v5q7cBAWA33ZO-aJvSAFyOKtxsqKDxWe-M9L06TIaZEuNmTPLx6NpJTJZNIqmdo7bcOoR43LakRmNrCaS3PaXvcbHje63Ga6KAND3E6bz83LZgEWYxF2cn4VkJBDdvBw2iMmuwo0zrES0OoYwbzzrC2F9jA1AVahLYZi3BPladKFlW0tKCddL7mmIVcSjjsrTm3ru0wwuWvvV_YWb5Tk3XYAkieTlPK3FlYL9ngbIwyUxyal2ZiaUynRpaX30deN9jDAs7CktBALgmRQDg2iQr4u1JEOf8U0AByDIJCLNSS5mPnzQJ7CjOimHxqPGD7tiD-QFG79McfTisCbXmNjPVP3weFYr-omzO15GxVkBtaBn3aoQ22MmnFGwTotdAks28-iF50kN38FLLWOo1NGJVujAgGBwxl7YYQJ6nACzlL_cKxorUplndCzNka8wopWj1nwtAgxJ8ED8F-PSD6f-nWp3l-W-HpQw6KruUGHEsUkxqbJKSFa42mfXoa1gHLRBuQqc-y9H3M-NtucYUjnA6SBCNm7IWk1CbPcE-mkhWde1EWLx5Hfz4COQaulbIJOjEmJgI8-ckt5roGpCjytQbtE0PD5oWP5i2s1E1IhbW1jQNI4wwBEOhYPoojpWP-7cVKOo7JHa9byU0uT47EfF7hATGUozNZDtopXlgAftb9_UvuIIW2BFIB3lDjIAHYsKIFUVptf_dmVs9E8gCUaGfzoxkB2sKWccZ84Ej3wCErZZBYWGDTFb8GBpJqGtwaZCOjLzd5u3IF5HcBxCdp_pTtFAcADNWVlwVwgaXXS3ANrSff-jebkZVSe0D01Hv80FlALFz9jEQRH03-1HjGepvV2kjYHI-QGAx3bLRi1lZ0YYAdUE5ZjvHx7yeD4NwaWNun80WDZGiMr_KIxgI3AshBHPZk8rCMavhTybVmo00Tvi_bQ36ToyZXqHmT35GelED4UN9BikomykhECt-T55JJTASX8oaxrz-JRZjdJy7SPSY442U7p5OwGdsE-VpR4D_3f_tmptuordTcuxUwfwpOeptMJOsoL0_-Txpam7LCn6FBWb30NovMcwxsl2ndUezaC2nYe0T3HTH54CMFOe6axE8lL0Huq-A2rO2F5KMDWOLAbfDTQMNRisgygENcJr7o-AQJeuZ0hg1ixLho-kBre3hIDsvDfKADCxfa-RthPNOUjNR-y5MJ9thdxewbzkHkEvN1Sn5nJAROWPw/https://www.amazon.in/Audio-Array-AH-50-Professional-20Hz-20kHz/dp/B0FG88HVQ8/ref=sxbs_sbv_search_btf?aref=drKQZrJfhx&content-id=amzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644%3Aamzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644&crid=1DHC1KDRJC2G5&cv_ct_cx=Headphones&keywords=Headphones&pd_rd_i=B0FG88HVQ8&pd_rd_r=fce4a6be-c6ad-472c-9b8d-4e8c77ee34c1&pd_rd_w=dlQQL&pd_rd_wg=4ONsN&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pf_rd_r=N0CVYRS90GWSMP4HXVMP&qid=1797073846&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=headphones%2Caps%2C240&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+                      - heading "Audio Array Smartchoice Professional DJ Headphones|Studio Headphone| 50mmDrivers| 32Ω | 20Hz-20kHz | Dual Detachable Cables, Mic, Controls| BuddyShare Technology | 105dB SPL |Monitoring, Mixing| AH-50" [level=2] [ref=f4e2107]
+                  - generic [ref=f4e2108]:
+                    - generic [ref=f4e2109]:
+                      - text: "4.4"
+                      - button "4.4 out of 5 stars, rating details" [ref=f4e2111] [cursor=pointer]:
+                        - generic [ref=f4e2113]: 4.4 out of 5 stars
+                      - link "276 ratings" [ref=f4e2115] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JEh_NAxI6eq9QWKTMhAMCvwAAAGiafLDAQoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICDSbmiK/clv1c_ek-wBIf3LUbbTg4juU8zGgIJ7U6SK8rt0RWd2u5ZlesFgvpntNeTXl8lwNXqFFWlwL81nL6ht4YdlPRNAno4PCbDTO0xXU6A32V4XpORLiTNfBzYIsptTFCIgtiCILsK34gaq_jjsknahQI-L6ridPTtxUvDglrm8sT283erzooYZVM13uKv0saYhpkWRjC4ybNrFzKpNRNZG3D9fi2C9G2ePwsZ7E6wR0qnvCDvS5CCv3KM7yaf60-ThyavZj8FohofZ2GM65-dEjuHJpOlxc4oJJsXhUFSuveoE1IuaXonYYtCjnRHcjAV8YRyxBE8bZ9Ow2XsMEzLUPH3Ir_pMv-VYfJG2ZVeMfUab4PqSJ3HCEve2rMLHrpKuJ-FANLo8-rDDyvphD1XiVyAIrZ6tNd9xhiEkgDIXyWsww_bw49E34TjGZGLrcVlZpkL4tf9g-n8VNPrjDlCBHXP9EQU8jp8M9VqL4e7yGy1nG82dtYfuLP6ItKajxisTOBVNc711lyJ--sENSTo7dv2v5q7cBAWA33ZO-aJvSAFyOKtxsqKDxWe-M9L06TIaZEuNmTPLx6NpJTJZNIqmdo7bcOoR43LakRmNrCaS3PaXvcbHje63Ga6KAND3E6bz83LZgEWYxF2cn4VkJBDdvBw2iMmuwo0zrES0OoYwbzzrC2F9jA1AVahLYZi3BPladKFlW0tKCddL7mmIVcSjjsrTm3ru0wwuWvvV_YWb5Tk3XYAkieTlPK3FlYL9ngbIwyUxyal2ZiaUynRpaX30deN9jDAs7CktBALgmRQDg2iQr4u1JEOf8U0AByDIJCLNSS5mPnzQJ7CjOimHxqPGD7tiD-QFG79McfTisCbXmNjPVP3weFYr-omzO15GxVkBtaBn3aoQ22MmnFGwTotdAks28-iF50kN38FLLWOo1NGJVujAgGBwxl7YYQJ6nACzlL_cKxorUplndCzNka8wopWj1nwtAgxJ8ED8F-PSD6f-nWp3l-W-HpQw6KruUGHEsUkxqbJKSFa42mfXoa1gHLRBuQqc-y9H3M-NtucYUjnA6SBCNm7IWk1CbPcE-mkhWde1EWLx5Hfz4COQaulbIJOjEmJgI8-ckt5roGpCjytQbtE0PD5oWP5i2s1E1IhbW1jQNI4wwBEOhYPoojpWP-7cVKOo7JHa9byU0uT47EfF7hATGUozNZDtopXlgAftb9_UvuIIW2BFIB3lDjIAHYsKIFUVptf_dmVs9E8gCUaGfzoxkB2sKWccZ84Ej3wCErZZBYWGDTFb8GBpJqGtwaZCOjLzd5u3IF5HcBxCdp_pTtFAcADNWVlwVwgaXXS3ANrSff-jebkZVSe0D01Hv80FlALFz9jEQRH03-1HjGepvV2kjYHI-QGAx3bLRi1lZ0YYAdUE5ZjvHx7yeD4NwaWNun80WDZGiMr_KIxgI3AshBHPZk8rCMavhTybVmo00Tvi_bQ36ToyZXqHmT35GelED4UN9BikomykhECt-T55JJTASX8oaxrz-JRZjdJy7SPSY442U7p5OwGdsE-VpR4D_3f_tmptuordTcuxUwfwpOeptMJOsoL0_-Txpam7LCn6FBWb30NovMcwxsl2ndUezaC2nYe0T3HTH54CMFOe6axE8lL0Huq-A2rO2F5KMDWOLAbfDTQMNRisgygENcJr7o-AQJeuZ0hg1ixLho-kBre3hIDsvDfKADCxfa-RthPNOUjNR-y5MJ9thdxewbzkHkEvN1Sn5nJAROWPw/https://www.amazon.in/Audio-Array-AH-50-Professional-20Hz-20kHz/dp/B0FG88HVQ8/ref=sxbs_sbv_search_btf?aref=drKQZrJfhx&content-id=amzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644%3Aamzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644&crid=1DHC1KDRJC2G5&cv_ct_cx=Headphones&keywords=Headphones&pd_rd_i=B0FG88HVQ8&pd_rd_r=fce4a6be-c6ad-472c-9b8d-4e8c77ee34c1&pd_rd_w=dlQQL&pd_rd_wg=4ONsN&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pf_rd_r=N0CVYRS90GWSMP4HXVMP&qid=1797073846&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=headphones%2Caps%2C240&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55#customerReviews
+                        - text: (276)
+                    - generic [ref=f4e2116]: 500+ bought in past month
+                  - generic [ref=f4e2119]:
+                    - generic [ref=f4e2120]:
+                      - generic [ref=f4e2122]:
+                        - generic [ref=f4e2123]: Price, product page
+                        - 'link "₹1,999 M.R.P: ₹3,499 M.R.P: ₹3,499" [ref=f4e2124] [cursor=pointer]':
+                          - /url: https://aax-eu-zaz.amazon.in/x/c/JEh_NAxI6eq9QWKTMhAMCvwAAAGiafLDAQoAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICDSbmiK/clv1c_ek-wBIf3LUbbTg4juU8zGgIJ7U6SK8rt0RWd2u5ZlesFgvpntNeTXl8lwNXqFFWlwL81nL6ht4YdlPRNAno4PCbDTO0xXU6A32V4XpORLiTNfBzYIsptTFCIgtiCILsK34gaq_jjsknahQI-L6ridPTtxUvDglrm8sT283erzooYZVM13uKv0saYhpkWRjC4ybNrFzKpNRNZG3D9fi2C9G2ePwsZ7E6wR0qnvCDvS5CCv3KM7yaf60-ThyavZj8FohofZ2GM65-dEjuHJpOlxc4oJJsXhUFSuveoE1IuaXonYYtCjnRHcjAV8YRyxBE8bZ9Ow2XsMEzLUPH3Ir_pMv-VYfJG2ZVeMfUab4PqSJ3HCEve2rMLHrpKuJ-FANLo8-rDDyvphD1XiVyAIrZ6tNd9xhiEkgDIXyWsww_bw49E34TjGZGLrcVlZpkL4tf9g-n8VNPrjDlCBHXP9EQU8jp8M9VqL4e7yGy1nG82dtYfuLP6ItKajxisTOBVNc711lyJ--sENSTo7dv2v5q7cBAWA33ZO-aJvSAFyOKtxsqKDxWe-M9L06TIaZEuNmTPLx6NpJTJZNIqmdo7bcOoR43LakRmNrCaS3PaXvcbHje63Ga6KAND3E6bz83LZgEWYxF2cn4VkJBDdvBw2iMmuwo0zrES0OoYwbzzrC2F9jA1AVahLYZi3BPladKFlW0tKCddL7mmIVcSjjsrTm3ru0wwuWvvV_YWb5Tk3XYAkieTlPK3FlYL9ngbIwyUxyal2ZiaUynRpaX30deN9jDAs7CktBALgmRQDg2iQr4u1JEOf8U0AByDIJCLNSS5mPnzQJ7CjOimHxqPGD7tiD-QFG79McfTisCbXmNjPVP3weFYr-omzO15GxVkBtaBn3aoQ22MmnFGwTotdAks28-iF50kN38FLLWOo1NGJVujAgGBwxl7YYQJ6nACzlL_cKxorUplndCzNka8wopWj1nwtAgxJ8ED8F-PSD6f-nWp3l-W-HpQw6KruUGHEsUkxqbJKSFa42mfXoa1gHLRBuQqc-y9H3M-NtucYUjnA6SBCNm7IWk1CbPcE-mkhWde1EWLx5Hfz4COQaulbIJOjEmJgI8-ckt5roGpCjytQbtE0PD5oWP5i2s1E1IhbW1jQNI4wwBEOhYPoojpWP-7cVKOo7JHa9byU0uT47EfF7hATGUozNZDtopXlgAftb9_UvuIIW2BFIB3lDjIAHYsKIFUVptf_dmVs9E8gCUaGfzoxkB2sKWccZ84Ej3wCErZZBYWGDTFb8GBpJqGtwaZCOjLzd5u3IF5HcBxCdp_pTtFAcADNWVlwVwgaXXS3ANrSff-jebkZVSe0D01Hv80FlALFz9jEQRH03-1HjGepvV2kjYHI-QGAx3bLRi1lZ0YYAdUE5ZjvHx7yeD4NwaWNun80WDZGiMr_KIxgI3AshBHPZk8rCMavhTybVmo00Tvi_bQ36ToyZXqHmT35GelED4UN9BikomykhECt-T55JJTASX8oaxrz-JRZjdJy7SPSY442U7p5OwGdsE-VpR4D_3f_tmptuordTcuxUwfwpOeptMJOsoL0_-Txpam7LCn6FBWb30NovMcwxsl2ndUezaC2nYe0T3HTH54CMFOe6axE8lL0Huq-A2rO2F5KMDWOLAbfDTQMNRisgygENcJr7o-AQJeuZ0hg1ixLho-kBre3hIDsvDfKADCxfa-RthPNOUjNR-y5MJ9thdxewbzkHkEvN1Sn5nJAROWPw/https://www.amazon.in/Audio-Array-AH-50-Professional-20Hz-20kHz/dp/B0FG88HVQ8/ref=sxbs_sbv_search_btf?aref=drKQZrJfhx&content-id=amzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644%3Aamzn1.sym.2a10787e-cd6a-4538-8307-70bc4d12c644&crid=1DHC1KDRJC2G5&cv_ct_cx=Headphones&keywords=Headphones&pd_rd_i=B0FG88HVQ8&pd_rd_r=fce4a6be-c6ad-472c-9b8d-4e8c77ee34c1&pd_rd_w=dlQQL&pd_rd_wg=4ONsN&pf_rd_p=2a10787e-cd6a-4538-8307-70bc4d12c644&pf_rd_r=N0CVYRS90GWSMP4HXVMP&qid=1797073846&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=headphones%2Caps%2C240&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+                          - generic [ref=f4e2125]:
+                            - generic [ref=f4e2126]: ₹1,999
+                            - generic [aria-hidden] [ref=f4e2127]: ₹1,999
+                          - generic [ref=f4e2128]: "M.R.P: ₹3,499"
+                          - generic [ref=f4e2129]:
+                            - text: "M.R.P:"
+                            - generic [ref=f4e2130]:
+                              - generic [ref=f4e2131]: ₹3,499
+                              - text: ₹3,499
+                        - text: (43% off)
+                      - generic [ref=f4e2134]:
+                        - generic [ref=f4e2135]: You pay ₹1,959.02
+                        - text: with coupon
+                    - generic [ref=f4e2138]:
+                      - generic [ref=f4e2139]: FREE delivery Mon, 14 Dec
+                      - generic [ref=f4e2141]: Or fastest delivery Tomorrow 8 am - 12 pm
+            - generic [ref=f4e2148]:
+              - generic "Related searches in Headphones" [ref=f4e2149]:
+                - heading "Related searches" [level=2] [ref=f4e2152]
+              - list [ref=f4e2154]:
+                - generic [ref=f4e2155]:
+                  - listitem [ref=f4e2156]:
+                    - link "headphones wired" [ref=f4e2158] [cursor=pointer]:
+                      - /url: /s?k=headphones+wired&ref=rsl_sug_0_0&pd_rd_w=s4zrU&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=4ONsN&pd_rd_r=fce4a6be-c6ad-472c-9b8d-4e8c77ee34c1&qid=1797073846
+                  - listitem [ref=f4e2164]:
+                    - link "headphones jbl" [ref=f4e2166] [cursor=pointer]:
+                      - /url: /s?k=headphones+jbl&ref=rsl_sug_0_3&pd_rd_w=s4zrU&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=4ONsN&pd_rd_r=fce4a6be-c6ad-472c-9b8d-4e8c77ee34c1&qid=1797073846
+                - generic [ref=f4e2172]:
+                  - listitem [ref=f4e2173]:
+                    - link "boat headphones" [ref=f4e2175] [cursor=pointer]:
+                      - /url: /s?k=boat+headphones&ref=rsl_sug_0_1&pd_rd_w=s4zrU&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=4ONsN&pd_rd_r=fce4a6be-c6ad-472c-9b8d-4e8c77ee34c1&qid=1797073846
+                  - listitem [ref=f4e2181]:
+                    - link "headphones gaming" [ref=f4e2183] [cursor=pointer]:
+                      - /url: /s?k=headphones+gaming&ref=rsl_sug_0_4&pd_rd_w=s4zrU&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=4ONsN&pd_rd_r=fce4a6be-c6ad-472c-9b8d-4e8c77ee34c1&qid=1797073846
+                - generic [ref=f4e2189]:
+                  - listitem [ref=f4e2190]:
+                    - link "headphones sony" [ref=f4e2192] [cursor=pointer]:
+                      - /url: /s?k=headphones+sony&ref=rsl_sug_0_2&pd_rd_w=s4zrU&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=4ONsN&pd_rd_r=fce4a6be-c6ad-472c-9b8d-4e8c77ee34c1&qid=1797073846
+                  - listitem [ref=f4e2198]:
+                    - link "earbuds" [ref=f4e2200] [cursor=pointer]:
+                      - /url: /s?k=earbuds&ref=rsl_sug_0_5&pd_rd_w=s4zrU&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=4ONsN&pd_rd_r=fce4a6be-c6ad-472c-9b8d-4e8c77ee34c1&qid=1797073846
+            - navigation "pagination" [ref=f4e2208]:
+              - list [ref=f4e2210]:
+                - listitem [ref=f4e2211]:
+                  - button "Previous" [disabled] [ref=f4e2213]
+                - listitem [ref=f4e2216]:
+                  - button "Page 1" [ref=f4e2218]: "1"
+                - listitem [ref=f4e2219]:
+                  - button "Go to page 2" [ref=f4e2221] [cursor=pointer]: "2"
+                - listitem [ref=f4e2222]:
+                  - button "Go to page 3" [ref=f4e2224] [cursor=pointer]: "3"
+                - listitem [aria-hidden] [ref=f4e2225]:
+                  - img [aria-hidden] [ref=f4e2228]: ...
+                - listitem [ref=f4e2230]:
+                  - button "20" [disabled] [ref=f4e2232]
+                - listitem [ref=f4e2233]:
+                  - button "Go to next page, page 2" [ref=f4e2235] [cursor=pointer]: Next
+            - generic [ref=f4e2241]:
+              - generic [ref=f4e2242]:
+                - heading "Brands related to your search" [ref=f4e2243]
+                - button "Leave feedback on Sponsored ad" [ref=f4e2248] [cursor=pointer]: Sponsored
+              - list [ref=f4e2253]:
+                - listitem [ref=f4e2254]:
+                  - generic [ref=f4e2255]:
+                    - link [aria-hidden] [ref=f4e2256] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkLtuE0EUhpVEQDAgLBdBcmkJFxFjz85eHbRCM-t1fEl8jRF2sxrvju0l9u56ZnzBhXtKngGJnoqakieAkgeg5AGQE0CCv_p0zvl1zvlT_vGnrz-_3c08wki5qnf7_abWOH-ZO1BOT8YsCjfeWLZKvt8Z-1vd70fG-uykXV0sL-ev69spfyVhvGhdW3jU6T5AmlHQjAIyCnB42COjY-xeVd1urZd5kroXMHEt4yTzsN_suk7rvFkbuuXs24PU8b7jjeQ4c5_O6TaOCmGUfToVFHDmx_M5iwIqwzgCgvFV6DMgGOX-FIzkOHeHRV6teYrmy5kMwYjTKAA-Z1SGKwZ-bwQ-5YEACQ0jyTjw40iySKL0JXE8td278Mpur3HVaues1AFM__j87sv3j-Vs-o97f4iaiFnusQoh1JFpmQipqmqgo1qze3bktJ3TVuZ5mWAnqdSAiXdkcasJ3pHOqmb2ffyvdmSyI50dwTcwyaadibs5r698HJa3y41mow-HqfeHUykTcVYsrtfrwt9kikLGnIliQiesiCs6qVR0F2glYgKt5BgA6xoBCi6bloE0FyH04sbgcTa2e8TDsKQaUIFoiAeXne5gULKaFwArEGq6bihKzVHLpQbSGuownwQeD7xkNg24LfNTQT2fe2Fgw_ws8agII2ETWLGqbaVKus9usN4c9Hq32HlJOmQ_uVgy_sauMhok0zhiYl8Ts1ja_yecF0Hi0cCb8HiZ2CqECtJLimoqlqlq-dCmicjT_R8WGscV62Kzpb8Ab_Teng&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FAF5BFF5E-49B7-49C6-A54B-1AD78624E222%3Fstore_ref%3DSB_A09360102ZAYMQRYY98NL-A100455611IC3D9K24K3Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F8HP1HBR%2CB0F8HJNYSS%2CB0F8HQVBQB%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300125913718734%26i%3Daps%26aref%3D82foF8Lxza&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=wVgxh&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=lfixI&pd_rd_r=9ba6cc15-3183-4a12-9f98-c375808c30f5
+                    - generic:
+                      - generic:
+                        - link [ref=f4e2257] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkLtuE0EUhpVEQDAgLBdBcmkJFxFjz85eHbRCM-t1fEl8jRF2sxrvju0l9u56ZnzBhXtKngGJnoqakieAkgeg5AGQE0CCv_p0zvl1zvlT_vGnrz-_3c08wki5qnf7_abWOH-ZO1BOT8YsCjfeWLZKvt8Z-1vd70fG-uykXV0sL-ev69spfyVhvGhdW3jU6T5AmlHQjAIyCnB42COjY-xeVd1urZd5kroXMHEt4yTzsN_suk7rvFkbuuXs24PU8b7jjeQ4c5_O6TaOCmGUfToVFHDmx_M5iwIqwzgCgvFV6DMgGOX-FIzkOHeHRV6teYrmy5kMwYjTKAA-Z1SGKwZ-bwQ-5YEACQ0jyTjw40iySKL0JXE8td278Mpur3HVaues1AFM__j87sv3j-Vs-o97f4iaiFnusQoh1JFpmQipqmqgo1qze3bktJ3TVuZ5mWAnqdSAiXdkcasJ3pHOqmb2ffyvdmSyI50dwTcwyaadibs5r698HJa3y41mow-HqfeHUykTcVYsrtfrwt9kikLGnIliQiesiCs6qVR0F2glYgKt5BgA6xoBCi6bloE0FyH04sbgcTa2e8TDsKQaUIFoiAeXne5gULKaFwArEGq6bihKzVHLpQbSGuownwQeD7xkNg24LfNTQT2fe2Fgw_ws8agII2ETWLGqbaVKus9usN4c9Hq32HlJOmQ_uVgy_sauMhok0zhiYl8Ts1ja_yecF0Hi0cCb8HiZ2CqECtJLimoqlqlq-dCmicjT_R8WGscV62Kzpb8Ab_Teng&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FAF5BFF5E-49B7-49C6-A54B-1AD78624E222%3Fstore_ref%3DSB_A09360102ZAYMQRYY98NL-A100455611IC3D9K24K3Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F8HP1HBR%2CB0F8HJNYSS%2CB0F8HQVBQB%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300125913718734%26i%3Daps%26aref%3D82foF8Lxza&ref_=sbx_be_s_3psl_mbd_mb0_asin&pd_rd_w=wVgxh&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=lfixI&pd_rd_r=9ba6cc15-3183-4a12-9f98-c375808c30f5
+                          - img "Sponsored ad from Noise Audio. \"Noise master buds max | each note, maximised.\" Shop Noise Audio." [ref=f4e2258]
+                        - generic:
+                          - link [aria-hidden]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkLtuE0EUhpVEQDAgLBdBcmkJFxFjz85eHbRCM-t1fEl8jRF2sxrvju0l9u56ZnzBhXtKngGJnoqakieAkgeg5AGQE0CCv_p0zvl1zvlT_vGnrz-_3c08wki5qnf7_abWOH-ZO1BOT8YsCjfeWLZKvt8Z-1vd70fG-uykXV0sL-ev69spfyVhvGhdW3jU6T5AmlHQjAIyCnB42COjY-xeVd1urZd5kroXMHEt4yTzsN_suk7rvFkbuuXs24PU8b7jjeQ4c5_O6TaOCmGUfToVFHDmx_M5iwIqwzgCgvFV6DMgGOX-FIzkOHeHRV6teYrmy5kMwYjTKAA-Z1SGKwZ-bwQ-5YEACQ0jyTjw40iySKL0JXE8td278Mpur3HVaues1AFM__j87sv3j-Vs-o97f4iaiFnusQoh1JFpmQipqmqgo1qze3bktJ3TVuZ5mWAnqdSAiXdkcasJ3pHOqmb2ffyvdmSyI50dwTcwyaadibs5r698HJa3y41mow-HqfeHUykTcVYsrtfrwt9kikLGnIliQiesiCs6qVR0F2glYgKt5BgA6xoBCi6bloE0FyH04sbgcTa2e8TDsKQaUIFoiAeXne5gULKaFwArEGq6bihKzVHLpQbSGuownwQeD7xkNg24LfNTQT2fe2Fgw_ws8agII2ETWLGqbaVKus9usN4c9Hq32HlJOmQ_uVgy_sauMhok0zhiYl8Ts1ja_yecF0Hi0cCb8HiZ2CqECtJLimoqlqlq-dCmicjT_R8WGscV62Kzpb8Ab_Teng&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FAF5BFF5E-49B7-49C6-A54B-1AD78624E222%3Fstore_ref%3DSB_A09360102ZAYMQRYY98NL-A100455611IC3D9K24K3Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F8HP1HBR%2CB0F8HJNYSS%2CB0F8HQVBQB%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300125913718734%26i%3Daps%26aref%3D82foF8Lxza&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=wVgxh&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=lfixI&pd_rd_r=9ba6cc15-3183-4a12-9f98-c375808c30f5
+                          - generic:
+                            - generic:
+                              - link "Noise Audio" [ref=f4e2259] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkLtuE0EUhpVEQDAgLBdBcmkJFxFjz85eHbRCM-t1fEl8jRF2sxrvju0l9u56ZnzBhXtKngGJnoqakieAkgeg5AGQE0CCv_p0zvl1zvlT_vGnrz-_3c08wki5qnf7_abWOH-ZO1BOT8YsCjfeWLZKvt8Z-1vd70fG-uykXV0sL-ev69spfyVhvGhdW3jU6T5AmlHQjAIyCnB42COjY-xeVd1urZd5kroXMHEt4yTzsN_suk7rvFkbuuXs24PU8b7jjeQ4c5_O6TaOCmGUfToVFHDmx_M5iwIqwzgCgvFV6DMgGOX-FIzkOHeHRV6teYrmy5kMwYjTKAA-Z1SGKwZ-bwQ-5YEACQ0jyTjw40iySKL0JXE8td278Mpur3HVaues1AFM__j87sv3j-Vs-o97f4iaiFnusQoh1JFpmQipqmqgo1qze3bktJ3TVuZ5mWAnqdSAiXdkcasJ3pHOqmb2ffyvdmSyI50dwTcwyaadibs5r698HJa3y41mow-HqfeHUykTcVYsrtfrwt9kikLGnIliQiesiCs6qVR0F2glYgKt5BgA6xoBCi6bloE0FyH04sbgcTa2e8TDsKQaUIFoiAeXne5gULKaFwArEGq6bihKzVHLpQbSGuownwQeD7xkNg24LfNTQT2fe2Fgw_ws8agII2ETWLGqbaVKus9usN4c9Hq32HlJOmQ_uVgy_sauMhok0zhiYl8Ts1ja_yecF0Hi0cCb8HiZ2CqECtJLimoqlqlq-dCmicjT_R8WGscV62Kzpb8Ab_Teng&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FAF5BFF5E-49B7-49C6-A54B-1AD78624E222%3Fstore_ref%3DSB_A09360102ZAYMQRYY98NL-A100455611IC3D9K24K3Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F8HP1HBR%2CB0F8HJNYSS%2CB0F8HQVBQB%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300125913718734%26i%3Daps%26aref%3D82foF8Lxza&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=wVgxh&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=lfixI&pd_rd_r=9ba6cc15-3183-4a12-9f98-c375808c30f5
+                                - img "Noise Audio" [ref=f4e2260]
+                              - link "Noise master buds max | each note, maximised" [ref=f4e2261] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkLtuE0EUhpVEQDAgLBdBcmkJFxFjz85eHbRCM-t1fEl8jRF2sxrvju0l9u56ZnzBhXtKngGJnoqakieAkgeg5AGQE0CCv_p0zvl1zvlT_vGnrz-_3c08wki5qnf7_abWOH-ZO1BOT8YsCjfeWLZKvt8Z-1vd70fG-uykXV0sL-ev69spfyVhvGhdW3jU6T5AmlHQjAIyCnB42COjY-xeVd1urZd5kroXMHEt4yTzsN_suk7rvFkbuuXs24PU8b7jjeQ4c5_O6TaOCmGUfToVFHDmx_M5iwIqwzgCgvFV6DMgGOX-FIzkOHeHRV6teYrmy5kMwYjTKAA-Z1SGKwZ-bwQ-5YEACQ0jyTjw40iySKL0JXE8td278Mpur3HVaues1AFM__j87sv3j-Vs-o97f4iaiFnusQoh1JFpmQipqmqgo1qze3bktJ3TVuZ5mWAnqdSAiXdkcasJ3pHOqmb2ffyvdmSyI50dwTcwyaadibs5r698HJa3y41mow-HqfeHUykTcVYsrtfrwt9kikLGnIliQiesiCs6qVR0F2glYgKt5BgA6xoBCi6bloE0FyH04sbgcTa2e8TDsKQaUIFoiAeXne5gULKaFwArEGq6bihKzVHLpQbSGuownwQeD7xkNg24LfNTQT2fe2Fgw_ws8agII2ETWLGqbaVKus9usN4c9Hq32HlJOmQ_uVgy_sauMhok0zhiYl8Ts1ja_yecF0Hi0cCb8HiZ2CqECtJLimoqlqlq-dCmicjT_R8WGscV62Kzpb8Ab_Teng&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FAF5BFF5E-49B7-49C6-A54B-1AD78624E222%3Fstore_ref%3DSB_A09360102ZAYMQRYY98NL-A100455611IC3D9K24K3Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F8HP1HBR%2CB0F8HJNYSS%2CB0F8HQVBQB%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300125913718734%26i%3Daps%26aref%3D82foF8Lxza&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=wVgxh&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=lfixI&pd_rd_r=9ba6cc15-3183-4a12-9f98-c375808c30f5
+                                - generic [ref=f4e2262]:
+                                  - generic [ref=f4e2263]: Noise master buds max | each note, maximised
+                                  - generic [aria-hidden] [ref=f4e2264]: Noise master buds max | each note, maximised
+                              - link "Shop Noise Audio" [ref=f4e2265] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkLtuE0EUhpVEQDAgLBdBcmkJFxFjz85eHbRCM-t1fEl8jRF2sxrvju0l9u56ZnzBhXtKngGJnoqakieAkgeg5AGQE0CCv_p0zvl1zvlT_vGnrz-_3c08wki5qnf7_abWOH-ZO1BOT8YsCjfeWLZKvt8Z-1vd70fG-uykXV0sL-ev69spfyVhvGhdW3jU6T5AmlHQjAIyCnB42COjY-xeVd1urZd5kroXMHEt4yTzsN_suk7rvFkbuuXs24PU8b7jjeQ4c5_O6TaOCmGUfToVFHDmx_M5iwIqwzgCgvFV6DMgGOX-FIzkOHeHRV6teYrmy5kMwYjTKAA-Z1SGKwZ-bwQ-5YEACQ0jyTjw40iySKL0JXE8td278Mpur3HVaues1AFM__j87sv3j-Vs-o97f4iaiFnusQoh1JFpmQipqmqgo1qze3bktJ3TVuZ5mWAnqdSAiXdkcasJ3pHOqmb2ffyvdmSyI50dwTcwyaadibs5r698HJa3y41mow-HqfeHUykTcVYsrtfrwt9kikLGnIliQiesiCs6qVR0F2glYgKt5BgA6xoBCi6bloE0FyH04sbgcTa2e8TDsKQaUIFoiAeXne5gULKaFwArEGq6bihKzVHLpQbSGuownwQeD7xkNg24LfNTQT2fe2Fgw_ws8agII2ETWLGqbaVKus9usN4c9Hq32HlJOmQ_uVgy_sauMhok0zhiYl8Ts1ja_yecF0Hi0cCb8HiZ2CqECtJLimoqlqlq-dCmicjT_R8WGscV62Kzpb8Ab_Teng&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FAF5BFF5E-49B7-49C6-A54B-1AD78624E222%3Fstore_ref%3DSB_A09360102ZAYMQRYY98NL-A100455611IC3D9K24K3Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0F8HP1HBR%2CB0F8HJNYSS%2CB0F8HQVBQB%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300125913718734%26i%3Daps%26aref%3D82foF8Lxza&ref_=sbx_be_s_3psl_mbd_mb0_cta&pd_rd_w=wVgxh&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=lfixI&pd_rd_r=9ba6cc15-3183-4a12-9f98-c375808c30f5
+                                - generic [ref=f4e2268]:
+                                  - text: Shop Noise
+                                  - generic [ref=f4e2269]: Audio
+                - listitem [ref=f4e2272]:
+                  - generic [ref=f4e2273]:
+                    - link [aria-hidden] [ref=f4e2274] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkE2P0lAUhjMzUUfUSFiMCUsSWUzmQr9LMY3pbQsUhq8WZjJsmsvtpTRC2-m9wMiCvTv3Lk1M3Lnzf7jRn-HCH2DAj0Sf1ZtzzptzzpvDp5-__vh2v_DEEPhR2x2Pe1KneVU64s_PZiSO7vwZ62sYD2d4K-NxrGzqZ6F63Ujl3haHDs9L6jYMx52boftIkJSKpFQEpcJNjj04PTXsUct2Ha_wLPcgIPQVS9LC43HPtc1-s-dMbKv45ih3uu_4UzYrPERLtE3iShQXn88pAhnByXJJ4gCxKIkBJdk6wgRQgjI8B1M2K90jse_0zoXlasEiMM1QHACcEcSiNQG_NwKMsoCCFEUxIxnAScxIzIR8F5q-OPAufcv2OqP-oFTLHfH5tx-_f_n0zirm_7j3h4gpXZSeitweRdJEUeNFRThxem79xByY5_3CCwsaZtpwgGrs4O0vQmMHh2tHHWPjX3Yw3MHhDhoHERbzZmjfNdtrbETWdnUn6cKH49z74zljKa1Xq5vNpvI3mSplSUZoNUUhqVqyYJs1QwEqJwlA0mQRaJwpgUZNg5ZoGxKnSi8PBj8jM92DvsFxGq_KmjjmBMh3Fa_RqV0DgxMUQRBlkfd4d9J2hpcu3yqngZ8FfrqYB5nOynOKfJz5UaBz5UXqIxrFVIecOpq0ebNrXhxkkzdveheQ07pXo6YCB_vJ2xXJXustgoJ0nsSE7mt0kTD9_4TLNEh9FPhhlqxS_ZA2r8mioHKSKJUjHaW0jPZ_wGWrT-Dqaub-BFYw3SM&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FD52EC8A6-7042-4953-90C4-F89BD3EA4074%3Fstore_ref%3DSB_A00917593U02B1M6SFK8W-A026223531S1RZJIQLR1H%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB07TZJ1CMC%2CB07TZG1CYN%2CB09MVTG6BP%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300001953270434%26i%3Daps%26aref%3DBmHOeBuVfR&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=wVgxh&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=lfixI&pd_rd_r=9ba6cc15-3183-4a12-9f98-c375808c30f5
+                    - generic:
+                      - generic:
+                        - link [ref=f4e2275] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkE2P0lAUhjMzUUfUSFiMCUsSWUzmQr9LMY3pbQsUhq8WZjJsmsvtpTRC2-m9wMiCvTv3Lk1M3Lnzf7jRn-HCH2DAj0Sf1ZtzzptzzpvDp5-__vh2v_DEEPhR2x2Pe1KneVU64s_PZiSO7vwZ62sYD2d4K-NxrGzqZ6F63Ujl3haHDs9L6jYMx52boftIkJSKpFQEpcJNjj04PTXsUct2Ha_wLPcgIPQVS9LC43HPtc1-s-dMbKv45ih3uu_4UzYrPERLtE3iShQXn88pAhnByXJJ4gCxKIkBJdk6wgRQgjI8B1M2K90jse_0zoXlasEiMM1QHACcEcSiNQG_NwKMsoCCFEUxIxnAScxIzIR8F5q-OPAufcv2OqP-oFTLHfH5tx-_f_n0zirm_7j3h4gpXZSeitweRdJEUeNFRThxem79xByY5_3CCwsaZtpwgGrs4O0vQmMHh2tHHWPjX3Yw3MHhDhoHERbzZmjfNdtrbETWdnUn6cKH49z74zljKa1Xq5vNpvI3mSplSUZoNUUhqVqyYJs1QwEqJwlA0mQRaJwpgUZNg5ZoGxKnSi8PBj8jM92DvsFxGq_KmjjmBMh3Fa_RqV0DgxMUQRBlkfd4d9J2hpcu3yqngZ8FfrqYB5nOynOKfJz5UaBz5UXqIxrFVIecOpq0ebNrXhxkkzdveheQ07pXo6YCB_vJ2xXJXustgoJ0nsSE7mt0kTD9_4TLNEh9FPhhlqxS_ZA2r8mioHKSKJUjHaW0jPZ_wGWrT-Dqaub-BFYw3SM&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FD52EC8A6-7042-4953-90C4-F89BD3EA4074%3Fstore_ref%3DSB_A00917593U02B1M6SFK8W-A026223531S1RZJIQLR1H%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB07TZJ1CMC%2CB07TZG1CYN%2CB09MVTG6BP%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300001953270434%26i%3Daps%26aref%3DBmHOeBuVfR&ref_=sbx_be_s_3psl_mbd_mb1_asin&pd_rd_w=wVgxh&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=lfixI&pd_rd_r=9ba6cc15-3183-4a12-9f98-c375808c30f5
+                          - img "Sponsored ad from SoloWIT. \"SoloWIT Earpads for Bose QC35.\" Shop SoloWIT." [ref=f4e2276]
+                        - generic:
+                          - link [aria-hidden]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkE2P0lAUhjMzUUfUSFiMCUsSWUzmQr9LMY3pbQsUhq8WZjJsmsvtpTRC2-m9wMiCvTv3Lk1M3Lnzf7jRn-HCH2DAj0Sf1ZtzzptzzpvDp5-__vh2v_DEEPhR2x2Pe1KneVU64s_PZiSO7vwZ62sYD2d4K-NxrGzqZ6F63Ujl3haHDs9L6jYMx52boftIkJSKpFQEpcJNjj04PTXsUct2Ha_wLPcgIPQVS9LC43HPtc1-s-dMbKv45ih3uu_4UzYrPERLtE3iShQXn88pAhnByXJJ4gCxKIkBJdk6wgRQgjI8B1M2K90jse_0zoXlasEiMM1QHACcEcSiNQG_NwKMsoCCFEUxIxnAScxIzIR8F5q-OPAufcv2OqP-oFTLHfH5tx-_f_n0zirm_7j3h4gpXZSeitweRdJEUeNFRThxem79xByY5_3CCwsaZtpwgGrs4O0vQmMHh2tHHWPjX3Yw3MHhDhoHERbzZmjfNdtrbETWdnUn6cKH49z74zljKa1Xq5vNpvI3mSplSUZoNUUhqVqyYJs1QwEqJwlA0mQRaJwpgUZNg5ZoGxKnSi8PBj8jM92DvsFxGq_KmjjmBMh3Fa_RqV0DgxMUQRBlkfd4d9J2hpcu3yqngZ8FfrqYB5nOynOKfJz5UaBz5UXqIxrFVIecOpq0ebNrXhxkkzdveheQ07pXo6YCB_vJ2xXJXustgoJ0nsSE7mt0kTD9_4TLNEh9FPhhlqxS_ZA2r8mioHKSKJUjHaW0jPZ_wGWrT-Dqaub-BFYw3SM&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FD52EC8A6-7042-4953-90C4-F89BD3EA4074%3Fstore_ref%3DSB_A00917593U02B1M6SFK8W-A026223531S1RZJIQLR1H%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB07TZJ1CMC%2CB07TZG1CYN%2CB09MVTG6BP%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300001953270434%26i%3Daps%26aref%3DBmHOeBuVfR&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=wVgxh&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=lfixI&pd_rd_r=9ba6cc15-3183-4a12-9f98-c375808c30f5
+                          - generic:
+                            - generic:
+                              - link "SoloWIT" [ref=f4e2277] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkE2P0lAUhjMzUUfUSFiMCUsSWUzmQr9LMY3pbQsUhq8WZjJsmsvtpTRC2-m9wMiCvTv3Lk1M3Lnzf7jRn-HCH2DAj0Sf1ZtzzptzzpvDp5-__vh2v_DEEPhR2x2Pe1KneVU64s_PZiSO7vwZ62sYD2d4K-NxrGzqZ6F63Ujl3haHDs9L6jYMx52boftIkJSKpFQEpcJNjj04PTXsUct2Ha_wLPcgIPQVS9LC43HPtc1-s-dMbKv45ih3uu_4UzYrPERLtE3iShQXn88pAhnByXJJ4gCxKIkBJdk6wgRQgjI8B1M2K90jse_0zoXlasEiMM1QHACcEcSiNQG_NwKMsoCCFEUxIxnAScxIzIR8F5q-OPAufcv2OqP-oFTLHfH5tx-_f_n0zirm_7j3h4gpXZSeitweRdJEUeNFRThxem79xByY5_3CCwsaZtpwgGrs4O0vQmMHh2tHHWPjX3Yw3MHhDhoHERbzZmjfNdtrbETWdnUn6cKH49z74zljKa1Xq5vNpvI3mSplSUZoNUUhqVqyYJs1QwEqJwlA0mQRaJwpgUZNg5ZoGxKnSi8PBj8jM92DvsFxGq_KmjjmBMh3Fa_RqV0DgxMUQRBlkfd4d9J2hpcu3yqngZ8FfrqYB5nOynOKfJz5UaBz5UXqIxrFVIecOpq0ebNrXhxkkzdveheQ07pXo6YCB_vJ2xXJXustgoJ0nsSE7mt0kTD9_4TLNEh9FPhhlqxS_ZA2r8mioHKSKJUjHaW0jPZ_wGWrT-Dqaub-BFYw3SM&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FD52EC8A6-7042-4953-90C4-F89BD3EA4074%3Fstore_ref%3DSB_A00917593U02B1M6SFK8W-A026223531S1RZJIQLR1H%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB07TZJ1CMC%2CB07TZG1CYN%2CB09MVTG6BP%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300001953270434%26i%3Daps%26aref%3DBmHOeBuVfR&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=wVgxh&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=lfixI&pd_rd_r=9ba6cc15-3183-4a12-9f98-c375808c30f5
+                                - img "SoloWIT" [ref=f4e2278]
+                              - link "SoloWIT Earpads for Bose QC35" [ref=f4e2279] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkE2P0lAUhjMzUUfUSFiMCUsSWUzmQr9LMY3pbQsUhq8WZjJsmsvtpTRC2-m9wMiCvTv3Lk1M3Lnzf7jRn-HCH2DAj0Sf1ZtzzptzzpvDp5-__vh2v_DEEPhR2x2Pe1KneVU64s_PZiSO7vwZ62sYD2d4K-NxrGzqZ6F63Ujl3haHDs9L6jYMx52boftIkJSKpFQEpcJNjj04PTXsUct2Ha_wLPcgIPQVS9LC43HPtc1-s-dMbKv45ih3uu_4UzYrPERLtE3iShQXn88pAhnByXJJ4gCxKIkBJdk6wgRQgjI8B1M2K90jse_0zoXlasEiMM1QHACcEcSiNQG_NwKMsoCCFEUxIxnAScxIzIR8F5q-OPAufcv2OqP-oFTLHfH5tx-_f_n0zirm_7j3h4gpXZSeitweRdJEUeNFRThxem79xByY5_3CCwsaZtpwgGrs4O0vQmMHh2tHHWPjX3Yw3MHhDhoHERbzZmjfNdtrbETWdnUn6cKH49z74zljKa1Xq5vNpvI3mSplSUZoNUUhqVqyYJs1QwEqJwlA0mQRaJwpgUZNg5ZoGxKnSi8PBj8jM92DvsFxGq_KmjjmBMh3Fa_RqV0DgxMUQRBlkfd4d9J2hpcu3yqngZ8FfrqYB5nOynOKfJz5UaBz5UXqIxrFVIecOpq0ebNrXhxkkzdveheQ07pXo6YCB_vJ2xXJXustgoJ0nsSE7mt0kTD9_4TLNEh9FPhhlqxS_ZA2r8mioHKSKJUjHaW0jPZ_wGWrT-Dqaub-BFYw3SM&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FD52EC8A6-7042-4953-90C4-F89BD3EA4074%3Fstore_ref%3DSB_A00917593U02B1M6SFK8W-A026223531S1RZJIQLR1H%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB07TZJ1CMC%2CB07TZG1CYN%2CB09MVTG6BP%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300001953270434%26i%3Daps%26aref%3DBmHOeBuVfR&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=wVgxh&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=lfixI&pd_rd_r=9ba6cc15-3183-4a12-9f98-c375808c30f5
+                                - generic [ref=f4e2280]:
+                                  - generic [ref=f4e2281]: SoloWIT Earpads for Bose QC35
+                                  - generic [aria-hidden] [ref=f4e2282]: SoloWIT Earpads for Bose QC35
+                              - link "Shop SoloWIT" [ref=f4e2283] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkE2P0lAUhjMzUUfUSFiMCUsSWUzmQr9LMY3pbQsUhq8WZjJsmsvtpTRC2-m9wMiCvTv3Lk1M3Lnzf7jRn-HCH2DAj0Sf1ZtzzptzzpvDp5-__vh2v_DEEPhR2x2Pe1KneVU64s_PZiSO7vwZ62sYD2d4K-NxrGzqZ6F63Ujl3haHDs9L6jYMx52boftIkJSKpFQEpcJNjj04PTXsUct2Ha_wLPcgIPQVS9LC43HPtc1-s-dMbKv45ih3uu_4UzYrPERLtE3iShQXn88pAhnByXJJ4gCxKIkBJdk6wgRQgjI8B1M2K90jse_0zoXlasEiMM1QHACcEcSiNQG_NwKMsoCCFEUxIxnAScxIzIR8F5q-OPAufcv2OqP-oFTLHfH5tx-_f_n0zirm_7j3h4gpXZSeitweRdJEUeNFRThxem79xByY5_3CCwsaZtpwgGrs4O0vQmMHh2tHHWPjX3Yw3MHhDhoHERbzZmjfNdtrbETWdnUn6cKH49z74zljKa1Xq5vNpvI3mSplSUZoNUUhqVqyYJs1QwEqJwlA0mQRaJwpgUZNg5ZoGxKnSi8PBj8jM92DvsFxGq_KmjjmBMh3Fa_RqV0DgxMUQRBlkfd4d9J2hpcu3yqngZ8FfrqYB5nOynOKfJz5UaBz5UXqIxrFVIecOpq0ebNrXhxkkzdveheQ07pXo6YCB_vJ2xXJXustgoJ0nsSE7mt0kTD9_4TLNEh9FPhhlqxS_ZA2r8mioHKSKJUjHaW0jPZ_wGWrT-Dqaub-BFYw3SM&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FD52EC8A6-7042-4953-90C4-F89BD3EA4074%3Fstore_ref%3DSB_A00917593U02B1M6SFK8W-A026223531S1RZJIQLR1H%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB07TZJ1CMC%2CB07TZG1CYN%2CB09MVTG6BP%26lp_query%3DHeadphones%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300001953270434%26i%3Daps%26aref%3DBmHOeBuVfR&ref_=sbx_be_s_3psl_mbd_mb1_cta&pd_rd_w=wVgxh&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=N0CVYRS90GWSMP4HXVMP&pd_rd_wg=lfixI&pd_rd_r=9ba6cc15-3183-4a12-9f98-c375808c30f5
+                                - generic [ref=f4e2286]:
+                                  - text: Shop
+                                  - generic [ref=f4e2287]: SoloWIT
+            - generic [ref=f4e2295]:
+              - heading "Need help?" [level=2] [ref=f4e2298]
+              - generic [ref=f4e2299]:
+                - link "Visit the help section" [ref=f4e2300] [cursor=pointer]:
+                  - /url: /gp/help/customer/display.html?nodeId=201889520
+                - text: or
+                - link "contact us" [ref=f4e2301] [cursor=pointer]:
+                  - /url: /gp/help/customer/contact-us
+          - link "Go back to filtering menu" [ref=f4e2302] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForFilterOptions"
+        - dialog "Filters" [ref=f4e2303]:
+          - generic [ref=f4e2304]:
+            - link "Skip to main search results" [ref=f4e2305] [cursor=pointer]:
+              - /url: "#s-skipLinkTargetForMainSearchResults"
+            - generic [ref=f4e2311]:
+              - group [ref=f4e2312]:
+                - heading "Popular Shopping Ideas" [level=2] [ref=f4e2313]
+                - list [ref=f4e2314]:
+                  - listitem [ref=f4e2315]:
+                    - link "Noise Cancelling" [ref=f4e2317] [cursor=pointer]:
+                      - /url: /s?k=headphones+with+noise+cancellation&ref=sr_nr_p_rag_integrated_qb_0
+                  - listitem [ref=f4e2318]:
+                    - link "Comfortable" [ref=f4e2320] [cursor=pointer]:
+                      - /url: /s?k=comfortable+headphones&ref=sr_nr_p_rag_integrated_qb_1
+                  - listitem [ref=f4e2321]:
+                    - link "Gym" [ref=f4e2323] [cursor=pointer]:
+                      - /url: /s?k=gym+headphones&ref=sr_nr_p_rag_integrated_qb_2
+                  - listitem [ref=f4e2324]:
+                    - link "With Mic" [ref=f4e2326] [cursor=pointer]:
+                      - /url: /s?k=headphones+with+mic&ref=sr_nr_p_rag_integrated_qb_3
+                  - listitem [ref=f4e2327]:
+                    - button "See more" [ref=f4e2330] [cursor=pointer]
+              - separator [aria-hidden] [ref=f4e2332]
+              - group [ref=f4e2333]:
+                - heading "Delivery Day" [level=2] [ref=f4e2334]
+                - list "Delivery Day" [ref=f4e2335]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2336]:
+                    - link "Apply the filter Get It by Tomorrow to narrow results" [ref=f4e2338] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_90%3A6741118031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=6741116031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_90_1&ds=v1%3ALy%2FUb10SmKWgTSJVzYWO6acsQIFaNK9IHvPLICsy4xc
+                      - checkbox [aria-hidden] [ref=f4e2341]
+                      - text: Get It by Tomorrow
+                  - listitem "Popular Shopping Ideas" [ref=f4e2343]:
+                    - link "Apply the filter Get It in 2 Days to narrow results" [ref=f4e2345] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_90%3A20912642031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=6741116031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_90_2&ds=v1%3AFpK466GN0uZQtRM9KGRspqW63FwFvko%2BGUVfeNlYna4
+                      - checkbox [aria-hidden] [ref=f4e2348]
+                      - text: Get It in 2 Days
+                - heading "Eligible for Free Delivery" [level=2] [ref=f4e2350]
+                - list "Eligible for Free Delivery" [ref=f4e2351]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2352]:
+                    - link "Apply the filter Free Shipping to narrow results" [ref=f4e2354] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=205563694031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AiKyhsuyWk9i7x%2FhD8E9YI%2BPSX5bz6lprTz6IIWSKu%2Bc
+                      - checkbox [aria-hidden] [ref=f4e2357]
+                      - text: Free Shipping
+                      - generic [ref=f4e2359]: Get FREE Shipping on eligible orders shipped by Amazon
+              - group [ref=f4e2360]:
+                - heading "Customer Reviews" [level=2] [ref=f4e2361]
+                - list "Customer Reviews" [ref=f4e2362]:
+                  - listitem [ref=f4e2363]:
+                    - link "Apply the filter 4 Stars & Up to narrow results" [ref=f4e2366] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_72%3A1318476031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=1318475031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_72_1&ds=v1%3A1TzyLXEIn1dEo4BAGvNjZGs197Xkikbpy%2F7cjdyDdks
+                      - generic [ref=f4e2367]: 4 Stars
+                      - text: "& Up"
+              - group [ref=f4e2369]:
+                - heading "Brands" [level=2] [ref=f4e2370]
+                - list "Brands" [ref=f4e2371]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2372]:
+                    - link "Apply the filter Sony to narrow results" [ref=f4e2374] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_123%3A237204&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=91049095031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_123_1&ds=v1%3ACXWKqfhlaNiugUFV%2FUbDwxmQKJ1OUI3UHhxiC6qnxII
+                      - checkbox [aria-hidden] [ref=f4e2377]
+                      - text: Sony
+                  - listitem "Popular Shopping Ideas" [ref=f4e2379]:
+                    - link "Apply the filter boAt to narrow results" [ref=f4e2381] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_123%3A214020&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=91049095031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_123_2&ds=v1%3AoA7S%2Fiolvgbp86W%2Ft1N9wwYEKdZascLacUlPZGWAY1c
+                      - checkbox [aria-hidden] [ref=f4e2384]
+                      - text: boAt
+                  - listitem "Popular Shopping Ideas" [ref=f4e2386]:
+                    - link "Apply the filter JBL to narrow results" [ref=f4e2388] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_123%3A233043&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=91049095031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_123_3&ds=v1%3ApNIWWCtPkTH2tmtaby1TSgrrvolt%2BHU0yDVInmjTw7A
+                      - checkbox [aria-hidden] [ref=f4e2391]
+                      - text: JBL
+                  - listitem "Popular Shopping Ideas" [ref=f4e2393]:
+                    - link "Apply the filter Bose to narrow results" [ref=f4e2395] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_123%3A264616&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=91049095031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_123_4&ds=v1%3AGd2mAMPk3VPjsxL8wAx15%2B1YFiCJZLLJ9pcZ%2BwHUPmg
+                      - checkbox [aria-hidden] [ref=f4e2398]
+                      - text: Bose
+                  - listitem "Popular Shopping Ideas" [ref=f4e2400]:
+                    - link "Apply the filter Sennheiser to narrow results" [ref=f4e2402] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_123%3A213748&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=91049095031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_123_5&ds=v1%3ApNLD20wqwbCxpNeiLAkDmtLRRTHcZiBCvTO1ojCvXkQ
+                      - checkbox [aria-hidden] [ref=f4e2405]
+                      - text: Sennheiser
+                  - listitem "Popular Shopping Ideas" [ref=f4e2407]:
+                    - link "Apply the filter OnePlus to narrow results" [ref=f4e2409] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_123%3A253649&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=91049095031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_123_6&ds=v1%3A%2F%2FVGEoIPbH3w8rOGahd0xdL6wriyuDJ03Lnu%2Bve6APQ
+                      - checkbox [aria-hidden] [ref=f4e2412]
+                      - text: OnePlus
+                  - listitem "Popular Shopping Ideas" [ref=f4e2414]:
+                    - link "Apply the filter ZEBRONICS to narrow results" [ref=f4e2416] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_123%3A396324&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=91049095031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_123_7&ds=v1%3AGY6PZxWgLvEQu2pPlyQcgIuOze4%2BZDV4zg2x7HPdwnQ
+                      - checkbox [aria-hidden] [ref=f4e2419]
+                      - text: ZEBRONICS
+                  - listitem [ref=f4e2421]:
+                    - button "See more, Brands" [ref=f4e2424] [cursor=pointer]: See more
+              - group [ref=f4e2426]:
+                - generic [ref=f4e2427]:
+                  - generic [ref=f4e2428]: Price
+                  - generic [ref=f4e2431]:
+                    - generic [ref=f4e2432]:
+                      - generic [ref=f4e2433]: ₹66
+                      - generic [aria-hidden] [ref=f4e2434]: –
+                      - generic [ref=f4e2435]: ₹325,400+
+                    - generic [ref=f4e2438]:
+                      - generic:
+                        - slider "Minimum price": "0"
+                      - generic [ref=f4e2439]:
+                        - slider "Maximum price": "190"
+                - list [ref=f4e2440]:
+                  - listitem [ref=f4e2441]:
+                    - link "Up to ₹400" [ref=f4e2443] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_36%3A-40000&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=1318502031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_36_1&ds=v1%3AO38xBqxlyERtlFCdUAM4cWgKOl0pLWsGGWLWXbSCzsk
+                  - listitem [ref=f4e2444]:
+                    - link "₹400 - ₹700" [ref=f4e2446] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_36%3A40000-70000&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=1318502031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_36_2&ds=v1%3Afh0z1qN7GX87H2%2BNYwHF0DrzFijn0eod4pjKh8TodGw
+                  - listitem [ref=f4e2447]:
+                    - link "₹700 - ₹900" [ref=f4e2449] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_36%3A70000-90000&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=1318502031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_36_3&ds=v1%3ANdZCaV5HjPAKOuKVC4jpcyrqh7dKCSD4vmixtZPgjVI
+                  - listitem [ref=f4e2450]:
+                    - link "₹900 - ₹1,400" [ref=f4e2452] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_36%3A90000-140000&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=1318502031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_36_4&ds=v1%3AF5R1FfTHH19pKTeWVGk3CueYwBIaViEVigEUvusw5e8
+                  - listitem [ref=f4e2453]:
+                    - link "Over ₹1,400" [ref=f4e2455] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_36%3A140000-&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=1318502031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_36_5&ds=v1%3AtTtYtM6QAB4uAkDyWoK9FcWqjkxNjE3ebm%2F58MFn7vs
+                - heading "Deals & Discounts" [level=2] [ref=f4e2456]
+                - list "Deals & Discounts" [ref=f4e2457]:
+                  - listitem [ref=f4e2458]:
+                    - link "All Discounts" [ref=f4e2460] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_deal_type%3A26921226031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=26921223031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_deal_type_1&ds=v1%3Azf9hnTDyb8jI4J4latSJgOZbz3gqAKJ9G%2Fp0t3YqOiM
+                  - listitem [ref=f4e2461]:
+                    - link "Buy More, Save More" [ref=f4e2463] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_deal_type%3A210770213031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=26921223031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_deal_type_2&ds=v1%3Aj4s2Yam3%2BJYK5r3rFeIuXGI4vKpwBORVrKeFRDJa2b0
+                  - listitem [ref=f4e2464]:
+                    - link "Coupons" [ref=f4e2466] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_deal_type%3A210770212031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=26921223031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_deal_type_3&ds=v1%3AVpfgoWLivso39X%2FbZNCts4dYDCUqUS%2Bl69nMlCeZbc4
+                  - listitem [ref=f4e2467]:
+                    - link "Today's Deals" [ref=f4e2469] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_deal_type%3A26921224031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=26921223031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_deal_type_4&ds=v1%3A2wh%2BHGeG2SDsbis8n2N%2FMnPVemehnypGt9xat0f%2F0Dk
+              - group [ref=f4e2470]:
+                - heading "Discount" [level=2] [ref=f4e2471]
+                - list "Discount" [ref=f4e2472]:
+                  - listitem [ref=f4e2473]:
+                    - link "10% Off or more" [ref=f4e2475] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_pct-off-with-tax%3A2665399031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=2665398031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3AQ2ySart9vlRvDImGt0pPiAMiYnI2StsUmJunIIdYt%2Fw
+                  - listitem [ref=f4e2476]:
+                    - link "25% Off or more" [ref=f4e2478] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_pct-off-with-tax%3A2665400031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=2665398031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_pct-off-with-tax_2&ds=v1%3A2SWocZq2fv8bPXNM1CD44%2FmebZ7UI6BtqimJJSqHuiM
+                  - listitem [ref=f4e2479]:
+                    - link "35% Off or more" [ref=f4e2481] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_pct-off-with-tax%3A2665402031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=2665398031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_pct-off-with-tax_3&ds=v1%3Akyez5bbN%2Fnoez5bf8FWBJVvVrFZYhqGO0%2FOOkmr40zg
+                  - listitem [ref=f4e2482]:
+                    - link "50% Off or more" [ref=f4e2484] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_pct-off-with-tax%3A2665401031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=2665398031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_pct-off-with-tax_4&ds=v1%3A5AVcV08X6lm4r%2Bax70Jt8xY0sjIr0hed3mbp2U6UEfM
+                  - listitem [ref=f4e2485]:
+                    - link "60% Off or more" [ref=f4e2487] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_pct-off-with-tax%3A27060456031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=2665398031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_pct-off-with-tax_5&ds=v1%3ANI1Km7o29HW3jYkdZuRgWDv5%2BG7LamVHfnmk7nIR5rw
+                  - listitem [ref=f4e2488]:
+                    - link "70% Off or more" [ref=f4e2490] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_pct-off-with-tax%3A27060457031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=2665398031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_pct-off-with-tax_6&ds=v1%3A4mHBpMmMsu6LHVLTugiDuQF1soOSAO0IZh%2BpUHLSmdk
+              - group [ref=f4e2491]:
+                - heading "Electronic Accessories Brands" [level=2] [ref=f4e2492]
+                - list "Electronic Accessories Brands" [ref=f4e2493]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2494]:
+                    - link "Apply the filter Made for Amazon to narrow results" [ref=f4e2496] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_format_browse-bin%3A30678585031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=30678575031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AiNK2gpCoaeeWsnfGiKX2quKoaNFhL2cx0UMV4Zhfl2Y
+                      - checkbox [aria-hidden] [ref=f4e2499]
+                      - text: Made for Amazon
+                  - listitem "Popular Shopping Ideas" [ref=f4e2501]:
+                    - link "Apply the filter Top Brands to narrow results" [ref=f4e2503] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_format_browse-bin%3A30678584031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=30678575031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_format_browse-bin_2&ds=v1%3AWSQHlFBak%2BV3YLl6pxVdKiE0AxdAFtCFmJmVi3WqGqU
+                      - checkbox [aria-hidden] [ref=f4e2506]
+                      - text: Top Brands
+              - group [ref=f4e2508]:
+                - heading "Pay On Delivery" [level=2] [ref=f4e2509]
+                - list "Pay On Delivery" [ref=f4e2510]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2511]:
+                    - link "Apply the filter Eligible for Pay On Delivery to narrow results" [ref=f4e2513] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_is_cod_eligible%3A4931671031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=4931670031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3AgVXgwCmkgABzJ8FMPEPsOn%2Bgzj%2Bj6HQxVhZqOqrDtZ8
+                      - checkbox [aria-hidden] [ref=f4e2516]
+                      - text: Eligible for Pay On Delivery
+              - group [ref=f4e2518]:
+                - heading "Colour" [level=2] [ref=f4e2519]
+                - list "Colour" [ref=f4e2520]:
+                  - listitem [ref=f4e2521]:
+                    - generic:
+                      - link "Apply the filter White to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15563997031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_1&ds=v1%3Avz7LwssvujDRWQ%2F8xDc2DybzoqTSnAhtyjEHeYfSgTE
+                        - generic [ref=f4e2522] [cursor=pointer]
+                  - listitem [ref=f4e2523]:
+                    - generic:
+                      - link "Apply the filter Black to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15563995031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_2&ds=v1%3A6C9tBUHIWzE4IFqmBrlIlmuqsPD%2BaZcdx9jrB4ZUO14
+                        - generic [ref=f4e2524] [cursor=pointer]
+                  - listitem [ref=f4e2525]:
+                    - generic:
+                      - link "Apply the filter Multicoloured to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564011031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_3&ds=v1%3AiM%2BWK6a4u5CExf7Tpq8rZiN2SwakdveFffqMm06j7sY
+                        - generic [ref=f4e2526] [cursor=pointer]
+                  - listitem [ref=f4e2527]:
+                    - generic:
+                      - link "Apply the filter Grey to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15563996031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_4&ds=v1%3AL06IrUXrLZD9nyHeajKOP1vYnUYsAdp1a5I5jc0DYhI
+                        - generic [ref=f4e2528] [cursor=pointer]
+                  - listitem [ref=f4e2529]:
+                    - generic:
+                      - link "Apply the filter Brown to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15563998031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_5&ds=v1%3A0Yv6NGHgkFYBppizPUGXTRp39fOmqPbSVDDaqgQPcTQ
+                        - generic [ref=f4e2530] [cursor=pointer]
+                  - listitem [ref=f4e2531]:
+                    - generic:
+                      - link "Apply the filter Beige to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15563999031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_6&ds=v1%3AqsRio%2FP0CQZNuHT6xTgE155Nu6QfukoJ0bDR43aU390
+                        - generic [ref=f4e2532] [cursor=pointer]
+                  - listitem [ref=f4e2533]:
+                    - generic:
+                      - link "Apply the filter Red to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564000031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_7&ds=v1%3AqVlSD%2F7bQ3FJLL2ykslbHrkAehbUeoweJaCzfg6WExw
+                        - generic [ref=f4e2534] [cursor=pointer]
+                  - listitem [ref=f4e2535]:
+                    - generic:
+                      - link "Apply the filter Pink to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564001031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_8&ds=v1%3AeVZYG4kDwdYsmF%2BuBhnDGD0l%2FKZWuWHAs5adWjk4qcE
+                        - generic [ref=f4e2536] [cursor=pointer]
+                  - listitem [ref=f4e2537]:
+                    - generic:
+                      - link "Apply the filter Orange to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564002031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_9&ds=v1%3AhJBAwEP9Ck5Dxb6UBVZ6IO%2BBnRhR0t1%2BNQjAzvP3fJU
+                        - generic [ref=f4e2538] [cursor=pointer]
+                  - listitem [ref=f4e2539]:
+                    - generic:
+                      - link "Apply the filter Yellow to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564003031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_10&ds=v1%3ANRXQo6ikCLTguyCna1lAGbdzc3dz2kGKvykFf11AqNk
+                        - generic [ref=f4e2540] [cursor=pointer]
+                  - listitem [ref=f4e2541]:
+                    - generic:
+                      - link "Apply the filter Ivory to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564004031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_11&ds=v1%3AcjI8MDhpvxMU13LX%2BU%2FiiZvol8Hj04SgxLQOrounl%2BE
+                        - generic [ref=f4e2542] [cursor=pointer]
+                  - listitem [ref=f4e2543]:
+                    - generic:
+                      - link "Apply the filter Green to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564005031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_12&ds=v1%3AjL1F5X07%2Bhs6kmLTcOOIU9V3IEHeNySpNsgs3g8mIko
+                        - generic [ref=f4e2544] [cursor=pointer]
+                  - listitem [ref=f4e2545]:
+                    - generic:
+                      - link "Apply the filter Turquoise to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564006031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_13&ds=v1%3AwSfTPFJM3PgRzQYnpv7CHs4tvfkC%2FsvEhZpcLWbXnGU
+                        - generic [ref=f4e2546] [cursor=pointer]
+                  - listitem [ref=f4e2547]:
+                    - generic:
+                      - link "Apply the filter Blue to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564007031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_14&ds=v1%3AwJFOdOp6AU0jZJcvu7BxkG0AYZHcVyny5X8SI%2F3UesE
+                        - generic [ref=f4e2548] [cursor=pointer]
+                  - listitem [ref=f4e2549]:
+                    - generic:
+                      - link "Apply the filter Purple to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564008031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_15&ds=v1%3AwwR5XhgcAlPQ3zxLntCzwIxUU5TbNwCGVT9922dK5S8
+                        - generic [ref=f4e2550] [cursor=pointer]
+                  - listitem [ref=f4e2551]:
+                    - generic:
+                      - link "Apply the filter Gold to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564009031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_16&ds=v1%3AbGlMe5TCG8rZ3b3k%2FUKdwZHic0sY1AttVRAL0BTyCuM
+                        - generic [ref=f4e2552] [cursor=pointer]
+                  - listitem [ref=f4e2553]:
+                    - generic:
+                      - link "Apply the filter Silver to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564010031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_17&ds=v1%3AgRtf6znDgFtkC2Vg8FUgNKW6E8%2Fuc7AebK%2BEErhkx44
+                        - generic [ref=f4e2554] [cursor=pointer]
+                  - listitem [ref=f4e2555]:
+                    - generic:
+                      - link "Apply the filter Transparent to narrow results":
+                        - /url: /s?k=Headphones&rh=p_n_size_two_browse-vebin%3A15564012031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=15563994031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_18&ds=v1%3AA%2FJ%2BlwZx5ewh4EtXN4YxN6VfwWgf3WFEBS9UsPpngRs
+                        - generic [ref=f4e2556] [cursor=pointer]
+              - group [ref=f4e2557]:
+                - heading "Item Condition" [level=2] [ref=f4e2558]
+                - list "Item Condition" [ref=f4e2559]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2560]:
+                    - link "Apply the filter New to narrow results" [ref=f4e2562] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_condition-type%3A8609960031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=8609959031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_condition-type_1&ds=v1%3AZHoJy3yViDr5pv9u5RPLM9CrMzKaFUpQn5crcLXsWIs
+                      - checkbox [aria-hidden] [ref=f4e2565]
+                      - text: New
+              - group [ref=f4e2567]:
+                - heading "Seller" [level=2] [ref=f4e2568]
+                - list "Seller" [ref=f4e2569]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2570]:
+                    - link "Apply the filter Raghav enterprise to narrow results" [ref=f4e2572] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_6%3AA1CD0PDUENV6SA&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=1318474031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_6_1&ds=v1%3AYAr8W5nmZI5LHkdG%2B13brbxaf%2Bebtfd78Nybjx6dOyY
+                      - checkbox [aria-hidden] [ref=f4e2575]
+                      - text: Raghav enterprise
+                  - listitem "Popular Shopping Ideas" [ref=f4e2577]:
+                    - link "Apply the filter SHOPSNOW to narrow results" [ref=f4e2579] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_6%3AAS4J1XFQ5ODIH&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=1318474031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_6_2&ds=v1%3AQ8q8GJNIibC7vRgVr1Yyd4IldZJaCCBPdE3yXuN1svI
+                      - checkbox [aria-hidden] [ref=f4e2582]
+                      - text: SHOPSNOW
+                  - listitem [ref=f4e2584]:
+                    - button "See more, Seller" [ref=f4e2587] [cursor=pointer]: See more
+              - group [ref=f4e2589]:
+                - heading "Material" [level=2] [ref=f4e2590]
+                - list "Material" [ref=f4e2591]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2592]:
+                    - link "Apply the filter Plastic to narrow results" [ref=f4e2594] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A27270334031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_1&ds=v1%3ALG6vRpiSMlaBNfdBiyN8k%2FMh2l2%2B%2BC7uSwL08HgEXJ8
+                      - checkbox [aria-hidden] [ref=f4e2597]
+                      - text: Plastic
+                  - listitem "Popular Shopping Ideas" [ref=f4e2599]:
+                    - link "Apply the filter Rubber to narrow results" [ref=f4e2601] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A27270329031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_2&ds=v1%3A%2Fg5ys%2BElAeUDBKNdpfpteun3BVbSwTXLPHh4WYLvR%2BI
+                      - checkbox [aria-hidden] [ref=f4e2604]
+                      - text: Rubber
+                  - listitem "Popular Shopping Ideas" [ref=f4e2606]:
+                    - link "Apply the filter Silicone to narrow results" [ref=f4e2608] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A65947462031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_3&ds=v1%3Acv680yJBC9PK%2F7Lwt9SH2n4qRkuaqOsj3FezahpA6rY
+                      - checkbox [aria-hidden] [ref=f4e2611]
+                      - text: Silicone
+                  - listitem "Popular Shopping Ideas" [ref=f4e2613]:
+                    - link "Apply the filter Acrylonitrile Butadiene Styrene (ABS) to narrow results" [ref=f4e2615] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A65947460031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_4&ds=v1%3AXAPGaVQL%2BA78y7A6virjUWH%2F%2Fw6MTLPc3NheFSyvYkY
+                      - checkbox [aria-hidden] [ref=f4e2618]
+                      - text: Acrylonitrile Butadiene Styrene (ABS)
+                  - listitem "Popular Shopping Ideas" [ref=f4e2620]:
+                    - link "Apply the filter Aluminium to narrow results" [ref=f4e2622] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A27270331031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_5&ds=v1%3AbTSHciK39QRCzHEKSyogZJbWytyUQRP3DiEqA5upZwc
+                      - checkbox [aria-hidden] [ref=f4e2625]
+                      - text: Aluminium
+                  - listitem "Popular Shopping Ideas" [ref=f4e2627]:
+                    - link "Apply the filter Carbon Fibre to narrow results" [ref=f4e2629] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A212534042031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_6&ds=v1%3AC%2BcwucxvZiN3DEmw9Yzt%2FSDDMTyvI9T2BUnyssMyx24
+                      - checkbox [aria-hidden] [ref=f4e2632]
+                      - text: Carbon Fibre
+                  - listitem "Popular Shopping Ideas" [ref=f4e2634]:
+                    - link "Apply the filter Faux Leather to narrow results" [ref=f4e2636] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A27270332031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_7&ds=v1%3AT88z807KFdFahy4cG%2BvupmOk2hxDaaEErTD5WrFKK9U
+                      - checkbox [aria-hidden] [ref=f4e2639]
+                      - text: Faux Leather
+                  - listitem "Popular Shopping Ideas" [ref=f4e2641]:
+                    - link "Apply the filter Leather to narrow results" [ref=f4e2643] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A27270333031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_8&ds=v1%3ACECuOla%2B3%2BH9TDrjLuDhfKmrsD5dZ2d%2FZ5V09scn8Q0
+                      - checkbox [aria-hidden] [ref=f4e2646]
+                      - text: Leather
+                  - listitem "Popular Shopping Ideas" [ref=f4e2648]:
+                    - link "Apply the filter Metal to narrow results" [ref=f4e2650] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A65947468031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_9&ds=v1%3A7RUkqsuvOf0is%2FpyEd09tGEtl0aEgBlOadBadjUOtQA
+                      - checkbox [aria-hidden] [ref=f4e2653]
+                      - text: Metal
+                  - listitem "Popular Shopping Ideas" [ref=f4e2655]:
+                    - link "Apply the filter Nylon to narrow results" [ref=f4e2657] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A224779558031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_10&ds=v1%3AL32C8em4okTipBAdgdjWMfiNldNN%2FqIV4wN%2BJYfjHkM
+                      - checkbox [aria-hidden] [ref=f4e2660]
+                      - text: Nylon
+                  - listitem "Popular Shopping Ideas" [ref=f4e2662]:
+                    - link "Apply the filter Polycarbonate (PC) to narrow results" [ref=f4e2664] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A65947466031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_11&ds=v1%3A4aNZGpaCqVu%2B%2FMShahOA9c6%2Blgl%2FTm2oQswogDfjKBA
+                      - checkbox [aria-hidden] [ref=f4e2667]
+                      - text: Polycarbonate (PC)
+                  - listitem "Popular Shopping Ideas" [ref=f4e2669]:
+                    - link "Apply the filter Polyurethane (PU) to narrow results" [ref=f4e2671] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A65947465031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_12&ds=v1%3AjDlxHyh6MYUnr2AK7SmjOGqMDYNbvm%2BT%2Fr0q9EkgtkU
+                      - checkbox [aria-hidden] [ref=f4e2674]
+                      - text: Polyurethane (PU)
+                  - listitem "Popular Shopping Ideas" [ref=f4e2676]:
+                    - link "Apply the filter Stainless Steel to narrow results" [ref=f4e2678] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A27270335031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_13&ds=v1%3Aj21eJwKZjLhVLf3KVCcL6kujLqfQxlXc0%2FY6nQXH5%2B4
+                      - checkbox [aria-hidden] [ref=f4e2681]
+                      - text: Stainless Steel
+                  - listitem "Popular Shopping Ideas" [ref=f4e2683]:
+                    - link "Apply the filter Thermoplastic Elastomer (TPE) to narrow results" [ref=f4e2685] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A77182680031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_14&ds=v1%3ALtP%2FUI577CauUqE6CWpjkoaGHyKY4kZ9VUh3%2BHLZBPQ
+                      - checkbox [aria-hidden] [ref=f4e2688]
+                      - text: Thermoplastic Elastomer (TPE)
+                  - listitem "Popular Shopping Ideas" [ref=f4e2690]:
+                    - link "Apply the filter Wood to narrow results" [ref=f4e2692] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003076768111%3A27270330031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27270322031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003076768111_15&ds=v1%3ARObidzCAYnqA0JN9cDnbUM%2FGg7WiB0cPaGaksj%2BdKDY
+                      - checkbox [aria-hidden] [ref=f4e2695]
+                      - text: Wood
+              - group [ref=f4e2697]:
+                - heading "Availability" [level=2] [ref=f4e2698]
+                - list "Availability" [ref=f4e2699]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2700]:
+                    - link "Apply the filter Include Out of Stock to narrow results" [ref=f4e2702] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_availability%3A1318485031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=1318483031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_availability_2&ds=v1%3AwsRB7zDiWeJXyJntk9eL6HPYZYBduMCT62aPBX9%2FEZ4
+                      - checkbox [aria-hidden] [ref=f4e2705]
+                      - text: Include Out of Stock
+              - group [ref=f4e2707]:
+                - heading "New Arrivals" [level=2] [ref=f4e2708]
+                - list "New Arrivals" [ref=f4e2709]:
+                  - listitem [ref=f4e2710]:
+                    - link "Last 30 days" [ref=f4e2712] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_date_first_available_absolute%3A1318487031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=1318486031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_date_first_available_absolute_1&ds=v1%3AqKttXU59nMUI%2BG8G2TitDfkp8R1EHy0AhBrPpg1dKEI
+                  - listitem [ref=f4e2713]:
+                    - link "Last 90 days" [ref=f4e2715] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_date_first_available_absolute%3A1318488031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=1318486031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_date_first_available_absolute_2&ds=v1%3AZ47v4xnn0TEHR9X6DrV6cSglkk1ik7Wv48BgAXurj7U
+              - group [ref=f4e2716]:
+                - heading "Features" [level=2] [ref=f4e2717]
+                - list "Features" [ref=f4e2718]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2719]:
+                    - link "Apply the filter With Microphone to narrow results" [ref=f4e2721] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_three_browse-bin%3A13943166031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=6631674031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_three_browse-bin_1&ds=v1%3ABIpQVHvA0eziPjuDfgRpQJgjSuvXqzZhG2nqIvzCa9w
+                      - checkbox [aria-hidden] [ref=f4e2724]
+                      - text: With Microphone
+                  - listitem "Popular Shopping Ideas" [ref=f4e2726]:
+                    - link "Apply the filter Tangle Free Cord to narrow results" [ref=f4e2728] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_three_browse-bin%3A13943169031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=6631674031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_three_browse-bin_2&ds=v1%3A1S8ldo5LTDumQ7PIBcXAdwxLcQlbWLkGpfmqqr%2F5uP8
+                      - checkbox [aria-hidden] [ref=f4e2731]
+                      - text: Tangle Free Cord
+              - group [ref=f4e2733]:
+                - heading "Sensitivity" [level=2] [ref=f4e2734]
+                - list "Sensitivity" [ref=f4e2735]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2736]:
+                    - link "Apply the filter Up to 99 dB to narrow results" [ref=f4e2738] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003532804111%3A56163596031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=56162630031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003532804111_1&ds=v1%3Aayl29x%2FRRpsnx6YxZ8nwDshnZLzwJ89HJemldO59m%2B4
+                      - checkbox [aria-hidden] [ref=f4e2741]
+                      - text: Up to 99 dB
+                  - listitem "Popular Shopping Ideas" [ref=f4e2743]:
+                    - link "Apply the filter 100 to 103 dB to narrow results" [ref=f4e2745] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003532804111%3A56163595031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=56162630031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003532804111_2&ds=v1%3AydY3dVdyR5Qah3TLXlAFVTaa6fRM75R64zojWPR22Kg
+                      - checkbox [aria-hidden] [ref=f4e2748]
+                      - text: 100 to 103 dB
+                  - listitem "Popular Shopping Ideas" [ref=f4e2750]:
+                    - link "Apply the filter 104 to 107 dB to narrow results" [ref=f4e2752] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003532804111%3A56163597031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=56162630031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003532804111_3&ds=v1%3AT6UJiS9cOBgmM%2FivNH6CcAsLVz2CoMFjWsEgai4kBCs
+                      - checkbox [aria-hidden] [ref=f4e2755]
+                      - text: 104 to 107 dB
+                  - listitem "Popular Shopping Ideas" [ref=f4e2757]:
+                    - link "Apply the filter 108 dB & above to narrow results" [ref=f4e2759] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003532804111%3A56163598031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=56162630031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003532804111_4&ds=v1%3AJoPrJP2LYKsQitKljy9SyAkfFpiKBcOkJtlewbbj7HM
+                      - checkbox [aria-hidden] [ref=f4e2762]
+                      - text: 108 dB & above
+              - group [ref=f4e2764]:
+                - heading "Battery Life" [level=2] [ref=f4e2765]
+                - list "Battery Life" [ref=f4e2766]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2767]:
+                    - link "Apply the filter Up to 9 h to narrow results" [ref=f4e2769] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499813111%3A100426761031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426750031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499813111_1&ds=v1%3A26nOE0b2qvKSpamhmQHq1Bd%2BiAiIYy7J0HHAcdoApuc
+                      - checkbox [aria-hidden] [ref=f4e2772]
+                      - text: Up to 9 h
+                  - listitem "Popular Shopping Ideas" [ref=f4e2774]:
+                    - link "Apply the filter 10 to 14 h to narrow results" [ref=f4e2776] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499813111%3A100426763031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426750031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499813111_2&ds=v1%3AB%2By54%2FP4SGJZgzFqsVO8Mg5CDVeCo5PaE6hThAzz4G8
+                      - checkbox [aria-hidden] [ref=f4e2779]
+                      - text: 10 to 14 h
+                  - listitem "Popular Shopping Ideas" [ref=f4e2781]:
+                    - link "Apply the filter 15 to 19 h to narrow results" [ref=f4e2783] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499813111%3A100426760031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426750031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499813111_3&ds=v1%3AaURc6NNK5oP5vhKITGFzmAP9Zsh4vNqsxmhQehrRmkI
+                      - checkbox [aria-hidden] [ref=f4e2786]
+                      - text: 15 to 19 h
+                  - listitem "Popular Shopping Ideas" [ref=f4e2788]:
+                    - link "Apply the filter 20 to 24 h to narrow results" [ref=f4e2790] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499813111%3A100426762031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426750031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499813111_4&ds=v1%3Alk4asuZGh%2FURH2glqjzb5jqE2eWQORGY6kO6dJS2j5c
+                      - checkbox [aria-hidden] [ref=f4e2793]
+                      - text: 20 to 24 h
+                  - listitem "Popular Shopping Ideas" [ref=f4e2795]:
+                    - link "Apply the filter 25 h & above to narrow results" [ref=f4e2797] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499813111%3A100426759031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426750031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499813111_5&ds=v1%3Akm5LllCYPqYlEA5PZgN0dOp1Wmj6WBa36hD%2Ft3Zprvg
+                      - checkbox [aria-hidden] [ref=f4e2800]
+                      - text: 25 h & above
+              - group [ref=f4e2802]:
+                - heading "Battery Charge Time" [level=2] [ref=f4e2803]
+                - list "Battery Charge Time" [ref=f4e2804]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2805]:
+                    - link "Apply the filter Up to 1 h to narrow results" [ref=f4e2807] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015490467111%3A100422688031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100422679031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015490467111_1&ds=v1%3ALfiIkNli5u8NW07c%2F0Vodw4fAErmZAdltX8MVPgCSow
+                      - checkbox [aria-hidden] [ref=f4e2810]
+                      - text: Up to 1 h
+                  - listitem "Popular Shopping Ideas" [ref=f4e2812]:
+                    - link "Apply the filter 1 to 1.9 h to narrow results" [ref=f4e2814] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015490467111%3A100422684031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100422679031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015490467111_2&ds=v1%3AGd5ezJLnOlG2%2B1JSVdulOUcH%2F6dGgKazrtK52qGgacA
+                      - checkbox [aria-hidden] [ref=f4e2817]
+                      - text: 1 to 1.9 h
+                  - listitem "Popular Shopping Ideas" [ref=f4e2819]:
+                    - link "Apply the filter 2 to 2.9 h to narrow results" [ref=f4e2821] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015490467111%3A100422687031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100422679031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015490467111_3&ds=v1%3A3qQ2ZppScWhenojJHhcbf02Aqe7vWg9a95STUZPsdd4
+                      - checkbox [aria-hidden] [ref=f4e2824]
+                      - text: 2 to 2.9 h
+                  - listitem "Popular Shopping Ideas" [ref=f4e2826]:
+                    - link "Apply the filter 3 h & above to narrow results" [ref=f4e2828] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015490467111%3A100422686031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100422679031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015490467111_4&ds=v1%3Ab9FzzN2WhZAPQ3oeOTPjraQ%2FUXJoqMSmymjzlV7eErQ
+                      - checkbox [aria-hidden] [ref=f4e2831]
+                      - text: 3 h & above
+              - group [ref=f4e2833]:
+                - heading "Noise Control" [level=2] [ref=f4e2834]
+                - list "Noise Control" [ref=f4e2835]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2836]:
+                    - link "Apply the filter Active Noise Cancellation to narrow results" [ref=f4e2838] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003195531111%3A27957752031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27957750031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003195531111_1&ds=v1%3AqdRyIRMkRkbtQIg1TqOtLcpx1Mi1o6aoqE%2BN8Gj%2FSVE
+                      - checkbox [aria-hidden] [ref=f4e2841]
+                      - text: Active Noise Cancellation
+                  - listitem "Popular Shopping Ideas" [ref=f4e2843]:
+                    - link "Apply the filter Sound Isolation to narrow results" [ref=f4e2845] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003195531111%3A27957754031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27957750031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003195531111_2&ds=v1%3AMrsVJvMPfx4%2BebXb02pu%2FRKfEVbYcV8XZ2a52tpAI9Y
+                      - checkbox [aria-hidden] [ref=f4e2848]
+                      - text: Sound Isolation
+                  - listitem "Popular Shopping Ideas" [ref=f4e2850]:
+                    - link "Apply the filter None to narrow results" [ref=f4e2852] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003195531111%3A27957753031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27957750031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003195531111_3&ds=v1%3Ah8yaUwoikVWbungTVMD8Du8eDAw%2F3RsCOcCqHExkGB8
+                      - checkbox [aria-hidden] [ref=f4e2855]
+                      - text: None
+                  - listitem "Popular Shopping Ideas" [ref=f4e2857]:
+                    - link "Apply the filter Passive Noise Cancellation to narrow results" [ref=f4e2859] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003195531111%3A82376285031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27957750031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003195531111_4&ds=v1%3A9yHfh3spQGD1UUe%2FASn9JwIdc8ywzhL3ViXeMph3Ibs
+                      - checkbox [aria-hidden] [ref=f4e2862]
+                      - text: Passive Noise Cancellation
+                  - listitem "Popular Shopping Ideas" [ref=f4e2864]:
+                    - link "Apply the filter Adaptive Noise Cancellation to narrow results" [ref=f4e2866] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003195531111%3A82376284031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27957750031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003195531111_5&ds=v1%3A1thFpTYMvuGcKyEXOXUF0FeOwB%2BhUyWW6vXlJ3EcIo8
+                      - checkbox [aria-hidden] [ref=f4e2869]
+                      - text: Adaptive Noise Cancellation
+                  - listitem "Popular Shopping Ideas" [ref=f4e2871]:
+                    - link "Apply the filter Hybrid Noise Cancellation to narrow results" [ref=f4e2873] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003195531111%3A82376283031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27957750031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003195531111_6&ds=v1%3ANlGKBJOwQPelmNRghpdoojF625V1mVsf6YUrHu5Mp0w
+                      - checkbox [aria-hidden] [ref=f4e2876]
+                      - text: Hybrid Noise Cancellation
+                  - listitem "Popular Shopping Ideas" [ref=f4e2878]:
+                    - link "Apply the filter Environmental Noise Cancellation to narrow results" [ref=f4e2880] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003195531111%3A210780324031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27957750031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003195531111_7&ds=v1%3AV0vszqlBp%2FZnwkcP2Y74lltExRRIt76OeXVbiMIq83Y
+                      - checkbox [aria-hidden] [ref=f4e2883]
+                      - text: Environmental Noise Cancellation
+              - group [ref=f4e2885]:
+                - heading "Noise Control Features" [level=2] [ref=f4e2886]
+                - list "Noise Control Features" [ref=f4e2887]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2888]:
+                    - link "Apply the filter Adjustable Levels to narrow results" [ref=f4e2890] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101017149505111%3A215590123031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=215590122031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101017149505111_1&ds=v1%3AtcGt4vfmWfK6UJaVrpBj1z1ZHM%2F2g9uqcQjp9%2BB1Gp4
+                      - checkbox [aria-hidden] [ref=f4e2893]
+                      - text: Adjustable Levels
+                  - listitem "Popular Shopping Ideas" [ref=f4e2895]:
+                    - link "Apply the filter Transparency Mode to narrow results" [ref=f4e2897] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101017149505111%3A215590125031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=215590122031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101017149505111_2&ds=v1%3ASQYDg8i1K%2BBtR%2F%2FILhJBLO4QZNTHJVG9Lo7M5xQKqmQ
+                      - checkbox [aria-hidden] [ref=f4e2900]
+                      - text: Transparency Mode
+                  - listitem "Popular Shopping Ideas" [ref=f4e2902]:
+                    - link "Apply the filter Wind Noise Reduction to narrow results" [ref=f4e2904] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101017149505111%3A215590124031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=215590122031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101017149505111_3&ds=v1%3AsH9U1S0lkRS563bmBgkdurzq87iQRkzC5YOB3i7Z%2BJs
+                      - checkbox [aria-hidden] [ref=f4e2907]
+                      - text: Wind Noise Reduction
+              - group [ref=f4e2909]:
+                - heading "Control Method" [level=2] [ref=f4e2910]
+                - list "Control Method" [ref=f4e2911]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2912]:
+                    - link "Apply the filter App to narrow results" [ref=f4e2914] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002987493111%3A27179568031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179529031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002987493111_1&ds=v1%3AdlBsm29%2Fs0T1jk%2BMCU8lj2dNufLFmcCR2JOyq44QCY8
+                      - checkbox [aria-hidden] [ref=f4e2917]
+                      - text: App
+                  - listitem "Popular Shopping Ideas" [ref=f4e2919]:
+                    - link "Apply the filter Gesture to narrow results" [ref=f4e2921] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002987493111%3A207962529031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179529031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002987493111_2&ds=v1%3AIB5%2Bpe%2BAm%2FPo%2BRv3X8YEZb3qmKdei9eUFYgOk5MP3jI
+                      - checkbox [aria-hidden] [ref=f4e2924]
+                      - text: Gesture
+                  - listitem "Popular Shopping Ideas" [ref=f4e2926]:
+                    - link "Apply the filter Push Button to narrow results" [ref=f4e2928] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002987493111%3A207314585031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179529031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002987493111_3&ds=v1%3AJWh76jtu%2FtgTL8BxvfGP9HlNahEdKXoQGGakCwwbMJo
+                      - checkbox [aria-hidden] [ref=f4e2931]
+                      - text: Push Button
+                  - listitem "Popular Shopping Ideas" [ref=f4e2933]:
+                    - link "Apply the filter Remote to narrow results" [ref=f4e2935] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002987493111%3A27179569031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179529031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002987493111_4&ds=v1%3AkpwX95XwBwGZMDnZsUp3z0HL1Qln9JdQSuJESo0gBMg
+                      - checkbox [aria-hidden] [ref=f4e2938]
+                      - text: Remote
+                  - listitem "Popular Shopping Ideas" [ref=f4e2940]:
+                    - link "Apply the filter Touch to narrow results" [ref=f4e2942] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002987493111%3A27179571031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179529031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002987493111_5&ds=v1%3ABds81iLvBl7YsV2f7L2BPMD%2FnSNbpYBNP936cGH2iCM
+                      - checkbox [aria-hidden] [ref=f4e2945]
+                      - text: Touch
+                  - listitem "Popular Shopping Ideas" [ref=f4e2947]:
+                    - link "Apply the filter Voice to narrow results" [ref=f4e2949] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002987493111%3A27179570031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179529031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002987493111_6&ds=v1%3AHY8piNA7MJEPIbct2hnYltXvg0P%2B2ECgh4lsqz5y7a0
+                      - checkbox [aria-hidden] [ref=f4e2952]
+                      - text: Voice
+              - group [ref=f4e2954]:
+                - heading "Purpose" [level=2] [ref=f4e2955]
+                - list "Purpose" [ref=f4e2956]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e2957]:
+                    - link "Apply the filter Music Listening to narrow results" [ref=f4e2959] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101016755135111%3A207881418031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=207881403031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101016755135111_1&ds=v1%3A7Gkp6IAlUHHb%2FRYhl9gQurI6LRaI1PWcGwzWDTFbeDA
+                      - checkbox [aria-hidden] [ref=f4e2962]
+                      - text: Music Listening
+                  - listitem "Popular Shopping Ideas" [ref=f4e2964]:
+                    - link "Apply the filter Phone Calling to narrow results" [ref=f4e2966] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101016755135111%3A207881409031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=207881403031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101016755135111_2&ds=v1%3Az1j2iXXwN%2FD0RLSVTugQh2aNWyVsnpTHZCGBAbcycFA
+                      - checkbox [aria-hidden] [ref=f4e2969]
+                      - text: Phone Calling
+                  - listitem "Popular Shopping Ideas" [ref=f4e2971]:
+                    - link "Apply the filter Gaming to narrow results" [ref=f4e2973] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101016755135111%3A207881419031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=207881403031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101016755135111_3&ds=v1%3Ab%2Br3sANNJJKrRrl%2BdNXAA4qAc%2FBX1RiWv2bzgONQVZs
+                      - checkbox [aria-hidden] [ref=f4e2976]
+                      - text: Gaming
+                  - listitem "Popular Shopping Ideas" [ref=f4e2978]:
+                    - link "Apply the filter Commuting to narrow results" [ref=f4e2980] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101016755135111%3A207881411031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=207881403031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101016755135111_4&ds=v1%3A3Zge5%2F9ZPI4jE%2BKiwJcNFxiuCilwdpbrFhLLV%2BEUiWU
+                      - checkbox [aria-hidden] [ref=f4e2983]
+                      - text: Commuting
+                  - listitem "Popular Shopping Ideas" [ref=f4e2985]:
+                    - link "Apply the filter Cycling to narrow results" [ref=f4e2987] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101016755135111%3A207881412031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=207881403031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101016755135111_5&ds=v1%3Aje2JKcQYZkkeC4B6Qi6S7eXzU3MyizytJr5ovbw4ITw
+                      - checkbox [aria-hidden] [ref=f4e2990]
+                      - text: Cycling
+                  - listitem "Popular Shopping Ideas" [ref=f4e2992]:
+                    - link "Apply the filter Exercising to narrow results" [ref=f4e2994] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101016755135111%3A207881406031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=207881403031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101016755135111_6&ds=v1%3AooZ5nleZSqqJfa10wbe%2BVLlFSjdt96pfPbOodfJ0iZY
+                      - checkbox [aria-hidden] [ref=f4e2997]
+                      - text: Exercising
+                  - listitem "Popular Shopping Ideas" [ref=f4e2999]:
+                    - link "Apply the filter Lawn Care to narrow results" [ref=f4e3001] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101016755135111%3A207881408031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=207881403031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101016755135111_7&ds=v1%3Ai%2FBygefmo47WbrHqmakRQEzrcVS6Z%2FH3mIG2LM%2FqnTQ
+                      - checkbox [aria-hidden] [ref=f4e3004]
+                      - text: Lawn Care
+                  - listitem [ref=f4e3006]:
+                    - button "See more, Purpose" [ref=f4e3009] [cursor=pointer]: See more
+              - group [ref=f4e3011]:
+                - heading "Earpiece Shape" [level=2] [ref=f4e3012]
+                - list "Earpiece Shape" [ref=f4e3013]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3014]:
+                    - link "Apply the filter Bud to narrow results" [ref=f4e3016] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101014793102111%3A88307595031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=88307591031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101014793102111_1&ds=v1%3AmZNXfsehcN50a06q5oZDsLR8VuIFcB6akoDrwBHM1yk
+                      - checkbox [aria-hidden] [ref=f4e3019]
+                      - text: Bud
+                  - listitem "Popular Shopping Ideas" [ref=f4e3021]:
+                    - link "Apply the filter Circle to narrow results" [ref=f4e3023] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101014793102111%3A88307597031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=88307591031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101014793102111_2&ds=v1%3A2l0xeU4sjpALEf5AoruMd6Uo7kJEH7djMdHtwUcm%2Bks
+                      - checkbox [aria-hidden] [ref=f4e3026]
+                      - text: Circle
+                  - listitem "Popular Shopping Ideas" [ref=f4e3028]:
+                    - link "Apply the filter Hook to narrow results" [ref=f4e3030] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101014793102111%3A88307592031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=88307591031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101014793102111_3&ds=v1%3APMulPpbTABHa7%2FeP7LzMBuCYxVKI0wzNCsctekzf0Lk
+                      - checkbox [aria-hidden] [ref=f4e3033]
+                      - text: Hook
+                  - listitem "Popular Shopping Ideas" [ref=f4e3035]:
+                    - link "Apply the filter Oval to narrow results" [ref=f4e3037] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101014793102111%3A88307593031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=88307591031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101014793102111_4&ds=v1%3AIlXEYGJJZu3gwGyiOBsZXC%2BRFaEPJROr3t4DSRdMBUo
+                      - checkbox [aria-hidden] [ref=f4e3040]
+                      - text: Oval
+                  - listitem "Popular Shopping Ideas" [ref=f4e3042]:
+                    - link "Apply the filter Rectangle to narrow results" [ref=f4e3044] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101014793102111%3A88307598031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=88307591031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101014793102111_5&ds=v1%3Aihts%2BrxAIdgYTKOLiE%2Bw949L8326eHi6lHGekp5ZzE4
+                      - checkbox [aria-hidden] [ref=f4e3047]
+                      - text: Rectangle
+                  - listitem "Popular Shopping Ideas" [ref=f4e3049]:
+                    - link "Apply the filter Square to narrow results" [ref=f4e3051] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101014793102111%3A88307594031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=88307591031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101014793102111_6&ds=v1%3AW74UFqF%2FJcd2jCFH2IfYVUmUmydKEh%2FOFNjZ8b%2FI6vs
+                      - checkbox [aria-hidden] [ref=f4e3054]
+                      - text: Square
+                  - listitem "Popular Shopping Ideas" [ref=f4e3056]:
+                    - link "Apply the filter Stick to narrow results" [ref=f4e3058] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101014793102111%3A88307596031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=88307591031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101014793102111_7&ds=v1%3AcjFD1ahKJJyWsGV1fFe75CJRnai%2F0lm1Q7FuA5Cm9cE
+                      - checkbox [aria-hidden] [ref=f4e3061]
+                      - text: Stick
+              - group [ref=f4e3063]:
+                - heading "Age Range" [level=2] [ref=f4e3064]
+                - list "Age Range" [ref=f4e3065]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3066]:
+                    - link "Apply the filter Kid to narrow results" [ref=f4e3068] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_sixteen_browse-bin%3A27387678031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27387660031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_sixteen_browse-bin_1&ds=v1%3AJZ7SPKTX7WU%2BzykJv3W2ffqOSIBly0zwFCAatRGzxc0
+                      - checkbox [aria-hidden] [ref=f4e3071]
+                      - text: Kid
+                  - listitem "Popular Shopping Ideas" [ref=f4e3073]:
+                    - link "Apply the filter Adult to narrow results" [ref=f4e3075] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_sixteen_browse-bin%3A27387679031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27387660031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_sixteen_browse-bin_2&ds=v1%3AGk3q%2B3%2FQM5JqhYGGkLlLIuokMW7vubv507G6VMfYvxo
+                      - checkbox [aria-hidden] [ref=f4e3078]
+                      - text: Adult
+                  - listitem "Popular Shopping Ideas" [ref=f4e3080]:
+                    - link "Apply the filter Teen to narrow results" [ref=f4e3082] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_sixteen_browse-bin%3A68663467031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27387660031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_sixteen_browse-bin_3&ds=v1%3A5uH1DGXCN88er4r703R5n6nSAbNBHQAMabb2dnjP5e4
+                      - checkbox [aria-hidden] [ref=f4e3085]
+                      - text: Teen
+              - group [ref=f4e3087]:
+                - heading "Water Resistance Level" [level=2] [ref=f4e3088]
+                - list "Water Resistance Level" [ref=f4e3089]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3090]:
+                    - link "Apply the filter Moisture Resistant to narrow results" [ref=f4e3092] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101016670375111%3A207192524031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=207192522031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101016670375111_1&ds=v1%3ALVGTiVl8NPSAxMPaW1AkIoxxJEgw2LbcE2kC%2FWDaiBc
+                      - checkbox [aria-hidden] [ref=f4e3095]
+                      - text: Moisture Resistant
+                  - listitem "Popular Shopping Ideas" [ref=f4e3097]:
+                    - link "Apply the filter Not Water Resistant to narrow results" [ref=f4e3099] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101016670375111%3A207192523031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=207192522031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101016670375111_2&ds=v1%3A5RjTx2pMjBgc8BsnV0WbJQ6Hf%2F6GBn749FnZVUaH4lM
+                      - checkbox [aria-hidden] [ref=f4e3102]
+                      - text: Not Water Resistant
+                  - listitem "Popular Shopping Ideas" [ref=f4e3104]:
+                    - link "Apply the filter Water Repellent to narrow results" [ref=f4e3106] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101016670375111%3A207192527031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=207192522031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101016670375111_3&ds=v1%3ACChl%2F9BIppa1TdiASgfB4Hf%2FWSWwWcvAazXoat2TngE
+                      - checkbox [aria-hidden] [ref=f4e3109]
+                      - text: Water Repellent
+                  - listitem "Popular Shopping Ideas" [ref=f4e3111]:
+                    - link "Apply the filter Water Resistant to narrow results" [ref=f4e3113] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101016670375111%3A207192525031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=207192522031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101016670375111_4&ds=v1%3AMMSKDUwdLHOR8glSv%2FsatfUm6OEX2s9fmsbOm4Vdf88
+                      - checkbox [aria-hidden] [ref=f4e3116]
+                      - text: Water Resistant
+                  - listitem "Popular Shopping Ideas" [ref=f4e3118]:
+                    - link "Apply the filter Waterproof to narrow results" [ref=f4e3120] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101016670375111%3A207192526031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=207192522031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101016670375111_5&ds=v1%3Aoqeyvcq8eo8Zyqwi7y0kVYlDoBGyK%2BMcI7EU%2BXGtI%2Fk
+                      - checkbox [aria-hidden] [ref=f4e3123]
+                      - text: Waterproof
+              - group [ref=f4e3125]:
+                - heading "Headphones Form Factor" [level=2] [ref=f4e3126]
+                - list "Headphones Form Factor" [ref=f4e3127]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3128]:
+                    - link "Apply the filter In Ear to narrow results" [ref=f4e3130] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_two_browse-bin%3A27344393031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27344392031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_two_browse-bin_1&ds=v1%3AV%2FmlzQv36utwX5g3OQDtBmOaMKxXao5W%2FEtxXQnaDd0
+                      - checkbox [aria-hidden] [ref=f4e3133]
+                      - text: In Ear
+                  - listitem "Popular Shopping Ideas" [ref=f4e3135]:
+                    - link "Apply the filter Neckband to narrow results" [ref=f4e3137] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_two_browse-bin%3A207962822031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27344392031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_two_browse-bin_2&ds=v1%3ALycCs0ZVmA5wy9e86xxeHS2CKDwCYPYtTmJbVHTWY8M
+                      - checkbox [aria-hidden] [ref=f4e3140]
+                      - text: Neckband
+                  - listitem "Popular Shopping Ideas" [ref=f4e3142]:
+                    - link "Apply the filter On Ear to narrow results" [ref=f4e3144] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_two_browse-bin%3A27344394031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27344392031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_two_browse-bin_3&ds=v1%3Av5gx3KkrKYRtXHedPueYGr0YnRyPFohbn9fYZ930Dfo
+                      - checkbox [aria-hidden] [ref=f4e3147]
+                      - text: On Ear
+                  - listitem "Popular Shopping Ideas" [ref=f4e3149]:
+                    - link "Apply the filter Over Ear to narrow results" [ref=f4e3151] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_two_browse-bin%3A27344395031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27344392031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_two_browse-bin_4&ds=v1%3AMa%2BiBRbGd1UFe0b36XX9%2BSiRAfoHnum1XcdMY9lwHHU
+                      - checkbox [aria-hidden] [ref=f4e3154]
+                      - text: Over Ear
+                  - listitem "Popular Shopping Ideas" [ref=f4e3156]:
+                    - link "Apply the filter True Wireless to narrow results" [ref=f4e3158] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_two_browse-bin%3A88081472031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27344392031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_two_browse-bin_5&ds=v1%3AwLrluTI1BpELhFwBsm20x4JLckJ3SqeC2UECLdAdNLc
+                      - checkbox [aria-hidden] [ref=f4e3161]
+                      - text: True Wireless
+              - group [ref=f4e3163]:
+                - heading "Connectivity" [level=2] [ref=f4e3164]
+                - list "Connectivity" [ref=f4e3165]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3166]:
+                    - link "Apply the filter Hybrid to narrow results" [ref=f4e3168] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_fifteen_browse-bin%3A216304941031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27315987031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_fifteen_browse-bin_1&ds=v1%3AP9NmTSGdz9E%2BPw5zVPP9bcgtkw%2Bi77%2F4knyu%2FfncrSs
+                      - checkbox [aria-hidden] [ref=f4e3171]
+                      - text: Hybrid
+                  - listitem "Popular Shopping Ideas" [ref=f4e3173]:
+                    - link "Apply the filter Wired to narrow results" [ref=f4e3175] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_fifteen_browse-bin%3A27315989031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27315987031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_fifteen_browse-bin_2&ds=v1%3AdX80DBW%2FbXhWB%2BWKLUDgR4jtuSXFJOCrh%2FZXlpUkHDg
+                      - checkbox [aria-hidden] [ref=f4e3178]
+                      - text: Wired
+                  - listitem "Popular Shopping Ideas" [ref=f4e3180]:
+                    - link "Apply the filter Wireless to narrow results" [ref=f4e3182] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_fifteen_browse-bin%3A27315988031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27315987031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_fifteen_browse-bin_3&ds=v1%3AcSLXsTgtePfDvvvLvy3ri3f0TqKx9ChaCwzQAPntulo
+                      - checkbox [aria-hidden] [ref=f4e3185]
+                      - text: Wireless
+              - group [ref=f4e3187]:
+                - heading "Count" [level=2] [ref=f4e3188]
+                - list "Count" [ref=f4e3189]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3190]:
+                    - link "Apply the filter 1 to narrow results" [ref=f4e3192] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015206201111%3A94077349031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=94077346031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015206201111_1&ds=v1%3AK%2FShMLLIHbT5%2FqLTrL5IazNs%2FfypbP09kKSNmq4T8sA
+                      - checkbox [aria-hidden] [ref=f4e3195]
+                      - text: "1"
+                  - listitem "Popular Shopping Ideas" [ref=f4e3197]:
+                    - link "Apply the filter 2 to narrow results" [ref=f4e3199] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015206201111%3A94077347031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=94077346031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015206201111_2&ds=v1%3AN09NpNg6SlRmOrz8jN4Y4K8J72aebFIo7FpoklE1h%2Bc
+                      - checkbox [aria-hidden] [ref=f4e3202]
+                      - text: "2"
+                  - listitem "Popular Shopping Ideas" [ref=f4e3204]:
+                    - link "Apply the filter 3 & above to narrow results" [ref=f4e3206] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015206201111%3A94077348031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=94077346031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015206201111_3&ds=v1%3Ay8R9isXd1CwWxG0tLtYpjtcDxdiy1Rnyx5zKx1HzCM4
+                      - checkbox [aria-hidden] [ref=f4e3209]
+                      - text: 3 & above
+              - group [ref=f4e3211]:
+                - heading "Audio Driver Size" [level=2] [ref=f4e3212]
+                - list "Audio Driver Size" [ref=f4e3213]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3214]:
+                    - link "Apply the filter Up to 24 mm to narrow results" [ref=f4e3216] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015506109111%3A100443789031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100443779031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015506109111_1&ds=v1%3AUDtd9LTTTLvfrcszgyaaGnd04P%2Fyi29n1sBscVMhAzc
+                      - checkbox [aria-hidden] [ref=f4e3219]
+                      - text: Up to 24 mm
+                  - listitem "Popular Shopping Ideas" [ref=f4e3221]:
+                    - link "Apply the filter 25 to 49 mm to narrow results" [ref=f4e3223] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015506109111%3A100443788031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100443779031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015506109111_2&ds=v1%3Atw3%2FoRQm01fKPLAznbAG4JMPSRjGHolvv78mmckq3lA
+                      - checkbox [aria-hidden] [ref=f4e3226]
+                      - text: 25 to 49 mm
+                  - listitem "Popular Shopping Ideas" [ref=f4e3228]:
+                    - link "Apply the filter 50 to 74 mm to narrow results" [ref=f4e3230] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015506109111%3A100443790031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100443779031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015506109111_3&ds=v1%3AfD54dYcH4rIKiz36YumZcJDw3BL6H0TWtdgBR4GWXJA
+                      - checkbox [aria-hidden] [ref=f4e3233]
+                      - text: 50 to 74 mm
+                  - listitem "Popular Shopping Ideas" [ref=f4e3235]:
+                    - link "Apply the filter 75 mm & above to narrow results" [ref=f4e3237] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015506109111%3A100443791031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100443779031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015506109111_4&ds=v1%3ANsPjauCn%2Fqm3Tr9bAu1BsKogCy71osCuL5JNe2gs1yc
+                      - checkbox [aria-hidden] [ref=f4e3240]
+                      - text: 75 mm & above
+              - group [ref=f4e3242]:
+                - heading "Compatible Devices" [level=2] [ref=f4e3243]
+                - list "Compatible Devices" [ref=f4e3244]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3245]:
+                    - link "Apply the filter Cellphones to narrow results" [ref=f4e3247] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003341941111%3A29248010031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=29247877031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003341941111_1&ds=v1%3Ad2a1vWN28AIqK%2BdDuRM25zI7GGbr2hS0qZdIg939gCE
+                      - checkbox [aria-hidden] [ref=f4e3250]
+                      - text: Cellphones
+                  - listitem "Popular Shopping Ideas" [ref=f4e3252]:
+                    - link "Apply the filter Laptops to narrow results" [ref=f4e3254] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003341941111%3A29248006031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=29247877031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003341941111_2&ds=v1%3Ay7gELFC31yjCxezvhXa4FCF4pHrAhOGFPFJeaOvHpYg
+                      - checkbox [aria-hidden] [ref=f4e3257]
+                      - text: Laptops
+                  - listitem "Popular Shopping Ideas" [ref=f4e3259]:
+                    - link "Apply the filter Tablets to narrow results" [ref=f4e3261] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003341941111%3A29248011031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=29247877031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003341941111_3&ds=v1%3AP0hf8OD5s0AxZlynCC%2FKNZRYlYKA5wYCAruxwYMnLJw
+                      - checkbox [aria-hidden] [ref=f4e3264]
+                      - text: Tablets
+                  - listitem "Popular Shopping Ideas" [ref=f4e3266]:
+                    - link "Apply the filter Car Audio Systems to narrow results" [ref=f4e3268] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003341941111%3A29248008031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=29247877031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003341941111_4&ds=v1%3ACqWVII82mesFKp5QmeNN%2BZAUtM5orlzDJcY82Kmv71Q
+                      - checkbox [aria-hidden] [ref=f4e3271]
+                      - text: Car Audio Systems
+                  - listitem "Popular Shopping Ideas" [ref=f4e3273]:
+                    - link "Apply the filter Desktops to narrow results" [ref=f4e3275] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003341941111%3A29248013031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=29247877031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003341941111_5&ds=v1%3ASHmQN9%2FBzy8yUHbuBHgJQLhOpy9qCE8sfutJTv%2FPiaM
+                      - checkbox [aria-hidden] [ref=f4e3278]
+                      - text: Desktops
+                  - listitem "Popular Shopping Ideas" [ref=f4e3280]:
+                    - link "Apply the filter Gaming Consoles to narrow results" [ref=f4e3282] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003341941111%3A29248009031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=29247877031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003341941111_6&ds=v1%3ADY%2BWEQRbCNAVKQeLnqUjqHUM6Zs9yL34L5gHqxrOmUM
+                      - checkbox [aria-hidden] [ref=f4e3285]
+                      - text: Gaming Consoles
+                  - listitem "Popular Shopping Ideas" [ref=f4e3287]:
+                    - link "Apply the filter Music Production Equipment to narrow results" [ref=f4e3289] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003341941111%3A29248012031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=29247877031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003341941111_7&ds=v1%3APSpnHOUXKr6VE5dBoPV4HFHc9Z0kHVnqlYhlmSi0IdI
+                      - checkbox [aria-hidden] [ref=f4e3292]
+                      - text: Music Production Equipment
+                  - listitem [ref=f4e3294]:
+                    - button "See more, Compatible Devices" [ref=f4e3297] [cursor=pointer]: See more
+              - group [ref=f4e3299]:
+                - heading "Microphone" [level=2] [ref=f4e3300]
+                - list "Microphone" [ref=f4e3301]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3302]:
+                    - link "Apply the filter With Microphone to narrow results" [ref=f4e3304] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_four_browse-bin%3A6631678031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=6705453031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_four_browse-bin_1&ds=v1%3AKTcj7L12HQtqodWT6f%2Bb9ctDzKmREHETId3RHe6fhhA
+                      - checkbox [aria-hidden] [ref=f4e3307]
+                      - text: With Microphone
+                  - listitem "Popular Shopping Ideas" [ref=f4e3309]:
+                    - link "Apply the filter Without Microphone to narrow results" [ref=f4e3311] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_four_browse-bin%3A6705454031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=6705453031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_four_browse-bin_2&ds=v1%3ACQcn%2Ft9l3zrfwG59BxHRmLnUsl2vF3UXvVr%2FxsO5RbM
+                      - checkbox [aria-hidden] [ref=f4e3314]
+                      - text: Without Microphone
+              - group [ref=f4e3316]:
+                - heading "Control" [level=2] [ref=f4e3317]
+                - list "Control" [ref=f4e3318]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3319]:
+                    - link "Apply the filter Button Control to narrow results" [ref=f4e3321] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989016111%3A99972557031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179526031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989016111_1&ds=v1%3APQHlINuGwIbC4Zg9H490dsu3NGe%2Bir7x9TdEMITqyQI
+                      - checkbox [aria-hidden] [ref=f4e3324]
+                      - text: Button Control
+                  - listitem "Popular Shopping Ideas" [ref=f4e3326]:
+                    - link "Apply the filter Volume Control to narrow results" [ref=f4e3328] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989016111%3A27179558031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179526031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989016111_2&ds=v1%3AJHDYYUTD%2FgF%2FfljXKjMa3rN%2BYVJoKyGfpJqCznPI7cg
+                      - checkbox [aria-hidden] [ref=f4e3331]
+                      - text: Volume Control
+                  - listitem "Popular Shopping Ideas" [ref=f4e3333]:
+                    - link "Apply the filter Call Control to narrow results" [ref=f4e3335] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989016111%3A27179555031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179526031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989016111_3&ds=v1%3A%2BiE7MPMFQMduLGsiRaEM5Tqdfk20yI8FBt0Lvs1a3TE
+                      - checkbox [aria-hidden] [ref=f4e3338]
+                      - text: Call Control
+                  - listitem "Popular Shopping Ideas" [ref=f4e3340]:
+                    - link "Apply the filter Alexa to narrow results" [ref=f4e3342] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989016111%3A30125462031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179526031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989016111_4&ds=v1%3A8rJILhSI3nATfc2c5pqleYG8OkwFMA6g18jaRpwCPu0
+                      - checkbox [aria-hidden] [ref=f4e3345]
+                      - text: Alexa
+                  - listitem "Popular Shopping Ideas" [ref=f4e3347]:
+                    - link "Apply the filter App Control to narrow results" [ref=f4e3349] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989016111%3A99972558031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179526031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989016111_5&ds=v1%3AQFLcjI%2BFTVtBfFAxrrjRzfXcGVse%2Bwl%2FPAoRvFFAUV4
+                      - checkbox [aria-hidden] [ref=f4e3352]
+                      - text: App Control
+                  - listitem "Popular Shopping Ideas" [ref=f4e3354]:
+                    - link "Apply the filter Google Assistant to narrow results" [ref=f4e3356] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989016111%3A30125464031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179526031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989016111_6&ds=v1%3AQ5F0sRejlQ41Il%2FI0SOF%2FelFOvdfZ4uH%2B6d1Sldk73E
+                      - checkbox [aria-hidden] [ref=f4e3359]
+                      - text: Google Assistant
+                  - listitem "Popular Shopping Ideas" [ref=f4e3361]:
+                    - link "Apply the filter Media Control to narrow results" [ref=f4e3363] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989016111%3A27179557031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179526031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989016111_7&ds=v1%3AdLgxpMxwyYh%2FUlas4bcBEuu43uHsH%2FXolCrD0vpkuuQ
+                      - checkbox [aria-hidden] [ref=f4e3366]
+                      - text: Media Control
+                  - listitem "Popular Shopping Ideas" [ref=f4e3368]:
+                    - link "Apply the filter Noise Control to narrow results" [ref=f4e3370] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989016111%3A27179556031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179526031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989016111_8&ds=v1%3AT9Urqedd075X0Bh9GVyQAstLdaO2IeOYBUaZpnuO524
+                      - checkbox [aria-hidden] [ref=f4e3373]
+                      - text: Noise Control
+                  - listitem "Popular Shopping Ideas" [ref=f4e3375]:
+                    - link "Apply the filter Siri to narrow results" [ref=f4e3377] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989016111%3A30125463031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179526031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989016111_9&ds=v1%3ASKqIIKH%2BL7%2FPdrYz8bKxVUbARo6PHQoRE1PAldACfB8
+                      - checkbox [aria-hidden] [ref=f4e3380]
+                      - text: Siri
+                  - listitem "Popular Shopping Ideas" [ref=f4e3382]:
+                    - link "Apply the filter Voice Control to narrow results" [ref=f4e3384] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989016111%3A27179559031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27179526031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989016111_10&ds=v1%3A5GRsZ43GZwLhpe0LJkT1zHfzrzfMOTXQNnuI64tDX90
+                      - checkbox [aria-hidden] [ref=f4e3387]
+                      - text: Voice Control
+              - group [ref=f4e3389]:
+                - heading "Country of Origin" [level=2] [ref=f4e3390]
+                - list "Country of Origin" [ref=f4e3391]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3392]:
+                    - link "Apply the filter India to narrow results" [ref=f4e3394] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_country_of_origin-bin%3AIN&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=215263484031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_country_of_origin-bin_1&ds=v1%3A22iwnsh3hiop3P8UwGHsjKLXSoW%2FzuqildZgNlwS0rw
+                      - checkbox [aria-hidden] [ref=f4e3397]
+                      - text: India
+                  - listitem "Popular Shopping Ideas" [ref=f4e3399]:
+                    - link "Apply the filter China to narrow results" [ref=f4e3401] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_country_of_origin-bin%3ACN&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=215263484031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_country_of_origin-bin_2&ds=v1%3AJJYh52zP30UnOx%2Fpfqh4q3CtYmHKvGKhhMr7z%2B7zvzk
+                      - checkbox [aria-hidden] [ref=f4e3404]
+                      - text: China
+                  - listitem "Popular Shopping Ideas" [ref=f4e3406]:
+                    - link "Apply the filter United States to narrow results" [ref=f4e3408] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_country_of_origin-bin%3AUS&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=215263484031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_country_of_origin-bin_3&ds=v1%3AemxgkIZuQnwPcs9sI%2FSk5t%2FGUHdo4OQ5pz8RrxViINg
+                      - checkbox [aria-hidden] [ref=f4e3411]
+                      - text: United States
+                  - listitem "Popular Shopping Ideas" [ref=f4e3413]:
+                    - link "Apply the filter Hong Kong to narrow results" [ref=f4e3415] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_country_of_origin-bin%3AHK&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=215263484031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_country_of_origin-bin_4&ds=v1%3APx7DwrBMnS5aUsZzzHMj14e4qDNK9%2BiXOcFDFSxRveE
+                      - checkbox [aria-hidden] [ref=f4e3418]
+                      - text: Hong Kong
+                  - listitem "Popular Shopping Ideas" [ref=f4e3420]:
+                    - link "Apply the filter Vietnam to narrow results" [ref=f4e3422] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_country_of_origin-bin%3AVN&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=215263484031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_country_of_origin-bin_5&ds=v1%3Abjw7hjijXG9tlJsAXVcOUsKnTUe9qAaS5S6YcAMpJgk
+                      - checkbox [aria-hidden] [ref=f4e3425]
+                      - text: Vietnam
+                  - listitem [ref=f4e3427]:
+                    - button "See more, Country of Origin" [ref=f4e3430] [cursor=pointer]: See more
+              - group [ref=f4e3432]:
+                - heading "Cable Feature" [level=2] [ref=f4e3433]
+                - list "Cable Feature" [ref=f4e3434]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3435]:
+                    - link "Apply the filter Braided to narrow results" [ref=f4e3437] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003285868111%3A221251844031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=28233496031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003285868111_1&ds=v1%3AnVQGQcXCyMEvnRl5KSl9dSBTXMZNckIvK2NPzwBcYp4
+                      - checkbox [aria-hidden] [ref=f4e3440]
+                      - text: Braided
+                  - listitem "Popular Shopping Ideas" [ref=f4e3442]:
+                    - link "Apply the filter Detachable to narrow results" [ref=f4e3444] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003285868111%3A28233512031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=28233496031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003285868111_2&ds=v1%3Aq%2FQ3%2FPxQ69VksP0WtmvsChLZVCx6YV6NKKyu15q6Pyk
+                      - checkbox [aria-hidden] [ref=f4e3447]
+                      - text: Detachable
+                  - listitem "Popular Shopping Ideas" [ref=f4e3449]:
+                    - link "Apply the filter Inline Remote to narrow results" [ref=f4e3451] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003285868111%3A221251843031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=28233496031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003285868111_3&ds=v1%3AI5GoRPjbkq4QJxyRuqWnahJiPYdbhym4fZcADmSBTTQ
+                      - checkbox [aria-hidden] [ref=f4e3454]
+                      - text: Inline Remote
+                  - listitem "Popular Shopping Ideas" [ref=f4e3456]:
+                    - link "Apply the filter Non-Removable to narrow results" [ref=f4e3458] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003285868111%3A221251845031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=28233496031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003285868111_4&ds=v1%3A9UdcbfWpxysswu%2Bg%2B9ZnyRza80ZfJah5X85VA%2Bb7EEI
+                      - checkbox [aria-hidden] [ref=f4e3461]
+                      - text: Non-Removable
+                  - listitem "Popular Shopping Ideas" [ref=f4e3463]:
+                    - link "Apply the filter Retractable to narrow results" [ref=f4e3465] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003285868111%3A28233514031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=28233496031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003285868111_5&ds=v1%3AuByyammBcR%2FntMUZeOF2A8%2F0%2FwlVISMYmPUHVb6agJM
+                      - checkbox [aria-hidden] [ref=f4e3468]
+                      - text: Retractable
+                  - listitem "Popular Shopping Ideas" [ref=f4e3470]:
+                    - link "Apply the filter Tangle Free to narrow results" [ref=f4e3472] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003285868111%3A28233513031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=28233496031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003285868111_6&ds=v1%3A5jdpCPhyvbqFBmgLpqIycAWQl0ZWaQijjxwhOOjaGrw
+                      - checkbox [aria-hidden] [ref=f4e3475]
+                      - text: Tangle Free
+                  - listitem "Popular Shopping Ideas" [ref=f4e3477]:
+                    - link "Apply the filter Without Cable to narrow results" [ref=f4e3479] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003285868111%3A28233515031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=28233496031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003285868111_7&ds=v1%3A2BC1OCWm1gi2xd3KS8ZCy0NIxK%2BmFr2ZaSsvP6jUfDQ
+                      - checkbox [aria-hidden] [ref=f4e3482]
+                      - text: Without Cable
+              - group [ref=f4e3484]:
+                - heading "Impedance" [level=2] [ref=f4e3485]
+                - list "Impedance" [ref=f4e3486]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3487]:
+                    - link "Apply the filter Up to 1 to narrow results" [ref=f4e3489] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015490468111%3A100422692031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100422682031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015490468111_1&ds=v1%3Ajk37A4sDSYV0sJGztJ8kNZXsM17b7k%2B%2B5okShykUG%2BY
+                      - checkbox [aria-hidden] [ref=f4e3492]
+                      - text: Up to 1
+                  - listitem "Popular Shopping Ideas" [ref=f4e3494]:
+                    - link "Apply the filter 1 to 1.9 to narrow results" [ref=f4e3496] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015490468111%3A100422689031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100422682031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015490468111_2&ds=v1%3Ab7l77sYdb%2ByMxBOme5jVx5T228O4oq7dUpGxTPYw64k
+                      - checkbox [aria-hidden] [ref=f4e3499]
+                      - text: 1 to 1.9
+                  - listitem "Popular Shopping Ideas" [ref=f4e3501]:
+                    - link "Apply the filter 2 to 2.9 to narrow results" [ref=f4e3503] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015490468111%3A100422691031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100422682031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015490468111_3&ds=v1%3A1%2B6BVIGzZYtcY17P%2FSNuDG4ATBuppYSvHcIvL4QtdiI
+                      - checkbox [aria-hidden] [ref=f4e3506]
+                      - text: 2 to 2.9
+                  - listitem "Popular Shopping Ideas" [ref=f4e3508]:
+                    - link "Apply the filter 3 & above to narrow results" [ref=f4e3510] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015490468111%3A100422690031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100422682031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015490468111_4&ds=v1%3Ax0OGYW7PfsdIFdpxPpvs54cKG0NB%2BZfXy16%2B3INkh4w
+                      - checkbox [aria-hidden] [ref=f4e3513]
+                      - text: 3 & above
+              - group [ref=f4e3515]:
+                - heading "Jack Size" [level=2] [ref=f4e3516]
+                - list "Jack Size" [ref=f4e3517]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3518]:
+                    - link "Apply the filter 2.5 mm Jack to narrow results" [ref=f4e3520] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003389604111%3A29677976031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=29677973031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003389604111_1&ds=v1%3A5MMqYk0NYizQHgxw%2BCKyetu2io6UwuMRsnbPsX7EkJE
+                      - checkbox [aria-hidden] [ref=f4e3523]
+                      - text: 2.5 mm Jack
+                  - listitem "Popular Shopping Ideas" [ref=f4e3525]:
+                    - link "Apply the filter 3.5 mm Jack to narrow results" [ref=f4e3527] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003389604111%3A29677975031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=29677973031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003389604111_2&ds=v1%3AbD%2BDeJP2fq4vO2MlXuhwa5rQP1nEeInHNmXyC7p53%2Bw
+                      - checkbox [aria-hidden] [ref=f4e3530]
+                      - text: 3.5 mm Jack
+                  - listitem "Popular Shopping Ideas" [ref=f4e3532]:
+                    - link "Apply the filter 6.35 mm Jack to narrow results" [ref=f4e3534] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1003389604111%3A29677974031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=29677973031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1003389604111_3&ds=v1%3AHSUlFHSv3Rq44AY8q9VqSYzxy%2FU6YwRiOLRx2v7YcKg
+                      - checkbox [aria-hidden] [ref=f4e3537]
+                      - text: 6.35 mm Jack
+              - group [ref=f4e3539]:
+                - heading "Audio Driver Type" [level=2] [ref=f4e3540]
+                - list "Audio Driver Type" [ref=f4e3541]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3542]:
+                    - link "Apply the filter Dynamic Driver to narrow results" [ref=f4e3544] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499549111%3A100426756031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426749031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499549111_1&ds=v1%3AsjGADGBYyoODGSpnIcGtsFy5b4iEZZuyhFP9Ipb1nk8
+                      - checkbox [aria-hidden] [ref=f4e3547]
+                      - text: Dynamic Driver
+                  - listitem "Popular Shopping Ideas" [ref=f4e3549]:
+                    - link "Apply the filter Hybrid Driver to narrow results" [ref=f4e3551] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499549111%3A100426755031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426749031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499549111_2&ds=v1%3AXvGdTCQEJvEQdjgymV6lz1MDJg197UG9X6xz9qQTbHI
+                      - checkbox [aria-hidden] [ref=f4e3554]
+                      - text: Hybrid Driver
+                  - listitem "Popular Shopping Ideas" [ref=f4e3556]:
+                    - link "Apply the filter Bone Conduction Driver to narrow results" [ref=f4e3558] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499549111%3A100426757031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426749031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499549111_3&ds=v1%3AsWynta1FmVM%2B8d2zxkx%2FtJofSB9CYlq0GeRjhzK8j%2Fs
+                      - checkbox [aria-hidden] [ref=f4e3561]
+                      - text: Bone Conduction Driver
+                  - listitem "Popular Shopping Ideas" [ref=f4e3563]:
+                    - link "Apply the filter Balanced Armature Driver to narrow results" [ref=f4e3565] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499549111%3A100426754031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426749031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499549111_4&ds=v1%3AQUAo0rtzKfhjQxDC%2BMVwkuFBooMsT7PmLXHwm8kNIno
+                      - checkbox [aria-hidden] [ref=f4e3568]
+                      - text: Balanced Armature Driver
+                  - listitem "Popular Shopping Ideas" [ref=f4e3570]:
+                    - link "Apply the filter Bass Driver to narrow results" [ref=f4e3572] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499549111%3A212238308031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426749031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499549111_5&ds=v1%3A7ySEoW4OvH2C3zcsmViTPdeOx%2BvcrQzwmlc7zeXHjk0
+                      - checkbox [aria-hidden] [ref=f4e3575]
+                      - text: Bass Driver
+                  - listitem "Popular Shopping Ideas" [ref=f4e3577]:
+                    - link "Apply the filter Custom Driver to narrow results" [ref=f4e3579] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499549111%3A212238307031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426749031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499549111_6&ds=v1%3AAgPGXck3Cg9EdnNmQO9kOEq5GDyMMdVgoqvHWivVq08
+                      - checkbox [aria-hidden] [ref=f4e3582]
+                      - text: Custom Driver
+                  - listitem "Popular Shopping Ideas" [ref=f4e3584]:
+                    - link "Apply the filter Electrostatic Driver to narrow results" [ref=f4e3586] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499549111%3A100426758031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426749031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499549111_7&ds=v1%3AN0dXrwveK9steUsxLXIewrTgY%2F19i9BWnUJgTZPTC04
+                      - checkbox [aria-hidden] [ref=f4e3589]
+                      - text: Electrostatic Driver
+                  - listitem "Popular Shopping Ideas" [ref=f4e3591]:
+                    - link "Apply the filter Planar Magnetic Driver to narrow results" [ref=f4e3593] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499549111%3A100426752031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426749031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499549111_8&ds=v1%3AwzL6djqdHoNNKvWQHZEMyhMadK5G0AUAHPRZn0MVcEA
+                      - checkbox [aria-hidden] [ref=f4e3596]
+                      - text: Planar Magnetic Driver
+                  - listitem "Popular Shopping Ideas" [ref=f4e3598]:
+                    - link "Apply the filter Upward Firing Driver to narrow results" [ref=f4e3600] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015499549111%3A212238310031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100426749031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015499549111_9&ds=v1%3AV061Ro548EABh0W%2BRRD6l0wRqEbARRkatgW0FvRvM20
+                      - checkbox [aria-hidden] [ref=f4e3603]
+                      - text: Upward Firing Driver
+              - group [ref=f4e3605]:
+                - heading "Included Components" [level=2] [ref=f4e3606]
+                - list "Included Components" [ref=f4e3607]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3608]:
+                    - link "Apply the filter Cable to narrow results" [ref=f4e3610] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A27181600031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_1&ds=v1%3ArhpdEz3Z8795JtSu3SqI4RIPiSDCgS96tmnJFGHzlzQ
+                      - checkbox [aria-hidden] [ref=f4e3613]
+                      - text: Cable
+                  - listitem "Popular Shopping Ideas" [ref=f4e3615]:
+                    - link "Apply the filter User Manual to narrow results" [ref=f4e3617] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A65993795031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_2&ds=v1%3A%2BtnwOtEdNHjZWkaytzsarTKnjvakCdHrBmTa76M87xo
+                      - checkbox [aria-hidden] [ref=f4e3620]
+                      - text: User Manual
+                  - listitem "Popular Shopping Ideas" [ref=f4e3622]:
+                    - link "Apply the filter Ear Cushions to narrow results" [ref=f4e3624] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A27181602031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_3&ds=v1%3AVWLrWc%2FZ%2Ff%2BtU4wbg3FgkvCtFvAMdPx8gGjb57vUyvM
+                      - checkbox [aria-hidden] [ref=f4e3627]
+                      - text: Ear Cushions
+                  - listitem "Popular Shopping Ideas" [ref=f4e3629]:
+                    - link "Apply the filter Adapter to narrow results" [ref=f4e3631] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A207314583031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_4&ds=v1%3AC6oBkvq10NP%2FiR0F4TDskLhqdE3%2BFk%2BgZe4E5ek6BtU
+                      - checkbox [aria-hidden] [ref=f4e3634]
+                      - text: Adapter
+                  - listitem "Popular Shopping Ideas" [ref=f4e3636]:
+                    - link "Apply the filter Adhesive Tape to narrow results" [ref=f4e3638] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A216983131031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_5&ds=v1%3AtI7Uq288ptLuv4%2Fn4hN%2F2Q%2BselDYoc2zC9dZXr7bsCw
+                      - checkbox [aria-hidden] [ref=f4e3641]
+                      - text: Adhesive Tape
+                  - listitem "Popular Shopping Ideas" [ref=f4e3643]:
+                    - link "Apply the filter Charging Station to narrow results" [ref=f4e3645] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A27181601031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_6&ds=v1%3AVcX2Tp6yx0EIqmya3XRUpmVdOfNj%2BVdJJHb9N0EBoJ4
+                      - checkbox [aria-hidden] [ref=f4e3648]
+                      - text: Charging Station
+                  - listitem "Popular Shopping Ideas" [ref=f4e3650]:
+                    - link "Apply the filter Detachable Boom Microphone to narrow results" [ref=f4e3652] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A216983128031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_7&ds=v1%3ANPmypMf1XjV9MzmwbKAQCvKkjeJA5suhjmnj8qDFT54
+                      - checkbox [aria-hidden] [ref=f4e3655]
+                      - text: Detachable Boom Microphone
+                  - listitem "Popular Shopping Ideas" [ref=f4e3657]:
+                    - link "Apply the filter Detachable Neckband to narrow results" [ref=f4e3659] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A216983133031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_8&ds=v1%3Ava4mSzWvWMGZ9QrOqJuR1AVG90%2FXxItm6%2BCGMV6n0Ik
+                      - checkbox [aria-hidden] [ref=f4e3662]
+                      - text: Detachable Neckband
+                  - listitem "Popular Shopping Ideas" [ref=f4e3664]:
+                    - link "Apply the filter Ear Hook to narrow results" [ref=f4e3666] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A216983129031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_9&ds=v1%3AHCuqsnCdKu4z4wXqnVPlYJloVTqSQslX70BxxjQcn88
+                      - checkbox [aria-hidden] [ref=f4e3669]
+                      - text: Ear Hook
+                  - listitem "Popular Shopping Ideas" [ref=f4e3671]:
+                    - link "Apply the filter Eartip to narrow results" [ref=f4e3673] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A77182765031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_10&ds=v1%3AhZ6dg64f2Yisg%2FDbxFmIvYyb7nZ6i7LiAt3594u8uM0
+                      - checkbox [aria-hidden] [ref=f4e3676]
+                      - text: Eartip
+                  - listitem "Popular Shopping Ideas" [ref=f4e3678]:
+                    - link "Apply the filter Headband to narrow results" [ref=f4e3680] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A27181604031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_11&ds=v1%3ADDky%2BVsxaH2lZHmTbXIueXS2goy48y7dljLEpVMYI%2Bk
+                      - checkbox [aria-hidden] [ref=f4e3683]
+                      - text: Headband
+                  - listitem "Popular Shopping Ideas" [ref=f4e3685]:
+                    - link "Apply the filter Magnetic Mounting Clip to narrow results" [ref=f4e3687] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A216983134031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_12&ds=v1%3A7r%2Fceic8zeRCwBC9yTkUOtyVEMW2iBNsApjLfHYERlI
+                      - checkbox [aria-hidden] [ref=f4e3690]
+                      - text: Magnetic Mounting Clip
+                  - listitem "Popular Shopping Ideas" [ref=f4e3692]:
+                    - link "Apply the filter Protective Case to narrow results" [ref=f4e3694] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A27181599031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_13&ds=v1%3AzJTWyf23ibEfoPfahqkyms8PmCNGJBe8A15y6u1FU9M
+                      - checkbox [aria-hidden] [ref=f4e3697]
+                      - text: Protective Case
+                  - listitem "Popular Shopping Ideas" [ref=f4e3699]:
+                    - link "Apply the filter Windscreen to narrow results" [ref=f4e3701] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A223910477031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_14&ds=v1%3AVERj6NWRpIATLv6xc7%2BfhxSLaVQkGfD5vljcsvBsx24
+                      - checkbox [aria-hidden] [ref=f4e3704]
+                      - text: Windscreen
+                  - listitem "Popular Shopping Ideas" [ref=f4e3706]:
+                    - link "Apply the filter Wireless Charging Case to narrow results" [ref=f4e3708] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A27181603031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_15&ds=v1%3AQKw1DIoJUnmTI%2BDVSy4DTjSSM%2BgEN1rcTZNhy4wHxRg
+                      - checkbox [aria-hidden] [ref=f4e3711]
+                      - text: Wireless Charging Case
+                  - listitem "Popular Shopping Ideas" [ref=f4e3713]:
+                    - link "Apply the filter Wireless Transmitter to narrow results" [ref=f4e3715] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-1002989062111%3A216983130031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=27181597031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-1002989062111_16&ds=v1%3Ag0qjpYTBYizccYffgE0jKn7PFckcVG%2B4bYzNJvdc6LE
+                      - checkbox [aria-hidden] [ref=f4e3718]
+                      - text: Wireless Transmitter
+              - group [ref=f4e3720]:
+                - heading "Headset Interface" [level=2] [ref=f4e3721]
+                - list "Headset Interface" [ref=f4e3722]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3723]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=f4e3725] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_twelve_browse-bin%3A7005068031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=7005067031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_twelve_browse-bin_1&ds=v1%3Add44CxLV8oJWOBs5S6GnL04J7j44oJZIKtedf54CfQQ
+                      - checkbox [aria-hidden] [ref=f4e3728]
+                      - text: Bluetooth
+                  - listitem "Popular Shopping Ideas" [ref=f4e3730]:
+                    - link "Apply the filter Double Jack to narrow results" [ref=f4e3732] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_twelve_browse-bin%3A7005069031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=7005067031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_twelve_browse-bin_2&ds=v1%3AcCPi8e8thL2nkUzCcYT7KBKtx6%2Fw2xlhIN1KjmJF4Rc
+                      - checkbox [aria-hidden] [ref=f4e3735]
+                      - text: Double Jack
+                  - listitem "Popular Shopping Ideas" [ref=f4e3737]:
+                    - link "Apply the filter USB to narrow results" [ref=f4e3739] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_twelve_browse-bin%3A7005071031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=7005067031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_twelve_browse-bin_3&ds=v1%3AGghfsBdHIE0bsLhW0ZeZOjNwlxaG7S1u%2FSAObu75pNE
+                      - checkbox [aria-hidden] [ref=f4e3742]
+                      - text: USB
+              - group [ref=f4e3744]:
+                - heading "Wireless Technology" [level=2] [ref=f4e3745]
+                - list "Wireless Technology" [ref=f4e3746]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3747]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=f4e3749] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_six_browse-bin%3A212371788031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=212371783031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_six_browse-bin_1&ds=v1%3AaW1hZVCWEvll2rNewXcdCgS0RI7cVGVZ2KAwZ%2FDWpnM
+                      - checkbox [aria-hidden] [ref=f4e3752]
+                      - text: Bluetooth
+                  - listitem "Popular Shopping Ideas" [ref=f4e3754]:
+                    - link "Apply the filter Infrared to narrow results" [ref=f4e3756] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_six_browse-bin%3A212371786031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=212371783031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_six_browse-bin_2&ds=v1%3AQBOIMpUG8kLXgpt73AGjkDxMWSvk%2Fwem1t5iBx7ZIXg
+                      - checkbox [aria-hidden] [ref=f4e3759]
+                      - text: Infrared
+                  - listitem "Popular Shopping Ideas" [ref=f4e3761]:
+                    - link "Apply the filter Kleer to narrow results" [ref=f4e3763] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_six_browse-bin%3A212371789031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=212371783031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_six_browse-bin_3&ds=v1%3AlRY4NnIQhDmm9oRdxfDXqgyjTWNpLYmJetRohwGsTDU
+                      - checkbox [aria-hidden] [ref=f4e3766]
+                      - text: Kleer
+                  - listitem "Popular Shopping Ideas" [ref=f4e3768]:
+                    - link "Apply the filter NFC to narrow results" [ref=f4e3770] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_six_browse-bin%3A212371784031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=212371783031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_six_browse-bin_4&ds=v1%3AmnunyhObHP6beQbM16IviqTsVcQK5SCVNKCgYQwCXFs
+                      - checkbox [aria-hidden] [ref=f4e3773]
+                      - text: NFC
+                  - listitem "Popular Shopping Ideas" [ref=f4e3775]:
+                    - link "Apply the filter RF to narrow results" [ref=f4e3777] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_six_browse-bin%3A212371787031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=212371783031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_six_browse-bin_5&ds=v1%3ATkrOvRJMtTXuU%2BFYZnOeSAi3qaupmwpg6I%2FGbS0HdN0
+                      - checkbox [aria-hidden] [ref=f4e3780]
+                      - text: RF
+                  - listitem "Popular Shopping Ideas" [ref=f4e3782]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=f4e3784] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_feature_six_browse-bin%3A212371785031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=212371783031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_feature_six_browse-bin_6&ds=v1%3A0o8tqNEWmsBlZr%2B6UBhfByuB4lEACcYjg8TA3sNevUg
+                      - checkbox [aria-hidden] [ref=f4e3787]
+                      - text: Wi-Fi
+              - group [ref=f4e3789]:
+                - heading "Carrying Case Color" [level=2] [ref=f4e3790]
+                - list "Carrying Case Color" [ref=f4e3791]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3792]:
+                    - link "Apply the filter Black to narrow results" [ref=f4e3794] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500219111%3A100433216031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100433088031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500219111_1&ds=v1%3AJAqldOOK8%2Bjlh6VhVGkDSESxWZXTNseG0IVV5yc%2B6Bw
+                      - checkbox [aria-hidden] [ref=f4e3797]
+                      - text: Black
+                  - listitem "Popular Shopping Ideas" [ref=f4e3799]:
+                    - link "Apply the filter White to narrow results" [ref=f4e3801] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500219111%3A100433218031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100433088031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500219111_2&ds=v1%3AIsLHy5GpfI1nUEskUUfLqeiJRqan7olXjmZL42cCls0
+                      - checkbox [aria-hidden] [ref=f4e3804]
+                      - text: White
+                  - listitem "Popular Shopping Ideas" [ref=f4e3806]:
+                    - link "Apply the filter Blue to narrow results" [ref=f4e3808] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500219111%3A100433215031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100433088031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500219111_3&ds=v1%3A3WwuwoTDnn%2FoqgTJbVPvGOY00qIDYGdSm5zeHZ4xV5A
+                      - checkbox [aria-hidden] [ref=f4e3811]
+                      - text: Blue
+                  - listitem "Popular Shopping Ideas" [ref=f4e3813]:
+                    - link "Apply the filter Beige to narrow results" [ref=f4e3815] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500219111%3A100433213031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100433088031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500219111_4&ds=v1%3A9Zi%2Bo6gZJ3nQhzXVbpcRS4f8pyZ9kx%2BuqYtf0mqi9as
+                      - checkbox [aria-hidden] [ref=f4e3818]
+                      - text: Beige
+                  - listitem "Popular Shopping Ideas" [ref=f4e3820]:
+                    - link "Apply the filter Clear to narrow results" [ref=f4e3822] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500219111%3A100433222031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100433088031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500219111_5&ds=v1%3AqQvp2UaBlMoBrZ0e0SvSt9xNH3TxPj23SmKp2kW5ZuM
+                      - checkbox [aria-hidden] [ref=f4e3825]
+                      - text: Clear
+                  - listitem "Popular Shopping Ideas" [ref=f4e3827]:
+                    - link "Apply the filter Gold to narrow results" [ref=f4e3829] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500219111%3A100433223031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100433088031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500219111_6&ds=v1%3AbDVMp3eBs%2BYpSm5EiFcKNPkymhCCq88CKZ%2BkYSSgUxs
+                      - checkbox [aria-hidden] [ref=f4e3832]
+                      - text: Gold
+                  - listitem "Popular Shopping Ideas" [ref=f4e3834]:
+                    - link "Apply the filter Green to narrow results" [ref=f4e3836] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500219111%3A100433220031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100433088031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500219111_7&ds=v1%3As8M3MhdjFKkrzNp5ZVuXhIogNVnmCVKsz6Wn3CtJIp8
+                      - checkbox [aria-hidden] [ref=f4e3839]
+                      - text: Green
+                  - listitem [ref=f4e3841]:
+                    - button "See more, Carrying Case Color" [ref=f4e3844] [cursor=pointer]: See more
+              - group [ref=f4e3846]:
+                - heading "Made for Amazon Brands" [level=2] [ref=f4e3847]
+                - list "Made for Amazon Brands" [ref=f4e3848]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3849]:
+                    - link "Apply the filter Made for Amazon to narrow results" [ref=f4e3851] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_is_private_label%3A16184648031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=16184647031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_is_private_label_1&ds=v1%3A2QEMe8iVrmmIEihQR5GiwH4lYcnqYdQ5XA6ZZOOtTLI
+                      - checkbox [aria-hidden] [ref=f4e3854]
+                      - text: Made for Amazon
+              - group [ref=f4e3856]:
+                - heading "Carrying Case Material" [level=2] [ref=f4e3857]
+                - list "Carrying Case Material" [ref=f4e3858]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3859]:
+                    - link "Apply the filter Plastic to narrow results" [ref=f4e3861] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500290111%3A100434597031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100434562031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500290111_1&ds=v1%3AjQlDtXfoR4sGYG55peyGbMOr%2FtPk8BLKL7A1L7WCVBk
+                      - checkbox [aria-hidden] [ref=f4e3864]
+                      - text: Plastic
+                  - listitem "Popular Shopping Ideas" [ref=f4e3866]:
+                    - link "Apply the filter Nylon to narrow results" [ref=f4e3868] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500290111%3A100434590031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100434562031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500290111_2&ds=v1%3AC5uPMKbRyu0gl8NV%2B8Jrr1HbMK6gVnDM4pNBfOiFJ6c
+                      - checkbox [aria-hidden] [ref=f4e3871]
+                      - text: Nylon
+                  - listitem "Popular Shopping Ideas" [ref=f4e3873]:
+                    - link "Apply the filter Fabric to narrow results" [ref=f4e3875] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500290111%3A100434619031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100434562031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500290111_3&ds=v1%3AvS3shWIzyzJXpEIoNBuiYK51kMBICIq4iyFYFFnB2dI
+                      - checkbox [aria-hidden] [ref=f4e3878]
+                      - text: Fabric
+                  - listitem "Popular Shopping Ideas" [ref=f4e3880]:
+                    - link "Apply the filter Silicone to narrow results" [ref=f4e3882] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500290111%3A100434616031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100434562031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500290111_4&ds=v1%3AJ5adrhXWr1L%2FBtMIz7agQrxygMO01QqVUU%2Bpy5XA8gU
+                      - checkbox [aria-hidden] [ref=f4e3885]
+                      - text: Silicone
+                  - listitem "Popular Shopping Ideas" [ref=f4e3887]:
+                    - link "Apply the filter Acrylic to narrow results" [ref=f4e3889] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500290111%3A100434614031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100434562031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500290111_5&ds=v1%3Awu7sAQuVeeHXwZhJ45KSjNtxx0JgA5XWKPH4Tvhs2Cw
+                      - checkbox [aria-hidden] [ref=f4e3892]
+                      - text: Acrylic
+                  - listitem "Popular Shopping Ideas" [ref=f4e3894]:
+                    - link "Apply the filter Aluminum to narrow results" [ref=f4e3896] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500290111%3A100434579031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100434562031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500290111_6&ds=v1%3ANDjmqmDz4xVz73rF7h9f2BZ%2BkPAfeu0DRrgRAF4PMG4
+                      - checkbox [aria-hidden] [ref=f4e3899]
+                      - text: Aluminum
+                  - listitem "Popular Shopping Ideas" [ref=f4e3901]:
+                    - link "Apply the filter Cardboard to narrow results" [ref=f4e3903] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_g-101015500290111%3A100434588031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=100434562031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_g-101015500290111_7&ds=v1%3AAXTYGiHazS6AmhYQ%2ByvW3CnWJ2079l%2BXdA0Mnw0cPbE
+                      - checkbox [aria-hidden] [ref=f4e3906]
+                      - text: Cardboard
+                  - listitem [ref=f4e3908]:
+                    - button "See more, Carrying Case Material" [ref=f4e3911] [cursor=pointer]: See more
+              - group [ref=f4e3913]:
+                - heading "Customizable Products" [level=2] [ref=f4e3914]
+                - list "Customizable Products" [ref=f4e3915]:
+                  - listitem "Popular Shopping Ideas" [ref=f4e3916]:
+                    - link "Apply the filter Customizable to narrow results" [ref=f4e3918] [cursor=pointer]:
+                      - /url: /s?k=Headphones&rh=p_n_customizable_template_name%3A206762212031&dc&crid=1DHC1KDRJC2G5&qid=1797073846&rnid=206762211031&sprefix=headphones%2Caps%2C240&ref=sr_nr_p_n_customizable_template_name_1&ds=v1%3AUSnp48Ds0AaKuejp0rz7yph1Aix4utNrsuNqEZEqZ3U
+                      - checkbox [aria-hidden] [ref=f4e3921]
+                      - text: Customizable
+    - complementary "Your recently viewed items and featured recommendations"
+    - generic [ref=f4e3923]:
+      - button "Back to top" [ref=f4e3924] [cursor=pointer]
+      - generic [ref=f4e3926]:
+        - generic [ref=f4e3927]:
+          - heading "Get to Know Us" [level=6] [ref=f4e3928]
+          - list [ref=f4e3929]:
+            - listitem [ref=f4e3930]:
+              - link "About Amazon" [ref=f4e3931] [cursor=pointer]:
+                - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f4e3932]:
+              - link "Careers" [ref=f4e3933] [cursor=pointer]:
+                - /url: https://amazon.jobs
+            - listitem [ref=f4e3934]:
+              - link "Press Releases" [ref=f4e3935] [cursor=pointer]:
+                - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f4e3936]:
+              - link "Amazon Science" [ref=f4e3937] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=f4e3939]:
+          - heading "Connect with Us" [level=6] [ref=f4e3940]
+          - list [ref=f4e3941]:
+            - listitem [ref=f4e3942]:
+              - link "Facebook" [ref=f4e3943] [cursor=pointer]:
+                - /url: https://www.facebook.com/AmazonIN
+            - listitem [ref=f4e3944]:
+              - link "Twitter" [ref=f4e3945] [cursor=pointer]:
+                - /url: https://x.com/AmazonIN
+            - listitem [ref=f4e3946]:
+              - link "Instagram" [ref=f4e3947] [cursor=pointer]:
+                - /url: https://www.instagram.com/amazondotin
+        - generic [ref=f4e3949]:
+          - heading "Make Money with Us" [level=6] [ref=f4e3950]
+          - list [ref=f4e3951]:
+            - listitem [ref=f4e3952]:
+              - link "Sell on Amazon" [ref=f4e3953] [cursor=pointer]:
+                - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+            - listitem [ref=f4e3954]:
+              - link "Sell under Amazon Accelerator" [ref=f4e3955] [cursor=pointer]:
+                - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+            - listitem [ref=f4e3956]:
+              - link "Protect and Build Your Brand" [ref=f4e3957] [cursor=pointer]:
+                - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+            - listitem [ref=f4e3958]:
+              - link "Amazon Global Selling" [ref=f4e3959] [cursor=pointer]:
+                - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+            - listitem [ref=f4e3960]:
+              - link "Supply to Amazon" [ref=f4e3961] [cursor=pointer]:
+                - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+            - listitem [ref=f4e3962]:
+              - link "Become an Affiliate" [ref=f4e3963] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+            - listitem [ref=f4e3964]:
+              - link "Fulfilment by Amazon" [ref=f4e3965] [cursor=pointer]:
+                - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+            - listitem [ref=f4e3966]:
+              - link "Advertise Your Products" [ref=f4e3967] [cursor=pointer]:
+                - /url: https://advertising.amazon.in/?ref=Amz.in
+            - listitem [ref=f4e3968]:
+              - link "Amazon Pay on Merchants" [ref=f4e3969] [cursor=pointer]:
+                - /url: https://www.amazonpay.in/merchant?ref_=footer_mm_apay
+        - generic [ref=f4e3971]:
+          - heading "Let Us Help You" [level=6] [ref=f4e3972]
+          - list [ref=f4e3973]:
+            - listitem [ref=f4e3974]:
+              - link "Your Account" [ref=f4e3975] [cursor=pointer]:
+                - /url: /gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=f4e3976]:
+              - link "Returns Centre" [ref=f4e3977] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=f4e3978]:
+              - link "Recalls and Product Safety Alerts" [ref=f4e3979] [cursor=pointer]:
+                - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+            - listitem [ref=f4e3980]:
+              - link "100% Purchase Protection" [ref=f4e3981] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+            - listitem [ref=f4e3982]:
+              - link "Amazon App Download" [ref=f4e3983] [cursor=pointer]:
+                - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+            - listitem [ref=f4e3984]:
+              - link "Help" [ref=f4e3985] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+      - generic [ref=f4e3987]:
+        - link "Amazon India Home" [ref=f4e3990] [cursor=pointer]:
+          - /url: /ref=footer_logo
+        - generic [ref=f4e3993]:
+          - generic [ref=f4e3994]:
+            - link "Choose a language for shopping. Current selection is English." [ref=f4e3995] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=f4e3997]: English
+            - button "Expand to Change Language or Country" [ref=f4e3998] [cursor=pointer]
+          - button "Choose a country/region for shopping. The current selection is India." [ref=f4e3999] [cursor=pointer]:
+            - generic [ref=f4e4001]: India
+      - generic "More on Amazon" [ref=f4e4002]:
+        - generic "More on Amazon" [ref=f4e4003]:
+          - list [ref=f4e4004]:
+            - listitem [ref=f4e4005]:
+              - link [ref=f4e4006] [cursor=pointer]:
+                - /url: https://www.abebooks.com/
+                - heading "AbeBooks" [level=5] [ref=f4e4007]
+                - generic [ref=f4e4008]: Books, art& collectibles
+            - listitem [aria-hidden] [ref=f4e4009]
+            - listitem [ref=f4e4010]:
+              - link [ref=f4e4011] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=f4e4012]
+                - generic [ref=f4e4013]: Scalable CloudComputing Services
+            - listitem [aria-hidden] [ref=f4e4014]
+            - listitem [ref=f4e4015]:
+              - link [ref=f4e4016] [cursor=pointer]:
+                - /url: https://www.audible.in/
+                - heading "Audible" [level=5] [ref=f4e4017]
+                - generic [ref=f4e4018]: DownloadAudio Books
+            - listitem [aria-hidden] [ref=f4e4019]
+            - listitem [ref=f4e4020]:
+              - link [ref=f4e4021] [cursor=pointer]:
+                - /url: https://www.imdb.com/
+                - heading "IMDb" [level=5] [ref=f4e4022]
+                - generic [ref=f4e4023]: Movies, TV& Celebrities
+          - list [ref=f4e4024]:
+            - listitem [ref=f4e4025]:
+              - link [ref=f4e4026] [cursor=pointer]:
+                - /url: https://www.shopbop.com/
+                - heading "Shopbop" [level=5] [ref=f4e4027]
+                - generic [ref=f4e4028]: DesignerFashion Brands
+            - listitem [aria-hidden] [ref=f4e4029]
+            - listitem [ref=f4e4030]:
+              - link [ref=f4e4031] [cursor=pointer]:
+                - /url: /business?ref=footer_aingw
+                - heading "Amazon Business" [level=5] [ref=f4e4032]
+                - generic [ref=f4e4033]: Everything ForYour Business
+            - listitem [aria-hidden] [ref=f4e4034]
+            - listitem [ref=f4e4035]:
+              - link "Amazon Music Stream millions of songs" [ref=f4e4036] [cursor=pointer]:
+                - /url: /music/player?ref=footer_apm
+                - heading "Amazon Music" [level=5] [ref=f4e4037]
+                - generic [ref=f4e4038]: Stream millions of songs
+            - listitem [aria-hidden] [ref=f4e4039]
+            - listitem [aria-hidden] [ref=f4e4040]
+      - generic [ref=f4e4041]:
+        - list [ref=f4e4042]:
+          - listitem [ref=f4e4043]:
+            - link "Conditions of Use & Sale" [ref=f4e4044] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+          - listitem [ref=f4e4045]:
+            - link "Privacy Notice" [ref=f4e4046] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+          - listitem [ref=f4e4047]:
+            - link "Interest-Based Ads" [ref=f4e4048] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+        - generic [ref=f4e4049]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=f4e4051]:
+      - iframe [ref=f6e2]
+  - status
+```
+
+# Test source
+
+```ts
+  154 | 			const found = highestOff(card.cardText);
+  155 | 			if (found === null) return "no value";
+  156 | 			const fits: boolean = found.percent >= firstNumber(option) - discountBuffer();
+  157 | 			if (fits) log.info(`Discount '${option}': ${card.asin} fits on "${found.phrase}"`);
+  158 | 			return fits ? "fits" : "does not fit";
+  159 | 		},
+  160 | 	},
+  161 | ];
+  162 | 
+  163 | // The price of the card is inside the range. A side that is open (null) has no limit.
+  164 | export function priceVerdict(card: Card, min: number | null, max: number | null): Judged {
+  165 | 	const price: number = firstNumber(card.price);
+  166 | 	const what: string = `${card.title.slice(0, 40)} ${card.price}`;
+  167 | 	if (Number.isNaN(price)) return { what, verdict: "no value" };
+  168 | 	return { what, verdict: (min === null || price >= min) && (max === null || price <= max) ? "fits" : "does not fit" };
+  169 | }
+  170 | 
+  171 | // The card agrees with itself: (M.R.P. - price) / M.R.P. rounds to the printed percent. A card that does not print all three is not judged.
+  172 | export function selfCheckVerdict(card: Card): Judged {
+  173 | 	const price: number = firstNumber(card.price);
+  174 | 	const mrp: number = firstNumber(card.mrp);
+  175 | 	const printed: number = firstNumber(card.discount);
+  176 | 	if ([price, mrp, printed].some(Number.isNaN)) return { what: card.title.slice(0, 40), verdict: "no value" };
+  177 | 	return { what: `${card.title.slice(0, 40)} price ${price}, M.R.P. ${mrp}, printed ${printed}%`, verdict: Math.abs(Math.round((mrp - price) / mrp * 100) - printed) <= 1 ? "fits" : "does not fit" };
+  178 | }
+  179 | 
+  180 | 
+  181 | // ---- Facts checked on the product pages ----
+  182 | 
+  183 | // The filter is applied, so the product page must show the label (Pay on Delivery, Top Brand). The exception is a page that says the
+  184 | // product cannot be shipped to the chosen location: it has no such label whatever the filter says, so it is not judged.
+  185 | export function badgeVerdict(product: BadgeFacts, option: string): Judged {
+  186 | 	const what: string = `${product.asin} (${option})`;
+  187 | 	if (product.problem !== "" || (product.badge === "" && product.cannotShip)) return { what, verdict: "no value" };
+  188 | 	return { what, verdict: product.badge !== "" ? "fits" : "does not fit" };
+  189 | }
+  190 | 
+  191 | // The product is sold by the option's seller, in the buy box or in another offer.
+  192 | export function sellerVerdict(product: SellerFacts, option: string): Judged {
+  193 | 	const sold: boolean = (product.seller !== "" && sameSeller(product.seller, option)) || product.offerSellers.some((seller) => sameSeller(seller, option));
+  194 | 	const noSeller: boolean = product.seller === "" && product.offerSellers.length === 0;
+  195 | 	return { what: `${product.asin} (${option}, page shows '${product.seller}')`, verdict: product.problem !== "" || noSeller ? "no value" : sold ? "fits" : "does not fit" };
+  196 | }
+  197 | 
+  198 | // The rating on the card and on the product page: both print "N out of 5 stars", and a difference of one tenth is rounding.
+  199 | export function ratingVerdict(product: RatingFacts, cardRatingText: string): Judged {
+  200 | 	const cardRating: number = firstNumber(cardRatingText);
+  201 | 	const pageRating: number = firstNumber(product.rating);
+  202 | 	if (product.problem !== "" || Number.isNaN(cardRating) || Number.isNaN(pageRating)) return { what: product.asin, verdict: "no value" };
+  203 | 	return { what: `${product.asin} card ${cardRating}, page ${pageRating}`, verdict: Math.abs(cardRating - pageRating) <= 0.1001 ? "fits" : "does not fit" };
+  204 | }
+  205 | 
+  206 | 
+  207 | // ---- Reporting and saving ----
+  208 | 
+  209 | // What is missing when an item shows nothing to judge, for the checks where that is a failure (CARD_NO_VALUE_FAILS_<KEY>).
+  210 | const NO_VALUE_REASON: Partial<Record<CheckKey, string>> = {
+  211 | 	PRICE: "the card shows no price",
+  212 | 	DISCOUNT: "the card shows no discount ('NN% off' nowhere in its text)",
+  213 | 	SELF_CHECK: "the card does not show all of price, M.R.P. and printed discount",
+  214 | };
+  215 | 
+  216 | // When the setting for the check says so, an item with "no value" becomes "does not fit" and its text says what is missing.
+  217 | export function applyNoValuePolicy(key: CheckKey, items: Judged[]): Judged[] {
+  218 | 	if (!noValueFails(key)) return items;
+  219 | 	const reason: string = NO_VALUE_REASON[key] ?? "the page shows nothing to judge";
+  220 | 	return items.map((item) => item.verdict === "no value" ? { what: `${item.what} [${reason}]`, verdict: "does not fit" } : item);
+  221 | }
+  222 | 
+  223 | // Counts the judged items and fails (softly, so every check of the test is reported) when the share that fits is under the threshold of the check.
+  224 | // When nothing could be judged (an empty list, or every item shows no value) the check fails too, unless CARD_NOTHING_JUDGED=inconclusive:
+  225 | // then it is marked "inconclusive" on the test and does not fail.
+  226 | export function checkShare(label: string, allItems: Judged[], key: CheckKey): void {
+  227 | 	const threshold: number = thresholdOf(key);
+  228 | 	const items: Judged[] = applyNoValuePolicy(key, allItems);
+  229 | 	const fits: number = items.filter((item) => item.verdict === "fits").length;
+  230 | 	const misfits: string[] = items.filter((item) => item.verdict === "does not fit").map((item) => item.what);
+  231 | 	// Counted on what was read, before the policy, so the items that show nothing are not hidden when the policy turns them into misfits.
+  232 | 	const noValue: number = allItems.filter((item) => item.verdict === "no value").length;
+  233 | 	const noValueNote: string = noValue > 0 && noValueFails(key) ? ` (counted as not fitting)` : "";
+  234 | 	const judged: number = fits + misfits.length;
+  235 | 	console.log(`${label}: ${fits} of ${judged} fit, ${noValue} show no value${noValueNote}${misfits.length > 0 ? `; do not fit: ${misfits.join(" | ")}` : ""}`);
+  236 | 
+  237 | 	// The same in the test's log, with the items that were not judged: what fits, what does not, and what could not be told.
+  238 | 	log.info(`CHECK ${label}: ${fits} of ${judged} judged fit (needs at least ${threshold}), ${noValue} show no value${noValueNote}`);
+  239 | 	if (misfits.length > 0) log.warn(`${label}: do not fit: ${misfits.join(" | ")}`);
+  240 | 	const unjudged: string[] = items.filter((item) => item.verdict === "no value").map((item) => item.what); // empty when the policy counts them as misfits
+  241 | 	if (unjudged.length > 0) log.info(`${label}: not judged (no value): ${unjudged.slice(0, 10).join(" | ")}${unjudged.length > 10 ? ` | ... and ${unjudged.length - 10} more` : ""}`);
+  242 | 
+  243 | 	if (judged === 0) {
+  244 | 		const message: string = `${label}: nothing could be judged (${items.length} item(s) read, ${noValue} show no value)`;
+  245 | 		if (nothingJudgedIsInconclusive()) {
+  246 | 			log.warn(`${message}, so the check is marked inconclusive (CARD_NOTHING_JUDGED=inconclusive)`);
+  247 | 			test.info().annotations.push({ type: "inconclusive", description: message });
+  248 | 		} else {
+  249 | 			log.warn(`${message}, so the check fails`);
+  250 | 			expect.soft(false, message).toBe(true);
+  251 | 		}
+  252 | 		return;
+  253 | 	}
+> 254 | 	expect.soft(fits / judged, `${label}: the share that fits must be at least ${threshold}. Not fitting: ${misfits.join(" | ")}`).toBeGreaterThanOrEqual(threshold);
+      |                                                                                                                                 ^ Error: Headphones card self-check: the share that fits must be at least 1. Not fitting: P9 Wireless Bluetooth 5.0 Over Ear Headp [the card does not show all of price, M.R.P. and printed discount]
+  255 | }
+  256 | 
+  257 | // Saves what was read as collected/<search term>__<name>.json, before any check, so it is kept even when a check fails.
+  258 | export function saveCollected(searchTerm: string, name: string, data: unknown): void {
+  259 | 	const folder: string = process.env.COLLECT_DIR ?? "collected";
+  260 | 	const file: string = path.join(folder, `${searchTerm}__${name.replace(/\s+/g, "_")}.json`);
+  261 | 	fs.mkdirSync(folder, { recursive: true });
+  262 | 	fs.writeFileSync(file, JSON.stringify({ searchTerm, name, collectedAt: new Date().toISOString(), data }, null, 1));
+  263 | 	log.info(`Saved what was read to ${file}`);
+  264 | }
+  265 | 
+  266 | // The Seller test does not fail, so its result goes to the log: per option how many products are sold by that seller, and which are not.
+  267 | export function logSellerResult(label: string, option: string, judged: Judged[]): void {
+  268 | 	const count = (verdict: Verdict): number => judged.filter((item) => item.verdict === verdict).length;
+  269 | 	log.info(`CHECK ${label} '${option}': ${count("fits")} of ${judged.length} product(s) sold by that seller, ${count("does not fit")} sold by another, ${count("no value")} unread or with no seller (reported, not failed)`);
+  270 | 	const different: string[] = judged.filter((item) => item.verdict === "does not fit").map((item) => item.what);
+  271 | 	if (different.length > 0) log.warn(`${label} '${option}': seller mismatch: ${different.join(" | ")}`);
+  272 | }
+  273 | 
+  274 | // Says in the test's log which rule the test applies, so the rest of the log can be read against it.
+  275 | export function logRule(rule: string): void {
+  276 | 	log.section(`RULE: ${rule}`);
+  277 | }
+  278 | 
+```

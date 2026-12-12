@@ -1,0 +1,7 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+Mobile Price 'Up to ₹4,500': 16 of 16 fit, 0 show no value
+Mobile Price '₹4,500 - ₹16,000': 16 of 16 fit, 0 show no value
+Mobile Price '₹16,000 - ₹30,000': 14 of 16 fit, 0 show no value; do not fit: Samsung Galaxy F70e 5G (Limelight Green, ₹15,899 | Samsung Galaxy F70e 5G (Spotlight Blue,  ₹15,899
+Mobile Price '₹30,000 - ₹45,000': 16 of 16 fit, 0 show no value
+Mobile Price 'Over ₹45,000': 16 of 16 fit, 0 show no value

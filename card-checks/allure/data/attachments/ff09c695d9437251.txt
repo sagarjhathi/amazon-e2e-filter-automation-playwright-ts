@@ -1,0 +1,54 @@
+2026-12-12 11:00:36.771 INFO  [Test] Started 'Tablet: rating on the card equals the rating on the product page' (project: chromium, worker 1)
+
+2026-12-12 11:00:38.763 INFO  [CardChecks] ============ RULE: Tablet rating: the rating on the card equals the rating on the product page (within 0.1); every judged product page must fit ============
+
+2026-12-12 11:00:38.765 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-12 11:00:38.765 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:00:41.335 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-12 11:00:46.108 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=270IX4MK3GKAX&sprefix=tablet%2Caps%2C240 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-12 11:00:51.579 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-12 11:00:51.580 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+
+2026-12-12 11:00:52.184 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 8 to open, of 16 card(s) given (the limit is 8) ============
+2026-12-12 11:00:52.184 INFO  [ProductPageFlows] Product 1 of 8: B0G1BS9S4Q 'Samsung Galaxy Tab A11+ [Smartchoice], 11-inch (27.82 CM), LCD Display'
+2026-12-12 11:00:54.910 INFO  [ProductPageFlows] Product B0G1BS9S4Q: the page loaded (amazon.in/dp/B0G1BS9S4Q?th=1)
+2026-12-12 11:00:54.915 INFO  [ProductPageFlows] Product B0G1BS9S4Q: it is a product page (its title is there); reading it
+2026-12-12 11:00:54.921 INFO  [ProductPageFlows] Product B0G1BS9S4Q: rating '4.5 out of 5 stars'
+2026-12-12 11:00:56.935 INFO  [ProductPageFlows] Product 2 of 8: B0HH2THNG1 'DOMO Slate SL40 2C Android 10 Inch Tablet, IPS Display, 4G Dual SIM, 4'
+2026-12-12 11:00:58.593 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/dp/B0HH2THNG1; attempt 1 of 3
+2026-12-12 11:01:03.036 INFO  [ProductPageFlows] Product B0HH2THNG1: the page loaded (amazon.in/)
+2026-12-12 11:01:13.038 WARN  [ProductPageFlows] Product B0HH2THNG1: the page is not a product page (no title within 10s)
+2026-12-12 11:01:15.208 INFO  [ProductPageFlows] Product 3 of 8: B0FDWFRC48 'Lenovo Tab (Smartchoice) | 10.1 Inch Display| Wi-Fi Only| 4 GB RAM + 6'
+2026-12-12 11:01:16.878 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0FDWFRC48 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-12 11:01:23.198 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-12 11:01:23.198 INFO  [ProductPageFlows] Product B0FDWFRC48: the page loaded (amazon.in/dp/B0FDWFRC48?th=1)
+2026-12-12 11:01:23.204 INFO  [ProductPageFlows] Product B0FDWFRC48: it is a product page (its title is there); reading it
+2026-12-12 11:01:23.211 INFO  [ProductPageFlows] Product B0FDWFRC48: rating '4.3 out of 5 stars'
+2026-12-12 11:01:25.221 INFO  [ProductPageFlows] Product 4 of 8: B0GD5J6HBJ 'Android 16 10 inch Tablets, 20GB RAM 128GB ROM 2TB Expandable, 2.0GHz '
+2026-12-12 11:01:28.521 INFO  [ProductPageFlows] Product B0GD5J6HBJ: the page loaded (amazon.in/dp/B0GD5J6HBJ?th=1)
+2026-12-12 11:01:28.524 INFO  [ProductPageFlows] Product B0GD5J6HBJ: it is a product page (its title is there); reading it
+2026-12-12 11:01:28.529 INFO  [ProductPageFlows] Product B0GD5J6HBJ: rating '3.6 out of 5 stars'
+2026-12-12 11:01:30.538 INFO  [ProductPageFlows] Product 5 of 8: B0FBRS76BR 'Redmi Pad 2, 11-inch (27.94 CM CM), LCD Display - 2.5K Sharp & Clear, '
+2026-12-12 11:01:33.309 INFO  [ProductPageFlows] Product B0FBRS76BR: the page loaded (amazon.in/dp/B0FBRS76BR?th=1)
+2026-12-12 11:01:33.313 INFO  [ProductPageFlows] Product B0FBRS76BR: it is a product page (its title is there); reading it
+2026-12-12 11:01:33.318 INFO  [ProductPageFlows] Product B0FBRS76BR: rating '4.2 out of 5 stars'
+2026-12-12 11:01:35.330 INFO  [ProductPageFlows] Product 6 of 8: B0G4QQNK1K 'OnePlus, Pad Go 2, 12.1 inch (30.73 CM), LCD, 8GB RAM, 128GB ROM, Wi-F'
+2026-12-12 11:01:37.000 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0G4QQNK1K (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-12 11:01:43.085 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-12 11:01:43.085 INFO  [ProductPageFlows] Product B0G4QQNK1K: the page loaded (amazon.in/dp/B0G4QQNK1K?th=1)
+2026-12-12 11:01:43.099 INFO  [ProductPageFlows] Product B0G4QQNK1K: it is a product page (its title is there); reading it
+2026-12-12 11:01:43.113 INFO  [ProductPageFlows] Product B0G4QQNK1K: rating '4.3 out of 5 stars'
+2026-12-12 11:01:45.123 INFO  [ProductPageFlows] Product 7 of 8: B0GWM9X76Q 'DOMO Slate SL39 10.1-Inch 4G Tablet PC, inbuilt Storage, 4GB RAM + 32G'
+2026-12-12 11:01:48.664 INFO  [ProductPageFlows] Product B0GWM9X76Q: the page loaded (amazon.in/dp/B0GWM9X76Q)
+2026-12-12 11:01:48.667 INFO  [ProductPageFlows] Product B0GWM9X76Q: it is a product page (its title is there); reading it
+2026-12-12 11:01:48.674 INFO  [ProductPageFlows] Product B0GWM9X76Q: rating '5.0 out of 5 stars'
+2026-12-12 11:01:50.685 INFO  [ProductPageFlows] Product 8 of 8: B0HCTHQRVJ 'OnePlus,Pad Lite, 11-inch (27.94 CM), LCD, 6GB RAM, 128GB ROM, WiFi, Q'
+2026-12-12 11:01:52.350 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0HCTHQRVJ (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-12 11:01:58.411 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-12 11:01:58.411 INFO  [ProductPageFlows] Product B0HCTHQRVJ: the page loaded (amazon.in/dp/B0HCTHQRVJ?th=1)
+2026-12-12 11:01:58.416 INFO  [ProductPageFlows] Product B0HCTHQRVJ: it is a product page (its title is there); reading it
+2026-12-12 11:01:58.425 INFO  [ProductPageFlows] Product B0HCTHQRVJ: rating '4.6 out of 5 stars'
+2026-12-12 11:02:00.439 INFO  [CardChecks] Saved what was read to collected/Tablet__Rating_pages.json
+2026-12-12 11:02:00.440 INFO  [CardChecks] CHECK Tablet card rating against product page: 7 of 7 judged fit (needs at least 1), 1 show no value
+2026-12-12 11:02:00.440 INFO  [CardChecks] Tablet card rating against product page: not judged (no value): B0HH2THNG1
+2026-12-12 11:02:00.445 INFO  [Test] Finished 'Tablet: rating on the card equals the rating on the product page': passed (expected passed) in 81736 ms

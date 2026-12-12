@@ -1,0 +1,166 @@
+2026-12-12 11:06:41.504 INFO  [Test] Started 'Tablet: Discount filter, checked on the cards' (project: chromium, worker 2)
+
+2026-12-12 11:06:41.559 INFO  [CardChecks] ============ RULE: Tablet Discount: every option is applied; the card text shows "NN% off" with NN at least the option's level (minus CARD_DISCOUNT_BUFFER points) anywhere in it; every judged card must fit ============
+
+2026-12-12 11:06:41.559 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-12 11:06:41.560 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:06:43.237 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:06:47.781 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-12 11:06:53.186 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-12 11:06:53.528 INFO  [GenericUtility] In the left navigation: 'Discount'
+2026-12-12 11:06:54.120 INFO  [GenericUtility] 'Discount': the options settled at 6 option(s)
+2026-12-12 11:06:54.158 INFO  [CardFilterFlows] 'Discount' options on the page: [10% Off or more | 25% Off or more | 35% Off or more | 50% Off or more | 60% Off or more | 70% Off or more]
+2026-12-12 11:06:54.158 INFO  [RunConfig] Filter options (cron run): limit all, 6 on the page, using 6
+
+2026-12-12 11:06:54.158 INFO  [CardFilterFlows] ============ FILTER 'Discount': checking 6 of 6 option(s) ============
+
+2026-12-12 11:06:54.158 INFO  [CardFilterFlows] ============ OPTION '10% Off or more' (1 of 6) ============
+2026-12-12 11:06:54.159 INFO  [CardFilterFlows] Clicking '10% Off or more'
+2026-12-12 11:06:56.100 INFO  [CardFilterFlows] '10% Off or more' applied after 1942 ms: the "Clear" link of the filter shows
+2026-12-12 11:06:57.125 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:06:57.735 INFO  [CardFilterFlows] '10% Off or more': read 16 card(s): 15 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 1 with no main offer
+2026-12-12 11:06:57.746 INFO  [CardFilterFlows] Clicking "Clear" to remove '10% Off or more'
+2026-12-12 11:06:59.408 INFO  [CardFilterFlows] '10% Off or more' cleared
+
+2026-12-12 11:06:59.408 INFO  [CardFilterFlows] ============ OPTION '25% Off or more' (2 of 6) ============
+2026-12-12 11:06:59.408 INFO  [CardFilterFlows] Clicking '25% Off or more'
+2026-12-12 11:07:01.265 INFO  [CardFilterFlows] '25% Off or more' applied after 1857 ms: the "Clear" link of the filter shows
+2026-12-12 11:07:02.293 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:07:03.091 INFO  [CardFilterFlows] '25% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:07:03.103 INFO  [CardFilterFlows] Clicking "Clear" to remove '25% Off or more'
+2026-12-12 11:07:04.754 INFO  [CardFilterFlows] '25% Off or more' cleared
+
+2026-12-12 11:07:04.754 INFO  [CardFilterFlows] ============ OPTION '35% Off or more' (3 of 6) ============
+2026-12-12 11:07:04.754 INFO  [CardFilterFlows] Clicking '35% Off or more'
+2026-12-12 11:07:06.622 INFO  [CardFilterFlows] '35% Off or more' applied after 1868 ms: the "Clear" link of the filter shows
+2026-12-12 11:07:07.640 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:07:08.185 INFO  [CardFilterFlows] '35% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:07:08.194 INFO  [CardFilterFlows] Clicking "Clear" to remove '35% Off or more'
+2026-12-12 11:07:09.839 INFO  [CardFilterFlows] '35% Off or more' cleared
+
+2026-12-12 11:07:09.839 INFO  [CardFilterFlows] ============ OPTION '50% Off or more' (4 of 6) ============
+2026-12-12 11:07:09.839 INFO  [CardFilterFlows] Clicking '50% Off or more'
+2026-12-12 11:07:11.691 INFO  [CardFilterFlows] '50% Off or more' applied after 1852 ms: the "Clear" link of the filter shows
+2026-12-12 11:07:12.714 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:07:13.254 INFO  [CardFilterFlows] '50% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:07:13.265 INFO  [CardFilterFlows] Clicking "Clear" to remove '50% Off or more'
+2026-12-12 11:07:14.897 INFO  [CardFilterFlows] '50% Off or more' cleared
+
+2026-12-12 11:07:14.898 INFO  [CardFilterFlows] ============ OPTION '60% Off or more' (5 of 6) ============
+2026-12-12 11:07:14.898 INFO  [CardFilterFlows] Clicking '60% Off or more'
+2026-12-12 11:07:16.825 INFO  [CardFilterFlows] '60% Off or more' applied after 1927 ms: the "Clear" link of the filter shows
+2026-12-12 11:07:17.850 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:07:18.594 INFO  [CardFilterFlows] '60% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:07:18.604 INFO  [CardFilterFlows] Clicking "Clear" to remove '60% Off or more'
+2026-12-12 11:07:20.252 INFO  [CardFilterFlows] '60% Off or more' cleared
+
+2026-12-12 11:07:20.252 INFO  [CardFilterFlows] ============ OPTION '70% Off or more' (6 of 6) ============
+2026-12-12 11:07:20.253 INFO  [CardFilterFlows] Clicking '70% Off or more'
+2026-12-12 11:07:22.096 INFO  [CardFilterFlows] '70% Off or more' applied after 1843 ms: the "Clear" link of the filter shows
+2026-12-12 11:07:23.121 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:07:23.741 INFO  [CardFilterFlows] '70% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:07:23.750 INFO  [CardFilterFlows] Clicking "Clear" to remove '70% Off or more'
+2026-12-12 11:07:25.399 INFO  [CardFilterFlows] '70% Off or more' cleared
+
+2026-12-12 11:07:25.399 INFO  [CardFilterFlows] ============ FILTER 'Discount' DONE: 6 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-12 11:07:25.400 INFO  [CardChecks] Saved what was read to collected/Tablet__Discount.json
+2026-12-12 11:07:25.402 INFO  [CardChecks] Discount '10% Off or more': B0G1BS9S4Q fits on "99M.R.P: ₹27,999₹27,999 (18% off)Save extra with No Cost"
+2026-12-12 11:07:25.402 INFO  [CardChecks] Discount '10% Off or more': B0HH2THNG1 fits on "90M.R.P: ₹24,990₹24,990 (68% off)FREE delivery Tue, 15 De"
+2026-12-12 11:07:25.402 INFO  [CardChecks] Discount '10% Off or more': B0FBRS76BR fits on "99M.R.P: ₹27,999₹27,999 (25% off)FREE delivery Mon, 14 De"
+2026-12-12 11:07:25.402 INFO  [CardChecks] Discount '10% Off or more': B0HCTHQRVJ fits on "99M.R.P: ₹29,999₹29,999 (23% off)FREE delivery Mon, 14 De"
+2026-12-12 11:07:25.402 INFO  [CardChecks] Discount '10% Off or more': B0H2FD3L97 fits on "00M.R.P: ₹52,000₹52,000 (31% off)Flat INR 500 Off on ALL"
+2026-12-12 11:07:25.402 INFO  [CardChecks] Discount '10% Off or more': B0GWM9X76Q fits on "90M.R.P: ₹24,990₹24,990 (70% off)FREE delivery Tue, 15 De"
+2026-12-12 11:07:25.402 INFO  [CardChecks] Discount '10% Off or more': B0HBBGL6C2 fits on "00M.R.P: ₹53,000₹53,000 (47% off)You pay ₹25,999 ₹2,000 o"
+2026-12-12 11:07:25.402 INFO  [CardChecks] Discount '10% Off or more': B0H5C6STCH fits on "00M.R.P: ₹63,000₹63,000 (48% off)Flat INR 500 Off on ALL"
+2026-12-12 11:07:25.402 INFO  [CardChecks] Discount '10% Off or more': B0FNWRZSC5 fits on "99M.R.P: ₹41,999₹41,999 (12% off)Save extra with No Cost"
+2026-12-12 11:07:25.402 INFO  [CardChecks] Discount '10% Off or more': B0HK7XKYNR fits on "99M.R.P: ₹37,999₹37,999 (29% off)You pay ₹24,999 ₹2,000 o"
+2026-12-12 11:07:25.403 INFO  [CardChecks] Discount '10% Off or more': B0FJG3CT42 fits on "00M.R.P: ₹35,000₹35,000 (23% off)You pay ₹25,990 ₹1,000 o"
+2026-12-12 11:07:25.403 INFO  [CardChecks] Discount '10% Off or more': B0HH92WJ7M fits on "99M.R.P: ₹39,999₹39,999 (50% off)You pay ₹17,999 ₹2,000 o"
+2026-12-12 11:07:25.403 INFO  [CardChecks] Discount '10% Off or more': B0GP6YWSY2 fits on "99M.R.P: ₹48,999₹48,999 (14% off)Save extra with No Cost"
+2026-12-12 11:07:25.403 INFO  [CardChecks] Discount '10% Off or more': B0DHH97DM5 fits on "R.P: ₹1,01,999₹1,01,999 (24% off)Save extra with No Cost"
+2026-12-12 11:07:25.403 INFO  [CardChecks] Discount '10% Off or more': B0HCC649HZ fits on "90M.R.P: ₹24,990₹24,990 (70% off)FREE delivery Tue, 15 De"
+2026-12-12 11:07:25.403 INFO  [CardChecks] CHECK Tablet Discount '10% Off or more': 15 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-12 11:07:25.403 WARN  [CardChecks] Tablet Discount '10% Off or more': do not fit: DOMO Slate SL39 4G Tablet PC,10.1 inch Tab, 4G Con [the card shows no discount ('NN% off' nowhere in its text)]
+2026-12-12 11:07:25.405 INFO  [CardChecks] Discount '25% Off or more': B0HH2THNG1 fits on "90M.R.P: ₹24,990₹24,990 (68% off)FREE delivery Tue, 15 De"
+2026-12-12 11:07:25.405 INFO  [CardChecks] Discount '25% Off or more': B0FBRS76BR fits on "99M.R.P: ₹27,999₹27,999 (25% off)FREE delivery Mon, 14 De"
+2026-12-12 11:07:25.405 INFO  [CardChecks] Discount '25% Off or more': B0H2FD3L97 fits on "00M.R.P: ₹52,000₹52,000 (31% off)Flat INR 500 Off on ALL"
+2026-12-12 11:07:25.406 INFO  [CardChecks] Discount '25% Off or more': B0FNWNZZ1B fits on "99M.R.P: ₹57,999₹57,999 (41% off)Save extra with No Cost"
+2026-12-12 11:07:25.406 INFO  [CardChecks] Discount '25% Off or more': B0HBBGL6C2 fits on "00M.R.P: ₹53,000₹53,000 (47% off)You pay ₹25,999 ₹2,000 o"
+2026-12-12 11:07:25.406 INFO  [CardChecks] Discount '25% Off or more': B0H5C6STCH fits on "00M.R.P: ₹63,000₹63,000 (48% off)Flat INR 500 Off on ALL"
+2026-12-12 11:07:25.406 INFO  [CardChecks] Discount '25% Off or more': B0HK7XKYNR fits on "99M.R.P: ₹37,999₹37,999 (29% off)You pay ₹24,999 ₹2,000 o"
+2026-12-12 11:07:25.406 INFO  [CardChecks] Discount '25% Off or more': B0HH92WJ7M fits on "99M.R.P: ₹39,999₹39,999 (50% off)You pay ₹17,999 ₹2,000 o"
+2026-12-12 11:07:25.406 INFO  [CardChecks] Discount '25% Off or more': B0DP5215CG fits on ",999M.R.P: ₹5,999₹5,999 (26% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.406 INFO  [CardChecks] Discount '25% Off or more': B0H1RCSFSK fits on ",999M.R.P: ₹5,999₹5,999 (26% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.406 INFO  [CardChecks] Discount '25% Off or more': B0FJG1Y79K fits on "00M.R.P: ₹40,000₹40,000 (30% off)Flat INR 500 Off on ALL"
+2026-12-12 11:07:25.406 INFO  [CardChecks] Discount '25% Off or more': B0GWJ4HPY4 fits on "00M.R.P: ₹75,000₹75,000 (27% off)Flat INR 500 Off on ALL"
+2026-12-12 11:07:25.406 INFO  [CardChecks] Discount '25% Off or more': B0GWHYQW77 fits on "00M.R.P: ₹70,000₹70,000 (29% off)You pay ₹48,999 ₹1,000 o"
+2026-12-12 11:07:25.406 INFO  [CardChecks] Discount '25% Off or more': B08B8BBY5R fits on "00M.R.P: ₹13,500₹13,500 (26% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.406 INFO  [CardChecks] CHECK Tablet Discount '25% Off or more': 14 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-12 11:07:25.406 WARN  [CardChecks] Tablet Discount '25% Off or more': do not fit: Lenovo {Smartchoice} Idea Tab Pro with Pen Plus &  | Redmi Pad 2 Pro, 12.1-inch (30.73 CM), LCD Display [the card shows no discount ('NN% off' nowhere in its text)]
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0HBBTV4J4 fits on "00M.R.P: ₹48,000₹48,000 (48% off)You pay ₹23,998 ₹1,000 o"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0FNWNZZ1B fits on "99M.R.P: ₹57,999₹57,999 (41% off)Save extra with No Cost"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0HH2THNG1 fits on "90M.R.P: ₹24,990₹24,990 (68% off)FREE delivery Tue, 15 De"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0HBBGL6C2 fits on "00M.R.P: ₹53,000₹53,000 (47% off)You pay ₹25,999 ₹2,000 o"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0H9KQSHKK fits on "90M.R.P: ₹39,990₹39,990 (45% off)You pay ₹19,999 ₹2,000 o"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0H5C6STCH fits on "00M.R.P: ₹63,000₹63,000 (48% off)Flat INR 500 Off on ALL"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0HBBGSJ2G fits on "00M.R.P: ₹49,000₹49,000 (53% off)Flat INR 500 Off on ALL"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0HH92WJ7M fits on "99M.R.P: ₹39,999₹39,999 (50% off)You pay ₹17,999 ₹2,000 o"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0H9KQJTZX fits on "90M.R.P: ₹43,990₹43,990 (42% off)You pay ₹24,499 ₹1,000 o"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0CTH1JX6P fits on "P: ₹37,551.60₹37,551.60 (73% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0HHRB6DQG fits on "00M.R.P: ₹90,000₹90,000 (39% off)Flat INR 500 Off on ALL"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0FZT161TL fits on "00M.R.P: ₹44,900₹44,900 (44% off)You pay ₹22,999 ₹2,000 o"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0FVDM7HPL fits on "99M.R.P: ₹11,999₹11,999 (52% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0CDLBNZQH fits on "99M.R.P: ₹35,999₹35,999 (67% off) Up to 5% back with Amaz"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0HK7VZJYS fits on "90M.R.P: ₹24,990₹24,990 (70% off)FREE delivery Mon, 14 De"
+2026-12-12 11:07:25.407 INFO  [CardChecks] Discount '35% Off or more': B0DX234NWP fits on "99M.R.P: ₹79,999₹79,999 (50% off)Save extra with No Cost"
+2026-12-12 11:07:25.407 INFO  [CardChecks] CHECK Tablet Discount '35% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B0HBBGSJ2G fits on "00M.R.P: ₹49,000₹49,000 (53% off)Flat INR 500 Off on ALL"
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B0H5C6YBPN fits on "00M.R.P: ₹60,000₹60,000 (50% off)Flat INR 500 Off on ALL"
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B0HH92WJ7M fits on "99M.R.P: ₹39,999₹39,999 (50% off)You pay ₹17,999 ₹2,000 o"
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B0CTH1JX6P fits on "P: ₹37,551.60₹37,551.60 (73% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B0DX234NWP fits on "99M.R.P: ₹79,999₹79,999 (50% off)Save extra with No Cost"
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B0DL5PBCGM fits on "1,41,295.40₹1,41,295.40 (71% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B0HK7VZJYS fits on "90M.R.P: ₹24,990₹24,990 (70% off)FREE delivery Mon, 14 De"
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B0FVDM7HPL fits on "99M.R.P: ₹11,999₹11,999 (52% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B0CSN3DGQD fits on ",099M.R.P: ₹1,099₹1,099 (61% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B08K4PSZ3V fits on ".P: ₹999M.R.P: ₹999₹999 (76% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B0GP6KG9V7 fits on ",199M.R.P: ₹1,199₹1,199 (54% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B0GM6DSJVF fits on ".P: ₹999M.R.P: ₹999₹999 (65% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.408 INFO  [CardChecks] Discount '50% Off or more': B0F1TFC156 fits on ",999M.R.P: ₹1,999₹1,999 (60% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.408 INFO  [CardChecks] CHECK Tablet Discount '50% Off or more': 13 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:07:25.408 WARN  [CardChecks] Tablet Discount '50% Off or more': do not fit: Acer Iconia Tab11 | 11.45" | 2.2K IPS Display, 450 | Google Pixel Slate 12.3-Inch 2 in 1 Tablet Intel C | Lenovo Tab K11 Gen 2 Tab K11 Gen 2
+2026-12-12 11:07:25.409 INFO  [CardChecks] Discount '60% Off or more': B0HK7VZJYS fits on "90M.R.P: ₹24,990₹24,990 (70% off)FREE delivery Mon, 14 De"
+2026-12-12 11:07:25.409 INFO  [CardChecks] Discount '60% Off or more': B0BNYWTX3H fits on "99M.R.P: ₹21,999₹21,999 (60% off)FREE delivery Tue, 15 De"
+2026-12-12 11:07:25.409 INFO  [CardChecks] Discount '60% Off or more': B09GF6JBZN fits on ".P: ₹799M.R.P: ₹799₹799 (79% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.409 INFO  [CardChecks] Discount '60% Off or more': B07Y4T2G2Q fits on "99M.R.P: ₹41,999₹41,999 (62% off)You pay ₹15,195.25 5% of"
+2026-12-12 11:07:25.409 INFO  [CardChecks] Discount '60% Off or more': B07R7L3HY7 fits on ",999M.R.P: ₹6,999₹6,999 (65% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.409 INFO  [CardChecks] Discount '60% Off or more': B0BBMSHRX6 fits on ",999M.R.P: ₹2,999₹2,999 (73% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.409 INFO  [CardChecks] Discount '60% Off or more': B0H1M95LCY fits on ".P: ₹499M.R.P: ₹499₹499 (81% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.409 INFO  [CardChecks] Discount '60% Off or more': B0BRZK8DPJ fits on ",999M.R.P: ₹2,999₹2,999 (74% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.409 INFO  [CardChecks] Discount '60% Off or more': B0CQLXQKGR fits on ".P: ₹699M.R.P: ₹699₹699 (64% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.409 INFO  [CardChecks] Discount '60% Off or more': B0CSN3DGQD fits on ",099M.R.P: ₹1,099₹1,099 (61% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.410 INFO  [CardChecks] Discount '60% Off or more': B0CRZBR4LB fits on ".P: ₹999M.R.P: ₹999₹999 (60% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.410 INFO  [CardChecks] Discount '60% Off or more': B08K4PSZ3V fits on ".P: ₹999M.R.P: ₹999₹999 (76% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.410 INFO  [CardChecks] Discount '60% Off or more': B09VC3KD86 fits on ",599M.R.P: ₹1,599₹1,599 (84% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.410 INFO  [CardChecks] CHECK Tablet Discount '60% Off or more': 13 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:07:25.410 WARN  [CardChecks] Tablet Discount '60% Off or more': do not fit: Google Pixel Slate 12.3-Inch 2 in 1 Tablet Intel C | Android 13 Tablet with Keyboard - 12GB+128GB, 1TB  | ASUS ZenScreen MB16FC Portable Monitor – 16-inch 1
+2026-12-12 11:07:25.410 INFO  [CardChecks] Discount '70% Off or more': B0HK7VZJYS fits on "90M.R.P: ₹24,990₹24,990 (70% off)FREE delivery Mon, 14 De"
+2026-12-12 11:07:25.411 INFO  [CardChecks] Discount '70% Off or more': B09GF6JBZN fits on ".P: ₹799M.R.P: ₹799₹799 (79% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.411 INFO  [CardChecks] Discount '70% Off or more': B0BBMSHRX6 fits on ",999M.R.P: ₹2,999₹2,999 (73% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.411 INFO  [CardChecks] Discount '70% Off or more': B0H1M95LCY fits on ".P: ₹499M.R.P: ₹499₹499 (81% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.411 INFO  [CardChecks] Discount '70% Off or more': B0BRZK8DPJ fits on ",999M.R.P: ₹2,999₹2,999 (74% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.411 INFO  [CardChecks] Discount '70% Off or more': B0G26J9M73 fits on ",999M.R.P: ₹1,999₹1,999 (75% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.411 INFO  [CardChecks] Discount '70% Off or more': B0CD23ZNHP fits on ",999M.R.P: ₹1,999₹1,999 (75% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.411 INFO  [CardChecks] Discount '70% Off or more': B08K4PSZ3V fits on ".P: ₹999M.R.P: ₹999₹999 (76% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.411 INFO  [CardChecks] Discount '70% Off or more': B09HGT1TGW fits on ",499M.R.P: ₹1,499₹1,499 (73% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.411 INFO  [CardChecks] Discount '70% Off or more': B09FLZLZ4N fits on ".P: ₹599M.R.P: ₹599₹599 (83% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.411 INFO  [CardChecks] Discount '70% Off or more': B08K4RDQ71 fits on ".P: ₹999M.R.P: ₹999₹999 (76% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.411 INFO  [CardChecks] Discount '70% Off or more': B09VC3KD86 fits on ",599M.R.P: ₹1,599₹1,599 (84% off)Up to 5% back with Amazo"
+2026-12-12 11:07:25.411 INFO  [CardChecks] CHECK Tablet Discount '70% Off or more': 12 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:07:25.411 WARN  [CardChecks] Tablet Discount '70% Off or more': do not fit: Google Pixel Slate 12.3-Inch 2 in 1 Tablet Intel C | ASUS ZenScreen MB16FC Portable Monitor – 16-inch 1 | LeapFrog LeapPad Academy Kids‚„ Learning Tablet, G | WeCool T1 Mobile Stand for Desk with 360°Rotation
+2026-12-12 11:07:25.475 INFO  [Test] Finished 'Tablet: Discount filter, checked on the cards': failed (expected passed) in 43908 ms
+2026-12-12 11:07:25.476 ERROR [Test] Failure: Error: Tablet Discount '10% Off or more': the share that fits must be at least 1. Not fitting: DOMO Slate SL39 4G Tablet PC,10.1 inch Tab, 4G Con [the card shows no discount ('NN% off' nowhere in its text)] |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-12 11:07:25.476 ERROR [Test] Failure: Error: Tablet Discount '25% Off or more': the share that fits must be at least 1. Not fitting: Lenovo {Smartchoice} Idea Tab Pro with Pen Plus &  | Redmi Pad 2 Pro, 12.1-inch (30.73 CM), LCD Display [the card shows no discount ('NN% off' nowhere in its text)] |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-12 11:07:25.476 ERROR [Test] Failure: Error: Tablet Discount '50% Off or more': the share that fits must be at least 1. Not fitting: Acer Iconia Tab11 | 11.45" | 2.2K IPS Display, 450 | Google Pixel Slate 12.3-Inch 2 in 1 Tablet Intel C | Lenovo Tab K11 Gen 2 Tab K11 Gen 2 |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-12 11:07:25.476 ERROR [Test] Failure: Error: Tablet Discount '60% Off or more': the share that fits must be at least 1. Not fitting: Google Pixel Slate 12.3-Inch 2 in 1 Tablet Intel C | Android 13 Tablet with Keyboard - 12GB+128GB, 1TB  | ASUS ZenScreen MB16FC Portable Monitor – 16-inch 1 |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-12 11:07:25.476 ERROR [Test] Failure: Error: Tablet Discount '70% Off or more': the share that fits must be at least 1. Not fitting: Google Pixel Slate 12.3-Inch 2 in 1 Tablet Intel C | ASUS ZenScreen MB16FC Portable Monitor – 16-inch 1 | LeapFrog LeapPad Academy Kids‚„ Learning Tablet, G | WeCool T1 Mobile Stand for Desk with 360°Rotation  |  | expect(received).toBeGreaterThanOrEqual(expected)

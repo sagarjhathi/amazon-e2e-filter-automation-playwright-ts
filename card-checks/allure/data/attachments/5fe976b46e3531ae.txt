@@ -1,0 +1,17 @@
+2026-12-12 11:01:57.551 INFO  [Test] Started 'Laptop: price, M.R.P. and printed discount of each card agree' (project: chromium, worker 0)
+
+2026-12-12 11:01:57.595 INFO  [CardChecks] ============ RULE: Laptop card self-check: (M.R.P. - price) / M.R.P. rounds to the printed discount; every judged card must fit ============
+
+2026-12-12 11:01:57.596 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-12 11:01:57.596 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:01:59.394 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:02:04.054 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-12 11:02:09.182 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2026-12-12 11:02:10.103 INFO  [CardChecks] Saved what was read to collected/Laptop__Card_self-check.json
+2026-12-12 11:02:10.103 WARN  [CardFilterFlows] RAW B0HDCGBMFQ 'Acer Aspire 3 Laptop A325-42 | 15.6" (39.6 cm) FHD IPS Displ': price='₹39,890' mrp='₹50,999' discount='(35% off)'
+2026-12-12 11:02:10.116 WARN  [CardFilterFlows] RAW B0HDCGBMFQ price blocks: [{"class":"a-price","offscreen":["₹39,890"],"visible":"₹39,890 ₹39,890"},{"class":"a-price a-text-price","offscreen":["₹60,990"],"visible":"₹60,990 ₹60,990"},{"class":"a-price","offscreen":["₹39,990"],"visible":"₹39,990 ₹39,990"},{"class":"a-price a-text-price","offscreen":["₹50,999"],"visible":"₹50,999 ₹50,999"}]
+2026-12-12 11:02:10.116 WARN  [CardFilterFlows] RAW B0HDCGBMFQ card text: Acer Aspire 3 Laptop A325-42 | 15.6" (39.6 cm) FHD IPS Display | AMD Ryzen 3 5400U | 8GB DDR4 RAM | 256GB NVMe SSD | Windows 11 Home | AMD Radeon Graphics | Wi-Fi 6 | Steel Gray | 1.78 Kg 4.84.8 out of 5 stars (2) 50+ bought in past monthOne-time purchase Price, product page₹39,890₹39,890 M.R.P: ₹60,990M.R.P: ₹60,990₹60,990 (35% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Wed, 16 DecService: Device SetupAdd to cartGet it faster Price, product page₹39,990₹39,990 M.R.P: ₹50,999M.R.P: ₹50,999₹50,999 (22% off) Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI... FREE delivery Mon, 14 DecOr fastest delivery Tomorrow, 13 Dec
+2026-12-12 11:02:10.116 INFO  [CardChecks] CHECK Laptop card self-check: 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:02:10.116 WARN  [CardChecks] Laptop card self-check: do not fit: Acer Aspire 3 Laptop A325-42 | 15.6" (39 price 39890, M.R.P. 50999, printed 35%
+2026-12-12 11:02:10.193 INFO  [Test] Finished 'Laptop: price, M.R.P. and printed discount of each card agree': failed (expected passed) in 12568 ms
+2026-12-12 11:02:10.193 ERROR [Test] Failure: Error: Laptop card self-check: the share that fits must be at least 1. Not fitting: Acer Aspire 3 Laptop A325-42 | 15.6" (39 price 39890, M.R.P. 50999, printed 35% |  | expect(received).toBeGreaterThanOrEqual(expected)

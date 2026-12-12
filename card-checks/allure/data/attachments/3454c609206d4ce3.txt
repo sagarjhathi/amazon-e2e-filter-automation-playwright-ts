@@ -1,0 +1,10 @@
+[RunConfig] Filter options (cron run): limit all, 9 on the page, using 9
+Laptop Brands 'HP': 16 of 16 fit, 0 show no value
+Laptop Brands 'Dell': 16 of 16 fit, 0 show no value
+Laptop Brands 'Lenovo': 16 of 16 fit, 0 show no value
+Laptop Brands 'ASUS': 16 of 16 fit, 0 show no value
+Laptop Brands 'Acer': 16 of 16 fit, 0 show no value
+Laptop Brands 'Microsoft': 16 of 16 fit, 0 show no value
+Laptop Brands 'MSI': 16 of 16 fit, 0 show no value
+Laptop Brands 'GIGABYTE': 3 of 3 fit, 0 show no value
+Laptop Brands 'Saco': 16 of 16 fit, 0 show no value

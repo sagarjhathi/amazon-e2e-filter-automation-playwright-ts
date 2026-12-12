@@ -1,0 +1,252 @@
+2026-12-12 11:03:23.703 INFO  [Test] Started 'Mobile: Seller filter, checked on the product pages' (project: chromium, worker 3)
+
+2026-12-12 11:03:23.739 INFO  [CardChecks] ============ RULE: Mobile Seller: each option is applied; the product must be sold by that seller in the buy box or in another offer (reported, not failed) ============
+
+2026-12-12 11:03:23.739 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-12 11:03:23.739 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:03:25.610 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:03:30.304 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-12 11:03:35.455 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-12 11:03:35.657 INFO  [GenericUtility] In the left navigation: 'Seller'
+2026-12-12 11:03:36.209 INFO  [GenericUtility] 'Seller': the options settled at 2 option(s)
+2026-12-12 11:03:39.185 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:03:39.204 INFO  [CardFilterFlows] 'Seller' options on the page: [AIMS International | Clicktech Retail Private Ltd | NEW TECH WORLD ... | cLicks2Buy | Clicktech Business | GlideTech | Gaurav Trader's Sales]
+2026-12-12 11:03:39.205 INFO  [RunConfig] Filter options (cron run): limit all, 7 on the page, using 7
+
+2026-12-12 11:03:39.205 INFO  [CardFilterFlows] ============ FILTER 'Seller': checking 7 of 7 option(s) ============
+
+2026-12-12 11:03:39.205 INFO  [CardFilterFlows] ============ OPTION 'AIMS International' (1 of 7) ============
+2026-12-12 11:03:39.205 INFO  [CardFilterFlows] Clicking 'AIMS International'
+2026-12-12 11:03:46.480 INFO  [CardFilterFlows] 'Seller': expanded the list (7 to 2 option(s))
+2026-12-12 11:03:48.234 INFO  [CardFilterFlows] 'AIMS International' applied after 9029 ms: the "Clear" link of the filter shows
+2026-12-12 11:03:49.267 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:03:49.749 INFO  [CardFilterFlows] 'AIMS International': read 16 card(s): 16 with a price, 4 with a rating, 2 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:03:49.755 INFO  [CardFilterFlows] Clicking "Clear" to remove 'AIMS International'
+2026-12-12 11:03:51.396 INFO  [CardFilterFlows] 'AIMS International' cleared
+
+2026-12-12 11:03:51.396 INFO  [CardFilterFlows] ============ OPTION 'Clicktech Retail Private Ltd' (2 of 7) ============
+2026-12-12 11:03:51.397 INFO  [CardFilterFlows] Clicking 'Clicktech Retail Private Ltd'
+2026-12-12 11:03:53.817 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:03:55.558 INFO  [CardFilterFlows] 'Clicktech Retail Private Ltd' applied after 4161 ms: the "Clear" link of the filter shows
+2026-12-12 11:03:56.583 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:03:57.142 INFO  [CardFilterFlows] 'Clicktech Retail Private Ltd': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:03:57.151 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Clicktech Retail Private Ltd'
+2026-12-12 11:03:58.829 INFO  [CardFilterFlows] 'Clicktech Retail Private Ltd' cleared
+
+2026-12-12 11:03:58.829 INFO  [CardFilterFlows] ============ OPTION 'NEW TECH WORLD ...' (3 of 7) ============
+2026-12-12 11:03:58.829 INFO  [CardFilterFlows] Clicking 'NEW TECH WORLD ...'
+2026-12-12 11:04:01.772 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:04:03.519 INFO  [CardFilterFlows] 'NEW TECH WORLD ...' applied after 4690 ms: the "Clear" link of the filter shows
+2026-12-12 11:04:04.538 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:04:04.929 INFO  [CardFilterFlows] 'NEW TECH WORLD ...': read 16 card(s): 16 with a price, 1 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:04:04.933 INFO  [CardFilterFlows] Clicking "Clear" to remove 'NEW TECH WORLD ...'
+2026-12-12 11:04:06.547 INFO  [CardFilterFlows] 'NEW TECH WORLD ...' cleared
+
+2026-12-12 11:04:06.547 INFO  [CardFilterFlows] ============ OPTION 'cLicks2Buy' (4 of 7) ============
+2026-12-12 11:04:06.547 INFO  [CardFilterFlows] Clicking 'cLicks2Buy'
+2026-12-12 11:04:09.712 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:04:11.446 INFO  [CardFilterFlows] 'cLicks2Buy' applied after 4899 ms: the "Clear" link of the filter shows
+2026-12-12 11:04:12.466 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:04:13.132 INFO  [CardFilterFlows] 'cLicks2Buy': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:04:13.142 INFO  [CardFilterFlows] Clicking "Clear" to remove 'cLicks2Buy'
+2026-12-12 11:04:14.801 INFO  [CardFilterFlows] 'cLicks2Buy' cleared
+
+2026-12-12 11:04:14.801 INFO  [CardFilterFlows] ============ OPTION 'Clicktech Business' (5 of 7) ============
+2026-12-12 11:04:14.801 INFO  [CardFilterFlows] Clicking 'Clicktech Business'
+2026-12-12 11:04:17.178 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:04:18.926 INFO  [CardFilterFlows] 'Clicktech Business' applied after 4125 ms: the "Clear" link of the filter shows
+2026-12-12 11:04:19.956 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:04:20.637 INFO  [CardFilterFlows] 'Clicktech Business': read 16 card(s): 0 with a price, 16 with a rating, 0 printing a discount, 16 with a delivery line, 16 with no main offer
+2026-12-12 11:04:20.654 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Clicktech Business'
+2026-12-12 11:04:22.325 INFO  [CardFilterFlows] 'Clicktech Business' cleared
+
+2026-12-12 11:04:22.325 INFO  [CardFilterFlows] ============ OPTION 'GlideTech' (6 of 7) ============
+2026-12-12 11:04:22.325 INFO  [CardFilterFlows] Clicking 'GlideTech'
+2026-12-12 11:04:25.117 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:04:26.896 INFO  [CardFilterFlows] 'GlideTech' applied after 4571 ms: the "Clear" link of the filter shows
+2026-12-12 11:04:27.916 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:04:28.353 INFO  [CardFilterFlows] 'GlideTech': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:04:28.361 INFO  [CardFilterFlows] Clicking "Clear" to remove 'GlideTech'
+2026-12-12 11:04:29.976 INFO  [CardFilterFlows] 'GlideTech' cleared
+
+2026-12-12 11:04:29.976 INFO  [CardFilterFlows] ============ OPTION 'Gaurav Trader's Sales' (7 of 7) ============
+2026-12-12 11:04:29.976 INFO  [CardFilterFlows] Clicking 'Gaurav Trader's Sales'
+2026-12-12 11:04:32.928 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:04:34.711 INFO  [CardFilterFlows] 'Gaurav Trader's Sales' applied after 4735 ms: the "Clear" link of the filter shows
+2026-12-12 11:04:35.727 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:04:36.273 INFO  [CardFilterFlows] 'Gaurav Trader's Sales': read 16 card(s): 16 with a price, 13 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:04:36.280 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Gaurav Trader's Sales'
+2026-12-12 11:04:37.909 INFO  [CardFilterFlows] 'Gaurav Trader's Sales' cleared
+
+2026-12-12 11:04:37.909 INFO  [CardFilterFlows] ============ FILTER 'Seller' DONE: 7 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-12 11:04:37.911 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:04:37.911 INFO  [ProductPageFlows] Product 1 of 5: B09VFJCS94 'SOFTER Unbreakable 9H Mobile Screen Protector or Screen Guard for Appl'
+2026-12-12 11:04:41.779 INFO  [ProductPageFlows] Product B09VFJCS94: the page loaded (amazon.in/dp/B09VFJCS94)
+2026-12-12 11:04:41.782 INFO  [ProductPageFlows] Product B09VFJCS94: it is a product page (its title is there); reading it
+2026-12-12 11:04:41.804 INFO  [ProductPageFlows] Product B09VFJCS94: buy box seller 'AIMS International', offers' sellers []
+2026-12-12 11:04:43.819 INFO  [ProductPageFlows] Product 2 of 5: B09Y8ZTZSN 'SOFTER Mobile Screen Protector Guard for Apple iPhone 5c with Full-Scr'
+2026-12-12 11:04:46.580 INFO  [ProductPageFlows] Product B09Y8ZTZSN: the page loaded (amazon.in/dp/B09Y8ZTZSN)
+2026-12-12 11:04:46.584 INFO  [ProductPageFlows] Product B09Y8ZTZSN: it is a product page (its title is there); reading it
+2026-12-12 11:04:46.600 INFO  [ProductPageFlows] Product B09Y8ZTZSN: buy box seller 'AIMS International', offers' sellers []
+2026-12-12 11:04:48.611 INFO  [ProductPageFlows] Product 3 of 5: B09VFBP3XB 'SOFTER MATTE FINISH Mobile Screen Protector or Screen Guard for Samsun'
+2026-12-12 11:04:52.162 INFO  [ProductPageFlows] Product B09VFBP3XB: the page loaded (amazon.in/dp/B09VFBP3XB)
+2026-12-12 11:04:52.166 INFO  [ProductPageFlows] Product B09VFBP3XB: it is a product page (its title is there); reading it
+2026-12-12 11:04:52.182 INFO  [ProductPageFlows] Product B09VFBP3XB: buy box seller 'AIMS International', offers' sellers []
+2026-12-12 11:04:54.194 INFO  [ProductPageFlows] Product 4 of 5: B09TL6W5R5 'SOFTER Samsung Z1 Mobile Imported Matte Finish Screen Protector, Scree'
+2026-12-12 11:04:57.763 INFO  [ProductPageFlows] Product B09TL6W5R5: the page loaded (amazon.in/dp/B09TL6W5R5)
+2026-12-12 11:04:57.767 INFO  [ProductPageFlows] Product B09TL6W5R5: it is a product page (its title is there); reading it
+2026-12-12 11:04:57.786 INFO  [ProductPageFlows] Product B09TL6W5R5: buy box seller 'AIMS International', offers' sellers []
+2026-12-12 11:04:59.799 INFO  [ProductPageFlows] Product 5 of 5: B09Y8Y1WTP 'SOFTER Mobile Screen Protector Guard for Gionee M15 with Full-Screen C'
+2026-12-12 11:05:03.232 INFO  [ProductPageFlows] Product B09Y8Y1WTP: the page loaded (amazon.in/dp/B09Y8Y1WTP)
+2026-12-12 11:05:03.235 INFO  [ProductPageFlows] Product B09Y8Y1WTP: it is a product page (its title is there); reading it
+2026-12-12 11:05:03.253 INFO  [ProductPageFlows] Product B09Y8Y1WTP: buy box seller 'AIMS International', offers' sellers []
+2026-12-12 11:05:05.266 INFO  [CardChecks] CHECK Mobile Seller 'AIMS International': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+
+2026-12-12 11:05:05.266 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:05:05.266 INFO  [ProductPageFlows] Product 1 of 5: B0H1WY466V 'Samsung Galaxy A56 5G Mobile (Awesome Violet Glow, 8GB, 256GB) | Segme'
+2026-12-12 11:05:08.094 INFO  [ProductPageFlows] Product B0H1WY466V: the page loaded (amazon.in/dp/B0H1WY466V?th=1)
+2026-12-12 11:05:08.097 INFO  [ProductPageFlows] Product B0H1WY466V: it is a product page (its title is there); reading it
+2026-12-12 11:05:08.113 INFO  [ProductPageFlows] Product B0H1WY466V: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-12 11:05:10.125 INFO  [ProductPageFlows] Product 2 of 5: B0HDPBG7R1 'Lava Bold N4 Lite (Ghost Silver, 3GB RAM, 32GB Storage) | 6.56" qHD Di'
+2026-12-12 11:05:12.924 INFO  [ProductPageFlows] Product B0HDPBG7R1: the page loaded (amazon.in/dp/B0HDPBG7R1?th=1)
+2026-12-12 11:05:12.927 INFO  [ProductPageFlows] Product B0HDPBG7R1: it is a product page (its title is there); reading it
+2026-12-12 11:05:12.947 INFO  [ProductPageFlows] Product B0HDPBG7R1: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-12 11:05:14.958 INFO  [ProductPageFlows] Product 3 of 5: B0FDL5T1PF 'Samsung Galaxy Z Fold7 5G Mobile with Galaxy AI (Silver Shadow, 12GB R'
+2026-12-12 11:05:19.203 INFO  [ProductPageFlows] Product B0FDL5T1PF: the page loaded (amazon.in/dp/B0FDL5T1PF?th=1)
+2026-12-12 11:05:19.209 INFO  [ProductPageFlows] Product B0FDL5T1PF: it is a product page (its title is there); reading it
+2026-12-12 11:05:19.231 INFO  [ProductPageFlows] Product B0FDL5T1PF: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:05:24.566 INFO  [ProductPageFlows] Product B0FDL5T1PF: the offers panel lists 3 offer(s) from 2 seller(s)
+2026-12-12 11:05:24.566 INFO  [ProductPageFlows] Product B0FDL5T1PF: buy box seller 'Dawntech Etel!', offers' sellers [Dawntech Etel!, Clicktech Retail Private Ltd]
+2026-12-12 11:05:26.585 INFO  [ProductPageFlows] Product 4 of 5: B0H8NW369M 'Zeno 100 Lite | UNISOC Octa-Core Processor | 2GB + 4GB RAM 64GB Storag'
+2026-12-12 11:05:29.419 INFO  [ProductPageFlows] Product B0H8NW369M: the page loaded (amazon.in/dp/B0H8NW369M)
+2026-12-12 11:05:29.432 INFO  [ProductPageFlows] Product B0H8NW369M: it is a product page (its title is there); reading it
+2026-12-12 11:05:29.455 INFO  [ProductPageFlows] Product B0H8NW369M: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-12 11:05:31.466 INFO  [ProductPageFlows] Product 5 of 5: B0H1WY55ZL 'Samsung Galaxy A56 5G Mobile (Awesome Violet Glow, 8GB, 128GB) | Segme'
+2026-12-12 11:05:35.642 INFO  [ProductPageFlows] Product B0H1WY55ZL: the page loaded (amazon.in/dp/B0H1WY55ZL?th=1)
+2026-12-12 11:05:35.649 INFO  [ProductPageFlows] Product B0H1WY55ZL: it is a product page (its title is there); reading it
+2026-12-12 11:05:35.687 INFO  [ProductPageFlows] Product B0H1WY55ZL: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-12 11:05:37.704 INFO  [CardChecks] CHECK Mobile Seller 'Clicktech Retail Private Ltd': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+
+2026-12-12 11:05:37.704 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:05:37.704 INFO  [ProductPageFlows] Product 1 of 5: B0HHKVT3B4 'Matte Finish Mobile Screen Guard forMicromax In note 1 | Flexible | 9H'
+2026-12-12 11:05:40.260 INFO  [ProductPageFlows] Product B0HHKVT3B4: the page loaded (amazon.in/dp/B0HHKVT3B4)
+2026-12-12 11:05:40.263 INFO  [ProductPageFlows] Product B0HHKVT3B4: it is a product page (its title is there); reading it
+2026-12-12 11:05:40.278 INFO  [ProductPageFlows] Product B0HHKVT3B4: buy box seller 'NEW TECH WORLD ...', offers' sellers []
+2026-12-12 11:05:42.288 INFO  [ProductPageFlows] Product 2 of 5: B0GTRLPDXH '9H Anti-Glare Matte Finish Screen Guard for vivo iQOO Z10 Lite | 9H Ha'
+2026-12-12 11:05:44.881 INFO  [ProductPageFlows] Product B0GTRLPDXH: the page loaded (amazon.in/dp/B0GTRLPDXH)
+2026-12-12 11:05:44.884 INFO  [ProductPageFlows] Product B0GTRLPDXH: it is a product page (its title is there); reading it
+2026-12-12 11:05:44.900 INFO  [ProductPageFlows] Product B0GTRLPDXH: buy box seller 'NEW TECH WORLD ...', offers' sellers []
+2026-12-12 11:05:46.915 INFO  [ProductPageFlows] Product 3 of 5: B0GTRHKTZW '9H Anti-Glare Matte Finish Screen Guard for Motorola Moto G06 Power | '
+2026-12-12 11:05:49.623 INFO  [ProductPageFlows] Product B0GTRHKTZW: the page loaded (amazon.in/dp/B0GTRHKTZW)
+2026-12-12 11:05:49.626 INFO  [ProductPageFlows] Product B0GTRHKTZW: it is a product page (its title is there); reading it
+2026-12-12 11:05:49.641 INFO  [ProductPageFlows] Product B0GTRHKTZW: buy box seller 'NEW TECH WORLD ...', offers' sellers []
+2026-12-12 11:05:51.653 INFO  [ProductPageFlows] Product 4 of 5: B0GTRHNV32 '9H Anti-Glare Matte Finish Screen Guard for OnePlus Nord CE4 | 9H Hard'
+2026-12-12 11:05:54.255 INFO  [ProductPageFlows] Product B0GTRHNV32: the page loaded (amazon.in/dp/B0GTRHNV32)
+2026-12-12 11:05:54.258 INFO  [ProductPageFlows] Product B0GTRHNV32: it is a product page (its title is there); reading it
+2026-12-12 11:05:54.274 INFO  [ProductPageFlows] Product B0GTRHNV32: buy box seller 'NEW TECH WORLD ...', offers' sellers []
+2026-12-12 11:05:56.284 INFO  [ProductPageFlows] Product 5 of 5: B0HHKYYDYY '9H Matte Finish Flexible Screen Guard compatible with Xiaomi Poco M7 |'
+2026-12-12 11:05:58.978 INFO  [ProductPageFlows] Product B0HHKYYDYY: the page loaded (amazon.in/dp/B0HHKYYDYY)
+2026-12-12 11:05:58.982 INFO  [ProductPageFlows] Product B0HHKYYDYY: it is a product page (its title is there); reading it
+2026-12-12 11:05:58.999 INFO  [ProductPageFlows] Product B0HHKYYDYY: buy box seller 'NEW TECH WORLD ...', offers' sellers []
+2026-12-12 11:06:01.011 INFO  [CardChecks] CHECK Mobile Seller 'NEW TECH WORLD ...': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+
+2026-12-12 11:06:01.011 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:06:01.011 INFO  [ProductPageFlows] Product 1 of 5: B0FVW9B8GQ 'Motorola G06 Power (Pantone Laurel Oak, 4GB RAM, 64GB Storage) | 6.88"'
+2026-12-12 11:06:04.412 INFO  [ProductPageFlows] Product B0FVW9B8GQ: the page loaded (amazon.in/dp/B0FVW9B8GQ)
+2026-12-12 11:06:04.416 INFO  [ProductPageFlows] Product B0FVW9B8GQ: it is a product page (its title is there); reading it
+2026-12-12 11:06:04.434 INFO  [ProductPageFlows] Product B0FVW9B8GQ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:06:12.155 INFO  [ProductPageFlows] Product B0FVW9B8GQ: the offers panel lists 20 offer(s) from 19 seller(s)
+2026-12-12 11:06:12.155 INFO  [ProductPageFlows] Product B0FVW9B8GQ: buy box seller 'NOVUS RETAILS', offers' sellers [NOVUS RETAILS, SMART CELLULAR ENTERPRISES, Lakshmi Tech, KESHAV ENTERPRISES ., MSVPVTLTD, ARYAAN MOBILES, The Pop Market, MobileTechIndia, TECHBASKET E -COMMERCE, cLicks2Buy, Awesome Ventures, GlideTech, Mobi Technologies, TechFusioN, mobile-e-mart, Createl India, Legalseller, TechBazaarOnline, Stonehenge Retail]
+2026-12-12 11:06:14.170 INFO  [ProductPageFlows] Product 2 of 5: B0FVWCT477 'Motorola G06 (Tapestry, 4GB RAM, 64GB Storage)'
+2026-12-12 11:06:17.310 INFO  [ProductPageFlows] Product B0FVWCT477: the page loaded (amazon.in/dp/B0FVWCT477)
+2026-12-12 11:06:17.315 INFO  [ProductPageFlows] Product B0FVWCT477: it is a product page (its title is there); reading it
+2026-12-12 11:06:17.337 INFO  [ProductPageFlows] Product B0FVWCT477: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:06:27.706 INFO  [ProductPageFlows] Product B0FVWCT477: the offers panel lists 25 offer(s) from 22 seller(s)
+2026-12-12 11:06:27.706 INFO  [ProductPageFlows] Product B0FVWCT477: buy box seller 'S E L E C T I O N', offers' sellers [S E L E C T I O N, Mmobilepvt, Digital Voir private limited, Phonesunlimited, ARYAAN MOBILES, Gaurav Trader's Sales, NOVUS RETAILS, MSVPVTLTD, The Pop Market, Awesome Ventures, DigitalGlobalDeals, cLicks2Buy, MOBILES BAZAAR, MobileTechIndia, NexGen Firm, GlideTech, Mobi Technologies, mobile-e-mart, Gold Enterprise, Legalseller, Createl India, TechBazaarOnline]
+2026-12-12 11:06:29.719 INFO  [ProductPageFlows] Product 3 of 5: B0GVZKMS6D 'POCO C85x 5G Smartphone, Elite Black, 6.9 Inch Display, 32MP Dual AI C'
+2026-12-12 11:06:33.726 INFO  [ProductPageFlows] Product B0GVZKMS6D: the page loaded (amazon.in/dp/B0GVZKMS6D)
+2026-12-12 11:06:33.733 INFO  [ProductPageFlows] Product B0GVZKMS6D: it is a product page (its title is there); reading it
+2026-12-12 11:06:33.756 INFO  [ProductPageFlows] Product B0GVZKMS6D: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:06:41.581 INFO  [ProductPageFlows] Product B0GVZKMS6D: the offers panel lists 19 offer(s) from 16 seller(s)
+2026-12-12 11:06:41.581 INFO  [ProductPageFlows] Product B0GVZKMS6D: buy box seller 'MSVPVTLTD', offers' sellers [MSVPVTLTD, DigitalGlobalDeals, ARYAAN MOBILES, Whitepine Mobitech Private Limited, Crazzy Dealss, mobsmart, The Pop Market, TECHBASKET E -COMMERCE, GlideTech, cLicks2Buy, MSRV TELEWORLD, AUTHORISED BRAND SELLER, Green Spark Tech, Deals Dhmaka, Prmobilesblr, Legalseller]
+2026-12-12 11:06:43.613 INFO  [ProductPageFlows] Product 4 of 5: B0G3TFPN94 'Motorola G57 Power 5G (Fluidity, 8GB RAM, 128GB Storage)| Snapdragon 6'
+2026-12-12 11:06:47.589 INFO  [ProductPageFlows] Product B0G3TFPN94: the page loaded (amazon.in/dp/B0G3TFPN94)
+2026-12-12 11:06:47.595 INFO  [ProductPageFlows] Product B0G3TFPN94: it is a product page (its title is there); reading it
+2026-12-12 11:06:47.665 INFO  [ProductPageFlows] Product B0G3TFPN94: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:06:52.957 INFO  [ProductPageFlows] Product B0G3TFPN94: the offers panel lists 10 offer(s) from 9 seller(s)
+2026-12-12 11:06:52.957 INFO  [ProductPageFlows] Product B0G3TFPN94: buy box seller 'GlideTech', offers' sellers [GlideTech, #GreenMobiles, RETRER, Lakshmi Tech, cLicks2Buy, Awesome Ventures, Premium-Seller, MSVPVTLTD, TODAY'S DEAL]
+2026-12-12 11:06:54.979 INFO  [ProductPageFlows] Product 5 of 5: B0H3KMXJDG 'Motorola g37 Power 5G (Pantone Capri (Cyan), 8GB RAM, 128GB Storage) |'
+2026-12-12 11:06:58.758 INFO  [ProductPageFlows] Product B0H3KMXJDG: the page loaded (amazon.in/dp/B0H3KMXJDG)
+2026-12-12 11:06:58.763 INFO  [ProductPageFlows] Product B0H3KMXJDG: it is a product page (its title is there); reading it
+2026-12-12 11:06:58.814 INFO  [ProductPageFlows] Product B0H3KMXJDG: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:07:04.086 INFO  [ProductPageFlows] Product B0H3KMXJDG: the offers panel lists 7 offer(s) from 6 seller(s)
+2026-12-12 11:07:04.086 INFO  [ProductPageFlows] Product B0H3KMXJDG: buy box seller 'Baltica!', offers' sellers [Baltica!, cLicks2Buy, Dhamaka Deal, VAANORA, 91 Mobile, Anik]
+2026-12-12 11:07:06.107 INFO  [CardChecks] CHECK Mobile Seller 'cLicks2Buy': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+
+2026-12-12 11:07:06.107 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 0 to open, of 0 card(s) given (the limit is 5) ============
+2026-12-12 11:07:06.107 INFO  [CardChecks] CHECK Mobile Seller 'Clicktech Business': 0 of 0 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+
+2026-12-12 11:07:06.107 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:07:06.107 INFO  [ProductPageFlows] Product 1 of 5: B0H2WY8H5C 'Motorola Moto g37 Power 5G (Pantone Nautical Blue, 128GB Storage, 4GB '
+2026-12-12 11:07:10.618 INFO  [ProductPageFlows] Product B0H2WY8H5C: the page loaded (amazon.in/dp/B0H2WY8H5C)
+2026-12-12 11:07:10.625 INFO  [ProductPageFlows] Product B0H2WY8H5C: it is a product page (its title is there); reading it
+2026-12-12 11:07:10.656 INFO  [ProductPageFlows] Product B0H2WY8H5C: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:07:21.875 INFO  [ProductPageFlows] Product B0H2WY8H5C: the offers panel lists 32 offer(s) from 31 seller(s)
+2026-12-12 11:07:21.875 INFO  [ProductPageFlows] Product B0H2WY8H5C: buy box seller 'Baltica!', offers' sellers [Baltica!, Whitepine Mobitech Private Limited, Phonesunlimited, SHRINATH MOBILE, #GreenMobiles, AmazCart, BIGGEST WORLD DEALS, Mmobilepvt, Brand Verified, TECHBASKET E -COMMERCE, AMZ PARTNER, Lakshmi Tech, KESHAV ENTERPRISES ., FREE TRADE WORLD, Easy Tronics, MSVPVTLTD, The Pop Market, Solutionskiaash, Cover Drive, NexGen Firm, KALAL ENTERPRISES, BH.MART, mobsmart, SPARKLE MOBILE DEAL, DealPdeal, GlideTech, Mobilesandtabs, Crazzy Dealss, VEERDEV TRADING PRIVATE LIMITED, Deal17, KALPANA MOBILES]
+2026-12-12 11:07:23.894 INFO  [ProductPageFlows] Product 2 of 5: B0FVW9B8GQ 'Motorola G06 Power (Pantone Laurel Oak, 4GB RAM, 64GB Storage) | 6.88"'
+2026-12-12 11:07:27.997 INFO  [ProductPageFlows] Product B0FVW9B8GQ: the page loaded (amazon.in/dp/B0FVW9B8GQ)
+2026-12-12 11:07:28.002 INFO  [ProductPageFlows] Product B0FVW9B8GQ: it is a product page (its title is there); reading it
+2026-12-12 11:07:28.025 INFO  [ProductPageFlows] Product B0FVW9B8GQ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:07:35.906 INFO  [ProductPageFlows] Product B0FVW9B8GQ: the offers panel lists 20 offer(s) from 19 seller(s)
+2026-12-12 11:07:35.906 INFO  [ProductPageFlows] Product B0FVW9B8GQ: buy box seller 'NOVUS RETAILS', offers' sellers [NOVUS RETAILS, SMART CELLULAR ENTERPRISES, Lakshmi Tech, KESHAV ENTERPRISES ., MSVPVTLTD, ARYAAN MOBILES, MobileTechIndia, The Pop Market, TECHBASKET E -COMMERCE, cLicks2Buy, Awesome Ventures, GlideTech, Mobi Technologies, TechFusioN, mobile-e-mart, Createl India, Legalseller, TechBazaarOnline, Stonehenge Retail]
+2026-12-12 11:07:37.920 INFO  [ProductPageFlows] Product 3 of 5: B0FNMQW9HW 'Samsung Galaxy S25 FE 5G Smartphone with Galaxy AI (JetBlack, 8GB RAM,'
+2026-12-12 11:07:42.454 INFO  [ProductPageFlows] Product B0FNMQW9HW: the page loaded (amazon.in/dp/B0FNMQW9HW?th=1)
+2026-12-12 11:07:42.460 INFO  [ProductPageFlows] Product B0FNMQW9HW: it is a product page (its title is there); reading it
+2026-12-12 11:07:42.486 INFO  [ProductPageFlows] Product B0FNMQW9HW: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:07:52.909 INFO  [ProductPageFlows] Product B0FNMQW9HW: the offers panel lists 24 offer(s) from 23 seller(s)
+2026-12-12 11:07:52.909 INFO  [ProductPageFlows] Product B0FNMQW9HW: buy box seller 'Lakshmi Tech', offers' sellers [Lakshmi Tech, FoneExpert, mobsmart, GlideTech, Dhamaka Deal, CELLPHONEDEALER, eBuy-Store, S E L E C T I O N, Phonesunlimited, mobile-e-mart, The MOBILE STORE., JAY GANESH Wholesale, The Pop Market, Mmobilepvt, YOKSHI, Awesome Ventures, Prmobilesblr, Gold Enterprise, Deals Dhmaka, TECH-RETAIL, Click N Collect, Tiaan Tianna, hgaquafreshindia]
+2026-12-12 11:07:54.924 INFO  [ProductPageFlows] Product 4 of 5: B0GTTXP6WF 'vivo T5x 5G (Cyber Green, 6GB RAM, 128GB Storage) | 50MP AI Dual Camer'
+2026-12-12 11:07:58.831 INFO  [ProductPageFlows] Product B0GTTXP6WF: the page loaded (amazon.in/dp/B0GTTXP6WF)
+2026-12-12 11:07:58.855 INFO  [ProductPageFlows] Product B0GTTXP6WF: it is a product page (its title is there); reading it
+2026-12-12 11:07:58.899 INFO  [ProductPageFlows] Product B0GTTXP6WF: buy box seller 'GlideTech', offers' sellers []
+2026-12-12 11:08:00.914 INFO  [ProductPageFlows] Product 5 of 5: B0FVWCT477 'Motorola G06 (Tapestry, 4GB RAM, 64GB Storage)'
+2026-12-12 11:08:05.321 INFO  [ProductPageFlows] Product B0FVWCT477: the page loaded (amazon.in/dp/B0FVWCT477)
+2026-12-12 11:08:05.326 INFO  [ProductPageFlows] Product B0FVWCT477: it is a product page (its title is there); reading it
+2026-12-12 11:08:05.353 INFO  [ProductPageFlows] Product B0FVWCT477: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:08:15.969 INFO  [ProductPageFlows] Product B0FVWCT477: the offers panel lists 25 offer(s) from 22 seller(s)
+2026-12-12 11:08:15.969 INFO  [ProductPageFlows] Product B0FVWCT477: buy box seller 'S E L E C T I O N', offers' sellers [S E L E C T I O N, Mmobilepvt, Digital Voir private limited, Phonesunlimited, ARYAAN MOBILES, Gaurav Trader's Sales, NOVUS RETAILS, MSVPVTLTD, The Pop Market, Awesome Ventures, MOBILES BAZAAR, MobileTechIndia, DigitalGlobalDeals, cLicks2Buy, NexGen Firm, Mobi Technologies, GlideTech, mobile-e-mart, Gold Enterprise, Legalseller, Createl India, TechBazaarOnline]
+2026-12-12 11:08:17.987 INFO  [CardChecks] CHECK Mobile Seller 'GlideTech': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+
+2026-12-12 11:08:17.987 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:08:17.987 INFO  [ProductPageFlows] Product 1 of 5: B0FVWCT477 'Motorola G06 (Tapestry, 4GB RAM, 64GB Storage)'
+2026-12-12 11:08:22.069 INFO  [ProductPageFlows] Product B0FVWCT477: the page loaded (amazon.in/dp/B0FVWCT477)
+2026-12-12 11:08:22.074 INFO  [ProductPageFlows] Product B0FVWCT477: it is a product page (its title is there); reading it
+2026-12-12 11:08:22.104 INFO  [ProductPageFlows] Product B0FVWCT477: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:08:32.587 INFO  [ProductPageFlows] Product B0FVWCT477: the offers panel lists 25 offer(s) from 22 seller(s)
+2026-12-12 11:08:32.588 INFO  [ProductPageFlows] Product B0FVWCT477: buy box seller 'S E L E C T I O N', offers' sellers [S E L E C T I O N, Mmobilepvt, Digital Voir private limited, Phonesunlimited, ARYAAN MOBILES, Gaurav Trader's Sales, NOVUS RETAILS, MSVPVTLTD, The Pop Market, Awesome Ventures, MOBILES BAZAAR, MobileTechIndia, DigitalGlobalDeals, cLicks2Buy, NexGen Firm, Mobi Technologies, GlideTech, mobile-e-mart, Gold Enterprise, Legalseller, Createl India, TechBazaarOnline]
+2026-12-12 11:08:34.611 INFO  [ProductPageFlows] Product 2 of 5: B0FVWFSWD7 'Moto g06 Power (Pantone Tendril, 64 GB) (4 GB RAM)'
+2026-12-12 11:08:38.970 INFO  [ProductPageFlows] Product B0FVWFSWD7: the page loaded (amazon.in/dp/B0FVWFSWD7)
+2026-12-12 11:08:38.975 INFO  [ProductPageFlows] Product B0FVWFSWD7: it is a product page (its title is there); reading it
+2026-12-12 11:08:38.999 INFO  [ProductPageFlows] Product B0FVWFSWD7: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:08:49.487 INFO  [ProductPageFlows] Product B0FVWFSWD7: the offers panel lists 25 offer(s) from 24 seller(s)
+2026-12-12 11:08:49.487 INFO  [ProductPageFlows] Product B0FVWFSWD7: buy box seller 'SPARKLE MOBILE DEAL', offers' sellers [SPARKLE MOBILE DEAL, Phonesunlimited, S E L E C T I O N, mobsmart, Mmobilepvt, MonsoonDeals, Digital Voir private limited, MSVPVTLTD, Gaurav Trader's Sales, NOVUS RETAILS, Deal17, NexGen Firm, Awesome Ventures, The Pop Market, visionn mobile, TECHBASKET E -COMMERCE, cLicks2Buy, Deals Dhmaka, GlideTech, mobile-e-mart, Legalseller, Createl India, TechBazaarOnline, Stonehenge Retail]
+2026-12-12 11:08:51.512 INFO  [ProductPageFlows] Product 3 of 5: B0HRPPWP4L 'OPPO A6x 5G (Ice Blue, 4GB RAM 64GB Storage)'
+2026-12-12 11:08:55.328 INFO  [ProductPageFlows] Product B0HRPPWP4L: the page loaded (amazon.in/dp/B0HRPPWP4L)
+2026-12-12 11:08:55.334 INFO  [ProductPageFlows] Product B0HRPPWP4L: it is a product page (its title is there); reading it
+2026-12-12 11:08:55.354 INFO  [ProductPageFlows] Product B0HRPPWP4L: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:09:00.609 INFO  [ProductPageFlows] Product B0HRPPWP4L: the offers panel lists 5 offer(s) from 4 seller(s)
+2026-12-12 11:09:00.609 INFO  [ProductPageFlows] Product B0HRPPWP4L: buy box seller 'Whitepine Mobitech Private Limited', offers' sellers [Whitepine Mobitech Private Limited, Gaurav Trader's Sales, The Rising Star, Deals Dhmaka]
+2026-12-12 11:09:02.623 INFO  [ProductPageFlows] Product 4 of 5: B0C78JG6X4 'realme 11 Pro 5G (Oasis Green, 8GB RAM, 128GB Storage)'
+2026-12-12 11:09:06.390 INFO  [ProductPageFlows] Product B0C78JG6X4: the page loaded (amazon.in/dp/B0C78JG6X4)
+2026-12-12 11:09:06.395 INFO  [ProductPageFlows] Product B0C78JG6X4: it is a product page (its title is there); reading it
+2026-12-12 11:09:06.415 INFO  [ProductPageFlows] Product B0C78JG6X4: buy box seller 'Gaurav Trader's Sales', offers' sellers []
+2026-12-12 11:09:08.428 INFO  [ProductPageFlows] Product 5 of 5: B0FHM2KCNG 'realme C71 4G Smartphone 4GB+64GB Blue, 6.745 inch Screen, 90Hz Eye Co'
+2026-12-12 11:09:12.229 INFO  [ProductPageFlows] Product B0FHM2KCNG: the page loaded (amazon.in/dp/B0FHM2KCNG?th=1)
+2026-12-12 11:09:12.234 INFO  [ProductPageFlows] Product B0FHM2KCNG: it is a product page (its title is there); reading it
+2026-12-12 11:09:12.257 INFO  [ProductPageFlows] Product B0FHM2KCNG: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:09:17.490 INFO  [ProductPageFlows] Product B0FHM2KCNG: the offers panel lists 3 offer(s) from 2 seller(s)
+2026-12-12 11:09:17.490 INFO  [ProductPageFlows] Product B0FHM2KCNG: buy box seller 'Aggarwal-electronics', offers' sellers [Aggarwal-electronics, Gaurav Trader's Sales]
+2026-12-12 11:09:19.503 INFO  [CardChecks] CHECK Mobile Seller 'Gaurav Trader's Sales': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+2026-12-12 11:09:19.504 INFO  [CardChecks] Saved what was read to collected/Mobile__Seller_pages.json
+2026-12-12 11:09:19.506 INFO  [Test] Finished 'Mobile: Seller filter, checked on the product pages': passed (expected passed) in 355803 ms

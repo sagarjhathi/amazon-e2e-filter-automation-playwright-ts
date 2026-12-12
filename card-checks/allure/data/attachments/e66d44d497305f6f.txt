@@ -1,0 +1,46 @@
+2026-12-12 11:03:34.974 INFO  [Test] Started 'Mobile: rating on the card equals the rating on the product page' (project: chromium, worker 2)
+
+2026-12-12 11:03:35.014 INFO  [CardChecks] ============ RULE: Mobile rating: the rating on the card equals the rating on the product page (within 0.1); every judged product page must fit ============
+
+2026-12-12 11:03:35.014 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-12 11:03:35.014 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:03:36.881 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:03:41.544 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-12 11:03:46.874 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+
+2026-12-12 11:03:48.111 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 8 to open, of 16 card(s) given (the limit is 8) ============
+2026-12-12 11:03:48.112 INFO  [ProductPageFlows] Product 1 of 8: B0GRBH8916 'realme P4 Lite (Beach Gold, 4GB, 64GB) | 13MP Camera | 6.74" 90Hz Disp'
+2026-12-12 11:03:51.950 INFO  [ProductPageFlows] Product B0GRBH8916: the page loaded (amazon.in/dp/B0GRBH8916)
+2026-12-12 11:03:51.967 INFO  [ProductPageFlows] Product B0GRBH8916: it is a product page (its title is there); reading it
+2026-12-12 11:03:51.979 INFO  [ProductPageFlows] Product B0GRBH8916: rating '4.0 out of 5 stars'
+2026-12-12 11:03:53.991 INFO  [ProductPageFlows] Product 2 of 8: B0GTRM9NQ7 'realme narzo 100 Lite 5G (Thunder Black,4GB+64GB) | 7000mAh Titan Batt'
+2026-12-12 11:03:57.950 INFO  [ProductPageFlows] Product B0GTRM9NQ7: the page loaded (amazon.in/dp/B0GTRM9NQ7?th=1)
+2026-12-12 11:03:57.959 INFO  [ProductPageFlows] Product B0GTRM9NQ7: it is a product page (its title is there); reading it
+2026-12-12 11:03:57.966 INFO  [ProductPageFlows] Product B0GTRM9NQ7: rating '3.9 out of 5 stars'
+2026-12-12 11:03:59.979 INFO  [ProductPageFlows] Product 3 of 8: B0H6HY2C29 'realme narzo 80 Lite 4G (See Blue,4GB+64GB) 2026 | 6300mAh Segment's B'
+2026-12-12 11:04:03.670 INFO  [ProductPageFlows] Product B0H6HY2C29: the page loaded (amazon.in/dp/B0H6HY2C29?th=1)
+2026-12-12 11:04:03.675 INFO  [ProductPageFlows] Product B0H6HY2C29: it is a product page (its title is there); reading it
+2026-12-12 11:04:03.681 INFO  [ProductPageFlows] Product B0H6HY2C29: rating '4.1 out of 5 stars'
+2026-12-12 11:04:05.691 INFO  [ProductPageFlows] Product 4 of 8: B0FVW9B8GQ 'Motorola G06 Power (Pantone Laurel Oak, 4GB RAM, 64GB Storage) | 6.88"'
+2026-12-12 11:04:10.061 INFO  [ProductPageFlows] Product B0FVW9B8GQ: the page loaded (amazon.in/dp/B0FVW9B8GQ)
+2026-12-12 11:04:10.067 INFO  [ProductPageFlows] Product B0FVW9B8GQ: it is a product page (its title is there); reading it
+2026-12-12 11:04:10.075 INFO  [ProductPageFlows] Product B0FVW9B8GQ: rating '3.8 out of 5 stars'
+2026-12-12 11:04:12.087 INFO  [ProductPageFlows] Product 5 of 8: B0HDPBG7R1 'Lava Bold N4 Lite (Ghost Silver, 3GB RAM, 32GB Storage) | 6.56" qHD Di'
+2026-12-12 11:04:15.803 INFO  [ProductPageFlows] Product B0HDPBG7R1: the page loaded (amazon.in/dp/B0HDPBG7R1?th=1)
+2026-12-12 11:04:15.809 INFO  [ProductPageFlows] Product B0HDPBG7R1: it is a product page (its title is there); reading it
+2026-12-12 11:04:15.815 INFO  [ProductPageFlows] Product B0HDPBG7R1: rating '3.7 out of 5 stars'
+2026-12-12 11:04:17.825 INFO  [ProductPageFlows] Product 6 of 8: B0H1WVW8VY 'iQOO Z11 Lite 44W 5G (Midnight Blue, 6GB RAM, 128GB Storage) | 6500mAh'
+2026-12-12 11:04:21.827 INFO  [ProductPageFlows] Product B0H1WVW8VY: the page loaded (amazon.in/dp/B0H1WVW8VY?th=1)
+2026-12-12 11:04:21.835 INFO  [ProductPageFlows] Product B0H1WVW8VY: it is a product page (its title is there); reading it
+2026-12-12 11:04:21.848 INFO  [ProductPageFlows] Product B0H1WVW8VY: rating '4.1 out of 5 stars'
+2026-12-12 11:04:23.866 INFO  [ProductPageFlows] Product 7 of 8: B0FN7QTRPY 'Samsung Galaxy M07 Mobile (Black, 4GB RAM, 64GB Storage) | MediaTek He'
+2026-12-12 11:04:27.632 INFO  [ProductPageFlows] Product B0FN7QTRPY: the page loaded (amazon.in/dp/B0FN7QTRPY?th=1)
+2026-12-12 11:04:27.638 INFO  [ProductPageFlows] Product B0FN7QTRPY: it is a product page (its title is there); reading it
+2026-12-12 11:04:27.645 INFO  [ProductPageFlows] Product B0FN7QTRPY: rating '4.1 out of 5 stars'
+2026-12-12 11:04:29.657 INFO  [ProductPageFlows] Product 8 of 8: B0H2WY8H5C 'Motorola Moto g37 Power 5G (Pantone Nautical Blue, 128GB Storage, 4GB '
+2026-12-12 11:04:33.884 INFO  [ProductPageFlows] Product B0H2WY8H5C: the page loaded (amazon.in/dp/B0H2WY8H5C)
+2026-12-12 11:04:33.902 INFO  [ProductPageFlows] Product B0H2WY8H5C: it is a product page (its title is there); reading it
+2026-12-12 11:04:33.913 INFO  [ProductPageFlows] Product B0H2WY8H5C: rating '3.7 out of 5 stars'
+2026-12-12 11:04:35.929 INFO  [CardChecks] Saved what was read to collected/Mobile__Rating_pages.json
+2026-12-12 11:04:35.930 INFO  [CardChecks] CHECK Mobile card rating against product page: 8 of 8 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:04:35.932 INFO  [Test] Finished 'Mobile: rating on the card equals the rating on the product page': passed (expected passed) in 60961 ms

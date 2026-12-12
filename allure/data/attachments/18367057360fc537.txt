@@ -1,0 +1,494 @@
+2026-12-12 10:37:37.944 INFO  [Test] Started 'Tablet: verifyingStorageCapacityFilterFunctionality ' (project: chromium, attempt 1 of 2, worker 1)
+2026-12-12 10:37:39.662 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 10:37:47.640 INFO  [GenericUtility] In the left navigation: 'Storage Capacity'
+2026-12-12 10:37:48.309 INFO  [GenericUtility] 'Storage Capacity': the options settled at 4 option(s)
+2026-12-12 10:37:48.309 INFO  [RunConfig] Filter options (cron run): limit all, 4 on the page, using 4
+
+2026-12-12 10:37:48.311 INFO  [SharedFilterFlows] ============ FILTER 'Storage Capacity': 4 option(s) on the page, checking 4 (url: www.amazon.in/s?k=Tablet, title: 'Amazon.in : Tablet') ============
+2026-12-12 10:37:48.912 INFO  [GenericUtility] 'Storage Capacity': the options settled at 4 option(s)
+
+2026-12-12 10:37:48.916 INFO  [SharedFilterFlows] ============ OPTION 1 of 4: 'Up to 6.9 GB' ============
+2026-12-12 10:37:50.183 INFO  [SharedFilterFlows] 'Up to 6.9 GB' clicked; waiting for it to show as selected
+2026-12-12 10:37:50.562 INFO  [SharedFilterFlows] 'Up to 6.9 GB' APPLIED in 1.6s: it shows as selected
+2026-12-12 10:37:51.088 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:37:51.088 INFO  [SharedFilterFlows] 'Up to 6.9 GB': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:37:51.162 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:52.389 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 1: product tab opened
+2026-12-12 10:37:54.422 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 1: product page loaded (www.amazon.in/Android-Octa-Core-Storage-Expandable-Bluetooth/dp/B0D6B9S22P/ref=sr_1_1)
+2026-12-12 10:37:54.544 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 1: all 4 sections found after 0.1s
+2026-12-12 10:37:54.784 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 1: text read (characters: title 136, key features 153, about 2012, tech details 3087)
+2026-12-12 10:37:54.809 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 1: product tab closed
+2026-12-12 10:37:54.809 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:37:54.896 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:55.993 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 2: product tab opened
+2026-12-12 10:37:57.810 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 2: product page loaded (www.amazon.in/Skytel-801-Tablet-Wi-Fi-Calling/dp/B00HV7AY6K/ref=sr_1_2)
+2026-12-12 10:37:57.835 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 2: all 4 sections found after 0.0s
+2026-12-12 10:37:58.095 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 2: text read (characters: title 53, key features 116, about 628, tech details 1466)
+2026-12-12 10:37:58.111 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 2: product tab closed
+2026-12-12 10:37:58.111 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:37:58.184 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:00.020 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 3: product tab opened
+2026-12-12 10:38:01.715 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 3: product page loaded (www.amazon.in/qunyiCO-Y10-Quad-Core-Processor-Bluetooth/dp/B08CGSML8W/ref=sr_1_3)
+2026-12-12 10:38:01.763 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 3: all 4 sections found after 0.0s
+2026-12-12 10:38:01.880 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 3: text read (characters: title 190, key features 119, about 2068, tech details 2743)
+2026-12-12 10:38:01.885 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 3: product tab closed
+2026-12-12 10:38:01.885 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:01.980 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:03.231 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 4: product tab opened
+2026-12-12 10:38:05.242 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 4: product page loaded (www.amazon.in/ABTER-Quad-Core-Shockproof-Bluetooth-Parental/dp/B0F7LTCKR1/ref=sr_1_4)
+2026-12-12 10:38:05.284 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 4: all 4 sections found after 0.0s
+2026-12-12 10:38:05.352 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 4: text read (characters: title 181, key features 129, about 1307, tech details 1512)
+2026-12-12 10:38:05.354 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 4: product tab closed
+2026-12-12 10:38:05.354 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:05.433 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:06.554 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 5: product tab opened
+2026-12-12 10:38:08.125 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 5: product page loaded (www.amazon.in/RAYPODO-Mount-Tablet-RK3568-Black/dp/B0CB7CJFW3/ref=sr_1_5)
+2026-12-12 10:38:08.158 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 5: all 4 sections found after 0.0s
+2026-12-12 10:38:08.446 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 5: text read (characters: title 46, key features 125, about 816, tech details 935)
+2026-12-12 10:38:08.459 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 5: product tab closed
+2026-12-12 10:38:08.459 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:08.535 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:09.659 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 6: product tab opened
+2026-12-12 10:38:11.222 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 6: product page loaded (www.amazon.in/BNCF-Widevine-Bpad-10-SE/dp/B0FVSZ4TWM/ref=sr_1_6)
+2026-12-12 10:38:11.238 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 6: all 4 sections found after 0.0s
+2026-12-12 10:38:11.708 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 6: text read (characters: title 179, key features 113, about 1675, tech details 1939)
+2026-12-12 10:38:11.722 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 6: product tab closed
+2026-12-12 10:38:11.722 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:11.845 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:12.847 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 7: product tab opened
+2026-12-12 10:38:14.807 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 7: product page loaded (www.amazon.in/ORNIX-Educational-Learning-Protective-Children/dp/B0HTJ643DD/ref=sr_1_7)
+2026-12-12 10:38:14.836 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 7: all 4 sections found after 0.0s
+2026-12-12 10:38:15.211 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 7: text read (characters: title 189, key features 107, about 1797, tech details 777)
+2026-12-12 10:38:15.250 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 7: product tab closed
+2026-12-12 10:38:15.250 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:15.387 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:17.231 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 8: product tab opened
+2026-12-12 10:38:19.063 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 8: product page loaded (www.amazon.in/GrandPad-Tablet-Phone-Seniors-Locked/dp/B09S6THZJ1/ref=sr_1_8)
+2026-12-12 10:38:19.124 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 8: all 4 sections found after 0.1s
+2026-12-12 10:38:19.591 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 8: text read (characters: title 66, key features 143, about 1299, tech details 2931)
+2026-12-12 10:38:19.601 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 8: product tab closed
+2026-12-12 10:38:19.601 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:19.707 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:20.926 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 9: product tab opened
+2026-12-12 10:38:22.752 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 9: product page loaded (www.amazon.in/ABTER-Quad-Core-Shockproof-Bluetooth-Parental/dp/B0F7LW3549/ref=sr_1_9)
+2026-12-12 10:38:22.781 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 9: all 4 sections found after 0.0s
+2026-12-12 10:38:22.856 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 9: text read (characters: title 181, key features 129, about 1307, tech details 1559)
+2026-12-12 10:38:22.867 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 9: product tab closed
+2026-12-12 10:38:22.868 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:22.945 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:24.079 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 10: product tab opened
+2026-12-12 10:38:25.767 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 10: product page loaded (www.amazon.in/TECLAST-T50Mini-Repellent-Protective-product/dp/B0D14RG6HJ/ref=sr_1_10)
+2026-12-12 10:38:25.799 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 10: all 4 sections found after 0.0s
+2026-12-12 10:38:25.908 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 10: text read (characters: title 150, key features 119, about 1243, tech details 1370)
+2026-12-12 10:38:25.911 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 10: product tab closed
+2026-12-12 10:38:25.911 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:26.032 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:27.138 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 11: product tab opened
+2026-12-12 10:38:28.718 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 11: product page loaded (www.amazon.in/ABTER-Quad-Core-Shockproof-Bluetooth-Parental/dp/B0F7LRKL5T/ref=sr_1_11)
+2026-12-12 10:38:28.743 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 11: all 4 sections found after 0.0s
+2026-12-12 10:38:29.118 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 11: text read (characters: title 182, key features 129, about 1307, tech details 1290)
+2026-12-12 10:38:29.134 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 11: product tab closed
+2026-12-12 10:38:29.134 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:29.263 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:30.389 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 12: product tab opened
+2026-12-12 10:38:31.975 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 12: product page loaded (www.amazon.in/Kiosk-Tablet-Stand-enclosure-Samsung/dp/B01MCQ5Y26/ref=sr_1_12)
+2026-12-12 10:38:32.000 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 12: all 4 sections found after 0.0s
+2026-12-12 10:38:32.453 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 12: text read (characters: title 122, key features 134, about 546, tech details 2400)
+2026-12-12 10:38:32.465 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 12: product tab closed
+2026-12-12 10:38:32.465 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:32.608 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:33.608 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 13: product tab opened
+2026-12-12 10:38:35.019 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 13: product page loaded (www.amazon.in/EXCLUZO-100-240V-1280x800-Resolution-Android9-0/dp/B0CBRXQ5Q6/ref=sr_1_13)
+2026-12-12 10:38:40.124 WARN  [SharedFilterFlows] 'Up to 6.9 GB' product 13: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-12 10:38:40.181 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 13: text read (characters: title 113, key features 0, about 0, tech details 133)
+2026-12-12 10:38:40.202 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 13: product tab closed
+2026-12-12 10:38:40.202 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 13: READ, text found for: title, techDetails
+2026-12-12 10:38:40.337 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:41.662 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 14: product tab opened
+2026-12-12 10:38:43.254 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 14: product page loaded (www.amazon.in/TOYXIITY-MALL-Multi-Coloured-Erasable-Birthday/dp/B0GF1QR8ZR/ref=sr_1_14)
+2026-12-12 10:38:43.308 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 14: all 4 sections found after 0.1s
+2026-12-12 10:38:43.535 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 14: text read (characters: title 129, key features 135, about 708, tech details 826)
+2026-12-12 10:38:43.551 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 14: product tab closed
+2026-12-12 10:38:43.551 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:43.689 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:44.959 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 15: product tab opened
+2026-12-12 10:38:46.436 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 15: product page loaded (www.amazon.in/AVIDERSTM-Writing-Tablet-Birthday-Multicolor/dp/B0DX9X6P1F/ref=sr_1_15)
+2026-12-12 10:38:46.466 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 15: all 4 sections found after 0.0s
+2026-12-12 10:38:46.549 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 15: text read (characters: title 102, key features 102, about 567, tech details 771)
+2026-12-12 10:38:46.552 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 15: product tab closed
+2026-12-12 10:38:46.552 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:46.630 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:48.491 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 16: product tab opened
+2026-12-12 10:38:49.514 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 16: product page loaded (www.amazon.in/ABTER-Multi-Functional-Kids-Tablet-Fall-Resistant/dp/B0F7F6K35P/ref=sr_1_16)
+2026-12-12 10:38:49.659 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 16: all 4 sections found after 0.1s
+2026-12-12 10:38:49.754 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 16: text read (characters: title 179, key features 128, about 1391, tech details 812)
+2026-12-12 10:38:49.764 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 16: product tab closed
+2026-12-12 10:38:49.764 INFO  [SharedFilterFlows] 'Up to 6.9 GB' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:52.270 INFO  [SharedFilterFlows] 'Up to 6.9 GB' cleared; it no longer shows as selected
+2026-12-12 10:38:52.270 INFO  [SharedFilterFlows] 'Up to 6.9 GB' finished in 63.4s: 16 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:38:53.631 INFO  [GenericUtility] 'Storage Capacity': the options settled at 4 option(s)
+
+2026-12-12 10:38:53.706 INFO  [SharedFilterFlows] ============ OPTION 2 of 4: '7 to 11.9 GB' ============
+2026-12-12 10:38:55.095 INFO  [SharedFilterFlows] '7 to 11.9 GB' clicked; waiting for it to show as selected
+2026-12-12 10:38:56.908 INFO  [SharedFilterFlows] '7 to 11.9 GB' APPLIED in 3.2s: it shows as selected
+2026-12-12 10:38:57.432 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:38:57.432 INFO  [SharedFilterFlows] '7 to 11.9 GB': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:38:57.507 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:59.392 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 1: product tab opened
+2026-12-12 10:39:01.273 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 1: product page loaded (www.amazon.in/Lenovo-Expandable-Screen-Refresh-Speaker/dp/B0D4DFVZK9/ref=sr_1_1)
+2026-12-12 10:39:01.380 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 1: all 4 sections found after 0.1s
+2026-12-12 10:39:01.506 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 1: text read (characters: title 199, key features 127, about 823, tech details 3362)
+2026-12-12 10:39:01.550 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 1: product tab closed
+2026-12-12 10:39:01.550 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:01.628 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:02.735 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 2: product tab opened
+2026-12-12 10:39:04.292 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 2: product page loaded (www.amazon.in/Lenovo-Tab-K11-Gen/dp/B0G2H2KX6S/ref=sr_1_2)
+2026-12-12 10:39:04.331 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 2: all 4 sections found after 0.0s
+2026-12-12 10:39:04.767 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 2: text read (characters: title 34, key features 122, about 193, tech details 2410)
+2026-12-12 10:39:04.815 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 2: product tab closed
+2026-12-12 10:39:04.815 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:04.908 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:06.209 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 3: product tab opened
+2026-12-12 10:39:08.415 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 3: product page loaded (www.amazon.in/HP-Detachable-Keyboard-Touchscreen-Lightweight/dp/B0H3PS1D2G/ref=sr_1_3)
+2026-12-12 10:39:08.614 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 3: all 4 sections found after 0.2s
+2026-12-12 10:39:09.079 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 3: text read (characters: title 187, key features 124, about 1067, tech details 2945)
+2026-12-12 10:39:09.109 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 3: product tab closed
+2026-12-12 10:39:09.109 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:09.208 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:10.047 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 4: product tab opened
+2026-12-12 10:39:11.906 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 4: product page loaded (www.amazon.in/HP-Detachable-Keyboard-Touchscreen-Lightweight/dp/B0H3PK6DM4/ref=sr_1_4)
+2026-12-12 10:39:12.012 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 4: all 4 sections found after 0.1s
+2026-12-12 10:39:12.340 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 4: text read (characters: title 185, key features 124, about 1067, tech details 2943)
+2026-12-12 10:39:12.503 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 4: product tab closed
+2026-12-12 10:39:12.503 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:12.618 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:13.781 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 5: product tab opened
+2026-12-12 10:39:15.688 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 5: product page loaded (www.amazon.in/HP-Detachable-Keyboard-Touchscreen-Lightweight/dp/B0H3PXSHXQ/ref=sr_1_5)
+2026-12-12 10:39:15.735 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 5: all 4 sections found after 0.0s
+2026-12-12 10:39:15.868 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 5: text read (characters: title 185, key features 124, about 1067, tech details 3025)
+2026-12-12 10:39:15.873 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 5: product tab closed
+2026-12-12 10:39:15.873 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:15.991 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:17.145 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 6: product tab opened
+2026-12-12 10:39:19.416 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 6: product page loaded (www.amazon.in/Lenovo-Brightness-MediaTek-Dimensity-10200mAh/dp/B0HK8C4V36/ref=sr_1_6)
+2026-12-12 10:39:19.448 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 6: all 4 sections found after 0.0s
+2026-12-12 10:39:19.958 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 6: text read (characters: title 200, key features 135, about 2225, tech details 2888)
+2026-12-12 10:39:20.078 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 6: product tab closed
+2026-12-12 10:39:20.078 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:20.202 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:21.328 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 7: product tab opened
+2026-12-12 10:39:23.461 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 7: product page loaded (www.amazon.in/Processor-Expansion-1280x800-Powerful-Performance/dp/B0DFHCTNFP/ref=sr_1_7)
+2026-12-12 10:39:23.515 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 7: all 4 sections found after 0.1s
+2026-12-12 10:39:23.652 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 7: text read (characters: title 170, key features 154, about 118, tech details 2790)
+2026-12-12 10:39:23.671 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 7: product tab closed
+2026-12-12 10:39:23.671 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:23.776 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:24.903 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 8: product tab opened
+2026-12-12 10:39:26.587 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 8: product page loaded (www.amazon.in/realme-11-5-inch-Inspiration-Green/dp/B0FDL6FNLZ/ref=sr_1_8)
+2026-12-12 10:39:26.644 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 8: all 4 sections found after 0.1s
+2026-12-12 10:39:26.702 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 8: text read (characters: title 66, key features 135, about 2466, tech details 3420)
+2026-12-12 10:39:26.710 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 8: product tab closed
+2026-12-12 10:39:26.710 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:26.800 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:27.938 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 9: product tab opened
+2026-12-12 10:39:29.765 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 9: product page loaded (www.amazon.in/Lenovo-Idea-Tab-Touchscreen-Integrated/dp/B0FGYGBY3C/ref=sr_1_9)
+2026-12-12 10:39:29.789 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 9: all 4 sections found after 0.0s
+2026-12-12 10:39:29.876 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 9: text read (characters: title 184, key features 122, about 1764, tech details 2660)
+2026-12-12 10:39:30.165 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 9: product tab closed
+2026-12-12 10:39:30.166 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:30.268 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:31.341 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 10: product tab opened
+2026-12-12 10:39:32.933 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 10: product page loaded (www.amazon.in/Xolo-TW800-Tablet-WiFi-Black/dp/B01FJI6TF2/ref=sr_1_10)
+2026-12-12 10:39:33.034 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 10: all 4 sections found after 0.1s
+2026-12-12 10:39:33.167 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 10: text read (characters: title 31, key features 113, about 523, tech details 1760)
+2026-12-12 10:39:33.170 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 10: product tab closed
+2026-12-12 10:39:33.170 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:33.263 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:34.685 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 11: product tab opened
+2026-12-12 10:39:36.613 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 11: product page loaded (www.amazon.in/Lenovo-Tab-Plus-Entertainment-MediaTekTM/dp/B0D889JFZ6/ref=sr_1_11)
+2026-12-12 10:39:36.692 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 11: all 4 sections found after 0.1s
+2026-12-12 10:39:36.784 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 11: text read (characters: title 143, key features 124, about 1677, tech details 2834)
+2026-12-12 10:39:37.098 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 11: product tab closed
+2026-12-12 10:39:37.098 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:37.304 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:38.534 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 12: product tab opened
+2026-12-12 10:39:39.896 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 12: product page loaded (www.amazon.in/IVELECT-Inches-Bluetooth-Computer-Multi-Touch/dp/B0CN3K8DFR/ref=sr_1_12)
+2026-12-12 10:39:45.053 WARN  [SharedFilterFlows] '7 to 11.9 GB' product 12: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-12 10:39:45.080 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 12: text read (characters: title 77, key features 0, about 208, tech details 245)
+2026-12-12 10:39:45.089 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 12: product tab closed
+2026-12-12 10:39:45.089 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 12: READ, text found for: title, about, techDetails
+2026-12-12 10:39:45.160 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:47.127 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 13: product tab opened
+2026-12-12 10:39:49.111 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 13: product page loaded (www.amazon.in/Android-Tablet-128GB-Bluetooth-Shockproof/dp/B0FDF7K31Y/ref=sr_1_13)
+2026-12-12 10:39:49.229 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 13: all 4 sections found after 0.1s
+2026-12-12 10:39:49.329 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 13: text read (characters: title 106, key features 122, about 1559, tech details 2105)
+2026-12-12 10:39:49.338 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 13: product tab closed
+2026-12-12 10:39:49.338 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:49.408 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:50.625 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 14: product tab opened
+2026-12-12 10:39:52.464 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 14: product page loaded (www.amazon.in/Bigme-Reader-3000mAh-adjustable-eye-friendly/dp/B0GXYPM85B/ref=sr_1_14)
+2026-12-12 10:39:52.485 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 14: all 4 sections found after 0.0s
+2026-12-12 10:39:52.624 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 14: text read (characters: title 39, key features 308, about 1493, tech details 1523)
+2026-12-12 10:39:52.628 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 14: product tab closed
+2026-12-12 10:39:52.628 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:52.738 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:53.753 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 15: product tab opened
+2026-12-12 10:39:55.726 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 15: product page loaded (www.amazon.in/LeapFrog-LeapPad-Ultimate-School-Tablet/dp/B07C76F1Q7/ref=sr_1_15)
+2026-12-12 10:39:55.745 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 15: all 4 sections found after 0.0s
+2026-12-12 10:39:55.868 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 15: text read (characters: title 56, key features 128, about 652, tech details 2697)
+2026-12-12 10:39:55.873 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 15: product tab closed
+2026-12-12 10:39:55.873 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:55.971 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:56.760 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 16: product tab opened
+2026-12-12 10:39:58.467 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 16: product page loaded (www.amazon.in/LeapFrog-Electronic-Activities-Educational-Multicoloured/dp/B095X66JP2/ref=sr_1_16)
+2026-12-12 10:40:03.617 WARN  [SharedFilterFlows] '7 to 11.9 GB' product 16: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-12 10:40:03.663 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 16: text read (characters: title 187, key features 0, about 1194, tech details 1596)
+2026-12-12 10:40:03.683 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 16: product tab closed
+2026-12-12 10:40:03.683 INFO  [SharedFilterFlows] '7 to 11.9 GB' product 16: READ, text found for: title, about, techDetails
+2026-12-12 10:40:06.514 INFO  [SharedFilterFlows] '7 to 11.9 GB' cleared; it no longer shows as selected
+2026-12-12 10:40:06.514 INFO  [SharedFilterFlows] '7 to 11.9 GB' finished in 72.8s: 32 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:40:07.706 INFO  [GenericUtility] 'Storage Capacity': the options settled at 4 option(s)
+
+2026-12-12 10:40:07.797 INFO  [SharedFilterFlows] ============ OPTION 3 of 4: '12 to 16.9 GB' ============
+2026-12-12 10:40:09.144 INFO  [SharedFilterFlows] '12 to 16.9 GB' clicked; waiting for it to show as selected
+2026-12-12 10:40:10.961 INFO  [SharedFilterFlows] '12 to 16.9 GB' APPLIED in 3.2s: it shows as selected
+2026-12-12 10:40:11.509 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:40:11.509 INFO  [SharedFilterFlows] '12 to 16.9 GB': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:40:11.631 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:13.511 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 1: product tab opened
+2026-12-12 10:40:15.371 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 1: product page loaded (www.amazon.in/IKALL-N11-Tablet-Quad-Core-Processor/dp/B0DP5215CG/ref=sr_1_1)
+2026-12-12 10:40:15.503 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 1: all 4 sections found after 0.1s
+2026-12-12 10:40:15.778 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 1: text read (characters: title 135, key features 122, about 980, tech details 2938)
+2026-12-12 10:40:15.804 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 1: product tab closed
+2026-12-12 10:40:15.804 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:15.984 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:17.077 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 2: product tab opened
+2026-12-12 10:40:18.892 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 2: product page loaded (www.amazon.in/IKALL-Pro-Android-Storage-Lightweight/dp/B0H1RCSFSK/ref=sr_1_2)
+2026-12-12 10:40:18.984 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 2: all 4 sections found after 0.1s
+2026-12-12 10:40:19.111 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 2: text read (characters: title 122, key features 125, about 1090, tech details 2597)
+2026-12-12 10:40:19.116 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 2: product tab closed
+2026-12-12 10:40:19.116 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:19.242 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:21.143 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 3: product tab opened
+2026-12-12 10:40:22.692 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 3: product page loaded (www.amazon.in/IKALL-N12-Lightweight-Entertainment-Learning/dp/B0HGGC8Z8D/ref=sr_1_3)
+2026-12-12 10:40:22.735 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 3: all 4 sections found after 0.0s
+2026-12-12 10:40:22.795 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 3: text read (characters: title 164, key features 118, about 979, tech details 2482)
+2026-12-12 10:40:22.894 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 3: product tab closed
+2026-12-12 10:40:22.894 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:23.038 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:24.205 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 4: product tab opened
+2026-12-12 10:40:25.950 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 4: product page loaded (www.amazon.in/IKALL-N11-Pro-Tablet-Display/dp/B0F4K27HBJ/ref=sr_1_4)
+2026-12-12 10:40:25.974 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 4: all 4 sections found after 0.0s
+2026-12-12 10:40:26.151 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 4: text read (characters: title 122, key features 141, about 964, tech details 3053)
+2026-12-12 10:40:26.166 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 4: product tab closed
+2026-12-12 10:40:26.166 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:26.306 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:28.135 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 5: product tab opened
+2026-12-12 10:40:29.881 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 5: product page loaded (www.amazon.in/IKALL-N8-Android-Tablet-Entertainment/dp/B0H4GZY96W/ref=sr_1_5)
+2026-12-12 10:40:29.905 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 5: all 4 sections found after 0.0s
+2026-12-12 10:40:29.980 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 5: text read (characters: title 188, key features 121, about 951, tech details 2742)
+2026-12-12 10:40:30.142 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 5: product tab closed
+2026-12-12 10:40:30.142 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:30.255 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:31.513 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 6: product tab opened
+2026-12-12 10:40:33.337 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 6: product page loaded (www.amazon.in/Lenovo-16GB-WiFi-Iron-Grey/dp/B08DHMMSX9/ref=sr_1_6)
+2026-12-12 10:40:33.357 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 6: all 4 sections found after 0.0s
+2026-12-12 10:40:33.460 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 6: text read (characters: title 42, key features 133, about 234, tech details 2280)
+2026-12-12 10:40:33.466 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 6: product tab closed
+2026-12-12 10:40:33.466 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:33.542 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:34.636 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 7: product tab opened
+2026-12-12 10:40:36.396 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 7: product page loaded (www.amazon.in/IKALL-N7-Lightweight-Learning-Entertainment/dp/B0HGG68TRK/ref=sr_1_7)
+2026-12-12 10:40:36.464 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 7: all 4 sections found after 0.1s
+2026-12-12 10:40:36.807 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 7: text read (characters: title 170, key features 121, about 992, tech details 2514)
+2026-12-12 10:40:36.837 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 7: product tab closed
+2026-12-12 10:40:36.837 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:36.972 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:37.922 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 8: product tab opened
+2026-12-12 10:40:39.585 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 8: product page loaded (www.amazon.in/IKALL-N12-Pro-Lightweight-Entertainment/dp/B0GZGM6664/ref=sr_1_8)
+2026-12-12 10:40:39.671 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 8: all 4 sections found after 0.1s
+2026-12-12 10:40:40.116 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 8: text read (characters: title 191, key features 122, about 1347, tech details 2860)
+2026-12-12 10:40:40.127 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 8: product tab closed
+2026-12-12 10:40:40.127 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:40.243 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:41.348 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 9: product tab opened
+2026-12-12 10:40:43.033 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 9: product page loaded (www.amazon.in/SZTPSLS-Expansion-Quad-Core-Processor-Touchscreen/dp/B0B6FYT8R6/ref=sr_1_9)
+2026-12-12 10:40:43.087 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 9: all 4 sections found after 0.1s
+2026-12-12 10:40:43.235 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 9: text read (characters: title 138, key features 124, about 1703, tech details 2201)
+2026-12-12 10:40:43.528 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 9: product tab closed
+2026-12-12 10:40:43.528 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:43.711 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:45.707 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 10: product tab opened
+2026-12-12 10:40:47.154 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 10: product page loaded (www.amazon.in/10-1-inch-Tablet-Processor-Digital-Purple/dp/B0HTF3VNYC/ref=sr_1_10)
+2026-12-12 10:40:47.173 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 10: all 4 sections found after 0.0s
+2026-12-12 10:40:47.740 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 10: text read (characters: title 78, key features 135, about 703, tech details 1566)
+2026-12-12 10:40:47.764 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 10: product tab closed
+2026-12-12 10:40:47.764 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:47.917 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:49.161 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 11: product tab opened
+2026-12-12 10:40:50.878 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 11: product page loaded (www.amazon.in/Q-Link-Wireless-Scepter-8/dp/B08YKGD7XH/ref=sr_1_11)
+2026-12-12 10:40:50.899 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 11: all 4 sections found after 0.0s
+2026-12-12 10:40:51.340 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 11: text read (characters: title 25, key features 146, about 95, tech details 1868)
+2026-12-12 10:40:51.363 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 11: product tab closed
+2026-12-12 10:40:51.363 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:51.463 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:52.487 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 12: product tab opened
+2026-12-12 10:40:54.114 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 12: product page loaded (www.amazon.in/OnePlus-Display-VisionTM-Speakers-Logitech/dp/B0GP6J7Z82/ref=sr_1_12)
+2026-12-12 10:40:54.146 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 12: all 4 sections found after 0.0s
+2026-12-12 10:40:54.725 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 12: text read (characters: title 191, key features 139, about 2022, tech details 1246)
+2026-12-12 10:40:54.746 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 12: product tab closed
+2026-12-12 10:40:54.747 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:54.837 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:56.260 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 13: product tab opened
+2026-12-12 10:40:58.014 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 13: product page loaded (www.amazon.in/10-1-inch-Tablet-Processor-Digital-Purple/dp/B0GG4VDC8Y/ref=sr_1_13)
+2026-12-12 10:40:58.045 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 13: all 4 sections found after 0.0s
+2026-12-12 10:40:58.614 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 13: text read (characters: title 78, key features 135, about 703, tech details 1773)
+2026-12-12 10:40:58.636 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 13: product tab closed
+2026-12-12 10:40:58.636 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:58.733 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:00.096 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 14: product tab opened
+2026-12-12 10:41:01.477 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 14: product page loaded (www.amazon.in/Generic-N100-Screen-10-95Inch-Laptop/dp/B0G1HPMSQG/ref=sr_1_14)
+2026-12-12 10:41:01.520 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 14: all 4 sections found after 0.0s
+2026-12-12 10:41:02.063 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 14: text read (characters: title 29, key features 128, about 285, tech details 1804)
+2026-12-12 10:41:02.075 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 14: product tab closed
+2026-12-12 10:41:02.075 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:02.170 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:04.081 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 15: product tab opened
+2026-12-12 10:41:05.604 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 15: product page loaded (www.amazon.in/Microsoft-Surface-Pro-11-Snapdragon/dp/B0DM3M98P4/ref=sr_1_15)
+2026-12-12 10:41:05.637 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 15: all 4 sections found after 0.0s
+2026-12-12 10:41:06.152 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 15: text read (characters: title 192, key features 132, about 1052, tech details 2354)
+2026-12-12 10:41:06.175 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 15: product tab closed
+2026-12-12 10:41:06.175 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:06.306 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:07.615 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 16: product tab opened
+2026-12-12 10:41:09.378 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 16: product page loaded (www.amazon.in/JXCNSNW-Android-Storage-Support-Extension/dp/B0DKXM8VRG/ref=sr_1_16)
+2026-12-12 10:41:09.403 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 16: all 4 sections found after 0.0s
+2026-12-12 10:41:09.914 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 16: text read (characters: title 131, key features 133, about 2314, tech details 2477)
+2026-12-12 10:41:09.929 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 16: product tab closed
+2026-12-12 10:41:09.929 INFO  [SharedFilterFlows] '12 to 16.9 GB' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:12.510 INFO  [SharedFilterFlows] '12 to 16.9 GB' cleared; it no longer shows as selected
+2026-12-12 10:41:12.510 INFO  [SharedFilterFlows] '12 to 16.9 GB' finished in 64.7s: 48 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:41:13.683 INFO  [GenericUtility] 'Storage Capacity': the options settled at 4 option(s)
+
+2026-12-12 10:41:13.687 INFO  [SharedFilterFlows] ============ OPTION 4 of 4: '17 GB & Above' ============
+2026-12-12 10:41:14.910 INFO  [SharedFilterFlows] '17 GB & Above' clicked; waiting for it to show as selected
+2026-12-12 10:41:17.230 INFO  [SharedFilterFlows] '17 GB & Above' APPLIED in 3.5s: it shows as selected
+2026-12-12 10:41:17.933 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:41:17.933 INFO  [SharedFilterFlows] '17 GB & Above': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:41:18.246 INFO  [SharedFilterFlows] '17 GB & Above' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:20.112 INFO  [SharedFilterFlows] '17 GB & Above' product 1: product tab opened
+2026-12-12 10:41:21.896 INFO  [SharedFilterFlows] '17 GB & Above' product 1: product page loaded (www.amazon.in/DOMO-SL40-2C-Expandable-Foundation/dp/B0HH2THNG1/ref=sr_1_1)
+2026-12-12 10:41:21.921 INFO  [SharedFilterFlows] '17 GB & Above' product 1: all 4 sections found after 0.0s
+2026-12-12 10:41:22.088 INFO  [SharedFilterFlows] '17 GB & Above' product 1: text read (characters: title 191, key features 139, about 432, tech details 2756)
+2026-12-12 10:41:22.102 INFO  [SharedFilterFlows] '17 GB & Above' product 1: product tab closed
+2026-12-12 10:41:22.103 INFO  [SharedFilterFlows] '17 GB & Above' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:22.205 INFO  [SharedFilterFlows] '17 GB & Above' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:23.350 INFO  [SharedFilterFlows] '17 GB & Above' product 2: product tab opened
+2026-12-12 10:41:25.891 INFO  [SharedFilterFlows] '17 GB & Above' product 2: product page loaded (www.amazon.in/Samsung-Smartchoice-Display-Storage-Speakers/dp/B0G1BS9S4Q/ref=sr_1_2)
+2026-12-12 10:41:26.108 INFO  [SharedFilterFlows] '17 GB & Above' product 2: all 4 sections found after 0.2s
+2026-12-12 10:41:26.724 INFO  [SharedFilterFlows] '17 GB & Above' product 2: text read (characters: title 145, key features 156, about 1396, tech details 3723)
+2026-12-12 10:41:26.776 INFO  [SharedFilterFlows] '17 GB & Above' product 2: product tab closed
+2026-12-12 10:41:26.776 INFO  [SharedFilterFlows] '17 GB & Above' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:26.870 INFO  [SharedFilterFlows] '17 GB & Above' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:27.812 INFO  [SharedFilterFlows] '17 GB & Above' product 3: product tab opened
+2026-12-12 10:41:30.482 INFO  [SharedFilterFlows] '17 GB & Above' product 3: product page loaded (www.amazon.in/Lenovo-Display-Expandable-Speakers-Android/dp/B0FDWFRC48/ref=sr_1_3)
+2026-12-12 10:41:30.568 INFO  [SharedFilterFlows] '17 GB & Above' product 3: all 4 sections found after 0.1s
+2026-12-12 10:41:30.957 INFO  [SharedFilterFlows] '17 GB & Above' product 3: text read (characters: title 177, key features 132, about 1850, tech details 3261)
+2026-12-12 10:41:30.978 INFO  [SharedFilterFlows] '17 GB & Above' product 3: product tab closed
+2026-12-12 10:41:30.978 INFO  [SharedFilterFlows] '17 GB & Above' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:31.149 INFO  [SharedFilterFlows] '17 GB & Above' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:32.586 INFO  [SharedFilterFlows] '17 GB & Above' product 4: product tab opened
+2026-12-12 10:41:34.816 INFO  [SharedFilterFlows] '17 GB & Above' product 4: product page loaded (www.amazon.in/Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_4)
+2026-12-12 10:41:34.860 INFO  [SharedFilterFlows] '17 GB & Above' product 4: all 4 sections found after 0.0s
+2026-12-12 10:41:34.916 INFO  [SharedFilterFlows] '17 GB & Above' product 4: text read (characters: title 176, key features 122, about 1701, tech details 2479)
+2026-12-12 10:41:34.965 INFO  [SharedFilterFlows] '17 GB & Above' product 4: product tab closed
+2026-12-12 10:41:34.965 INFO  [SharedFilterFlows] '17 GB & Above' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:35.115 INFO  [SharedFilterFlows] '17 GB & Above' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:36.246 INFO  [SharedFilterFlows] '17 GB & Above' product 5: product tab opened
+2026-12-12 10:41:37.818 INFO  [SharedFilterFlows] '17 GB & Above' product 5: product page loaded (www.amazon.in/DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0GWM9X76Q/ref=sr_1_5)
+2026-12-12 10:41:37.848 INFO  [SharedFilterFlows] '17 GB & Above' product 5: all 4 sections found after 0.0s
+2026-12-12 10:41:38.405 INFO  [SharedFilterFlows] '17 GB & Above' product 5: text read (characters: title 140, key features 136, about 432, tech details 2959)
+2026-12-12 10:41:38.423 INFO  [SharedFilterFlows] '17 GB & Above' product 5: product tab closed
+2026-12-12 10:41:38.423 INFO  [SharedFilterFlows] '17 GB & Above' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:38.590 INFO  [SharedFilterFlows] '17 GB & Above' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:39.758 INFO  [SharedFilterFlows] '17 GB & Above' product 6: product tab opened
+2026-12-12 10:41:42.237 INFO  [SharedFilterFlows] '17 GB & Above' product 6: product page loaded (www.amazon.in/OnePlus-Display-VisionTM-Refresh-Speakers/dp/B0G4QQNK1K/ref=sr_1_6)
+2026-12-12 10:41:42.335 INFO  [SharedFilterFlows] '17 GB & Above' product 6: all 4 sections found after 0.1s
+2026-12-12 10:41:42.980 INFO  [SharedFilterFlows] '17 GB & Above' product 6: text read (characters: title 121, key features 133, about 1390, tech details 3337)
+2026-12-12 10:41:42.995 INFO  [SharedFilterFlows] '17 GB & Above' product 6: product tab closed
+2026-12-12 10:41:42.995 INFO  [SharedFilterFlows] '17 GB & Above' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:43.117 INFO  [SharedFilterFlows] '17 GB & Above' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:44.261 INFO  [SharedFilterFlows] '17 GB & Above' product 7: product tab opened
+2026-12-12 10:41:47.203 INFO  [SharedFilterFlows] '17 GB & Above' product 7: product page loaded (www.amazon.in/OnePlus-11-inch-Speakers-9340mAh-Battery/dp/B0HCTHQRVJ/ref=sr_1_7)
+2026-12-12 10:41:47.382 INFO  [SharedFilterFlows] '17 GB & Above' product 7: all 4 sections found after 0.2s
+2026-12-12 10:41:48.163 INFO  [SharedFilterFlows] '17 GB & Above' product 7: text read (characters: title 121, key features 131, about 795, tech details 3105)
+2026-12-12 10:41:48.201 INFO  [SharedFilterFlows] '17 GB & Above' product 7: product tab closed
+2026-12-12 10:41:48.202 INFO  [SharedFilterFlows] '17 GB & Above' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:48.348 INFO  [SharedFilterFlows] '17 GB & Above' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:49.491 INFO  [SharedFilterFlows] '17 GB & Above' product 8: product tab opened
+2026-12-12 10:41:51.829 INFO  [SharedFilterFlows] '17 GB & Above' product 8: product page loaded (www.amazon.in/Redmi-MediaTek-8-7-inc-Display-Speakers/dp/B0DHPPZX7Y/ref=sr_1_8)
+2026-12-12 10:41:52.001 INFO  [SharedFilterFlows] '17 GB & Above' product 8: all 4 sections found after 0.2s
+2026-12-12 10:41:52.386 INFO  [SharedFilterFlows] '17 GB & Above' product 8: text read (characters: title 199, key features 139, about 92, tech details 2510)
+2026-12-12 10:41:52.413 INFO  [SharedFilterFlows] '17 GB & Above' product 8: product tab closed
+2026-12-12 10:41:52.413 INFO  [SharedFilterFlows] '17 GB & Above' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:52.511 INFO  [SharedFilterFlows] '17 GB & Above' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:53.641 INFO  [SharedFilterFlows] '17 GB & Above' product 9: product tab opened
+2026-12-12 10:41:55.580 INFO  [SharedFilterFlows] '17 GB & Above' product 9: product page loaded (www.amazon.in/DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0HCC649HZ/ref=sr_1_9)
+2026-12-12 10:41:55.613 INFO  [SharedFilterFlows] '17 GB & Above' product 9: all 4 sections found after 0.0s
+2026-12-12 10:41:55.914 INFO  [SharedFilterFlows] '17 GB & Above' product 9: text read (characters: title 136, key features 136, about 432, tech details 2766)
+2026-12-12 10:41:55.938 INFO  [SharedFilterFlows] '17 GB & Above' product 9: product tab closed
+2026-12-12 10:41:55.938 INFO  [SharedFilterFlows] '17 GB & Above' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:56.190 INFO  [SharedFilterFlows] '17 GB & Above' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:57.268 INFO  [SharedFilterFlows] '17 GB & Above' product 10: product tab opened
+2026-12-12 10:41:59.711 INFO  [SharedFilterFlows] '17 GB & Above' product 10: product page loaded (www.amazon.in/Samsung-Galaxy-Display-Storage-Tablet/dp/B0FQJNCX67/ref=sr_1_10)
+2026-12-12 10:41:59.769 INFO  [SharedFilterFlows] '17 GB & Above' product 10: all 4 sections found after 0.1s
+2026-12-12 10:41:59.869 INFO  [SharedFilterFlows] '17 GB & Above' product 10: text read (characters: title 110, key features 154, about 587, tech details 3422)
+2026-12-12 10:41:59.880 INFO  [SharedFilterFlows] '17 GB & Above' product 10: product tab closed
+2026-12-12 10:41:59.880 INFO  [SharedFilterFlows] '17 GB & Above' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:00.011 INFO  [SharedFilterFlows] '17 GB & Above' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:00.990 INFO  [SharedFilterFlows] '17 GB & Above' product 11: product tab opened
+2026-12-12 10:42:02.765 INFO  [SharedFilterFlows] '17 GB & Above' product 11: product page loaded (www.amazon.in/DOMO-SL39-Connectivity-Expandable-Bluetooth/dp/B0HJZG68G9/ref=sr_1_11)
+2026-12-12 10:42:02.809 INFO  [SharedFilterFlows] '17 GB & Above' product 11: all 4 sections found after 0.0s
+2026-12-12 10:42:02.978 INFO  [SharedFilterFlows] '17 GB & Above' product 11: text read (characters: title 164, key features 136, about 432, tech details 2186)
+2026-12-12 10:42:02.991 INFO  [SharedFilterFlows] '17 GB & Above' product 11: product tab closed
+2026-12-12 10:42:02.991 INFO  [SharedFilterFlows] '17 GB & Above' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:03.102 INFO  [SharedFilterFlows] '17 GB & Above' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:04.232 INFO  [SharedFilterFlows] '17 GB & Above' product 12: product tab opened
+2026-12-12 10:42:06.745 INFO  [SharedFilterFlows] '17 GB & Above' product 12: product page loaded (www.amazon.in/Lenovo-Smartchoice-Expandable-MediaTek-Dimensity/dp/B0HBBGL6C2/ref=sr_1_12)
+2026-12-12 10:42:06.847 INFO  [SharedFilterFlows] '17 GB & Above' product 12: all 4 sections found after 0.1s
+2026-12-12 10:42:07.262 INFO  [SharedFilterFlows] '17 GB & Above' product 12: text read (characters: title 168, key features 129, about 2871, tech details 3442)
+2026-12-12 10:42:07.281 INFO  [SharedFilterFlows] '17 GB & Above' product 12: product tab closed
+2026-12-12 10:42:07.281 INFO  [SharedFilterFlows] '17 GB & Above' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:07.527 INFO  [SharedFilterFlows] '17 GB & Above' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:08.374 INFO  [SharedFilterFlows] '17 GB & Above' product 13: product tab opened
+2026-12-12 10:42:10.706 INFO  [SharedFilterFlows] '17 GB & Above' product 13: product page loaded (www.amazon.in/Lenovo-Smartchoice-Keyboard-Resolution-Dimensity/dp/B0H2FD3L97/ref=sr_1_13)
+2026-12-12 10:42:10.836 INFO  [SharedFilterFlows] '17 GB & Above' product 13: all 4 sections found after 0.1s
+2026-12-12 10:42:11.304 INFO  [SharedFilterFlows] '17 GB & Above' product 13: text read (characters: title 198, key features 129, about 2627, tech details 3568)
+2026-12-12 10:42:11.335 INFO  [SharedFilterFlows] '17 GB & Above' product 13: product tab closed
+2026-12-12 10:42:11.335 INFO  [SharedFilterFlows] '17 GB & Above' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:11.470 INFO  [SharedFilterFlows] '17 GB & Above' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:12.645 INFO  [SharedFilterFlows] '17 GB & Above' product 14: product tab opened
+2026-12-12 10:42:15.359 INFO  [SharedFilterFlows] '17 GB & Above' product 14: product page loaded (www.amazon.in/Lenovo-Smartchoice-Brightness-Expandable-Dimensity/dp/B0H5C6STCH/ref=sr_1_14)
+2026-12-12 10:42:15.489 INFO  [SharedFilterFlows] '17 GB & Above' product 14: all 4 sections found after 0.1s
+2026-12-12 10:42:15.947 INFO  [SharedFilterFlows] '17 GB & Above' product 14: text read (characters: title 200, key features 137, about 2207, tech details 3362)
+2026-12-12 10:42:15.981 INFO  [SharedFilterFlows] '17 GB & Above' product 14: product tab closed
+2026-12-12 10:42:15.981 INFO  [SharedFilterFlows] '17 GB & Above' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:16.155 INFO  [SharedFilterFlows] '17 GB & Above' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:17.300 INFO  [SharedFilterFlows] '17 GB & Above' product 15: product tab opened
+2026-12-12 10:42:19.381 INFO  [SharedFilterFlows] '17 GB & Above' product 15: product page loaded (www.amazon.in/Acer-Display-Speakers-Expandable-Calling/dp/B0HH92WJ7M/ref=sr_1_15)
+2026-12-12 10:42:19.450 INFO  [SharedFilterFlows] '17 GB & Above' product 15: all 4 sections found after 0.1s
+2026-12-12 10:42:19.635 INFO  [SharedFilterFlows] '17 GB & Above' product 15: text read (characters: title 115, key features 137, about 1187, tech details 3696)
+2026-12-12 10:42:19.646 INFO  [SharedFilterFlows] '17 GB & Above' product 15: product tab closed
+2026-12-12 10:42:19.646 INFO  [SharedFilterFlows] '17 GB & Above' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:19.823 INFO  [SharedFilterFlows] '17 GB & Above' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:20.979 INFO  [SharedFilterFlows] '17 GB & Above' product 16: product tab opened
+2026-12-12 10:42:23.045 INFO  [SharedFilterFlows] '17 GB & Above' product 16: product page loaded (www.amazon.in/Moto-Pad-60-Neo-Pantone/dp/B0HDHXXV2Y/ref=sr_1_16_mod_primary_new)
+2026-12-12 10:42:23.099 INFO  [SharedFilterFlows] '17 GB & Above' product 16: all 4 sections found after 0.1s
+2026-12-12 10:42:23.186 INFO  [SharedFilterFlows] '17 GB & Above' product 16: text read (characters: title 57, key features 141, about 1174, tech details 3886)
+2026-12-12 10:42:23.198 INFO  [SharedFilterFlows] '17 GB & Above' product 16: product tab closed
+2026-12-12 10:42:23.198 INFO  [SharedFilterFlows] '17 GB & Above' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:26.225 INFO  [SharedFilterFlows] '17 GB & Above' cleared; it no longer shows as selected
+2026-12-12 10:42:26.225 INFO  [SharedFilterFlows] '17 GB & Above' finished in 72.5s: 64 product result(s) so far, 0 of this option's products not read
+
+2026-12-12 10:42:26.225 INFO  [SharedFilterFlows] ============ FILTER 'Storage Capacity' DONE in 278.6s: 64 product result(s), 0 not read; options not applied: none ============
+2026-12-12 10:42:26.246 INFO  [Test] Finished 'Tablet: verifyingStorageCapacityFilterFunctionality ': passed (expected passed) in 288043 ms

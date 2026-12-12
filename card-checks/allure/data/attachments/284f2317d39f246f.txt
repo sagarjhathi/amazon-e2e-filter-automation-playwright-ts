@@ -1,0 +1,42 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 40 on the page, using 40
+Speaker Brands 'JBL': 16 of 16 fit, 0 show no value
+Speaker Brands 'boAt': 16 of 16 fit, 0 show no value
+Speaker Brands 'Bose': 13 of 13 fit, 0 show no value
+Speaker Brands 'Sony': 16 of 16 fit, 0 show no value
+Speaker Brands 'ZEBRONICS': 16 of 16 fit, 0 show no value
+Speaker Brands 'Portronics': 16 of 16 fit, 0 show no value
+Speaker Brands 'PHILIPS': 16 of 16 fit, 0 show no value
+Speaker Brands 'Tribit': 13 of 13 fit, 0 show no value
+Speaker Brands 'YAMAHA': 16 of 16 fit, 0 show no value
+Speaker Brands 'Mivi': 4 of 4 fit, 0 show no value
+Speaker Brands 'Edifier': 16 of 16 fit, 0 show no value
+Speaker Brands 'Sonos': 16 of 16 fit, 0 show no value
+Speaker Brands 'pTron': 13 of 13 fit, 0 show no value
+Speaker Brands 'Ahuja': 15 of 16 fit, 0 show no value; do not fit: SPEAKERS 300W VX-300
+Speaker Brands 'Polk Audio': 16 of 16 fit, 0 show no value
+Speaker Brands 'Bang & Olufsen': 16 of 16 fit, 0 show no value
+Speaker Brands 'BLAUPUNKT': 16 of 16 fit, 0 show no value
+Speaker Brands 'Samsung': 16 of 16 fit, 0 show no value
+Speaker Brands 'Carvaan': 16 of 16 fit, 0 show no value
+Speaker Brands 'OBAGE': 10 of 10 fit, 0 show no value
+Speaker Brands 'LG': 10 of 11 fit, 0 show no value; do not fit: XBOOM Go Portable Bluetooth Speaker
+Speaker Brands 'UBON': 10 of 11 fit, 0 show no value; do not fit: J8 Air Hook Wtih Environmental Noise Cancellation 
+Speaker Brands 'Infinity': 16 of 16 fit, 0 show no value
+Speaker Brands 'Artis': 9 of 9 fit, 0 show no value
+Speaker Brands 'PIONEER': 16 of 16 fit, 0 show no value
+Speaker Brands 'Bowers & Wilkins': 8 of 8 fit, 0 show no value
+Speaker Brands 'Mackie': 16 of 16 fit, 0 show no value
+Speaker Brands 'Panasonic': 16 of 16 fit, 0 show no value
+Speaker Brands 'AKAI': 16 of 16 fit, 0 show no value
+Speaker Brands 'Altec Lansing': 16 of 16 fit, 0 show no value
+Speaker Brands 'MIATONE': 8 of 8 fit, 0 show no value
+Speaker Brands 'Focal': 16 of 16 fit, 0 show no value
+Speaker Brands 'KEF': 14 of 16 fit, 0 show no value; do not fit: P1 Desk Pad Black | KW1 Wireless Subwoofer Adapter Kit, KW1TXRX
+Speaker Brands 'HP': 16 of 16 fit, 0 show no value
+Speaker Brands 'GOVO': 16 of 16 fit, 0 show no value
+Speaker Brands 'Krisons': 16 of 16 fit, 0 show no value
+Speaker Brands 'Jabra': 15 of 16 fit, 0 show no value; do not fit: Speak 410 for PCOffice Speakerphone
+Speaker Brands 'Ultimate Ears': 16 of 16 fit, 0 show no value
+Speaker Brands 'Bosch': 10 of 10 fit, 0 show no value
+Speaker Brands 'Toreto': 16 of 16 fit, 0 show no value

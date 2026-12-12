@@ -1,0 +1,6 @@
+Failed to fetch 'keyFeatures' for filter value -> OLED and index -> 15
+Failed to fetch 'techDetails' for filter value -> OLED and index -> 15
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Mismatch found for filter 'led' on product 'lenovo v15 g4 amd athlon silver 7120u laptop 8gb ddr5 ram, 512 gb ssd pcie, windows 11 lifetime validity,15.6" fhd screen, amd radeon 610m, silver, 1 year brand warranty' (row says: lcd)
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Mismatch found for filter 'oled' on product 'hp omnibook 5 oled (previously pavilion), snapdragon x processor 45 tops (16gb lpddr5x, 512gb ssd), 2k 14''/35.6cm, win11, office24, silver, 1.29kg, he0014qu, multi-day battery, ai laptop' (row says: lcd)
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Mismatch found for filter 'oled' on product 'acer swift lite 14, intel core ultra 5 115u processor, 16 gb, 512 gb, wuxga oled, 14.0"/35.56 cm, windows 11 home, mso,light silver, 1.1 kg, sfl14-54m, thin and light laptop' (row says: lcd)
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'lenovo yoga slim 7 aura edition intel evo core ultra 5 226v (16gb ram/1tb ssd/14 (35.5cm)/wuxga oled/copilot+ pc/windows 11/office home 2024/1yr adp free/grey/1.19kg), 83jx005fin ai laptop'; not counting it as a mismatch

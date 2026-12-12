@@ -1,0 +1,214 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 8 on the page, using 8
+[RunConfig] Products (cron run): limit all, 22 on the page, using 22
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 16 on the page, using 16
+[RunConfig] Products (cron run): limit all, 18 on the page, using 18
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Retrieved 135 results from applyFilterAndValidateProductsWithResult.
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1.1 ghz (from title/about)) on 'acer smartchoice aspire one, intel core celeron n4500, 8gb l'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1 ghz) on 'apple 2026 macbook neo 13″ laptop with a18 pro chip: built f'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1.2 ghz (from title/about)) on 'asus vivobook 15 (2026),intel core 3 100u,(i3-14th gen),inte'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1.1 ghz (from title/about)) on 'acer smartchoice aspire one, intel core celeron n4500, 12gb '
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1.3 ghz (from title/about)) on 'samsung galaxy book4 15.6" full hd screen | intel core i5 13'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1.1 ghz (from title/about)) on 'acer chromebook, intel celeron- n4500 processor, 4gb lpddr4 '
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1 ghz) on 'apple 2026 macbook air 15″ laptop with m5 chip: ai and apple'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1.5 ghz) on 'lenovo ideapad slim 3 smartchoice (2026) intel core 3 304 ai'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1 ghz) on 'apple 2026 macbook air 13″ laptop with m5 chip: ai and apple'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Key Features: brand lenovo
+model name thinkbook 14
+screen size 14 inches
+colour luna grey
+hard disk size 512 gb
+cpu model intel core ultra 5
+ram memory installed size 16 gb
+operating system windows 11 home
+special feature anti glare coating, backlit keyboard, fingerprint reader, hd audio, lightweight
+graphics card description integrated
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] About: about this item
+processor: intel core ultra 5 226v (2.1 ghz base clock, up to 4.5 ghz max boost clock, 8mb cache, 8 cores) | memory: 16gb lpddr5x ram, expandable upto 16 gb | storage: 512gb ssd, expandable upto 1tb ssd
+operating system: pre-loaded windows 11 home sl with lifetime validity | preinstalled software: microsoft office home 2024 india
+display: 14 inch (35.56 cm) wuxga (1920 x 1200), brightness: 400 nits, ips display, anti-glare| intel integrated arc graphics comes with directx 12.2
+ports: 1x usb-a (usb 5gbps), always on, 1x usb-a (usb 5gbps), 2x usb-c (usb 10gbps), with usb pd 45-65w and displayport 1.4, 1x hdmi 2.1, up to 4k/60hz, 1x headphone/microphone combo jack (3.5mm)
+camera: fhd 1080p + ir hybrid, with privacy shutter, fixed focus | microphone: dual-microphone array, smart noise-cancelling, dolby atmos | keyboard: backlit | 6-row, spill-resistant | multimedia fn keys| key travel 1.5mm | copilot key
+› see more product details
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Tech Details: color luna grey
+hard drive size 512 gb
+operating system windows 11 home
+other special features of the product anti glare coating, backlit keyboard, fingerprint reader, hd audio, lightweight
+graphics description integrated
+hard disk description ssd
+item weight 990 g
+video processor intel
+specific uses for product business, multimedia, professional, student
+webcam capability yes
+automatic backup software included microsoft office
+form factor clamshell
+camera description front
+biometric security feature fingerprint recognition
+graphics ram type shared
+compatible devices headphone, speaker
+warranty type on site
+item dimensions l x w x thickness 21.7l x 31.2w x 1.3th centimeters
+video output hdmi, displayport
+operating system family windows
+screen size 14 inches
+native resolution 1920 x 1200 pixels
+maximum display resolution 1920 x 1200 pixels
+display technology ips
+display refresh rate in hertz 120
+maximum display brightness 400 nit
+color gamut 100.0
+supported monitor maximum quantity 3
+has color screen yes
+display maximum resolution 1920 x 1200
+network connectivity technology bluetooth, wi-fi
+wireless technology bluetooth, wi-fi
+computer wireless type 802.11ax
+bluetooth version 5.2
+bluetooth support? yes
+wi-fi generation wi-fi 6e
+total usb ports 4
+number of ports 6
+total hdmi port 1
+audio output type headphones, speakers
+speaker description stereo speakers
+audio features stereo speakers
+audio recording yes
+processor type intel core ultra 5
+processor speed 2.1 ghz
+processor count 1
+processor brand intel
+cpu model number core ultra 5 226v
+cpu model speed maximum 4.5 ghz
+brand name lenovo
+model name thinkbook 14
+country of origin china
+model year 2026
+model number 22bga028ig
+box contents laptop, user manual, adapter
+manufacturer lenovo, wistron infocomm (chongqing) co., ltd. 18-9, baohong avenue, wangjia sub-district, yubei district, chongqing, china
+unit count 1.0 case
+upc 828143502775
+number of items 3
+importer contact information lenovo india pvt ltd, rbd icon, 2nd floor, doddenekundi, marathaalli outer ring road, bangalore, india 560037
+item type name laptop
+manufacturer contact information wistron infocomm (chongqing) co., ltd. 18-9, baohong avenue, wangjia sub-district, yubei district, chongqing, china
+packer contact information wistron infocomm (chongqing) co., ltd. 18-9, baohong avenue, wangjia sub-district, yubei district, chongqing, china
+warranty description 1y onsite
+manufacturer part number 22bga028ig
+best sellers rank #23,301 in computers & accessories (see top 100 in computers & accessories) #497 in traditional laptops
+asin b0hkjqdmjt
+customer reviews 5.0 5.0 out of 5 stars (5) var dpacrhasregisteredarclinkclickaction; p.when('a', 'ready').execute(function(a) { if (dpacrhasregisteredarclinkclickaction !== true) { dpacrhasregisteredarclinkclickaction = true; a.declarative( 'acrlink-click-metrics', 'click', { "allowlinkdefault": true }, function (event) { if (window.ue) { ue.count("acrlinkclickcount", (ue.count("acrlinkclickcount") || 0) + 1); } } ); } }); p.when('a', 'cf').execute(function(a) { a.declarative('acrstarslink-click-metrics', 'click', { "allowlinkdefault" : true }, function(event){ if(window.ue) { ue.count("acrstarslinkwithpopoverclickcount", (ue.count("acrstarslinkwithpopoverclickcount") || 0) + 1); } }); }); 5.0 out of 5 stars
+ram memory installed 16 gb
+ram memory technology lpddr5x
+ram memory maximum size 16 gb
+memory speed 8533 mhz
+ram size 16 gb
+drivememory storage capacity 512 gb
+battery cell type lithium polymer
+number of cells 54
+lithium battery energy content 54.7 watt hours
+human interface types touch pad
+keyboard description backlit
+touchpad feature multi-touch
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1.2 ghz (from title/about)) on 'asus vivobook 15 (2026),intel core 3 100u (i3-14th gen), int'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1.3 ghz (from title/about)) on 'acer aspire 3 intel core i5-1334u processor,office 2024 + m3'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1.10ghz (from title/about)) on 'acer aspire 3 laptop intel core celeron n4500 processor lapt'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1 to 1.59 ghz' fits the Processor Speed row (1.4 ghz (from title/about)) on 'asus vivobook 15 (2026),intel core 5 120u,(i5-14th gen),fing'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.60 to 1.79 ghz' fits the Processor Speed row (1.6 ghz (from title/about)) on 'acer aspire 3 (2026),intel core i3-1315u, 8gb ddr4 ram/512gb'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.60 to 1.79 ghz' fits the Processor Speed row (1.6 ghz (from title/about)) on 'acer aspire 3 a325-53 13th gen intel core i3-1305u thin and '
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.60 to 1.79 ghz' fits the Processor Speed row (1.6ghz (from title/about)) on 'acer aspire lite 13th gen, intel core i3-1305u, office 2024 '
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.60 to 1.79 ghz' fits the Processor Speed row (1.6 ghz (from title/about)) on 'acer aspire 3 (2026),intel core i3-1315u, 16gb ddr4 ram/512g'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.60 to 1.79 ghz' fits the Processor Speed row (1.7 ghz (from title/about)) on 'asus vivobook 16 (2026),intel core ultra 5 225h,intel igpu,1'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.60 to 1.79 ghz' fits the Processor Speed row (1.7 ghz (from title/about)) on 'asus zenbook 14 (2026),smartchoice,intel core ultra 5 225h,1'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.60 to 1.79 ghz' fits the Processor Speed row (1.6 ghz (from title/about)) on 'acer aspire 3 (2026),intel core i3-1315u, 8gb ddr4 ram/256gb'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.60 to 1.79 ghz' fits the Processor Speed row (1.7 ghz (from title/about)) on 'samsung galaxy book4 (gray, 16gb ram, 512gb ssd) | 15.6" ful'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.80 to 1.99 ghz' fits the Processor Speed row (1.8 ghz) on 'msi modern 15 h, intel 13th gen i7-13620h, 40cm thin & light'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.80 to 1.99 ghz' fits the Processor Speed row (1.8 ghz (from title/about)) on '𝗟𝗲𝗻𝗼𝘃𝗼model t490 laptop | 𝗜𝗡𝗧𝗘𝗟core i5 8th gen pr'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.80 to 1.99 ghz' fits the Processor Speed row (1.8 ghz) on '𝗟𝗲𝗻𝗼𝘃𝗼model t450 laptop | 𝗜𝗻𝘁𝗲𝗹i5 5th gen process'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.80 to 1.99 ghz' fits the Processor Speed row (1.8 ghz) on 'samsung galaxy book4 (gray, 16gb ram, 512gb ssd)| 15.6" full'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.80 to 1.99 ghz' fits the Processor Speed row (1.8 ghz) on '𝗟𝗲𝗻𝗼𝘃𝗼model t490 | intei core i7 8th gen | 8gb ddr4 ra'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.80 to 1.99 ghz' fits the Processor Speed row (1.8 ghz) on '𝗗𝗲𝗹𝗹modei 5420 laptop | core i5 11th gen (1145g7) proces'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.80 to 1.99 ghz' fits the Processor Speed row (1.9 ghz) on 'lenovo loq 2025, intel core i7-13645hx, 13th gen, nvidia rtx'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.80 to 1.99 ghz' fits the Processor Speed row (1.8 ghz) on 'dell inspiron 3530 laptop, 13th gen intel core i5-1334u proc'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.80 to 1.99 ghz' fits the Processor Speed row (1.9 ghz) on '𝗟𝗲𝗻𝗼𝘃𝗼model t490s laptop | core i7-8665u processor (16'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '1.80 to 1.99 ghz' fits the Processor Speed row (1.9 ghz) on 'msi modern 15 h, intel 13th gen i9-13900h, 40cm thin & light'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2 ghz) on 'primebook wifi (2026) | 4gb ram, 64gb storage (expandable up'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2.1 ghz) on 'acer aspire one,amd ryzen 5 3500u processors, 16gb ddr4 ram/'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2 ghz) on 'asus chromebook cm1405 (2026), smartchoice, mediatek kompani'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2.2 ghz) on 'primebook 2 pro (2026) ai laptop | 8gb ram, 128gb ufs storag'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2.4 ghz) on 'lenovo ideapad slim 3, ryzen 3 30, 8gb ram, 512gb ssd, fhd t'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2 ghz) on 'acer aspire lite, amd ryzen 7 7730u, office 2024 + m365 basi'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2 ghz) on 'lenovo ideapad slim 3 smartchoice 13th gen intel core i7-136'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2.4 ghz) on 'lenovo v15 g4 amd athlon silver 7120u laptop 8gb ddr5 ram, 5'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2 ghz) on 'lenovo v15 amd ryzen 7 7730u 15.6" (39.62cm) fhd 250 nits an'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2.4 ghz) on 'lenovo ideapad slim 3 ryzen 3 30 15.6" (39.6cm) fhd thin and'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2 ghz) on 'asus chromebook cm1405 (2026), smartchoice, mediatek kompani'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2.4 ghz) on 'hp 16 (2026), amd athlon dual core silver 10 - (8 gb ddr5/51'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2.4 ghz) on 'lenovo ideapad slim 3 13th gen core i7-13620h 15.3" (38.8cm)'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2.2 ghz) on 'lenovo smartchoice thinkbook 14, intel core 5 210h, 16gb ram'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2.2 ghz) on 'primebook 3 max (2026) ai laptop | 8gb ram, 128gb storage | '
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.00 to 2.49 ghz' fits the Processor Speed row (2.1 ghz) on 'lenovo ideapad slim 3 smartchoice 13th gen, core i7-13620h, '
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.6 ghz) on 'acer aspire 3 (2026),amd ryzen 3 3200u, 8gb ddr4 ram/256 ssd'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.8 ghz) on 'neopticon ebook 11.6" hd laptop | best student & office work'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.9 ghz) on 'hp 15 255r g10, amd ryzen 5 7535u hexa core (6 core, 12 thre'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.6 ghz) on 'acer aspire lite, amd ryzen 3-5400u, 8gb ram/256gb ssd, full'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.6 ghz) on 'acer aspire 3, amd ryzen 3-5300u, 8gb ram/256gb ssd, 15.6"/3'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.9 ghz) on 'hp 15 (2026), amd ryzen 5 hexa core 7535u - (8 gb ddr5/512 g'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.5 ghz) on 'hp victus, 13th gen intel core i5-13420h, 6gb rtx 3050, 16gb'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.8 ghz) on 'ebook 11.6" hd laptop | best student & office work laptop | '
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.9 ghz) on 'hp 15 (2026), amd ryzen 5 hexa core 7535u - (16 gb ddr5/512 '
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.8 ghz) on 'lenovo v15 g4 amd ryzen 5 7520u dos 15.6 inch fhd thin & lit'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.6 ghz) on 'acer aspire 15 (2026),amd ryzen 3 3200u processors, 8gb ddr4'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.97 ghz) on 'hp smartchoice omnibook 5 oled (previously pavilion), snapdr'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.6 ghz) on 'acer one 14 amd ryzen 3 3250u processor (8gb ram/256gb ssd/a'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.8 ghz) on 'lenovo ideapad slim 3, amd ryzen 5 7520u, 16gb, 512gb ssd, f'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.8 ghz) on 'lenovo ideapad slim 3, amd ryzen 5 40, 16gb ram, 512gb ssd, '
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '2.50 to 2.99 ghz' fits the Processor Speed row (2.6 ghz) on 'acer aspire 15 (2026),amd ryzen 3 3200u processors, 8gb ddr4'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.00 to 3.49 ghz' fits the Processor Speed row (3.4 ghz) on 'lenovo 14 (2026) intel core i5 13th gen 13420h - (16 gb ddr5'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.00 to 3.49 ghz' fits the Processor Speed row (3.4 ghz) on 'lenovo v15 g4 amd ryzen 5 7520u 15.6 inch fhd laptop'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.00 to 3.49 ghz' fits the Processor Speed row (3.4 ghz (from title/about)) on 'hp omnibook 5 oled ● snapdragon x plus ● 45 tops● (16gb lpdd'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.00 to 3.49 ghz' fits the Processor Speed row (3 ghz) on '𝗗𝗲𝗹𝗹laptop model 5400 business laptop| 𝗜𝗡𝗧𝗘𝗟i5 8th '
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.00 to 3.49 ghz' fits the Processor Speed row (3.2 ghz) on 'asus tuf a15 (2026), amd ryzen 7 170,rtx 3050-4gb,16gb ram ('
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.00 to 3.49 ghz' fits the Processor Speed row (3.4 ghz) on 'lenovo 15 (2026) intel core i5 13th gen 13420h - (8 gb ddr5/'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.00 to 3.49 ghz' fits the Processor Speed row (3200 mhz (from title/about)) on 'acer aspire lite, 13th gen, intel core i3-1305u, 16gb ram, 5'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.00 to 3.49 ghz' fits the Processor Speed row (3.3ghz (from title/about)) on 'lenovo 15 (2026) intel core i3 13th gen 1315u - (8 gb ddr5/5'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.6 ghz) on 'acer aspire one (2026), amd ryzen 5-3500u, 8gb ddr4 ram/ 512'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.8 ghz) on 'asus tuf a15 (2026),smartchoice,amd ryzen 7 8845hs,rtx 3050,'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.6 ghz (from title/about)) on 'acer aspire pro ai pc,intel core ultra 5 processor 125h,offi'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.5 ghz) on 'hp 255 notebook, amd athlon silver 7120u,8gb ddr4, 256gb ssd'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.5 ghz) on 'hp 15 laptop intel core ultra 5-225u,24gb ddr5,512gb ssd win'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.6 ghz) on 'acer swift pro ai pc,intel core ultra 5 processor 125h,offic'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.9 ghz) on 'lenovo thinkpad t570 15.6" 1366x768 hd core i7-7600u 256gb 8'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.6 ghz) on 'lenovo 15 (2026) intel core i7 13th gen 13620h - (16 gb ddr5'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.6 ghz) on 'lenovo thinkpad x280 laptop | 1920x1080 fhd | core i5-8350u '
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.6 ghz) on 'hp 255 g10 7000 series amd ryzen 5 quad core 7520u 2.8ghz do'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.6 ghz) on 'lenovo loq 13th gen intel core i7-13650hx 15.6" (39.6cm) 144'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.5 ghz) on 'hp 15, (i3 14th gen) intel core 3 100u (8gb ddr4, 512gb ssd)'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.6 ghz) on 'lenovo loq 2025, intel core i7-13650hx, 13th gen, nvidia rtx'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.6 ghz) on 'lenovo loq intel core i7-14700hx | nvidia rtx 5050 8gb (16gb'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.6 ghz) on 'lenovo loq intel core i7-13650hx | nvidia rtx 5060 8gb (16gb'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '3.50 to 3.99 ghz' fits the Processor Speed row (3.8 ghz) on 'asus vivobook 16 (2026),amd ryzen 7 7840hs,amd radeon igpu,8'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.5 ghz) on 'hp 255 g10 laptop for home or work, 16gb ram ddr5, 512gb ssd'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.6 ghz) on 'lenovo v14 laptop, intel core i5-13420h 13th gen processor, '
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (5 ghz) on 'hp 15, intel core 5 120u (14th gen) 8gb ddr4, 512gb ssd, fhd'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.6 ghz) on 'hp omnibook 5 ● intel core 5 series 3 processor 320 ● 8gb lp'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.5 ghz) on 'hp professional 15 (2026), intel core i3 13th gen 1315u - (1'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.7 ghz) on 'hp 15, (i3 14th gen) intel core 3 100u (8gb ddr5, 512gb ssd)'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.7 ghz) on 'dell 15 (previously inspiron) laptop, 14th gen intel core i3'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.7 ghz) on 'dell 15 (previously inspiron) laptop, 14th gen intel core i3'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.5 ghz) on 'hp 255 g10 laptop for home or work, 16gb ram, 512gb ssd, 15.'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.9 ghz) on 'hp victus 15 smartchoice, intel core i5-14500hx, 6gb rtx 305'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.9 ghz) on 'hp smartchoice victus, 13th gen i7-13620h, 6gb rtx 4050, 16g'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (5 ghz) on 'hp professional 15 (2026), intel (i5 14th gen) core 5 120u -'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (5 ghz) on 'hp professional 15 (2026), intel (i5 14th gen) core 5 120u -'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.6 ghz) on 'lenovo 15 (2026), intel core i5 13th gen 13420h - (16 gb/512'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4 ghz) on 'hp 15 laptop, (14th gen core i5) intel core 5-120u (24gb ram'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.6 ghz) on 'dell 15 smartchoice (previously inspiron), intel 13th gen co'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.8 ghz) on 'hp 14 laptop, intel core ultra 7 155h (16gb ddr5, 512gb ssd)'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Filter '4.0 ghz & above' fits the Processor Speed row (4.6 ghz) on 'hp omnibook 5 ● intel core 5 series 3 processor 320 ● 8gb lp'
+[Laptop: verifyingProcessorSpeedFilterFunctionality ] Summary: 135 products read, 106 compared, 29 skipped (nothing to compare), 1 did not fit the filter.

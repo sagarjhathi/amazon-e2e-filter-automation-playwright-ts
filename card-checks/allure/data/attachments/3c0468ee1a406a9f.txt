@@ -1,0 +1,28 @@
+2026-12-12 11:08:23.869 INFO  [Test] Started 'Mobile: Customer Reviews filter, checked on the cards' (project: chromium, worker 4)
+
+2026-12-12 11:08:23.987 INFO  [CardChecks] ============ RULE: Mobile Customer Reviews: every option is applied; the card's rating is at least the option's stars; every judged card must fit ============
+
+2026-12-12 11:08:23.988 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-12 11:08:23.988 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:08:25.864 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:08:30.536 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-12 11:08:36.086 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-12 11:08:36.417 INFO  [GenericUtility] In the left navigation: 'Customer Reviews'
+2026-12-12 11:08:36.988 INFO  [GenericUtility] 'Customer Reviews': the options settled at 1 option(s)
+2026-12-12 11:08:37.029 INFO  [CardFilterFlows] 'Customer Reviews' options on the page: [4 Stars & Up]
+2026-12-12 11:08:37.030 INFO  [RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+
+2026-12-12 11:08:37.030 INFO  [CardFilterFlows] ============ FILTER 'Customer Reviews': checking 1 of 1 option(s) ============
+
+2026-12-12 11:08:37.030 INFO  [CardFilterFlows] ============ OPTION '4 Stars & Up' (1 of 1) ============
+2026-12-12 11:08:37.030 INFO  [CardFilterFlows] Clicking '4 Stars & Up'
+2026-12-12 11:08:39.077 INFO  [CardFilterFlows] '4 Stars & Up' applied after 2047 ms: the "Clear" link of the filter shows
+2026-12-12 11:08:40.122 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:08:40.866 INFO  [CardFilterFlows] '4 Stars & Up': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:08:40.878 INFO  [CardFilterFlows] Clicking "Clear" to remove '4 Stars & Up'
+2026-12-12 11:08:42.565 INFO  [CardFilterFlows] '4 Stars & Up' cleared
+
+2026-12-12 11:08:42.565 INFO  [CardFilterFlows] ============ FILTER 'Customer Reviews' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-12 11:08:42.566 INFO  [CardChecks] Saved what was read to collected/Mobile__Customer_Reviews.json
+2026-12-12 11:08:42.569 INFO  [CardChecks] CHECK Mobile Customer Reviews '4 Stars & Up': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:08:42.573 INFO  [Test] Finished 'Mobile: Customer Reviews filter, checked on the cards': passed (expected passed) in 18645 ms

@@ -1,0 +1,494 @@
+2026-12-12 10:37:40.752 INFO  [Test] Started 'Mobile: verifyingDisplayTypeFilterFunctionality ' (project: chromium, attempt 1 of 2, worker 1)
+2026-12-12 10:37:43.127 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 10:37:50.252 INFO  [GenericUtility] In the left navigation: 'Display Type'
+2026-12-12 10:37:50.831 INFO  [GenericUtility] 'displaytype': the options settled at 4 option(s)
+2026-12-12 10:37:50.831 INFO  [RunConfig] Filter options (cron run): limit all, 4 on the page, using 4
+
+2026-12-12 10:37:50.837 INFO  [SharedFilterFlows] ============ FILTER 'displaytype': 4 option(s) on the page, checking 4 (url: www.amazon.in/s?k=Mobile, title: 'Amazon.in : Mobile') ============
+2026-12-12 10:37:51.415 INFO  [GenericUtility] 'displaytype': the options settled at 4 option(s)
+
+2026-12-12 10:37:51.420 INFO  [SharedFilterFlows] ============ OPTION 1 of 4: 'AMOLED' ============
+2026-12-12 10:37:52.369 INFO  [SharedFilterFlows] 'AMOLED' clicked; waiting for it to show as selected
+2026-12-12 10:37:53.328 INFO  [SharedFilterFlows] 'AMOLED' APPLIED in 1.9s: it shows as selected
+2026-12-12 10:37:53.838 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:37:53.838 INFO  [SharedFilterFlows] 'AMOLED': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:37:53.905 INFO  [SharedFilterFlows] 'AMOLED' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:55.666 INFO  [SharedFilterFlows] 'AMOLED' product 1: product tab opened
+2026-12-12 10:37:58.584 INFO  [SharedFilterFlows] 'AMOLED' product 1: product page loaded (www.amazon.in/Samsung-Smartphone-JetBlack-Storage-ProVisual/dp/B0FNMQW9HW/ref=sr_1_1_mod_primary_new)
+2026-12-12 10:37:58.683 INFO  [SharedFilterFlows] 'AMOLED' product 1: all 4 sections found after 0.1s
+2026-12-12 10:37:59.049 INFO  [SharedFilterFlows] 'AMOLED' product 1: text read (characters: title 141, key features 120, about 1492, tech details 3378)
+2026-12-12 10:37:59.070 INFO  [SharedFilterFlows] 'AMOLED' product 1: product tab closed
+2026-12-12 10:37:59.071 INFO  [SharedFilterFlows] 'AMOLED' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:37:59.131 INFO  [SharedFilterFlows] 'AMOLED' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:00.319 INFO  [SharedFilterFlows] 'AMOLED' product 2: product tab opened
+2026-12-12 10:38:01.945 INFO  [SharedFilterFlows] 'AMOLED' product 2: product page loaded (www.amazon.in/Infinix-Titanium-Storage-Dimensity-Smartphone/dp/B0GXWKF2X2/ref=sr_1_2)
+2026-12-12 10:38:01.983 INFO  [SharedFilterFlows] 'AMOLED' product 2: all 4 sections found after 0.0s
+2026-12-12 10:38:02.211 INFO  [SharedFilterFlows] 'AMOLED' product 2: text read (characters: title 163, key features 124, about 696, tech details 1830)
+2026-12-12 10:38:02.225 INFO  [SharedFilterFlows] 'AMOLED' product 2: product tab closed
+2026-12-12 10:38:02.225 INFO  [SharedFilterFlows] 'AMOLED' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:02.295 INFO  [SharedFilterFlows] 'AMOLED' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:03.311 INFO  [SharedFilterFlows] 'AMOLED' product 3: product tab opened
+2026-12-12 10:38:05.294 INFO  [SharedFilterFlows] 'AMOLED' product 3: product page loaded (www.amazon.in/Motorola-Pantone-Storage-Snapdragon-TurboPower/dp/B0GRMNHL1R/ref=sr_1_3_mod_primary_new)
+2026-12-12 10:38:05.311 INFO  [SharedFilterFlows] 'AMOLED' product 3: all 4 sections found after 0.0s
+2026-12-12 10:38:05.675 INFO  [SharedFilterFlows] 'AMOLED' product 3: text read (characters: title 195, key features 122, about 854, tech details 1346)
+2026-12-12 10:38:05.684 INFO  [SharedFilterFlows] 'AMOLED' product 3: product tab closed
+2026-12-12 10:38:05.684 INFO  [SharedFilterFlows] 'AMOLED' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:05.740 INFO  [SharedFilterFlows] 'AMOLED' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:06.777 INFO  [SharedFilterFlows] 'AMOLED' product 4: product tab opened
+2026-12-12 10:38:08.503 INFO  [SharedFilterFlows] 'AMOLED' product 4: product page loaded (www.amazon.in/vivo-T5x-Dimensity-7400-Turbo-Processor/dp/B0HN7WYMHY/ref=sr_1_4)
+2026-12-12 10:38:08.526 INFO  [SharedFilterFlows] 'AMOLED' product 4: all 4 sections found after 0.0s
+2026-12-12 10:38:08.743 INFO  [SharedFilterFlows] 'AMOLED' product 4: text read (characters: title 50, key features 123, about 701, tech details 2871)
+2026-12-12 10:38:08.763 INFO  [SharedFilterFlows] 'AMOLED' product 4: product tab closed
+2026-12-12 10:38:08.763 INFO  [SharedFilterFlows] 'AMOLED' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:08.820 INFO  [SharedFilterFlows] 'AMOLED' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:10.670 INFO  [SharedFilterFlows] 'AMOLED' product 5: product tab opened
+2026-12-12 10:38:12.654 INFO  [SharedFilterFlows] 'AMOLED' product 5: product page loaded (www.amazon.in/OnePlus-Snapdragon-Segments-Fastest-Response/dp/B0GWLDWKF3/ref=sr_1_5)
+2026-12-12 10:38:12.741 INFO  [SharedFilterFlows] 'AMOLED' product 5: all 4 sections found after 0.1s
+2026-12-12 10:38:12.816 INFO  [SharedFilterFlows] 'AMOLED' product 5: text read (characters: title 198, key features 112, about 2110, tech details 2950)
+2026-12-12 10:38:12.829 INFO  [SharedFilterFlows] 'AMOLED' product 5: product tab closed
+2026-12-12 10:38:12.829 INFO  [SharedFilterFlows] 'AMOLED' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:12.890 INFO  [SharedFilterFlows] 'AMOLED' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:14.138 INFO  [SharedFilterFlows] 'AMOLED' product 6: product tab opened
+2026-12-12 10:38:16.119 INFO  [SharedFilterFlows] 'AMOLED' product 6: product page loaded (www.amazon.in/Motorola-Pantone-Country-Snapdragon-TurboPower/dp/B0GRMQ33BF/ref=sr_1_6)
+2026-12-12 10:38:16.158 INFO  [SharedFilterFlows] 'AMOLED' product 6: all 4 sections found after 0.0s
+2026-12-12 10:38:16.225 INFO  [SharedFilterFlows] 'AMOLED' product 6: text read (characters: title 189, key features 120, about 1030, tech details 1503)
+2026-12-12 10:38:16.227 INFO  [SharedFilterFlows] 'AMOLED' product 6: product tab closed
+2026-12-12 10:38:16.227 INFO  [SharedFilterFlows] 'AMOLED' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:16.281 INFO  [SharedFilterFlows] 'AMOLED' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:17.428 INFO  [SharedFilterFlows] 'AMOLED' product 7: product tab opened
+2026-12-12 10:38:19.084 INFO  [SharedFilterFlows] 'AMOLED' product 7: product page loaded (www.amazon.in/Samsung-Galaxy-6000mAh-Battery-Charging/dp/B0HDYYYY13/ref=sr_1_7)
+2026-12-12 10:38:19.120 INFO  [SharedFilterFlows] 'AMOLED' product 7: all 4 sections found after 0.0s
+2026-12-12 10:38:19.365 INFO  [SharedFilterFlows] 'AMOLED' product 7: text read (characters: title 58, key features 111, about 1052, tech details 2251)
+2026-12-12 10:38:19.384 INFO  [SharedFilterFlows] 'AMOLED' product 7: product tab closed
+2026-12-12 10:38:19.385 INFO  [SharedFilterFlows] 'AMOLED' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:19.440 INFO  [SharedFilterFlows] 'AMOLED' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:20.557 INFO  [SharedFilterFlows] 'AMOLED' product 8: product tab opened
+2026-12-12 10:38:22.510 INFO  [SharedFilterFlows] 'AMOLED' product 8: product page loaded (www.amazon.in/Motorola-Pantone-Silhouette-Snapdragon-TurboPower/dp/B0GRMVNTDN/ref=sr_1_8)
+2026-12-12 10:38:22.561 INFO  [SharedFilterFlows] 'AMOLED' product 8: all 4 sections found after 0.1s
+2026-12-12 10:38:22.599 INFO  [SharedFilterFlows] 'AMOLED' product 8: text read (characters: title 194, key features 112, about 154, tech details 2736)
+2026-12-12 10:38:22.602 INFO  [SharedFilterFlows] 'AMOLED' product 8: product tab closed
+2026-12-12 10:38:22.602 INFO  [SharedFilterFlows] 'AMOLED' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:22.664 INFO  [SharedFilterFlows] 'AMOLED' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:23.668 INFO  [SharedFilterFlows] 'AMOLED' product 9: product tab opened
+2026-12-12 10:38:25.210 INFO  [SharedFilterFlows] 'AMOLED' product 9: product page loaded (www.amazon.in/realme-P3-Ultra-Dimensity-Expansion/dp/B0F1ZQJVMN/ref=sr_1_9)
+2026-12-12 10:38:25.231 INFO  [SharedFilterFlows] 'AMOLED' product 9: all 4 sections found after 0.0s
+2026-12-12 10:38:25.276 INFO  [SharedFilterFlows] 'AMOLED' product 9: text read (characters: title 52, key features 102, about 1289, tech details 1664)
+2026-12-12 10:38:25.280 INFO  [SharedFilterFlows] 'AMOLED' product 9: product tab closed
+2026-12-12 10:38:25.280 INFO  [SharedFilterFlows] 'AMOLED' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:25.337 INFO  [SharedFilterFlows] 'AMOLED' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:26.218 INFO  [SharedFilterFlows] 'AMOLED' product 10: product tab opened
+2026-12-12 10:38:28.161 INFO  [SharedFilterFlows] 'AMOLED' product 10: product page loaded (www.amazon.in/Samsung-Awesome-Complete-Processor-Security/dp/B0H1WY55ZL/ref=sr_1_10)
+2026-12-12 10:38:28.200 INFO  [SharedFilterFlows] 'AMOLED' product 10: all 4 sections found after 0.0s
+2026-12-12 10:38:28.287 INFO  [SharedFilterFlows] 'AMOLED' product 10: text read (characters: title 195, key features 136, about 1886, tech details 3538)
+2026-12-12 10:38:28.315 INFO  [SharedFilterFlows] 'AMOLED' product 10: product tab closed
+2026-12-12 10:38:28.315 INFO  [SharedFilterFlows] 'AMOLED' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:28.370 INFO  [SharedFilterFlows] 'AMOLED' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:29.563 INFO  [SharedFilterFlows] 'AMOLED' product 11: product tab opened
+2026-12-12 10:38:31.615 INFO  [SharedFilterFlows] 'AMOLED' product 11: product page loaded (www.amazon.in/Motorola-Pantone-Silhouette-Snapdragon-TurboPower/dp/B0GRMG7F5B/ref=sr_1_11_mod_primary_new)
+2026-12-12 10:38:31.628 INFO  [SharedFilterFlows] 'AMOLED' product 11: all 4 sections found after 0.0s
+2026-12-12 10:38:31.891 INFO  [SharedFilterFlows] 'AMOLED' product 11: text read (characters: title 188, key features 120, about 792, tech details 1414)
+2026-12-12 10:38:31.923 INFO  [SharedFilterFlows] 'AMOLED' product 11: product tab closed
+2026-12-12 10:38:31.923 INFO  [SharedFilterFlows] 'AMOLED' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:31.980 INFO  [SharedFilterFlows] 'AMOLED' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:33.107 INFO  [SharedFilterFlows] 'AMOLED' product 12: product tab opened
+2026-12-12 10:38:35.012 INFO  [SharedFilterFlows] 'AMOLED' product 12: product page loaded (www.amazon.in/OPPO-Smartphone-Storage-48-Month-Protection/dp/B0GPDJ1PRN/ref=sr_1_12)
+2026-12-12 10:38:35.042 INFO  [SharedFilterFlows] 'AMOLED' product 12: all 4 sections found after 0.0s
+2026-12-12 10:38:35.124 INFO  [SharedFilterFlows] 'AMOLED' product 12: text read (characters: title 196, key features 118, about 788, tech details 2690)
+2026-12-12 10:38:35.133 INFO  [SharedFilterFlows] 'AMOLED' product 12: product tab closed
+2026-12-12 10:38:35.133 INFO  [SharedFilterFlows] 'AMOLED' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:35.191 INFO  [SharedFilterFlows] 'AMOLED' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:36.306 INFO  [SharedFilterFlows] 'AMOLED' product 13: product tab opened
+2026-12-12 10:38:38.161 INFO  [SharedFilterFlows] 'AMOLED' product 13: product page loaded (www.amazon.in/OnePlus-Charcoal-Snapdragon%C2%AE-Personalised-Game-Changing/dp/B0H3KBZ4J9/ref=sr_1_13)
+2026-12-12 10:38:38.188 INFO  [SharedFilterFlows] 'AMOLED' product 13: all 4 sections found after 0.0s
+2026-12-12 10:38:38.250 INFO  [SharedFilterFlows] 'AMOLED' product 13: text read (characters: title 186, key features 135, about 1816, tech details 3346)
+2026-12-12 10:38:38.253 INFO  [SharedFilterFlows] 'AMOLED' product 13: product tab closed
+2026-12-12 10:38:38.253 INFO  [SharedFilterFlows] 'AMOLED' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:38.355 INFO  [SharedFilterFlows] 'AMOLED' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:39.470 INFO  [SharedFilterFlows] 'AMOLED' product 14: product tab opened
+2026-12-12 10:38:41.327 INFO  [SharedFilterFlows] 'AMOLED' product 14: product page loaded (www.amazon.in/Motorola-Pantone-Country-Snapdragon-TurboPower/dp/B0GRMNRMF7/ref=sr_1_14)
+2026-12-12 10:38:41.370 INFO  [SharedFilterFlows] 'AMOLED' product 14: all 4 sections found after 0.0s
+2026-12-12 10:38:41.473 INFO  [SharedFilterFlows] 'AMOLED' product 14: text read (characters: title 194, key features 112, about 159, tech details 2702)
+2026-12-12 10:38:41.506 INFO  [SharedFilterFlows] 'AMOLED' product 14: product tab closed
+2026-12-12 10:38:41.506 INFO  [SharedFilterFlows] 'AMOLED' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:41.562 INFO  [SharedFilterFlows] 'AMOLED' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:42.687 INFO  [SharedFilterFlows] 'AMOLED' product 15: product tab opened
+2026-12-12 10:38:44.807 INFO  [SharedFilterFlows] 'AMOLED' product 15: product page loaded (www.amazon.in/Samsung-Smartphone-Titanium-Snapdragon-ProVisual/dp/B0DSKMV3ZC/ref=sr_1_15)
+2026-12-12 10:38:44.833 INFO  [SharedFilterFlows] 'AMOLED' product 15: all 4 sections found after 0.0s
+2026-12-12 10:38:44.977 INFO  [SharedFilterFlows] 'AMOLED' product 15: text read (characters: title 190, key features 137, about 1683, tech details 3520)
+2026-12-12 10:38:44.987 INFO  [SharedFilterFlows] 'AMOLED' product 15: product tab closed
+2026-12-12 10:38:44.987 INFO  [SharedFilterFlows] 'AMOLED' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:45.074 INFO  [SharedFilterFlows] 'AMOLED' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:46.223 INFO  [SharedFilterFlows] 'AMOLED' product 16: product tab opened
+2026-12-12 10:38:48.390 INFO  [SharedFilterFlows] 'AMOLED' product 16: product page loaded (www.amazon.in/Samsung-Smartphone-Storage-Powerful-Snapdragon/dp/B0FDL5T1PF/ref=sr_1_16)
+2026-12-12 10:38:48.511 INFO  [SharedFilterFlows] 'AMOLED' product 16: all 4 sections found after 0.1s
+2026-12-12 10:38:48.770 INFO  [SharedFilterFlows] 'AMOLED' product 16: text read (characters: title 195, key features 123, about 1336, tech details 3487)
+2026-12-12 10:38:48.850 INFO  [SharedFilterFlows] 'AMOLED' product 16: product tab closed
+2026-12-12 10:38:48.850 INFO  [SharedFilterFlows] 'AMOLED' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:51.497 INFO  [SharedFilterFlows] 'AMOLED' cleared; it no longer shows as selected
+2026-12-12 10:38:51.497 INFO  [SharedFilterFlows] 'AMOLED' finished in 60.1s: 16 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:38:52.501 INFO  [GenericUtility] 'displaytype': the options settled at 4 option(s)
+
+2026-12-12 10:38:52.586 INFO  [SharedFilterFlows] ============ OPTION 2 of 4: 'LCD' ============
+2026-12-12 10:38:54.236 INFO  [SharedFilterFlows] 'LCD' clicked; waiting for it to show as selected
+2026-12-12 10:38:56.108 INFO  [SharedFilterFlows] 'LCD' APPLIED in 3.5s: it shows as selected
+2026-12-12 10:38:56.656 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:38:56.656 INFO  [SharedFilterFlows] 'LCD': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:38:56.723 INFO  [SharedFilterFlows] 'LCD' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:59.021 INFO  [SharedFilterFlows] 'LCD' product 1: product tab opened
+2026-12-12 10:39:00.743 INFO  [SharedFilterFlows] 'LCD' product 1: product page loaded (www.amazon.in/iQOO-Midnight-Charging-Dimensity-OriginOS/dp/B0H1WVW8VY/ref=sr_1_1)
+2026-12-12 10:39:00.762 INFO  [SharedFilterFlows] 'LCD' product 1: all 4 sections found after 0.0s
+2026-12-12 10:39:00.837 INFO  [SharedFilterFlows] 'LCD' product 1: text read (characters: title 194, key features 141, about 1534, tech details 2737)
+2026-12-12 10:39:00.842 INFO  [SharedFilterFlows] 'LCD' product 1: product tab closed
+2026-12-12 10:39:00.842 INFO  [SharedFilterFlows] 'LCD' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:00.903 INFO  [SharedFilterFlows] 'LCD' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:02.105 INFO  [SharedFilterFlows] 'LCD' product 2: product tab opened
+2026-12-12 10:39:04.290 INFO  [SharedFilterFlows] 'LCD' product 2: product page loaded (www.amazon.in/realme-Lite-Smartphone-Storage-Beach/dp/B0GRBH8916/ref=sr_1_2)
+2026-12-12 10:39:04.318 INFO  [SharedFilterFlows] 'LCD' product 2: all 4 sections found after 0.0s
+2026-12-12 10:39:04.563 INFO  [SharedFilterFlows] 'LCD' product 2: text read (characters: title 124, key features 109, about 179, tech details 2212)
+2026-12-12 10:39:04.628 INFO  [SharedFilterFlows] 'LCD' product 2: product tab closed
+2026-12-12 10:39:04.628 INFO  [SharedFilterFlows] 'LCD' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:04.714 INFO  [SharedFilterFlows] 'LCD' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:05.870 INFO  [SharedFilterFlows] 'LCD' product 3: product tab opened
+2026-12-12 10:39:08.479 INFO  [SharedFilterFlows] 'LCD' product 3: product page loaded (www.amazon.in/Motorola-Nautical-6-67-inch-Dimensity-Charging/dp/B0H2WY8H5C/ref=sr_1_3)
+2026-12-12 10:39:08.507 INFO  [SharedFilterFlows] 'LCD' product 3: all 4 sections found after 0.0s
+2026-12-12 10:39:08.644 INFO  [SharedFilterFlows] 'LCD' product 3: text read (characters: title 168, key features 130, about 61, tech details 1721)
+2026-12-12 10:39:08.653 INFO  [SharedFilterFlows] 'LCD' product 3: product tab closed
+2026-12-12 10:39:08.653 INFO  [SharedFilterFlows] 'LCD' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:08.726 INFO  [SharedFilterFlows] 'LCD' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:09.834 INFO  [SharedFilterFlows] 'LCD' product 4: product tab opened
+2026-12-12 10:39:12.132 INFO  [SharedFilterFlows] 'LCD' product 4: product page loaded (www.amazon.in/Motorola-Pantone-Storage-Display-Processor/dp/B0FVW9B8GQ/ref=sr_1_4_mod_primary_new)
+2026-12-12 10:39:12.158 INFO  [SharedFilterFlows] 'LCD' product 4: all 4 sections found after 0.0s
+2026-12-12 10:39:12.231 INFO  [SharedFilterFlows] 'LCD' product 4: text read (characters: title 157, key features 114, about 629, tech details 2081)
+2026-12-12 10:39:12.243 INFO  [SharedFilterFlows] 'LCD' product 4: product tab closed
+2026-12-12 10:39:12.243 INFO  [SharedFilterFlows] 'LCD' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:12.313 INFO  [SharedFilterFlows] 'LCD' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:13.449 INFO  [SharedFilterFlows] 'LCD' product 5: product tab opened
+2026-12-12 10:39:15.398 INFO  [SharedFilterFlows] 'LCD' product 5: product page loaded (www.amazon.in/Motorola-Smartphone-Pantone-Alaskan-Snapdragon/dp/B0HHXFFVLY/ref=sr_1_5)
+2026-12-12 10:39:15.421 INFO  [SharedFilterFlows] 'LCD' product 5: all 4 sections found after 0.0s
+2026-12-12 10:39:15.466 INFO  [SharedFilterFlows] 'LCD' product 5: text read (characters: title 68, key features 112, about 1068, tech details 3115)
+2026-12-12 10:39:15.473 INFO  [SharedFilterFlows] 'LCD' product 5: product tab closed
+2026-12-12 10:39:15.474 INFO  [SharedFilterFlows] 'LCD' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:15.531 INFO  [SharedFilterFlows] 'LCD' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:16.651 INFO  [SharedFilterFlows] 'LCD' product 6: product tab opened
+2026-12-12 10:39:18.474 INFO  [SharedFilterFlows] 'LCD' product 6: product page loaded (www.amazon.in/vivo-Dimensity-7400-Turbo-Processor-Smartphone/dp/B0GTTXP6WF/ref=sr_1_6)
+2026-12-12 10:39:18.545 INFO  [SharedFilterFlows] 'LCD' product 6: all 4 sections found after 0.1s
+2026-12-12 10:39:18.749 INFO  [SharedFilterFlows] 'LCD' product 6: text read (characters: title 195, key features 118, about 617, tech details 2523)
+2026-12-12 10:39:18.765 INFO  [SharedFilterFlows] 'LCD' product 6: product tab closed
+2026-12-12 10:39:18.765 INFO  [SharedFilterFlows] 'LCD' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:18.845 INFO  [SharedFilterFlows] 'LCD' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:19.976 INFO  [SharedFilterFlows] 'LCD' product 7: product tab opened
+2026-12-12 10:39:21.752 INFO  [SharedFilterFlows] 'LCD' product 7: product page loaded (www.amazon.in/OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYF57G9/ref=sr_1_7)
+2026-12-12 10:39:21.776 INFO  [SharedFilterFlows] 'LCD' product 7: all 4 sections found after 0.0s
+2026-12-12 10:39:21.880 INFO  [SharedFilterFlows] 'LCD' product 7: text read (characters: title 192, key features 125, about 1938, tech details 3062)
+2026-12-12 10:39:21.883 INFO  [SharedFilterFlows] 'LCD' product 7: product tab closed
+2026-12-12 10:39:21.883 INFO  [SharedFilterFlows] 'LCD' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:21.976 INFO  [SharedFilterFlows] 'LCD' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:23.104 INFO  [SharedFilterFlows] 'LCD' product 8: product tab opened
+2026-12-12 10:39:24.674 INFO  [SharedFilterFlows] 'LCD' product 8: product page loaded (www.amazon.in/Lava-Storage-Display-Fingerprint-Phone-Cover/dp/B0HDPBG7R1/ref=sr_1_8)
+2026-12-12 10:39:24.696 INFO  [SharedFilterFlows] 'LCD' product 8: all 4 sections found after 0.0s
+2026-12-12 10:39:24.964 INFO  [SharedFilterFlows] 'LCD' product 8: text read (characters: title 186, key features 126, about 551, tech details 3029)
+2026-12-12 10:39:25.002 INFO  [SharedFilterFlows] 'LCD' product 8: product tab closed
+2026-12-12 10:39:25.002 INFO  [SharedFilterFlows] 'LCD' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:25.061 INFO  [SharedFilterFlows] 'LCD' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:26.188 INFO  [SharedFilterFlows] 'LCD' product 9: product tab opened
+2026-12-12 10:39:28.039 INFO  [SharedFilterFlows] 'LCD' product 9: product page loaded (www.amazon.in/OnePlus-36-Months-Smoothness-Military-Grade-Durability/dp/B0H7SB1JH7/ref=sr_1_9)
+2026-12-12 10:39:28.097 INFO  [SharedFilterFlows] 'LCD' product 9: all 4 sections found after 0.1s
+2026-12-12 10:39:28.191 INFO  [SharedFilterFlows] 'LCD' product 9: text read (characters: title 179, key features 121, about 1452, tech details 2874)
+2026-12-12 10:39:28.199 INFO  [SharedFilterFlows] 'LCD' product 9: product tab closed
+2026-12-12 10:39:28.199 INFO  [SharedFilterFlows] 'LCD' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:28.260 INFO  [SharedFilterFlows] 'LCD' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:29.393 INFO  [SharedFilterFlows] 'LCD' product 10: product tab opened
+2026-12-12 10:39:31.687 INFO  [SharedFilterFlows] 'LCD' product 10: product page loaded (www.amazon.in/Samsung-Limelight-Battery-Dimensity-Processor/dp/B0GPCP7ZSM/ref=sr_1_10_mod_primary_new)
+2026-12-12 10:39:31.705 INFO  [SharedFilterFlows] 'LCD' product 10: all 4 sections found after 0.0s
+2026-12-12 10:39:31.757 INFO  [SharedFilterFlows] 'LCD' product 10: text read (characters: title 141, key features 124, about 914, tech details 2207)
+2026-12-12 10:39:31.768 INFO  [SharedFilterFlows] 'LCD' product 10: product tab closed
+2026-12-12 10:39:31.768 INFO  [SharedFilterFlows] 'LCD' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:31.869 INFO  [SharedFilterFlows] 'LCD' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:32.996 INFO  [SharedFilterFlows] 'LCD' product 11: product tab opened
+2026-12-12 10:39:34.868 INFO  [SharedFilterFlows] 'LCD' product 11: product page loaded (www.amazon.in/iQOO-Charging-Dimensity-OriginOS-Creation/dp/B0H1X65XCL/ref=sr_1_11)
+2026-12-12 10:39:34.904 INFO  [SharedFilterFlows] 'LCD' product 11: all 4 sections found after 0.0s
+2026-12-12 10:39:35.062 INFO  [SharedFilterFlows] 'LCD' product 11: text read (characters: title 192, key features 141, about 1534, tech details 2735)
+2026-12-12 10:39:35.072 INFO  [SharedFilterFlows] 'LCD' product 11: product tab closed
+2026-12-12 10:39:35.072 INFO  [SharedFilterFlows] 'LCD' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:35.150 INFO  [SharedFilterFlows] 'LCD' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:36.268 INFO  [SharedFilterFlows] 'LCD' product 12: product tab opened
+2026-12-12 10:39:38.450 INFO  [SharedFilterFlows] 'LCD' product 12: product page loaded (www.amazon.in/Smartphone-Display-6300mAh-Battery-Storage/dp/B0GVZKMS6D/ref=sr_1_12)
+2026-12-12 10:39:38.488 INFO  [SharedFilterFlows] 'LCD' product 12: all 4 sections found after 0.0s
+2026-12-12 10:39:38.565 INFO  [SharedFilterFlows] 'LCD' product 12: text read (characters: title 127, key features 107, about 729, tech details 3008)
+2026-12-12 10:39:38.582 INFO  [SharedFilterFlows] 'LCD' product 12: product tab closed
+2026-12-12 10:39:38.582 INFO  [SharedFilterFlows] 'LCD' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:38.660 INFO  [SharedFilterFlows] 'LCD' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:39.815 INFO  [SharedFilterFlows] 'LCD' product 13: product tab opened
+2026-12-12 10:39:42.013 INFO  [SharedFilterFlows] 'LCD' product 13: product page loaded (www.amazon.in/Motorola-G06-Tapestry-64GB-Storage/dp/B0FVWCT477/ref=sr_1_13)
+2026-12-12 10:39:42.094 INFO  [SharedFilterFlows] 'LCD' product 13: all 4 sections found after 0.1s
+2026-12-12 10:39:42.157 INFO  [SharedFilterFlows] 'LCD' product 13: text read (characters: title 46, key features 114, about 560, tech details 2980)
+2026-12-12 10:39:42.177 INFO  [SharedFilterFlows] 'LCD' product 13: product tab closed
+2026-12-12 10:39:42.177 INFO  [SharedFilterFlows] 'LCD' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:42.232 INFO  [SharedFilterFlows] 'LCD' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:43.343 INFO  [SharedFilterFlows] 'LCD' product 14: product tab opened
+2026-12-12 10:39:44.892 INFO  [SharedFilterFlows] 'LCD' product 14: product page loaded (www.amazon.in/Zeno-100-Lite-Octa-Core-Processor/dp/B0H8NW369M/ref=sr_1_14)
+2026-12-12 10:39:44.908 INFO  [SharedFilterFlows] 'LCD' product 14: all 4 sections found after 0.0s
+2026-12-12 10:39:45.381 INFO  [SharedFilterFlows] 'LCD' product 14: text read (characters: title 141, key features 125, about 1227, tech details 2068)
+2026-12-12 10:39:45.425 INFO  [SharedFilterFlows] 'LCD' product 14: product tab closed
+2026-12-12 10:39:45.425 INFO  [SharedFilterFlows] 'LCD' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:45.511 INFO  [SharedFilterFlows] 'LCD' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:46.653 INFO  [SharedFilterFlows] 'LCD' product 15: product tab opened
+2026-12-12 10:39:48.527 INFO  [SharedFilterFlows] 'LCD' product 15: product page loaded (www.amazon.in/Moonlight-Segments-MediaTek-Dimensity-Charging/dp/B0G2B39291/ref=sr_1_15)
+2026-12-12 10:39:48.552 INFO  [SharedFilterFlows] 'LCD' product 15: all 4 sections found after 0.0s
+2026-12-12 10:39:48.643 INFO  [SharedFilterFlows] 'LCD' product 15: text read (characters: title 195, key features 151, about 265, tech details 3303)
+2026-12-12 10:39:48.647 INFO  [SharedFilterFlows] 'LCD' product 15: product tab closed
+2026-12-12 10:39:48.647 INFO  [SharedFilterFlows] 'LCD' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:48.703 INFO  [SharedFilterFlows] 'LCD' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:49.819 INFO  [SharedFilterFlows] 'LCD' product 16: product tab opened
+2026-12-12 10:39:51.673 INFO  [SharedFilterFlows] 'LCD' product 16: product page loaded (www.amazon.in/OnePlus-Massive-Long-Lasting-Military-Grade-Durability/dp/B0HBPQJN54/ref=sr_1_16)
+2026-12-12 10:39:51.796 INFO  [SharedFilterFlows] 'LCD' product 16: all 4 sections found after 0.1s
+2026-12-12 10:39:51.895 INFO  [SharedFilterFlows] 'LCD' product 16: text read (characters: title 163, key features 126, about 1558, tech details 2657)
+2026-12-12 10:39:51.902 INFO  [SharedFilterFlows] 'LCD' product 16: product tab closed
+2026-12-12 10:39:51.902 INFO  [SharedFilterFlows] 'LCD' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:55.146 INFO  [SharedFilterFlows] 'LCD' cleared; it no longer shows as selected
+2026-12-12 10:39:55.146 INFO  [SharedFilterFlows] 'LCD' finished in 62.6s: 32 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:39:56.052 INFO  [GenericUtility] 'displaytype': the options settled at 4 option(s)
+
+2026-12-12 10:39:56.107 INFO  [SharedFilterFlows] ============ OPTION 3 of 4: 'OLED' ============
+2026-12-12 10:39:57.924 INFO  [SharedFilterFlows] 'OLED' clicked; waiting for it to show as selected
+2026-12-12 10:39:59.232 INFO  [SharedFilterFlows] 'OLED' APPLIED in 3.1s: it shows as selected
+2026-12-12 10:39:59.779 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:39:59.779 INFO  [SharedFilterFlows] 'OLED': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:39:59.838 INFO  [SharedFilterFlows] 'OLED' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:01.552 INFO  [SharedFilterFlows] 'OLED' product 1: product tab opened
+2026-12-12 10:40:03.320 INFO  [SharedFilterFlows] 'OLED' product 1: product page loaded (www.amazon.in/Motorola-Edge-Fusion-Mykonos-Blue/dp/B0FFTFL9H1/ref=sr_1_1)
+2026-12-12 10:40:03.353 INFO  [SharedFilterFlows] 'OLED' product 1: all 4 sections found after 0.0s
+2026-12-12 10:40:03.492 INFO  [SharedFilterFlows] 'OLED' product 1: text read (characters: title 67, key features 110, about 749, tech details 2576)
+2026-12-12 10:40:03.509 INFO  [SharedFilterFlows] 'OLED' product 1: product tab closed
+2026-12-12 10:40:03.509 INFO  [SharedFilterFlows] 'OLED' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:03.568 INFO  [SharedFilterFlows] 'OLED' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:04.595 INFO  [SharedFilterFlows] 'OLED' product 2: product tab opened
+2026-12-12 10:40:06.366 INFO  [SharedFilterFlows] 'OLED' product 2: product page loaded (www.amazon.in/Motorola-Moto-G67-Power-Snapdragon/dp/B0H5D3SB7W/ref=sr_1_2)
+2026-12-12 10:40:06.416 INFO  [SharedFilterFlows] 'OLED' product 2: all 4 sections found after 0.1s
+2026-12-12 10:40:06.497 INFO  [SharedFilterFlows] 'OLED' product 2: text read (characters: title 156, key features 112, about 349, tech details 1720)
+2026-12-12 10:40:06.506 INFO  [SharedFilterFlows] 'OLED' product 2: product tab closed
+2026-12-12 10:40:06.506 INFO  [SharedFilterFlows] 'OLED' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:06.595 INFO  [SharedFilterFlows] 'OLED' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:07.534 INFO  [SharedFilterFlows] 'OLED' product 3: product tab opened
+2026-12-12 10:40:09.714 INFO  [SharedFilterFlows] 'OLED' product 3: product page loaded (www.amazon.in/ringme-P70-Smartphone-4GB-64GB/dp/B0HHXPF3HB/ref=sr_1_3)
+2026-12-12 10:40:09.763 INFO  [SharedFilterFlows] 'OLED' product 3: all 4 sections found after 0.0s
+2026-12-12 10:40:09.837 INFO  [SharedFilterFlows] 'OLED' product 3: text read (characters: title 34, key features 109, about 323, tech details 3488)
+2026-12-12 10:40:10.089 INFO  [SharedFilterFlows] 'OLED' product 3: product tab closed
+2026-12-12 10:40:10.090 INFO  [SharedFilterFlows] 'OLED' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:10.150 INFO  [SharedFilterFlows] 'OLED' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:11.322 INFO  [SharedFilterFlows] 'OLED' product 4: product tab opened
+2026-12-12 10:40:13.440 INFO  [SharedFilterFlows] 'OLED' product 4: product page loaded (www.amazon.in/Glacier-Snapdragon-Segments-Slimmest-Charging/dp/B0G5G7LCJQ/ref=sr_1_4)
+2026-12-12 10:40:13.483 INFO  [SharedFilterFlows] 'OLED' product 4: all 4 sections found after 0.0s
+2026-12-12 10:40:13.621 INFO  [SharedFilterFlows] 'OLED' product 4: text read (characters: title 200, key features 135, about 1263, tech details 2324)
+2026-12-12 10:40:13.630 INFO  [SharedFilterFlows] 'OLED' product 4: product tab closed
+2026-12-12 10:40:13.630 INFO  [SharedFilterFlows] 'OLED' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:13.703 INFO  [SharedFilterFlows] 'OLED' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:14.817 INFO  [SharedFilterFlows] 'OLED' product 5: product tab opened
+2026-12-12 10:40:16.674 INFO  [SharedFilterFlows] 'OLED' product 5: product page loaded (www.amazon.in/ringme-S180-Mini-4-7-inch-Expandable/dp/B0HM7Z6M21/ref=sr_1_5)
+2026-12-12 10:40:16.697 INFO  [SharedFilterFlows] 'OLED' product 5: all 4 sections found after 0.0s
+2026-12-12 10:40:16.777 INFO  [SharedFilterFlows] 'OLED' product 5: text read (characters: title 122, key features 126, about 681, tech details 1904)
+2026-12-12 10:40:16.786 INFO  [SharedFilterFlows] 'OLED' product 5: product tab closed
+2026-12-12 10:40:16.786 INFO  [SharedFilterFlows] 'OLED' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:16.839 INFO  [SharedFilterFlows] 'OLED' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:17.852 INFO  [SharedFilterFlows] 'OLED' product 6: product tab opened
+2026-12-12 10:40:19.837 INFO  [SharedFilterFlows] 'OLED' product 6: product page loaded (www.amazon.in/Motorola-Fusion-Pantone-Slipstream-Storage/dp/B0G2CJJLWX/ref=sr_1_6_mod_primary_new)
+2026-12-12 10:40:19.876 INFO  [SharedFilterFlows] 'OLED' product 6: all 4 sections found after 0.0s
+2026-12-12 10:40:19.963 INFO  [SharedFilterFlows] 'OLED' product 6: text read (characters: title 72, key features 105, about 220, tech details 2413)
+2026-12-12 10:40:19.979 INFO  [SharedFilterFlows] 'OLED' product 6: product tab closed
+2026-12-12 10:40:19.979 INFO  [SharedFilterFlows] 'OLED' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:20.037 INFO  [SharedFilterFlows] 'OLED' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:21.023 INFO  [SharedFilterFlows] 'OLED' product 7: product tab opened
+2026-12-12 10:40:22.701 INFO  [SharedFilterFlows] 'OLED' product 7: product page loaded (www.amazon.in/OPPO-k14x-Ice-Blue-128gb/dp/B0GNGJV73C/ref=sr_1_7)
+2026-12-12 10:40:22.727 INFO  [SharedFilterFlows] 'OLED' product 7: all 4 sections found after 0.0s
+2026-12-12 10:40:22.804 INFO  [SharedFilterFlows] 'OLED' product 7: text read (characters: title 35, key features 121, about 188, tech details 1798)
+2026-12-12 10:40:22.811 INFO  [SharedFilterFlows] 'OLED' product 7: product tab closed
+2026-12-12 10:40:22.811 INFO  [SharedFilterFlows] 'OLED' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:22.866 INFO  [SharedFilterFlows] 'OLED' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:23.735 INFO  [SharedFilterFlows] 'OLED' product 8: product tab opened
+2026-12-12 10:40:25.583 INFO  [SharedFilterFlows] 'OLED' product 8: product page loaded (www.amazon.in/Google-Pixel-10a-256GB-Storage/dp/B0GP8SY9MB/ref=sr_1_8)
+2026-12-12 10:40:25.602 INFO  [SharedFilterFlows] 'OLED' product 8: all 4 sections found after 0.0s
+2026-12-12 10:40:25.962 INFO  [SharedFilterFlows] 'OLED' product 8: text read (characters: title 49, key features 118, about 233, tech details 3097)
+2026-12-12 10:40:26.031 INFO  [SharedFilterFlows] 'OLED' product 8: product tab closed
+2026-12-12 10:40:26.032 INFO  [SharedFilterFlows] 'OLED' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:26.107 INFO  [SharedFilterFlows] 'OLED' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:27.364 INFO  [SharedFilterFlows] 'OLED' product 9: product tab opened
+2026-12-12 10:40:29.103 INFO  [SharedFilterFlows] 'OLED' product 9: product page loaded (www.amazon.in/Google-Pixel-10a-Obsidian-Storage/dp/B0GP88QJL8/ref=sr_1_9)
+2026-12-12 10:40:29.175 INFO  [SharedFilterFlows] 'OLED' product 9: all 4 sections found after 0.1s
+2026-12-12 10:40:29.273 INFO  [SharedFilterFlows] 'OLED' product 9: text read (characters: title 54, key features 118, about 233, tech details 3279)
+2026-12-12 10:40:29.281 INFO  [SharedFilterFlows] 'OLED' product 9: product tab closed
+2026-12-12 10:40:29.281 INFO  [SharedFilterFlows] 'OLED' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:29.349 INFO  [SharedFilterFlows] 'OLED' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:30.478 INFO  [SharedFilterFlows] 'OLED' product 10: product tab opened
+2026-12-12 10:40:32.356 INFO  [SharedFilterFlows] 'OLED' product 10: product page loaded (www.amazon.in/Motorola-Edge-70-Green-Storage/dp/B0G76Y98T4/ref=sr_1_10)
+2026-12-12 10:40:32.411 INFO  [SharedFilterFlows] 'OLED' product 10: all 4 sections found after 0.1s
+2026-12-12 10:40:32.490 INFO  [SharedFilterFlows] 'OLED' product 10: text read (characters: title 64, key features 108, about 443, tech details 1723)
+2026-12-12 10:40:32.500 INFO  [SharedFilterFlows] 'OLED' product 10: product tab closed
+2026-12-12 10:40:32.500 INFO  [SharedFilterFlows] 'OLED' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:32.571 INFO  [SharedFilterFlows] 'OLED' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:33.690 INFO  [SharedFilterFlows] 'OLED' product 11: product tab opened
+2026-12-12 10:40:35.457 INFO  [SharedFilterFlows] 'OLED' product 11: product page loaded (www.amazon.in/Storage-6500mAh-Charging-Connectivity-Smartphone/dp/B0GNHKT8FZ/ref=sr_1_11_mod_primary_new)
+2026-12-12 10:40:35.471 INFO  [SharedFilterFlows] 'OLED' product 11: all 4 sections found after 0.0s
+2026-12-12 10:40:35.557 INFO  [SharedFilterFlows] 'OLED' product 11: text read (characters: title 174, key features 121, about 1115, tech details 1868)
+2026-12-12 10:40:35.561 INFO  [SharedFilterFlows] 'OLED' product 11: product tab closed
+2026-12-12 10:40:35.561 INFO  [SharedFilterFlows] 'OLED' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:35.654 INFO  [SharedFilterFlows] 'OLED' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:36.781 INFO  [SharedFilterFlows] 'OLED' product 12: product tab opened
+2026-12-12 10:40:38.630 INFO  [SharedFilterFlows] 'OLED' product 12: product page loaded (www.amazon.in/ringme-Bold-16-Pro-Smartphone/dp/B0HHWMQXP5/ref=sr_1_12)
+2026-12-12 10:40:38.655 INFO  [SharedFilterFlows] 'OLED' product 12: all 4 sections found after 0.0s
+2026-12-12 10:40:39.135 INFO  [SharedFilterFlows] 'OLED' product 12: text read (characters: title 56, key features 109, about 323, tech details 3416)
+2026-12-12 10:40:39.155 INFO  [SharedFilterFlows] 'OLED' product 12: product tab closed
+2026-12-12 10:40:39.155 INFO  [SharedFilterFlows] 'OLED' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:39.278 INFO  [SharedFilterFlows] 'OLED' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:40.353 INFO  [SharedFilterFlows] 'OLED' product 13: product tab opened
+2026-12-12 10:40:42.329 INFO  [SharedFilterFlows] 'OLED' product 13: product page loaded (www.amazon.in/Motorola-Edge-Ultra-Nordic-Wood/dp/B0D7XXKKX6/ref=sr_1_13)
+2026-12-12 10:40:42.359 INFO  [SharedFilterFlows] 'OLED' product 13: all 4 sections found after 0.0s
+2026-12-12 10:40:42.444 INFO  [SharedFilterFlows] 'OLED' product 13: text read (characters: title 39, key features 108, about 65, tech details 2707)
+2026-12-12 10:40:42.449 INFO  [SharedFilterFlows] 'OLED' product 13: product tab closed
+2026-12-12 10:40:42.449 INFO  [SharedFilterFlows] 'OLED' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:42.514 INFO  [SharedFilterFlows] 'OLED' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:44.332 INFO  [SharedFilterFlows] 'OLED' product 14: product tab opened
+2026-12-12 10:40:46.228 INFO  [SharedFilterFlows] 'OLED' product 14: product page loaded (www.amazon.in/ringme-Bold-S180-Smartphone-Ringme/dp/B0HHX6FHZY/ref=sr_1_14)
+2026-12-12 10:40:46.257 INFO  [SharedFilterFlows] 'OLED' product 14: all 4 sections found after 0.0s
+2026-12-12 10:40:46.325 INFO  [SharedFilterFlows] 'OLED' product 14: text read (characters: title 52, key features 109, about 324, tech details 3570)
+2026-12-12 10:40:46.577 INFO  [SharedFilterFlows] 'OLED' product 14: product tab closed
+2026-12-12 10:40:46.577 INFO  [SharedFilterFlows] 'OLED' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:46.664 INFO  [SharedFilterFlows] 'OLED' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:47.883 INFO  [SharedFilterFlows] 'OLED' product 15: product tab opened
+2026-12-12 10:40:49.490 INFO  [SharedFilterFlows] 'OLED' product 15: product page loaded (www.amazon.in/Motorola-Pantone-Sparkling-Storage-Purple/dp/B0F83HR8DR/ref=sr_1_15)
+2026-12-12 10:40:49.528 INFO  [SharedFilterFlows] 'OLED' product 15: all 4 sections found after 0.0s
+2026-12-12 10:40:49.585 INFO  [SharedFilterFlows] 'OLED' product 15: text read (characters: title 82, key features 131, about 1247, tech details 4704)
+2026-12-12 10:40:49.589 INFO  [SharedFilterFlows] 'OLED' product 15: product tab closed
+2026-12-12 10:40:49.589 INFO  [SharedFilterFlows] 'OLED' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:49.647 INFO  [SharedFilterFlows] 'OLED' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:50.640 INFO  [SharedFilterFlows] 'OLED' product 16: product tab opened
+2026-12-12 10:40:52.559 INFO  [SharedFilterFlows] 'OLED' product 16: product page loaded (www.amazon.in/iPhone-Pro-Max-512-ProMotion/dp/B0HJB3M4B8/ref=sr_1_16)
+2026-12-12 10:40:52.580 INFO  [SharedFilterFlows] 'OLED' product 16: all 4 sections found after 0.0s
+2026-12-12 10:40:52.650 INFO  [SharedFilterFlows] 'OLED' product 16: text read (characters: title 36, key features 115, about 1169, tech details 709)
+2026-12-12 10:40:52.661 INFO  [SharedFilterFlows] 'OLED' product 16: product tab closed
+2026-12-12 10:40:52.661 INFO  [SharedFilterFlows] 'OLED' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:55.436 INFO  [SharedFilterFlows] 'OLED' cleared; it no longer shows as selected
+2026-12-12 10:40:55.436 INFO  [SharedFilterFlows] 'OLED' finished in 59.3s: 48 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:40:56.320 INFO  [GenericUtility] 'displaytype': the options settled at 4 option(s)
+
+2026-12-12 10:40:56.369 INFO  [SharedFilterFlows] ============ OPTION 4 of 4: 'TFT' ============
+2026-12-12 10:40:57.971 INFO  [SharedFilterFlows] 'TFT' clicked; waiting for it to show as selected
+2026-12-12 10:40:59.370 INFO  [SharedFilterFlows] 'TFT' APPLIED in 3.0s: it shows as selected
+2026-12-12 10:40:59.905 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:40:59.905 INFO  [SharedFilterFlows] 'TFT': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:40:59.970 INFO  [SharedFilterFlows] 'TFT' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:01.678 INFO  [SharedFilterFlows] 'TFT' product 1: product tab opened
+2026-12-12 10:41:03.380 INFO  [SharedFilterFlows] 'TFT' product 1: product page loaded (www.amazon.in/Nokia-Payments-Long-Lasting-Wireless-Charcoal/dp/B0CBMH1YSN/ref=sr_1_1)
+2026-12-12 10:41:03.405 INFO  [SharedFilterFlows] 'TFT' product 1: all 4 sections found after 0.0s
+2026-12-12 10:41:03.507 INFO  [SharedFilterFlows] 'TFT' product 1: text read (characters: title 164, key features 127, about 216, tech details 2799)
+2026-12-12 10:41:03.512 INFO  [SharedFilterFlows] 'TFT' product 1: product tab closed
+2026-12-12 10:41:03.512 INFO  [SharedFilterFlows] 'TFT' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:03.566 INFO  [SharedFilterFlows] 'TFT' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:04.612 INFO  [SharedFilterFlows] 'TFT' product 2: product tab opened
+2026-12-12 10:41:06.289 INFO  [SharedFilterFlows] 'TFT' product 2: product page loaded (www.amazon.in/Nokia-150-Premium-Lasting-Wireless/dp/B0CBKMGD4F/ref=sr_1_2)
+2026-12-12 10:41:06.318 INFO  [SharedFilterFlows] 'TFT' product 2: all 4 sections found after 0.0s
+2026-12-12 10:41:06.376 INFO  [SharedFilterFlows] 'TFT' product 2: text read (characters: title 154, key features 127, about 683, tech details 3007)
+2026-12-12 10:41:06.379 INFO  [SharedFilterFlows] 'TFT' product 2: product tab closed
+2026-12-12 10:41:06.379 INFO  [SharedFilterFlows] 'TFT' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:06.434 INFO  [SharedFilterFlows] 'TFT' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:07.306 INFO  [SharedFilterFlows] 'TFT' product 3: product tab opened
+2026-12-12 10:41:08.973 INFO  [SharedFilterFlows] 'TFT' product 3: product page loaded (www.amazon.in/Nokia-110-Wireless-Replacement-Guarantee/dp/B0GGHRZM77/ref=sr_1_3)
+2026-12-12 10:41:09.001 INFO  [SharedFilterFlows] 'TFT' product 3: all 4 sections found after 0.0s
+2026-12-12 10:41:09.040 INFO  [SharedFilterFlows] 'TFT' product 3: text read (characters: title 175, key features 117, about 513, tech details 2359)
+2026-12-12 10:41:09.340 INFO  [SharedFilterFlows] 'TFT' product 3: product tab closed
+2026-12-12 10:41:09.340 INFO  [SharedFilterFlows] 'TFT' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:09.440 INFO  [SharedFilterFlows] 'TFT' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:10.644 INFO  [SharedFilterFlows] 'TFT' product 4: product tab opened
+2026-12-12 10:41:12.355 INFO  [SharedFilterFlows] 'TFT' product 4: product page loaded (www.amazon.in/Nokia-Resistant-Payment-Replacement-Guarantee/dp/B0H5QW4XWB/ref=sr_1_4)
+2026-12-12 10:41:12.406 INFO  [SharedFilterFlows] 'TFT' product 4: all 4 sections found after 0.1s
+2026-12-12 10:41:12.536 INFO  [SharedFilterFlows] 'TFT' product 4: text read (characters: title 199, key features 111, about 455, tech details 2393)
+2026-12-12 10:41:12.543 INFO  [SharedFilterFlows] 'TFT' product 4: product tab closed
+2026-12-12 10:41:12.543 INFO  [SharedFilterFlows] 'TFT' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:12.606 INFO  [SharedFilterFlows] 'TFT' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:13.728 INFO  [SharedFilterFlows] 'TFT' product 5: product tab opened
+2026-12-12 10:41:15.388 INFO  [SharedFilterFlows] 'TFT' product 5: product page loaded (www.amazon.in/HMD-100-Wireless-Replacement-Guarantee/dp/B0G1M5GC77/ref=sr_1_5)
+2026-12-12 10:41:15.415 INFO  [SharedFilterFlows] 'TFT' product 5: all 4 sections found after 0.0s
+2026-12-12 10:41:15.845 INFO  [SharedFilterFlows] 'TFT' product 5: text read (characters: title 156, key features 115, about 636, tech details 2350)
+2026-12-12 10:41:15.867 INFO  [SharedFilterFlows] 'TFT' product 5: product tab closed
+2026-12-12 10:41:15.867 INFO  [SharedFilterFlows] 'TFT' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:15.962 INFO  [SharedFilterFlows] 'TFT' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:17.079 INFO  [SharedFilterFlows] 'TFT' product 6: product tab opened
+2026-12-12 10:41:18.561 INFO  [SharedFilterFlows] 'TFT' product 6: product page loaded (www.amazon.in/SENIOR-WORLD-Easyfone-Udaan-Restriction/dp/B08CN97G7T/ref=sr_1_6)
+2026-12-12 10:41:18.578 INFO  [SharedFilterFlows] 'TFT' product 6: all 4 sections found after 0.0s
+2026-12-12 10:41:18.678 INFO  [SharedFilterFlows] 'TFT' product 6: text read (characters: title 187, key features 133, about 622, tech details 2697)
+2026-12-12 10:41:18.680 INFO  [SharedFilterFlows] 'TFT' product 6: product tab closed
+2026-12-12 10:41:18.681 INFO  [SharedFilterFlows] 'TFT' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:18.796 INFO  [SharedFilterFlows] 'TFT' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:19.939 INFO  [SharedFilterFlows] 'TFT' product 7: product tab opened
+2026-12-12 10:41:21.608 INFO  [SharedFilterFlows] 'TFT' product 7: product page loaded (www.amazon.in/Nokia-Battery-Charging-Replacement-Guarantee/dp/B0H5R3TVW8/ref=sr_1_7)
+2026-12-12 10:41:21.647 INFO  [SharedFilterFlows] 'TFT' product 7: all 4 sections found after 0.0s
+2026-12-12 10:41:21.687 INFO  [SharedFilterFlows] 'TFT' product 7: text read (characters: title 176, key features 124, about 481, tech details 2130)
+2026-12-12 10:41:21.691 INFO  [SharedFilterFlows] 'TFT' product 7: product tab closed
+2026-12-12 10:41:21.691 INFO  [SharedFilterFlows] 'TFT' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:21.778 INFO  [SharedFilterFlows] 'TFT' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:22.890 INFO  [SharedFilterFlows] 'TFT' product 8: product tab opened
+2026-12-12 10:41:24.485 INFO  [SharedFilterFlows] 'TFT' product 8: product page loaded (www.amazon.in/Nokia-Battery-Charging-Replacement-Guarantee/dp/B0H5QQCZM5/ref=sr_1_8)
+2026-12-12 10:41:24.504 INFO  [SharedFilterFlows] 'TFT' product 8: all 4 sections found after 0.0s
+2026-12-12 10:41:24.572 INFO  [SharedFilterFlows] 'TFT' product 8: text read (characters: title 200, key features 105, about 481, tech details 2353)
+2026-12-12 10:41:24.580 INFO  [SharedFilterFlows] 'TFT' product 8: product tab closed
+2026-12-12 10:41:24.581 INFO  [SharedFilterFlows] 'TFT' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:24.637 INFO  [SharedFilterFlows] 'TFT' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:25.750 INFO  [SharedFilterFlows] 'TFT' product 9: product tab opened
+2026-12-12 10:41:27.273 INFO  [SharedFilterFlows] 'TFT' product 9: product page loaded (www.amazon.in/Nokia-Compatible-Smartphones-Dedicated-Replacement/dp/B0H5QW4XWB/ref=sr_1_9)
+2026-12-12 10:41:27.320 INFO  [SharedFilterFlows] 'TFT' product 9: all 4 sections found after 0.0s
+2026-12-12 10:41:27.422 INFO  [SharedFilterFlows] 'TFT' product 9: text read (characters: title 199, key features 111, about 455, tech details 2393)
+2026-12-12 10:41:27.425 INFO  [SharedFilterFlows] 'TFT' product 9: product tab closed
+2026-12-12 10:41:27.425 INFO  [SharedFilterFlows] 'TFT' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:27.492 INFO  [SharedFilterFlows] 'TFT' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:28.617 INFO  [SharedFilterFlows] 'TFT' product 10: product tab opened
+2026-12-12 10:41:30.248 INFO  [SharedFilterFlows] 'TFT' product 10: product page loaded (www.amazon.in/Nokia-resistant-payment-Replacement-Guarantee/dp/B0H5QSLH6K/ref=sr_1_10)
+2026-12-12 10:41:30.293 INFO  [SharedFilterFlows] 'TFT' product 10: all 4 sections found after 0.0s
+2026-12-12 10:41:30.430 INFO  [SharedFilterFlows] 'TFT' product 10: text read (characters: title 200, key features 111, about 455, tech details 2394)
+2026-12-12 10:41:30.442 INFO  [SharedFilterFlows] 'TFT' product 10: product tab closed
+2026-12-12 10:41:30.442 INFO  [SharedFilterFlows] 'TFT' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:30.514 INFO  [SharedFilterFlows] 'TFT' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:31.652 INFO  [SharedFilterFlows] 'TFT' product 11: product tab opened
+2026-12-12 10:41:33.302 INFO  [SharedFilterFlows] 'TFT' product 11: product page loaded (www.amazon.in/Nokia-110-Wireless-Replacement-Guarantee/dp/B0GGJ2ZSSM/ref=sr_1_11)
+2026-12-12 10:41:33.331 INFO  [SharedFilterFlows] 'TFT' product 11: all 4 sections found after 0.0s
+2026-12-12 10:41:33.426 INFO  [SharedFilterFlows] 'TFT' product 11: text read (characters: title 175, key features 117, about 513, tech details 2429)
+2026-12-12 10:41:33.437 INFO  [SharedFilterFlows] 'TFT' product 11: product tab closed
+2026-12-12 10:41:33.437 INFO  [SharedFilterFlows] 'TFT' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:33.494 INFO  [SharedFilterFlows] 'TFT' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:34.608 INFO  [SharedFilterFlows] 'TFT' product 12: product tab opened
+2026-12-12 10:41:36.392 INFO  [SharedFilterFlows] 'TFT' product 12: product page loaded (www.amazon.in/HMD-101-4G-Replacement-Guarantee/dp/B0FJ858HMS/ref=sr_1_12)
+2026-12-12 10:41:36.423 INFO  [SharedFilterFlows] 'TFT' product 12: all 4 sections found after 0.0s
+2026-12-12 10:41:36.881 INFO  [SharedFilterFlows] 'TFT' product 12: text read (characters: title 179, key features 114, about 437, tech details 2298)
+2026-12-12 10:41:36.926 INFO  [SharedFilterFlows] 'TFT' product 12: product tab closed
+2026-12-12 10:41:36.926 INFO  [SharedFilterFlows] 'TFT' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:37.013 INFO  [SharedFilterFlows] 'TFT' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:38.128 INFO  [SharedFilterFlows] 'TFT' product 13: product tab opened
+2026-12-12 10:41:39.627 INFO  [SharedFilterFlows] 'TFT' product 13: product page loaded (www.amazon.in/Philips-All-New-E2103-Stylish-Wireless/dp/B0H8PBFZC5/ref=sr_1_13)
+2026-12-12 10:41:39.637 INFO  [SharedFilterFlows] 'TFT' product 13: all 4 sections found after 0.0s
+2026-12-12 10:41:39.661 INFO  [SharedFilterFlows] 'TFT' product 13: text read (characters: title 139, key features 112, about 234, tech details 2014)
+2026-12-12 10:41:39.664 INFO  [SharedFilterFlows] 'TFT' product 13: product tab closed
+2026-12-12 10:41:39.664 INFO  [SharedFilterFlows] 'TFT' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:39.715 INFO  [SharedFilterFlows] 'TFT' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:40.823 INFO  [SharedFilterFlows] 'TFT' product 14: product tab opened
+2026-12-12 10:41:42.551 INFO  [SharedFilterFlows] 'TFT' product 14: product page loaded (www.amazon.in/Display-Assistant-Battery-Bluetooth-Champagne/dp/B0FGHT7RRN/ref=sr_1_14)
+2026-12-12 10:41:42.578 INFO  [SharedFilterFlows] 'TFT' product 14: all 4 sections found after 0.0s
+2026-12-12 10:41:42.973 INFO  [SharedFilterFlows] 'TFT' product 14: text read (characters: title 161, key features 115, about 633, tech details 2359)
+2026-12-12 10:41:42.990 INFO  [SharedFilterFlows] 'TFT' product 14: product tab closed
+2026-12-12 10:41:42.990 INFO  [SharedFilterFlows] 'TFT' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:43.058 INFO  [SharedFilterFlows] 'TFT' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:44.188 INFO  [SharedFilterFlows] 'TFT' product 15: product tab opened
+2026-12-12 10:41:45.777 INFO  [SharedFilterFlows] 'TFT' product 15: product page loaded (www.amazon.in/HMD-Supports-Facebook-Replacement-Guarantee/dp/B0FJ86D941/ref=sr_1_15)
+2026-12-12 10:41:45.816 INFO  [SharedFilterFlows] 'TFT' product 15: all 4 sections found after 0.0s
+2026-12-12 10:41:46.177 INFO  [SharedFilterFlows] 'TFT' product 15: text read (characters: title 198, key features 109, about 338, tech details 2642)
+2026-12-12 10:41:46.184 INFO  [SharedFilterFlows] 'TFT' product 15: product tab closed
+2026-12-12 10:41:46.184 INFO  [SharedFilterFlows] 'TFT' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:46.239 INFO  [SharedFilterFlows] 'TFT' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:47.322 INFO  [SharedFilterFlows] 'TFT' product 16: product tab opened
+2026-12-12 10:41:49.122 INFO  [SharedFilterFlows] 'TFT' product 16: product page loaded (www.amazon.in/it2181-Charging-KingVoice-Regional-Language/dp/B0FBR6DYXK/ref=sr_1_16)
+2026-12-12 10:41:49.162 INFO  [SharedFilterFlows] 'TFT' product 16: all 4 sections found after 0.0s
+2026-12-12 10:41:49.208 INFO  [SharedFilterFlows] 'TFT' product 16: text read (characters: title 156, key features 115, about 719, tech details 2742)
+2026-12-12 10:41:49.214 INFO  [SharedFilterFlows] 'TFT' product 16: product tab closed
+2026-12-12 10:41:49.215 INFO  [SharedFilterFlows] 'TFT' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:51.962 INFO  [SharedFilterFlows] 'TFT' cleared; it no longer shows as selected
+2026-12-12 10:41:51.963 INFO  [SharedFilterFlows] 'TFT' finished in 55.6s: 64 product result(s) so far, 0 of this option's products not read
+
+2026-12-12 10:41:51.963 INFO  [SharedFilterFlows] ============ FILTER 'displaytype' DONE in 241.7s: 64 product result(s), 0 not read; options not applied: none ============
+2026-12-12 10:41:51.971 INFO  [Test] Finished 'Mobile: verifyingDisplayTypeFilterFunctionality ': passed (expected passed) in 249860 ms

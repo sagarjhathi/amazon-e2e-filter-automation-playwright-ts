@@ -1,0 +1,41 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 40 on the page, using 40
+Headphones Brands 'Sony': 16 of 16 fit, 0 show no value
+Headphones Brands 'boAt': 16 of 16 fit, 0 show no value
+Headphones Brands 'JBL': 16 of 16 fit, 0 show no value
+Headphones Brands 'Bose': 9 of 9 fit, 0 show no value
+Headphones Brands 'Skullcandy': 16 of 16 fit, 0 show no value
+Headphones Brands 'OnePlus': 15 of 15 fit, 0 show no value
+Headphones Brands 'realme': 16 of 16 fit, 0 show no value
+Headphones Brands 'ZEBRONICS': 16 of 16 fit, 0 show no value
+Headphones Brands 'Beats': 8 of 8 fit, 0 show no value
+Headphones Brands 'PHILIPS': 16 of 16 fit, 0 show no value
+Headphones Brands 'Jabra': 16 of 16 fit, 0 show no value
+Headphones Brands 'Audio-Technica': 16 of 16 fit, 0 show no value
+Headphones Brands 'Samsung': 16 of 16 fit, 0 show no value
+Headphones Brands 'Apple': 6 of 6 fit, 0 show no value
+Headphones Brands 'Soundcore': 16 of 16 fit, 0 show no value
+Headphones Brands 'Portronics': 16 of 16 fit, 0 show no value
+Headphones Brands 'pTron': 16 of 16 fit, 0 show no value
+Headphones Brands 'Noise': 16 of 16 fit, 0 show no value
+Headphones Brands 'HyperX': 16 of 16 fit, 0 show no value
+Headphones Brands 'Razer': 16 of 16 fit, 0 show no value
+Headphones Brands 'Panasonic': 16 of 16 fit, 0 show no value
+Headphones Brands 'Cosmic Byte': 8 of 8 fit, 0 show no value
+Headphones Brands 'Plantronics': 15 of 16 fit, 0 show no value; do not fit: Stereo Mobile Headphone/headset
+Headphones Brands 'Mivi': 16 of 16 fit, 0 show no value
+Headphones Brands 'Shure': 14 of 16 fit, 0 show no value; do not fit: SVX14/PGA31 DIVERSITY HEADSET SYSTEM | Single Ear Headphone with Microphone
+Headphones Brands 'beyerdynamic': 15 of 16 fit, 0 show no value; do not fit: Replacement Buttonable Headband for beyerdymanic H
+Headphones Brands 'Koss': 16 of 16 fit, 0 show no value
+Headphones Brands 'amazon basics': 15 of 15 fit, 0 show no value
+Headphones Brands 'Creative': 16 of 16 fit, 0 show no value
+Headphones Brands 'Ant Esports': 7 of 9 fit, 0 show no value; do not fit: ANT Glory 10 Wired USB Headset, On Ear Headphones  | Ant Glory 20 Professional Wireless Bluetooth 5.4 O
+Headphones Brands 'HP': 16 of 16 fit, 0 show no value
+Headphones Brands 'Corsair': 16 of 16 fit, 0 show no value
+Headphones Brands 'Edifier': 16 of 16 fit, 0 show no value
+Headphones Brands 'Leaf Studios': 0 of 9 fit, 0 show no value; do not fit: Leaf Bass Wireless Bluetooth Over Ear Headphones w | Leaf Bass Pro Bluetooth Wireless Over Ear Headphon | Leaf Bass X414 Headphone, AI Sound App, 50H Playti | Leaf Buds X334 True Wireless in Ear Earbuds Ai Sou | Leaf Sonic IEM Wired Earphones with Dual Dynamic D | Leaf Pods X1 Wireless Earbuds with 45dB Hybrid ANC | Leaf Buds X514 True Wireless ANC in Ear Earbuds wi | Leaf Buds X101 True Wireless in Ear Earbuds AI Sou | Leaf Buds X121 True Wireless Earbuds with Leaf AI 
+Headphones Brands 'JLab': 16 of 16 fit, 0 show no value
+Headphones Brands 'Lenovo': 16 of 16 fit, 0 show no value
+Headphones Brands 'SteelSeries': 14 of 16 fit, 0 show no value; do not fit: Steel Series Arctis GameBuds for PlayStation/PC/Sw | Steel Series 61277 Spectrum 4H Special Edition Hea
+Headphones Brands 'Focal': 16 of 16 fit, 0 show no value
+Headphones Brands 'SpinBot': 7 of 7 fit, 0 show no value

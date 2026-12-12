@@ -1,0 +1,24 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 22 on the page, using 22
+Mobile Brands 'Samsung': 16 of 16 fit, 0 show no value
+Mobile Brands 'realme': 16 of 16 fit, 0 show no value
+Mobile Brands 'OnePlus': 16 of 16 fit, 0 show no value
+Mobile Brands 'Apple': 16 of 16 fit, 0 show no value
+Mobile Brands 'OPPO': 16 of 16 fit, 0 show no value
+Mobile Brands 'Xiaomi': 16 of 16 fit, 0 show no value
+Mobile Brands 'Motorola': 16 of 16 fit, 0 show no value
+Mobile Brands 'Nokia': 16 of 16 fit, 0 show no value
+Mobile Brands 'Tecno': 11 of 12 fit, 0 show no value; do not fit: Spark 50 5G (Champagne Gold, 6GB+128GB) | 6500mAh 
+Mobile Brands 'vivo': 16 of 16 fit, 0 show no value
+Mobile Brands 'Infinix': 16 of 16 fit, 0 show no value
+Mobile Brands 'Google': 16 of 16 fit, 0 show no value
+Mobile Brands 'Redmi': 15 of 16 fit, 0 show no value; do not fit: Radmi Note 14 Pro+ 5G (Spectre Blue, 8GB RAM+ 256G
+Mobile Brands 'POCO': 16 of 16 fit, 0 show no value
+Mobile Brands 'Micromax': 8 of 8 fit, 0 show no value
+Mobile Brands 'Nothing': 16 of 16 fit, 0 show no value
+Mobile Brands 'Lava': 16 of 16 fit, 0 show no value
+Mobile Brands 'IKALL': 16 of 16 fit, 0 show no value
+Mobile Brands 'KECHAODA': 16 of 16 fit, 0 show no value
+Mobile Brands 'Snexian': 16 of 16 fit, 0 show no value
+Mobile Brands 'Acer': 16 of 16 fit, 0 show no value
+Mobile Brands 'PHILIPS': 16 of 16 fit, 0 show no value

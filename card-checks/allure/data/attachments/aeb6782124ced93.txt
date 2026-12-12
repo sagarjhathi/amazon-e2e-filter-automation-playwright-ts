@@ -1,0 +1,10 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 8 on the page, using 8
+Tablet Brands 'Samsung': 16 of 16 fit, 0 show no value
+Tablet Brands 'Apple': 16 of 16 fit, 0 show no value
+Tablet Brands 'Lenovo': 16 of 16 fit, 0 show no value
+Tablet Brands 'Acer': 16 of 16 fit, 0 show no value
+Tablet Brands 'Redmi': 6 of 6 fit, 0 show no value
+Tablet Brands 'IKALL': 14 of 14 fit, 0 show no value
+Tablet Brands 'DOMO': 15 of 15 fit, 0 show no value
+Tablet Brands 'reMarkable': 5 of 5 fit, 0 show no value

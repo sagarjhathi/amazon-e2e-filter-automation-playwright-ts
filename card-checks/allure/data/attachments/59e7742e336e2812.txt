@@ -1,0 +1,30 @@
+2026-12-12 11:06:00.541 INFO  [Test] Started 'Tablet: Customer Reviews filter, checked on the cards' (project: chromium, worker 2)
+
+2026-12-12 11:06:00.590 INFO  [CardChecks] ============ RULE: Tablet Customer Reviews: every option is applied; the card's rating is at least the option's stars; every judged card must fit ============
+
+2026-12-12 11:06:00.590 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-12 11:06:00.590 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:06:02.324 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:06:06.852 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-12 11:06:11.679 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=3IZ16PY37HD3L&sprefix=tablet%2Caps%2C235 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-12 11:06:17.349 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-12 11:06:17.350 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-12 11:06:17.451 INFO  [GenericUtility] In the left navigation: 'Customer Reviews'
+2026-12-12 11:06:18.000 INFO  [GenericUtility] 'Customer Reviews': the options settled at 1 option(s)
+2026-12-12 11:06:18.038 INFO  [CardFilterFlows] 'Customer Reviews' options on the page: [4 Stars & Up]
+2026-12-12 11:06:18.038 INFO  [RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+
+2026-12-12 11:06:18.038 INFO  [CardFilterFlows] ============ FILTER 'Customer Reviews': checking 1 of 1 option(s) ============
+
+2026-12-12 11:06:18.038 INFO  [CardFilterFlows] ============ OPTION '4 Stars & Up' (1 of 1) ============
+2026-12-12 11:06:18.038 INFO  [CardFilterFlows] Clicking '4 Stars & Up'
+2026-12-12 11:06:19.977 INFO  [CardFilterFlows] '4 Stars & Up' applied after 1939 ms: the "Clear" link of the filter shows
+2026-12-12 11:06:21.001 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:06:21.857 INFO  [CardFilterFlows] '4 Stars & Up': read 16 card(s): 16 with a price, 16 with a rating, 14 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:06:21.881 INFO  [CardFilterFlows] Clicking "Clear" to remove '4 Stars & Up'
+2026-12-12 11:06:23.611 INFO  [CardFilterFlows] '4 Stars & Up' cleared
+
+2026-12-12 11:06:23.611 INFO  [CardFilterFlows] ============ FILTER 'Customer Reviews' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-12 11:06:23.611 INFO  [CardChecks] Saved what was read to collected/Tablet__Customer_Reviews.json
+2026-12-12 11:06:23.612 INFO  [CardChecks] CHECK Tablet Customer Reviews '4 Stars & Up': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:06:23.614 INFO  [Test] Finished 'Tablet: Customer Reviews filter, checked on the cards': passed (expected passed) in 23073 ms

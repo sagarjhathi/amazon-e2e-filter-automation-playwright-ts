@@ -1,0 +1,14 @@
+2026-12-12 11:08:06.505 INFO  [Test] Started 'Tablet: price, M.R.P. and printed discount of each card agree' (project: chromium, worker 3)
+
+2026-12-12 11:08:06.583 INFO  [CardChecks] ============ RULE: Tablet card self-check: (M.R.P. - price) / M.R.P. rounds to the printed discount; every judged card must fit ============
+
+2026-12-12 11:08:06.583 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-12 11:08:06.583 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:08:08.337 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:08:12.871 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-12 11:08:18.132 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-12 11:08:19.252 INFO  [CardChecks] Saved what was read to collected/Tablet__Card_self-check.json
+2026-12-12 11:08:19.253 INFO  [CardChecks] CHECK Tablet card self-check: 14 of 16 judged fit (needs at least 1), 2 show no value (counted as not fitting)
+2026-12-12 11:08:19.253 WARN  [CardChecks] Tablet card self-check: do not fit: OnePlus, Pad Go 2, 12.1 inch (30.73 CM), [the card does not show all of price, M.R.P. and printed discount] | DOMO Slate SL39 4G Tablet PC,10.1 inch T [the card does not show all of price, M.R.P. and printed discount]
+2026-12-12 11:08:19.337 INFO  [Test] Finished 'Tablet: price, M.R.P. and printed discount of each card agree': failed (expected passed) in 12750 ms
+2026-12-12 11:08:19.337 ERROR [Test] Failure: Error: Tablet card self-check: the share that fits must be at least 1. Not fitting: OnePlus, Pad Go 2, 12.1 inch (30.73 CM), [the card does not show all of price, M.R.P. and printed discount] | DOMO Slate SL39 4G Tablet PC,10.1 inch T [the card does not show all of price, M.R.P. and printed discount] |  | expect(received).toBeGreaterThanOrEqual(expected)

@@ -1,0 +1,7 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+Tablet Price 'Up to ₹1,400': 15 of 15 fit, 0 show no value
+Tablet Price '₹1,400 - ₹8,700': 15 of 15 fit, 0 show no value
+Tablet Price '₹8,700 - ₹17,500': 15 of 15 fit, 0 show no value
+Tablet Price '₹17,500 - ₹33,500': 16 of 16 fit, 0 show no value
+Tablet Price 'Over ₹33,500': 16 of 16 fit, 0 show no value

@@ -1,0 +1,278 @@
+2026-12-12 11:02:30.603 INFO  [Test] Started 'Headphones: Seller filter, checked on the product pages' (project: chromium, worker 1)
+
+2026-12-12 11:02:30.643 INFO  [CardChecks] ============ RULE: Headphones Seller: each option is applied; the product must be sold by that seller in the buy box or in another offer (reported, not failed) ============
+
+2026-12-12 11:02:30.643 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-12 11:02:30.643 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:02:32.462 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:02:37.032 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-12 11:02:42.023 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Headphones)
+2026-12-12 11:02:42.306 INFO  [GenericUtility] In the left navigation: 'Seller'
+2026-12-12 11:02:42.881 INFO  [GenericUtility] 'Seller': the options settled at 2 option(s)
+2026-12-12 11:02:46.154 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:02:46.182 INFO  [CardFilterFlows] 'Seller' options on the page: [Raghav enterprise | SHOPSNOW | Clicktech Retail Private Ltd | STS Shop | Cart World | BuyGlobal_Store | Infinitikart]
+2026-12-12 11:02:46.182 INFO  [RunConfig] Filter options (cron run): limit all, 7 on the page, using 7
+
+2026-12-12 11:02:46.182 INFO  [CardFilterFlows] ============ FILTER 'Seller': checking 7 of 7 option(s) ============
+
+2026-12-12 11:02:46.182 INFO  [CardFilterFlows] ============ OPTION 'Raghav enterprise' (1 of 7) ============
+2026-12-12 11:02:46.182 INFO  [CardFilterFlows] Clicking 'Raghav enterprise'
+2026-12-12 11:02:53.359 INFO  [CardFilterFlows] 'Seller': expanded the list (7 to 2 option(s))
+2026-12-12 11:02:55.110 INFO  [CardFilterFlows] 'Raghav enterprise' applied after 8928 ms: the "Clear" link of the filter shows
+2026-12-12 11:02:56.139 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:02:57.048 INFO  [CardFilterFlows] 'Raghav enterprise': read 16 card(s): 16 with a price, 8 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:02:57.062 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Raghav enterprise'
+2026-12-12 11:02:58.714 INFO  [CardFilterFlows] 'Raghav enterprise' cleared
+
+2026-12-12 11:02:58.714 INFO  [CardFilterFlows] ============ OPTION 'SHOPSNOW' (2 of 7) ============
+2026-12-12 11:02:58.714 INFO  [CardFilterFlows] Clicking 'SHOPSNOW'
+2026-12-12 11:03:01.954 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:03:03.753 INFO  [CardFilterFlows] 'SHOPSNOW' applied after 5039 ms: the "Clear" link of the filter shows
+2026-12-12 11:03:04.784 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:03:05.428 INFO  [CardFilterFlows] 'SHOPSNOW': read 16 card(s): 16 with a price, 0 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:03:05.439 INFO  [CardFilterFlows] Clicking "Clear" to remove 'SHOPSNOW'
+2026-12-12 11:03:07.083 INFO  [CardFilterFlows] 'SHOPSNOW' cleared
+
+2026-12-12 11:03:07.083 INFO  [CardFilterFlows] ============ OPTION 'Clicktech Retail Private Ltd' (3 of 7) ============
+2026-12-12 11:03:07.083 INFO  [CardFilterFlows] Clicking 'Clicktech Retail Private Ltd'
+2026-12-12 11:03:10.404 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:03:12.203 INFO  [CardFilterFlows] 'Clicktech Retail Private Ltd' applied after 5120 ms: the "Clear" link of the filter shows
+2026-12-12 11:03:13.230 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:03:13.971 INFO  [CardFilterFlows] 'Clicktech Retail Private Ltd': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:03:13.989 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Clicktech Retail Private Ltd'
+2026-12-12 11:03:15.728 INFO  [CardFilterFlows] 'Clicktech Retail Private Ltd' cleared
+
+2026-12-12 11:03:15.728 INFO  [CardFilterFlows] ============ OPTION 'STS Shop' (4 of 7) ============
+2026-12-12 11:03:15.728 INFO  [CardFilterFlows] Clicking 'STS Shop'
+2026-12-12 11:03:19.240 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:03:21.061 INFO  [CardFilterFlows] 'STS Shop' applied after 5333 ms: the "Clear" link of the filter shows
+2026-12-12 11:03:22.084 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:03:22.841 INFO  [CardFilterFlows] 'STS Shop': read 16 card(s): 16 with a price, 16 with a rating, 0 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:03:22.858 INFO  [CardFilterFlows] Clicking "Clear" to remove 'STS Shop'
+2026-12-12 11:03:24.512 INFO  [CardFilterFlows] 'STS Shop' cleared
+
+2026-12-12 11:03:24.513 INFO  [CardFilterFlows] ============ OPTION 'Cart World' (5 of 7) ============
+2026-12-12 11:03:24.513 INFO  [CardFilterFlows] Clicking 'Cart World'
+2026-12-12 11:03:27.636 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:03:29.499 INFO  [CardFilterFlows] 'Cart World' applied after 4986 ms: the "Clear" link of the filter shows
+2026-12-12 11:03:30.524 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:03:31.165 INFO  [CardFilterFlows] 'Cart World': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:03:31.174 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Cart World'
+2026-12-12 11:03:32.836 INFO  [CardFilterFlows] 'Cart World' cleared
+
+2026-12-12 11:03:32.836 INFO  [CardFilterFlows] ============ OPTION 'BuyGlobal_Store' (6 of 7) ============
+2026-12-12 11:03:32.837 INFO  [CardFilterFlows] Clicking 'BuyGlobal_Store'
+2026-12-12 11:03:36.119 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:03:38.460 INFO  [CardFilterFlows] 'BuyGlobal_Store' applied after 5623 ms: the "Clear" link of the filter shows
+2026-12-12 11:03:39.482 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:03:40.056 INFO  [CardFilterFlows] 'BuyGlobal_Store': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:03:40.071 INFO  [CardFilterFlows] Clicking "Clear" to remove 'BuyGlobal_Store'
+2026-12-12 11:03:41.796 INFO  [CardFilterFlows] 'BuyGlobal_Store' cleared
+
+2026-12-12 11:03:41.796 INFO  [CardFilterFlows] ============ OPTION 'Infinitikart' (7 of 7) ============
+2026-12-12 11:03:41.796 INFO  [CardFilterFlows] Clicking 'Infinitikart'
+2026-12-12 11:03:44.752 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-12 11:03:46.566 INFO  [CardFilterFlows] 'Infinitikart' applied after 4770 ms: the "Clear" link of the filter shows
+2026-12-12 11:03:47.589 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:03:48.338 INFO  [CardFilterFlows] 'Infinitikart': read 16 card(s): 16 with a price, 16 with a rating, 0 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:03:48.349 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Infinitikart'
+2026-12-12 11:03:50.022 INFO  [CardFilterFlows] 'Infinitikart' cleared
+
+2026-12-12 11:03:50.023 INFO  [CardFilterFlows] ============ FILTER 'Seller' DONE: 7 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-12 11:03:50.026 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:03:50.026 INFO  [ProductPageFlows] Product 1 of 5: B0GP6XKSF7 'HD Sound with High Bass Headphone for Lenovo Tab 7 Essential In-Ear He'
+2026-12-12 11:03:53.518 INFO  [ProductPageFlows] Product B0GP6XKSF7: the page loaded (amazon.in/dp/B0GP6XKSF7)
+2026-12-12 11:03:53.523 INFO  [ProductPageFlows] Product B0GP6XKSF7: it is a product page (its title is there); reading it
+2026-12-12 11:03:53.546 INFO  [ProductPageFlows] Product B0GP6XKSF7: buy box seller 'Raghav enterprise', offers' sellers []
+2026-12-12 11:03:55.571 INFO  [ProductPageFlows] Product 2 of 5: B0GSVHBMMZ 'Wireless Ear Buds X550 for Samsung S24 5G Earphones Cinematic Spatial '
+2026-12-12 11:03:59.114 INFO  [ProductPageFlows] Product B0GSVHBMMZ: the page loaded (amazon.in/dp/B0GSVHBMMZ)
+2026-12-12 11:03:59.118 INFO  [ProductPageFlows] Product B0GSVHBMMZ: it is a product page (its title is there); reading it
+2026-12-12 11:03:59.143 INFO  [ProductPageFlows] Product B0GSVHBMMZ: buy box seller 'Raghav enterprise', offers' sellers []
+2026-12-12 11:04:01.168 INFO  [ProductPageFlows] Product 3 of 5: B0GSVM971Q 'Wireless Ear Buds X550 for Samsung M53 5G Earphones Cinematic Spatial '
+2026-12-12 11:04:04.645 INFO  [ProductPageFlows] Product B0GSVM971Q: the page loaded (amazon.in/dp/B0GSVM971Q)
+2026-12-12 11:04:04.650 INFO  [ProductPageFlows] Product B0GSVM971Q: it is a product page (its title is there); reading it
+2026-12-12 11:04:04.669 INFO  [ProductPageFlows] Product B0GSVM971Q: buy box seller 'Raghav enterprise', offers' sellers []
+2026-12-12 11:04:06.683 INFO  [ProductPageFlows] Product 4 of 5: B0FCNQTMKG 'HD Sound with High Bass Headphone for Samsung Galaxy A50, A50s, A51, A'
+2026-12-12 11:04:10.524 INFO  [ProductPageFlows] Product B0FCNQTMKG: the page loaded (amazon.in/dp/B0FCNQTMKG)
+2026-12-12 11:04:10.541 INFO  [ProductPageFlows] Product B0FCNQTMKG: it is a product page (its title is there); reading it
+2026-12-12 11:04:10.578 INFO  [ProductPageFlows] Product B0FCNQTMKG: buy box seller 'Raghav enterprise', offers' sellers []
+2026-12-12 11:04:12.590 INFO  [ProductPageFlows] Product 5 of 5: B0FMFBK7SQ 'Earphones for Sony Ericsson Mix Walkman in-Ear Headphones with Mic, Su'
+2026-12-12 11:04:16.503 INFO  [ProductPageFlows] Product B0FMFBK7SQ: the page loaded (amazon.in/dp/B0FMFBK7SQ?th=1)
+2026-12-12 11:04:16.507 INFO  [ProductPageFlows] Product B0FMFBK7SQ: it is a product page (its title is there); reading it
+2026-12-12 11:04:16.527 INFO  [ProductPageFlows] Product B0FMFBK7SQ: buy box seller 'Raghav enterprise', offers' sellers []
+2026-12-12 11:04:18.541 INFO  [CardChecks] CHECK Headphones Seller 'Raghav enterprise': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+
+2026-12-12 11:04:18.541 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:04:18.541 INFO  [ProductPageFlows] Product 1 of 5: B0CF5WTB66 'Earphones for Xiaomi Mi 8 Lite Earphone Original Like Wired Stereo Dee'
+2026-12-12 11:04:22.037 INFO  [ProductPageFlows] Product B0CF5WTB66: the page loaded (amazon.in/dp/B0CF5WTB66)
+2026-12-12 11:04:22.042 INFO  [ProductPageFlows] Product B0CF5WTB66: it is a product page (its title is there); reading it
+2026-12-12 11:04:22.062 INFO  [ProductPageFlows] Product B0CF5WTB66: buy box seller 'SHOPSNOW', offers' sellers []
+2026-12-12 11:04:24.075 INFO  [ProductPageFlows] Product 2 of 5: B0GVMX41DW 'Earbuds for Moto E9 Plus/E 9 Plus Earbuds Original Like True Wireless '
+2026-12-12 11:04:27.537 INFO  [ProductPageFlows] Product B0GVMX41DW: the page loaded (amazon.in/dp/B0GVMX41DW)
+2026-12-12 11:04:27.540 INFO  [ProductPageFlows] Product B0GVMX41DW: it is a product page (its title is there); reading it
+2026-12-12 11:04:27.560 INFO  [ProductPageFlows] Product B0GVMX41DW: buy box seller 'SHOPSNOW', offers' sellers []
+2026-12-12 11:04:29.574 INFO  [ProductPageFlows] Product 3 of 5: B0CF5SRKS2 'Earphones for Xiaomi Redmi Note 11 Pro+ Earphone Original Like Wired S'
+2026-12-12 11:04:33.121 INFO  [ProductPageFlows] Product B0CF5SRKS2: the page loaded (amazon.in/dp/B0CF5SRKS2)
+2026-12-12 11:04:33.126 INFO  [ProductPageFlows] Product B0CF5SRKS2: it is a product page (its title is there); reading it
+2026-12-12 11:04:33.150 INFO  [ProductPageFlows] Product B0CF5SRKS2: buy box seller 'SHOPSNOW', offers' sellers []
+2026-12-12 11:04:35.165 INFO  [ProductPageFlows] Product 4 of 5: B0GZ7NGQPB 'Earbuds for One-Plus Z Mobile Earbuds with Mic 2r, 12.4mm Drivers, Pla'
+2026-12-12 11:04:38.716 INFO  [ProductPageFlows] Product B0GZ7NGQPB: the page loaded (amazon.in/dp/B0GZ7NGQPB)
+2026-12-12 11:04:38.722 INFO  [ProductPageFlows] Product B0GZ7NGQPB: it is a product page (its title is there); reading it
+2026-12-12 11:04:38.745 INFO  [ProductPageFlows] Product B0GZ7NGQPB: buy box seller 'SHOPSNOW', offers' sellers []
+2026-12-12 11:04:40.757 INFO  [ProductPageFlows] Product 5 of 5: B0GZBB9V4S 'Bluetooth Earphones for Sony Xperia 1 / Xperia1 Wireless Single Ear Bl'
+2026-12-12 11:04:44.189 INFO  [ProductPageFlows] Product B0GZBB9V4S: the page loaded (amazon.in/dp/B0GZBB9V4S)
+2026-12-12 11:04:44.193 INFO  [ProductPageFlows] Product B0GZBB9V4S: it is a product page (its title is there); reading it
+2026-12-12 11:04:44.214 INFO  [ProductPageFlows] Product B0GZBB9V4S: buy box seller 'SHOPSNOW', offers' sellers []
+2026-12-12 11:04:46.227 INFO  [CardChecks] CHECK Headphones Seller 'SHOPSNOW': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+
+2026-12-12 11:04:46.227 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:04:46.227 INFO  [ProductPageFlows] Product 1 of 5: B0HK7SFX5X 'ZEBRONICS Thunder Neo (2026 Upgrade) Wireless Headphone, BT v6.0, True'
+2026-12-12 11:04:50.088 INFO  [ProductPageFlows] Product B0HK7SFX5X: the page loaded (amazon.in/dp/B0HK7SFX5X?th=1)
+2026-12-12 11:04:50.096 INFO  [ProductPageFlows] Product B0HK7SFX5X: it is a product page (its title is there); reading it
+2026-12-12 11:04:50.118 INFO  [ProductPageFlows] Product B0HK7SFX5X: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-12 11:04:52.132 INFO  [ProductPageFlows] Product 2 of 5: B0H6XM41XB 'PHILIPS TAH4050 Wireless Bluetooth Headphones with Mic, 40mm Dynamic D'
+2026-12-12 11:04:55.928 INFO  [ProductPageFlows] Product B0H6XM41XB: the page loaded (amazon.in/dp/B0H6XM41XB?th=1)
+2026-12-12 11:04:55.933 INFO  [ProductPageFlows] Product B0H6XM41XB: it is a product page (its title is there); reading it
+2026-12-12 11:04:55.955 INFO  [ProductPageFlows] Product B0H6XM41XB: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-12 11:04:57.968 INFO  [ProductPageFlows] Product 3 of 5: B0H1MV5JWS 'boAt New Launch Rockerz 421 Gen2 Headphones (Black Sabre)'
+2026-12-12 11:05:01.711 INFO  [ProductPageFlows] Product B0H1MV5JWS: the page loaded (amazon.in/dp/B0H1MV5JWS?th=1)
+2026-12-12 11:05:01.715 INFO  [ProductPageFlows] Product B0H1MV5JWS: it is a product page (its title is there); reading it
+2026-12-12 11:05:01.736 INFO  [ProductPageFlows] Product B0H1MV5JWS: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-12 11:05:03.752 INFO  [ProductPageFlows] Product 4 of 5: B0B1PXM75C 'Noise Two Wireless On Ear Headphones with 50 Hours Playtime, Low Laten'
+2026-12-12 11:05:07.843 INFO  [ProductPageFlows] Product B0B1PXM75C: the page loaded (amazon.in/dp/B0B1PXM75C?th=1)
+2026-12-12 11:05:07.852 INFO  [ProductPageFlows] Product B0B1PXM75C: it is a product page (its title is there); reading it
+2026-12-12 11:05:07.885 INFO  [ProductPageFlows] Product B0B1PXM75C: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-12 11:05:09.905 INFO  [ProductPageFlows] Product 5 of 5: B0HKMXV1HX 'boAt New Launch Rockerz Plus 435 Bluetooth Headphones (Starry Night)'
+2026-12-12 11:05:13.810 INFO  [ProductPageFlows] Product B0HKMXV1HX: the page loaded (amazon.in/dp/B0HKMXV1HX?th=1)
+2026-12-12 11:05:13.815 INFO  [ProductPageFlows] Product B0HKMXV1HX: it is a product page (its title is there); reading it
+2026-12-12 11:05:13.839 INFO  [ProductPageFlows] Product B0HKMXV1HX: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-12 11:05:15.856 INFO  [CardChecks] CHECK Headphones Seller 'Clicktech Retail Private Ltd': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+
+2026-12-12 11:05:15.856 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:05:15.856 INFO  [ProductPageFlows] Product 1 of 5: B08K494PX3 'iClever BTH13 Bluetooth Kids Headphones with Mic, Over Ear Headphone W'
+2026-12-12 11:05:18.945 INFO  [ProductPageFlows] Product B08K494PX3: the page loaded (amazon.in/dp/B08K494PX3?th=1)
+2026-12-12 11:05:18.950 INFO  [ProductPageFlows] Product B08K494PX3: it is a product page (its title is there); reading it
+2026-12-12 11:05:18.973 INFO  [ProductPageFlows] Product B08K494PX3: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:05:24.122 INFO  [ProductPageFlows] Product B08K494PX3: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-12 11:05:24.123 INFO  [ProductPageFlows] Product B08K494PX3: buy box seller 'Tribit India', offers' sellers [Tribit India, Global Klamp, STS Shop]
+2026-12-12 11:05:26.138 INFO  [ProductPageFlows] Product 2 of 5: B0B7MHMG1B 'OneOdio A70 Bluetooth Over Ear Wireless Headphones with 72H Playtime, '
+2026-12-12 11:05:29.394 INFO  [ProductPageFlows] Product B0B7MHMG1B: the page loaded (amazon.in/dp/B0B7MHMG1B?th=1)
+2026-12-12 11:05:29.400 INFO  [ProductPageFlows] Product B0B7MHMG1B: it is a product page (its title is there); reading it
+2026-12-12 11:05:29.436 INFO  [ProductPageFlows] Product B0B7MHMG1B: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:05:34.658 INFO  [ProductPageFlows] Product B0B7MHMG1B: the offers panel lists 6 offer(s) from 4 seller(s)
+2026-12-12 11:05:34.658 INFO  [ProductPageFlows] Product B0B7MHMG1B: buy box seller 'OneOdio', offers' sellers [OneOdio, # Global Hub, Global Klamp, STS Shop]
+2026-12-12 11:05:36.686 INFO  [ProductPageFlows] Product 3 of 5: B0895PBJCQ 'iClever BTH12 Kids Bluetooth Headphones,Colorful LED Lights Kids Headp'
+2026-12-12 11:05:39.845 INFO  [ProductPageFlows] Product B0895PBJCQ: the page loaded (amazon.in/dp/B0895PBJCQ?th=1)
+2026-12-12 11:05:39.849 INFO  [ProductPageFlows] Product B0895PBJCQ: it is a product page (its title is there); reading it
+2026-12-12 11:05:39.871 INFO  [ProductPageFlows] Product B0895PBJCQ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:05:45.025 INFO  [ProductPageFlows] Product B0895PBJCQ: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-12 11:05:45.025 INFO  [ProductPageFlows] Product B0895PBJCQ: buy box seller 'Tribit India', offers' sellers [Tribit India, # Global Hub, STS Shop, BuyGlobal_Store, Tokyo Delhi Bazaar]
+2026-12-12 11:05:47.046 INFO  [ProductPageFlows] Product 4 of 5: B0DBVMF3R9 'Retro Over-Ear Headphone,Lightweight Earphones Headphone,Cassette Head'
+2026-12-12 11:05:49.927 INFO  [ProductPageFlows] Product B0DBVMF3R9: the page loaded (amazon.in/dp/B0DBVMF3R9)
+2026-12-12 11:05:49.932 INFO  [ProductPageFlows] Product B0DBVMF3R9: it is a product page (its title is there); reading it
+2026-12-12 11:05:49.960 INFO  [ProductPageFlows] Product B0DBVMF3R9: buy box seller 'STS Shop', offers' sellers []
+2026-12-12 11:05:51.976 INFO  [ProductPageFlows] Product 5 of 5: B00007056H 'Koss Ktxpro1 Titanium Portable Headphones With Volume Control,on-ear,W'
+2026-12-12 11:05:54.917 INFO  [ProductPageFlows] Product B00007056H: the page loaded (amazon.in/dp/B00007056H)
+2026-12-12 11:05:54.927 INFO  [ProductPageFlows] Product B00007056H: it is a product page (its title is there); reading it
+2026-12-12 11:05:54.976 INFO  [ProductPageFlows] Product B00007056H: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:06:00.145 INFO  [ProductPageFlows] Product B00007056H: the offers panel lists 10 offer(s) from 9 seller(s)
+2026-12-12 11:06:00.145 INFO  [ProductPageFlows] Product B00007056H: buy box seller 'Global Klamp', offers' sellers [Global Klamp, Amaze+Deals, Atlantic Basket, TheGlobalGenie, USA Warehouse., Overseas_shop, STS Shop, Infinitikart, RETAIL IMPAX]
+2026-12-12 11:06:02.164 INFO  [CardChecks] CHECK Headphones Seller 'STS Shop': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+
+2026-12-12 11:06:02.165 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:06:02.165 INFO  [ProductPageFlows] Product 1 of 5: B09NNBBY8F 'Uliptz Wireless Bluetooth Headphones, 65H Playtime, 6 EQ Sound Modes, '
+2026-12-12 11:06:05.212 INFO  [ProductPageFlows] Product B09NNBBY8F: the page loaded (amazon.in/dp/B09NNBBY8F)
+2026-12-12 11:06:05.217 INFO  [ProductPageFlows] Product B09NNBBY8F: it is a product page (its title is there); reading it
+2026-12-12 11:06:05.240 INFO  [ProductPageFlows] Product B09NNBBY8F: buy box seller 'Cart World', offers' sellers []
+2026-12-12 11:06:07.253 INFO  [ProductPageFlows] Product 2 of 5: B0BMLXSNG8 'Wireless Bluetooth Headphones Over Ear 65H Playtime HiFi Stereo Headse'
+2026-12-12 11:06:10.757 INFO  [ProductPageFlows] Product B0BMLXSNG8: the page loaded (amazon.in/dp/B0BMLXSNG8?th=1)
+2026-12-12 11:06:10.761 INFO  [ProductPageFlows] Product B0BMLXSNG8: it is a product page (its title is there); reading it
+2026-12-12 11:06:10.782 INFO  [ProductPageFlows] Product B0BMLXSNG8: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:06:18.474 INFO  [ProductPageFlows] Product B0BMLXSNG8: the offers panel lists 17 offer(s) from 15 seller(s)
+2026-12-12 11:06:18.474 INFO  [ProductPageFlows] Product B0BMLXSNG8: buy box seller '# Global Hub', offers' sellers [# Global Hub, Cart World, SKSB IMPORT, GLOBAL MART⭐⭐⭐⭐⭐, Atlantic Basket, BDS Shop Hub, ANJANEYA MART, Orbit Deals, STS Shop, Infinitikart, ABKAN TRADERS, SAAMS Stores, beautyglobe, Click2USA, Violet US store]
+2026-12-12 11:06:20.489 INFO  [ProductPageFlows] Product 3 of 5: B0B2X2LPGH 'Audio-Technica ATH-AWKT Over-Ear Headphones with Kokutan (Striped Ebon'
+2026-12-12 11:06:23.211 INFO  [ProductPageFlows] Product B0B2X2LPGH: the page loaded (amazon.in/dp/B0B2X2LPGH)
+2026-12-12 11:06:23.216 INFO  [ProductPageFlows] Product B0B2X2LPGH: it is a product page (its title is there); reading it
+2026-12-12 11:06:23.236 INFO  [ProductPageFlows] Product B0B2X2LPGH: buy box seller 'Cart World', offers' sellers []
+2026-12-12 11:06:25.248 INFO  [ProductPageFlows] Product 4 of 5: B0CRRRFZN5 'Orange Retro Over-Ear Headphones,Wired Stereo Headphones,Headphone,Lig'
+2026-12-12 11:06:28.254 INFO  [ProductPageFlows] Product B0CRRRFZN5: the page loaded (amazon.in/dp/B0CRRRFZN5)
+2026-12-12 11:06:28.259 INFO  [ProductPageFlows] Product B0CRRRFZN5: it is a product page (its title is there); reading it
+2026-12-12 11:06:28.288 INFO  [ProductPageFlows] Product B0CRRRFZN5: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:06:35.961 INFO  [ProductPageFlows] Product B0CRRRFZN5: the offers panel lists 19 offer(s) from 17 seller(s)
+2026-12-12 11:06:35.961 INFO  [ProductPageFlows] Product B0CRRRFZN5: buy box seller 'Global Klamp', offers' sellers [Global Klamp, STS Shop, Trendora Global, ABKAN TRADERS, Panchglories, BUY CRAVINGS, Round2Earth, BDS Shop Hub, WISHMASTER, Cart2Globe, BENEDICTIONS IN, BENIE STORE, Orbit Deals, SMART GLOBAL SERVICES, Cart World, TAAG, Violet US store]
+2026-12-12 11:06:37.979 INFO  [ProductPageFlows] Product 5 of 5: B0DG2FFW44 'Audio-Technica ATH-M20x W Over Ear Headphones | Professional Studio Wi'
+2026-12-12 11:06:42.161 INFO  [ProductPageFlows] Product B0DG2FFW44: the page loaded (amazon.in/dp/B0DG2FFW44?th=1)
+2026-12-12 11:06:42.166 INFO  [ProductPageFlows] Product B0DG2FFW44: it is a product page (its title is there); reading it
+2026-12-12 11:06:42.196 INFO  [ProductPageFlows] Product B0DG2FFW44: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:06:47.474 INFO  [ProductPageFlows] Product B0DG2FFW44: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-12 11:06:47.474 INFO  [ProductPageFlows] Product B0DG2FFW44: buy box seller 'Cocoblu Retail', offers' sellers [Cocoblu Retail, AVES Stores, # Global Hub, TheGlobalGenie, Cart World]
+2026-12-12 11:06:49.490 INFO  [CardChecks] CHECK Headphones Seller 'Cart World': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+
+2026-12-12 11:06:49.490 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:06:49.490 INFO  [ProductPageFlows] Product 1 of 5: B00ENMK1DW 'PHILIPS SHP9500 Over-Ear Headphones, HiFi Stereo, 50mm Neodymium Drive'
+2026-12-12 11:06:52.312 INFO  [ProductPageFlows] Product B00ENMK1DW: the page loaded (amazon.in/dp/B00ENMK1DW?th=1)
+2026-12-12 11:06:52.319 INFO  [ProductPageFlows] Product B00ENMK1DW: it is a product page (its title is there); reading it
+2026-12-12 11:06:52.345 INFO  [ProductPageFlows] Product B00ENMK1DW: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:06:57.523 INFO  [ProductPageFlows] Product B00ENMK1DW: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-12 11:06:57.524 INFO  [ProductPageFlows] Product B00ENMK1DW: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, BuyGlobal_Store, Violet US store]
+2026-12-12 11:06:59.546 INFO  [ProductPageFlows] Product 2 of 5: B006T9ZKAQ 'Koss Kph7V Portable On-Ear Headphones (Black) With Adjustable Headband'
+2026-12-12 11:07:03.608 INFO  [ProductPageFlows] Product B006T9ZKAQ: the page loaded (amazon.in/dp/B006T9ZKAQ?th=1)
+2026-12-12 11:07:03.615 INFO  [ProductPageFlows] Product B006T9ZKAQ: it is a product page (its title is there); reading it
+2026-12-12 11:07:03.646 INFO  [ProductPageFlows] Product B006T9ZKAQ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:07:11.665 INFO  [ProductPageFlows] Product B006T9ZKAQ: the offers panel lists 13 offer(s) from 12 seller(s)
+2026-12-12 11:07:11.665 INFO  [ProductPageFlows] Product B006T9ZKAQ: buy box seller 'Global Klamp', offers' sellers [Global Klamp, SKSB IMPORT, TheGlobalGenie, Global Choice India, USA Warehouse., Atlantic Basket, RETAIL IMPAX, Overseas_shop, Global Delivered India, # Global Hub, AR US store, BuyGlobal_Store]
+2026-12-12 11:07:13.683 INFO  [ProductPageFlows] Product 3 of 5: B0895PBJCQ 'iClever BTH12 Kids Bluetooth Headphones,Colorful LED Lights Kids Headp'
+2026-12-12 11:07:17.749 INFO  [ProductPageFlows] Product B0895PBJCQ: the page loaded (amazon.in/dp/B0895PBJCQ?th=1)
+2026-12-12 11:07:17.767 INFO  [ProductPageFlows] Product B0895PBJCQ: it is a product page (its title is there); reading it
+2026-12-12 11:07:17.797 INFO  [ProductPageFlows] Product B0895PBJCQ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:07:23.229 INFO  [ProductPageFlows] Product B0895PBJCQ: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-12 11:07:23.229 INFO  [ProductPageFlows] Product B0895PBJCQ: buy box seller 'Tribit India', offers' sellers [Tribit India, # Global Hub, STS Shop, BuyGlobal_Store, Tokyo Delhi Bazaar]
+2026-12-12 11:07:25.252 INFO  [ProductPageFlows] Product 4 of 5: B08K481MVS 'iClever BTH13 Bluetooth Kids Headphones with Mic, Over Ear Headphone W'
+2026-12-12 11:07:29.258 INFO  [ProductPageFlows] Product B08K481MVS: the page loaded (amazon.in/dp/B08K481MVS?th=1)
+2026-12-12 11:07:29.264 INFO  [ProductPageFlows] Product B08K481MVS: it is a product page (its title is there); reading it
+2026-12-12 11:07:29.297 INFO  [ProductPageFlows] Product B08K481MVS: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:07:34.720 INFO  [ProductPageFlows] Product B08K481MVS: the offers panel lists 7 offer(s) from 6 seller(s)
+2026-12-12 11:07:34.720 INFO  [ProductPageFlows] Product B08K481MVS: buy box seller 'Tribit India', offers' sellers [Tribit India, Global Klamp, TheGlobalGenie, STS Shop, Rathand, BuyGlobal_Store]
+2026-12-12 11:07:36.741 INFO  [ProductPageFlows] Product 5 of 5: B0D4823GYZ 'Koss CL/2 Clear Retro 90s Style On-Ear Headphones, Wired Plug'
+2026-12-12 11:07:40.753 INFO  [ProductPageFlows] Product B0D4823GYZ: the page loaded (amazon.in/dp/B0D4823GYZ)
+2026-12-12 11:07:40.759 INFO  [ProductPageFlows] Product B0D4823GYZ: it is a product page (its title is there); reading it
+2026-12-12 11:07:40.785 INFO  [ProductPageFlows] Product B0D4823GYZ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:07:48.678 INFO  [ProductPageFlows] Product B0D4823GYZ: the offers panel lists 13 offer(s) from 12 seller(s)
+2026-12-12 11:07:48.678 INFO  [ProductPageFlows] Product B0D4823GYZ: buy box seller 'STS Shop', offers' sellers [STS Shop, TheGlobalGenie, Infinitikart, Overseas_shop, Round2Earth, # Global Hub, Riddhi Siddhi Import, USA Warehouse., Atlantic Basket, BuyGlobal_Store, AR US store, BENIE STORE]
+2026-12-12 11:07:50.706 INFO  [CardChecks] CHECK Headphones Seller 'BuyGlobal_Store': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+
+2026-12-12 11:07:50.706 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 5 to open, of 16 card(s) given (the limit is 5) ============
+2026-12-12 11:07:50.706 INFO  [ProductPageFlows] Product 1 of 5: B0BCFKG49M 'HyperX Cloud Stinger 2 Core Essential PC Gaming Wired Headset, Lightwe'
+2026-12-12 11:07:54.884 INFO  [ProductPageFlows] Product B0BCFKG49M: the page loaded (amazon.in/dp/B0BCFKG49M?th=1)
+2026-12-12 11:07:54.891 INFO  [ProductPageFlows] Product B0BCFKG49M: it is a product page (its title is there); reading it
+2026-12-12 11:07:54.927 INFO  [ProductPageFlows] Product B0BCFKG49M: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:08:00.288 INFO  [ProductPageFlows] Product B0BCFKG49M: the offers panel lists 5 offer(s) from 4 seller(s)
+2026-12-12 11:08:00.288 INFO  [ProductPageFlows] Product B0BCFKG49M: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, ByteMart©, TradeZoneIndia©, Infinitikart]
+2026-12-12 11:08:02.311 INFO  [ProductPageFlows] Product 2 of 5: B0C3BSZ56D 'HyperX Cloud III Over Ear Wired Gaming Headset, PC, PS5, Xbox Series X'
+2026-12-12 11:08:06.444 INFO  [ProductPageFlows] Product B0C3BSZ56D: the page loaded (amazon.in/dp/B0C3BSZ56D?th=1)
+2026-12-12 11:08:06.455 INFO  [ProductPageFlows] Product B0C3BSZ56D: it is a product page (its title is there); reading it
+2026-12-12 11:08:06.505 INFO  [ProductPageFlows] Product B0C3BSZ56D: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:08:11.874 INFO  [ProductPageFlows] Product B0C3BSZ56D: the offers panel lists 3 offer(s) from 2 seller(s)
+2026-12-12 11:08:11.874 INFO  [ProductPageFlows] Product B0C3BSZ56D: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, Infinitikart]
+2026-12-12 11:08:13.892 INFO  [ProductPageFlows] Product 3 of 5: B0DXQ8X9GT 'HyperX Cloud Jet Smartchoice Dual Wireless Gaming Headset, 2.4GHz dong'
+2026-12-12 11:08:17.819 INFO  [ProductPageFlows] Product B0DXQ8X9GT: the page loaded (amazon.in/dp/B0DXQ8X9GT?th=1)
+2026-12-12 11:08:17.840 INFO  [ProductPageFlows] Product B0DXQ8X9GT: it is a product page (its title is there); reading it
+2026-12-12 11:08:17.969 INFO  [ProductPageFlows] Product B0DXQ8X9GT: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:08:23.319 INFO  [ProductPageFlows] Product B0DXQ8X9GT: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-12 11:08:23.319 INFO  [ProductPageFlows] Product B0DXQ8X9GT: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, Trendora Global, Infinitikart]
+2026-12-12 11:08:25.334 INFO  [ProductPageFlows] Product 4 of 5: B00SAYCXWG 'HyperX Cloud II Smartchoice Wired Gaming Headset for PC, PS5 / PS4. Ac'
+2026-12-12 11:08:29.355 INFO  [ProductPageFlows] Product B00SAYCXWG: the page loaded (amazon.in/dp/B00SAYCXWG?th=1)
+2026-12-12 11:08:29.361 INFO  [ProductPageFlows] Product B00SAYCXWG: it is a product page (its title is there); reading it
+2026-12-12 11:08:29.393 INFO  [ProductPageFlows] Product B00SAYCXWG: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:08:34.723 INFO  [ProductPageFlows] Product B00SAYCXWG: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-12 11:08:34.723 INFO  [ProductPageFlows] Product B00SAYCXWG: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, Trendora Global, Infinitikart]
+2026-12-12 11:08:36.740 INFO  [ProductPageFlows] Product 5 of 5: B00007056H 'Koss Ktxpro1 Titanium Portable Headphones With Volume Control,on-ear,W'
+2026-12-12 11:08:40.693 INFO  [ProductPageFlows] Product B00007056H: the page loaded (amazon.in/dp/B00007056H)
+2026-12-12 11:08:40.703 INFO  [ProductPageFlows] Product B00007056H: it is a product page (its title is there); reading it
+2026-12-12 11:08:40.760 INFO  [ProductPageFlows] Product B00007056H: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-12 11:08:46.129 INFO  [ProductPageFlows] Product B00007056H: the offers panel lists 10 offer(s) from 9 seller(s)
+2026-12-12 11:08:46.129 INFO  [ProductPageFlows] Product B00007056H: buy box seller 'Global Klamp', offers' sellers [Global Klamp, Amaze+Deals, Atlantic Basket, TheGlobalGenie, USA Warehouse., Overseas_shop, STS Shop, Infinitikart, RETAIL IMPAX]
+2026-12-12 11:08:48.143 INFO  [CardChecks] CHECK Headphones Seller 'Infinitikart': 5 of 5 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller (reported, not failed)
+2026-12-12 11:08:48.143 INFO  [CardChecks] Saved what was read to collected/Headphones__Seller_pages.json
+2026-12-12 11:08:48.146 INFO  [Test] Finished 'Headphones: Seller filter, checked on the product pages': passed (expected passed) in 377544 ms

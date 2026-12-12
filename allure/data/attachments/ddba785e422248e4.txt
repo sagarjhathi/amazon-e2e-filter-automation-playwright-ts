@@ -1,0 +1,658 @@
+2026-12-12 10:37:37.922 INFO  [Test] Started 'Mobile: verifyingProcessorSpeedFilterFunctionality ' (project: chromium, attempt 1 of 2, worker 0)
+2026-12-12 10:37:39.683 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 10:37:47.726 INFO  [GenericUtility] In the left navigation: 'Processor Speed'
+2026-12-12 10:37:48.420 INFO  [GenericUtility] 'Processor Speed': the options settled at 5 option(s)
+2026-12-12 10:37:48.420 INFO  [RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+
+2026-12-12 10:37:48.422 INFO  [SharedFilterFlows] ============ FILTER 'Processor Speed': 5 option(s) on the page, checking 5 (url: www.amazon.in/s?k=Mobile, title: 'Amazon.in : Mobile') ============
+2026-12-12 10:37:49.017 INFO  [GenericUtility] 'Processor Speed': the options settled at 5 option(s)
+
+2026-12-12 10:37:49.020 INFO  [SharedFilterFlows] ============ OPTION 1 of 5: 'Less Than 0.99 GHz' ============
+2026-12-12 10:37:50.125 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' clicked; waiting for it to show as selected
+2026-12-12 10:37:50.811 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' APPLIED in 1.8s: it shows as selected
+2026-12-12 10:37:51.330 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:37:51.330 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:37:51.409 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:53.177 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 1: product tab opened
+2026-12-12 10:37:55.088 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 1: product page loaded (www.amazon.in/SIAVANTAGE-Pro-Smartphone-Display-Charging/dp/B0GS97F668/ref=sr_1_1)
+2026-12-12 10:37:55.106 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 1: all 4 sections found after 0.0s
+2026-12-12 10:37:55.291 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 1: text read (characters: title 196, key features 115, about 720, tech details 1611)
+2026-12-12 10:37:55.329 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 1: product tab closed
+2026-12-12 10:37:55.329 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:37:55.407 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:56.495 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 2: product tab opened
+2026-12-12 10:37:58.357 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 2: product page loaded (www.amazon.in/Samsung-Galaxy-Storage-Additional-Exchange/dp/B08ZMT4K7N/ref=sr_1_2)
+2026-12-12 10:37:58.422 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 2: all 4 sections found after 0.1s
+2026-12-12 10:37:58.514 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 2: text read (characters: title 94, key features 125, about 821, tech details 3325)
+2026-12-12 10:37:58.519 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 2: product tab closed
+2026-12-12 10:37:58.519 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:37:58.598 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:37:59.546 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 3: product tab opened
+2026-12-12 10:38:01.818 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 3: product page loaded (www.amazon.in/ringme-P70-Smartphone-4GB-64GB/dp/B0HHXPF3HB/ref=sr_1_3)
+2026-12-12 10:38:01.858 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 3: all 4 sections found after 0.0s
+2026-12-12 10:38:02.261 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 3: text read (characters: title 34, key features 109, about 323, tech details 3488)
+2026-12-12 10:38:02.277 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 3: product tab closed
+2026-12-12 10:38:02.277 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:02.356 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:03.412 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 4: product tab opened
+2026-12-12 10:38:05.518 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 4: product page loaded (www.amazon.in/realme-P4x-Smartphone-Green-Storage/dp/B0G6LBJT5N/ref=sr_1_4)
+2026-12-12 10:38:05.604 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 4: all 4 sections found after 0.1s
+2026-12-12 10:38:05.755 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 4: text read (characters: title 171, key features 119, about 139, tech details 3109)
+2026-12-12 10:38:05.762 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 4: product tab closed
+2026-12-12 10:38:05.762 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:05.856 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:06.778 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 5: product tab opened
+2026-12-12 10:38:08.574 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 5: product page loaded (www.amazon.in/Redmi-Smartphone-Crimson-Reserve-Military/dp/B0GX1L9X1W/ref=sr_1_5)
+2026-12-12 10:38:08.612 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 5: all 4 sections found after 0.0s
+2026-12-12 10:38:08.905 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 5: text read (characters: title 101, key features 108, about 1290, tech details 1543)
+2026-12-12 10:38:08.915 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 5: product tab closed
+2026-12-12 10:38:08.915 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:09.012 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:10.204 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 6: product tab opened
+2026-12-12 10:38:12.291 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 6: product page loaded (www.amazon.in/iPhone-Pro-512-Promotion-Breakthrough/dp/B0FQFQF6D1/ref=sr_1_6)
+2026-12-12 10:38:12.347 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 6: all 4 sections found after 0.1s
+2026-12-12 10:38:12.777 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 6: text read (characters: title 191, key features 114, about 1193, tech details 710)
+2026-12-12 10:38:12.817 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 6: product tab closed
+2026-12-12 10:38:12.817 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:12.958 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:14.127 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 7: product tab opened
+2026-12-12 10:38:15.993 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 7: product page loaded (www.amazon.in/iPhone-17-512-Promotion-Resistance/dp/B0FQG1YHYR/ref=sr_1_7)
+2026-12-12 10:38:16.025 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 7: all 4 sections found after 0.0s
+2026-12-12 10:38:16.120 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 7: text read (characters: title 183, key features 114, about 1205, tech details 705)
+2026-12-12 10:38:16.127 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 7: product tab closed
+2026-12-12 10:38:16.127 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:16.233 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:17.353 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 8: product tab opened
+2026-12-12 10:38:19.078 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 8: product page loaded (www.amazon.in/Redmi-Smartphone-5800mAh-Battery-Military/dp/B0GX22LXVS/ref=sr_1_8)
+2026-12-12 10:38:19.101 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 8: all 4 sections found after 0.0s
+2026-12-12 10:38:19.254 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 8: text read (characters: title 98, key features 108, about 1139, tech details 1331)
+2026-12-12 10:38:19.271 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 8: product tab closed
+2026-12-12 10:38:19.271 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:19.371 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:20.499 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 9: product tab opened
+2026-12-12 10:38:22.049 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 9: product page loaded (www.amazon.in/Titanium-Storage-Additional-Exchange-Offers/dp/B0FXXHF9QS/ref=sr_1_9)
+2026-12-12 10:38:22.071 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 9: all 4 sections found after 0.0s
+2026-12-12 10:38:22.513 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 9: text read (characters: title 100, key features 104, about 143, tech details 1800)
+2026-12-12 10:38:22.538 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 9: product tab closed
+2026-12-12 10:38:22.538 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:22.650 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:23.683 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 10: product tab opened
+2026-12-12 10:38:25.616 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 10: product page loaded (www.amazon.in/Nokia-Payments-Long-Lasting-Wireless-Charcoal/dp/B0CJMGTMHS/ref=sr_1_10)
+2026-12-12 10:38:25.650 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 10: all 4 sections found after 0.0s
+2026-12-12 10:38:25.746 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 10: text read (characters: title 183, key features 106, about 213, tech details 2705)
+2026-12-12 10:38:25.751 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 10: product tab closed
+2026-12-12 10:38:25.751 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:25.845 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:26.730 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 11: product tab opened
+2026-12-12 10:38:28.014 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 11: product page loaded (www.amazon.in/Redmi-Smartphone-Frosted-5800mAh-Military/dp/B0GX1TL4P1/ref=sr_1_11)
+2026-12-12 10:38:28.071 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 11: all 4 sections found after 0.1s
+2026-12-12 10:38:28.516 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 11: text read (characters: title 99, key features 108, about 1219, tech details 1470)
+2026-12-12 10:38:28.538 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 11: product tab closed
+2026-12-12 10:38:28.538 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:28.620 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:29.847 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 12: product tab opened
+2026-12-12 10:38:31.610 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 12: product page loaded (www.amazon.in/POCO-C71-Desert-Gold-64GB/dp/B0F4CWD6V3/ref=sr_1_12)
+2026-12-12 10:38:31.710 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 12: all 4 sections found after 0.1s
+2026-12-12 10:38:31.856 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 12: text read (characters: title 33, key features 114, about 172, tech details 2791)
+2026-12-12 10:38:31.864 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 12: product tab closed
+2026-12-12 10:38:31.864 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:31.945 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:32.961 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 13: product tab opened
+2026-12-12 10:38:34.799 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 13: product page loaded (www.amazon.in/Micromax-P701-Flip-Cover/dp/B01MSFGLD3/ref=sr_1_13)
+2026-12-12 10:38:34.827 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 13: all 4 sections found after 0.0s
+2026-12-12 10:38:34.988 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 13: text read (characters: title 35, key features 122, about 926, tech details 2325)
+2026-12-12 10:38:34.992 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 13: product tab closed
+2026-12-12 10:38:34.992 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:35.099 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:36.302 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 14: product tab opened
+2026-12-12 10:38:38.193 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 14: product page loaded (www.amazon.in/Nokia-130-Powerful-Wireless-Dedicated/dp/B0CBKL4R94/ref=sr_1_14)
+2026-12-12 10:38:38.218 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 14: all 4 sections found after 0.0s
+2026-12-12 10:38:38.297 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 14: text read (characters: title 200, key features 115, about 599, tech details 2957)
+2026-12-12 10:38:38.308 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 14: product tab closed
+2026-12-12 10:38:38.308 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:38.379 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:39.223 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 15: product tab opened
+2026-12-12 10:38:41.592 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 15: product page loaded (www.amazon.in/Nokia-Payments-Long-Lasting-Wireless-Charcoal/dp/B0CBMH1YSN/ref=sr_1_15)
+2026-12-12 10:38:41.626 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 15: all 4 sections found after 0.0s
+2026-12-12 10:38:42.045 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 15: text read (characters: title 164, key features 127, about 216, tech details 2799)
+2026-12-12 10:38:42.087 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 15: product tab closed
+2026-12-12 10:38:42.087 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:42.183 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:43.426 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 16: product tab opened
+2026-12-12 10:38:45.393 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 16: product page loaded (www.amazon.in/JioBharat-Recharge-JioHotstar-Ash-Blue/dp/B0HKWC49WT/ref=sr_1_16)
+2026-12-12 10:38:45.423 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 16: all 4 sections found after 0.0s
+2026-12-12 10:38:45.871 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 16: text read (characters: title 193, key features 98, about 786, tech details 2215)
+2026-12-12 10:38:45.895 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 16: product tab closed
+2026-12-12 10:38:45.896 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:49.694 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' cleared; it no longer shows as selected
+2026-12-12 10:38:49.694 INFO  [SharedFilterFlows] 'Less Than 0.99 GHz' finished in 60.7s: 16 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:38:50.772 INFO  [GenericUtility] 'Processor Speed': the options settled at 5 option(s)
+
+2026-12-12 10:38:50.860 INFO  [SharedFilterFlows] ============ OPTION 2 of 5: '1 - 1.49 GHz' ============
+2026-12-12 10:38:52.565 INFO  [SharedFilterFlows] '1 - 1.49 GHz' clicked; waiting for it to show as selected
+2026-12-12 10:38:53.424 INFO  [SharedFilterFlows] '1 - 1.49 GHz' APPLIED in 2.6s: it shows as selected
+2026-12-12 10:38:53.930 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:38:53.930 INFO  [SharedFilterFlows] '1 - 1.49 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:38:53.999 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:55.689 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 1: product tab opened
+2026-12-12 10:38:57.612 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 1: product page loaded (www.amazon.in/POCO-Pastel-Green-128GB-Storage/dp/B0CY299SKS/ref=sr_1_1)
+2026-12-12 10:38:57.658 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 1: all 4 sections found after 0.0s
+2026-12-12 10:38:57.758 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 1: text read (characters: title 45, key features 121, about 626, tech details 3311)
+2026-12-12 10:38:57.768 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 1: product tab closed
+2026-12-12 10:38:57.768 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:38:57.841 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:38:58.902 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 2: product tab opened
+2026-12-12 10:39:00.782 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 2: product page loaded (www.amazon.in/Xifo-i17-Nova-Pro-Smartphone/dp/B0HTVD56F9/ref=sr_1_2)
+2026-12-12 10:39:00.818 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 2: all 4 sections found after 0.0s
+2026-12-12 10:39:01.190 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 2: text read (characters: title 64, key features 115, about 444, tech details 1806)
+2026-12-12 10:39:01.205 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 2: product tab closed
+2026-12-12 10:39:01.205 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:01.297 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:03.177 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 3: product tab opened
+2026-12-12 10:39:05.357 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 3: product page loaded (www.amazon.in/Redmi-Black-3GB-32GB-Storage/dp/B077Q7F7Z3/ref=sr_1_3)
+2026-12-12 10:39:05.405 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 3: all 4 sections found after 0.0s
+2026-12-12 10:39:05.695 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 3: text read (characters: title 46, key features 110, about 75, tech details 2571)
+2026-12-12 10:39:05.703 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 3: product tab closed
+2026-12-12 10:39:05.703 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:05.770 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:07.031 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 4: product tab opened
+2026-12-12 10:39:09.047 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 4: product page loaded (www.amazon.in/Test-Exclusive_2020_1167-Multi-3GB-Storage/dp/B089MV3MVY/ref=sr_1_4)
+2026-12-12 10:39:09.312 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 4: all 4 sections found after 0.3s
+2026-12-12 10:39:09.848 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 4: text read (characters: title 54, key features 108, about 464, tech details 2784)
+2026-12-12 10:39:09.888 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 4: product tab closed
+2026-12-12 10:39:09.888 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:09.972 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:11.112 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 5: product tab opened
+2026-12-12 10:39:12.968 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 5: product page loaded (www.amazon.in/Stardust-Storage-Powered-Mediatek-Display/dp/B0CMTTRN8M/ref=sr_1_5)
+2026-12-12 10:39:13.048 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 5: all 4 sections found after 0.1s
+2026-12-12 10:39:13.195 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 5: text read (characters: title 124, key features 123, about 598, tech details 3562)
+2026-12-12 10:39:13.209 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 5: product tab closed
+2026-12-12 10:39:13.209 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:13.271 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:14.277 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 6: product tab opened
+2026-12-12 10:39:15.673 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 6: product page loaded (www.amazon.in/Xifo-i17-Nova-Pro-Smartphone/dp/B0HTVBRK9N/ref=sr_1_6)
+2026-12-12 10:39:15.703 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 6: all 4 sections found after 0.0s
+2026-12-12 10:39:16.158 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 6: text read (characters: title 62, key features 115, about 444, tech details 1804)
+2026-12-12 10:39:16.170 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 6: product tab closed
+2026-12-12 10:39:16.171 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:16.267 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:18.158 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 7: product tab opened
+2026-12-12 10:39:19.547 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 7: product page loaded (www.amazon.in/Xifo-I17-Air-Pro-Smartphone/dp/B0HTVKLMD2/ref=sr_1_7)
+2026-12-12 10:39:19.575 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 7: all 4 sections found after 0.0s
+2026-12-12 10:39:20.134 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 7: text read (characters: title 62, key features 115, about 444, tech details 1804)
+2026-12-12 10:39:20.161 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 7: product tab closed
+2026-12-12 10:39:20.161 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:20.246 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:21.427 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 8: product tab opened
+2026-12-12 10:39:23.124 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 8: product page loaded (www.amazon.in/Xifo-5G-6GB-64GB-Smartphone/dp/B0HTDWMGZL/ref=sr_1_8)
+2026-12-12 10:39:23.153 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 8: all 4 sections found after 0.0s
+2026-12-12 10:39:23.774 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 8: text read (characters: title 47, key features 119, about 428, tech details 1864)
+2026-12-12 10:39:23.803 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 8: product tab closed
+2026-12-12 10:39:23.803 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:23.885 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:25.003 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 9: product tab opened
+2026-12-12 10:39:26.830 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 9: product page loaded (www.amazon.in/PEACE-i17-Pro-Smartphone-6-6inch/dp/B0HFR75JVQ/ref=sr_1_9)
+2026-12-12 10:39:26.856 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 9: all 4 sections found after 0.0s
+2026-12-12 10:39:27.270 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 9: text read (characters: title 107, key features 116, about 654, tech details 2563)
+2026-12-12 10:39:27.299 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 9: product tab closed
+2026-12-12 10:39:27.299 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:27.361 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:28.491 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 10: product tab opened
+2026-12-12 10:39:30.172 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 10: product page loaded (www.amazon.in/dp/B0HVK42TWW/ref=sr_1_10)
+2026-12-12 10:39:30.253 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 10: all 4 sections found after 0.1s
+2026-12-12 10:39:30.356 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 10: text read (characters: title 50, key features 115, about 438, tech details 1724)
+2026-12-12 10:39:30.368 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 10: product tab closed
+2026-12-12 10:39:30.368 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:30.447 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:31.462 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 11: product tab opened
+2026-12-12 10:39:33.540 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 11: product page loaded (www.amazon.in/Nokia-2660-keypad-inbuilt-Wireless/dp/B0B9YG883G/ref=sr_1_11)
+2026-12-12 10:39:33.750 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 11: all 4 sections found after 0.2s
+2026-12-12 10:39:34.169 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 11: text read (characters: title 142, key features 107, about 268, tech details 2823)
+2026-12-12 10:39:34.271 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 11: product tab closed
+2026-12-12 10:39:34.271 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:34.341 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:35.311 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 12: product tab opened
+2026-12-12 10:39:36.866 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 12: product page loaded (www.amazon.in/Xifo-SC26-Pro-max-Smartphone/dp/B0HTTYD8L4/ref=sr_1_12)
+2026-12-12 10:39:37.288 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 12: all 4 sections found after 0.4s
+2026-12-12 10:39:37.387 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 12: text read (characters: title 65, key features 115, about 444, tech details 1714)
+2026-12-12 10:39:37.402 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 12: product tab closed
+2026-12-12 10:39:37.402 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:37.487 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:38.659 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 13: product tab opened
+2026-12-12 10:39:40.665 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 13: product page loaded (www.amazon.in/Nokia-All-New-Classic-Wireless-Bluetooth/dp/B0D5XXFGRX/ref=sr_1_13)
+2026-12-12 10:39:40.722 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 13: all 4 sections found after 0.1s
+2026-12-12 10:39:40.799 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 13: text read (characters: title 199, key features 102, about 481, tech details 2905)
+2026-12-12 10:39:41.124 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 13: product tab closed
+2026-12-12 10:39:41.124 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:41.199 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:42.309 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 14: product tab opened
+2026-12-12 10:39:43.891 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 14: product page loaded (www.amazon.in/Xifo-5G-6GB-64GB-Smartphone/dp/B0HS4KHVJY/ref=sr_1_14)
+2026-12-12 10:39:43.930 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 14: all 4 sections found after 0.0s
+2026-12-12 10:39:44.493 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 14: text read (characters: title 47, key features 115, about 452, tech details 1880)
+2026-12-12 10:39:44.510 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 14: product tab closed
+2026-12-12 10:39:44.510 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:44.574 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:45.693 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 15: product tab opened
+2026-12-12 10:39:47.329 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 15: product page loaded (www.amazon.in/Nokia-All-New-Classic-Wireless-Bluetooth/dp/B0D5HJWDQQ/ref=sr_1_15)
+2026-12-12 10:39:47.392 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 15: all 4 sections found after 0.1s
+2026-12-12 10:39:47.530 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 15: text read (characters: title 178, key features 102, about 386, tech details 2802)
+2026-12-12 10:39:47.535 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 15: product tab closed
+2026-12-12 10:39:47.535 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:47.627 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:39:48.740 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 16: product tab opened
+2026-12-12 10:39:50.643 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 16: product page loaded (www.amazon.in/JioPhone-Premium-JioCinema-JioSaavn-JioNetwork/dp/B0DC71Y7ML/ref=sr_1_16)
+2026-12-12 10:39:50.673 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 16: all 4 sections found after 0.0s
+2026-12-12 10:39:50.857 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 16: text read (characters: title 186, key features 108, about 318, tech details 3164)
+2026-12-12 10:39:50.890 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 16: product tab closed
+2026-12-12 10:39:50.890 INFO  [SharedFilterFlows] '1 - 1.49 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:39:54.234 INFO  [SharedFilterFlows] '1 - 1.49 GHz' cleared; it no longer shows as selected
+2026-12-12 10:39:54.235 INFO  [SharedFilterFlows] '1 - 1.49 GHz' finished in 63.4s: 32 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:39:55.277 INFO  [GenericUtility] 'Processor Speed': the options settled at 5 option(s)
+
+2026-12-12 10:39:55.397 INFO  [SharedFilterFlows] ============ OPTION 3 of 5: '1.5 - 1.99 GHz' ============
+2026-12-12 10:39:56.687 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' clicked; waiting for it to show as selected
+2026-12-12 10:39:59.225 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' APPLIED in 3.8s: it shows as selected
+2026-12-12 10:39:59.845 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:39:59.845 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:40:00.172 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:01.937 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 1: product tab opened
+2026-12-12 10:40:03.628 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 1: product page loaded (www.amazon.in/realme-Lite-Smartphone-Storage-Beach/dp/B0GRBH8916/ref=sr_1_1)
+2026-12-12 10:40:03.649 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 1: all 4 sections found after 0.0s
+2026-12-12 10:40:04.274 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 1: text read (characters: title 124, key features 109, about 179, tech details 2212)
+2026-12-12 10:40:04.293 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 1: product tab closed
+2026-12-12 10:40:04.293 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:04.385 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:05.538 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 2: product tab opened
+2026-12-12 10:40:07.412 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 2: product page loaded (www.amazon.in/realme-6300mAh-Segments-Biggest-Battery/dp/B0H6HY2C29/ref=sr_1_2)
+2026-12-12 10:40:07.447 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 2: all 4 sections found after 0.0s
+2026-12-12 10:40:07.642 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 2: text read (characters: title 175, key features 106, about 628, tech details 2917)
+2026-12-12 10:40:07.648 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 2: product tab closed
+2026-12-12 10:40:07.648 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:07.743 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:08.629 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 3: product tab opened
+2026-12-12 10:40:10.516 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 3: product page loaded (www.amazon.in/Samsung-Snapdragon-Octa-Core-Processor-6-7-inch/dp/B0HJ1YVT1V/ref=sr_1_3)
+2026-12-12 10:40:10.548 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 3: all 4 sections found after 0.0s
+2026-12-12 10:40:10.633 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 3: text read (characters: title 191, key features 108, about 577, tech details 2699)
+2026-12-12 10:40:10.653 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 3: product tab closed
+2026-12-12 10:40:10.653 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:10.748 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:11.882 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 4: product tab opened
+2026-12-12 10:40:14.110 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 4: product page loaded (www.amazon.in/realme-Obsidian-6300mAh-Segments-Biggest/dp/B0H1BMBX9R/ref=sr_1_4)
+2026-12-12 10:40:14.330 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 4: all 4 sections found after 0.2s
+2026-12-12 10:40:14.978 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 4: text read (characters: title 182, key features 106, about 628, tech details 2861)
+2026-12-12 10:40:15.008 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 4: product tab closed
+2026-12-12 10:40:15.008 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:15.124 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:16.275 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 5: product tab opened
+2026-12-12 10:40:18.370 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 5: product page loaded (www.amazon.in/Motorola-Snapdragon-6-72-inch-Display-Stargazer/dp/B0HGM3VQPD/ref=sr_1_5)
+2026-12-12 10:40:18.404 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 5: all 4 sections found after 0.0s
+2026-12-12 10:40:18.489 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 5: text read (characters: title 153, key features 117, about 1839, tech details 3665)
+2026-12-12 10:40:18.496 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 5: product tab closed
+2026-12-12 10:40:18.496 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:18.601 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:19.673 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 6: product tab opened
+2026-12-12 10:40:21.641 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 6: product page loaded (www.amazon.in/POCO-C81X-Ice-Blue-64GB/dp/B0GZWHYG45/ref=sr_1_6)
+2026-12-12 10:40:21.667 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 6: all 4 sections found after 0.0s
+2026-12-12 10:40:21.730 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 6: text read (characters: title 31, key features 104, about 63, tech details 2623)
+2026-12-12 10:40:21.742 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 6: product tab closed
+2026-12-12 10:40:21.742 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:21.820 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:22.710 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 7: product tab opened
+2026-12-12 10:40:24.680 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 7: product page loaded (www.amazon.in/Lava-Nilgiri-Storage-Processor-Charging/dp/B0HG9W5L2V/ref=sr_1_7)
+2026-12-12 10:40:24.723 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 7: all 4 sections found after 0.0s
+2026-12-12 10:40:25.338 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 7: text read (characters: title 153, key features 106, about 968, tech details 2954)
+2026-12-12 10:40:25.377 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 7: product tab closed
+2026-12-12 10:40:25.377 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:25.468 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:26.557 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 8: product tab opened
+2026-12-12 10:40:28.589 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 8: product page loaded (www.amazon.in/Samsung-A36-Dark-Green-128/dp/B0HJ255RGS/ref=sr_1_8_mod_primary_new)
+2026-12-12 10:40:28.656 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 8: all 4 sections found after 0.1s
+2026-12-12 10:40:28.745 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 8: text read (characters: title 46, key features 108, about 532, tech details 2679)
+2026-12-12 10:40:28.754 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 8: product tab closed
+2026-12-12 10:40:28.754 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:28.869 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:29.918 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 9: product tab opened
+2026-12-12 10:40:32.367 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 9: product page loaded (www.amazon.in/REDMI-A7-Pro-Smartphone-Smoothest/dp/B0GVG27VS7/ref=sr_1_9_mod_primary_new)
+2026-12-12 10:40:32.626 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 9: all 4 sections found after 0.3s
+2026-12-12 10:40:32.786 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 9: text read (characters: title 191, key features 115, about 227, tech details 2311)
+2026-12-12 10:40:32.794 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 9: product tab closed
+2026-12-12 10:40:32.794 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:32.894 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:33.943 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 10: product tab opened
+2026-12-12 10:40:35.647 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 10: product page loaded (www.amazon.in/Samsung-Galaxy-6000mAh-Battery-Charging/dp/B0HDYYYY13/ref=sr_1_10)
+2026-12-12 10:40:35.745 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 10: all 4 sections found after 0.1s
+2026-12-12 10:40:36.355 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 10: text read (characters: title 58, key features 111, about 1052, tech details 2251)
+2026-12-12 10:40:36.387 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 10: product tab closed
+2026-12-12 10:40:36.387 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:36.490 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:37.884 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 11: product tab opened
+2026-12-12 10:40:40.176 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 11: product page loaded (www.amazon.in/AI-Display-Storage-Android-6000mAh/dp/B0GZWKX76J/ref=sr_1_11)
+2026-12-12 10:40:40.230 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 11: all 4 sections found after 0.1s
+2026-12-12 10:40:40.302 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 11: text read (characters: title 136, key features 103, about 892, tech details 2932)
+2026-12-12 10:40:40.312 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 11: product tab closed
+2026-12-12 10:40:40.312 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:40.404 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:41.287 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 12: product tab opened
+2026-12-12 10:40:43.264 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 12: product page loaded (www.amazon.in/AI-Display-Storage-Android-6000mAh/dp/B0GXBGBXMB/ref=sr_1_12_mod_primary_new)
+2026-12-12 10:40:43.324 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 12: all 4 sections found after 0.1s
+2026-12-12 10:40:43.546 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 12: text read (characters: title 134, key features 103, about 862, tech details 2989)
+2026-12-12 10:40:44.033 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 12: product tab closed
+2026-12-12 10:40:44.033 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:44.151 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:45.287 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 13: product tab opened
+2026-12-12 10:40:47.273 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 13: product page loaded (www.amazon.in/POCO-C81X-Crystal-Black-64GB/dp/B0GZWF9HYN/ref=sr_1_13_mod_primary_new)
+2026-12-12 10:40:47.332 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 13: all 4 sections found after 0.1s
+2026-12-12 10:40:47.411 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 13: text read (characters: title 36, key features 104, about 63, tech details 2641)
+2026-12-12 10:40:47.849 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 13: product tab closed
+2026-12-12 10:40:47.849 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:47.956 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:49.091 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 14: product tab opened
+2026-12-12 10:40:51.307 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 14: product page loaded (www.amazon.in/POCO-C71-Power-Black-64GB/dp/B0F3XP9GRT/ref=sr_1_14)
+2026-12-12 10:40:51.342 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 14: all 4 sections found after 0.0s
+2026-12-12 10:40:51.475 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 14: text read (characters: title 33, key features 120, about 172, tech details 2972)
+2026-12-12 10:40:51.519 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 14: product tab closed
+2026-12-12 10:40:51.519 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:51.664 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:52.791 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 15: product tab opened
+2026-12-12 10:40:54.944 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 15: product page loaded (www.amazon.in/Motorola-Edge-70-Green-Storage/dp/B0G76Y98T4/ref=sr_1_15)
+2026-12-12 10:40:55.031 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 15: all 4 sections found after 0.1s
+2026-12-12 10:40:55.269 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 15: text read (characters: title 64, key features 108, about 443, tech details 1723)
+2026-12-12 10:40:55.607 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 15: product tab closed
+2026-12-12 10:40:55.607 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:40:55.711 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:40:56.846 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 16: product tab opened
+2026-12-12 10:40:58.758 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 16: product page loaded (www.amazon.in/POCO-C81-Sunset-Gold-64GB/dp/B0GZWSK8GT/ref=sr_1_16)
+2026-12-12 10:40:58.815 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 16: all 4 sections found after 0.1s
+2026-12-12 10:40:58.904 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 16: text read (characters: title 33, key features 104, about 190, tech details 2668)
+2026-12-12 10:40:59.197 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 16: product tab closed
+2026-12-12 10:40:59.197 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:02.817 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' cleared; it no longer shows as selected
+2026-12-12 10:41:02.817 INFO  [SharedFilterFlows] '1.5 - 1.99 GHz' finished in 67.4s: 48 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:41:03.886 INFO  [GenericUtility] 'Processor Speed': the options settled at 5 option(s)
+
+2026-12-12 10:41:03.951 INFO  [SharedFilterFlows] ============ OPTION 4 of 5: '2 - 2.4 GHz' ============
+2026-12-12 10:41:05.770 INFO  [SharedFilterFlows] '2 - 2.4 GHz' clicked; waiting for it to show as selected
+2026-12-12 10:41:08.709 INFO  [SharedFilterFlows] '2 - 2.4 GHz' APPLIED in 4.8s: it shows as selected
+2026-12-12 10:41:09.286 INFO  [RunConfig] Products (cron run): limit all, 20 on the page, using 20
+2026-12-12 10:41:09.286 INFO  [SharedFilterFlows] '2 - 2.4 GHz': 20 product(s) listed, reading 20 product page(s)
+2026-12-12 10:41:09.746 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:11.683 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 1: product tab opened
+2026-12-12 10:41:13.446 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 1: product page loaded (www.amazon.in/Karbonn-17-15cms-Octa-Core-Processor-Rating-ZenZ/dp/B0HMRYTQ7N/ref=sr_1_1_sspa)
+2026-12-12 10:41:13.503 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 1: all 4 sections found after 0.1s
+2026-12-12 10:41:14.024 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 1: text read (characters: title 194, key features 119, about 731, tech details 1397)
+2026-12-12 10:41:14.058 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 1: product tab closed
+2026-12-12 10:41:14.058 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:14.145 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:15.346 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 2: product tab opened
+2026-12-12 10:41:17.298 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 2: product page loaded (www.amazon.in/iPhone-18-Pro-TB-ProMotion/dp/B0HJ9TY8LW/ref=sr_1_2_sspa)
+2026-12-12 10:41:17.353 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 2: all 4 sections found after 0.1s
+2026-12-12 10:41:17.468 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 2: text read (characters: title 30, key features 112, about 1157, tech details 703)
+2026-12-12 10:41:17.478 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 2: product tab closed
+2026-12-12 10:41:17.478 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:17.569 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:18.725 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 3: product tab opened
+2026-12-12 10:41:21.032 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 3: product page loaded (www.amazon.in/iQOO-Midnight-Charging-Dimensity-OriginOS/dp/B0H1WVW8VY/ref=sr_1_3)
+2026-12-12 10:41:21.225 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 3: all 4 sections found after 0.2s
+2026-12-12 10:41:21.841 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 3: text read (characters: title 194, key features 141, about 1534, tech details 2737)
+2026-12-12 10:41:21.878 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 3: product tab closed
+2026-12-12 10:41:21.878 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:22.019 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:23.160 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 4: product tab opened
+2026-12-12 10:41:25.668 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 4: product page loaded (www.amazon.in/Motorola-Pantone-Storage-Display-Processor/dp/B0FVW9B8GQ/ref=sr_1_4_mod_primary_new)
+2026-12-12 10:41:25.753 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 4: all 4 sections found after 0.1s
+2026-12-12 10:41:25.910 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 4: text read (characters: title 157, key features 114, about 629, tech details 2081)
+2026-12-12 10:41:25.918 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 4: product tab closed
+2026-12-12 10:41:25.918 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:26.033 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:27.305 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 5: product tab opened
+2026-12-12 10:41:29.298 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 5: product page loaded (www.amazon.in/Apple-iPhone-17e-512-GB/dp/B0GQVJCHGD/ref=sr_1_5_sspa)
+2026-12-12 10:41:29.385 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 5: all 4 sections found after 0.1s
+2026-12-12 10:41:29.978 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 5: text read (characters: title 148, key features 111, about 1303, tech details 709)
+2026-12-12 10:41:30.021 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 5: product tab closed
+2026-12-12 10:41:30.021 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:30.195 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:31.366 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 6: product tab opened
+2026-12-12 10:41:33.201 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 6: product page loaded (www.amazon.in/Karbonn-MediaTek-Octa-Core-Processor-Box-ZenZ/dp/B0HMRW4MT9/ref=sr_1_6_sspa)
+2026-12-12 10:41:33.259 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 6: all 4 sections found after 0.1s
+2026-12-12 10:41:33.313 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 6: text read (characters: title 192, key features 119, about 848, tech details 1463)
+2026-12-12 10:41:33.316 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 6: product tab closed
+2026-12-12 10:41:33.316 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:33.443 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:34.633 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 7: product tab opened
+2026-12-12 10:41:36.603 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 7: product page loaded (www.amazon.in/Motorola-Smartphone-Pantone-Alaskan-Snapdragon/dp/B0HHXFFVLY/ref=sr_1_7)
+2026-12-12 10:41:36.638 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 7: all 4 sections found after 0.0s
+2026-12-12 10:41:36.688 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 7: text read (characters: title 68, key features 112, about 1068, tech details 3115)
+2026-12-12 10:41:36.708 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 7: product tab closed
+2026-12-12 10:41:36.708 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:36.791 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:37.990 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 8: product tab opened
+2026-12-12 10:41:39.675 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 8: product page loaded (www.amazon.in/realme-Thunder-7000mAh-Battery-Octa-core/dp/B0GTRM616F/ref=sr_1_8)
+2026-12-12 10:41:39.704 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 8: all 4 sections found after 0.0s
+2026-12-12 10:41:39.825 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 8: text read (characters: title 184, key features 123, about 805, tech details 2341)
+2026-12-12 10:41:39.840 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 8: product tab closed
+2026-12-12 10:41:39.840 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:39.962 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:41.088 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 9: product tab opened
+2026-12-12 10:41:43.102 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 9: product page loaded (www.amazon.in/Samsung-Storage-Display-MediaTek-Security/dp/B0GRBQYQY3/ref=sr_1_9_mod_primary_new)
+2026-12-12 10:41:43.136 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 9: all 4 sections found after 0.0s
+2026-12-12 10:41:43.254 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 9: text read (characters: title 188, key features 115, about 2761, tech details 2345)
+2026-12-12 10:41:43.264 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 9: product tab closed
+2026-12-12 10:41:43.264 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:43.358 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:44.527 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 10: product tab opened
+2026-12-12 10:41:46.809 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 10: product page loaded (www.amazon.in/Smartphone-Display-6300mAh-Battery-Storage/dp/B0GVZKMS6D/ref=sr_1_10)
+2026-12-12 10:41:46.850 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 10: all 4 sections found after 0.0s
+2026-12-12 10:41:47.012 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 10: text read (characters: title 127, key features 107, about 729, tech details 3008)
+2026-12-12 10:41:47.018 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 10: product tab closed
+2026-12-12 10:41:47.018 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:47.184 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:48.390 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 11: product tab opened
+2026-12-12 10:41:51.036 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 11: product page loaded (www.amazon.in/Motorola-G06-Tapestry-64GB-Storage/dp/B0FVWCT477/ref=sr_1_11)
+2026-12-12 10:41:51.194 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 11: all 4 sections found after 0.2s
+2026-12-12 10:41:51.246 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 11: text read (characters: title 46, key features 114, about 560, tech details 2980)
+2026-12-12 10:41:51.251 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 11: product tab closed
+2026-12-12 10:41:51.251 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:51.367 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:52.518 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 12: product tab opened
+2026-12-12 10:41:55.053 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 12: product page loaded (www.amazon.in/Samsung-Limelight-Battery-Dimensity-Processor/dp/B0GPCP7ZSM/ref=sr_1_12_mod_primary_new)
+2026-12-12 10:41:55.174 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 12: all 4 sections found after 0.1s
+2026-12-12 10:41:55.953 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 12: text read (characters: title 141, key features 124, about 914, tech details 2207)
+2026-12-12 10:41:55.987 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 12: product tab closed
+2026-12-12 10:41:55.987 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:41:56.199 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:41:57.369 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 13: product tab opened
+2026-12-12 10:41:59.498 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 13: product page loaded (www.amazon.in/OnePlus-36-Months-Smoothness-Military-Grade-Durability/dp/B0H7SB1JH7/ref=sr_1_13)
+2026-12-12 10:41:59.663 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 13: all 4 sections found after 0.2s
+2026-12-12 10:42:00.199 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 13: text read (characters: title 179, key features 121, about 1452, tech details 2874)
+2026-12-12 10:42:00.325 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 13: product tab closed
+2026-12-12 10:42:00.325 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:00.422 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:01.566 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 14: product tab opened
+2026-12-12 10:42:03.610 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 14: product page loaded (www.amazon.in/iQOO-Charging-Dimensity-OriginOS-Creation/dp/B0H1X65XCL/ref=sr_1_14)
+2026-12-12 10:42:03.815 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 14: all 4 sections found after 0.2s
+2026-12-12 10:42:04.376 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 14: text read (characters: title 192, key features 141, about 1534, tech details 2735)
+2026-12-12 10:42:04.433 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 14: product tab closed
+2026-12-12 10:42:04.433 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:04.632 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:05.753 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 15: product tab opened
+2026-12-12 10:42:08.237 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 15: product page loaded (www.amazon.in/SAMSUNG-Galaxy-F07-Green-RAM/dp/B0FT7T3GZF/ref=sr_1_15)
+2026-12-12 10:42:08.296 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 15: all 4 sections found after 0.1s
+2026-12-12 10:42:08.365 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 15: text read (characters: title 44, key features 108, about 150, tech details 2452)
+2026-12-12 10:42:08.688 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 15: product tab closed
+2026-12-12 10:42:08.688 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:08.791 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:09.956 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 16: product tab opened
+2026-12-12 10:42:11.728 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 16: product page loaded (www.amazon.in/Motorola-Snapdragon-6-72-inch-Display-Stargazer/dp/B0HGM3VQPD/ref=sr_1_16)
+2026-12-12 10:42:11.754 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 16: all 4 sections found after 0.0s
+2026-12-12 10:42:11.838 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 16: text read (characters: title 153, key features 117, about 1839, tech details 3665)
+2026-12-12 10:42:11.842 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 16: product tab closed
+2026-12-12 10:42:11.842 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:11.964 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 17: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:13.054 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 17: product tab opened
+2026-12-12 10:42:15.252 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 17: product page loaded (www.amazon.in/Smartphone-Display-6300mAh-Battery-Storage/dp/B0GW8DSXW8/ref=sr_1_17_mod_primary_new)
+2026-12-12 10:42:15.347 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 17: all 4 sections found after 0.1s
+2026-12-12 10:42:15.508 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 17: text read (characters: title 106, key features 107, about 729, tech details 2674)
+2026-12-12 10:42:15.559 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 17: product tab closed
+2026-12-12 10:42:15.559 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 17: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:15.681 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 18: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:16.759 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 18: product tab opened
+2026-12-12 10:42:19.272 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 18: product page loaded (www.amazon.in/Samsung-Spotlight-Battery-Dimensity-Processor/dp/B0GNZSK9HJ/ref=sr_1_18_mod_primary_new)
+2026-12-12 10:42:19.423 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 18: all 4 sections found after 0.2s
+2026-12-12 10:42:19.997 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 18: text read (characters: title 142, key features 117, about 145, tech details 1919)
+2026-12-12 10:42:20.022 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 18: product tab closed
+2026-12-12 10:42:20.023 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 18: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:20.126 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 19: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:21.131 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 19: product tab opened
+2026-12-12 10:42:23.183 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 19: product page loaded (www.amazon.in/Motorola-G57-Snapdragon-Processor-TurboPower/dp/B0G3TFPN94/ref=sr_1_19)
+2026-12-12 10:42:23.284 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 19: all 4 sections found after 0.1s
+2026-12-12 10:42:23.434 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 19: text read (characters: title 200, key features 107, about 163, tech details 2599)
+2026-12-12 10:42:23.448 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 19: product tab closed
+2026-12-12 10:42:23.448 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 19: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:23.550 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 20: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:24.444 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 20: product tab opened
+2026-12-12 10:42:26.487 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 20: product page loaded (www.amazon.in/OnePlus-36-Months-Smoothness-Military-Grade-Durability/dp/B0H7S8V4WC/ref=sr_1_20)
+2026-12-12 10:42:26.648 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 20: all 4 sections found after 0.2s
+2026-12-12 10:42:27.165 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 20: text read (characters: title 175, key features 121, about 1452, tech details 2870)
+2026-12-12 10:42:27.203 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 20: product tab closed
+2026-12-12 10:42:27.203 INFO  [SharedFilterFlows] '2 - 2.4 GHz' product 20: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:30.280 INFO  [SharedFilterFlows] '2 - 2.4 GHz' cleared; it no longer shows as selected
+2026-12-12 10:42:30.280 INFO  [SharedFilterFlows] '2 - 2.4 GHz' finished in 86.3s: 68 product result(s) so far, 0 of this option's products not read
+2026-12-12 10:42:31.281 INFO  [GenericUtility] 'Processor Speed': the options settled at 5 option(s)
+
+2026-12-12 10:42:31.347 INFO  [SharedFilterFlows] ============ OPTION 5 of 5: '2.5 GHz & Above' ============
+2026-12-12 10:42:32.963 INFO  [SharedFilterFlows] '2.5 GHz & Above' clicked; waiting for it to show as selected
+2026-12-12 10:42:35.280 INFO  [SharedFilterFlows] '2.5 GHz & Above' APPLIED in 3.9s: it shows as selected
+2026-12-12 10:42:35.836 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:42:35.837 INFO  [SharedFilterFlows] '2.5 GHz & Above': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:42:36.194 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:38.001 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 1: product tab opened
+2026-12-12 10:42:40.362 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 1: product page loaded (www.amazon.in/Motorola-Nautical-6-67-inch-Dimensity-Charging/dp/B0H2WY8H5C/ref=sr_1_1)
+2026-12-12 10:42:40.390 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 1: all 4 sections found after 0.0s
+2026-12-12 10:42:40.530 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 1: text read (characters: title 168, key features 130, about 61, tech details 1721)
+2026-12-12 10:42:40.539 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 1: product tab closed
+2026-12-12 10:42:40.539 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:40.627 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:41.681 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 2: product tab opened
+2026-12-12 10:42:43.547 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 2: product page loaded (www.amazon.in/vivo-Dimensity-7400-Turbo-Processor-Smartphone/dp/B0GTTXP6WF/ref=sr_1_2)
+2026-12-12 10:42:43.591 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 2: all 4 sections found after 0.0s
+2026-12-12 10:42:43.684 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 2: text read (characters: title 195, key features 118, about 617, tech details 2523)
+2026-12-12 10:42:43.692 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 2: product tab closed
+2026-12-12 10:42:43.692 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:43.780 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:44.640 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 3: product tab opened
+2026-12-12 10:42:47.291 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 3: product page loaded (www.amazon.in/Samsung-Smartphone-JetBlack-Storage-ProVisual/dp/B0FNMQW9HW/ref=sr_1_3_mod_primary_new)
+2026-12-12 10:42:47.337 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 3: all 4 sections found after 0.0s
+2026-12-12 10:42:47.470 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 3: text read (characters: title 141, key features 120, about 1492, tech details 3378)
+2026-12-12 10:42:47.475 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 3: product tab closed
+2026-12-12 10:42:47.475 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:42:47.559 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:48.718 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 4: product tab opened
+2026-12-12 10:42:49.577 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 4: product page loaded (www.amazon.in/OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYF57G9/ref=sr_1_4)
+2026-12-12 10:42:54.757 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 4: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:42:54.782 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 4: text read (characters: title 192, key features 125, about 1938, tech details 0)
+2026-12-12 10:42:54.782 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 4: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:42:54.791 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 4: product tab closed
+2026-12-12 10:42:54.791 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 4: READ, text found for: title, keyFeatures, about
+2026-12-12 10:42:54.876 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:42:55.998 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 5: product tab opened
+2026-12-12 10:42:56.911 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 5: product page loaded (www.amazon.in/OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYGLNH7/ref=sr_1_5)
+2026-12-12 10:43:02.092 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 5: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:43:02.119 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 5: text read (characters: title 192, key features 125, about 1938, tech details 0)
+2026-12-12 10:43:02.119 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 5: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:43:02.130 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 5: product tab closed
+2026-12-12 10:43:02.130 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 5: READ, text found for: title, keyFeatures, about
+2026-12-12 10:43:02.211 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:43:03.331 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 6: product tab opened
+2026-12-12 10:43:04.708 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 6: product page loaded (www.amazon.in/MOTOROLA-Dimensity-Octa-Core-Processor-6-66-inch/dp/B0H947C5MB/ref=sr_1_6_mod_primary_new)
+2026-12-12 10:43:09.959 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 6: after 5.3s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:43:09.990 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 6: text read (characters: title 200, key features 109, about 581, tech details 0)
+2026-12-12 10:43:09.990 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 6: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:43:10.001 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 6: product tab closed
+2026-12-12 10:43:10.001 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 6: READ, text found for: title, keyFeatures, about
+2026-12-12 10:43:10.145 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:43:11.290 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 7: product tab opened
+2026-12-12 10:43:12.604 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 7: product page loaded (www.amazon.in/Motorola-Impenetrable-MediaTek-Dimensity-Processor/dp/B0H2X2RJWP/ref=sr_1_7_mod_primary_new)
+2026-12-12 10:43:17.837 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 7: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:43:17.864 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 7: text read (characters: title 180, key features 116, about 650, tech details 0)
+2026-12-12 10:43:17.864 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 7: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:43:17.875 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 7: product tab closed
+2026-12-12 10:43:17.875 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 7: READ, text found for: title, keyFeatures, about
+2026-12-12 10:43:17.963 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:43:19.098 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 8: product tab opened
+2026-12-12 10:43:20.001 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 8: product page loaded (www.amazon.in/Redmi-Spectre-Storage-Telephoto-Corning/dp/B0DQQCXTYT/ref=sr_1_8)
+2026-12-12 10:43:25.175 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 8: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:43:25.202 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 8: text read (characters: title 176, key features 116, about 167, tech details 0)
+2026-12-12 10:43:25.202 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 8: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:43:25.214 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 8: product tab closed
+2026-12-12 10:43:25.214 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 8: READ, text found for: title, keyFeatures, about
+2026-12-12 10:43:25.306 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:43:26.448 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 9: product tab opened
+2026-12-12 10:43:27.207 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 9: product page loaded (www.amazon.in/OnePlus-Snapdragon-Segments-Complete-Personalized/dp/B0GRB5C1HW/ref=sr_1_9)
+2026-12-12 10:43:32.380 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 9: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:43:32.406 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 9: text read (characters: title 182, key features 112, about 3382, tech details 0)
+2026-12-12 10:43:32.407 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 9: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:43:32.417 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 9: product tab closed
+2026-12-12 10:43:32.417 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 9: READ, text found for: title, keyFeatures, about
+2026-12-12 10:43:32.502 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:43:33.644 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 10: product tab opened
+2026-12-12 10:43:35.044 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 10: product page loaded (www.amazon.in/Motorola-Pantone-Nautical-Smartphone-Performance/dp/B0H2WVGDM4/ref=sr_1_10_mod_primary_new)
+2026-12-12 10:43:40.217 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 10: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:43:40.246 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 10: text read (characters: title 179, key features 125, about 110, tech details 0)
+2026-12-12 10:43:40.246 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 10: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:43:40.260 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 10: product tab closed
+2026-12-12 10:43:40.260 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 10: READ, text found for: title, keyFeatures, about
+2026-12-12 10:43:40.345 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:43:41.489 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 11: product tab opened
+2026-12-12 10:43:42.261 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 11: product page loaded (www.amazon.in/Motorola-Dimensity-Processor-6-66-inch-Smartphone/dp/B0H3KMXJDG/ref=sr_1_11)
+2026-12-12 10:43:47.477 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 11: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:43:47.503 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 11: text read (characters: title 175, key features 125, about 1007, tech details 0)
+2026-12-12 10:43:47.503 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 11: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:43:47.512 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 11: product tab closed
+2026-12-12 10:43:47.512 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 11: READ, text found for: title, keyFeatures, about
+2026-12-12 10:43:47.600 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:43:48.726 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 12: product tab opened
+2026-12-12 10:43:49.540 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 12: product page loaded (www.amazon.in/OnePlus-Snapdragon-Segments-Complete-Personalized/dp/B0GRBBPBGQ/ref=sr_1_12)
+2026-12-12 10:43:54.800 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 12: after 5.3s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:43:54.829 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 12: text read (characters: title 180, key features 112, about 3382, tech details 0)
+2026-12-12 10:43:54.829 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 12: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:43:54.838 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 12: product tab closed
+2026-12-12 10:43:54.838 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 12: READ, text found for: title, keyFeatures, about
+2026-12-12 10:43:54.921 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:43:56.044 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 13: product tab opened
+2026-12-12 10:43:56.860 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 13: product page loaded (www.amazon.in/OnePlus-Snapdragon-Segments-Fastest-Response/dp/B0GWLDWKF3/ref=sr_1_13)
+2026-12-12 10:44:02.047 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 13: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:44:02.076 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 13: text read (characters: title 198, key features 112, about 2110, tech details 0)
+2026-12-12 10:44:02.076 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 13: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:44:02.090 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 13: product tab closed
+2026-12-12 10:44:02.090 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 13: READ, text found for: title, keyFeatures, about
+2026-12-12 10:44:02.178 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:44:03.309 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 14: product tab opened
+2026-12-12 10:44:04.398 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 14: product page loaded (www.amazon.in/vivo-T5x-Dimensity-7400-Turbo-Processor/dp/B0HMWQXY9M/ref=sr_1_14)
+2026-12-12 10:44:09.600 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 14: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:44:09.627 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 14: text read (characters: title 50, key features 123, about 701, tech details 0)
+2026-12-12 10:44:09.627 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 14: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:44:09.635 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 14: product tab closed
+2026-12-12 10:44:09.635 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 14: READ, text found for: title, keyFeatures, about
+2026-12-12 10:44:09.718 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:44:10.844 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 15: product tab opened
+2026-12-12 10:44:12.014 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 15: product page loaded (www.amazon.in/Motorola-Pantone-Storage-Snapdragon-TurboPower/dp/B0GRMNHL1R/ref=sr_1_15_mod_primary_new)
+2026-12-12 10:44:17.232 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 15: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:44:17.258 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 15: text read (characters: title 195, key features 122, about 854, tech details 0)
+2026-12-12 10:44:17.258 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 15: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:44:17.266 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 15: product tab closed
+2026-12-12 10:44:17.266 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 15: READ, text found for: title, keyFeatures, about
+2026-12-12 10:44:17.385 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:44:18.524 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 16: product tab opened
+2026-12-12 10:44:19.276 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 16: product page loaded (www.amazon.in/iQOO-Dimensity-Processor-OriginOS-Security/dp/B0HG929FR4/ref=sr_1_16)
+2026-12-12 10:44:24.553 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 16: after 5.3s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:44:24.578 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 16: text read (characters: title 158, key features 143, about 1310, tech details 0)
+2026-12-12 10:44:24.578 WARN  [SharedFilterFlows] '2.5 GHz & Above' product 16: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:44:24.587 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 16: product tab closed
+2026-12-12 10:44:24.587 INFO  [SharedFilterFlows] '2.5 GHz & Above' product 16: READ, text found for: title, keyFeatures, about
+2026-12-12 10:44:25.690 INFO  [SharedFilterFlows] '2.5 GHz & Above' cleared; it no longer shows as selected
+2026-12-12 10:44:25.690 INFO  [SharedFilterFlows] '2.5 GHz & Above' finished in 114.3s: 84 product result(s) so far, 0 of this option's products not read
+
+2026-12-12 10:44:25.690 INFO  [SharedFilterFlows] ============ FILTER 'Processor Speed' DONE in 398.0s: 84 product result(s), 0 not read; options not applied: none ============
+2026-12-12 10:44:25.883 INFO  [Test] Finished 'Mobile: verifyingProcessorSpeedFilterFunctionality ': failed (expected passed) in 407504 ms
+2026-12-12 10:44:25.883 ERROR [Test] Failure: Error: Filter '1.5 - 1.99 ghz' does not fit the product (Processor Speed row says: 1.8, 2.4 ghz): motorola g max 5g, 6gb ram, 128gb, snapdragon 6s gen 4, 6.72-inch fhd+ display,  |  | expect(received).toBe(expected) // Object.is equality
+2026-12-12 10:44:25.883 INFO  [Test] Failed on assertions only: the retry will stop at once with 'Not retried'

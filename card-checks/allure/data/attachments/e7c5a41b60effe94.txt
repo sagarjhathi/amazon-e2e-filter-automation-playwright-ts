@@ -1,0 +1,60 @@
+2026-12-12 11:07:26.830 INFO  [Test] Started 'Tablet: Price range filter, checked on the cards' (project: chromium, worker 3)
+
+2026-12-12 11:07:27.041 INFO  [CardChecks] ============ RULE: Tablet Price: every range is applied; the URL and both sliders show the range, and every card price is inside it; every judged card must fit ============
+
+2026-12-12 11:07:27.044 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-12 11:07:27.044 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:07:28.956 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:07:33.523 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-12 11:07:38.759 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-12 11:07:39.387 INFO  [GenericUtility] 'Price': the options settled at 5 option(s)
+2026-12-12 11:07:39.400 INFO  [RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+
+2026-12-12 11:07:39.401 INFO  [CardFilterFlows] ============ FILTER 'Price': checking up to 5 range(s) ============
+
+2026-12-12 11:07:39.427 INFO  [CardFilterFlows] ============ PRICE RANGE 'Up to ₹1,400' (position 1 of 5) ============
+2026-12-12 11:07:39.427 INFO  [CardFilterFlows] 'Up to ₹1,400': its link says no minimum to 140000 paise; clicking it
+2026-12-12 11:07:42.500 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:07:43.148 INFO  [CardFilterFlows] 'Up to ₹1,400': the URL shows '-140000' (expected '-140000'), the sliders read '₹245' to '₹1,400'; read 16 card(s): 15 with a price, 16 with a rating, 14 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-12 11:07:43.152 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Up to ₹1,400'
+2026-12-12 11:07:44.825 INFO  [CardFilterFlows] 'Up to ₹1,400' cleared
+
+2026-12-12 11:07:44.838 INFO  [CardFilterFlows] ============ PRICE RANGE '₹1,400 - ₹8,700' (position 2 of 5) ============
+2026-12-12 11:07:44.838 INFO  [CardFilterFlows] '₹1,400 - ₹8,700': its link says from 140000 paise to 870000 paise; clicking it
+2026-12-12 11:07:47.709 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:07:48.362 INFO  [CardFilterFlows] '₹1,400 - ₹8,700': the URL shows '140000-870000' (expected '140000-870000'), the sliders read '₹1,400' to '₹8,700'; read 16 card(s): 15 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 1 with no main offer
+2026-12-12 11:07:48.366 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹1,400 - ₹8,700'
+2026-12-12 11:07:50.023 INFO  [CardFilterFlows] '₹1,400 - ₹8,700' cleared
+
+2026-12-12 11:07:50.053 INFO  [CardFilterFlows] ============ PRICE RANGE '₹8,700 - ₹17,500' (position 3 of 5) ============
+2026-12-12 11:07:50.053 INFO  [CardFilterFlows] '₹8,700 - ₹17,500': its link says from 870000 paise to 1750000 paise; clicking it
+2026-12-12 11:07:52.932 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:07:53.794 INFO  [CardFilterFlows] '₹8,700 - ₹17,500': the URL shows '870000-1750000' (expected '870000-1750000'), the sliders read '₹8,700' to '₹17,500'; read 16 card(s): 15 with a price, 15 with a rating, 15 printing a discount, 16 with a delivery line, 1 with no main offer
+2026-12-12 11:07:53.798 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹8,700 - ₹17,500'
+2026-12-12 11:07:55.506 INFO  [CardFilterFlows] '₹8,700 - ₹17,500' cleared
+
+2026-12-12 11:07:55.523 INFO  [CardFilterFlows] ============ PRICE RANGE '₹17,500 - ₹33,500' (position 4 of 5) ============
+2026-12-12 11:07:55.523 INFO  [CardFilterFlows] '₹17,500 - ₹33,500': its link says from 1750000 paise to 3350000 paise; clicking it
+2026-12-12 11:07:58.394 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:07:59.004 INFO  [CardFilterFlows] '₹17,500 - ₹33,500': the URL shows '1750000-3350000' (expected '1750000-3350000'), the sliders read '₹17,500' to '₹33,500'; read 16 card(s): 16 with a price, 16 with a rating, 13 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:07:59.009 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹17,500 - ₹33,500'
+2026-12-12 11:08:00.701 INFO  [CardFilterFlows] '₹17,500 - ₹33,500' cleared
+
+2026-12-12 11:08:00.744 INFO  [CardFilterFlows] ============ PRICE RANGE 'Over ₹33,500' (position 5 of 5) ============
+2026-12-12 11:08:00.744 INFO  [CardFilterFlows] 'Over ₹33,500': its link says from 3350000 paise to no maximum; clicking it
+2026-12-12 11:08:03.700 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:08:04.642 INFO  [CardFilterFlows] 'Over ₹33,500': the URL shows '3350000-' (expected '3350000-'), the sliders read '₹33,500' to '₹258,600+'; read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:08:04.647 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Over ₹33,500'
+2026-12-12 11:08:06.363 INFO  [CardFilterFlows] 'Over ₹33,500' cleared
+
+2026-12-12 11:08:06.364 INFO  [CardFilterFlows] ============ FILTER 'Price' DONE: 5 range(s) read, not applied: none ============
+2026-12-12 11:08:06.365 INFO  [CardChecks] Saved what was read to collected/Tablet__Price.json
+2026-12-12 11:08:06.370 INFO  [CardFilterChecks] Price 'Up to ₹1,400': 1 card(s) with no main offer are not judged: Portronics MODESK Universal Mobile Holde
+2026-12-12 11:08:06.371 INFO  [CardChecks] CHECK Tablet Price 'Up to ₹1,400': 15 of 15 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:08:06.377 INFO  [CardFilterChecks] Price '₹1,400 - ₹8,700': 1 card(s) with no main offer are not judged: DOMO Slate SL39 4G Tablet PC,10.1 inch T
+2026-12-12 11:08:06.377 INFO  [CardChecks] CHECK Tablet Price '₹1,400 - ₹8,700': 15 of 15 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:08:06.380 INFO  [CardFilterChecks] Price '₹8,700 - ₹17,500': 1 card(s) with no main offer are not judged: Acer TAB V9-22, 8.68” IPS Display,MediaT
+2026-12-12 11:08:06.380 INFO  [CardChecks] CHECK Tablet Price '₹8,700 - ₹17,500': 15 of 15 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:08:06.383 INFO  [CardChecks] CHECK Tablet Price '₹17,500 - ₹33,500': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:08:06.387 INFO  [CardChecks] CHECK Tablet Price 'Over ₹33,500': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:08:06.389 INFO  [Test] Finished 'Tablet: Price range filter, checked on the cards': passed (expected passed) in 39444 ms

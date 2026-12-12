@@ -1,0 +1,146 @@
+2026-12-12 11:01:09.776 INFO  [Test] Started 'Laptop: Discount filter, checked on the cards' (project: chromium, worker 1)
+
+2026-12-12 11:01:09.814 INFO  [CardChecks] ============ RULE: Laptop Discount: every option is applied; the card text shows "NN% off" with NN at least the option's level (minus CARD_DISCOUNT_BUFFER points) anywhere in it; every judged card must fit ============
+
+2026-12-12 11:01:09.814 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-12 11:01:09.814 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:01:11.609 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:01:16.267 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-12 11:01:21.134 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=3O5Z4QF2KJFPF&sprefix=laptop%2Caps%2C272 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-12 11:01:26.542 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-12 11:01:26.543 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2026-12-12 11:01:26.628 INFO  [GenericUtility] In the left navigation: 'Discount'
+2026-12-12 11:01:27.163 INFO  [GenericUtility] 'Discount': the options settled at 5 option(s)
+2026-12-12 11:01:27.188 INFO  [CardFilterFlows] 'Discount' options on the page: [10% Off or more | 25% Off or more | 35% Off or more | 50% Off or more | 60% Off or more]
+2026-12-12 11:01:27.188 INFO  [RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+
+2026-12-12 11:01:27.188 INFO  [CardFilterFlows] ============ FILTER 'Discount': checking 5 of 5 option(s) ============
+
+2026-12-12 11:01:27.188 INFO  [CardFilterFlows] ============ OPTION '10% Off or more' (1 of 5) ============
+2026-12-12 11:01:27.188 INFO  [CardFilterFlows] Clicking '10% Off or more'
+2026-12-12 11:01:29.053 INFO  [CardFilterFlows] '10% Off or more' applied after 1865 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:30.082 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:30.673 INFO  [CardFilterFlows] '10% Off or more': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:01:30.683 INFO  [CardFilterFlows] Clicking "Clear" to remove '10% Off or more'
+2026-12-12 11:01:32.380 INFO  [CardFilterFlows] '10% Off or more' cleared
+
+2026-12-12 11:01:32.380 INFO  [CardFilterFlows] ============ OPTION '25% Off or more' (2 of 5) ============
+2026-12-12 11:01:32.380 INFO  [CardFilterFlows] Clicking '25% Off or more'
+2026-12-12 11:01:34.166 INFO  [CardFilterFlows] '25% Off or more' applied after 1786 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:35.186 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:35.797 INFO  [CardFilterFlows] '25% Off or more': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:01:35.805 INFO  [CardFilterFlows] Clicking "Clear" to remove '25% Off or more'
+2026-12-12 11:01:37.479 INFO  [CardFilterFlows] '25% Off or more' cleared
+
+2026-12-12 11:01:37.479 INFO  [CardFilterFlows] ============ OPTION '35% Off or more' (3 of 5) ============
+2026-12-12 11:01:37.479 INFO  [CardFilterFlows] Clicking '35% Off or more'
+2026-12-12 11:01:39.264 INFO  [CardFilterFlows] '35% Off or more' applied after 1785 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:40.287 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:40.751 INFO  [CardFilterFlows] '35% Off or more': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:01:40.758 INFO  [CardFilterFlows] Clicking "Clear" to remove '35% Off or more'
+2026-12-12 11:01:42.382 INFO  [CardFilterFlows] '35% Off or more' cleared
+
+2026-12-12 11:01:42.382 INFO  [CardFilterFlows] ============ OPTION '50% Off or more' (4 of 5) ============
+2026-12-12 11:01:42.382 INFO  [CardFilterFlows] Clicking '50% Off or more'
+2026-12-12 11:01:44.239 INFO  [CardFilterFlows] '50% Off or more' applied after 1857 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:45.261 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:45.694 INFO  [CardFilterFlows] '50% Off or more': read 16 card(s): 16 with a price, 15 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:01:45.700 INFO  [CardFilterFlows] Clicking "Clear" to remove '50% Off or more'
+2026-12-12 11:01:47.308 INFO  [CardFilterFlows] '50% Off or more' cleared
+
+2026-12-12 11:01:47.308 INFO  [CardFilterFlows] ============ OPTION '60% Off or more' (5 of 5) ============
+2026-12-12 11:01:47.308 INFO  [CardFilterFlows] Clicking '60% Off or more'
+2026-12-12 11:01:49.114 INFO  [CardFilterFlows] '60% Off or more' applied after 1806 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:50.134 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:50.755 INFO  [CardFilterFlows] '60% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 15 with a delivery line, 0 with no main offer
+2026-12-12 11:01:50.763 INFO  [CardFilterFlows] Clicking "Clear" to remove '60% Off or more'
+2026-12-12 11:01:52.417 INFO  [CardFilterFlows] '60% Off or more' cleared
+
+2026-12-12 11:01:52.417 INFO  [CardFilterFlows] ============ FILTER 'Discount' DONE: 5 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-12 11:01:52.418 INFO  [CardChecks] Saved what was read to collected/Laptop__Discount.json
+2026-12-12 11:01:52.419 INFO  [CardChecks] Discount '10% Off or more': B0HJ85P481 fits on "99M.R.P: ₹79,999₹79,999 (53% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.419 INFO  [CardChecks] Discount '10% Off or more': B0H8S8QYXF fits on "99M.R.P: ₹70,999₹70,999 (58% off)Save extra with No Cost"
+2026-12-12 11:01:52.419 INFO  [CardChecks] Discount '10% Off or more': B0H8P1NCMN fits on "90M.R.P: ₹86,990₹86,990 (39% off)10% Off on select cards1"
+2026-12-12 11:01:52.419 INFO  [CardChecks] Discount '10% Off or more': B0F29HNJL1 fits on "R.P: ₹1,45,120₹1,45,120 (59% off)Save extra with No Cost"
+2026-12-12 11:01:52.419 INFO  [CardChecks] Discount '10% Off or more': B0H2J8DDKH fits on "90M.R.P: ₹37,990₹37,990 (24% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.420 INFO  [CardChecks] Discount '10% Off or more': B0GZ3FBR3W fits on "R.P: ₹1,35,483₹1,35,483 (46% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.420 INFO  [CardChecks] Discount '10% Off or more': B0HLGM3VND fits on "R.P: ₹1,63,971₹1,63,971 (57% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.420 INFO  [CardChecks] Discount '10% Off or more': B0GR6HZV9D fits on "00M.R.P: ₹89,900₹89,900 (14% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.420 INFO  [CardChecks] Discount '10% Off or more': B0G2MT8YVV fits on "00M.R.P: ₹25,000₹25,000 (45% off)FREE delivery 14 - 19 De"
+2026-12-12 11:01:52.420 INFO  [CardChecks] Discount '10% Off or more': B09B2DNZFG fits on "R.P: ₹1,25,000₹1,25,000 (27% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.420 INFO  [CardChecks] Discount '10% Off or more': B0FZKZTXSN fits on "98M.R.P: ₹62,598₹62,598 (11% off)You pay ₹52,990 ₹3,000 o"
+2026-12-12 11:01:52.420 INFO  [CardChecks] Discount '10% Off or more': B0H94K2RSC fits on "R.P: ₹1,85,790₹1,85,790 (54% off)Save extra with No Cost"
+2026-12-12 11:01:52.420 INFO  [CardChecks] Discount '10% Off or more': B0GHSYD43X fits on "R.P: ₹1,00,990₹1,00,990 (53% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.420 INFO  [CardChecks] Discount '10% Off or more': B0H8P895HL fits on "R.P: ₹1,59,990₹1,59,990 (59% off)10% Off on select cards1"
+2026-12-12 11:01:52.420 INFO  [CardChecks] Discount '10% Off or more': B0D2642MBF fits on "00M.R.P: ₹65,000₹65,000 (22% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.420 INFO  [CardChecks] Discount '10% Off or more': B0GP5GXVQP fits on "90M.R.P: ₹50,990₹50,990 (16% off)Save extra with No Cost"
+2026-12-12 11:01:52.420 INFO  [CardChecks] CHECK Laptop Discount '10% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0HJ85P481 fits on "99M.R.P: ₹79,999₹79,999 (53% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0H8S8QYXF fits on "99M.R.P: ₹70,999₹70,999 (58% off)Save extra with No Cost"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0H8P1NCMN fits on "90M.R.P: ₹86,990₹86,990 (39% off)10% Off on select cards1"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0HLGM3VND fits on "R.P: ₹1,63,971₹1,63,971 (57% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0GZ3FBR3W fits on "R.P: ₹1,35,483₹1,35,483 (46% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0G2MT8YVV fits on "00M.R.P: ₹25,000₹25,000 (45% off)FREE delivery 14 - 19 De"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B09B2DNZFG fits on "R.P: ₹1,25,000₹1,25,000 (27% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0H8P895HL fits on "R.P: ₹1,59,990₹1,59,990 (59% off)10% Off on select cards1"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0H94K2RSC fits on "R.P: ₹1,85,790₹1,85,790 (54% off)Save extra with No Cost"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0H9X8PJW3 fits on "R.P: ₹1,11,490₹1,11,490 (54% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0H25X3W7F fits on "R.P: ₹1,55,990₹1,55,990 (31% off)10% Off on select cards1"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0H7HSNRK9 fits on "00M.R.P: ₹85,000₹85,000 (36% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0GWQC4JGJ fits on "R.P: ₹1,39,201₹1,39,201 (25% off)Save extra with No Cost"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0H6MGH59R fits on "99M.R.P: ₹34,999₹34,999 (37% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.421 INFO  [CardChecks] Discount '25% Off or more': B0H2DHYFQZ fits on "90M.R.P: ₹51,990₹51,990 (27% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.421 INFO  [CardChecks] CHECK Laptop Discount '25% Off or more': 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:01:52.421 WARN  [CardChecks] Laptop Discount '25% Off or more': do not fit: HP 15, (i3 14th Gen) Intel Core 3 100U (8GB DDR5,
+2026-12-12 11:01:52.422 INFO  [CardChecks] Discount '35% Off or more': B0HJ85P481 fits on "99M.R.P: ₹79,999₹79,999 (53% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0H8S8QYXF fits on "99M.R.P: ₹70,999₹70,999 (58% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0H8P1NCMN fits on "90M.R.P: ₹86,990₹86,990 (39% off)10% Off on select cards1"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0G2MT8YVV fits on "00M.R.P: ₹25,000₹25,000 (45% off)FREE delivery 14 - 19 De"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0H4MMW5JZ fits on "00M.R.P: ₹57,500₹57,500 (35% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0HLGM3VND fits on "R.P: ₹1,63,971₹1,63,971 (57% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0H94K2RSC fits on "R.P: ₹1,85,790₹1,85,790 (54% off)Save extra with No Cost"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0H8P895HL fits on "R.P: ₹1,59,990₹1,59,990 (59% off)10% Off on select cards1"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0H9X8PJW3 fits on "R.P: ₹1,11,490₹1,11,490 (54% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0HMJSPTW6 fits on "R.P: ₹1,19,999₹1,19,999 (38% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0H7HSNRK9 fits on "00M.R.P: ₹85,000₹85,000 (36% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0H6MGH59R fits on "99M.R.P: ₹34,999₹34,999 (37% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0H268Z1CC fits on "R.P: ₹1,53,590₹1,53,590 (39% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0G2R8YYXZ fits on "R.P: ₹1,50,000₹1,50,000 (36% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.423 INFO  [CardChecks] Discount '35% Off or more': B0HF7X1XS1 fits on "R.P: ₹2,46,490₹2,46,490 (40% off)Save extra with No Cost"
+2026-12-12 11:01:52.423 INFO  [CardChecks] CHECK Laptop Discount '35% Off or more': 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:01:52.423 WARN  [CardChecks] Laptop Discount '35% Off or more': do not fit: HP Victus, AMD Ryzen 7 7445HS, 6GB RTX 3050, 16GB
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0HK7QBFYM fits on "R.P: ₹2,38,629₹2,38,629 (60% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0HJ85P481 fits on "99M.R.P: ₹79,999₹79,999 (53% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0HKCW8F4K fits on "R.P: ₹3,38,045₹3,38,045 (52% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0H8S8QYXF fits on "99M.R.P: ₹70,999₹70,999 (58% off)Save extra with No Cost"
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0H94K2RSC fits on "R.P: ₹1,85,790₹1,85,790 (54% off)Save extra with No Cost"
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0H8P895HL fits on "R.P: ₹1,59,990₹1,59,990 (59% off)10% Off on select cards1"
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0HLGM3VND fits on "R.P: ₹1,63,971₹1,63,971 (57% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0H7HHBFTJ fits on "R.P: ₹1,70,490₹1,70,490 (55% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0H6PW8WQC fits on "R.P: ₹2,12,900₹2,12,900 (65% off)Save extra with No Cost"
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0H9X8PJW3 fits on "R.P: ₹1,11,490₹1,11,490 (54% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0HM3VDCHK fits on "99M.R.P: ₹95,999₹95,999 (52% off)FREE delivery Mon, 14 De"
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0H6WHHSHR fits on "R.P: ₹1,68,890₹1,68,890 (51% off)Save extra with No Cost"
+2026-12-12 11:01:52.424 INFO  [CardChecks] Discount '50% Off or more': B0H8NXNGWS fits on "R.P: ₹1,59,990₹1,59,990 (58% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.424 INFO  [CardChecks] CHECK Laptop Discount '50% Off or more': 13 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-12 11:01:52.424 WARN  [CardChecks] Laptop Discount '50% Off or more': do not fit: HP Victus, 14th Gen Intel Core i5-14450HX, 6GB RTX | HP Victus Smartchoice, AMD Ryzen 7 7445HS, 6GB RTX [the card shows no discount ('NN% off' nowhere in its text)] | Lenovo IdeaPad Slim 3 Ryzen 3 30 15.6" (39.6cm) FH
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B0HK7QBFYM fits on "R.P: ₹2,38,629₹2,38,629 (60% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B0H6PW8WQC fits on "R.P: ₹2,12,900₹2,12,900 (65% off)Save extra with No Cost"
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B0HKZC2BSB fits on "R.P: ₹1,75,000₹1,75,000 (61% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B0H6XQLM17 fits on "R.P: ₹1,88,340₹1,88,340 (60% off)Save extra with No Cost"
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B0FC656XGK fits on "90M.R.P: ₹39,990₹39,990 (62% off)Add to cart"
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B0994GP1CX fits on ".P: ₹999M.R.P: ₹999₹999 (90% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B0C376RWQP fits on ",399M.R.P: ₹1,399₹1,399 (84% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B0D9FL6CFX fits on ",999M.R.P: ₹1,999₹1,999 (85% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B0DSHZLRQB fits on ".P: ₹499M.R.P: ₹499₹499 (84% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B099ZXYCWP fits on ",999M.R.P: ₹1,999₹1,999 (83% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B0CXDN7V9N fits on ",299M.R.P: ₹1,299₹1,299 (82% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B0CSWJSC42 fits on ".P: ₹999M.R.P: ₹999₹999 (69% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.425 INFO  [CardChecks] Discount '60% Off or more': B0GX9KQN5V fits on ",499M.R.P: ₹1,499₹1,499 (80% off)Up to 5% back with Amazo"
+2026-12-12 11:01:52.425 INFO  [CardChecks] CHECK Laptop Discount '60% Off or more': 13 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-12 11:01:52.425 WARN  [CardChecks] Laptop Discount '60% Off or more': do not fit: HP Victus Smartchoice, AMD Ryzen 7 7445HS, 6GB RTX [the card shows no discount ('NN% off' nowhere in its text)] | DELL (Renewed) PRO 15 (2026), Intel (i3 10th Gen)  | Dell Renewed Inspiron 15 DC15250 Laptop (Intel Cor
+2026-12-12 11:01:52.490 INFO  [Test] Finished 'Laptop: Discount filter, checked on the cards': failed (expected passed) in 42649 ms
+2026-12-12 11:01:52.490 ERROR [Test] Failure: Error: Laptop Discount '25% Off or more': the share that fits must be at least 1. Not fitting: HP 15, (i3 14th Gen) Intel Core 3 100U (8GB DDR5,  |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-12 11:01:52.490 ERROR [Test] Failure: Error: Laptop Discount '35% Off or more': the share that fits must be at least 1. Not fitting: HP Victus, AMD Ryzen 7 7445HS, 6GB RTX 3050, 16GB  |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-12 11:01:52.490 ERROR [Test] Failure: Error: Laptop Discount '50% Off or more': the share that fits must be at least 1. Not fitting: HP Victus, 14th Gen Intel Core i5-14450HX, 6GB RTX | HP Victus Smartchoice, AMD Ryzen 7 7445HS, 6GB RTX [the card shows no discount ('NN% off' nowhere in its text)] | Lenovo IdeaPad Slim 3 Ryzen 3 30 15.6" (39.6cm) FH |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-12 11:01:52.490 ERROR [Test] Failure: Error: Laptop Discount '60% Off or more': the share that fits must be at least 1. Not fitting: HP Victus Smartchoice, AMD Ryzen 7 7445HS, 6GB RTX [the card shows no discount ('NN% off' nowhere in its text)] | DELL (Renewed) PRO 15 (2026), Intel (i3 10th Gen)  | Dell Renewed Inspiron 15 DC15250 Laptop (Intel Cor |  | expect(received).toBeGreaterThanOrEqual(expected)

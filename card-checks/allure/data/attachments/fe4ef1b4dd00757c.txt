@@ -1,0 +1,100 @@
+2026-12-12 11:04:41.300 INFO  [Test] Started 'Tablet: Brands filter, checked on the cards' (project: chromium, worker 2)
+
+2026-12-12 11:04:41.359 INFO  [CardChecks] ============ RULE: Tablet Brands: every option is applied; the brand, or a known alias of it, is a whole word of the card's title; every judged card must fit ============
+
+2026-12-12 11:04:41.359 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-12 11:04:41.359 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:04:43.035 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:04:47.599 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-12 11:04:52.831 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-12 11:04:53.081 INFO  [GenericUtility] In the left navigation: 'Brands'
+2026-12-12 11:04:53.784 INFO  [GenericUtility] 'Brands': the options settled at 7 option(s)
+2026-12-12 11:04:56.068 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 8 option(s))
+2026-12-12 11:04:56.088 INFO  [CardFilterFlows] 'Brands' options on the page: [Samsung | Apple | Lenovo | Acer | Redmi | IKALL | DOMO | reMarkable]
+2026-12-12 11:04:56.088 INFO  [RunConfig] Filter options (cron run): limit all, 8 on the page, using 8
+
+2026-12-12 11:04:56.088 INFO  [CardFilterFlows] ============ FILTER 'Brands': checking 8 of 8 option(s) ============
+
+2026-12-12 11:04:56.088 INFO  [CardFilterFlows] ============ OPTION 'Samsung' (1 of 8) ============
+2026-12-12 11:04:56.088 INFO  [CardFilterFlows] Clicking 'Samsung'
+2026-12-12 11:05:03.060 INFO  [CardFilterFlows] 'Brands': expanded the list (8 to 7 option(s))
+2026-12-12 11:05:04.862 INFO  [CardFilterFlows] 'Samsung' applied after 8774 ms: the "Clear" link of the filter shows
+2026-12-12 11:05:05.893 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:05:06.809 INFO  [CardFilterFlows] 'Samsung': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:05:06.828 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Samsung'
+2026-12-12 11:05:08.517 INFO  [CardFilterFlows] 'Samsung' cleared
+
+2026-12-12 11:05:08.517 INFO  [CardFilterFlows] ============ OPTION 'Apple' (2 of 8) ============
+2026-12-12 11:05:08.517 INFO  [CardFilterFlows] Clicking 'Apple'
+2026-12-12 11:05:11.079 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 8 option(s))
+2026-12-12 11:05:12.864 INFO  [CardFilterFlows] 'Apple' applied after 4347 ms: the "Clear" link of the filter shows
+2026-12-12 11:05:13.898 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:05:14.517 INFO  [CardFilterFlows] 'Apple': read 16 card(s): 16 with a price, 12 with a rating, 4 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:05:14.526 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Apple'
+2026-12-12 11:05:16.203 INFO  [CardFilterFlows] 'Apple' cleared
+
+2026-12-12 11:05:16.203 INFO  [CardFilterFlows] ============ OPTION 'Lenovo' (3 of 8) ============
+2026-12-12 11:05:16.203 INFO  [CardFilterFlows] Clicking 'Lenovo'
+2026-12-12 11:05:18.603 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 8 option(s))
+2026-12-12 11:05:20.380 INFO  [CardFilterFlows] 'Lenovo' applied after 4177 ms: the "Clear" link of the filter shows
+2026-12-12 11:05:21.413 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:05:21.968 INFO  [CardFilterFlows] 'Lenovo': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:05:21.978 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Lenovo'
+2026-12-12 11:05:23.650 INFO  [CardFilterFlows] 'Lenovo' cleared
+
+2026-12-12 11:05:23.650 INFO  [CardFilterFlows] ============ OPTION 'Acer' (4 of 8) ============
+2026-12-12 11:05:23.650 INFO  [CardFilterFlows] Clicking 'Acer'
+2026-12-12 11:05:26.194 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 8 option(s))
+2026-12-12 11:05:28.018 INFO  [CardFilterFlows] 'Acer' applied after 4368 ms: the "Clear" link of the filter shows
+2026-12-12 11:05:29.040 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:05:29.688 INFO  [CardFilterFlows] 'Acer': read 16 card(s): 15 with a price, 14 with a rating, 13 printing a discount, 16 with a delivery line, 1 with no main offer
+2026-12-12 11:05:29.698 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Acer'
+2026-12-12 11:05:31.359 INFO  [CardFilterFlows] 'Acer' cleared
+
+2026-12-12 11:05:31.359 INFO  [CardFilterFlows] ============ OPTION 'Redmi' (5 of 8) ============
+2026-12-12 11:05:31.359 INFO  [CardFilterFlows] Clicking 'Redmi'
+2026-12-12 11:05:33.668 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 8 option(s))
+2026-12-12 11:05:35.412 INFO  [CardFilterFlows] 'Redmi' applied after 4053 ms: the "Clear" link of the filter shows
+2026-12-12 11:05:36.427 INFO  [CardFilterFlows] The cards settled: 6 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:05:36.631 INFO  [CardFilterFlows] 'Redmi': read 6 card(s): 6 with a price, 6 with a rating, 5 printing a discount, 6 with a delivery line, 0 with no main offer
+2026-12-12 11:05:36.639 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Redmi'
+2026-12-12 11:05:38.303 INFO  [CardFilterFlows] 'Redmi' cleared
+
+2026-12-12 11:05:38.304 INFO  [CardFilterFlows] ============ OPTION 'IKALL' (6 of 8) ============
+2026-12-12 11:05:38.304 INFO  [CardFilterFlows] Clicking 'IKALL'
+2026-12-12 11:05:40.949 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 8 option(s))
+2026-12-12 11:05:42.711 INFO  [CardFilterFlows] 'IKALL' applied after 4407 ms: the "Clear" link of the filter shows
+2026-12-12 11:05:43.728 INFO  [CardFilterFlows] The cards settled: 14 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:05:44.172 INFO  [CardFilterFlows] 'IKALL': read 14 card(s): 14 with a price, 14 with a rating, 14 printing a discount, 14 with a delivery line, 0 with no main offer
+2026-12-12 11:05:44.180 INFO  [CardFilterFlows] Clicking "Clear" to remove 'IKALL'
+2026-12-12 11:05:45.811 INFO  [CardFilterFlows] 'IKALL' cleared
+
+2026-12-12 11:05:45.811 INFO  [CardFilterFlows] ============ OPTION 'DOMO' (7 of 8) ============
+2026-12-12 11:05:45.811 INFO  [CardFilterFlows] Clicking 'DOMO'
+2026-12-12 11:05:48.133 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 8 option(s))
+2026-12-12 11:05:49.952 INFO  [CardFilterFlows] 'DOMO' applied after 4141 ms: the "Clear" link of the filter shows
+2026-12-12 11:05:50.975 INFO  [CardFilterFlows] The cards settled: 15 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:05:51.447 INFO  [CardFilterFlows] 'DOMO': read 15 card(s): 14 with a price, 13 with a rating, 14 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-12 11:05:51.454 INFO  [CardFilterFlows] Clicking "Clear" to remove 'DOMO'
+2026-12-12 11:05:53.092 INFO  [CardFilterFlows] 'DOMO' cleared
+
+2026-12-12 11:05:53.092 INFO  [CardFilterFlows] ============ OPTION 'reMarkable' (8 of 8) ============
+2026-12-12 11:05:53.092 INFO  [CardFilterFlows] Clicking 'reMarkable'
+2026-12-12 11:05:55.813 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 8 option(s))
+2026-12-12 11:05:57.592 INFO  [CardFilterFlows] 'reMarkable' applied after 4500 ms: the "Clear" link of the filter shows
+2026-12-12 11:05:58.609 INFO  [CardFilterFlows] The cards settled: 5 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:05:58.755 INFO  [CardFilterFlows] 'reMarkable': read 5 card(s): 5 with a price, 5 with a rating, 3 printing a discount, 5 with a delivery line, 0 with no main offer
+2026-12-12 11:05:58.764 INFO  [CardFilterFlows] Clicking "Clear" to remove 'reMarkable'
+2026-12-12 11:06:00.422 INFO  [CardFilterFlows] 'reMarkable' cleared
+
+2026-12-12 11:06:00.422 INFO  [CardFilterFlows] ============ FILTER 'Brands' DONE: 8 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-12 11:06:00.423 INFO  [CardChecks] Saved what was read to collected/Tablet__Brands.json
+2026-12-12 11:06:00.425 INFO  [CardChecks] CHECK Tablet Brands 'Samsung': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:06:00.426 INFO  [CardChecks] CHECK Tablet Brands 'Apple': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:06:00.427 INFO  [CardChecks] CHECK Tablet Brands 'Lenovo': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:06:00.428 INFO  [CardChecks] CHECK Tablet Brands 'Acer': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:06:00.428 INFO  [CardChecks] CHECK Tablet Brands 'Redmi': 6 of 6 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:06:00.429 INFO  [CardChecks] CHECK Tablet Brands 'IKALL': 14 of 14 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:06:00.430 INFO  [CardChecks] CHECK Tablet Brands 'DOMO': 15 of 15 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:06:00.430 INFO  [CardChecks] CHECK Tablet Brands 'reMarkable': 5 of 5 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:06:00.432 INFO  [Test] Finished 'Tablet: Brands filter, checked on the cards': passed (expected passed) in 79136 ms

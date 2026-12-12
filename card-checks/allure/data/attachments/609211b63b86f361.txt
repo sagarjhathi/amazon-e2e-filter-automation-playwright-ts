@@ -1,0 +1,4 @@
+[Tablet: rating on the card equals the rating on the product page] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=270IX4MK3GKAX&sprefix=tablet%2Caps%2C240; reloading in 2000 ms (1/5)
+[Tablet: rating on the card equals the rating on the product page] Service unavailable (503) page detected at https://www.amazon.in/dp/B0FDWFRC48; reloading in 2000 ms (1/5)
+[Tablet: rating on the card equals the rating on the product page] Service unavailable (503) page detected at https://www.amazon.in/dp/B0G4QQNK1K; reloading in 2000 ms (1/5)
+[Tablet: rating on the card equals the rating on the product page] Service unavailable (503) page detected at https://www.amazon.in/dp/B0HCTHQRVJ; reloading in 2000 ms (1/5)

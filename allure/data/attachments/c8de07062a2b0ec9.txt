@@ -1,0 +1,1092 @@
+2026-12-12 10:56:17.257 INFO  [Test] Started 'Laptop: verifyingProcessorSpeedFilterFunctionality ' (project: chromium, attempt 2 of 2, worker 5)
+2026-12-12 10:56:18.700 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 10:56:24.152 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=2CWDI9AA8YF7Q&sprefix=laptop%2Caps%2C263 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-12 10:56:28.604 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-12 10:56:28.702 INFO  [GenericUtility] In the left navigation: 'Processor Speed'
+2026-12-12 10:56:29.215 INFO  [GenericUtility] 'Processor Speed': the options settled at 8 option(s)
+2026-12-12 10:56:29.215 INFO  [RunConfig] Filter options (cron run): limit all, 8 on the page, using 8
+
+2026-12-12 10:56:29.217 INFO  [SharedFilterFlows] ============ FILTER 'Processor Speed': 8 option(s) on the page, checking 8 (url: www.amazon.in/s?k=Laptop, title: 'Amazon.in : Laptop') ============
+2026-12-12 10:56:29.792 INFO  [GenericUtility] 'Processor Speed': the options settled at 8 option(s)
+
+2026-12-12 10:56:29.795 INFO  [SharedFilterFlows] ============ OPTION 1 of 8: '1 to 1.59 GHz' ============
+2026-12-12 10:56:30.747 INFO  [SharedFilterFlows] '1 to 1.59 GHz' clicked; waiting for it to show as selected
+2026-12-12 10:56:31.340 INFO  [SharedFilterFlows] '1 to 1.59 GHz' APPLIED in 1.5s: it shows as selected
+2026-12-12 10:56:31.861 INFO  [RunConfig] Products (cron run): limit all, 22 on the page, using 22
+2026-12-12 10:56:31.861 INFO  [SharedFilterFlows] '1 to 1.59 GHz': 22 product(s) listed, reading 22 product page(s)
+2026-12-12 10:56:31.921 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:56:33.664 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 1: product tab opened
+2026-12-12 10:56:34.486 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 1: product page loaded (www.amazon.in/Acer-Smartchoice-Celeron-Graphics-A114-45/dp/B0H8S8QYXF/ref=sr_1_1)
+2026-12-12 10:56:39.650 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 1: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:56:39.700 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 1: text read (characters: title 194, key features 235, about 967, tech details 0)
+2026-12-12 10:56:39.700 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 1: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:56:39.716 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 1: product tab closed
+2026-12-12 10:56:39.716 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 1: READ, text found for: title, keyFeatures, about
+2026-12-12 10:56:39.796 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:56:40.952 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 2: product tab opened
+2026-12-12 10:56:41.679 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 2: product page loaded (www.amazon.in/Bellaluz-B410-Quad-Core-Processor-Graphics/dp/B0HJ2GCZDT/ref=sr_1_2)
+2026-12-12 10:56:46.877 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 2: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:56:46.903 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 2: text read (characters: title 198, key features 243, about 1600, tech details 0)
+2026-12-12 10:56:46.904 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 2: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:56:46.913 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 2: product tab closed
+2026-12-12 10:56:46.914 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 2: READ, text found for: title, keyFeatures, about
+2026-12-12 10:56:46.992 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:56:47.996 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 3: product tab opened
+2026-12-12 10:56:48.884 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 3: product page loaded (www.amazon.in/Acer-A325-45-Display-Celeron-Graphics/dp/B0HJ2P9R9S/ref=sr_1_3)
+2026-12-12 10:56:54.045 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 3: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:56:54.070 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 3: text read (characters: title 171, key features 247, about 818, tech details 0)
+2026-12-12 10:56:54.070 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 3: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:56:54.079 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 3: product tab closed
+2026-12-12 10:56:54.079 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 3: READ, text found for: title, keyFeatures, about
+2026-12-12 10:56:54.144 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:56:55.013 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 4: product tab opened
+2026-12-12 10:56:56.798 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 4: product page loaded (www.amazon.in/Apple-2026-MacBook-Laptop-chip/dp/B0GR64G4H6/ref=sxin_14_sbv_search_btf)
+2026-12-12 10:56:56.824 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 4: all 4 sections found after 0.0s
+2026-12-12 10:56:56.932 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 4: text read (characters: title 184, key features 228, about 1353, tech details 2617)
+2026-12-12 10:56:56.934 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 4: product tab closed
+2026-12-12 10:56:56.934 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:56:57.020 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:56:58.226 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 5: product tab opened
+2026-12-12 10:56:58.891 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 5: product page loaded (www.amazon.in/ASUS-Vivobook-i3-14th-Windows-X1504VAP-IN005WS/dp/B0H8P1NCMN/ref=sr_1_4)
+2026-12-12 10:57:04.051 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 5: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:57:04.077 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 5: text read (characters: title 197, key features 945, about 1182, tech details 0)
+2026-12-12 10:57:04.077 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 5: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:57:04.089 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 5: product tab closed
+2026-12-12 10:57:04.089 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 5: READ, text found for: title, keyFeatures, about
+2026-12-12 10:57:04.180 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:57:05.319 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 6: product tab opened
+2026-12-12 10:57:06.039 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 6: product page loaded (www.amazon.in/Apple-2026-MacBook-Laptop-chip/dp/B0GR64G4H6/ref=sr_1_5)
+2026-12-12 10:57:11.212 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 6: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:57:11.238 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 6: text read (characters: title 184, key features 228, about 1353, tech details 0)
+2026-12-12 10:57:11.238 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 6: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:57:11.251 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 6: product tab closed
+2026-12-12 10:57:11.252 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 6: READ, text found for: title, keyFeatures, about
+2026-12-12 10:57:11.313 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:57:12.431 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 7: product tab opened
+2026-12-12 10:57:13.253 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 7: product page loaded (www.amazon.in/Acer-Aspire-One-A114-45-14-inch/dp/B0HGMD8FCQ/ref=sr_1_6)
+2026-12-12 10:57:18.539 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 7: after 5.3s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:57:18.565 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 7: text read (characters: title 197, key features 260, about 1059, tech details 0)
+2026-12-12 10:57:18.566 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 7: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:57:18.576 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 7: product tab closed
+2026-12-12 10:57:18.576 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 7: READ, text found for: title, keyFeatures, about
+2026-12-12 10:57:18.638 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:57:19.766 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 8: product tab opened
+2026-12-12 10:57:20.850 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 8: product page loaded (www.amazon.in/Acer-i3-1305U-Premium-Windows-AL15-53/dp/B0DB1SDB87/ref=sr_1_7)
+2026-12-12 10:57:26.007 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 8: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:57:26.031 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 8: text read (characters: title 176, key features 253, about 887, tech details 0)
+2026-12-12 10:57:26.031 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 8: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:57:26.043 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 8: product tab closed
+2026-12-12 10:57:26.044 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 8: READ, text found for: title, keyFeatures, about
+2026-12-12 10:57:26.107 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:57:27.234 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 9: product tab opened
+2026-12-12 10:57:28.033 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 9: product page loaded (www.amazon.in/Acer-Smartchoice-Celeron-Graphics-A114-45/dp/B0HCYM4FCZ/ref=sr_1_8)
+2026-12-12 10:57:33.202 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 9: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:57:33.227 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 9: text read (characters: title 195, key features 236, about 967, tech details 0)
+2026-12-12 10:57:33.227 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 9: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:57:33.237 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 9: product tab closed
+2026-12-12 10:57:33.237 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 9: READ, text found for: title, keyFeatures, about
+2026-12-12 10:57:33.298 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:57:34.422 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 10: product tab opened
+2026-12-12 10:57:35.448 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 10: product page loaded (www.amazon.in/Samsung-Processor-ms-Office-Fingerprint-NP750XGJ-LG7IN/dp/B0FMS373M7/ref=sr_1_9)
+2026-12-12 10:57:40.610 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 10: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:57:40.634 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 10: text read (characters: title 197, key features 240, about 203, tech details 0)
+2026-12-12 10:57:40.634 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 10: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:57:40.645 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 10: product tab closed
+2026-12-12 10:57:40.645 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 10: READ, text found for: title, keyFeatures, about
+2026-12-12 10:57:40.740 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:57:41.874 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 11: product tab opened
+2026-12-12 10:57:42.473 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 11: product page loaded (www.amazon.in/Acer-Chromebook-Celeron-Processor-CO731/dp/B0H6MGH59R/ref=sr_1_10)
+2026-12-12 10:57:47.681 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 11: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:57:47.707 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 11: text read (characters: title 187, key features 239, about 743, tech details 0)
+2026-12-12 10:57:47.707 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 11: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:57:47.718 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 11: product tab closed
+2026-12-12 10:57:47.719 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 11: READ, text found for: title, keyFeatures, about
+2026-12-12 10:57:47.781 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:57:48.899 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 12: product tab opened
+2026-12-12 10:57:49.751 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 12: product page loaded (www.amazon.in/Acer-Aspire-Intel-Celeron-N4500/dp/B0HGGHQB3Q/ref=sr_1_11)
+2026-12-12 10:57:54.907 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 12: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:57:54.934 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 12: text read (characters: title 170, key features 289, about 2863, tech details 0)
+2026-12-12 10:57:54.934 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 12: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:57:54.944 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 12: product tab closed
+2026-12-12 10:57:54.944 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 12: READ, text found for: title, keyFeatures, about
+2026-12-12 10:57:55.005 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:57:56.697 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 13: product tab opened
+2026-12-12 10:57:58.511 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 13: product page loaded (www.amazon.in/Apple-2026-MacBook-Laptop-chip/dp/B0GR1DXY7L/ref=sxin_25_pa_sp_search_thematic_sspa)
+2026-12-12 10:57:58.536 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 13: all 4 sections found after 0.0s
+2026-12-12 10:57:58.652 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 13: text read (characters: title 199, key features 251, about 1285, tech details 2332)
+2026-12-12 10:57:58.660 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 13: product tab closed
+2026-12-12 10:57:58.660 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:57:58.721 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:57:59.813 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 14: product tab opened
+2026-12-12 10:58:01.731 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 14: product page loaded (www.amazon.in/Lenovo-IdeaPad-Smartchoice-38-35cm-83RR00TWIN/dp/B0HKJK4M3G/ref=sxin_25_pa_sp_search_thematic_sspa)
+2026-12-12 10:58:01.767 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 14: all 4 sections found after 0.0s
+2026-12-12 10:58:01.844 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 14: text read (characters: title 183, key features 268, about 712, tech details 5780)
+2026-12-12 10:58:01.854 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 14: product tab closed
+2026-12-12 10:58:01.854 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:58:01.914 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:58:03.117 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 15: product tab opened
+2026-12-12 10:58:03.145 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo4ODk5MDYyNjEwNTkwMDMxOjE3OTcwNzI5OTA6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTEzNTEwODU3NDAzMjo6Mjo6&url=%2FApple-2026-MacBook-Laptop-chip%2Fdp%2FB0GR1JWX1G%2Fref%3Dsxin_25_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D2CWDI9AA8YF7Q%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0GR1JWX1G%26pd_rd_r%3Dc69679e4-c4f3-445c-ac14-bdcd6098b948%26pd_rd_w%3D49GO0%26pd_rd_wg%3Dyw0eT%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DK1WDTGY8ACAT4WJGVTVP%26qid%3D1797072990%26refinements%3Dp_n_g-1001660211111%253A49894966031%26rnid%3D49894961031%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C263%26sr%3D1-3-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3DigHiJHaGNu%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=igHiJHaGNu&sp_cr=ZAZ (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-12 10:58:08.770 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-12 10:58:08.777 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 15: product page loaded (www.amazon.in/Apple-2026-MacBook-Laptop-chip/dp/B0GR1JWX1G/ref=sxin_25_pa_sp_search_thematic_sspa)
+2026-12-12 10:58:08.787 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 15: all 4 sections found after 0.0s
+2026-12-12 10:58:08.814 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 15: text read (characters: title 197, key features 247, about 1285, tech details 2693)
+2026-12-12 10:58:08.827 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 15: product tab closed
+2026-12-12 10:58:08.827 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:58:08.924 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:58:10.136 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 16: product tab opened
+2026-12-12 10:58:10.162 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo4ODk5MDYyNjEwNTkwMDMxOjE3OTcwNzI5OTA6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTQxNDUxNzYxNDYzMjo6Mzo6&url=%2FLenovo-Smartchoice-ThinkBook-22BGA028IG-Fingerprint%2Fdp%2FB0HKJQDMJT%2Fref%3Dsxin_25_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%253Aamzn1.sym.c0aab773-0319-4698-80e9-aa6aa69ab4cf%26crid%3D2CWDI9AA8YF7Q%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0HKJQDMJT%26pd_rd_r%3Dc69679e4-c4f3-445c-ac14-bdcd6098b948%26pd_rd_w%3D49GO0%26pd_rd_wg%3Dyw0eT%26pf_rd_p%3Dc0aab773-0319-4698-80e9-aa6aa69ab4cf%26pf_rd_r%3DK1WDTGY8ACAT4WJGVTVP%26qid%3D1797072990%26refinements%3Dp_n_g-1001660211111%253A49894966031%26rnid%3D49894961031%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C263%26sr%3D1-4-66673dcf-083f-43ba-b782-d4a436cc5cfb-spons%26aref%3Db8tNSt29iG%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=b8tNSt29iG&sp_cr=ZAZ (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/5)
+2026-12-12 10:58:15.244 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-12 10:58:15.250 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 16: product page loaded (www.amazon.in/Lenovo-Smartchoice-ThinkBook-22BGA028IG-Fingerprint/dp/B0HKJQDMJT/ref=sxin_25_pa_sp_search_thematic_sspa)
+2026-12-12 10:58:15.259 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 16: all 4 sections found after 0.0s
+2026-12-12 10:58:15.285 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 16: text read (characters: title 200, key features 324, about 956, tech details 3658)
+2026-12-12 10:58:15.295 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 16: product tab closed
+2026-12-12 10:58:15.295 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 10:58:25.356 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 17: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:58:30.358 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 17: attempt 1 of 2 could not scroll to the product or click it open (a tab should open within 5s): browserContext.waitForEvent: Timeout 5000ms exceeded while waiting for event "page"
+2026-12-12 10:58:30.445 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 17: opening it in a new tab (attempt 2 of 2)
+2026-12-12 10:58:35.447 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 17: attempt 2 of 2 could not scroll to the product or click it open (a tab should open within 5s): browserContext.waitForEvent: Timeout 5000ms exceeded while waiting for event "page"
+2026-12-12 10:58:35.451 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 17: no product tab opened, so its details are skipped
+2026-12-12 10:58:35.515 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 18: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:58:36.694 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 18: product tab opened
+2026-12-12 10:58:37.511 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 18: product page loaded (www.amazon.in/Apple-2026-MacBook-Laptop-chip/dp/B0GR6HZV9D/ref=sr_1_12)
+2026-12-12 10:58:42.678 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 18: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:58:42.716 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 18: text read (characters: title 194, key features 228, about 1353, tech details 0)
+2026-12-12 10:58:42.716 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 18: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:58:42.729 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 18: product tab closed
+2026-12-12 10:58:42.729 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 18: READ, text found for: title, keyFeatures, about
+2026-12-12 10:58:42.797 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 19: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:58:43.911 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 19: product tab opened
+2026-12-12 10:58:44.677 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 19: product page loaded (www.amazon.in/ASUS-Vivobook-i3-14th-Windows-X1504VAP-BQ1321WS/dp/B09BB8DQKN/ref=sr_1_13)
+2026-12-12 10:58:49.893 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 19: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:58:49.919 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 19: text read (characters: title 198, key features 302, about 1182, tech details 0)
+2026-12-12 10:58:49.919 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 19: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:58:49.928 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 19: product tab closed
+2026-12-12 10:58:49.928 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 19: READ, text found for: title, keyFeatures, about
+2026-12-12 10:58:50.049 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 20: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:58:51.179 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 20: product tab opened
+2026-12-12 10:58:51.912 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 20: product page loaded (www.amazon.in/Acer-i5-1334U-Processor-LED-Backlit-A325-53/dp/B0GTZSC5FH/ref=sr_1_14)
+2026-12-12 10:58:57.080 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 20: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:58:57.105 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 20: text read (characters: title 184, key features 237, about 745, tech details 0)
+2026-12-12 10:58:57.105 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 20: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:58:57.116 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 20: product tab closed
+2026-12-12 10:58:57.116 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 20: READ, text found for: title, keyFeatures, about
+2026-12-12 10:58:57.181 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 21: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:58:58.296 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 21: product tab opened
+2026-12-12 10:58:59.403 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 21: product page loaded (www.amazon.in/Acer-Celeron-Processor-LPDDR4X-A325-45/dp/B0D7PTFFZH/ref=sr_1_15)
+2026-12-12 10:59:04.627 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 21: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:59:04.658 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 21: text read (characters: title 184, key features 232, about 1028, tech details 0)
+2026-12-12 10:59:04.658 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 21: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:59:04.669 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 21: product tab closed
+2026-12-12 10:59:04.669 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 21: READ, text found for: title, keyFeatures, about
+2026-12-12 10:59:04.759 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 22: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:59:05.883 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 22: product tab opened
+2026-12-12 10:59:06.772 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 22: product page loaded (www.amazon.in/ASUS-Vivobook-i5-14th-Fingerprint-X1504VAP-IN011WS/dp/B0H8P895HL/ref=sr_1_16)
+2026-12-12 10:59:11.948 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 22: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:59:11.975 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 22: text read (characters: title 199, key features 961, about 1274, tech details 0)
+2026-12-12 10:59:11.976 WARN  [SharedFilterFlows] '1 to 1.59 GHz' product 22: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:59:11.989 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 22: product tab closed
+2026-12-12 10:59:11.989 INFO  [SharedFilterFlows] '1 to 1.59 GHz' product 22: READ, text found for: title, keyFeatures, about
+2026-12-12 10:59:14.428 INFO  [SharedFilterFlows] '1 to 1.59 GHz' cleared; it no longer shows as selected
+2026-12-12 10:59:14.428 INFO  [SharedFilterFlows] '1 to 1.59 GHz' finished in 164.6s: 22 product result(s) so far, 1 of this option's products not read
+2026-12-12 10:59:15.360 INFO  [GenericUtility] 'Processor Speed': the options settled at 8 option(s)
+
+2026-12-12 10:59:15.418 INFO  [SharedFilterFlows] ============ OPTION 2 of 8: '1.60 to 1.79 GHz' ============
+2026-12-12 10:59:17.489 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' clicked; waiting for it to show as selected
+2026-12-12 10:59:18.087 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' APPLIED in 2.7s: it shows as selected
+2026-12-12 10:59:18.598 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 10:59:18.598 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 10:59:18.681 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:59:20.401 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 1: product tab opened
+2026-12-12 10:59:21.246 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 1: product page loaded (www.amazon.in/Acer-Aspire-i3-1315U-Display-A325-53/dp/B0HKJ7Y4V6/ref=sr_1_1)
+2026-12-12 10:59:26.494 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 1: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:59:26.519 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 1: text read (characters: title 155, key features 261, about 754, tech details 0)
+2026-12-12 10:59:26.519 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 1: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:59:26.528 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 1: product tab closed
+2026-12-12 10:59:26.529 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 1: READ, text found for: title, keyFeatures, about
+2026-12-12 10:59:26.609 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:59:27.657 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 2: product tab opened
+2026-12-12 10:59:28.436 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 2: product page loaded (www.amazon.in/acer-A325-53-i3-1305U-Graphics-Windows/dp/B0FQJSHM23/ref=sr_1_2)
+2026-12-12 10:59:33.610 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 2: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:59:33.637 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 2: text read (characters: title 160, key features 253, about 961, tech details 0)
+2026-12-12 10:59:33.638 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 2: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:59:33.646 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 2: product tab closed
+2026-12-12 10:59:33.646 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 2: READ, text found for: title, keyFeatures, about
+2026-12-12 10:59:33.731 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:59:34.712 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 3: product tab opened
+2026-12-12 10:59:35.265 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 3: product page loaded (www.amazon.in/Acer-TravelLite-TL05-41M-Graphics-Warranty/dp/B0H8GHVPLG/ref=sr_1_3)
+2026-12-12 10:59:40.436 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 3: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:59:40.463 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 3: text read (characters: title 191, key features 227, about 1287, tech details 0)
+2026-12-12 10:59:40.463 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 3: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:59:40.472 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 3: product tab closed
+2026-12-12 10:59:40.472 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 3: READ, text found for: title, keyFeatures, about
+2026-12-12 10:59:40.554 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:59:41.737 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 4: product tab opened
+2026-12-12 10:59:42.373 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 4: product page loaded (www.amazon.in/Acer-i3-1305U-39-62cm-Display-AL15-53/dp/B0H5Q5JSGY/ref=sr_1_4)
+2026-12-12 10:59:47.626 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 4: after 5.3s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:59:47.652 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 4: text read (characters: title 190, key features 238, about 1095, tech details 0)
+2026-12-12 10:59:47.652 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 4: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:59:47.662 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 4: product tab closed
+2026-12-12 10:59:47.663 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 4: READ, text found for: title, keyFeatures, about
+2026-12-12 10:59:47.742 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:59:48.861 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 5: product tab opened
+2026-12-12 10:59:49.668 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 5: product page loaded (www.amazon.in/Acer-Aspire-i3-1315U-Display-A325-53/dp/B0HK7CVVNM/ref=sr_1_5)
+2026-12-12 10:59:54.935 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 5: after 5.3s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 10:59:54.960 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 5: text read (characters: title 156, key features 256, about 755, tech details 0)
+2026-12-12 10:59:54.960 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 5: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 10:59:54.970 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 5: product tab closed
+2026-12-12 10:59:54.970 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 5: READ, text found for: title, keyFeatures, about
+2026-12-12 10:59:55.071 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 10:59:56.211 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 6: product tab opened
+2026-12-12 10:59:56.825 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 6: product page loaded (www.amazon.in/acer-TravelLite-Business-Processor-TL14-52M/dp/B0FCMPWZ2R/ref=sr_1_6)
+2026-12-12 11:00:02.052 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 6: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:00:02.077 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 6: text read (characters: title 164, key features 314, about 516, tech details 0)
+2026-12-12 11:00:02.077 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 6: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:00:02.086 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 6: product tab closed
+2026-12-12 11:00:02.087 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 6: READ, text found for: title, keyFeatures, about
+2026-12-12 11:00:02.166 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:00:03.292 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 7: product tab opened
+2026-12-12 11:00:03.802 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 7: product page loaded (www.amazon.in/%F0%9D%97%9B%F0%9D%97%A3%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%AF%F0%9D%97%BC%F0%9D%97%BC%F0%9D%97%B8Model-Business-Laptop-InteI-10th/dp/B0HPFKDYGS/ref=sr_1_7)
+2026-12-12 11:00:08.992 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 7: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:00:09.020 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 7: text read (characters: title 167, key features 251, about 503, tech details 0)
+2026-12-12 11:00:09.020 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 7: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:00:09.030 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 7: product tab closed
+2026-12-12 11:00:09.030 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 7: READ, text found for: title, keyFeatures, about
+2026-12-12 11:00:09.145 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:00:10.160 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 8: product tab opened
+2026-12-12 11:00:10.839 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 8: product page loaded (www.amazon.in/ASUS-Vivobook-Upgradeable-Windows-X1607CA-MB349WS/dp/B0H8P8M4VL/ref=sr_1_8)
+2026-12-12 11:00:15.998 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 8: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:00:16.024 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 8: text read (characters: title 199, key features 980, about 1288, tech details 0)
+2026-12-12 11:00:16.024 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 8: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:00:16.036 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 8: product tab closed
+2026-12-12 11:00:16.036 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 8: READ, text found for: title, keyFeatures, about
+2026-12-12 11:00:16.127 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:00:16.988 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 9: product tab opened
+2026-12-12 11:00:17.619 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 9: product page loaded (www.amazon.in/%F0%9D%97%9B%F0%9D%97%A3%F0%9D%97%A3%F0%9D%97%BF%F0%9D%97%BC%F0%9D%97%AF%F0%9D%97%BC%F0%9D%97%BC%F0%9D%97%B8Model-Business-Laptop-InteI-Webcam/dp/B0HVCPNVGS/ref=sr_1_9)
+2026-12-12 11:00:22.804 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 9: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:00:22.829 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 9: text read (characters: title 119, key features 259, about 998, tech details 0)
+2026-12-12 11:00:22.829 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 9: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:00:22.837 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 9: product tab closed
+2026-12-12 11:00:22.837 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 9: READ, text found for: title, keyFeatures, about
+2026-12-12 11:00:22.941 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:00:23.943 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 10: product tab opened
+2026-12-12 11:00:24.504 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 10: product page loaded (www.amazon.in/Acer-Lightweight-Upgradable-Ultra-Fast-Graphics/dp/B0HTC3BFR5/ref=sr_1_10)
+2026-12-12 11:00:29.671 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 10: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:00:29.696 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 10: text read (characters: title 199, key features 286, about 1742, tech details 0)
+2026-12-12 11:00:29.696 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 10: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:00:29.705 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 10: product tab closed
+2026-12-12 11:00:29.705 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 10: READ, text found for: title, keyFeatures, about
+2026-12-12 11:00:29.781 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:00:31.054 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 11: product tab opened
+2026-12-12 11:00:31.735 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 11: product page loaded (www.amazon.in/Acer-TravelLite-TL04-51M-i3-1305U-Warranty/dp/B0F2W11726/ref=sr_1_11)
+2026-12-12 11:00:36.933 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 11: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:00:36.959 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 11: text read (characters: title 186, key features 235, about 1009, tech details 0)
+2026-12-12 11:00:36.959 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 11: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:00:36.969 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 11: product tab closed
+2026-12-12 11:00:36.969 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 11: READ, text found for: title, keyFeatures, about
+2026-12-12 11:00:37.049 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:00:38.035 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 12: product tab opened
+2026-12-12 11:00:38.682 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 12: product page loaded (www.amazon.in/ASUS-Smartchoice-Touchscreen-Office24-UX3405CA-QL1111WS/dp/B0GX9K5JJF/ref=sr_1_12)
+2026-12-12 11:00:43.856 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 12: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:00:43.883 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 12: text read (characters: title 193, key features 266, about 1319, tech details 0)
+2026-12-12 11:00:43.883 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 12: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:00:43.897 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 12: product tab closed
+2026-12-12 11:00:43.897 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 12: READ, text found for: title, keyFeatures, about
+2026-12-12 11:00:43.979 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:00:45.071 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 13: product tab opened
+2026-12-12 11:00:45.647 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 13: product page loaded (www.amazon.in/Acer-Aspire-i3-1315U-Display-A325-53/dp/B0HK7LHBMM/ref=sr_1_13)
+2026-12-12 11:00:50.913 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 13: after 5.3s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:00:50.938 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 13: text read (characters: title 153, key features 237, about 754, tech details 0)
+2026-12-12 11:00:50.938 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 13: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:00:50.946 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 13: product tab closed
+2026-12-12 11:00:50.946 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 13: READ, text found for: title, keyFeatures, about
+2026-12-12 11:00:51.026 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:00:52.838 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 14: product tab opened
+2026-12-12 11:00:53.485 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 14: product page loaded (www.amazon.in/HP-Anti-Glare-Micro-Edge-Offic24-fd1444TU/dp/B0FZ9L3QQF/ref=sr_1_14)
+2026-12-12 11:00:58.734 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 14: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:00:58.761 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 14: text read (characters: title 193, key features 251, about 1203, tech details 0)
+2026-12-12 11:00:58.761 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 14: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:00:58.770 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 14: product tab closed
+2026-12-12 11:00:58.770 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 14: READ, text found for: title, keyFeatures, about
+2026-12-12 11:00:58.850 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:01:00.051 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 15: product tab opened
+2026-12-12 11:01:00.645 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 15: product page loaded (www.amazon.in/MSI-i7-14650HX-Windows-GeForce-B14WEK-111IN/dp/B0HB9W888F/ref=sr_1_15)
+2026-12-12 11:01:05.822 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 15: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:01:05.849 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 15: text read (characters: title 172, key features 238, about 407, tech details 0)
+2026-12-12 11:01:05.849 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 15: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:01:05.857 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 15: product tab closed
+2026-12-12 11:01:05.858 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 15: READ, text found for: title, keyFeatures, about
+2026-12-12 11:01:05.937 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:01:07.059 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 16: product tab opened
+2026-12-12 11:01:08.103 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 16: product page loaded (www.amazon.in/Samsung-Processor-Windows-Fingerprint-Graphics/dp/B0D13Z7LBF/ref=sr_1_16_mod_primary_new)
+2026-12-12 11:01:13.276 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 16: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:01:13.304 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 16: text read (characters: title 200, key features 307, about 710, tech details 0)
+2026-12-12 11:01:13.304 WARN  [SharedFilterFlows] '1.60 to 1.79 GHz' product 16: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:01:13.313 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 16: product tab closed
+2026-12-12 11:01:13.313 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' product 16: READ, text found for: title, keyFeatures, about
+2026-12-12 11:01:15.714 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' cleared; it no longer shows as selected
+2026-12-12 11:01:15.714 INFO  [SharedFilterFlows] '1.60 to 1.79 GHz' finished in 120.3s: 38 product result(s) so far, 0 of this option's products not read
+2026-12-12 11:01:16.705 INFO  [GenericUtility] 'Processor Speed': the options settled at 8 option(s)
+
+2026-12-12 11:01:16.764 INFO  [SharedFilterFlows] ============ OPTION 3 of 8: '1.80 to 1.99 GHz' ============
+2026-12-12 11:01:18.107 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' clicked; waiting for it to show as selected
+2026-12-12 11:01:19.335 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' APPLIED in 2.6s: it shows as selected
+2026-12-12 11:01:19.872 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 11:01:19.872 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 11:01:19.966 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:01:21.675 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 1: product tab opened
+2026-12-12 11:01:22.309 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 1: product page loaded (www.amazon.in/%F0%9D%97%97%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%B9Laptop-5310-%F0%9D%97%9C%F0%9D%97%A1%F0%9D%97%A7%F0%9D%97%98%F0%9D%97%9FCore-10th-Gen/dp/B0HTYK8CL1/ref=sr_1_1)
+2026-12-12 11:01:27.488 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 1: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:01:27.514 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 1: text read (characters: title 161, key features 282, about 1231, tech details 0)
+2026-12-12 11:01:27.514 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 1: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:01:27.523 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 1: product tab closed
+2026-12-12 11:01:27.523 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 1: READ, text found for: title, keyFeatures, about
+2026-12-12 11:01:27.603 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:01:28.655 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 2: product tab opened
+2026-12-12 11:01:29.174 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 2: product page loaded (www.amazon.in/%F0%9D%97%97%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%B9Laptop-5410-%F0%9D%97%9C%F0%9D%97%A1%F0%9D%97%A7%F0%9D%97%98%F0%9D%97%9Fi5-Graphics-Pre-Owned/dp/B0HTF8XCYV/ref=sr_1_2)
+2026-12-12 11:01:34.342 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 2: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:01:34.368 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 2: text read (characters: title 168, key features 235, about 1782, tech details 0)
+2026-12-12 11:01:34.368 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 2: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:01:34.377 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 2: product tab closed
+2026-12-12 11:01:34.377 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 2: READ, text found for: title, keyFeatures, about
+2026-12-12 11:01:34.454 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:01:36.305 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 3: product tab opened
+2026-12-12 11:01:36.822 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 3: product page loaded (www.amazon.in/%F0%9D%97%9F%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%BC%F0%9D%98%83%F0%9D%97%BCModel-T480-Laptop-%F0%9D%97%9C%F0%9D%97%A1%F0%9D%97%A7%F0%9D%97%98%F0%9D%97%9Fi5-8th/dp/B0HSXZXTLB/ref=sr_1_3)
+2026-12-12 11:01:41.953 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 3: after 5.1s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:01:41.981 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 3: text read (characters: title 140, key features 239, about 1221, tech details 0)
+2026-12-12 11:01:41.981 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 3: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:01:41.990 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 3: product tab closed
+2026-12-12 11:01:41.990 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 3: READ, text found for: title, keyFeatures, about
+2026-12-12 11:01:42.110 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:01:43.349 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 4: product tab opened
+2026-12-12 11:01:44.869 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 4: product page loaded (www.amazon.in/MSI-i7-13620H-Windows-Classic-B13M-225IN/dp/B0F18CFWG6/ref=sr_1_4_mod_primary_new)
+2026-12-12 11:01:44.919 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 4: all 4 sections found after 0.1s
+2026-12-12 11:01:45.091 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 4: text read (characters: title 148, key features 249, about 477, tech details 3007)
+2026-12-12 11:01:45.101 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 4: product tab closed
+2026-12-12 11:01:45.101 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:01:45.190 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:01:46.306 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 5: product tab opened
+2026-12-12 11:01:47.000 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 5: product page loaded (www.amazon.in/%F0%9D%97%9F%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%BC%F0%9D%98%83%F0%9D%97%BCModel-%F0%9D%97%9C%F0%9D%97%A1%F0%9D%97%A7%F0%9D%97%98%F0%9D%97%9FCore-Processor-Warranty-Pre-Owned/dp/B0HTYNB9LW/ref=sr_1_5)
+2026-12-12 11:01:52.247 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 5: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:01:52.275 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 5: text read (characters: title 166, key features 258, about 1409, tech details 0)
+2026-12-12 11:01:52.275 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 5: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:01:52.284 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 5: product tab closed
+2026-12-12 11:01:52.284 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 5: READ, text found for: title, keyFeatures, about
+2026-12-12 11:01:52.402 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:01:53.407 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 6: product tab opened
+2026-12-12 11:01:54.821 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 6: product page loaded (www.amazon.in/%F0%9D%97%9F%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%BC%F0%9D%98%83%F0%9D%97%BCModel-%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%B9i5-Processor-14-inch-Condition/dp/B0HNP7CVNT/ref=sr_1_6)
+2026-12-12 11:01:54.844 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 6: all 4 sections found after 0.0s
+2026-12-12 11:01:55.037 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 6: text read (characters: title 145, key features 273, about 1063, tech details 2832)
+2026-12-12 11:01:55.050 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 6: product tab closed
+2026-12-12 11:01:55.050 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:01:55.135 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:01:56.929 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 7: product tab opened
+2026-12-12 11:01:57.408 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 7: product page loaded (www.amazon.in/%F0%9D%97%9F%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%BC%F0%9D%98%83%F0%9D%97%BCModel-%F0%9D%97%9C%F0%9D%97%BB%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%B9i5-Processor-14-inch-Condition/dp/B0HNSMR4NJ/ref=sr_1_7)
+2026-12-12 11:02:02.628 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 7: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:02:02.654 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 7: text read (characters: title 140, key features 273, about 901, tech details 0)
+2026-12-12 11:02:02.654 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 7: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:02:02.662 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 7: product tab closed
+2026-12-12 11:02:02.662 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 7: READ, text found for: title, keyFeatures, about
+2026-12-12 11:02:02.743 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:03.882 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 8: product tab opened
+2026-12-12 11:02:05.827 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 8: product page loaded (www.amazon.in/Samsung-Processor-Windows-Fingerprint-Graphics/dp/B0CX58Y4W6/ref=sr_1_8)
+2026-12-12 11:02:05.844 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 8: all 4 sections found after 0.0s
+2026-12-12 11:02:05.938 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 8: text read (characters: title 196, key features 302, about 708, tech details 4392)
+2026-12-12 11:02:05.941 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 8: product tab closed
+2026-12-12 11:02:05.941 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:02:06.020 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:07.000 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 9: product tab opened
+2026-12-12 11:02:08.339 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 9: product page loaded (www.amazon.in/%F0%9D%97%9F%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%BC%F0%9D%98%83%F0%9D%97%BCModel-InteI-256GB-Condition-Laptop/dp/B0HSPGTFJW/ref=sr_1_9)
+2026-12-12 11:02:08.374 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 9: all 4 sections found after 0.0s
+2026-12-12 11:02:08.523 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 9: text read (characters: title 132, key features 273, about 1080, tech details 2858)
+2026-12-12 11:02:08.532 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 9: product tab closed
+2026-12-12 11:02:08.532 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:02:08.645 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:10.490 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 10: product tab opened
+2026-12-12 11:02:11.272 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 10: product page loaded (www.amazon.in/MSI-Windows-GeForce-Translucent-A2RUDX-110IN/dp/B0HBB2V35L/ref=sr_1_10)
+2026-12-12 11:02:16.516 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 10: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:02:16.542 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 10: text read (characters: title 185, key features 337, about 398, tech details 0)
+2026-12-12 11:02:16.543 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 10: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:02:16.551 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 10: product tab closed
+2026-12-12 11:02:16.551 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 10: READ, text found for: title, keyFeatures, about
+2026-12-12 11:02:16.655 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:17.850 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 11: product tab opened
+2026-12-12 11:02:19.253 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 11: product page loaded (www.amazon.in/%F0%9D%97%97%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%B9ModeI-5420-Processor-Graphics-Pre-Owned/dp/B0HT6FCCGR/ref=sr_1_11)
+2026-12-12 11:02:19.313 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 11: all 4 sections found after 0.1s
+2026-12-12 11:02:19.354 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 11: text read (characters: title 171, key features 253, about 1462, tech details 2877)
+2026-12-12 11:02:19.363 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 11: product tab closed
+2026-12-12 11:02:19.364 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:02:19.440 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:20.452 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 12: product tab opened
+2026-12-12 11:02:22.369 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 12: product page loaded (www.amazon.in/Lenovo-i7-13645HX-Refresh-Mon-Game-83JE019XIN/dp/B0GTZHLMG3/ref=sr_1_12)
+2026-12-12 11:02:22.430 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 12: all 4 sections found after 0.1s
+2026-12-12 11:02:22.494 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 12: text read (characters: title 196, key features 250, about 1639, tech details 5610)
+2026-12-12 11:02:22.501 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 12: product tab closed
+2026-12-12 11:02:22.501 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:02:22.618 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:23.460 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 13: product tab opened
+2026-12-12 11:02:25.009 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 13: product page loaded (www.amazon.in/Dell-Inspiron-3530-i5-1334U-Processor/dp/B0F8BM2CNN/ref=sr_1_13)
+2026-12-12 11:02:25.027 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 13: all 4 sections found after 0.0s
+2026-12-12 11:02:25.359 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 13: text read (characters: title 187, key features 258, about 497, tech details 2646)
+2026-12-12 11:02:25.382 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 13: product tab closed
+2026-12-12 11:02:25.383 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:02:25.464 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:26.674 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 14: product tab opened
+2026-12-12 11:02:27.864 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 14: product page loaded (www.amazon.in/dp/B0HVPYWYQH/ref=sr_1_14)
+2026-12-12 11:02:28.064 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 14: all 4 sections found after 0.2s
+2026-12-12 11:02:28.102 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 14: text read (characters: title 131, key features 268, about 1274, tech details 2917)
+2026-12-12 11:02:28.111 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 14: product tab closed
+2026-12-12 11:02:28.111 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:02:28.194 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:29.320 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 15: product tab opened
+2026-12-12 11:02:30.277 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 15: product page loaded (www.amazon.in/MSI-i7-13620H-Windows-GeForce-B13UC-124IN/dp/B0FH58918R/ref=sr_1_15)
+2026-12-12 11:02:35.694 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 15: after 5.4s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:02:35.720 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 15: text read (characters: title 172, key features 243, about 437, tech details 0)
+2026-12-12 11:02:35.720 WARN  [SharedFilterFlows] '1.80 to 1.99 GHz' product 15: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:02:35.729 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 15: product tab closed
+2026-12-12 11:02:35.729 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 15: READ, text found for: title, keyFeatures, about
+2026-12-12 11:02:35.808 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:36.918 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 16: product tab opened
+2026-12-12 11:02:38.431 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 16: product page loaded (www.amazon.in/Modern-i9-13900H-Windows-Classic-B13M-224IN/dp/B0BV2D1CCN/ref=sr_1_16)
+2026-12-12 11:02:38.458 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 16: all 4 sections found after 0.0s
+2026-12-12 11:02:38.517 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 16: text read (characters: title 149, key features 265, about 648, tech details 3900)
+2026-12-12 11:02:38.582 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 16: product tab closed
+2026-12-12 11:02:38.582 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:02:39.598 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' cleared; it no longer shows as selected
+2026-12-12 11:02:39.598 INFO  [SharedFilterFlows] '1.80 to 1.99 GHz' finished in 82.8s: 54 product result(s) so far, 0 of this option's products not read
+2026-12-12 11:02:42.130 INFO  [GenericUtility] 'Processor Speed': the options settled at 8 option(s)
+
+2026-12-12 11:02:42.133 INFO  [SharedFilterFlows] ============ OPTION 4 of 8: '2.00 to 2.49 GHz' ============
+2026-12-12 11:02:43.125 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' clicked; waiting for it to show as selected
+2026-12-12 11:02:44.665 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' APPLIED in 2.5s: it shows as selected
+2026-12-12 11:02:45.184 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 11:02:45.184 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 11:02:45.267 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:47.009 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 1: product tab opened
+2026-12-12 11:02:48.804 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 1: product page loaded (www.amazon.in/Primebook-Expandable-11-6-Inch-MT8183-Processor/dp/B0D2Y31YX4/ref=sr_1_1)
+2026-12-12 11:02:48.831 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 1: all 4 sections found after 0.0s
+2026-12-12 11:02:48.900 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 1: text read (characters: title 194, key features 252, about 1082, tech details 2892)
+2026-12-12 11:02:48.935 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 1: product tab closed
+2026-12-12 11:02:48.935 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:02:49.015 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:50.070 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 2: product tab opened
+2026-12-12 11:02:51.835 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 2: product page loaded (www.amazon.in/Acer-Processors-Display-A115-39-Keyboard/dp/B0HKN2F3KY/ref=sr_1_2)
+2026-12-12 11:02:51.857 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 2: all 4 sections found after 0.0s
+2026-12-12 11:02:52.069 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 2: text read (characters: title 176, key features 244, about 765, tech details 3160)
+2026-12-12 11:02:52.099 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 2: product tab closed
+2026-12-12 11:02:52.100 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:02:52.249 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:53.177 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 3: product tab opened
+2026-12-12 11:02:54.951 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 3: product page loaded (www.amazon.in/ASUS-Chromebook-Smartchoice-Processor-CM1405CM4A-S60034/dp/B0H2J8DDKH/ref=sr_1_3)
+2026-12-12 11:02:55.022 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 3: all 4 sections found after 0.1s
+2026-12-12 11:02:55.119 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 3: text read (characters: title 190, key features 295, about 793, tech details 3569)
+2026-12-12 11:02:55.124 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 3: product tab closed
+2026-12-12 11:02:55.124 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:02:55.212 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:56.370 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 4: product tab opened
+2026-12-12 11:02:58.274 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 4: product page loaded (www.amazon.in/Primebook-Storage-14-1-Inch-MediaTek-Keyboard/dp/B0FFM8M9B5/ref=sr_1_4)
+2026-12-12 11:02:58.291 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 4: all 4 sections found after 0.0s
+2026-12-12 11:02:58.403 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 4: text read (characters: title 200, key features 306, about 1593, tech details 3741)
+2026-12-12 11:02:58.417 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 4: product tab closed
+2026-12-12 11:02:58.417 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:02:58.501 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:02:59.636 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 5: product tab opened
+2026-12-12 11:03:01.700 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 5: product page loaded (www.amazon.in/Lenovo-IdeaPad-Windows-82XQ01VYIN-Graphics/dp/B0H9X8PJW3/ref=sr_1_5)
+2026-12-12 11:03:01.731 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 5: all 4 sections found after 0.0s
+2026-12-12 11:03:01.829 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 5: text read (characters: title 180, key features 295, about 766, tech details 5925)
+2026-12-12 11:03:01.839 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 5: product tab closed
+2026-12-12 11:03:01.839 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:01.943 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:03.075 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 6: product tab opened
+2026-12-12 11:03:05.001 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 6: product page loaded (www.amazon.in/Aspire-7-7730U-Windows-Office-AL15-41/dp/B0FCXZ85YX/ref=sr_1_6_mod_primary_new)
+2026-12-12 11:03:05.039 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 6: all 4 sections found after 0.0s
+2026-12-12 11:03:05.099 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 6: text read (characters: title 182, key features 281, about 833, tech details 3577)
+2026-12-12 11:03:05.109 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 6: product tab closed
+2026-12-12 11:03:05.109 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:05.208 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:06.351 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 7: product tab opened
+2026-12-12 11:03:08.549 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 7: product page loaded (www.amazon.in/Lenovo-Smartchoice-i7-13620H-Keyboard-83K101JGIN/dp/B0H94K2RSC/ref=sr_1_7)
+2026-12-12 11:03:08.639 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 7: all 4 sections found after 0.1s
+2026-12-12 11:03:08.725 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 7: text read (characters: title 200, key features 308, about 700, tech details 5888)
+2026-12-12 11:03:08.733 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 7: product tab closed
+2026-12-12 11:03:08.733 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:08.819 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:09.955 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 8: product tab opened
+2026-12-12 11:03:11.744 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 8: product page loaded (www.amazon.in/Lenovo-V15-Lifetime-Validity-Warranty/dp/B0CL7CMTXS/ref=sr_1_8)
+2026-12-12 11:03:11.817 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 8: all 4 sections found after 0.1s
+2026-12-12 11:03:11.899 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 8: text read (characters: title 169, key features 252, about 1265, tech details 2730)
+2026-12-12 11:03:11.904 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 8: product tab closed
+2026-12-12 11:03:11.904 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:12.023 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:13.152 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 9: product tab opened
+2026-12-12 11:03:15.344 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 9: product page loaded (www.amazon.in/Lenovo-V15-Antiglare-Lifetime-83CRA01SIN/dp/B0DDY1HWZL/ref=sr_1_9)
+2026-12-12 11:03:15.366 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 9: all 4 sections found after 0.0s
+2026-12-12 11:03:15.514 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 9: text read (characters: title 184, key features 263, about 560, tech details 4116)
+2026-12-12 11:03:15.519 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 9: product tab closed
+2026-12-12 11:03:15.519 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:15.603 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:16.707 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 10: product tab opened
+2026-12-12 11:03:18.407 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 10: product page loaded (www.amazon.in/Lenovo-IdeaPad-39-6cm-Windows-82XQ01MAIN/dp/B0H7HSNRK9/ref=sr_1_10)
+2026-12-12 11:03:18.514 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 10: all 4 sections found after 0.1s
+2026-12-12 11:03:18.656 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 10: text read (characters: title 141, key features 258, about 498, tech details 3015)
+2026-12-12 11:03:18.665 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 10: product tab closed
+2026-12-12 11:03:18.665 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:18.783 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:19.905 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 11: product tab opened
+2026-12-12 11:03:21.683 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 11: product page loaded (www.amazon.in/ASUS-Chromebook-Smartchoice-Processor-CM1405CM4A-S60033/dp/B0GP5GXVQP/ref=sr_1_11)
+2026-12-12 11:03:21.746 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 11: all 4 sections found after 0.1s
+2026-12-12 11:03:21.806 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 11: text read (characters: title 185, key features 244, about 777, tech details 3437)
+2026-12-12 11:03:21.809 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 11: product tab closed
+2026-12-12 11:03:21.809 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:21.890 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:23.023 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 12: product tab opened
+2026-12-12 11:03:24.557 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 12: product page loaded (www.amazon.in/HP-16-Athlon-Dual-Silver/dp/B0HM5BXKBC/ref=sr_1_12)
+2026-12-12 11:03:24.675 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 12: all 4 sections found after 0.1s
+2026-12-12 11:03:24.848 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 12: text read (characters: title 195, key features 291, about 1130, tech details 2749)
+2026-12-12 11:03:24.858 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 12: product tab closed
+2026-12-12 11:03:24.858 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:24.957 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:25.968 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 13: product tab opened
+2026-12-12 11:03:27.916 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 13: product page loaded (www.amazon.in/Lenovo-IdeaPad-i7-13620H-Backlit-83K100TDIN/dp/B0G48KV4YP/ref=sr_1_13)
+2026-12-12 11:03:27.941 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 13: all 4 sections found after 0.0s
+2026-12-12 11:03:28.018 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 13: text read (characters: title 187, key features 295, about 687, tech details 5960)
+2026-12-12 11:03:28.021 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 13: product tab closed
+2026-12-12 11:03:28.021 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:28.104 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:29.030 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 14: product tab opened
+2026-12-12 11:03:30.639 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 14: product page loaded (www.amazon.in/Lenovo-Smartchoice-ThinkBook-21UYA04VIG-Fingerprint/dp/B0H6PW8WQC/ref=sr_1_14)
+2026-12-12 11:03:30.662 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 14: all 4 sections found after 0.0s
+2026-12-12 11:03:30.947 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 14: text read (characters: title 200, key features 320, about 1016, tech details 3781)
+2026-12-12 11:03:30.965 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 14: product tab closed
+2026-12-12 11:03:30.965 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:31.099 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:32.175 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 15: product tab opened
+2026-12-12 11:03:33.917 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 15: product page loaded (www.amazon.in/Primebook-15-6-Inch-MediaTek-Keyboard-PrimeOffice/dp/B0H9SG1QXR/ref=sr_1_15)
+2026-12-12 11:03:33.966 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 15: all 4 sections found after 0.0s
+2026-12-12 11:03:34.012 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 15: text read (characters: title 198, key features 351, about 1777, tech details 3896)
+2026-12-12 11:03:34.017 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 15: product tab closed
+2026-12-12 11:03:34.017 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:34.102 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:34.963 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 16: product tab opened
+2026-12-12 11:03:37.192 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 16: product page loaded (www.amazon.in/Lenovo-IdeaPad-i7-13620H-Windows-83K1016UIN/dp/B0GSVP6MWV/ref=sr_1_16)
+2026-12-12 11:03:37.228 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 16: all 4 sections found after 0.0s
+2026-12-12 11:03:37.279 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 16: text read (characters: title 195, key features 284, about 663, tech details 5990)
+2026-12-12 11:03:37.286 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 16: product tab closed
+2026-12-12 11:03:37.286 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:39.530 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' cleared; it no longer shows as selected
+2026-12-12 11:03:39.530 INFO  [SharedFilterFlows] '2.00 to 2.49 GHz' finished in 57.4s: 70 product result(s) so far, 0 of this option's products not read
+2026-12-12 11:03:40.485 INFO  [GenericUtility] 'Processor Speed': the options settled at 8 option(s)
+
+2026-12-12 11:03:40.544 INFO  [SharedFilterFlows] ============ OPTION 5 of 8: '2.50 to 2.99 GHz' ============
+2026-12-12 11:03:41.921 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' clicked; waiting for it to show as selected
+2026-12-12 11:03:43.152 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' APPLIED in 2.6s: it shows as selected
+2026-12-12 11:03:43.660 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 11:03:43.660 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 11:03:43.736 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:45.432 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 1: product tab opened
+2026-12-12 11:03:47.240 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 1: product page loaded (www.amazon.in/Acer-Aspire-Display-11Home-A325-39/dp/B0HJ85P481/ref=sr_1_1)
+2026-12-12 11:03:47.454 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 1: all 4 sections found after 0.2s
+2026-12-12 11:03:47.686 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 1: text read (characters: title 151, key features 237, about 787, tech details 3098)
+2026-12-12 11:03:47.734 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 1: product tab closed
+2026-12-12 11:03:47.734 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:47.818 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:48.984 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 2: product tab opened
+2026-12-12 11:03:50.699 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 2: product page loaded (www.amazon.in/Neopticon-Student-Celeron-Expandable-Graphics/dp/B0G2MT8YVV/ref=sr_1_2)
+2026-12-12 11:03:50.765 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 2: all 4 sections found after 0.1s
+2026-12-12 11:03:50.845 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 2: text read (characters: title 188, key features 259, about 1122, tech details 3744)
+2026-12-12 11:03:50.849 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 2: product tab closed
+2026-12-12 11:03:50.849 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:50.934 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:52.050 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 3: product tab opened
+2026-12-12 11:03:53.832 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 3: product page loaded (www.amazon.in/HP-G10-Threads-Graphics-Display/dp/B0G7YY5JV5/ref=sr_1_3)
+2026-12-12 11:03:53.849 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 3: all 4 sections found after 0.0s
+2026-12-12 11:03:53.888 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 3: text read (characters: title 188, key features 281, about 835, tech details 3980)
+2026-12-12 11:03:53.900 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 3: product tab closed
+2026-12-12 11:03:53.900 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:53.982 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:55.101 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 4: product tab opened
+2026-12-12 11:03:56.896 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 4: product page loaded (www.amazon.in/Acer-3-5400U-Windows-AL15-41-Premium/dp/B0H8NKM98J/ref=sr_1_4)
+2026-12-12 11:03:56.910 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 4: all 4 sections found after 0.0s
+2026-12-12 11:03:57.299 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 4: text read (characters: title 173, key features 234, about 704, tech details 3229)
+2026-12-12 11:03:57.319 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 4: product tab closed
+2026-12-12 11:03:57.319 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:03:57.402 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:03:58.517 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 5: product tab opened
+2026-12-12 11:04:00.128 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 5: product page loaded (www.amazon.in/Acer-3-5300U-Display-Graphics-A325-42/dp/B0H75VW13K/ref=sr_1_5)
+2026-12-12 11:04:00.177 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 5: all 4 sections found after 0.0s
+2026-12-12 11:04:00.596 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 5: text read (characters: title 187, key features 235, about 735, tech details 2388)
+2026-12-12 11:04:00.606 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 5: product tab closed
+2026-12-12 11:04:00.606 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:04:00.690 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:01.819 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 6: product tab opened
+2026-12-12 11:04:03.606 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 6: product page loaded (www.amazon.in/HP-15-Ryzen-Hexa-7535U/dp/B0HLSYTPR9/ref=sr_1_6)
+2026-12-12 11:04:03.639 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 6: all 4 sections found after 0.0s
+2026-12-12 11:04:04.056 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 6: text read (characters: title 182, key features 304, about 1019, tech details 3464)
+2026-12-12 11:04:04.119 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 6: product tab closed
+2026-12-12 11:04:04.119 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:04:04.201 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:05.322 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 7: product tab opened
+2026-12-12 11:04:07.126 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 7: product page loaded (www.amazon.in/HP-i5-13420H-Windows-Office24-fa2196TX/dp/B0G2R8YYXZ/ref=sr_1_7)
+2026-12-12 11:04:07.499 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 7: all 4 sections found after 0.4s
+2026-12-12 11:04:07.539 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 7: text read (characters: title 184, key features 255, about 309, tech details 3088)
+2026-12-12 11:04:07.550 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 7: product tab closed
+2026-12-12 11:04:07.550 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:04:07.635 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:08.769 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 8: product tab opened
+2026-12-12 11:04:10.202 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 8: product page loaded (www.amazon.in/Student-Celeron-Expandable-Graphics-Logitech/dp/B0H5CNB183/ref=sr_1_8)
+2026-12-12 11:04:10.261 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 8: all 4 sections found after 0.1s
+2026-12-12 11:04:10.316 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 8: text read (characters: title 195, key features 299, about 1676, tech details 1861)
+2026-12-12 11:04:10.328 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 8: product tab closed
+2026-12-12 11:04:10.328 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:04:10.409 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:11.530 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 9: product tab opened
+2026-12-12 11:04:13.218 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 9: product page loaded (www.amazon.in/HP-15-Ryzen-Hexa-7535U/dp/B0GY7N53RK/ref=sr_1_9)
+2026-12-12 11:04:13.248 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 9: all 4 sections found after 0.0s
+2026-12-12 11:04:13.311 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 9: text read (characters: title 196, key features 294, about 995, tech details 3357)
+2026-12-12 11:04:13.630 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 9: product tab closed
+2026-12-12 11:04:13.630 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:04:13.742 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:14.867 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 10: product tab opened
+2026-12-12 11:04:16.849 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 10: product page loaded (www.amazon.in/Lenovo-Graphics-5500Mhz-Premium-Warranty/dp/B0F7HRM9JX/ref=sr_1_10)
+2026-12-12 11:04:16.880 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 10: all 4 sections found after 0.0s
+2026-12-12 11:04:16.943 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 10: text read (characters: title 171, key features 236, about 852, tech details 2898)
+2026-12-12 11:04:16.947 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 10: product tab closed
+2026-12-12 11:04:16.947 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:04:17.035 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:18.152 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 11: product tab opened
+2026-12-12 11:04:19.624 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 11: product page loaded (www.amazon.in/Acer-Aspire-Processors-Display-AS15-39/dp/B0HMJ6CVJL/ref=sr_1_11)
+2026-12-12 11:04:19.646 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 11: all 4 sections found after 0.0s
+2026-12-12 11:04:20.090 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 11: text read (characters: title 172, key features 260, about 801, tech details 3079)
+2026-12-12 11:04:20.103 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 11: product tab closed
+2026-12-12 11:04:20.103 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:04:20.186 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:21.316 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 12: product tab opened
+2026-12-12 11:04:23.076 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 12: product page loaded (www.amazon.in/HP-Smartchoice-Previously-Snapdragon-fb0001QU/dp/B0GWQHCDS6/ref=sr_1_12)
+2026-12-12 11:04:23.098 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 12: all 4 sections found after 0.0s
+2026-12-12 11:04:23.155 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 12: text read (characters: title 194, key features 267, about 1158, tech details 3093)
+2026-12-12 11:04:23.160 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 12: product tab closed
+2026-12-12 11:04:23.160 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:04:23.270 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:24.401 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 13: product tab opened
+2026-12-12 11:04:26.038 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 13: product page loaded (www.amazon.in/Acer-SmartChoice-Processor-Graphics-Z2-493/dp/B0BY1VKP2D/ref=sr_1_13)
+2026-12-12 11:04:26.082 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 13: all 4 sections found after 0.0s
+2026-12-12 11:04:26.194 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 13: text read (characters: title 184, key features 249, about 823, tech details 3388)
+2026-12-12 11:04:26.226 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 13: product tab closed
+2026-12-12 11:04:26.226 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:04:26.310 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:27.429 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 14: product tab opened
+2026-12-12 11:04:29.310 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 14: product page loaded (www.amazon.in/Lenovo-Ideapad-Backlit-Keyboard-82XQ008VIN/dp/B0CD4BQ4SF/ref=sr_1_14)
+2026-12-12 11:04:29.387 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 14: all 4 sections found after 0.1s
+2026-12-12 11:04:29.436 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 14: text read (characters: title 198, key features 297, about 939, tech details 5996)
+2026-12-12 11:04:29.445 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 14: product tab closed
+2026-12-12 11:04:29.446 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:04:29.554 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:30.607 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 15: product tab opened
+2026-12-12 11:04:32.384 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 15: product page loaded (www.amazon.in/Lenovo-IdeaPad-Keyboard-Microsoft-82XQ01HQIN/dp/B0GSRGMG8D/ref=sr_1_15)
+2026-12-12 11:04:32.421 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 15: all 4 sections found after 0.0s
+2026-12-12 11:04:32.536 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 15: text read (characters: title 199, key features 286, about 912, tech details 5820)
+2026-12-12 11:04:32.540 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 15: product tab closed
+2026-12-12 11:04:32.540 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:04:32.621 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:33.492 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 16: product tab opened
+2026-12-12 11:04:35.277 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 16: product page loaded (www.amazon.in/Acer-Aspire-Processors-Display-AS15-39/dp/B0HMJ5T5P7/ref=sr_1_16)
+2026-12-12 11:04:35.300 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 16: all 4 sections found after 0.0s
+2026-12-12 11:04:35.403 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 16: text read (characters: title 172, key features 260, about 780, tech details 3079)
+2026-12-12 11:04:35.408 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 16: product tab closed
+2026-12-12 11:04:35.408 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:04:37.703 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' cleared; it no longer shows as selected
+2026-12-12 11:04:37.703 INFO  [SharedFilterFlows] '2.50 to 2.99 GHz' finished in 57.2s: 86 product result(s) so far, 0 of this option's products not read
+2026-12-12 11:04:38.744 INFO  [GenericUtility] 'Processor Speed': the options settled at 8 option(s)
+
+2026-12-12 11:04:38.804 INFO  [SharedFilterFlows] ============ OPTION 6 of 8: '3.00 to 3.49 GHz' ============
+2026-12-12 11:04:40.164 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' clicked; waiting for it to show as selected
+2026-12-12 11:04:41.247 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' APPLIED in 2.4s: it shows as selected
+2026-12-12 11:04:41.766 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 11:04:41.767 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 11:04:41.844 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:43.553 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 1: product tab opened
+2026-12-12 11:04:44.216 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 1: product page loaded (www.amazon.in/HP-15-Ryzen-Quad-7335U/dp/B0HLS25M5T/ref=sr_1_1)
+2026-12-12 11:04:49.714 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 1: after 5.5s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:04:49.742 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 1: text read (characters: title 194, key features 297, about 1016, tech details 0)
+2026-12-12 11:04:49.742 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 1: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:04:49.750 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 1: product tab closed
+2026-12-12 11:04:49.750 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 1: READ, text found for: title, keyFeatures, about
+2026-12-12 11:04:49.832 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:50.883 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 2: product tab opened
+2026-12-12 11:04:51.637 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 2: product page loaded (www.amazon.in/HP-15-Ryzen-Quad-7335U/dp/B0HLS25C4T/ref=sr_1_2)
+2026-12-12 11:04:56.819 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 2: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:04:56.847 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 2: text read (characters: title 189, key features 277, about 1014, tech details 0)
+2026-12-12 11:04:56.847 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 2: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:04:56.856 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 2: product tab closed
+2026-12-12 11:04:56.856 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 2: READ, text found for: title, keyFeatures, about
+2026-12-12 11:04:56.938 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:04:58.753 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 3: product tab opened
+2026-12-12 11:05:00.258 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 3: product page loaded (www.amazon.in/Lenovo-14-Intel-Core-13420H/dp/B0HL4T3QXJ/ref=sr_1_3)
+2026-12-12 11:05:00.281 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 3: all 4 sections found after 0.0s
+2026-12-12 11:05:00.420 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 3: text read (characters: title 199, key features 271, about 2412, tech details 3471)
+2026-12-12 11:05:00.457 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 3: product tab closed
+2026-12-12 11:05:00.458 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:05:00.541 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:05:01.732 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 4: product tab opened
+2026-12-12 11:05:03.867 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 4: product page loaded (www.amazon.in/Lenovo-Ryzen-7520U-15-6-Laptop/dp/B0F29HNJL1/ref=sr_1_4)
+2026-12-12 11:05:03.920 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 4: all 4 sections found after 0.1s
+2026-12-12 11:05:04.032 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 4: text read (characters: title 52, key features 232, about 1380, tech details 3743)
+2026-12-12 11:05:04.036 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 4: product tab closed
+2026-12-12 11:05:04.036 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:05:04.120 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:05:05.251 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 5: product tab opened
+2026-12-12 11:05:05.987 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 5: product page loaded (www.amazon.in/HP-OmniBook-Snapdragon-Silver%E2%97%8F1-3kg-%E2%97%8Fhe0017QU/dp/B0HLGM3VND/ref=sr_1_5)
+2026-12-12 11:05:11.346 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 5: after 5.4s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:05:11.374 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 5: text read (characters: title 172, key features 258, about 1187, tech details 0)
+2026-12-12 11:05:11.374 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 5: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:05:11.384 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 5: product tab closed
+2026-12-12 11:05:11.384 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 5: READ, text found for: title, keyFeatures, about
+2026-12-12 11:05:11.507 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:05:12.629 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 6: product tab opened
+2026-12-12 11:05:13.970 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 6: product page loaded (www.amazon.in/%F0%9D%97%97%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%B9Laptop-5400-%F0%9D%97%9C%F0%9D%97%A1%F0%9D%97%A7%F0%9D%97%98%F0%9D%97%9Fi5-8th-Gen/dp/B0HTCGX1V9/ref=sr_1_6)
+2026-12-12 11:05:14.004 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 6: all 4 sections found after 0.0s
+2026-12-12 11:05:14.221 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 6: text read (characters: title 148, key features 241, about 1153, tech details 2991)
+2026-12-12 11:05:14.234 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 6: product tab closed
+2026-12-12 11:05:14.234 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:05:14.315 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:05:15.429 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 7: product tab opened
+2026-12-12 11:05:15.946 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 7: product page loaded (www.amazon.in/%F0%9D%97%97%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%B9Model-5300-i5-8th-Pre-Owned/dp/B0H4GYQT1G/ref=sr_1_7)
+2026-12-12 11:05:21.180 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 7: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:05:21.207 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 7: text read (characters: title 158, key features 247, about 584, tech details 0)
+2026-12-12 11:05:21.207 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 7: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:05:21.215 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 7: product tab closed
+2026-12-12 11:05:21.215 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 7: READ, text found for: title, keyFeatures, about
+2026-12-12 11:05:21.299 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:05:22.417 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 8: product tab opened
+2026-12-12 11:05:24.271 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 8: product page loaded (www.amazon.in/ASUS-3050-4GB-Upgradeable-Graphite-FA506NCQ-HN007WS/dp/B09B2DNZFG/ref=sr_1_8)
+2026-12-12 11:05:24.295 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 8: all 4 sections found after 0.0s
+2026-12-12 11:05:24.376 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 8: text read (characters: title 200, key features 291, about 1167, tech details 3557)
+2026-12-12 11:05:24.379 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 8: product tab closed
+2026-12-12 11:05:24.379 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:05:24.465 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:05:25.583 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 9: product tab opened
+2026-12-12 11:05:27.086 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 9: product page loaded (www.amazon.in/Lenovo-15-Intel-Core-13420H/dp/B0HLT2S8FN/ref=sr_1_9)
+2026-12-12 11:05:27.118 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 9: all 4 sections found after 0.0s
+2026-12-12 11:05:27.201 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 9: text read (characters: title 193, key features 289, about 2410, tech details 3512)
+2026-12-12 11:05:27.253 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 9: product tab closed
+2026-12-12 11:05:27.254 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:05:27.338 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:05:28.442 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 10: product tab opened
+2026-12-12 11:05:29.146 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 10: product page loaded (www.amazon.in/HP-Professional-15-250R-Intel/dp/B0HLRL2N6J/ref=sr_1_10)
+2026-12-12 11:05:34.281 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 10: after 5.1s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:05:34.307 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 10: text read (characters: title 189, key features 302, about 1055, tech details 0)
+2026-12-12 11:05:34.307 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 10: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:05:34.318 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 10: product tab closed
+2026-12-12 11:05:34.318 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 10: READ, text found for: title, keyFeatures, about
+2026-12-12 11:05:34.417 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:05:35.563 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 11: product tab opened
+2026-12-12 11:05:36.361 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 11: product page loaded (www.amazon.in/ALKETRON-15-6-Inch-Processor-Graphics-Bluetooth/dp/B0HKZKT47H/ref=sr_1_11)
+2026-12-12 11:05:41.512 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 11: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:05:41.539 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 11: text read (characters: title 200, key features 309, about 1073, tech details 0)
+2026-12-12 11:05:41.539 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 11: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:05:41.554 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 11: product tab closed
+2026-12-12 11:05:41.554 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 11: READ, text found for: title, keyFeatures, about
+2026-12-12 11:05:41.636 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:05:42.745 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 12: product tab opened
+2026-12-12 11:05:43.413 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 12: product page loaded (www.amazon.in/HP-Professional-15-Intel-14th/dp/B0GHSYD43X/ref=sr_1_12)
+2026-12-12 11:05:48.650 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 12: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:05:48.678 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 12: text read (characters: title 156, key features 291, about 750, tech details 0)
+2026-12-12 11:05:48.678 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 12: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:05:48.687 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 12: product tab closed
+2026-12-12 11:05:48.687 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 12: READ, text found for: title, keyFeatures, about
+2026-12-12 11:05:48.775 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:05:49.897 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 13: product tab opened
+2026-12-12 11:05:50.381 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 13: product page loaded (www.amazon.in/%F0%9D%97%97%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%B9Laptop-5470-%F0%9D%97%96%F0%9D%97%B2%F0%9D%97%B9%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%BC%F0%9D%97%BB-Warranty-Condition/dp/B0HMDKZGB6/ref=sr_1_13)
+2026-12-12 11:05:55.562 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 13: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:05:55.590 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 13: text read (characters: title 121, key features 236, about 621, tech details 0)
+2026-12-12 11:05:55.590 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 13: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:05:55.600 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 13: product tab closed
+2026-12-12 11:05:55.600 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 13: READ, text found for: title, keyFeatures, about
+2026-12-12 11:05:55.683 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:05:56.811 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 14: product tab opened
+2026-12-12 11:05:57.809 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 14: product page loaded (www.amazon.in/acer-i3-1305U-Windows-AL15-53-Premium/dp/B0DKK15M2P/ref=sr_1_14)
+2026-12-12 11:06:03.047 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 14: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:06:03.073 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 14: text read (characters: title 190, key features 238, about 892, tech details 0)
+2026-12-12 11:06:03.073 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 14: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:06:03.084 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 14: product tab closed
+2026-12-12 11:06:03.084 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 14: READ, text found for: title, keyFeatures, about
+2026-12-12 11:06:03.169 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:04.292 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 15: product tab opened
+2026-12-12 11:06:05.026 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 15: product page loaded (www.amazon.in/Lenovo-15-Intel-Core-1315U/dp/B0HL4Y47MB/ref=sr_1_15)
+2026-12-12 11:06:10.152 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 15: after 5.1s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:06:10.179 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 15: text read (characters: title 197, key features 288, about 2389, tech details 0)
+2026-12-12 11:06:10.179 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 15: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:06:10.188 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 15: product tab closed
+2026-12-12 11:06:10.188 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 15: READ, text found for: title, keyFeatures, about
+2026-12-12 11:06:10.269 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:11.402 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 16: product tab opened
+2026-12-12 11:06:12.229 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 16: product page loaded (www.amazon.in/HP-Professional-15-Intel-14th/dp/B0HLRDXXVG/ref=sr_1_16)
+2026-12-12 11:06:17.408 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 16: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:06:17.446 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 16: text read (characters: title 200, key features 303, about 1056, tech details 0)
+2026-12-12 11:06:17.446 WARN  [SharedFilterFlows] '3.00 to 3.49 GHz' product 16: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:06:17.456 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 16: product tab closed
+2026-12-12 11:06:17.456 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' product 16: READ, text found for: title, keyFeatures, about
+2026-12-12 11:06:19.732 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' cleared; it no longer shows as selected
+2026-12-12 11:06:19.732 INFO  [SharedFilterFlows] '3.00 to 3.49 GHz' finished in 100.9s: 102 product result(s) so far, 0 of this option's products not read
+2026-12-12 11:06:20.773 INFO  [GenericUtility] 'Processor Speed': the options settled at 8 option(s)
+
+2026-12-12 11:06:20.776 INFO  [SharedFilterFlows] ============ OPTION 7 of 8: '3.50 to 3.99 GHz' ============
+2026-12-12 11:06:21.720 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' clicked; waiting for it to show as selected
+2026-12-12 11:06:22.897 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' APPLIED in 2.1s: it shows as selected
+2026-12-12 11:06:23.407 INFO  [RunConfig] Products (cron run): limit all, 16 on the page, using 16
+2026-12-12 11:06:23.407 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz': 16 product(s) listed, reading 16 product page(s)
+2026-12-12 11:06:23.520 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:25.246 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 1: product tab opened
+2026-12-12 11:06:26.964 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 1: product page loaded (www.amazon.in/Acer-Aspire-5-3500U-Display-A115-39/dp/B0HJWM7BHK/ref=sr_1_1_mod_primary_new)
+2026-12-12 11:06:26.994 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 1: all 4 sections found after 0.0s
+2026-12-12 11:06:27.075 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 1: text read (characters: title 164, key features 227, about 947, tech details 2700)
+2026-12-12 11:06:27.078 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 1: product tab closed
+2026-12-12 11:06:27.078 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:06:27.158 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:28.354 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 2: product tab opened
+2026-12-12 11:06:30.261 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 2: product page loaded (www.amazon.in/ASUS-Smartchoice-8845HS-Upgradeable-FA506NCG-HN192WS/dp/B0H25X3W7F/ref=sr_1_2)
+2026-12-12 11:06:30.291 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 2: all 4 sections found after 0.0s
+2026-12-12 11:06:30.384 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 2: text read (characters: title 197, key features 267, about 1169, tech details 3405)
+2026-12-12 11:06:30.406 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 2: product tab closed
+2026-12-12 11:06:30.406 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:06:30.483 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:31.605 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 3: product tab opened
+2026-12-12 11:06:32.302 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 3: product page loaded (www.amazon.in/Acer-Processor-Display-AP14-55-Keyboard/dp/B0HMJSPTW6/ref=sr_1_3)
+2026-12-12 11:06:37.541 WARN  [SharedFilterFlows] '3.50 to 3.99 GHz' product 3: after 5.2s found title, keyFeatures, about; not on this page: techDetails
+2026-12-12 11:06:37.568 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 3: text read (characters: title 199, key features 246, about 792, tech details 0)
+2026-12-12 11:06:37.568 WARN  [SharedFilterFlows] '3.50 to 3.99 GHz' product 3: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-12 11:06:37.578 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 3: product tab closed
+2026-12-12 11:06:37.578 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 3: READ, text found for: title, keyFeatures, about
+2026-12-12 11:06:37.663 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:38.790 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 4: product tab opened
+2026-12-12 11:06:40.547 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 4: product page loaded (www.amazon.in/HP-Notebook-15-6-inch-Anti-Glare-Graphics/dp/B0DV984J97/ref=sr_1_4)
+2026-12-12 11:06:40.566 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 4: all 4 sections found after 0.0s
+2026-12-12 11:06:40.628 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 4: text read (characters: title 147, key features 245, about 795, tech details 3461)
+2026-12-12 11:06:40.634 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 4: product tab closed
+2026-12-12 11:06:40.634 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:06:40.712 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:41.822 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 5: product tab opened
+2026-12-12 11:06:43.251 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 5: product page loaded (www.amazon.in/HP-Graphics-FD2345TU-Anti-Glare-enchanced/dp/B0HQDQVGSH/ref=sr_1_5)
+2026-12-12 11:06:43.270 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 5: all 4 sections found after 0.0s
+2026-12-12 11:06:43.484 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 5: text read (characters: title 158, key features 248, about 296, tech details 2324)
+2026-12-12 11:06:43.497 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 5: product tab closed
+2026-12-12 11:06:43.497 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:06:43.606 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:44.725 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 6: product tab opened
+2026-12-12 11:06:46.350 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 6: product page loaded (www.amazon.in/Acer-Processor-35-56cm-SFP14-55-Keyboard/dp/B0HKMRG5XR/ref=sr_1_6)
+2026-12-12 11:06:46.376 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 6: all 4 sections found after 0.0s
+2026-12-12 11:06:46.437 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 6: text read (characters: title 199, key features 256, about 616, tech details 3075)
+2026-12-12 11:06:46.450 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 6: product tab closed
+2026-12-12 11:06:46.450 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:06:46.530 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:47.657 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 7: product tab opened
+2026-12-12 11:06:48.986 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 7: product page loaded (www.amazon.in/Lenovo-ThinkPad-T570-1366x768-i7-7600U/dp/B0DT6Q9CH9/ref=sr_1_7)
+2026-12-12 11:06:49.012 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 7: all 4 sections found after 0.0s
+2026-12-12 11:06:49.223 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 7: text read (characters: title 109, key features 246, about 1568, tech details 1387)
+2026-12-12 11:06:49.232 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 7: product tab closed
+2026-12-12 11:06:49.232 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:06:49.316 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:50.316 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 8: product tab opened
+2026-12-12 11:06:51.832 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 8: product page loaded (www.amazon.in/Lenovo-15-Intel-Core-13620H/dp/B0HL4YSZRF/ref=sr_1_8)
+2026-12-12 11:06:52.028 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 8: all 4 sections found after 0.2s
+2026-12-12 11:06:52.130 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 8: text read (characters: title 193, key features 289, about 2411, tech details 3514)
+2026-12-12 11:06:52.141 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 8: product tab closed
+2026-12-12 11:06:52.141 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:06:52.246 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:53.150 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 9: product tab opened
+2026-12-12 11:06:54.663 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 9: product page loaded (www.amazon.in/Lenovo-ThinkPad-X280-Laptop-1920x1080/dp/B0D67FYFJS/ref=sr_1_9)
+2026-12-12 11:06:54.929 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 9: all 4 sections found after 0.3s
+2026-12-12 11:06:55.025 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 9: text read (characters: title 111, key features 257, about 1397, tech details 2332)
+2026-12-12 11:06:55.035 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 9: product tab closed
+2026-12-12 11:06:55.035 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:06:55.120 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:56.162 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 10: product tab opened
+2026-12-12 11:06:57.742 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 10: product page loaded (www.amazon.in/HP-Ryzen-7520U-2-8Ghz-4-3Ghz/dp/B0F4KYTVCP/ref=sr_1_10)
+2026-12-12 11:06:57.758 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 10: all 4 sections found after 0.0s
+2026-12-12 11:06:57.852 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 10: text read (characters: title 177, key features 251, about 78, tech details 2850)
+2026-12-12 11:06:57.863 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 10: product tab closed
+2026-12-12 11:06:57.863 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:06:57.942 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:06:58.857 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 11: product tab opened
+2026-12-12 11:07:00.781 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 11: product page loaded (www.amazon.in/Lenovo-i7-13650HX-39-6cm-300Nits-83DV01A5IN/dp/B0G3B47HZF/ref=sr_1_11)
+2026-12-12 11:07:00.810 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 11: all 4 sections found after 0.0s
+2026-12-12 11:07:00.905 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 11: text read (characters: title 175, key features 249, about 1178, tech details 4891)
+2026-12-12 11:07:00.912 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 11: product tab closed
+2026-12-12 11:07:00.912 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:01.038 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:02.172 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 12: product tab opened
+2026-12-12 11:07:03.611 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 12: product page loaded (www.amazon.in/HP-Office24-Anti-Glare-Speakers-Laptop-fd1299tu/dp/B0HQF96CRK/ref=sr_1_12)
+2026-12-12 11:07:03.629 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 12: all 4 sections found after 0.0s
+2026-12-12 11:07:03.942 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 12: text read (characters: title 192, key features 243, about 1293, tech details 2966)
+2026-12-12 11:07:03.961 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 12: product tab closed
+2026-12-12 11:07:03.962 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:04.045 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:05.176 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 13: product tab opened
+2026-12-12 11:07:06.988 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 13: product page loaded (www.amazon.in/Lenovo-i7-13650HX-Refresh-Windows-83JE010SIN/dp/B0GYZ4NXDX/ref=sr_1_13)
+2026-12-12 11:07:07.051 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 13: all 4 sections found after 0.1s
+2026-12-12 11:07:07.147 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 13: text read (characters: title 196, key features 250, about 1640, tech details 5629)
+2026-12-12 11:07:07.156 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 13: product tab closed
+2026-12-12 11:07:07.156 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:07.282 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:08.406 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 14: product tab opened
+2026-12-12 11:07:10.066 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 14: product page loaded (www.amazon.in/Lenovo-i7-14700HX-Refresh-Windows-83JE01FTIN/dp/B0HF7PDFHQ/ref=sr_1_14)
+2026-12-12 11:07:10.120 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 14: all 4 sections found after 0.1s
+2026-12-12 11:07:10.187 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 14: text read (characters: title 200, key features 250, about 1575, tech details 5615)
+2026-12-12 11:07:10.194 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 14: product tab closed
+2026-12-12 11:07:10.194 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:10.280 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:11.387 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 15: product tab opened
+2026-12-12 11:07:12.866 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 15: product page loaded (www.amazon.in/Lenovo-i7-13650HX-Refresh-Windows-83JE010TIN/dp/B0HJGSSP54/ref=sr_1_15)
+2026-12-12 11:07:12.886 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 15: all 4 sections found after 0.0s
+2026-12-12 11:07:13.223 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 15: text read (characters: title 188, key features 270, about 1253, tech details 5011)
+2026-12-12 11:07:13.250 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 15: product tab closed
+2026-12-12 11:07:13.250 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:13.381 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:14.399 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 16: product tab opened
+2026-12-12 11:07:16.099 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 16: product page loaded (www.amazon.in/ASUS-Vivobook-7840HS-Windows-X1652XA-MB033WS/dp/B0HK8G1YPK/ref=sr_1_16)
+2026-12-12 11:07:16.123 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 16: all 4 sections found after 0.0s
+2026-12-12 11:07:16.389 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 16: text read (characters: title 186, key features 255, about 1184, tech details 2766)
+2026-12-12 11:07:16.400 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 16: product tab closed
+2026-12-12 11:07:16.400 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:18.826 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' cleared; it no longer shows as selected
+2026-12-12 11:07:18.826 INFO  [SharedFilterFlows] '3.50 to 3.99 GHz' finished in 58.0s: 118 product result(s) so far, 0 of this option's products not read
+2026-12-12 11:07:19.753 INFO  [GenericUtility] 'Processor Speed': the options settled at 8 option(s)
+
+2026-12-12 11:07:19.812 INFO  [SharedFilterFlows] ============ OPTION 8 of 8: '4.0 GHz & Above' ============
+2026-12-12 11:07:21.089 INFO  [SharedFilterFlows] '4.0 GHz & Above' clicked; waiting for it to show as selected
+2026-12-12 11:07:22.922 INFO  [SharedFilterFlows] '4.0 GHz & Above' APPLIED in 3.1s: it shows as selected
+2026-12-12 11:07:23.527 INFO  [RunConfig] Products (cron run): limit all, 18 on the page, using 18
+2026-12-12 11:07:23.527 INFO  [SharedFilterFlows] '4.0 GHz & Above': 18 product(s) listed, reading 18 product page(s)
+2026-12-12 11:07:23.611 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:25.384 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 1: product tab opened
+2026-12-12 11:07:27.285 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 1: product page loaded (www.amazon.in/HP-255-Laptop-i5-1135G7-Windows/dp/B0DCSYTVDD/ref=sr_1_1)
+2026-12-12 11:07:27.351 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 1: all 4 sections found after 0.1s
+2026-12-12 11:07:27.432 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 1: text read (characters: title 139, key features 920, about 1050, tech details 3385)
+2026-12-12 11:07:27.436 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 1: product tab closed
+2026-12-12 11:07:27.436 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 1: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:27.526 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:28.574 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 2: product tab opened
+2026-12-12 11:07:30.463 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 2: product page loaded (www.amazon.in/Lenovo-i5-13420H-Processor-14-Inch-Business/dp/B0H93GYSMW/ref=sr_1_2)
+2026-12-12 11:07:30.508 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 2: all 4 sections found after 0.0s
+2026-12-12 11:07:30.595 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 2: text read (characters: title 148, key features 263, about 2410, tech details 3386)
+2026-12-12 11:07:30.600 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 2: product tab closed
+2026-12-12 11:07:30.600 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 2: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:30.688 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:31.541 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 3: product tab opened
+2026-12-12 11:07:33.117 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 3: product page loaded (www.amazon.in/HP-Anti-Glare-Micro-Edge-fd1444TU-fd1654tu/dp/B0GZ3FBR3W/ref=sr_1_3)
+2026-12-12 11:07:33.139 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 3: all 4 sections found after 0.0s
+2026-12-12 11:07:33.194 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 3: text read (characters: title 198, key features 248, about 1203, tech details 3087)
+2026-12-12 11:07:33.196 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 3: product tab closed
+2026-12-12 11:07:33.196 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 3: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:33.276 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:34.489 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 4: product tab opened
+2026-12-12 11:07:36.624 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 4: product page loaded (www.amazon.in/HP-OmniBook-Processor-Office24%E2%97%8F-mh0017TU%E2%97%8F/dp/B0HM3FJ35T/ref=sxin_14_sbv_search_btf_mod_primary_new)
+2026-12-12 11:07:36.707 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 4: all 4 sections found after 0.1s
+2026-12-12 11:07:36.752 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 4: text read (characters: title 200, key features 259, about 1362, tech details 2526)
+2026-12-12 11:07:36.760 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 4: product tab closed
+2026-12-12 11:07:36.760 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 4: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:36.851 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:37.976 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 5: product tab opened
+2026-12-12 11:07:39.430 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 5: product page loaded (www.amazon.in/HP-Professional-15-Intel-1315U/dp/B0H93Z1916/ref=sr_1_4)
+2026-12-12 11:07:39.467 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 5: all 4 sections found after 0.0s
+2026-12-12 11:07:39.706 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 5: text read (characters: title 193, key features 284, about 1007, tech details 3459)
+2026-12-12 11:07:39.740 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 5: product tab closed
+2026-12-12 11:07:39.740 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 5: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:39.841 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:40.905 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 6: product tab opened
+2026-12-12 11:07:42.650 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 6: product page loaded (www.amazon.in/HP-15-6-inch-Anti-Glare-Speakers-s15-fd1095TU/dp/B0D2642MBF/ref=sr_1_5_mod_primary_new)
+2026-12-12 11:07:42.678 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 6: all 4 sections found after 0.0s
+2026-12-12 11:07:42.746 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 6: text read (characters: title 199, key features 271, about 1293, tech details 3025)
+2026-12-12 11:07:42.754 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 6: product tab closed
+2026-12-12 11:07:42.755 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 6: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:42.841 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:43.845 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 7: product tab opened
+2026-12-12 11:07:45.605 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 7: product page loaded (www.amazon.in/Dell-Previously-Inspiron-Processor-Display/dp/B0FZKZTXSN/ref=sr_1_6)
+2026-12-12 11:07:45.635 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 7: all 4 sections found after 0.0s
+2026-12-12 11:07:45.749 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 7: text read (characters: title 198, key features 234, about 871, tech details 3179)
+2026-12-12 11:07:45.754 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 7: product tab closed
+2026-12-12 11:07:45.754 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 7: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:45.841 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:46.825 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 8: product tab opened
+2026-12-12 11:07:48.767 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 8: product page loaded (www.amazon.in/Dell-Previously-Inspiron-Processor-Graphics/dp/B0GV1L119H/ref=sr_1_7)
+2026-12-12 11:07:48.839 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 8: all 4 sections found after 0.1s
+2026-12-12 11:07:48.920 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 8: text read (characters: title 195, key features 930, about 971, tech details 2895)
+2026-12-12 11:07:48.925 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 8: product tab closed
+2026-12-12 11:07:48.925 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 8: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:49.012 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:49.888 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 9: product tab opened
+2026-12-12 11:07:51.677 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 9: product page loaded (www.amazon.in/HP-255-Laptop-i5-1135G7-Windows/dp/B0FDBLR2HT/ref=sr_1_8)
+2026-12-12 11:07:51.705 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 9: all 4 sections found after 0.0s
+2026-12-12 11:07:51.801 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 9: text read (characters: title 162, key features 275, about 1249, tech details 2936)
+2026-12-12 11:07:51.804 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 9: product tab closed
+2026-12-12 11:07:51.804 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 9: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:51.920 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:53.059 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 10: product tab opened
+2026-12-12 11:07:54.751 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 10: product page loaded (www.amazon.in/HP-Smartchoice-i5-14500HX-Upgradeable-Office24/dp/B0HK7QBFYM/ref=sr_1_9)
+2026-12-12 11:07:54.785 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 10: all 4 sections found after 0.0s
+2026-12-12 11:07:54.847 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 10: text read (characters: title 200, key features 248, about 1372, tech details 3127)
+2026-12-12 11:07:54.850 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 10: product tab closed
+2026-12-12 11:07:54.850 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 10: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:54.936 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:56.063 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 11: product tab opened
+2026-12-12 11:07:57.645 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 11: product page loaded (www.amazon.in/HP-Smartchoice-i7-13620H-Upgradeable-Office24/dp/B0FDKS93JV/ref=sr_1_10)
+2026-12-12 11:07:57.705 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 11: all 4 sections found after 0.1s
+2026-12-12 11:07:57.776 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 11: text read (characters: title 197, key features 270, about 1308, tech details 3513)
+2026-12-12 11:07:57.781 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 11: product tab closed
+2026-12-12 11:07:57.781 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:07:57.878 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:07:59.014 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 12: product tab opened
+2026-12-12 11:08:00.825 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 12: product page loaded (www.amazon.in/HP-Professional-15-Intel-14th/dp/B0GTYBZFLC/ref=sr_1_11)
+2026-12-12 11:08:00.902 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 12: all 4 sections found after 0.1s
+2026-12-12 11:08:00.957 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 12: text read (characters: title 198, key features 310, about 1076, tech details 3533)
+2026-12-12 11:08:00.960 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 12: product tab closed
+2026-12-12 11:08:00.961 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 12: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:08:01.048 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:08:02.187 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 13: product tab opened
+2026-12-12 11:08:03.858 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 13: product page loaded (www.amazon.in/HP-Professional-15-Intel-14th/dp/B0HGS85ZXX/ref=sr_1_12)
+2026-12-12 11:08:03.888 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 13: all 4 sections found after 0.0s
+2026-12-12 11:08:04.270 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 13: text read (characters: title 199, key features 310, about 1077, tech details 3562)
+2026-12-12 11:08:04.282 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 13: product tab closed
+2026-12-12 11:08:04.282 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:08:04.390 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:08:05.465 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 14: product tab opened
+2026-12-12 11:08:07.084 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 14: product page loaded (www.amazon.in/Lenovo-Intel-Core-13th-13420H/dp/B0H9BY4YDN/ref=sr_1_13)
+2026-12-12 11:08:07.113 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 14: all 4 sections found after 0.0s
+2026-12-12 11:08:07.165 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 14: text read (characters: title 182, key features 289, about 2398, tech details 2767)
+2026-12-12 11:08:07.173 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 14: product tab closed
+2026-12-12 11:08:07.174 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 14: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:08:07.264 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:08:08.219 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 15: product tab opened
+2026-12-12 11:08:10.057 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 15: product page loaded (www.amazon.in/HP-Office24-Anti-Glare-Speakers-FD0262TU/dp/B0H5VZHTGV/ref=sr_1_14)
+2026-12-12 11:08:10.080 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 15: all 4 sections found after 0.0s
+2026-12-12 11:08:10.179 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 15: text read (characters: title 200, key features 288, about 990, tech details 3169)
+2026-12-12 11:08:10.185 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 15: product tab closed
+2026-12-12 11:08:10.185 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 15: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:08:10.268 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:08:11.428 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 16: product tab opened
+2026-12-12 11:08:13.216 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 16: product page loaded (www.amazon.in/Dell-Generation-i5-1334U-Processor-Keyboard/dp/B0DSFQZTVW/ref=sr_1_15)
+2026-12-12 11:08:13.268 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 16: all 4 sections found after 0.1s
+2026-12-12 11:08:13.329 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 16: text read (characters: title 198, key features 240, about 733, tech details 3201)
+2026-12-12 11:08:13.336 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 16: product tab closed
+2026-12-12 11:08:13.336 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 16: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:08:13.468 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 17: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:08:14.592 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 17: product tab opened
+2026-12-12 11:08:16.353 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 17: product page loaded (www.amazon.in/HP-Anti-Glare-Micro-Edge-Office24-EP1151TU/dp/B0H5VXC1CZ/ref=sr_1_16)
+2026-12-12 11:08:16.404 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 17: all 4 sections found after 0.1s
+2026-12-12 11:08:16.452 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 17: text read (characters: title 190, key features 278, about 986, tech details 3064)
+2026-12-12 11:08:16.461 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 17: product tab closed
+2026-12-12 11:08:16.461 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 17: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:08:16.548 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 18: opening it in a new tab (attempt 1 of 2)
+2026-12-12 11:08:17.620 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 18: product tab opened
+2026-12-12 11:08:19.526 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 18: product page loaded (www.amazon.in/HP-Processor-Win11%E2%97%8FOffice24%E2%97%8FSoft-Honeydew%E2%97%8F-mh0061TU%E2%97%8F/dp/B0HM31L5C4/ref=sxbs_sbv_search_btf)
+2026-12-12 11:08:19.592 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 18: all 4 sections found after 0.1s
+2026-12-12 11:08:19.640 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 18: text read (characters: title 200, key features 260, about 1360, tech details 2736)
+2026-12-12 11:08:19.650 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 18: product tab closed
+2026-12-12 11:08:19.650 INFO  [SharedFilterFlows] '4.0 GHz & Above' product 18: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-12 11:08:20.693 INFO  [SharedFilterFlows] '4.0 GHz & Above' cleared; it no longer shows as selected
+2026-12-12 11:08:20.693 INFO  [SharedFilterFlows] '4.0 GHz & Above' finished in 60.9s: 136 product result(s) so far, 0 of this option's products not read
+
+2026-12-12 11:08:20.693 INFO  [SharedFilterFlows] ============ FILTER 'Processor Speed' DONE in 712.0s: 136 product result(s), 1 not read; options not applied: none ============
+2026-12-12 11:08:20.699 WARN  [GenericUtility] Product details were not captured for filter '1 to 1.59 GHz'; not counting it as a mismatch
+2026-12-12 11:08:22.116 INFO  [Test] Finished 'Laptop: verifyingProcessorSpeedFilterFunctionality ': failed (expected passed) in 723400 ms
+2026-12-12 11:08:22.116 ERROR [Test] Failure: Error: Filter '1 to 1.59 ghz' does not fit the product (Processor Speed row says: 2.1 ghz): lenovo smartchoice thinkbook 14x, core ultra 5 226v, 16gb ram, 512gb ssd, wuxga  |  | expect(received).toBe(expected) // Object.is equality
+2026-12-12 11:08:22.116 INFO  [Test] Failed on assertions only: the retry will stop at once with 'Not retried'

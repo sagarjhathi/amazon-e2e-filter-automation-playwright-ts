@@ -1,0 +1,7 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+Laptop Discount '10% Off or more': 16 of 16 fit, 0 show no value
+Laptop Discount '25% Off or more': 15 of 16 fit, 0 show no value; do not fit: HP 15, (i3 14th Gen) Intel Core 3 100U (8GB DDR5, 
+Laptop Discount '35% Off or more': 15 of 16 fit, 0 show no value; do not fit: HP Victus, AMD Ryzen 7 7445HS, 6GB RTX 3050, 16GB 
+Laptop Discount '50% Off or more': 13 of 16 fit, 1 show no value (counted as not fitting); do not fit: HP Victus, 14th Gen Intel Core i5-14450HX, 6GB RTX | HP Victus Smartchoice, AMD Ryzen 7 7445HS, 6GB RTX [the card shows no discount ('NN% off' nowhere in its text)] | Lenovo IdeaPad Slim 3 Ryzen 3 30 15.6" (39.6cm) FH
+Laptop Discount '60% Off or more': 13 of 16 fit, 1 show no value (counted as not fitting); do not fit: HP Victus Smartchoice, AMD Ryzen 7 7445HS, 6GB RTX [the card shows no discount ('NN% off' nowhere in its text)] | DELL (Renewed) PRO 15 (2026), Intel (i3 10th Gen)  | Dell Renewed Inspiron 15 DC15250 Laptop (Intel Cor

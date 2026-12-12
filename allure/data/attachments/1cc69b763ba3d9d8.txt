@@ -1,0 +1,6 @@
+Failed to fetch 'keyFeatures' for filter value -> Up to 6.9 GB and index -> 12
+Failed to fetch 'about' for filter value -> Up to 6.9 GB and index -> 12
+Failed to fetch 'keyFeatures' for filter value -> 7 to 11.9 GB and index -> 11
+Failed to fetch 'keyFeatures' for filter value -> 7 to 11.9 GB and index -> 15
+[Tablet: verifyingStorageCapacityFilterFunctionality ] No usable Storage Capacity row for filter 'up to 6.9 gb' on product 'kids toys lcd writing tablet | e-note pad best birthday gift for girls boys, multicolor (8.5 inch lcd)'; not counting it as a mismatch
+[Tablet: verifyingStorageCapacityFilterFunctionality ] No usable Storage Capacity row for filter '7 to 11.9 gb' on product 'leapfrog 2-in-1 touch & learn tablet, kids two-sided tablet, electronic toy with stories and activities, educational play for children aged 2 years +, multicoloured, 22.1 x 28.5 x 33.5 cm'; not counting it as a mismatch

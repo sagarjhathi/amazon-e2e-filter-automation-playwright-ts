@@ -1,0 +1,93 @@
+2026-12-12 11:01:41.988 INFO  [Test] Started 'Mobile: Top Brands filter, checked on the product pages' (project: chromium, worker 2)
+
+2026-12-12 11:01:42.034 INFO  [CardChecks] ============ RULE: Mobile Top Brands: the filter is applied; each product page read must show the Top Brand card; every judged product page must fit ============
+
+2026-12-12 11:01:42.034 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-12 11:01:42.034 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:01:43.954 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:01:48.436 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-12 11:01:53.972 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-12 11:01:54.756 INFO  [GenericUtility] 'Cell Phone Brands': the options settled at 1 option(s)
+2026-12-12 11:01:54.793 INFO  [CardFilterFlows] 'Cell Phone Brands' options on the page: [Top Brands]
+2026-12-12 11:01:54.793 INFO  [RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+
+2026-12-12 11:01:54.793 INFO  [CardFilterFlows] ============ FILTER 'Cell Phone Brands': checking 1 of 1 option(s), only [Top Brands] was asked for ============
+
+2026-12-12 11:01:54.793 INFO  [CardFilterFlows] ============ OPTION 'Top Brands' (1 of 1) ============
+2026-12-12 11:01:54.793 INFO  [CardFilterFlows] Clicking 'Top Brands'
+2026-12-12 11:01:56.684 INFO  [CardFilterFlows] 'Top Brands' applied after 1891 ms: the "Clear" link of the filter shows
+2026-12-12 11:01:57.704 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:01:58.335 INFO  [CardFilterFlows] 'Top Brands': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:01:58.344 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Top Brands'
+2026-12-12 11:02:00.035 INFO  [CardFilterFlows] 'Top Brands' cleared
+
+2026-12-12 11:02:00.035 INFO  [CardFilterFlows] ============ FILTER 'Cell Phone Brands' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-12 11:02:00.037 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-12 11:02:00.037 INFO  [ProductPageFlows] Product 1 of 16: B0G3TFPN94 'Motorola G57 Power 5G (Fluidity, 8GB RAM, 128GB Storage)| Snapdragon 6'
+2026-12-12 11:02:03.102 INFO  [ProductPageFlows] Product B0G3TFPN94: the page loaded (amazon.in/dp/B0G3TFPN94)
+2026-12-12 11:02:03.105 INFO  [ProductPageFlows] Product B0G3TFPN94: it is a product page (its title is there); reading it
+2026-12-12 11:02:03.146 INFO  [ProductPageFlows] Product B0G3TFPN94: Top Brand card 'Top Brand'
+2026-12-12 11:02:05.157 INFO  [ProductPageFlows] Product 2 of 16: B09XDR98J4 'Samsung Galaxy S22 Ultra 5G (Green, 12GB, 256GB Storage) with No Cost '
+2026-12-12 11:02:09.260 INFO  [ProductPageFlows] Product B09XDR98J4: the page loaded (amazon.in/dp/B09XDR98J4?th=1)
+2026-12-12 11:02:09.269 INFO  [ProductPageFlows] Product B09XDR98J4: it is a product page (its title is there); reading it
+2026-12-12 11:02:09.401 INFO  [ProductPageFlows] Product B09XDR98J4: Top Brand card 'Top Brand'
+2026-12-12 11:02:11.420 INFO  [ProductPageFlows] Product 3 of 16: B0HDD8H49F 'Lava Bold N2 5G (Billionaire Blue, 4GB RAM, 128GB Storage) | 6000 mAh '
+2026-12-12 11:02:15.218 INFO  [ProductPageFlows] Product B0HDD8H49F: the page loaded (amazon.in/dp/B0HDD8H49F?th=1)
+2026-12-12 11:02:15.222 INFO  [ProductPageFlows] Product B0HDD8H49F: it is a product page (its title is there); reading it
+2026-12-12 11:02:15.387 INFO  [ProductPageFlows] Product B0HDD8H49F: Top Brand card 'Top Brand'
+2026-12-12 11:02:17.404 INFO  [ProductPageFlows] Product 4 of 16: B0H3KBZ4J9 'OnePlus 15R | 16GB+512GB | Charcoal Black | World's First Snapdragon® '
+2026-12-12 11:02:21.322 INFO  [ProductPageFlows] Product B0H3KBZ4J9: the page loaded (amazon.in/dp/B0H3KBZ4J9?th=1)
+2026-12-12 11:02:21.373 INFO  [ProductPageFlows] Product B0H3KBZ4J9: it is a product page (its title is there); reading it
+2026-12-12 11:02:21.501 INFO  [ProductPageFlows] Product B0H3KBZ4J9: Top Brand card 'Top Brand'
+2026-12-12 11:02:23.515 INFO  [ProductPageFlows] Product 5 of 16: B0HDD3GR8T 'Lava Bold N2 5G (Regal Gold, 4GB RAM, 128GB Storage) | 6000 mAh Super '
+2026-12-12 11:02:26.430 INFO  [ProductPageFlows] Product B0HDD3GR8T: the page loaded (amazon.in/dp/B0HDD3GR8T?th=1)
+2026-12-12 11:02:26.433 INFO  [ProductPageFlows] Product B0HDD3GR8T: it is a product page (its title is there); reading it
+2026-12-12 11:02:26.476 INFO  [ProductPageFlows] Product B0HDD3GR8T: Top Brand card 'Top Brand'
+2026-12-12 11:02:28.487 INFO  [ProductPageFlows] Product 6 of 16: B0GK1928KV 'Motorola g57 Power 5G (Pantone Corsair, 128 GB) (8 GB RAM) | 7000 mAh '
+2026-12-12 11:02:32.310 INFO  [ProductPageFlows] Product B0GK1928KV: the page loaded (amazon.in/dp/B0GK1928KV)
+2026-12-12 11:02:32.315 INFO  [ProductPageFlows] Product B0GK1928KV: it is a product page (its title is there); reading it
+2026-12-12 11:02:32.373 INFO  [ProductPageFlows] Product B0GK1928KV: Top Brand card 'Top Brand'
+2026-12-12 11:02:34.382 INFO  [ProductPageFlows] Product 7 of 16: B0H3FHXMFJ 'Samsung Galaxy S25 5G (Mint, 256 GB) (12 GB RAM) | AI Smartphone | Pre'
+2026-12-12 11:02:38.243 INFO  [ProductPageFlows] Product B0H3FHXMFJ: the page loaded (amazon.in/dp/B0H3FHXMFJ)
+2026-12-12 11:02:38.256 INFO  [ProductPageFlows] Product B0H3FHXMFJ: it is a product page (its title is there); reading it
+2026-12-12 11:02:38.339 INFO  [ProductPageFlows] Product B0H3FHXMFJ: Top Brand card 'Top Brand'
+2026-12-12 11:02:40.352 INFO  [ProductPageFlows] Product 8 of 16: B0H3K981XX 'OnePlus 15R | 16GB+512GB | Mint Breeze | World's First Snapdragon® 8 G'
+2026-12-12 11:02:44.343 INFO  [ProductPageFlows] Product B0H3K981XX: the page loaded (amazon.in/dp/B0H3K981XX?th=1)
+2026-12-12 11:02:44.354 INFO  [ProductPageFlows] Product B0H3K981XX: it is a product page (its title is there); reading it
+2026-12-12 11:02:44.550 INFO  [ProductPageFlows] Product B0H3K981XX: Top Brand card 'Top Brand'
+2026-12-12 11:02:46.577 INFO  [ProductPageFlows] Product 9 of 16: B0HNTGPXJV 'vivo T5 Lite 44W 5G (Wave Blue, 128 GB Storage, 4 GB RAM) | MediaTek D'
+2026-12-12 11:02:50.333 INFO  [ProductPageFlows] Product B0HNTGPXJV: the page loaded (amazon.in/dp/B0HNTGPXJV?th=1)
+2026-12-12 11:02:50.341 INFO  [ProductPageFlows] Product B0HNTGPXJV: it is a product page (its title is there); reading it
+2026-12-12 11:02:50.412 INFO  [ProductPageFlows] Product B0HNTGPXJV: Top Brand card 'Top Brand'
+2026-12-12 11:02:52.426 INFO  [ProductPageFlows] Product 10 of 16: B0H7CB5XZ6 'Motorola Edge 70 Fusion 5G (Pantone Silhouette, 12GB RAM, 256GB Storag'
+2026-12-12 11:02:56.471 INFO  [ProductPageFlows] Product B0H7CB5XZ6: the page loaded (amazon.in/dp/B0H7CB5XZ6?th=1)
+2026-12-12 11:02:56.478 INFO  [ProductPageFlows] Product B0H7CB5XZ6: it is a product page (its title is there); reading it
+2026-12-12 11:02:56.572 INFO  [ProductPageFlows] Product B0H7CB5XZ6: Top Brand card 'Top Brand'
+2026-12-12 11:02:58.598 INFO  [ProductPageFlows] Product 11 of 16: B0H9M4WNZC 'Motorola Edge 70 Fusion 5G (Pantone Country Air, 12GB RAM, 512GB Stora'
+2026-12-12 11:03:02.342 INFO  [ProductPageFlows] Product B0H9M4WNZC: the page loaded (amazon.in/dp/B0H9M4WNZC)
+2026-12-12 11:03:02.346 INFO  [ProductPageFlows] Product B0H9M4WNZC: it is a product page (its title is there); reading it
+2026-12-12 11:03:02.409 INFO  [ProductPageFlows] Product B0H9M4WNZC: Top Brand card 'Top Brand'
+2026-12-12 11:03:04.420 INFO  [ProductPageFlows] Product 12 of 16: B0HNW49MB7 'vivo T5e (Shadow Grey, 64 GB Storage, 4 GB RAM) | 6.74-inch HD+ LCD Di'
+2026-12-12 11:03:08.366 INFO  [ProductPageFlows] Product B0HNW49MB7: the page loaded (amazon.in/dp/B0HNW49MB7?th=1)
+2026-12-12 11:03:08.391 INFO  [ProductPageFlows] Product B0HNW49MB7: it is a product page (its title is there); reading it
+2026-12-12 11:03:08.458 INFO  [ProductPageFlows] Product B0HNW49MB7: Top Brand card 'Top Brand'
+2026-12-12 11:03:10.469 INFO  [ProductPageFlows] Product 13 of 16: B0H95F7KXN 'Nothing Phone (4b) 5G, 8GB RAM, 256GB, Black'
+2026-12-12 11:03:14.374 INFO  [ProductPageFlows] Product B0H95F7KXN: the page loaded (amazon.in/dp/B0H95F7KXN?th=1)
+2026-12-12 11:03:14.380 INFO  [ProductPageFlows] Product B0H95F7KXN: it is a product page (its title is there); reading it
+2026-12-12 11:03:14.501 INFO  [ProductPageFlows] Product B0H95F7KXN: Top Brand card 'Top Brand'
+2026-12-12 11:03:16.522 INFO  [ProductPageFlows] Product 14 of 16: B0BT9G7RYH 'Samsung Galaxy S23 Ultra 5G AI Smartphone (Green, 12GB, 512GB Storage)'
+2026-12-12 11:03:20.749 INFO  [ProductPageFlows] Product B0BT9G7RYH: the page loaded (amazon.in/dp/B0BT9G7RYH?th=1)
+2026-12-12 11:03:20.755 INFO  [ProductPageFlows] Product B0BT9G7RYH: it is a product page (its title is there); reading it
+2026-12-12 11:03:20.864 INFO  [ProductPageFlows] Product B0BT9G7RYH: Top Brand card 'Top Brand'
+2026-12-12 11:03:22.881 INFO  [ProductPageFlows] Product 15 of 16: B0FT7K55SM 'Samsung Galaxy F17 5G, Violet Pop (4GB, 128GB)'
+2026-12-12 11:03:26.877 INFO  [ProductPageFlows] Product B0FT7K55SM: the page loaded (amazon.in/dp/B0FT7K55SM)
+2026-12-12 11:03:26.881 INFO  [ProductPageFlows] Product B0FT7K55SM: it is a product page (its title is there); reading it
+2026-12-12 11:03:26.954 INFO  [ProductPageFlows] Product B0FT7K55SM: Top Brand card 'Top Brand'
+2026-12-12 11:03:28.966 INFO  [ProductPageFlows] Product 16 of 16: B0FR2P64M2 'Samsung Galaxy F17 5G, Neo Black (4GB, 128GB)'
+2026-12-12 11:03:32.780 INFO  [ProductPageFlows] Product B0FR2P64M2: the page loaded (amazon.in/dp/B0FR2P64M2)
+2026-12-12 11:03:32.784 INFO  [ProductPageFlows] Product B0FR2P64M2: it is a product page (its title is there); reading it
+2026-12-12 11:03:32.846 INFO  [ProductPageFlows] Product B0FR2P64M2: Top Brand card 'Top Brand'
+2026-12-12 11:03:34.857 INFO  [CardChecks] Saved what was read to collected/Mobile__Top_Brands_pages.json
+2026-12-12 11:03:34.858 INFO  [CardChecks] CHECK Mobile Top Brand card on the product pages: 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:03:34.861 INFO  [Test] Finished 'Mobile: Top Brands filter, checked on the product pages': passed (expected passed) in 112871 ms

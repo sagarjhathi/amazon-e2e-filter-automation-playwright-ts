@@ -1,0 +1,93 @@
+2026-12-12 11:08:48.277 INFO  [Test] Started 'Tablet: Top Brands filter, checked on the product pages' (project: chromium, worker 1)
+
+2026-12-12 11:08:48.317 INFO  [CardChecks] ============ RULE: Tablet Top Brands: the filter is applied; each product page read must show the Top Brand card; every judged product page must fit ============
+
+2026-12-12 11:08:48.318 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-12 11:08:48.318 INFO  [CardFilterFlows] Opening the landing page
+2026-12-12 11:08:49.990 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 3
+2026-12-12 11:08:54.560 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-12 11:08:59.825 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-12 11:09:00.819 INFO  [GenericUtility] 'Computers & Accessories Brands': the options settled at 1 option(s)
+2026-12-12 11:09:00.855 INFO  [CardFilterFlows] 'Computers & Accessories Brands' options on the page: [Top Brands]
+2026-12-12 11:09:00.855 INFO  [RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+
+2026-12-12 11:09:00.855 INFO  [CardFilterFlows] ============ FILTER 'Computers & Accessories Brands': checking 1 of 1 option(s), only [Top Brands] was asked for ============
+
+2026-12-12 11:09:00.855 INFO  [CardFilterFlows] ============ OPTION 'Top Brands' (1 of 1) ============
+2026-12-12 11:09:00.855 INFO  [CardFilterFlows] Clicking 'Top Brands'
+2026-12-12 11:09:02.816 INFO  [CardFilterFlows] 'Top Brands' applied after 1961 ms: the "Clear" link of the filter shows
+2026-12-12 11:09:03.858 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-12 11:09:04.815 INFO  [CardFilterFlows] 'Top Brands': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-12 11:09:04.831 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Top Brands'
+2026-12-12 11:09:06.572 INFO  [CardFilterFlows] 'Top Brands' cleared
+
+2026-12-12 11:09:06.573 INFO  [CardFilterFlows] ============ FILTER 'Computers & Accessories Brands' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-12 11:09:06.575 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-12 11:09:06.575 INFO  [ProductPageFlows] Product 1 of 16: B0HDHXXV2Y 'Moto Pad 60 Neo 5G (Pantone Bronze Green, 128, GB, 6, GB)'
+2026-12-12 11:09:10.753 INFO  [ProductPageFlows] Product B0HDHXXV2Y: the page loaded (amazon.in/dp/B0HDHXXV2Y)
+2026-12-12 11:09:10.758 INFO  [ProductPageFlows] Product B0HDHXXV2Y: it is a product page (its title is there); reading it
+2026-12-12 11:09:10.873 INFO  [ProductPageFlows] Product B0HDHXXV2Y: Top Brand card 'Top Brand'
+2026-12-12 11:09:12.895 INFO  [ProductPageFlows] Product 2 of 16: B0HDHXW4ZY 'Moto Pad 60 Neo 5G (Pantone Bronze Green, 128, GB, 8, GB)'
+2026-12-12 11:09:16.798 INFO  [ProductPageFlows] Product B0HDHXW4ZY: the page loaded (amazon.in/dp/B0HDHXW4ZY)
+2026-12-12 11:09:16.802 INFO  [ProductPageFlows] Product B0HDHXW4ZY: it is a product page (its title is there); reading it
+2026-12-12 11:09:16.961 INFO  [ProductPageFlows] Product B0HDHXW4ZY: Top Brand card 'Top Brand'
+2026-12-12 11:09:18.974 INFO  [ProductPageFlows] Product 3 of 16: B08B8BBY5R 'Lenovo Tab M7 2nd Gen Tablet with Calling (2GB 32GB, Wi-Fi, Iron Grey)'
+2026-12-12 11:09:22.773 INFO  [ProductPageFlows] Product B08B8BBY5R: the page loaded (amazon.in/dp/B08B8BBY5R)
+2026-12-12 11:09:22.779 INFO  [ProductPageFlows] Product B08B8BBY5R: it is a product page (its title is there); reading it
+2026-12-12 11:09:22.858 INFO  [ProductPageFlows] Product B08B8BBY5R: Top Brand card 'Top Brand'
+2026-12-12 11:09:24.870 INFO  [ProductPageFlows] Product 4 of 16: B09HGZ6PW8 'Lenovo Tab M7 3rd Gen (7 inch(17.7cm), 2 GB, 32 GB, Wi-fi Only), Iron '
+2026-12-12 11:09:28.623 INFO  [ProductPageFlows] Product B09HGZ6PW8: the page loaded (amazon.in/dp/B09HGZ6PW8?th=1)
+2026-12-12 11:09:28.630 INFO  [ProductPageFlows] Product B09HGZ6PW8: it is a product page (its title is there); reading it
+2026-12-12 11:09:28.747 INFO  [ProductPageFlows] Product B09HGZ6PW8: Top Brand card 'Top Brand'
+2026-12-12 11:09:30.774 INFO  [ProductPageFlows] Product 5 of 16: B0FVXV5Z8W 'Motorola Pad 60 Neo 11 Inches Display |Wi-Fi | (Pantone Bronze Green, '
+2026-12-12 11:09:34.630 INFO  [ProductPageFlows] Product B0FVXV5Z8W: the page loaded (amazon.in/dp/B0FVXV5Z8W)
+2026-12-12 11:09:34.636 INFO  [ProductPageFlows] Product B0FVXV5Z8W: it is a product page (its title is there); reading it
+2026-12-12 11:09:34.732 INFO  [ProductPageFlows] Product B0FVXV5Z8W: Top Brand card 'Top Brand'
+2026-12-12 11:09:36.745 INFO  [ProductPageFlows] Product 6 of 16: B0D2Y31YX4 'Primebook WiFi (2026) | 4GB RAM, 64GB Storage (Expandable Upto 512GB) '
+2026-12-12 11:09:40.631 INFO  [ProductPageFlows] Product B0D2Y31YX4: the page loaded (amazon.in/dp/B0D2Y31YX4?th=1)
+2026-12-12 11:09:40.637 INFO  [ProductPageFlows] Product B0D2Y31YX4: it is a product page (its title is there); reading it
+2026-12-12 11:09:40.735 INFO  [ProductPageFlows] Product B0D2Y31YX4: Top Brand card 'Top Brand'
+2026-12-12 11:09:42.751 INFO  [ProductPageFlows] Product 7 of 16: B0FKD8BHWR 'Samsung X400 Galaxy Tab S10 Lite 10.9" Wi-Fi, 128GB 6GB Ram, Grey'
+2026-12-12 11:09:46.628 INFO  [ProductPageFlows] Product B0FKD8BHWR: the page loaded (amazon.in/dp/B0FKD8BHWR)
+2026-12-12 11:09:46.633 INFO  [ProductPageFlows] Product B0FKD8BHWR: it is a product page (its title is there); reading it
+2026-12-12 11:09:46.702 INFO  [ProductPageFlows] Product B0FKD8BHWR: Top Brand card 'Top Brand'
+2026-12-12 11:09:48.715 INFO  [ProductPageFlows] Product 8 of 16: B09G9F65MG '2021 Apple 10.2-inch (25.91 cm) iPad with A13 Bionic chip (Wi-Fi + Cel'
+2026-12-12 11:09:52.329 INFO  [ProductPageFlows] Product B09G9F65MG: the page loaded (amazon.in/dp/B09G9F65MG)
+2026-12-12 11:09:52.336 INFO  [ProductPageFlows] Product B09G9F65MG: it is a product page (its title is there); reading it
+2026-12-12 11:09:52.418 INFO  [ProductPageFlows] Product B09G9F65MG: Top Brand card 'Top Brand'
+2026-12-12 11:09:54.441 INFO  [ProductPageFlows] Product 9 of 16: B0DX234NWP 'XPPen Magic Note Pad 10.95" Digital Note-Taking Tablet, Paper-Like LCD'
+2026-12-12 11:09:58.489 INFO  [ProductPageFlows] Product B0DX234NWP: the page loaded (amazon.in/dp/B0DX234NWP?th=1)
+2026-12-12 11:09:58.496 INFO  [ProductPageFlows] Product B0DX234NWP: it is a product page (its title is there); reading it
+2026-12-12 11:09:58.628 INFO  [ProductPageFlows] Product B0DX234NWP: Top Brand card 'Top Brand'
+2026-12-12 11:10:00.657 INFO  [ProductPageFlows] Product 10 of 16: B08DHMMSX9 'Lenovo Tab M8 (2GB, 16GB, WiFi, Iron Grey)'
+2026-12-12 11:10:04.713 INFO  [ProductPageFlows] Product B08DHMMSX9: the page loaded (amazon.in/dp/B08DHMMSX9)
+2026-12-12 11:10:04.728 INFO  [ProductPageFlows] Product B08DHMMSX9: it is a product page (its title is there); reading it
+2026-12-12 11:10:04.873 INFO  [ProductPageFlows] Product B08DHMMSX9: Top Brand card 'Top Brand'
+2026-12-12 11:10:06.889 INFO  [ProductPageFlows] Product 11 of 16: B09H325Q44 'Lenovo Tab K10| 10.3 Inch Full HD Display| Wi-Fi+ LTE (Voice Calling)|'
+2026-12-12 11:10:10.967 INFO  [ProductPageFlows] Product B09H325Q44: the page loaded (amazon.in/dp/B09H325Q44?th=1)
+2026-12-12 11:10:10.980 INFO  [ProductPageFlows] Product B09H325Q44: it is a product page (its title is there); reading it
+2026-12-12 11:10:11.114 INFO  [ProductPageFlows] Product B09H325Q44: Top Brand card 'Top Brand'
+2026-12-12 11:10:13.161 INFO  [ProductPageFlows] Product 12 of 16: B07P4MSJZ8 'HUION HS64 Graphics Drawing Tablet, 6.3 x 4 inch Battery-Free Pen Tabl'
+2026-12-12 11:10:17.257 INFO  [ProductPageFlows] Product B07P4MSJZ8: the page loaded (amazon.in/dp/B07P4MSJZ8?th=1)
+2026-12-12 11:10:17.275 INFO  [ProductPageFlows] Product B07P4MSJZ8: it is a product page (its title is there); reading it
+2026-12-12 11:10:17.481 INFO  [ProductPageFlows] Product B07P4MSJZ8: Top Brand card 'Top Brand'
+2026-12-12 11:10:19.505 INFO  [ProductPageFlows] Product 13 of 16: B0DBRDPYYN 'Microsoft – Surface Pro 10 – Intel Core Ultra 7 165U – 13" PixelSense '
+2026-12-12 11:10:23.051 INFO  [ProductPageFlows] Product B0DBRDPYYN: the page loaded (amazon.in/dp/B0DBRDPYYN)
+2026-12-12 11:10:23.059 INFO  [ProductPageFlows] Product B0DBRDPYYN: it is a product page (its title is there); reading it
+2026-12-12 11:10:23.120 INFO  [ProductPageFlows] Product B0DBRDPYYN: Top Brand card 'Top Brand'
+2026-12-12 11:10:25.135 INFO  [ProductPageFlows] Product 14 of 16: B08GLTSGQ9 'XPPen Updated Deco Mini7 V2 Drawing Tablet-16384 Levels of Pressure Ba'
+2026-12-12 11:10:29.294 INFO  [ProductPageFlows] Product B08GLTSGQ9: the page loaded (amazon.in/dp/B08GLTSGQ9?th=1)
+2026-12-12 11:10:29.307 INFO  [ProductPageFlows] Product B08GLTSGQ9: it is a product page (its title is there); reading it
+2026-12-12 11:10:29.431 INFO  [ProductPageFlows] Product B08GLTSGQ9: Top Brand card 'Top Brand'
+2026-12-12 11:10:31.451 INFO  [ProductPageFlows] Product 15 of 16: B0BQG9H4ZS 'JETech Folio Case for Samsung Galaxy Tab S8 Plus/S7 FE/S7 Plus 12.4", '
+2026-12-12 11:10:34.415 INFO  [ProductPageFlows] Product B0BQG9H4ZS: the page loaded (amazon.in/dp/B0BQG9H4ZS?th=1)
+2026-12-12 11:10:34.418 INFO  [ProductPageFlows] Product B0BQG9H4ZS: it is a product page (its title is there); reading it
+2026-12-12 11:10:34.460 INFO  [ProductPageFlows] Product B0BQG9H4ZS: Top Brand card 'Top Brand'
+2026-12-12 11:10:36.473 INFO  [ProductPageFlows] Product 16 of 16: B079L6L3PP 'XPPen StarG430S 4x3 Inches Graphic Pen Tablet, 8192 Pressure Levels, B'
+2026-12-12 11:10:40.943 INFO  [ProductPageFlows] Product B079L6L3PP: the page loaded (amazon.in/dp/B079L6L3PP?th=1)
+2026-12-12 11:10:40.950 INFO  [ProductPageFlows] Product B079L6L3PP: it is a product page (its title is there); reading it
+2026-12-12 11:10:41.084 INFO  [ProductPageFlows] Product B079L6L3PP: Top Brand card 'Top Brand'
+2026-12-12 11:10:43.101 INFO  [CardChecks] Saved what was read to collected/Tablet__Top_Brands_pages.json
+2026-12-12 11:10:43.102 INFO  [CardChecks] CHECK Tablet Top Brand card on the product pages: 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-12 11:10:43.105 INFO  [Test] Finished 'Tablet: Top Brands filter, checked on the product pages': passed (expected passed) in 114828 ms

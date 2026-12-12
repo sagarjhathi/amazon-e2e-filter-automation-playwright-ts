@@ -1,0 +1,8 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 6 on the page, using 6
+Mobile Discount '10% Off or more': 16 of 16 fit, 0 show no value
+Mobile Discount '25% Off or more': 16 of 16 fit, 0 show no value
+Mobile Discount '35% Off or more': 16 of 16 fit, 0 show no value
+Mobile Discount '50% Off or more': 9 of 16 fit, 0 show no value; do not fit: OPPO F35 5G | 8GB+128GB | Titanium Grey | 8000mAh  | MOTOROLA g37 Power (PANTONE Nautical Blue, 4GB RAM | Motorola Moto g37 5G (Pantone Nautical Blue, 64GB  | Motorola g37 5G (Pantone Capri, 4GB RAM, 64GB Stor | Motorola g37 Power (Pantone Impenetrable, 4GB RAM, | Motorola g37 Power (Pantone Capri, 4GB RAM, 64GB S | vivo X300 FE 5G (Lilac Purple, 8GB RAM, 256GB Stor
+Mobile Discount '60% Off or more': 10 of 16 fit, 0 show no value; do not fit: MOTOROLA g37 Power (PANTONE Nautical Blue, 4GB RAM | Motorola Moto g37 5G (Pantone Nautical Blue, 64GB  | Motorola g37 Power (Pantone Impenetrable, 4GB RAM, | Motorola g37 5G (Pantone Capri, 4GB RAM, 64GB Stor | Motorola g37 Power (Pantone Capri, 4GB RAM, 64GB S | Motorola g37 (Pantone Impenetrable, 4GB RAM, 64GB 
+Mobile Discount '70% Off or more': 14 of 16 fit, 0 show no value; do not fit: Maplin Map 1 Max (Black, 3GB / 64GB Storage, Tripl | WeCool T1 Mobile Stand for Desk with 360°Rotation 
