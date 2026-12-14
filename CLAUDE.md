@@ -40,10 +40,12 @@ Installed versions and the CI Node version: see `docs/STATUS.md`.
 flows/      multi-step journeys across pages and tabs; return plain results
 pages/      locators and single-page actions (AmazonLandingPage, ProductListingPage)
 tests/      AmazonAll.spec.ts (main suite), CardFilterChecks.spec.ts (card suite)
+tests-unit/ unit tests of the rule code and the test data (no browser, no Amazon)
 testdata/   searchTerms.json, filterCoverage.json, filterHeadings.json, enabledTests.json (on/off per kind of test)
 utils/      CardChecks (card rules, verdicts, aliases), FilterMatcher, GenericUtility, CaptchaHandler, RunConfig, Logger, TestHooks
 playwright.config.ts               main config (ignores the card spec)
 playwright.card-checks.config.ts   card config, built on the main one
+playwright.unit.config.ts          unit test config (no browser); script `npm run test:unit`
 eslint.config.mjs, tsconfig.json, package.json
 ```
 
@@ -57,6 +59,7 @@ Local-only and git-ignored: `docs/` (notes; old notes in `docs/archive/`), `.cla
 | Lint (what CI runs) | `npm run lint` | verified, passes |
 | List main suite | `npx playwright test --list` | verified |
 | List card suite | `npx playwright test -c playwright.card-checks.config.ts --list` | verified |
+| Unit tests (offline) | `npm run test:unit` | verified, passes; not run on CI (owner decision) |
 | One card test (**live**) | `npx playwright test -c playwright.card-checks.config.ts -g "Mobile: Discount"` | verified once earlier; needs approval |
 | One main test (**live**) | `npx playwright test -g "Mobile: verifyingBatteryFiltersFunctionality"` | UNVERIFIED; needs approval |
 | Whole suites (**live**) | `npm test`, `npm run test:card-checks` | belong on CI; needs approval |
