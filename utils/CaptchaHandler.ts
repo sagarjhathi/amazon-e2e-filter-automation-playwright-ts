@@ -1,6 +1,7 @@
 import { Page ,Locator} from '@playwright/test';
 import AmazonLandingPage from '../pages/AmazonLandingPage';
 import Logger from './Logger';
+import RunConfig from './RunConfig';
 
 const log = Logger.for('CaptchaHandler');
 
@@ -44,7 +45,7 @@ class CaptchaHandler {
 
   public async handleCaptcha(page:Page): Promise<boolean> {
 
-        const retries = 3;
+        const retries: number = RunConfig.captchaAttempts; // RETRIES_CAPTCHA, default 2
         let backoff = 1000;
 
         for (let i = 1; i <= retries; i++) {
@@ -74,10 +75,12 @@ class CaptchaHandler {
 
                     await button.click();
 
-                } else {
+                } else if (i < retries) {
 
-                    // Button not found - refresh as fallback
+                    // Button not found - refresh as fallback (not after the last try: the final check below just reports it)
                     await this.page.reload();
+                } else {
+                    log.warn(`The "Continue shopping" button was not found on the last try; not reloading`);
                 }
 
                 // Wait for navigation/page activity to settle

@@ -69,7 +69,37 @@ function howManyToUse(what: string, limit: Limit, available: number): number {
 }
 
 
+// STEP 5: How many times to try before giving up (RETRIES_...). A whole number from the minimum up, read from an environment
+// variable; a missing or invalid value uses the default, which is the number the code always used. These are tries inside one test
+// (Playwright's own test retry is "retries" in playwright.config.ts, a different thing). Nothing reloads the page after the last try.
+function readCount(variableName: string, fallback: number, minimum: number): number {
+  const text: string = (process.env[variableName] ?? '').trim();
+  if (text === '') {
+    return fallback;
+  }
+  const number = Number(text);
+  return Number.isInteger(number) && number >= minimum ? number : fallback;
+}
+
 export default {
+  /** Tries to click a filter option in GenericUtility.safeClickBooleanWithScreenShot (RETRIES_CLICK, default 3). */
+  clickAttempts: readCount('RETRIES_CLICK', 3, 1),
+
+  /** Tries to load a product page in ProductPageFlows.openProduct (RETRIES_PRODUCT_PAGE_LOAD, default 2). */
+  productPageLoadAttempts: readCount('RETRIES_PRODUCT_PAGE_LOAD', 2, 1),
+
+  /** Times ProductPageFlows.waitForElement waits for an element, with a page reload between the waits (RETRIES_PRODUCT_ELEMENT, default 2). */
+  productElementAttempts: readCount('RETRIES_PRODUCT_ELEMENT', 2, 1),
+
+  /** Tries to open a product in a new tab in SharedFilterFlows.openProductTab (RETRIES_OPEN_PRODUCT, default 2). */
+  openProductTabAttempts: readCount('RETRIES_OPEN_PRODUCT', 2, 1),
+
+  /** Page reloads before a 503 page is given up on, in GenericUtility.clearBlockers (RETRIES_503_RELOADS, default 3; 0 = no reload). */
+  reloads503: readCount('RETRIES_503_RELOADS', 3, 0),
+
+  /** Tries to get past the "Continue shopping" page in CaptchaHandler.handleCaptcha (RETRIES_CAPTCHA, default 2). */
+  captchaAttempts: readCount('RETRIES_CAPTCHA', 2, 1),
+
   /** How many filter options (brands, storage sizes, ...) to walk through, given how many the page lists. */
   filterOptionLimit: (available: number): number => howManyToUse('Filter options', filterOptionsLimit, available),
 

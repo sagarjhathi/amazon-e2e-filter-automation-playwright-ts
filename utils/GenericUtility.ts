@@ -2,6 +2,7 @@ import { Page ,Locator, TestInfo} from '@playwright/test';
 import ProductListingPage from '../pages/ProductListingPage';
 import CaptchaHandler from './CaptchaHandler';
 import Logger from './Logger';
+import RunConfig from './RunConfig';
 
 const log = Logger.for('GenericUtility');
 
@@ -31,7 +32,7 @@ class GenericUtility{
  * Returns true when the page is clear, false when a blocker is still showing after all tries. Never throws.
  */
 async clearBlockers(): Promise<boolean> {
-  const MAX_503_RELOADS = 5;
+  const MAX_503_RELOADS: number = RunConfig.reloads503; // RETRIES_503_RELOADS, default 3; the loop below gives up at the last count without reloading
   const captchaHandler = new CaptchaHandler(this.page);
   let pause = 2000; // starts short, doubles each reload, so a brief outage is not waited out for long
 
@@ -164,6 +165,52 @@ async requireAnyFilter(filterNames: string[]): Promise<string[]> {
   log.warn(`Skipping the test: ${reason}`);
   this.testInfo.skip(true, reason);
   return [];
+}
+
+// The link of a Delivery Day option on the listing (Get It Today, Get It by Tomorrow, Get It in 2 Days).
+getDeliveryOptionLocator(optionName: string): Locator {
+  switch (optionName) {
+    case "Get It Today": return this.productListingPage.getItTodayUnderDeliveryDayFilterBy;
+    case "Get It by Tomorrow": return this.productListingPage.getItByTomorrowUnderDeliveryDayFilterBy;
+    case "Get It in 2 Days": return this.productListingPage.getItInTwoDaysUnderDeliveryDayFilterBy;
+    default: throw new Error(`Unknown Delivery Day option: ${optionName}`);
+  }
+}
+
+// "" when the Delivery Day option is on the page (the test goes on). Otherwise the reason to skip the test, with a screenshot named
+// "not offered": Amazon shows "Get It Today" only when same-day delivery exists, so this is expected, often. The reason says which
+// headings and which Delivery Day options the page showed, and tells a blocked page apart.
+async deliveryOptionMissingReason(optionName: string, searchTerm: string): Promise<string> {
+  const option: Locator = this.getDeliveryOptionLocator(optionName);
+  const isClearBefore: boolean = await this.clearBlockers();
+
+  // The left navigation fills in gradually: wait (10 s) for the Delivery Day heading, then (5 s) for the option.
+  let headings: string[];
+  const deadline: number = Date.now() + 10_000;
+  do {
+    headings = await this.productListingPage.getFilterNames();
+    if (headings.some((name) => name.toLowerCase() === "delivery day")) break;
+    await this.page.waitForTimeout(500);
+  } while (Date.now() < deadline);
+  try {
+    await option.first().waitFor({ state: "visible", timeout: 5_000 });
+    return "";
+  } catch {
+    // not offered: fall through to the reason
+  }
+
+  const isClearAfter: boolean = await this.clearBlockers();
+  const title: string = await this.page.title().catch(() => "");
+  const offered: string[] = (await this.productListingPage.listDeliveryDayOptionsBy.allInnerTexts().catch(() => [])).map((text) => text.trim()).filter((text) => text !== "");
+  await this.capture(this.testInfo, "Delivery Day", "not offered");
+
+  const reason: string = !isClearBefore || !isClearAfter || headings.length === 0
+    ? `Blocked by Amazon: the page did not load properly after retries, so '${optionName}' could not be checked for '${searchTerm}'. URL: ${this.page.url()}. Title: '${title}'.`
+    : `'${optionName}' is not offered in the Delivery Day group for '${searchTerm}' (Amazon shows Get It Today only when same-day delivery exists). ` +
+      `The Delivery Day group showed: ${offered.length > 0 ? offered.join(", ") : "no options (the group is not on the page)"}. ` +
+      `The page showed these headings: ${headings.join(", ")}. URL: ${this.page.url()}. Title: '${title}'.`;
+  log.warn(`Skipping the test: ${reason}`);
+  return reason;
 }
 
 // A short form of an Amazon address for the log: host, path, the search term, and the filters ("rh") when there are any.
@@ -336,7 +383,8 @@ async safeClickBooleanWithScreenShot(locatorr: Locator, filterName: string, filt
   console.log(`Within safeClickBooleanWithScreenShot method`);
 
   let attempts: number = 0;
-  while (attempts < 3) {
+  const maxAttempts: number = RunConfig.clickAttempts; // RETRIES_CLICK, default 3
+  while (attempts < maxAttempts) {
     try {
       await this.smoothScrollToElement(this.productListingPage.getFilterByTypeAndName(filterName, filterOption));
 
@@ -356,6 +404,12 @@ async safeClickBooleanWithScreenShot(locatorr: Locator, filterName: string, filt
       console.error(`Actual error: ${error}`);
       console.log(`Retrying click for: ${locatorr} - Attempt ${attempts + 1}`);
       attempts++;
+
+      // The last try failed: no reload (it would only cost time). The screenshot shows the page as it was, and the loop ends.
+      if (attempts >= maxAttempts) {
+        await this.capture(this.testInfo, filterOption, "failed filter apply screenshot-");
+        break;
+      }
 
       try {
         await this.page.reload();

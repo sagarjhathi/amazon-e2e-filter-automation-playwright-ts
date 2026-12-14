@@ -2,6 +2,7 @@ import { Locator, Page, TestInfo } from "@playwright/test";
 import ProductListingPage, { Card } from "../pages/ProductListingPage";
 import GenericUtility from "../utils/GenericUtility";
 import Logger from "../utils/Logger";
+import RunConfig from "../utils/RunConfig";
 
 const log = Logger.for("ProductPageFlows");
 
@@ -148,10 +149,10 @@ class ProductPageFlows {
 		await new GenericUtility(tab, this.testInfo).capture(this.testInfo, what, asin);
 	}
 
-	// Loads the product page, with one more try. Returns "" when it loaded, otherwise the reason.
+	// Loads the product page, with more tries (RETRIES_PRODUCT_PAGE_LOAD, default 2). Returns "" when it loaded, otherwise the reason.
 	private async openProduct(tab: Page, asin: string): Promise<string> {
 		let problem: string = "";
-		for (let attempt = 1; attempt <= 2; attempt++) {
+		for (let attempt = 1; attempt <= RunConfig.productPageLoadAttempts; attempt++) {
 			try {
 				await tab.goto(`https://www.amazon.in/dp/${asin}`, { waitUntil: "domcontentloaded" });
 				return "";
@@ -173,14 +174,15 @@ class ProductPageFlows {
 		return { badge, cannotShip };
 	}
 
-	// Waits (5s) for the element to be in the page. When it is not, reloads the page once and waits again. True when it showed up.
+	// Waits (5s) for the element to be in the page. When it is not, reloads the page and waits again (RETRIES_PRODUCT_ELEMENT waits, default 2,
+	// so one reload; there is no reload after the last wait). True when it showed up.
 	private async waitForElement(tab: Page, element: Locator): Promise<boolean> {
-		for (let attempt = 1; attempt <= 2; attempt++) {
+		for (let attempt = 1; attempt <= RunConfig.productElementAttempts; attempt++) {
 			if (await element.first().waitFor({ state: "attached", timeout: 5_000 }).then(() => true).catch(() => false)) {
 				return true;
 			}
-			if (attempt === 1) {
-				log.info("The element was not in the page after 5s; reloading the page once and waiting again");
+			if (attempt < RunConfig.productElementAttempts) {
+				log.info("The element was not in the page after 5s; reloading the page and waiting again");
 				await tab.reload({ waitUntil: "domcontentloaded" }).catch(() => {});
 				// A blocked page skips the test, instead of counting as a page without the element.
 				const tabUtility = new GenericUtility(tab, this.testInfo);
