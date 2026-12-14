@@ -30,7 +30,7 @@ There are two suites, each with its own config, its own workflow and its own rep
 
 ### Main suite
 
-There are 8 kinds of test in `tests/AmazonAll.spec.ts`. Each one runs for the search terms listed for its filter in `testdata/filterCoverage.json` (a subset of `testdata/searchTerms.json`), so with the 5 terms there are 29 test runs (`npx playwright test --list`). Any of the 8 kinds can be switched off in `testdata/enabledTests.json` (see "Switching tests on and off" below); the 29 is the count with everything on. The term is part of each test title, for example `Laptop: verifyingStorageCapacityFilterFunctionality`.
+There are 11 kinds of test in `tests/AmazonAll.spec.ts` (the 8 filter kinds and the three Delivery Day kinds, Get It Today, Get It by Tomorrow and Get It in 2 Days). Each one runs for the search terms listed for its filter in `testdata/filterCoverage.json` (a subset of `testdata/searchTerms.json`), so with the 5 terms there are 38 test runs with everything on (`npx playwright test --list`, checked with every switch on, 2026-12-11). Any of the 11 kinds can be switched off in `testdata/enabledTests.json` (see "Switching tests on and off" below); the 38 is the count with everything on. The term is part of each test title, for example `Laptop: verifyingStorageCapacityFilterFunctionality`.
 
 To add or remove a search term, edit `testdata/searchTerms.json` (no code change needed), then add the term to the filters it applies to in `testdata/filterCoverage.json`:
 
@@ -52,6 +52,7 @@ The filters were written for mobile phones. Laptops and headphones list differen
 | verifyingDisplayTypeFilterFunctionality | Display Type | Same check. |
 | verifyingRearCameraPhotoSensorResolutionFilterFunctionality | Rear Camera Photo Sensor Resolution | Same check. |
 | verifyingProcessorSpeedFilterFunctionality | Processor Speed | Same check. |
+| verifyingGetItTodayFilterFunctionality, verifyingGetItByTomorrowFilterFunctionality, verifyingGetItIn2DaysFilterFunctionality | Delivery Day | Read from the result cards, no product page is opened. Every card with a delivery line must show a date allowed for the option (India date): Today for Get It Today; Today or Tomorrow for Get It by Tomorrow; up to the day after tomorrow for Get It in 2 Days. One card that does not fit fails the test; cards with no delivery line are listed, not judged. Skipped, with the options the page did show, when the option is not offered (Get It Today often is not). |
 
 For the specification filters, the test applies each filter option, opens the first products in separate tabs, reads the title, key features, "about this item" text and technical details, and looks for the filter value in that text.
 
@@ -64,7 +65,7 @@ The test first waits up to 10 seconds for the left navigation to appear, so a sl
 
 `testdata/enabledTests.json` has one `true` / `false` per kind of test: the `main` block for the main suite (named by filter, the same names as in `filterCoverage.json`) and the `cards` block for the card checks. Set a kind to `false` and its tests are not registered for any search term, so only the rest run. Nothing else changes: sharding, reports and publishing work as before, and a switched-off test does not show up as skipped. A name that is missing from the file counts as on. Use `npx playwright test --list` (and `-c playwright.card-checks.config.ts --list` for the card checks) to see what will run. To limit a main-suite test to some search terms instead, edit `filterCoverage.json`.
 
-**Currently switched off (main suite):** `brands`, `Battery`, `Discount`, `Screen Size` and `Rear Camera Photo Sensor Resolution`. Reason: the Java sister project switched these off after reading 20 runs of its own history, and they are switched off here on that evidence until further changes. This project's own Allure history (run #21, 20 runs per test) could not confirm it per search term, so the reason is Java's, not confirmed here. To switch one back on, set it to `true`. With them off the main suite has 9 tests (Storage Capacity, Display Type, Processor Speed); the card checks are unchanged at 50.
+**Currently switched off (main suite):** `brands`, `Battery`, `Discount`, `Screen Size`, `Rear Camera Photo Sensor Resolution`, `Storage Capacity` and `Processor Speed`. Reason: the Java sister project switched these off after reading 20 runs of its own history (Storage Capacity and Processor Speed later, as flaky or mostly skipped), and they are switched off here on that evidence until further changes. This project's own Allure history (run #21, 20 runs per test) could not confirm it per search term, so the reason is Java's, not confirmed here. To switch one back on, set it to `true`. With them off the main suite has 12 tests (Display Type 3, Delivery Day 9); the card checks are unchanged at 50.
 
 ### Card checks
 
@@ -112,7 +113,7 @@ A test, in short:
 2. For each filter option (up to a limit), apply it, check the products, then clear it.
 3. For the specification filters, open each product in a new tab, read its details, and close the tab.
 
-Because the site is live, the code expects some unreliability. Before and after each page-changing action it checks for Amazon's "Continue shopping" page and clicks its button (it does not solve any challenge), and for a "Service Unavailable" (503) page, which it reloads up to 5 times with a growing pause. It also slows actions with `slowMo`, skips products that return no data, and logs the tab's URL and title when a page does not load.
+Because the site is live, the code expects some unreliability. Before and after each page-changing action it checks for Amazon's "Continue shopping" page and clicks its button (it does not solve any challenge), and for a "Service Unavailable" (503) page, which it reloads up to 3 times with a growing pause (`RETRIES_503_RELOADS`). It also slows actions with `slowMo`, skips products that return no data, and logs the tab's URL and title when a page does not load.
 
 ## Project structure
 
@@ -133,6 +134,8 @@ utils/                                  CardChecks.ts (rules, verdicts, aliases)
                                         CaptchaHandler.ts, RunConfig.ts, Logger.ts, TestHooks.ts
 playwright.config.ts                    runner settings and reporters of the main suite
 playwright.card-checks.config.ts        config of the card checks, built on the main one
+playwright.unit.config.ts               config of the unit tests (no browser)
+tests-unit/                             unit tests of FilterMatcher.ts and CardChecks.ts, and of the test data
 eslint.config.mjs                       lint rules
 tsconfig.json                           type-check settings
 ```
@@ -152,6 +155,7 @@ BROWSERS=firefox npm test # run in another browser (see "Browsers" below)
 npx playwright test -g "brands"   # one test, by name (runs for every search term)
 npx playwright test -g "Laptop"   # every test for one search term
 npm run test:card-checks  # run all the card checks (50 tests, a long run)
+npm run test:unit         # unit tests of the rule code: no browser, no Amazon, a few seconds
 npx playwright test -c playwright.card-checks.config.ts -g "Mobile: Discount"   # one card check, by name
 npm run report            # open the last Playwright report
 npm run allure:generate   # build the Allure report from allure-results/
@@ -171,6 +175,14 @@ Settings for one run, as environment variables (all optional):
 |---|---|---|
 | `SLOWMO` | both | pause in milliseconds at every action (default 700; the card workflow uses 1500) |
 | `PW_WORKERS` | both | browsers at a time (main default 2, card checks default 1) |
+| `RETRIES_CLICK` | main | tries to click a filter option in `safeClickBooleanWithScreenShot` (default 3; no test calls that method today) |
+| `RETRIES_PRODUCT_PAGE_LOAD` | card checks | tries to load a product page (default 2) |
+| `RETRIES_PRODUCT_ELEMENT` | card checks | waits for an element on a product page, with a reload between the waits (default 2, so one reload) |
+| `RETRIES_OPEN_PRODUCT` | main | tries to open a product in a new tab (default 2) |
+| `RETRIES_503_RELOADS` | both | page reloads before a 503 page is given up on (default 3; 0 = none) |
+| `RETRIES_CAPTCHA` | both | tries to get past the "Continue shopping" page (default 2) |
+
+These counts are tries inside one test; Playwright's own test retry is `retries` in `playwright.config.ts`. A value that is not a whole number (or is below the minimum, 1, or 0 for the 503 reloads) is ignored and the default is used. The page is never reloaded after the last failed try.
 | `PRODUCTS` | card checks | product pages opened per Seller option (default 5) |
 | `BADGE_PRODUCTS` | card checks | product pages per Pay On Delivery / Top Brands option (`all` or a number) |
 | `RATING_PRODUCTS` | card checks | product pages for the rating check (default 8) |
@@ -241,7 +253,7 @@ A newer push or pull-request run cancels the older one on the same branch. The s
 
 **Workers and shards.** Workers are parallel test processes inside one machine. Shards are separate machines. Sharding cuts the total time, at the cost of repeating checkout, install and browser setup in every shard.
 
-**What CI records.** Traces were the largest artifact (several GB per run), so CI keeps a trace only for a test that fails on its first attempt; the retry is not traced, and a passing test has none. CI records no video (videos were 515 MB of the 548 MB published reports, because every product tab is its own video). A failed test also keeps a failure screenshot, and every test attaches its own log to the report. CI also stops the whole run at 225 minutes, just before the 240-minute job limit, so a very long run still produces its reports (a job killed by its own limit is cancelled and uploads nothing).
+**What CI records.** Traces were the largest artifact (several GB per run), so CI keeps a trace only for a test that fails on its first attempt; the retry is not traced, and a passing test has none. CI records no video (videos were 515 MB of the 548 MB published reports, because every product tab is its own video). A failed test also keeps a failure screenshot, and every test attaches its own log to the report. CI also stops the whole run at 60 minutes (D43), well before the 240-minute job limit, so a very long run still produces its reports (a job killed by its own limit is cancelled and uploads nothing).
 
 **Local and CI settings.** `playwright.config.ts` keeps the settings that differ between a local run and a CI run in two objects, `local` and `ci`, with the same keys. GitHub sets `CI=true`, which selects the `ci` one. To try it on your machine run `CI=true npx playwright test` (PowerShell: `$env:CI = "true"; npx playwright test`). Everything else is the same for both.
 
@@ -250,7 +262,7 @@ A newer push or pull-request run cancels the older one on the same branch. The s
 | Trace | full trace of failures and retries | first attempt of a failed test only |
 | Video | every test, full size | none |
 | Reporters | HTML (does not open by itself) and Allure | list, blob and Allure |
-| Time limit for the whole run | none | 225 minutes |
+| Time limit for the whole run | none | 60 minutes |
 | A `test.only` left in the code | allowed | fails the run |
 
 **Publishing.** Pushes to `master`, the scheduled run and manual runs started on `master` publish to the `gh-pages` branch as one fresh commit each time, so the branch holds only the latest reports and never grows. Pull requests and manual runs on any other branch build the reports (downloadable from the workflow run, under Artifacts) but do not publish. GitHub Pages serves the branch from its root.
