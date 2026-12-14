@@ -8,6 +8,7 @@ node_modules/
 /playwright/.auth/
 /all-blob-reports/
 /test-results-card-checks/
+/test-results-unit/
 /playwright-report-card-checks/
 /blob-report-card-checks/
 docs/

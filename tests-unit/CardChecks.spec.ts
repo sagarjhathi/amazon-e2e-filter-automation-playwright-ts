@@ -1,0 +1,214 @@
+// Unit tests of utils/CardChecks.ts: the verdict rules, the share check and the Delivery Day rule. No browser, no Amazon.
+// Each test pins a real past problem or a decision (D38 to D40).
+import { test, expect } from "@playwright/test";
+import type { Card } from "../pages/ProductListingPage";
+import {
+	applyNoValuePolicy, cardRules, checkShare, deliveryAllowedParts, deliveryVerdict, indiaDay, priceVerdict, selfCheckVerdict, type Judged,
+} from "../utils/CardChecks";
+
+const card = (over: Partial<Card>): Card =>
+	({ asin: "B000TEST01", title: "", price: "", rating: "", discount: "", availability: "", delivery: "", mrp: "", cardText: "", ...over });
+
+const rule = (heading: string) => {
+	const found = cardRules.find((one) => one.heading === heading);
+	if (!found) throw new Error(`No card rule for ${heading}`);
+	return found.rule;
+};
+
+// Sets environment variables for one synchronous test body and puts them back, so tests do not leak settings into each other.
+function withEnv(settings: Record<string, string>, body: () => void): void {
+	const before: Record<string, string | undefined> = {};
+	for (const [name, value] of Object.entries(settings)) {
+		before[name] = process.env[name];
+		process.env[name] = value;
+	}
+	try {
+		body();
+	} finally {
+		for (const [name, value] of Object.entries(before)) {
+			if (value === undefined) delete process.env[name];
+			else process.env[name] = value;
+		}
+	}
+}
+
+const fit: Judged = { what: "fits", verdict: "fits" };
+const misfit: Judged = { what: "misfit", verdict: "does not fit" };
+const unknown: Judged = { what: "nothing", verdict: "no value" };
+
+test.describe("Price range", () => {
+	// Pins the range ends (B-30 era): a price on the end is inside, a price just outside is not, an open side has no limit.
+	test("on, just inside and just outside each end", () => {
+		const at = (price: string, min: number | null, max: number | null) => priceVerdict(card({ title: "Phone", price }), min, max).verdict;
+		expect(at("₹8,000", 8000, 16500)).toBe("fits");
+		expect(at("₹16,500", 8000, 16500)).toBe("fits");
+		expect(at("₹7,999", 8000, 16500)).toBe("does not fit");
+		expect(at("₹16,501", 8000, 16500)).toBe("does not fit");
+		expect(at("₹49,001", 49000, null)).toBe("fits");
+		expect(at("₹499", null, 700)).toBe("fits");
+	});
+
+	// Pins the Indian digit grouping seen on the cards: "₹1,01,559.00" is 101559.
+	test("Indian digit grouping is read as one number", () => {
+		expect(priceVerdict(card({ price: "₹1,01,559.00" }), 50000, null).verdict).toBe("fits");
+	});
+
+	// Pins B-50: a card with no price is "no value" (listed, not judged here); the test itself leaves out no-main-offer cards.
+	test("a card with no price is no value", () => {
+		expect(priceVerdict(card({ title: "No offer" }), 0, 700).verdict).toBe("no value");
+	});
+});
+
+test.describe("card self-check (price, M.R.P., printed discount)", () => {
+	// Pins the rule: (M.R.P. - price) / M.R.P. rounds to the printed percent, one point of slack.
+	test("fits within one point, does not fit beyond", () => {
+		expect(selfCheckVerdict(card({ price: "₹14,990", mrp: "₹29,990", discount: "(50% off)" })).verdict).toBe("fits");
+		expect(selfCheckVerdict(card({ price: "₹14,990", mrp: "₹29,990", discount: "(49% off)" })).verdict).toBe("fits");
+		expect(selfCheckVerdict(card({ price: "₹14,990", mrp: "₹29,990", discount: "(40% off)" })).verdict).toBe("does not fit");
+	});
+
+	// Pins B-12: a seller-entered M.R.P. exactly 100 times the price must not agree with a printed 90%.
+	test("an M.R.P. of 100 times the price does not fit", () => {
+		expect(selfCheckVerdict(card({ price: "₹2,374", mrp: "₹2,37,400", discount: "(90% off)" })).verdict).toBe("does not fit");
+	});
+
+	// Pins the rule: a card missing one of the three is not judged by the rule itself (the policy decides what it counts as).
+	test("a card missing price, M.R.P. or discount is no value", () => {
+		expect(selfCheckVerdict(card({ price: "₹100", mrp: "₹200" })).verdict).toBe("no value");
+		expect(selfCheckVerdict(card({ price: "₹100", discount: "(50% off)" })).verdict).toBe("no value");
+		expect(selfCheckVerdict(card({ mrp: "₹200", discount: "(50% off)" })).verdict).toBe("no value");
+	});
+});
+
+test.describe("Discount rule", () => {
+	const discount = rule("Discount");
+
+	// Pins D39: the card fits when the highest "NN% off" in its text reaches the option's level.
+	test("fits when the highest 'NN% off' reaches the level, does not fit below it", () => {
+		const text = card({ cardText: "M.R.P: ₹26,999 (39% off) FREE delivery" });
+		expect(discount("25% Off or more", text)).toBe("fits");
+		expect(discount("39% Off or more", text)).toBe("fits");
+		expect(discount("50% Off or more", text)).toBe("does not fit");
+	});
+
+	// Pins D39: other percent text ("5% back", "70% savings") is ignored, so it can neither fit nor hide a misfit.
+	test("other percent text is ignored", () => {
+		const text = card({ cardText: "(39% off) Up to 5% back with Amazon Pay, save 70% on bundles" });
+		expect(discount("50% Off or more", text)).toBe("does not fit");
+		expect(discount("50% Off or more", card({ cardText: "Up to 5% back with Amazon Pay, save 70% on bundles" }))).toBe("no value");
+	});
+
+	// Pins D39: a card that prints no "NN% off" is no value (the policy then counts it as not fitting).
+	test("no 'NN% off' at all is no value", () => {
+		expect(discount("25% Off or more", card({ cardText: "FREE delivery Tomorrow" }))).toBe("no value");
+	});
+
+	// Pins D38: CARD_DISCOUNT_BUFFER lets a card be a few points under the level, and is 0 when not set.
+	test("the buffer setting", () => {
+		const text = card({ cardText: "(48% off)" });
+		expect(discount("50% Off or more", text)).toBe("does not fit");
+		withEnv({ CARD_DISCOUNT_BUFFER: "2" }, () => expect(discount("50% Off or more", text)).toBe("fits"));
+	});
+});
+
+test.describe("Brands rule", () => {
+	const brands = rule("Brands");
+
+	// Pins whole-word matching: "Apple" is not in "Pineapple", and "HP" is not in "chip".
+	test("the brand is a whole word of the title", () => {
+		expect(brands("Samsung", card({ title: "Samsung Galaxy S24 5G" }))).toBe("fits");
+		expect(brands("Apple", card({ title: "Pineapple Slicer Set" }))).toBe("does not fit");
+		expect(brands("HP", card({ title: "Fast chip laptop" }))).toBe("does not fit");
+	});
+
+	// Pins one real alias: Apple's titles say "iPhone". (No aliases for typos or reseller names: "ist computers" stays a misfit.)
+	test("a real alias fits, a reseller label does not", () => {
+		expect(brands("Apple", card({ title: "iPhone 15 (128 GB) Black" }))).toBe("fits");
+		expect(brands("ist computers", card({ title: "Dell Precision 3591 Mobile Workstation" }))).toBe("does not fit");
+	});
+
+	test("a card with no title is no value", () => {
+		expect(brands("Apple", card({}))).toBe("no value");
+	});
+});
+
+test.describe("no value policy and share check", () => {
+	// Pins D38: for Price, Discount and the self-check a card that shows nothing counts as not fitting; for the others it is only listed.
+	test("the policy turns no value into does not fit where it is on", () => {
+		expect(applyNoValuePolicy("PRICE", [unknown])[0].verdict).toBe("does not fit");
+		expect(applyNoValuePolicy("DISCOUNT", [unknown])[0].verdict).toBe("does not fit");
+		expect(applyNoValuePolicy("SELF_CHECK", [unknown])[0].verdict).toBe("does not fit");
+		expect(applyNoValuePolicy("BRANDS", [unknown])[0].verdict).toBe("no value");
+		withEnv({ CARD_NO_VALUE_FAILS_BRANDS: "true" }, () => expect(applyNoValuePolicy("BRANDS", [unknown])[0].verdict).toBe("does not fit"));
+		withEnv({ CARD_NO_VALUE_FAILS_PRICE: "false" }, () => expect(applyNoValuePolicy("PRICE", [unknown])[0].verdict).toBe("no value"));
+	});
+
+	test("every judged item fits: the check passes", () => {
+		checkShare("unit all fit", [fit, fit, unknown], "BRANDS");
+	});
+
+	// Pins D38: strict by default. One misfit among the judged fails the check (test.fail: this test passes only if checkShare fails).
+	test("one misfit fails a strict check", () => {
+		test.fail();
+		checkShare("unit one misfit", [fit, fit, misfit], "BRANDS");
+	});
+
+	// Pins D38: the share is a setting. 1 of 2 passes a 0.5 share and fails the default.
+	test("a share setting below 1 lets the check pass", () => {
+		withEnv({ CARD_THRESHOLD_BRANDS: "0.5" }, () => checkShare("unit half", [fit, misfit], "BRANDS"));
+	});
+
+	// Pins D38: nothing judged fails (test.fail: passes only if checkShare fails).
+	test("nothing judged fails the check", () => {
+		test.fail();
+		checkShare("unit nothing judged", [unknown, unknown], "BRANDS");
+	});
+
+	// Pins D38: CARD_NOTHING_JUDGED=inconclusive turns that failure into an annotation.
+	test("nothing judged is only inconclusive when that setting is on", () => {
+		withEnv({ CARD_NOTHING_JUDGED: "inconclusive" }, () => checkShare("unit inconclusive", [], "BRANDS"));
+		expect(test.info().annotations.some((one) => one.type === "inconclusive")).toBe(true);
+	});
+
+	// Pins the policy inside the check: a Price card with no value is a misfit, so it fails the strict check.
+	test("a Price card with no value fails the check", () => {
+		test.fail();
+		checkShare("unit price no value", [fit, unknown], "PRICE");
+	});
+});
+
+test.describe("Delivery Day rule", () => {
+	// 2026-12-11 20:00 UTC is already 12 Dec, 01:30 in India: today is read in India, not on the CI runner's UTC clock.
+	const now = new Date("2026-12-11T20:00:00Z");
+
+	test("today and the days after it are dated in India", () => {
+		expect(indiaDay(now)).toBe("12 Dec");
+		expect(indiaDay(now, 2)).toBe("14 Dec");
+		expect(indiaDay(new Date("2026-12-30T20:00:00Z"), 2)).toBe("2 Jan");
+		expect(deliveryAllowedParts("Get It Today", now)).toEqual(["Today", "12 Dec"]);
+		expect(deliveryAllowedParts("Get It by Tomorrow", now)).toEqual(["Today", "12 Dec", "Tomorrow", "13 Dec"]);
+		expect(deliveryAllowedParts("Get It in 2 Days", now)).toEqual(["Today", "12 Dec", "Tomorrow", "13 Dec", "14 Dec"]);
+	});
+
+	test("fits, does not fit and no value", () => {
+		const tomorrow = deliveryAllowedParts("Get It by Tomorrow", now);
+		expect(deliveryVerdict("FREE delivery Tomorrow, 13 Dec", tomorrow)).toBe("fits");
+		expect(deliveryVerdict("FREE delivery Today", tomorrow)).toBe("fits");
+		expect(deliveryVerdict("Get it by Sat, 12 Dec", tomorrow)).toBe("fits");
+		expect(deliveryVerdict("FREE delivery Mon, 15 Dec", tomorrow)).toBe("does not fit");
+		expect(deliveryVerdict("Add to cart 4.2 stars", tomorrow)).toBe("no value");
+		expect(deliveryVerdict("", tomorrow)).toBe("no value");
+	});
+
+	// Pins the stand-alone date rule: "2 Dec" must not be found inside "12 Dec" or "22 Dec".
+	test("a date is not found inside a longer one", () => {
+		expect(deliveryVerdict("FREE delivery Fri, 12 Dec", ["2 Dec"])).toBe("does not fit");
+		expect(deliveryVerdict("FREE delivery Sun, 22 Dec", ["2 Dec"])).toBe("does not fit");
+		expect(deliveryVerdict("FREE delivery Tue, 2 Dec", ["2 Dec"])).toBe("fits");
+	});
+
+	// A card that names several dates fits when one of them is allowed (the fastest delivery line).
+	test("one allowed date among several is enough", () => {
+		expect(deliveryVerdict("FREE delivery Mon, 15 Dec. Or fastest delivery Tomorrow, 13 Dec", deliveryAllowedParts("Get It by Tomorrow", now))).toBe("fits");
+	});
+});
