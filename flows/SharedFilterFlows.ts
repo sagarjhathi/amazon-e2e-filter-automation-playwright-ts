@@ -2,6 +2,7 @@ import { errors, Locator, Page, TestInfo } from "@playwright/test";
 import ProductListingPage from "../pages/ProductListingPage";
 import GenericUtility from "../utils/GenericUtility";
 import RunConfig from "../utils/RunConfig";
+import { deliveryAllowedParts, deliveryVerdict } from "../utils/CardChecks";
 import Logger from "../utils/Logger";
 
 const log = Logger.for("SharedFilterFlows");
@@ -12,6 +13,10 @@ type ProductResult = Map<string, ProductValue>;
 
 // What the Discount flow returns for one product card.
 type DiscountCard = { filter: string; title: string; discount: number | null; cardText: string };
+
+// What the Delivery Day flow reports. ready: the check could be made (option selected, cards read, something judged). valid: ready and
+// no card promises a later date. firstBadIndex: the position (1 = first card) of the first card that does not fit, 0 when none.
+type DeliveryResult = { ready: boolean; valid: boolean; message: string; firstBadIndex: number };
 
 // The first line of an error message. Playwright messages run to many lines, and one line is enough for the log.
 function firstLine(error: unknown): string {
@@ -186,6 +191,67 @@ class SharedFilterFlows {
 	private logFilterDone(filterName: string, totals: string, flowStartedAt: number): void {
 		const notApplied: string = this.notAppliedOptions.length === 0 ? "none" : this.notAppliedOptions.join(" | ");
 		log.section(`FILTER '${filterName}' DONE in ${this.secondsSince(flowStartedAt)}s: ${totals}; options not applied: ${notApplied}`);
+	}
+
+
+	// ---- Flow for the Delivery Day filter: stays on the listing page, product pages are never opened ----
+
+	// Clicks one Delivery Day option (Get It Today, Get It by Tomorrow, Get It in 2 Days) and judges the delivery text of every card
+	// against the India dates. It does not assert: the test does. Strict: one card that does not fit makes it invalid, and every
+	// such card is listed in the message. Cards with no delivery line are listed in the log, not judged.
+	async applyDeliveryDayOptionAndCheckCards(option: string): Promise<DeliveryResult> {
+		const notReady = (message: string): DeliveryResult => ({ ready: false, valid: false, message, firstBadIndex: 0 });
+		const allowed: string[] = deliveryAllowedParts(option);
+		log.section(`FILTER 'Delivery Day': option '${option}'; a card fits when its text holds one of [${allowed.join(" | ")}] (India date)`);
+
+		// 1. Click the option.
+		const optionLink: Locator = this.genericUtility.getDeliveryOptionLocator(option).first();
+		try {
+			await this.genericUtility.clearBlockers();
+			await optionLink.click({ timeout: 15_000 });
+			await this.genericUtility.clearBlockers();
+		} catch (error) {
+			return notReady(`'${option}' could not be clicked: ${firstLine(error)}`);
+		}
+
+		// 2. It must show as selected, or the cards are unfiltered. Amazon renames the option's link to "Remove the filter <option> ..." once it is applied.
+		const appliedLink: Locator = this.productPage.getAppliedDeliveryDayOption(option).first();
+		const selected: boolean = await appliedLink.waitFor({ state: "visible", timeout: 10_000 }).then(() => true).catch(() => false);
+		if (!selected) {
+			await this.genericUtility.capture(this.testInfo, "Delivery Day", option, "not selected");
+			return notReady(`'${option}' did not show as selected within 10s (its link did not change to "Remove the filter ..."), so the cards would be unfiltered (${await this.where()})`);
+		}
+		const signal: string = 'its link now says "Remove the filter ..."';
+		log.info(`'${option}' applied: ${signal}`);
+
+		// 3. Read every card's text, once the cards have settled.
+		await this.waitForProductsToSettle(option);
+		const cards = await this.productPage.readCards();
+		if (cards.length === 0) {
+			await this.genericUtility.capture(this.testInfo, "Delivery Day", option, "no cards");
+			return notReady(`'${option}': no result cards after applying the option (${await this.where()})`);
+		}
+
+		// 4. One verdict per card.
+		const verdicts = cards.map((card) => deliveryVerdict(card.cardText, allowed));
+		const noValue: number[] = [];
+		const bad: number[] = [];
+		verdicts.forEach((verdict, position) => {
+			if (verdict === "no value") noValue.push(position + 1);
+			else if (verdict === "does not fit") bad.push(position + 1);
+		});
+		const judged: number = verdicts.length - noValue.length;
+		log.info(`CHECK '${option}': ${judged - bad.length} of ${judged} judged card(s) fit, ${noValue.length} have no delivery line (not judged${noValue.length > 0 ? `: card ${noValue.join(", ")}` : ""})`);
+
+		if (judged === 0) {
+			return notReady(`'${option}': nothing could be judged: none of the ${cards.length} card(s) has a delivery line`);
+		}
+		if (bad.length > 0) {
+			await this.genericUtility.capture(this.testInfo, "Delivery Day", option, "does not fit");
+			const lines: string = bad.map((position) => `card ${position}: ${cards[position - 1].cardText}`).join("\n");
+			return { ready: true, valid: false, firstBadIndex: bad[0], message: `'${option}': ${bad.length} of ${judged} judged card(s) do not show a date in [${allowed.join(" | ")}]:\n${lines}` };
+		}
+		return { ready: true, valid: true, firstBadIndex: 0, message: `'${option}': all ${judged} judged card(s) fit [${allowed.join(" | ")}]` };
 	}
 
 
@@ -502,24 +568,25 @@ class SharedFilterFlows {
 		return found.join(", ") || "nothing";
 	}
 
-	// Clicks the product to open it in a new tab. Two attempts, each waiting only 5s for the tab. A failed click (for
-	// example one covered by an overlay) gets one more try. Returns undefined when no tab could be opened.
+	// Clicks the product to open it in a new tab. RETRIES_OPEN_PRODUCT attempts (default 2), each waiting only 5s for the tab. A failed click (for
+	// example one covered by an overlay) gets another try. The page is not reloaded between the tries. Returns undefined when no tab could be opened.
 	private async openProductTab(productIndex: number, filterValue: string): Promise<Page | undefined> {
 		const label: string = `'${filterValue}' product ${productIndex + 1}`;
 
-		for (let attempt = 1; attempt <= 2; attempt++) {
+		const attempts: number = RunConfig.openProductTabAttempts;
+		for (let attempt = 1; attempt <= attempts; attempt++) {
 			try {
 				await this.genericUtility.clearBlockers();
 				const productElement: Locator = this.productPage.getProductByIndex(productIndex);
 				await this.genericUtility.smoothScrollToElement(productElement);
 
-				log.info(`${label}: opening it in a new tab (attempt ${attempt} of 2)`);
+				log.info(`${label}: opening it in a new tab (attempt ${attempt} of ${attempts})`);
 				const productTab: Page = await this.genericUtility.openAndGetNewTab(() => productElement.click({ timeout: 5_000 }), 5_000);
 				log.info(`${label}: product tab opened`);
 				return productTab;
 			} catch (error) {
-				console.warn(`[${this.testInfo.title}] Failed to open product index ${productIndex} for filter value -> ${filterValue} (attempt ${attempt} of 2) — ${error}`);
-				log.warn(`${label}: attempt ${attempt} of 2 could not scroll to the product or click it open (a tab should open within 5s): ${firstLine(error)}`);
+				console.warn(`[${this.testInfo.title}] Failed to open product index ${productIndex} for filter value -> ${filterValue} (attempt ${attempt} of ${attempts}) — ${error}`);
+				log.warn(`${label}: attempt ${attempt} of ${attempts} could not scroll to the product or click it open (a tab should open within 5s): ${firstLine(error)}`);
 
 				// A click that opened no tab may have turned the listing tab itself into the product page.
 				// Put it back, otherwise the next product would be read from the wrong page. A retry would not help.

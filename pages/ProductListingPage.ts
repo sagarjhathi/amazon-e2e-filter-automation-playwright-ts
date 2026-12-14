@@ -306,6 +306,14 @@ class ProductListingPage {
     }
 
 
+    // A Delivery Day option once it is applied. The Delivery Day block has no named group (its "Clear" link is not found by heading), but its
+    // list is named "Delivery Day", and Amazon renames the link of an applied option from "Apply the filter X to narrow results" to
+    // "Remove the filter X to expand results" (seen in the page snapshot of a live run, 2026-12-11).
+    public getAppliedDeliveryDayOption(option: string): Locator {
+        return this.page.getByRole("list", { name: "Delivery Day", exact: true }).getByRole("link", { name: `Remove the filter ${option}` });
+    }
+
+
     public getFilterByTypeAndName(filterName: string, filterOption: string): Locator {
   // console.log(`Within getFilterByTypeAndName method`);  (no information, and it printed on every locator build)
 
