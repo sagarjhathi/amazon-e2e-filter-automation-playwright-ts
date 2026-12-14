@@ -35,9 +35,9 @@ const local: RunSettings = {
 
 const ci: RunSettings = {
   forbidOnly: true,
-  // The job limit is 240 minutes (see the workflow). Stopping a little before it lets the run end normally and
+  // The job limit is 240 minutes (see the workflow). The owner set 60 minutes (D43); stopping before it lets the run end normally and
   // still produce a report. A job killed by its time limit is cancelled and uploads nothing.
-  globalTimeout: 225 * 60_000,
+  globalTimeout: 60 * 60_000,
   // `list` shows progress in the log, `blob` is merged into one report after all shards finish, plus Allure results.
   reporter: [['list'], ['blob'], ALLURE],
   // Traces were the largest artifact (several GB per run), so CI keeps one only for a test that fails on its
