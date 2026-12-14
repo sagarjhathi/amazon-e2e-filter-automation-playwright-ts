@@ -1,4 +1,7 @@
 import { Locator, Page } from '@playwright/test';
+import Logger from '../utils/Logger';
+
+const log = Logger.for('AmazonLandingPage');
 
 
 
@@ -27,8 +30,14 @@ class AmazonLandingPage{
 
     async givingInputWithinSearchBar(input :string) {
 
-        await this.searchBarLandingPage.click();		
-		await this.searchBarLandingPage.fill(input);
+        try {
+            await this.searchBarLandingPage.click();
+            await this.searchBarLandingPage.fill(input);
+        } catch (error) {
+            // The search box is not there: log which page Amazon gave, so the report shows it (the failure screenshot is taken by Playwright).
+            log.error(`The search box was not found. Page: '${await this.page.title().catch(() => '')}' at ${this.page.url()}`);
+            throw error;
+        }
 
 	}
 	
