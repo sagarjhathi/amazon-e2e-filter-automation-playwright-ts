@@ -6,5 +6,8 @@
   "Storage Capacity":                     ["Mobile", "Laptop", "Tablet"],
   "Display Type":                         ["Mobile", "Laptop", "Tablet"],
   "Processor Speed":                      ["Mobile", "Laptop", "Tablet"],
-  "Rear Camera Photo Sensor Resolution":  ["Mobile", "Tablet"]
+  "Rear Camera Photo Sensor Resolution":  ["Mobile", "Tablet"],
+  "Get It Today":                         ["Mobile", "Laptop", "Tablet"],
+  "Get It by Tomorrow":                   ["Mobile", "Laptop", "Tablet"],
+  "Get It in 2 Days":                     ["Mobile", "Laptop", "Tablet"]
 }

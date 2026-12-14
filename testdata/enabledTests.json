@@ -4,10 +4,13 @@
     "Battery": false,
     "Discount": false,
     "Screen Size": false,
-    "Storage Capacity": true,
+    "Storage Capacity": false,
     "Display Type": true,
-    "Processor Speed": true,
-    "Rear Camera Photo Sensor Resolution": false
+    "Processor Speed": false,
+    "Rear Camera Photo Sensor Resolution": false,
+    "Get It Today": true,
+    "Get It by Tomorrow": true,
+    "Get It in 2 Days": true
   },
   "cards": {
     "Brands": true,

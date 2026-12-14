@@ -79,6 +79,13 @@ const appliesTo = (filter: string, searchTerm: string): boolean =>
 const headingFor = (filter: string, searchTerm: string): string =>
   (filterHeadings as Record<string, Record<string, string>>)[filter]?.[searchTerm] ?? filter;
 
+// The Delivery Day tests: one filter option each. The name is the test's name in the report; the option is the link text on the page.
+const deliveryDayTests: { option: string; name: string }[] = [
+  { option: "Get It by Tomorrow", name: "verifyingGetItByTomorrowFilterFunctionality" },
+  { option: "Get It in 2 Days", name: "verifyingGetItIn2DaysFilterFunctionality" },
+  { option: "Get It Today", name: "verifyingGetItTodayFilterFunctionality" },
+];
+
 // Every test below runs once for each search term in testdata/searchTerms.json (add or remove terms there).
 for (const searchTerm of testData.searchTerms) {
 
@@ -439,6 +446,30 @@ if (appliesTo("Screen Size", searchTerm)) test(`${searchTerm}: verifyingDisplayS
 	});
 
 
+
+for (const { option, name } of deliveryDayTests) {
+if (appliesTo(option, searchTerm)) test(`${searchTerm}: ${name} `, async ({ page }, testInfo) => {
+	const landingPage = new AmazonLandingPage(page);
+	const genericUtility = new GenericUtility(page, testInfo);
+	const sharedFilterFlows = new SharedFilterFlows(page, testInfo);
+
+	await landingPage.openingLandingPage();
+	await genericUtility.clearBlockers();
+	await landingPage.givingInputWithinSearchBar(searchTerm);
+	await landingPage.clickingOnSubmitSearchButton();
+	await genericUtility.clearBlockers();
+
+	// An option the page does not offer is a skip with the reason, never a pass. Amazon shows Get It Today only when same-day delivery exists.
+	const missing: string = await genericUtility.deliveryOptionMissingReason(option, searchTerm);
+	testInfo.skip(missing !== "", missing);
+
+	const result = await sharedFilterFlows.applyDeliveryDayOptionAndCheckCards(option);
+	// The check could be made (the option was selected, cards were read, something was judged): a hard check.
+	expect(result.ready, result.message).toBe(true);
+	// Strict: one card that does not fit fails the test; the message lists every such card.
+	expect.soft(result.valid, result.message).toBe(true);
+});
+}
 
 if (appliesTo("Display Type", searchTerm)) test(`${searchTerm}: verifyingDisplayTypeFilterFunctionality `,async ({page},testInfo)=> {
 		
