@@ -206,6 +206,44 @@ export function ratingVerdict(product: RatingFacts, cardRatingText: string): Jud
 
 // ---- Reporting and saving ----
 
+// ---- Delivery Day (main suite, `verifyingGetIt...FilterFunctionality`) ----
+
+const MONTHS: string[] = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+// The date in India, `plusDays` after today, written as the cards write it: "12 Dec". Today is read in Asia/Kolkata, not in the
+// runner's zone (CI runs in UTC, where it can still be yesterday). The month is from the list above, because a locale may spell it
+// differently ("Sept").
+export function indiaDay(now: Date = new Date(), plusDays: number = 0): string {
+	const parts: Intl.DateTimeFormatPart[] = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Kolkata", year: "numeric", month: "numeric", day: "numeric" }).formatToParts(now);
+	const part = (type: string): number => Number(parts.find((one) => one.type === type)?.value);
+	const day: Date = new Date(Date.UTC(part("year"), part("month") - 1, part("day") + plusDays));
+	return `${day.getUTCDate()} ${MONTHS[day.getUTCMonth()]}`;
+}
+
+// The words and dates a card's delivery text may carry for a Delivery Day option. Each option allows the earlier days too.
+export function deliveryAllowedParts(option: string, now: Date = new Date()): string[] {
+	const today: string[] = ["Today", indiaDay(now)];
+	const tomorrow: string[] = ["Tomorrow", indiaDay(now, 1)];
+	switch (option) {
+		case "Get It Today": return today;
+		case "Get It by Tomorrow": return [...today, ...tomorrow];
+		case "Get It in 2 Days": return [...today, ...tomorrow, indiaDay(now, 2)];
+		default: throw new Error(`Unknown Delivery Day option: ${option}`);
+	}
+}
+
+// The part stands alone in the text: "2 Dec" is not found inside "12 Dec", and "Today" not inside "Todays".
+const hasPart = (text: string, part: string): boolean =>
+	new RegExp(`(?<![\\w])${part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?!\\w)`).test(text);
+
+// One card: "no value" when its text has no delivery line at all (listed, not judged); "fits" when the text holds one of the allowed
+// parts; otherwise "does not fit". A card that names several dates fits when one of them is allowed.
+export function deliveryVerdict(cardText: string, allowedParts: string[]): Verdict {
+	if (!/delivery|get it by/i.test(cardText)) return "no value";
+	return allowedParts.some((part) => hasPart(cardText, part)) ? "fits" : "does not fit";
+}
+
+
 // What is missing when an item shows nothing to judge, for the checks where that is a failure (CARD_NO_VALUE_FAILS_<KEY>).
 const NO_VALUE_REASON: Partial<Record<CheckKey, string>> = {
 	PRICE: "the card shows no price",
