@@ -109,6 +109,9 @@ const brandAliases: Record<string, string[]> = {
 	"bowers & wilkins": ["zeppelin"],
 	// Itel's phones and power banks are sold under the Zeno line.
 	itel: ["zeno"],
+	// Seen in card run #50 (2026-12-16): titles say "BlackZone", and "Leaf Bass" / "Leaf Buds" for the brand listed as Leaf Studios.
+	"black zone": ["blackzone"],
+	"leaf studios": ["leaf"],
 };
 
 // The brand, or one of its aliases, is a whole word of the title.
@@ -152,20 +155,32 @@ export const cardRules: { heading: string; description: string; key: CheckKey; r
 		heading: "Discount", description: "the card text shows \"NN% off\" with NN at least the option's level (minus CARD_DISCOUNT_BUFFER points) anywhere in it", key: "DISCOUNT",
 		rule: (option, card) => {
 			const found = highestOff(card.cardText);
-			if (found === null) return "no value";
+			if (found === null) {
+				log.info(`Discount '${option}': ${card.asin} "${card.title.slice(0, 50)}" prints no "NN% off"; the card shows: ${priceExcerpt(card)}`);
+				return "no value";
+			}
 			const fits: boolean = found.percent >= firstNumber(option) - discountBuffer();
 			if (fits) log.info(`Discount '${option}': ${card.asin} fits on "${found.phrase}"`);
+			else log.info(`Discount '${option}': ${card.asin} "${card.title.slice(0, 50)}" best "% off" is ${found.percent} ("${found.phrase}"); the card shows: ${priceExcerpt(card)}`);
 			return fits ? "fits" : "does not fit";
 		},
 	},
 ];
+
+// The part of a card from its first price on, for a log line that explains a verdict (the published report keeps no card text).
+const priceExcerpt = (card: Card): string => {
+	const start: number = card.cardText.indexOf("₹");
+	return start < 0 ? "(no price in the text)" : card.cardText.slice(start, start + 220);
+};
 
 // The price of the card is inside the range. A side that is open (null) has no limit.
 export function priceVerdict(card: Card, min: number | null, max: number | null): Judged {
 	const price: number = firstNumber(card.price);
 	const what: string = `${card.title.slice(0, 40)} ${card.price}`;
 	if (Number.isNaN(price)) return { what, verdict: "no value" };
-	return { what, verdict: (min === null || price >= min) && (max === null || price <= max) ? "fits" : "does not fit" };
+	const fits: boolean = (min === null || price >= min) && (max === null || price <= max);
+	if (!fits) log.info(`Price: ${card.asin} "${card.title.slice(0, 50)}" price ${card.price} is outside ${min ?? "-"} to ${max ?? "-"}; the card shows: ${priceExcerpt(card)}`);
+	return { what, verdict: fits ? "fits" : "does not fit" };
 }
 
 // The card agrees with itself: (M.R.P. - price) / M.R.P. rounds to the printed percent. A card that does not print all three is not judged.
@@ -234,7 +249,7 @@ export function deliveryAllowedParts(option: string, now: Date = new Date()): st
 
 // The part stands alone in the text: "2 Dec" is not found inside "12 Dec", and "Today" not inside "Todays".
 const hasPart = (text: string, part: string): boolean =>
-	new RegExp(`(?<![\\w])${part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?!\\w)`).test(text);
+	new RegExp(`(?<![\\w])${part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![a-z0-9])`).test(text);
 
 // One card: "no value" when its text has no delivery line at all (listed, not judged); "fits" when the text holds one of the allowed
 // parts; otherwise "does not fit". A card that names several dates fits when one of them is allowed.

@@ -1,7 +1,7 @@
 // Unit tests of utils/CardChecks.ts: the verdict rules, the share check and the Delivery Day rule. No browser, no Amazon.
 // Each test pins a real past problem or a decision (D38 to D40).
 import { test, expect } from "@playwright/test";
-import type { Card } from "../pages/ProductListingPage";
+import { mrpOfMainOffer, type Card, type PriceBlock } from "../pages/ProductListingPage";
 import {
 	applyNoValuePolicy, cardRules, checkShare, deliveryAllowedParts, deliveryVerdict, indiaDay, priceVerdict, selfCheckVerdict, type Judged,
 } from "../utils/CardChecks";
@@ -207,8 +207,47 @@ test.describe("Delivery Day rule", () => {
 		expect(deliveryVerdict("FREE delivery Tue, 2 Dec", ["2 Dec"])).toBe("fits");
 	});
 
+	// Card text is joined without spaces: a date can be followed at once by the next block, which starts with a capital letter.
+	// Real text from main run #61 (2026-12-17): the Z Fold7 card under Get It Today.
+	test("a date followed at once by the next block is found", () => {
+		const today = deliveryAllowedParts("Get It Today", now);
+		expect(deliveryVerdict("FREE delivery Sun, 20 DecOr fastest delivery TodayAdd to cart", today)).toBe("fits");
+		expect(deliveryVerdict("FREE delivery Tue, 2 DecOr fastest delivery Mon", ["2 Dec"])).toBe("fits");
+	});
+
+	// A lower-case letter or digit after the date means a longer word or number: not the same date.
+	test("a date is not found at the start of a longer word or number", () => {
+		expect(deliveryVerdict("FREE delivery Sun, 20 December", ["20 Dec"])).toBe("does not fit");
+		expect(deliveryVerdict("FREE delivery Tomorrows", ["Tomorrow"])).toBe("does not fit");
+		expect(deliveryVerdict("FREE delivery Sun, 12 Dec2", ["12 Dec"])).toBe("does not fit");
+	});
+
 	// A card that names several dates fits when one of them is allowed (the fastest delivery line).
 	test("one allowed date among several is enough", () => {
 		expect(deliveryVerdict("FREE delivery Mon, 15 Dec. Or fastest delivery Tomorrow, 13 Dec", deliveryAllowedParts("Get It by Tomorrow", now))).toBe("fits");
+	});
+});
+
+// The M.R.P. is read from the main offer only. Blocks are real ones from card run #50 (2026-12-16).
+test.describe("mrpOfMainOffer", () => {
+	const normal = (text: string): PriceBlock => ({ struck: false, text });
+	const struck = (text: string): PriceBlock => ({ struck: true, text });
+
+	test("a second offer does not replace the main M.R.P. (Samsung Galaxy Book4 card)", () => {
+		const blocks = [normal("₹64,900"), struck("₹85,000"), normal("₹64,950"), struck("₹1,13,090")];
+		expect(mrpOfMainOffer(blocks)).toBe("₹85,000");
+	});
+
+	test("a unit price before the M.R.P. is skipped", () => {
+		expect(mrpOfMainOffer([normal("₹499"), struck("₹49,900/100 g"), struck("₹999")])).toBe("₹999");
+	});
+
+	test("a main offer without M.R.P. gives nothing, even when the second offer has one", () => {
+		expect(mrpOfMainOffer([normal("₹499"), normal("₹520"), struck("₹999")])).toBe("");
+	});
+
+	test("a card with one offer and no blocks", () => {
+		expect(mrpOfMainOffer([normal("₹499"), struck("₹999")])).toBe("₹999");
+		expect(mrpOfMainOffer([])).toBe("");
 	});
 });

@@ -3,6 +3,27 @@ import { Locator, Page } from '@playwright/test';
 // What one product card on the listing prints. A value the card does not show is "".
 export type Card = { asin: string; title: string; price: string; rating: string; discount: string; availability: string; delivery: string; mrp: string; cardText: string };
 
+// One price block of a card, in page order. struck is true for the struck-through kind (the M.R.P. or a unit price).
+export type PriceBlock = { struck: boolean; text: string };
+
+// The M.R.P. of the MAIN offer: the last struck-through block before the second normal price block, where a second offer
+// ("Another way to buy", "Get it faster") starts. A unit price ("(₹49,900/100 g)") is also struck-through and comes before the
+// M.R.P., so the last one is kept. Seen in card run #50 (2026-12-16): a Samsung Galaxy Book4 card printed price 64,900 and
+// M.R.P. 85,000, then a second offer with M.R.P. 1,13,090; reading the last struck-through block of the whole card took the second one.
+export function mrpOfMainOffer(blocks: PriceBlock[]): string {
+    let normalBlocks = 0;
+    let mrp = "";
+    for (const block of blocks) {
+        if (!block.struck) {
+            normalBlocks++;
+            if (normalBlocks === 2) break;
+        } else {
+            mrp = block.text;
+        }
+    }
+    return mrp;
+}
+
 // "Currently unavailable" means no offer at all, so there is no seller to read. "No featured offers available" is not this: offers exist.
 export const isUnavailable = (card: Card): boolean => /currently unavailable/i.test(card.availability);
 
@@ -506,10 +527,14 @@ class ProductListingPage {
         return card.getByText(/currently unavailable|no featured offers available/i);
     }
 
-    // The struck-through M.R.P. of a card. A card with a unit price ("(₹49,900/100 g)") has a second struck-through block before it,
-    // so the M.R.P. is the LAST one.
-    public getMrpInCard(card: Locator): Locator {
-        return card.locator(".a-price.a-text-price .a-offscreen").last();
+    // The struck-through M.R.P. of the main offer of a card, or "" when the main offer prints none (see mrpOfMainOffer).
+    public async getMrpInCard(card: Locator): Promise<string> {
+        const blocks: PriceBlock[] = await card.locator(".a-price").evaluateAll((elements) =>
+            elements.map((element) => ({
+                struck: element.classList.contains("a-text-price"),
+                text: (element.querySelector(".a-offscreen")?.textContent ?? "").trim(),
+            })));
+        return mrpOfMainOffer(blocks);
     }
 
     // Every price block of one card, as the page prints it: the class of the block, the hidden "a-offscreen" texts and the visible text.
@@ -546,7 +571,7 @@ class ProductListingPage {
                 discount: await this.textOf(this.getDiscountInCard(card)),
                 availability: await this.textOf(this.getAvailabilityInCard(card)),
                 delivery: await this.textOf(this.getDeliveryInCard(card)),
-                mrp: await this.textOf(this.getMrpInCard(card)),
+                mrp: await this.getMrpInCard(card),
                 cardText: await this.textOf(card),
             });
         }

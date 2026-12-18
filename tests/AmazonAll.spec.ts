@@ -527,6 +527,9 @@ if (appliesTo("Display Type", searchTerm)) test(`${searchTerm}: verifyingDisplay
 			if (match.status === "mismatch") {
 				mismatched++;
 				console.error(`[${testName}] Mismatch found for filter '${filter}' on product '${title}' (row says: ${match.rowValue})`);
+				// Into the test log (console lines are not in it): the row and the display lines of the page, to tell Amazon's own contradiction from a matcher gap.
+				const displayLines: string = `${techDetails}\n${keyFeatures}`.split("\n").filter((line: string) => /display|screen/i.test(line)).map((line: string) => line.trim().slice(0, 120)).slice(0, 6).join(" || ");
+				log.warn(`Display Type mismatch for '${filter}' on '${title.slice(0, 80)}': the row says '${match.rowValue}' (source ${match.source}); display lines on the page: ${displayLines || "none"}`);
 				console.debug(`[${testName}] Key Features: ${keyFeatures}`);
 				console.debug(`[${testName}] About: ${about}`);
 				console.debug(`[${testName}] Tech Details: ${techDetails}`);
