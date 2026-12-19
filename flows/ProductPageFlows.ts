@@ -198,9 +198,10 @@ class ProductPageFlows {
 	// Opens the panel with all the offers of a product page and returns the seller of each offer (each name once), and whether the list is complete.
 	// The panel is opened with "See All Buying Options" (no buy box seller) or the "New (n) from" link (a buy box seller).
 	// When the page has neither, the same product is loaded with ?aod=1, which opens the panel by itself.
-	// The panel lists about 10 offers and loads the rest as it is scrolled, so it is scrolled until the offers read reach the panel's own count
-	// ("14 other options"), or two scrolls in a row bring nothing new, or 15 rounds. The list is complete when the count was reached, or when the
-	// panel shows no count. A panel that cannot be read returns no names and "not complete": the page is then not judged (sellerVerdict).
+	// The panel lists about 10 offers and loads the rest as it is scrolled, so it is scrolled until two scrolls in a row bring nothing new, or 15
+	// rounds. The panel's own count ("14 other options") is only a lower bound, never a stop signal: card #59 showed panels that print "11 other
+	// options" and list 13 sellers, so stopping at the count lost the last offer and made a seller look absent. The list is complete when at least
+	// that many offers were read, or when the panel shows no count. A panel that cannot be read returns no names and "not complete": the page is then not judged (sellerVerdict).
 	private async readSellersOfAllOffers(tab: Page, detailPage: ProductListingPage, asin: string): Promise<{ names: string[]; complete: boolean }> {
 		log.info(`Product ${asin}: the main offer is not from the expected seller, so the sellers of all the offers are read`);
 		try {
@@ -223,9 +224,6 @@ class ProductPageFlows {
 			let quietRounds: number = 0;
 			for (let round = 0; round < 15 && quietRounds < 2; round++) {
 				const before: number = await detailPage.offerSellersIndividualPage.count();
-				if (expected !== null && before >= expected) {
-					break;
-				}
 				// The panel loads the next ten offers when its own scroll box (#all-offers-display-scroller) reaches the bottom. The box is moved
 				// there directly, and the last seller is scrolled into view as well (the way that read up to 32 offers on CI).
 				await tab.evaluate(() => {
