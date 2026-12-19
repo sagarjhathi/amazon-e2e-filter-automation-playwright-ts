@@ -215,11 +215,19 @@ export function badgeVerdict(product: BadgeFacts, option: string): Judged {
 	return { what, verdict: product.badge !== "" ? "fits" : "does not fit" };
 }
 
-// The product is sold by the option's seller, in the buy box or in another offer.
+// The offers panel prints its own count: "14 other options" (the main offer is pinned above them, so it is one more) or "3 options".
+// Returns how many offers the panel should list, or null when the text holds no count.
+export function panelOfferCount(text: string): number | null {
+	const match: RegExpExecArray | null = /(\d+)\s+(other\s+)?options?\b/i.exec(text);
+	return match ? Number(match[1]) + (match[2] ? 1 : 0) : null;
+}
+
+// The product is sold by the option's seller, in the buy box or in another offer. A seller that is not in the offers read is a mismatch only
+// when the list is complete: a list that was cut short or could not be read says nothing, so the page has no value.
 export function sellerVerdict(product: SellerFacts, option: string): Judged {
 	const sold: boolean = (product.seller !== "" && sameSeller(product.seller, option)) || product.offerSellers.some((seller) => sameSeller(seller, option));
 	const noSeller: boolean = product.seller === "" && product.offerSellers.length === 0;
-	return { what: `${product.asin} (${option}, buy box '${product.seller}', offers [${product.offerSellers.join(", ")}])`, verdict: product.problem !== "" || noSeller ? "no value" : sold ? "fits" : "does not fit" };
+	return { what: `${product.asin} (${option}, buy box '${product.seller}', offers [${product.offerSellers.join(", ")}])`, verdict: product.problem !== "" || noSeller ? "no value" : sold ? "fits" : !product.offersComplete ? "no value" : "does not fit" };
 }
 
 // The rating on the card and on the product page: both print "N out of 5 stars", and a difference of one tenth is rounding.

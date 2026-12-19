@@ -3,6 +3,7 @@ import ProductListingPage, { Card } from "../pages/ProductListingPage";
 import GenericUtility from "../utils/GenericUtility";
 import Logger from "../utils/Logger";
 import RunConfig from "../utils/RunConfig";
+import { panelOfferCount } from "../utils/CardChecks";
 
 const log = Logger.for("ProductPageFlows");
 
@@ -12,6 +13,7 @@ type Visit = { asin: string; title: string; problem: string };
 export type SellerFacts = Visit & {
 	seller: string; // the seller of the main offer, "" when the buy box shows none
 	offerSellers: string[]; // the sellers of all the offers, read only when the main offer is not the expected seller
+	offersComplete: boolean; // false when the offers panel was cut short or could not be read (the list may miss the seller)
 };
 export type BadgeFacts = Visit & {
 	badge: string; // the text of the card (Top Brand, Pay on Delivery), "" when the page has none
@@ -40,15 +42,16 @@ class ProductPageFlows {
 
 	// The seller of each product. Fallback: when the main offer is missing or is not the expected seller, the sellers of all the offers are read.
 	async readSellers(cards: Card[], limit: number, isExpectedSeller: (seller: string) => boolean): Promise<SellerFacts[]> {
-		return this.visitProducts(cards, limit, { seller: "", offerSellers: [] as string[] }, async (tab, detailPage, asin) => {
+		return this.visitProducts(cards, limit, { seller: "", offerSellers: [] as string[], offersComplete: true }, async (tab, detailPage, asin) => {
 			await detailPage.sellerNameIndividualPage.first().waitFor({ state: "attached", timeout: 10_000 }).catch(() => {}); // the buy box loads after the page
 			const seller: string = await detailPage.textOf(detailPage.sellerNameIndividualPage);
-			const offerSellers: string[] = seller !== "" && isExpectedSeller(seller) ? [] : await this.readSellersOfAllOffers(tab, detailPage, asin);
+			const offers = seller !== "" && isExpectedSeller(seller) ? { names: [] as string[], complete: true } : await this.readSellersOfAllOffers(tab, detailPage, asin);
+			const offerSellers: string[] = offers.names;
 			log.info(`Product ${asin}: buy box seller '${seller || "none"}', offers' sellers [${offerSellers.join(", ")}]`);
 			if (!(seller !== "" && isExpectedSeller(seller)) && !offerSellers.some(isExpectedSeller)) {
 				await this.captureProduct(tab, "expected seller not found", asin);
 			}
-			return { seller, offerSellers };
+			return { seller, offerSellers, offersComplete: offers.complete };
 		});
 	}
 
@@ -192,14 +195,19 @@ class ProductPageFlows {
 		return false;
 	}
 
-	// Opens the panel with all the offers of a product page and returns the seller of each offer (each name once).
+	// Opens the panel with all the offers of a product page and returns the seller of each offer (each name once), and whether the list is complete.
 	// The panel is opened with "See All Buying Options" (no buy box seller) or the "New (n) from" link (a buy box seller).
-	// When the page has neither, the same product is loaded with ?aod=1, which opens the panel by itself. Returns [] if it cannot be read.
-	private async readSellersOfAllOffers(tab: Page, detailPage: ProductListingPage, asin: string): Promise<string[]> {
+	// When the page has neither, the same product is loaded with ?aod=1, which opens the panel by itself.
+	// The panel lists about 10 offers and loads the rest as it is scrolled, so it is scrolled until the offers read reach the panel's own count
+	// ("14 other options"), or two scrolls in a row bring nothing new, or 15 rounds. The list is complete when the count was reached, or when the
+	// panel shows no count. A panel that cannot be read returns no names and "not complete": the page is then not judged (sellerVerdict).
+	private async readSellersOfAllOffers(tab: Page, detailPage: ProductListingPage, asin: string): Promise<{ names: string[]; complete: boolean }> {
 		log.info(`Product ${asin}: the main offer is not from the expected seller, so the sellers of all the offers are read`);
 		try {
 			const openOffers = detailPage.seeAllBuyingOptionsIndividualPage.or(detailPage.otherOffersLinkIndividualPage).first();
+			let linkText: string = "none, opened with ?aod=1";
 			if (await openOffers.isVisible()) {
+				linkText = ((await openOffers.textContent({ timeout: 2_000 }).catch(() => "")) ?? "").replace(/\s+/g, " ").trim();
 				await openOffers.click();
 			} else {
 				await tab.goto(`https://www.amazon.in/dp/${asin}?aod=1`, { waitUntil: "domcontentloaded" });
@@ -210,22 +218,27 @@ class ProductPageFlows {
 			await detailPage.offerSellersIndividualPage.first().waitFor({ state: "attached", timeout: 10_000 });
 			await tab.waitForTimeout(1_000);
 
-			// The panel lists about 12 offers and loads more as it is scrolled. Scroll to its end until no more appear.
-			for (let round = 0; round < 5; round++) {
+			const countText: string = ((await detailPage.offerCountTextIndividualPage.first().textContent({ timeout: 2_000 }).catch(() => "")) ?? "").replace(/\s+/g, " ").trim();
+			const expected: number | null = panelOfferCount(countText);
+			let quietRounds: number = 0;
+			for (let round = 0; round < 15 && quietRounds < 2; round++) {
 				const before: number = await detailPage.offerSellersIndividualPage.count();
-				await detailPage.offerSellersIndividualPage.last().scrollIntoViewIfNeeded({ timeout: 3_000 }).catch(() => {});
-				await tab.waitForTimeout(1_000);
-				if ((await detailPage.offerSellersIndividualPage.count()) === before) {
+				if (expected !== null && before >= expected) {
 					break;
 				}
+				await detailPage.offerSellersIndividualPage.last().scrollIntoViewIfNeeded({ timeout: 3_000 }).catch(() => {});
+				await tab.waitForTimeout(1_000);
+				quietRounds = (await detailPage.offerSellersIndividualPage.count()) === before ? quietRounds + 1 : 0;
 			}
 
+			const total: number = await detailPage.offerSellersIndividualPage.count();
+			const complete: boolean = expected === null || total >= expected;
 			const names: string[] = (await detailPage.offerSellersIndividualPage.allInnerTexts()).map((name) => name.replace(/\s+/g, " ").trim()).filter((name) => name !== "");
-			log.info(`Product ${asin}: the offers panel lists ${names.length} offer(s) from ${new Set(names).size} seller(s)`);
-			return [...new Set(names)];
+			log.info(`Product ${asin}: the link to the offers says '${linkText}', the panel says '${countText}' (${expected ?? "no count"} expected), ${names.length} offer(s) from ${new Set(names).size} seller(s) read: ${complete ? "complete" : "CUT SHORT"}`);
+			return { names: [...new Set(names)], complete };
 		} catch (error) {
-			log.warn(`Product ${asin}: could not read the sellers of all offers: ${error instanceof Error ? error.message.split("\n")[0] : error}`);
-			return [];
+			log.warn(`Product ${asin}: could not read the sellers of all offers (the page is not judged): ${error instanceof Error ? error.message.split("\n")[0] : error}`);
+			return { names: [], complete: false };
 		}
 	}
 }

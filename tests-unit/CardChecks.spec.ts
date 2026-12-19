@@ -3,7 +3,7 @@
 import { test, expect } from "@playwright/test";
 import { mrpOfMainOffer, type Card, type PriceBlock } from "../pages/ProductListingPage";
 import {
-	applyNoValuePolicy, cardItemName, cardRules, checkShare, deliveryAllowedParts, deliveryVerdict, indiaDay, pageLimit, priceVerdict, selfCheckVerdict, sellerVerdict, type Judged,
+	applyNoValuePolicy, cardItemName, cardRules, checkShare, deliveryAllowedParts, deliveryVerdict, indiaDay, pageLimit, panelOfferCount, priceVerdict, selfCheckVerdict, sellerVerdict, type Judged,
 } from "../utils/CardChecks";
 
 const card = (over: Partial<Card>): Card =>
@@ -300,7 +300,7 @@ test.describe("Customer Reviews message", () => {
 
 // D46 (T3, B-10): one Seller product page that was read and shows another seller fails the option.
 test.describe("Seller strictness", () => {
-	const page = (seller: string, offerSellers: string[] = []) => ({ asin: "B0SELLER01", title: "t", problem: "", seller, offerSellers });
+	const page = (seller: string, offerSellers: string[] = [], offersComplete: boolean = true) => ({ asin: "B0SELLER01", title: "t", problem: "", seller, offerSellers, offersComplete });
 
 	test("buy box or an offer names the seller: fits; a name with a different word: does not fit", () => {
 		expect(sellerVerdict(page("Dawntech Etel"), "Dawntech Etel").verdict).toBe("fits");
@@ -313,6 +313,26 @@ test.describe("Seller strictness", () => {
 
 	test("a page that could not be read is not judged", () => {
 		expect(sellerVerdict({ ...page(""), problem: "page not read" }, "Dawntech Etel").verdict).toBe("no value");
+	});
+
+	// The offers panel loads about 10 offers and the rest as it is scrolled; a list that was cut short or not read says nothing.
+	test("seller not in the list, panel could not be read: no value", () => {
+		expect(sellerVerdict(page("Other Shop", [], false), "Dawntech Etel").verdict).toBe("no value");
+	});
+	test("seller not in a cut-short list: no value", () => {
+		expect(sellerVerdict(page("Other Shop", ["A", "B", "C"], false), "Dawntech Etel").verdict).toBe("no value");
+	});
+	test("seller in a cut-short list: fits", () => {
+		expect(sellerVerdict(page("Other Shop", ["A", "Dawntech Etel"], false), "Dawntech Etel").verdict).toBe("fits");
+	});
+	test("seller not in a complete list: does not fit", () => {
+		expect(sellerVerdict(page("Other Shop", ["A", "B"], true), "Dawntech Etel").verdict).toBe("does not fit");
+	});
+	test("the panel's own count: other options count the pinned offer too", () => {
+		expect(panelOfferCount("14 other options")).toBe(15);
+		expect(panelOfferCount("1 other option")).toBe(2);
+		expect(panelOfferCount("3 options")).toBe(3);
+		expect(panelOfferCount("")).toBeNull();
 	});
 
 	// Must fail: one mismatch among readable pages (test.fail passes only if checkShare fails).

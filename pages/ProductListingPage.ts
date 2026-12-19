@@ -75,6 +75,7 @@ class ProductListingPage {
     public seeAllBuyingOptionsIndividualPage: Locator;
     public otherOffersLinkIndividualPage: Locator;
     public offerSellersIndividualPage: Locator;
+    public offerCountTextIndividualPage: Locator;
     public topBrandBadgeIndividualPage: Locator;
     public payOnDeliveryBadgeIndividualPage: Locator;
 
@@ -243,6 +244,10 @@ class ProductListingPage {
         // The seller name of each offer in that panel.
         this.offerSellersIndividualPage =
             page.locator("#aod-offer-soldBy a");
+
+        // The panel's own count of offers ("14 other options", "3 options"). Same ids as in the Java twin: UNVERIFIED here, not run live.
+        this.offerCountTextIndividualPage =
+            page.locator("#aod-filter-offer-count-string, #aod-total-offer-count");
 
         // The icon cards under the price on a product page. Each is a div with its own id; its text is the label.
         this.topBrandBadgeIndividualPage =
