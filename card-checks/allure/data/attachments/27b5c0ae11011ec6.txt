@@ -1,0 +1,8 @@
+[RunConfig] Filter options (standard run): limit all, 7 on the page, using 7
+Mobile Seller 'Clicktech Retail Private Ltd': 16 of 16 fit, 0 show no value
+Mobile Seller 'AIMS International': 16 of 16 fit, 0 show no value
+Mobile Seller 'NEW TECH WORLD ...': 16 of 16 fit, 0 show no value
+Captcha detected. Attempt 1
+Mobile Seller 'Risenet': 15 of 15 fit, 1 show no value
+Mobile Seller 'The Pop Market': 16 of 16 fit, 0 show no value
+Mobile Seller 'Whitepine Mobitech Private Limited': 16 of 16 fit, 0 show no value

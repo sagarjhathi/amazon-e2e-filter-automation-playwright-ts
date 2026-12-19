@@ -1,0 +1,174 @@
+2026-12-19 07:43:52.602 INFO  [Test] Started 'Laptop: Discount filter, checked on the cards' (project: chromium, worker 0)
+
+2026-12-19 07:43:53.091 INFO  [CardChecks] ============ RULE: Laptop Discount: every option is applied; the card text shows "NN% off" with NN at least the option's level (minus CARD_DISCOUNT_BUFFER points) anywhere in it; every judged card must fit ============
+
+2026-12-19 07:43:53.095 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-19 07:43:53.095 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:43:55.959 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-19 07:44:01.867 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2026-12-19 07:44:02.580 INFO  [GenericUtility] In the left navigation: 'Discount'
+2026-12-19 07:44:03.256 INFO  [GenericUtility] 'Discount': the options settled at 6 option(s)
+2026-12-19 07:44:03.309 INFO  [CardFilterFlows] 'Discount' options on the page: [10% Off or more | 25% Off or more | 35% Off or more | 50% Off or more | 60% Off or more | 70% Off or more]
+2026-12-19 07:44:03.310 INFO  [RunConfig] Filter options (standard run): limit all, 6 on the page, using 6
+
+2026-12-19 07:44:03.310 INFO  [CardFilterFlows] ============ FILTER 'Discount': checking 6 of 6 option(s) ============
+
+2026-12-19 07:44:03.310 INFO  [CardFilterFlows] ============ OPTION '10% Off or more' (1 of 6) ============
+2026-12-19 07:44:03.311 INFO  [CardFilterFlows] Clicking '10% Off or more'
+2026-12-19 07:44:05.481 INFO  [CardFilterFlows] '10% Off or more' applied after 2170 ms: the "Clear" link of the filter shows
+2026-12-19 07:44:06.522 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:07.719 INFO  [CardFilterFlows] '10% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:07.729 INFO  [CardFilterFlows] Clicking "Clear" to remove '10% Off or more'
+2026-12-19 07:44:09.418 INFO  [CardFilterFlows] '10% Off or more' cleared
+
+2026-12-19 07:44:09.418 INFO  [CardFilterFlows] ============ OPTION '25% Off or more' (2 of 6) ============
+2026-12-19 07:44:09.418 INFO  [CardFilterFlows] Clicking '25% Off or more'
+2026-12-19 07:44:11.371 INFO  [CardFilterFlows] '25% Off or more' applied after 1953 ms: the "Clear" link of the filter shows
+2026-12-19 07:44:12.404 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:13.312 INFO  [CardFilterFlows] '25% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:13.329 INFO  [CardFilterFlows] Clicking "Clear" to remove '25% Off or more'
+2026-12-19 07:44:15.039 INFO  [CardFilterFlows] '25% Off or more' cleared
+
+2026-12-19 07:44:15.039 INFO  [CardFilterFlows] ============ OPTION '35% Off or more' (3 of 6) ============
+2026-12-19 07:44:15.039 INFO  [CardFilterFlows] Clicking '35% Off or more'
+2026-12-19 07:44:16.921 INFO  [CardFilterFlows] '35% Off or more' applied after 1882 ms: the "Clear" link of the filter shows
+2026-12-19 07:44:17.943 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:18.694 INFO  [CardFilterFlows] '35% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:18.708 INFO  [CardFilterFlows] Clicking "Clear" to remove '35% Off or more'
+2026-12-19 07:44:20.614 INFO  [CardFilterFlows] '35% Off or more' cleared
+
+2026-12-19 07:44:20.614 INFO  [CardFilterFlows] ============ OPTION '50% Off or more' (4 of 6) ============
+2026-12-19 07:44:20.614 INFO  [CardFilterFlows] Clicking '50% Off or more'
+2026-12-19 07:44:23.378 INFO  [CardFilterFlows] '50% Off or more' applied after 2764 ms: the "Clear" link of the filter shows
+2026-12-19 07:44:24.397 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:24.998 INFO  [CardFilterFlows] '50% Off or more': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:25.008 INFO  [CardFilterFlows] Clicking "Clear" to remove '50% Off or more'
+2026-12-19 07:44:26.696 INFO  [CardFilterFlows] '50% Off or more' cleared
+
+2026-12-19 07:44:26.696 INFO  [CardFilterFlows] ============ OPTION '60% Off or more' (5 of 6) ============
+2026-12-19 07:44:26.696 INFO  [CardFilterFlows] Clicking '60% Off or more'
+2026-12-19 07:44:28.641 INFO  [CardFilterFlows] '60% Off or more' applied after 1945 ms: the "Clear" link of the filter shows
+2026-12-19 07:44:29.666 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:30.220 INFO  [CardFilterFlows] '60% Off or more': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 14 with a delivery line, 0 with no main offer
+2026-12-19 07:44:30.228 INFO  [CardFilterFlows] Clicking "Clear" to remove '60% Off or more'
+2026-12-19 07:44:31.858 INFO  [CardFilterFlows] '60% Off or more' cleared
+
+2026-12-19 07:44:31.859 INFO  [CardFilterFlows] ============ OPTION '70% Off or more' (6 of 6) ============
+2026-12-19 07:44:31.859 INFO  [CardFilterFlows] Clicking '70% Off or more'
+2026-12-19 07:44:33.743 INFO  [CardFilterFlows] '70% Off or more' applied after 1884 ms: the "Clear" link of the filter shows
+2026-12-19 07:44:34.774 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:35.451 INFO  [CardFilterFlows] '70% Off or more': read 16 card(s): 15 with a price, 15 with a rating, 15 printing a discount, 14 with a delivery line, 1 with no main offer
+2026-12-19 07:44:35.460 INFO  [CardFilterFlows] Clicking "Clear" to remove '70% Off or more'
+2026-12-19 07:44:37.110 INFO  [CardFilterFlows] '70% Off or more' cleared
+
+2026-12-19 07:44:37.110 INFO  [CardFilterFlows] ============ FILTER 'Discount' DONE: 6 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-19 07:44:37.111 INFO  [CardChecks] Saved what was read to collected/Laptop__Discount.json
+2026-12-19 07:44:37.117 INFO  [CardChecks] Discount '10% Off or more': B0HJ85P481 fits on "99M.R.P: ₹79,999₹79,999 (54% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.117 INFO  [CardChecks] Discount '10% Off or more': B0H8S8QYXF fits on "99M.R.P: ₹70,999₹70,999 (58% off)Save extra with No Cost"
+2026-12-19 07:44:37.117 INFO  [CardChecks] Discount '10% Off or more': B0H8P1NCMN fits on "90M.R.P: ₹86,990₹86,990 (44% off)10% Off on select cards1"
+2026-12-19 07:44:37.117 INFO  [CardChecks] Discount '10% Off or more': B0DCSYTVDD fits on "R.P: ₹1,12,990₹1,12,990 (52% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.117 INFO  [CardChecks] Discount '10% Off or more': B0H2J8DDKH fits on "90M.R.P: ₹37,990₹37,990 (24% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.117 INFO  [CardChecks] Discount '10% Off or more': B0F29HNJL1 fits on "90M.R.P: ₹78,990₹78,990 (25% off)Save extra with No Cost"
+2026-12-19 07:44:37.117 INFO  [CardChecks] Discount '10% Off or more': B0D2642MBF fits on "16M.R.P: ₹82,516₹82,516 (40% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.117 INFO  [CardChecks] Discount '10% Off or more': B0HMJ6CVJL fits on "99M.R.P: ₹84,999₹84,999 (56% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.117 INFO  [CardChecks] Discount '10% Off or more': B0H41ZVWJD fits on "00M.R.P: ₹55,000₹55,000 (28% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.118 INFO  [CardChecks] Discount '10% Off or more': B0H9X8PJW3 fits on "00M.R.P: ₹95,000₹95,000 (47% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.118 INFO  [CardChecks] Discount '10% Off or more': B0G2MT8YVV fits on "00M.R.P: ₹25,000₹25,000 (45% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.118 INFO  [CardChecks] Discount '10% Off or more': B0HJWM7BHK fits on "99M.R.P: ₹91,999₹91,999 (54% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.118 INFO  [CardChecks] Discount '10% Off or more': B09BB8DQKN fits on "00M.R.P: ₹95,000₹95,000 (47% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.118 INFO  [CardChecks] Discount '10% Off or more': B0H8P895HL fits on "R.P: ₹1,59,990₹1,59,990 (63% off)10% Off on select cards1"
+2026-12-19 07:44:37.118 INFO  [CardChecks] Discount '10% Off or more': B0GR6HZV9D fits on "00M.R.P: ₹89,900₹89,900 (10% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.118 INFO  [CardChecks] Discount '10% Off or more': B0G48V56FV fits on "06M.R.P: ₹66,306₹66,306 (29% off)Save extra with No Cost"
+2026-12-19 07:44:37.118 INFO  [CardChecks] CHECK Laptop Discount '10% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0H8S8QYXF fits on "99M.R.P: ₹70,999₹70,999 (58% off)Save extra with No Cost"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0HJ85P481 fits on "99M.R.P: ₹79,999₹79,999 (54% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0H8P1NCMN fits on "90M.R.P: ₹86,990₹86,990 (44% off)10% Off on select cards1"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0H75VW13K fits on "99M.R.P: ₹69,999₹69,999 (45% off) Up to 5% back with Amaz"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0F29HNJL1 fits on "90M.R.P: ₹78,990₹78,990 (25% off)Save extra with No Cost"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0G2MT8YVV fits on "00M.R.P: ₹25,000₹25,000 (45% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0HMJ6CVJL fits on "99M.R.P: ₹84,999₹84,999 (56% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0D2642MBF fits on "16M.R.P: ₹82,516₹82,516 (40% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0H41ZVWJD fits on "00M.R.P: ₹55,000₹55,000 (28% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0HJWM7BHK fits on "99M.R.P: ₹91,999₹91,999 (54% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0H9X8PJW3 fits on "00M.R.P: ₹95,000₹95,000 (47% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0H8P895HL fits on "R.P: ₹1,59,990₹1,59,990 (63% off)10% Off on select cards1"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0H94K2RSC fits on "R.P: ₹1,85,790₹1,85,790 (54% off)Save extra with No Cost"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0G48V56FV fits on "06M.R.P: ₹66,306₹66,306 (29% off)Save extra with No Cost"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0HM3VDCHK fits on "99M.R.P: ₹95,999₹95,999 (52% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.123 INFO  [CardChecks] Discount '25% Off or more': B0H2DHYFQZ fits on "90M.R.P: ₹51,990₹51,990 (27% off)Save extra with No Cost"
+2026-12-19 07:44:37.123 INFO  [CardChecks] CHECK Laptop Discount '25% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0H8S8QYXF fits on "99M.R.P: ₹70,999₹70,999 (58% off)Save extra with No Cost"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0HJ85P481 fits on "99M.R.P: ₹79,999₹79,999 (54% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0H8P1NCMN fits on "90M.R.P: ₹86,990₹86,990 (44% off)10% Off on select cards1"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0H75VW13K fits on "99M.R.P: ₹69,999₹69,999 (45% off) Up to 5% back with Amaz"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0G2MT8YVV fits on "00M.R.P: ₹25,000₹25,000 (45% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0H4MMW5JZ fits on "00M.R.P: ₹57,500₹57,500 (35% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0HMJ6CVJL fits on "99M.R.P: ₹84,999₹84,999 (56% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0H94K2RSC fits on "R.P: ₹1,85,790₹1,85,790 (54% off)Save extra with No Cost"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0HJWM7BHK fits on "99M.R.P: ₹91,999₹91,999 (54% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0H6MGH59R fits on "99M.R.P: ₹34,999₹34,999 (37% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0H8P895HL fits on "R.P: ₹1,59,990₹1,59,990 (63% off)10% Off on select cards1"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0H9X8PJW3 fits on "00M.R.P: ₹95,000₹95,000 (47% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0HM3VDCHK fits on "99M.R.P: ₹95,999₹95,999 (52% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B09BB8DQKN fits on "00M.R.P: ₹95,000₹95,000 (47% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0GYRK1RZC fits on "99M.R.P: ₹71,999₹71,999 (51% off)Save extra with No Cost"
+2026-12-19 07:44:37.124 INFO  [CardChecks] Discount '35% Off or more': B0HNT6CYM7 fits on "R.P: ₹1,39,999₹1,39,999 (43% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.124 INFO  [CardChecks] CHECK Laptop Discount '35% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0H8S8QYXF fits on "99M.R.P: ₹70,999₹70,999 (58% off)Save extra with No Cost"
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0HJ85P481 fits on "99M.R.P: ₹79,999₹79,999 (54% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0H75VW13K "Acer Aspire 3, AMD Ryzen 3-5300U, 8GB RAM/256GB SS" best "% off" is 45 ("99M.R.P: ₹69,999₹69,999 (45% off) Up to 5% back with Amaz"); the card shows: ₹38,620₹38,620 M.R.P: ₹65,000M.R.P: ₹65,000₹65,000 (41% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Tue, 22 DecService: Device SetupAdd to cartGet it faster Price, produc
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0FTF8B2SR "HP Victus, 14th Gen Intel Core i5-14450HX, 6GB RTX" best "% off" is 30 ("R.P: ₹1,50,000₹1,50,000 (30% off)Up to 5% back with Amazo"); the card shows: ₹1,04,450₹1,04,450 M.R.P: ₹1,50,000M.R.P: ₹1,50,000₹1,50,000 (30% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Tue, 22 DecOnly 1 left in stock.Service: Device SetupAdd to
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0H94K2RSC fits on "R.P: ₹1,85,790₹1,85,790 (54% off)Save extra with No Cost"
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0H8P895HL fits on "R.P: ₹1,59,990₹1,59,990 (63% off)10% Off on select cards1"
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0H9X8PJW3 "Lenovo IdeaPad Slim 3, Ryzen 3 30, 8GB RAM, 512GB " best "% off" is 47 ("00M.R.P: ₹95,000₹95,000 (47% off)Up to 5% back with Amazo"); the card shows: ₹50,500₹50,500 M.R.P: ₹95,000M.R.P: ₹95,000₹95,000 (47% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Tue, 22 DecService: Device SetupAdd to cart
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0H6PW8WQC fits on "R.P: ₹2,12,900₹2,12,900 (65% off)Save extra with No Cost"
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0HJWM7BHK fits on "99M.R.P: ₹91,999₹91,999 (54% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0HM3VDCHK fits on "99M.R.P: ₹95,999₹95,999 (52% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0H6WDV3GH fits on "R.P: ₹1,21,490₹1,21,490 (54% off)Save extra with No Cost"
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0HKZC2BSB fits on "R.P: ₹1,75,000₹1,75,000 (62% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0HMJ6CVJL fits on "99M.R.P: ₹84,999₹84,999 (56% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0HN84DG63 fits on "99M.R.P: ₹92,999₹92,999 (54% off)FREE delivery Wed, 23 De"
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0H7HHBFTJ fits on "R.P: ₹1,70,490₹1,70,490 (55% off) Save extra with No Cost"
+2026-12-19 07:44:37.125 INFO  [CardChecks] Discount '50% Off or more': B0H6WHHSHR fits on "R.P: ₹1,68,890₹1,68,890 (51% off)Save extra with No Cost"
+2026-12-19 07:44:37.125 INFO  [CardChecks] CHECK Laptop Discount '50% Off or more': 13 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:44:37.126 WARN  [CardChecks] Laptop Discount '50% Off or more': do not fit: Acer Aspire 3, AMD Ryzen 3-5300U, 8GB RAM/256GB SS | HP Victus, 14th Gen Intel Core i5-14450HX, 6GB RTX | Lenovo IdeaPad Slim 3, Ryzen 3 30, 8GB RAM, 512GB
+2026-12-19 07:44:37.127 INFO  [CardChecks] Discount '60% Off or more': B0H8P895HL fits on "R.P: ₹1,59,990₹1,59,990 (63% off)10% Off on select cards1"
+2026-12-19 07:44:37.127 INFO  [CardChecks] Discount '60% Off or more': B0H6PW8WQC fits on "R.P: ₹2,12,900₹2,12,900 (65% off)Save extra with No Cost"
+2026-12-19 07:44:37.127 INFO  [CardChecks] Discount '60% Off or more': B0H6XQLM17 fits on "R.P: ₹1,88,340₹1,88,340 (60% off)Save extra with No Cost"
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B0HKZC2BSB fits on "R.P: ₹1,75,000₹1,75,000 (62% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B0H8NXNGWS fits on "R.P: ₹1,59,990₹1,59,990 (60% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B0GS2VW9MN "Dell Renewed Inspiron 15 DC15250 Laptop (Intel Cor" best "% off" is 58 ("R.P: ₹1,15,899₹1,15,899 (58% off) Up to 5% back with Amaz"); the card shows: ₹48,600₹48,600 M.R.P: ₹80,000M.R.P: ₹80,000₹80,000 (39% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Tue, 22 DecService: Device SetupAdd to cartGet it faster Price, produc
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B0HL3PH59H "DELL Renewed PRO 15 (2026) AMD Ryzen 5 Quad Core 7" best "% off" is 48 ("00M.R.P: ₹95,000₹95,000 (48% off)FREE delivery Tue, 22 De"); the card shows: ₹49,700₹49,700 M.R.P: ₹95,000M.R.P: ₹95,000₹95,000 (48% off)FREE delivery Tue, 22 DecService: Device SetupAdd to cart
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B0HKV7SHG3 "DELL (Renewed) PRO 15 (2026), Intel (i3 10th Gen) " best "% off" is 47 ("00M.R.P: ₹95,000₹95,000 (47% off)Up to 5% back with Amazo"); the card shows: ₹50,000₹50,000 M.R.P: ₹95,000M.R.P: ₹95,000₹95,000 (47% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Tue, 22 DecService: Device SetupAdd to cart
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B0HKJ9BH53 fits on "ist: ₹1,63,689₹1,63,689 (61% off)10% Off on select cards1"
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B0FC656XGK fits on "90M.R.P: ₹39,990₹39,990 (62% off)Add to cart"
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B0CXDXGT1J "Dell Precision 3591 Intel Core Ultra 9 185H vPro E" best "% off" is 46 ("R.P: ₹5,50,000₹5,50,000 (46% off)Add to cart"); the card shows: ₹2,95,999₹2,95,999 M.R.P: ₹5,50,000M.R.P: ₹5,50,000₹5,50,000 (46% off)Add to cart
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B0C376RWQP fits on ",399M.R.P: ₹1,399₹1,399 (86% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B0CM9MHFQP fits on ",899M.R.P: ₹1,899₹1,899 (63% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B08LHTJTBB fits on ",999M.R.P: ₹1,999₹1,999 (82% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B0C36YRMLQ fits on ",500M.R.P: ₹1,500₹1,500 (80% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '60% Off or more': B0CSWJSC42 fits on ".P: ₹999M.R.P: ₹999₹999 (69% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.128 INFO  [CardChecks] CHECK Laptop Discount '60% Off or more': 12 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:44:37.128 WARN  [CardChecks] Laptop Discount '60% Off or more': do not fit: Dell Renewed Inspiron 15 DC15250 Laptop (Intel Cor | DELL Renewed PRO 15 (2026) AMD Ryzen 5 Quad Core 7 | DELL (Renewed) PRO 15 (2026), Intel (i3 10th Gen)  | Dell Precision 3591 Intel Core Ultra 9 185H vPro E
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '70% Off or more': B0GS2VW9MN "Dell Renewed Inspiron 15 DC15250 Laptop (Intel Cor" best "% off" is 58 ("R.P: ₹1,15,899₹1,15,899 (58% off) Up to 5% back with Amaz"); the card shows: ₹48,600₹48,600 M.R.P: ₹80,000M.R.P: ₹80,000₹80,000 (39% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Tue, 22 DecService: Device SetupAdd to cartGet it faster Price, produc
+2026-12-19 07:44:37.128 INFO  [CardChecks] Discount '70% Off or more': B0HKV7SHG3 "DELL (Renewed) PRO 15 (2026), Intel (i3 10th Gen) " best "% off" is 47 ("00M.R.P: ₹95,000₹95,000 (47% off)Up to 5% back with Amazo"); the card shows: ₹50,000₹50,000 M.R.P: ₹95,000M.R.P: ₹95,000₹95,000 (47% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Tue, 22 DecService: Device SetupAdd to cart
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B0HL3PH59H "DELL Renewed PRO 15 (2026) AMD Ryzen 5 Quad Core 7" best "% off" is 48 ("00M.R.P: ₹95,000₹95,000 (48% off)FREE delivery Tue, 22 De"); the card shows: ₹49,700₹49,700 M.R.P: ₹95,000M.R.P: ₹95,000₹95,000 (48% off)FREE delivery Tue, 22 DecService: Device SetupAdd to cart
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B0CXDXGT1J "Dell Precision 3591 Intel Core Ultra 9 185H vPro E" best "% off" is 46 ("R.P: ₹5,50,000₹5,50,000 (46% off)Add to cart"); the card shows: ₹2,95,999₹2,95,999 M.R.P: ₹5,50,000M.R.P: ₹5,50,000₹5,50,000 (46% off)Add to cart
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B0C376RWQP fits on ",399M.R.P: ₹1,399₹1,399 (86% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B08LHTJTBB fits on ",999M.R.P: ₹1,999₹1,999 (82% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B0CXDN7V9N "STRIFF World Map Extended Gaming Mouse Pad | Desk " prints no "NN% off"; the card shows: ₹239(2 new offers)
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B0C36YRMLQ fits on ",500M.R.P: ₹1,500₹1,500 (80% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B0F8J84FGQ fits on ".P: ₹899M.R.P: ₹899₹899 (83% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B0BSR2N5W9 fits on ".P: ₹399M.R.P: ₹399₹399 (75% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B08WKCTFF3 fits on ",999M.R.P: ₹1,999₹1,999 (77% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B0CG13FJ5M fits on ".P: ₹649M.R.P: ₹649₹649 (70% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B0GH6H7G2C fits on "R.P: ₹2,399₹2,399₹2,399 (76% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B0F6M46LW5 fits on ".P: ₹999M.R.P: ₹999₹999 (80% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B0D4M1VHYN fits on ".P: ₹499M.R.P: ₹499₹499 (78% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.129 INFO  [CardChecks] Discount '70% Off or more': B07MGRKJ2M fits on ",999M.R.P: ₹2,999₹2,999 (71% off)Up to 5% back with Amazo"
+2026-12-19 07:44:37.129 INFO  [CardChecks] CHECK Laptop Discount '70% Off or more': 11 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-19 07:44:37.129 WARN  [CardChecks] Laptop Discount '70% Off or more': do not fit: Dell Renewed Inspiron 15 DC15250 Laptop (Intel Cor | DELL (Renewed) PRO 15 (2026), Intel (i3 10th Gen)  | DELL Renewed PRO 15 (2026) AMD Ryzen 5 Quad Core 7 | Dell Precision 3591 Intel Core Ultra 9 185H vPro E | STRIFF World Map Extended Gaming Mouse Pad | Desk  [the card shows no discount ('NN% off' nowhere in its text)]
+2026-12-19 07:44:37.205 INFO  [Test] Finished 'Laptop: Discount filter, checked on the cards': failed (expected passed) in 44126 ms
+2026-12-19 07:44:37.206 ERROR [Test] Failure: Error: Laptop Discount '50% Off or more': the share that fits must be at least 1. Not fitting: Acer Aspire 3, AMD Ryzen 3-5300U, 8GB RAM/256GB SS | HP Victus, 14th Gen Intel Core i5-14450HX, 6GB RTX | Lenovo IdeaPad Slim 3, Ryzen 3 30, 8GB RAM, 512GB  |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-19 07:44:37.206 ERROR [Test] Failure: Error: Laptop Discount '60% Off or more': the share that fits must be at least 1. Not fitting: Dell Renewed Inspiron 15 DC15250 Laptop (Intel Cor | DELL Renewed PRO 15 (2026) AMD Ryzen 5 Quad Core 7 | DELL (Renewed) PRO 15 (2026), Intel (i3 10th Gen)  | Dell Precision 3591 Intel Core Ultra 9 185H vPro E |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-19 07:44:37.206 ERROR [Test] Failure: Error: Laptop Discount '70% Off or more': the share that fits must be at least 1. Not fitting: Dell Renewed Inspiron 15 DC15250 Laptop (Intel Cor | DELL (Renewed) PRO 15 (2026), Intel (i3 10th Gen)  | DELL Renewed PRO 15 (2026) AMD Ryzen 5 Quad Core 7 | Dell Precision 3591 Intel Core Ultra 9 185H vPro E | STRIFF World Map Extended Gaming Mouse Pad | Desk  [the card shows no discount ('NN% off' nowhere in its text)] |  | expect(received).toBeGreaterThanOrEqual(expected)

@@ -1,0 +1,2441 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: AmazonAll.spec.ts >> Mobile: verifyingGetItByTomorrowFilterFunctionality 
+- Location: tests/AmazonAll.spec.ts:94:6
+
+# Error details
+
+```
+Error: 'Get It by Tomorrow': 1 of 16 judged card(s) do not show a date in [Today | 19 Dec | Tomorrow | 20 Dec]:
+card 10: iQOO Z11x 5G (Eclipse Black, 8GB RAM, 256GB Storage) 4.24.2 out of 5 stars (1.3K) 200+ bought in past monthPrice, product page₹34,999₹34,999 M.R.P: ₹56,999M.R.P: ₹56,999₹56,999 (39% off)FREE delivery Wed, 23 DecAdd to cart
+
+expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - navigation "Shortcuts menu" [ref=f3e3]:
+      - heading "Skip to" [level=2] [ref=f3e4]
+      - list "Skip to" [ref=f3e5]:
+        - listitem [ref=f3e6]:
+          - link "main content" [ref=f3e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+        - listitem [ref=f3e8]:
+          - link "Results" [ref=f3e9] [cursor=pointer]:
+            - /url: .s-asin a:has(h2)
+      - separator [aria-hidden] [ref=f3e10]
+      - heading "Keyboard shortcuts" [level=2] [ref=f3e11]
+      - list "Keyboard shortcuts" [ref=f3e12]:
+        - listitem [ref=f3e13]:
+          - link "Search, alt, forward slash" [ref=f3e14] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f3e15]:
+              - generic [ref=f3e16]: Search
+              - generic [ref=f3e17]:
+                - generic [ref=f3e18]: alt
+                - generic [ref=f3e19]: +
+                - generic [ref=f3e20]: /
+        - listitem [ref=f3e21]:
+          - link "Cart, shift, alt, c" [ref=f3e22] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f3e23]:
+              - generic [ref=f3e24]: Cart
+              - generic [ref=f3e25]:
+                - generic [ref=f3e26]: shift
+                - generic [ref=f3e27]: +
+                - generic [ref=f3e28]: alt
+                - generic [ref=f3e29]: +
+                - generic [ref=f3e30]: C
+        - listitem [ref=f3e31]:
+          - link "Home, shift, alt, h" [ref=f3e32] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f3e33]:
+              - generic [ref=f3e34]: Home
+              - generic [ref=f3e35]:
+                - generic [ref=f3e36]: shift
+                - generic [ref=f3e37]: +
+                - generic [ref=f3e38]: alt
+                - generic [ref=f3e39]: +
+                - generic [ref=f3e40]: H
+        - listitem [ref=f3e41]:
+          - link "Your orders, shift, alt, o" [ref=f3e42] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f3e43]:
+              - generic [ref=f3e44]: Orders
+              - generic [ref=f3e45]:
+                - generic [ref=f3e46]: shift
+                - generic [ref=f3e47]: +
+                - generic [ref=f3e48]: alt
+                - generic [ref=f3e49]: +
+                - generic [ref=f3e50]: O
+        - listitem [ref=f3e51]:
+          - button "Show/hide shortcuts, shift, alt, z" [ref=f3e52] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e53]:
+              - generic [ref=f3e54]: Show/Hide shortcuts
+              - generic [ref=f3e55]:
+                - generic [ref=f3e56]: shift
+                - generic [ref=f3e57]: +
+                - generic [ref=f3e58]: alt
+                - generic [ref=f3e59]: +
+                - generic [ref=f3e60]: Z
+      - generic [ref=f3e61]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=f3e67]:
+      - navigation "Primary" [ref=f3e68]:
+        - generic [ref=f3e69]:
+          - generic [ref=f3e70]:
+            - link "Amazon.in" [ref=f3e72] [cursor=pointer]:
+              - /url: /ref=nav_logo
+              - generic: .in
+            - button "Delivering to Mumbai 400001 Update location" [ref=f3e75] [cursor=pointer]:
+              - generic [ref=f3e77]:
+                - generic [ref=f3e78]: Delivering to Mumbai 400001
+                - generic [ref=f3e79]: Update location
+          - search [ref=f3e82]:
+            - generic [ref=f3e85]:
+              - generic [ref=f3e86]: All
+              - combobox "Select the department you want to search in" [ref=f3e89] [cursor=pointer]:
+                - option "All Categories" [selected]
+                - option "Alexa Skills"
+                - option "Amazon Devices"
+                - option "Amazon Fashion"
+                - option "Amazon Fresh Meat"
+                - option "Amazon Pharmacy"
+                - option "Appliances"
+                - option "Apps & Games"
+                - option "Audible Audiobooks"
+                - option "Baby"
+                - option "Beauty"
+                - option "Books"
+                - option "Car & Motorbike"
+                - option "Clothing & Accessories"
+                - option "Collectibles"
+                - option "Computers & Accessories"
+                - option "Deals"
+                - option "Electronics"
+                - option "Furniture"
+                - option "Garden & Outdoors"
+                - option "Gift Cards"
+                - option "Grocery & Gourmet Foods"
+                - option "Health & Personal Care"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Jewellery"
+                - option "Kindle Store"
+                - option "Luggage & Bags"
+                - option "Luxury Beauty"
+                - option "Movies & TV Shows"
+                - option "MP3 Music"
+                - option "Music"
+                - option "Musical Instruments"
+                - option "Office Products"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Shoes & Handbags"
+                - option "Software"
+                - option "Sports, Fitness & Outdoors"
+                - option "Subscribe & Save"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Under ₹500"
+                - option "Video Games"
+                - option "Watches"
+            - searchbox "Search Amazon.in" [ref=f3e92]: Mobile
+            - generic "Go" [ref=f3e95] [cursor=pointer]:
+              - button "Go" [ref=f3e96]
+          - generic [ref=f3e98]:
+            - generic [ref=f3e99]:
+              - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=f3e100] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+                - generic [ref=f3e103]:
+                  - img "India" [ref=f3e104]
+                  - generic [ref=f3e105]: EN
+              - button "Expand to Change Language or Country" [ref=f3e106] [cursor=pointer]
+            - generic [ref=f3e107]:
+              - link "Hello, sign in Account & Lists" [ref=f3e108] [cursor=pointer]:
+                - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%3Fk%3DMobile%26crid%3D10AZSOYCWLO4V%26sprefix%3Dmobile%252Caps%252C240%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=f3e109]: Hello, sign in
+                - generic [ref=f3e111]: Account & Lists
+              - button "Expand Account and Lists" [ref=f3e112] [cursor=pointer]
+            - link "Returns & Orders" [ref=f3e113] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=f3e114]: Returns
+              - generic [ref=f3e115]: "& Orders"
+            - link "0 items in cart" [ref=f3e116] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [aria-hidden] [ref=f3e118]: "0"
+              - generic [aria-hidden] [ref=f3e121]: Cart
+        - generic [ref=f3e122]:
+          - button "Open All Categories Menu" [ref=f3e124] [cursor=pointer]:
+            - generic [ref=f3e126]: All
+          - list [ref=f3e130]:
+            - listitem [ref=f3e131]:
+              - link "Amazon Pay" [ref=f3e133] [cursor=pointer]:
+                - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+            - listitem [ref=f3e134]:
+              - link "Mobiles" [ref=f3e136] [cursor=pointer]:
+                - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+            - listitem [ref=f3e137]:
+              - link "Today's Deals" [ref=f3e139] [cursor=pointer]:
+                - /url: /deals?ref_=nav_cs_gb
+            - listitem [ref=f3e140]:
+              - link "Coupons" [ref=f3e142] [cursor=pointer]:
+                - /url: /coupons?ref_=nav_cs_coupons
+            - listitem [ref=f3e143]:
+              - link "Flights" [ref=f3e145] [cursor=pointer]:
+                - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+            - listitem [ref=f3e146]:
+              - link "Customer Service" [ref=f3e148] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+            - listitem [ref=f3e149]:
+              - link "Bestsellers" [ref=f3e151] [cursor=pointer]:
+                - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+            - listitem [ref=f3e152]:
+              - link "Audible" [ref=f3e154] [cursor=pointer]:
+                - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+            - listitem [ref=f3e155]:
+              - link "New Releases" [ref=f3e157] [cursor=pointer]:
+                - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+            - listitem [ref=f3e158]:
+              - link "Fashion" [ref=f3e160] [cursor=pointer]:
+                - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+            - listitem [ref=f3e161]:
+              - link "Electronics" [ref=f3e163] [cursor=pointer]:
+                - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+            - listitem [ref=f3e164]:
+              - link "Computers" [ref=f3e166] [cursor=pointer]:
+                - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+            - listitem [ref=f3e167]:
+              - link "Books" [ref=f3e169] [cursor=pointer]:
+                - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+            - listitem [ref=f3e170]:
+              - link "Car & Motorbike" [ref=f3e172] [cursor=pointer]:
+                - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+            - listitem [ref=f3e173]:
+              - link "Gift Cards" [ref=f3e175] [cursor=pointer]:
+                - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+            - listitem [ref=f3e176]:
+              - link "Sports, Fitness & Outdoors" [ref=f3e178] [cursor=pointer]:
+                - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+            - listitem [ref=f3e179]:
+              - link "Fresh Meat" [ref=f3e181] [cursor=pointer]:
+                - /url: /freshmeat?ref_=nav_cs_fm
+            - listitem [ref=f3e182]:
+              - link "Grocery & Gourmet Foods" [ref=f3e184] [cursor=pointer]:
+                - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+            - listitem [ref=f3e185]:
+              - link "Home & Kitchen" [ref=f3e187] [cursor=pointer]:
+                - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+            - listitem [ref=f3e188]:
+              - link "Video Games" [ref=f3e190] [cursor=pointer]:
+                - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+            - listitem [ref=f3e191]:
+              - link "Baby" [ref=f3e193] [cursor=pointer]:
+                - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+            - listitem [ref=f3e194]:
+              - link "Toys & Games" [ref=f3e196] [cursor=pointer]:
+                - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+            - listitem [ref=f3e197]:
+              - link "Pet Supplies" [ref=f3e199] [cursor=pointer]:
+                - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+            - listitem [ref=f3e200]:
+              - link "Custom Products" [ref=f3e202] [cursor=pointer]:
+                - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+            - listitem [ref=f3e203]:
+              - link "Home Improvement" [ref=f3e205] [cursor=pointer]:
+                - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+            - listitem [ref=f3e206]:
+              - link "Subscribe & Save" [ref=f3e208] [cursor=pointer]:
+                - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+            - listitem [ref=f3e209]:
+              - link "Beauty & Personal Care" [ref=f3e211] [cursor=pointer]:
+                - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+            - listitem [ref=f3e212]:
+              - generic [ref=f3e213]:
+                - link "Prime" [ref=f3e214] [cursor=pointer]:
+                  - /url: /prime?ref_=nav_cs_primelink_nonmember
+                - button "Prime Details" [ref=f3e215] [cursor=pointer]
+            - listitem [ref=f3e216]:
+              - link "AmazonBasics" [ref=f3e218] [cursor=pointer]:
+                - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+            - listitem [ref=f3e219]:
+              - link "Health, Household & Personal Care" [ref=f3e221] [cursor=pointer]:
+                - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+        - dialog [ref=f3e224]
+    - generic [ref=f3e226]:
+      - heading [level=1] [ref=f3e229]:
+        - generic [ref=f3e230]:
+          - heading "1-16 of over 2,000 results for \"Mobile\"" [level=2] [ref=f3e235]
+          - generic [ref=f3e240]:
+            - generic [aria-hidden] [ref=f3e241]: "Sort by:"
+            - combobox "Sort by:" [ref=f3e242]:
+              - option "Featured" [selected]
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low"'
+              - option "Avg. Customer Review"
+              - option "Newest Arrivals"
+              - option "Best Sellers"
+            - generic [aria-hidden] [ref=f3e245] [cursor=pointer]: Sort by:Featured
+      - generic [ref=f3e247]:
+        - generic [ref=f3e249]:
+          - generic [ref=f3e251]:
+            - generic [ref=f3e256]:
+              - img [ref=f3e259]:
+                - link [ref=f3e261] [cursor=pointer]:
+                  - /url: /b?node=20930687031&pd_rd_w=q3Yv2&content-id=amzn1.sym.43091410-d575-4fbd-b925-7b77ab325e30:amzn1.sym.43091410-d575-4fbd-b925-7b77ab325e30&pf_rd_p=43091410-d575-4fbd-b925-7b77ab325e30&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=m3odp&pd_rd_r=fac86dc3-108a-4b02-b2a8-1400d896bd43&qid=1797666252&ref_=sxts_spks_0_0_43091410-d575-4fbd-b925-7b77ab325e30
+                  - img "Mobile Insider by amazon.in | Exclusive content partner Digit.in" [ref=f3e262]
+              - generic [ref=f3e264]:
+                - link "Mobile Insider by amazon.in | Exclusive content partner Digit.in Latest tech news, expert reviews, exciting contests and more" [ref=f3e265] [cursor=pointer]:
+                  - /url: /b?node=20930687031&pd_rd_w=q3Yv2&content-id=amzn1.sym.43091410-d575-4fbd-b925-7b77ab325e30:amzn1.sym.43091410-d575-4fbd-b925-7b77ab325e30&pf_rd_p=43091410-d575-4fbd-b925-7b77ab325e30&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=m3odp&pd_rd_r=fac86dc3-108a-4b02-b2a8-1400d896bd43&qid=1797666252&ref_=sxts_spks_0_0_43091410-d575-4fbd-b925-7b77ab325e30
+                  - generic [ref=f3e266]: Mobile Insider by amazon.in | Exclusive content partner Digit.in
+                  - generic [ref=f3e267]: Latest tech news, expert reviews, exciting contests and more
+                - list
+            - generic [ref=f3e269]:
+              - generic [ref=f3e272]:
+                - heading "Results" [level=2] [ref=f3e273]
+                - generic [ref=f3e274]: Check each product page for other buying options.
+              - generic:
+                - list:
+                  - listitem [ref=f3e275]:
+                    - generic [ref=f3e281]:
+                      - link [aria-hidden] [ref=f3e287] [cursor=pointer]:
+                        - /url: /Massive-Segments-MediaTek-Dimensity-Charging/dp/B0G2B1S4YL/ref=sr_1_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-1
+                      - generic [ref=f3e292]:
+                        - link [ref=f3e294] [cursor=pointer]:
+                          - /url: /Massive-Segments-MediaTek-Dimensity-Charging/dp/B0G2B1S4YL/ref=sr_1_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-1
+                          - heading "Redmi 15C 5G Prime Edition (Dusk Purple, 4GB + 128GB) | Massive 6000mAh Battery | Segment's Largest 17.53cm Display Up to 120Hz | MediaTek Dimensity 6300 | 33W Fast Charging | 50MP AI Dual Camera" [level=2] [ref=f3e295]
+                        - generic [ref=f3e296]:
+                          - generic [ref=f3e297]:
+                            - text: "3.4"
+                            - button "3.4 out of 5 stars, rating details" [ref=f3e299] [cursor=pointer]:
+                              - generic [ref=f3e301]: 3.4 out of 5 stars
+                            - link "1,191 ratings" [ref=f3e303] [cursor=pointer]:
+                              - /url: /Massive-Segments-MediaTek-Dimensity-Charging/dp/B0G2B1S4YL/ref=sr_1_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-1#customerReviews
+                              - text: (1.1K)
+                          - generic [ref=f3e304]: 4K+ bought in past month
+                        - generic [ref=f3e307]:
+                          - generic [ref=f3e308]:
+                            - generic [ref=f3e310]:
+                              - generic [ref=f3e311]: Price, product page
+                              - 'link "₹16,499 M.R.P: ₹26,999 M.R.P: ₹26,999" [ref=f3e312] [cursor=pointer]':
+                                - /url: /Massive-Segments-MediaTek-Dimensity-Charging/dp/B0G2B1S4YL/ref=sr_1_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-1
+                                - generic [ref=f3e313]:
+                                  - generic [ref=f3e314]: ₹16,499
+                                  - generic [aria-hidden] [ref=f3e315]: ₹16,499
+                                - generic [ref=f3e316]: "M.R.P: ₹26,999"
+                                - generic [ref=f3e317]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e318]:
+                                    - generic [ref=f3e319]: ₹26,999
+                                    - text: ₹26,999
+                              - text: (39% off)
+                            - generic [ref=f3e323]:
+                              - generic [ref=f3e324]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e325]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e328]:
+                            - generic [ref=f3e329]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e331]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e346] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e347]
+                            - generic [aria-hidden] [ref=f3e348]: Add to cart
+                          - group "colours available" [ref=f3e350]:
+                            - list [ref=f3e351]:
+                              - generic [ref=f3e352]:
+                                - listitem:
+                                  - link "Dusk Purple":
+                                    - /url: /Massive-Segments-MediaTek-Dimensity-Charging/dp/B0G2B1S4YL/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-1
+                                    - generic [ref=f3e353] [cursor=pointer]
+                              - generic [ref=f3e355]:
+                                - listitem:
+                                  - link "Midnight Black":
+                                    - /url: /Massive-Segments-MediaTek-Dimensity-Charging/dp/B0G2B4JX1F/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-1
+                                    - generic [ref=f3e356] [cursor=pointer]
+                              - generic [ref=f3e358]:
+                                - listitem:
+                                  - link "Moonlight Blue":
+                                    - /url: /Massive-Segments-MediaTek-Dimensity-Charging/dp/B0G2B39291/ref=cs_sr_dp_3?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-1
+                                    - generic [ref=f3e359] [cursor=pointer]
+                  - listitem [ref=f3e363]:
+                    - generic [ref=f3e369]:
+                      - link [aria-hidden] [ref=f3e375] [cursor=pointer]:
+                        - /url: /Motorola-Nautical-6-67-inch-Dimensity-Charging/dp/B0H2WY8H5C/ref=sr_1_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-2
+                      - generic [ref=f3e380]:
+                        - link [ref=f3e382] [cursor=pointer]:
+                          - /url: /Motorola-Nautical-6-67-inch-Dimensity-Charging/dp/B0H2WY8H5C/ref=sr_1_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-2
+                          - heading "Motorola Moto g37 Power 5G (Pantone Nautical Blue, 128GB Storage, 4GB RAM) | 6.67-inch HD+ 120Hz Display | Dimensity 6400 | 50MP Camera | 7000mAh Battery | 30W Charging" [level=2] [ref=f3e383]
+                        - generic [ref=f3e384]:
+                          - generic [ref=f3e385]:
+                            - text: "3.7"
+                            - button "3.7 out of 5 stars, rating details" [ref=f3e387] [cursor=pointer]:
+                              - generic [ref=f3e389]: 3.7 out of 5 stars
+                            - link "254 ratings" [ref=f3e391] [cursor=pointer]:
+                              - /url: /Motorola-Nautical-6-67-inch-Dimensity-Charging/dp/B0H2WY8H5C/ref=sr_1_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-2#customerReviews
+                              - text: (254)
+                          - generic [ref=f3e392]: 3K+ bought in past month
+                        - generic [ref=f3e395]:
+                          - generic [ref=f3e396]:
+                            - generic [ref=f3e398]:
+                              - generic [ref=f3e399]: Price, product page
+                              - 'link "₹16,720 M.R.P: ₹30,499 M.R.P: ₹30,499" [ref=f3e400] [cursor=pointer]':
+                                - /url: /Motorola-Nautical-6-67-inch-Dimensity-Charging/dp/B0H2WY8H5C/ref=sr_1_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-2
+                                - generic [ref=f3e401]:
+                                  - generic [ref=f3e402]: ₹16,720
+                                  - generic [aria-hidden] [ref=f3e403]: ₹16,720
+                                - generic [ref=f3e404]: "M.R.P: ₹30,499"
+                                - generic [ref=f3e405]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e406]:
+                                    - generic [ref=f3e407]: ₹30,499
+                                    - text: ₹30,499
+                              - text: (45% off)
+                            - generic [ref=f3e411]:
+                              - generic [ref=f3e412]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e413]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e416]:
+                            - generic [ref=f3e417]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e419]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e434] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e435]
+                            - generic [aria-hidden] [ref=f3e436]: Add to cart
+                  - listitem [ref=f3e439]:
+                    - generic [ref=f3e445]:
+                      - generic [ref=f3e447]:
+                        - group "Best sellerin Smartphones" [ref=f3e453]:
+                          - generic "Best seller" [ref=f3e455]
+                        - link [aria-hidden] [ref=f3e459] [cursor=pointer]:
+                          - /url: /OnePlus-36-Months-Smoothness-Military-Grade-Durability/dp/B0H7SB1JH7/ref=sr_1_3?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-3
+                      - generic [ref=f3e464]:
+                        - link [ref=f3e466] [cursor=pointer]:
+                          - /url: /OnePlus-36-Months-Smoothness-Military-Grade-Durability/dp/B0H7SB1JH7/ref=sr_1_3?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-3
+                          - heading "OnePlus N6x | 4GB+64GB | Burgundy Red | 7000mAh Battery | Power for Days | 36-Months Smoothness | Smooth 120Hz Display | Largest 5300mm2 Cooling System | Military-Grade Durability" [level=2] [ref=f3e467]
+                        - generic [ref=f3e468]:
+                          - generic [ref=f3e469]:
+                            - text: "3.7"
+                            - button "3.7 out of 5 stars, rating details" [ref=f3e471] [cursor=pointer]:
+                              - generic [ref=f3e473]: 3.7 out of 5 stars
+                            - link "291 ratings" [ref=f3e475] [cursor=pointer]:
+                              - /url: /OnePlus-36-Months-Smoothness-Military-Grade-Durability/dp/B0H7SB1JH7/ref=sr_1_3?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-3#customerReviews
+                              - text: (291)
+                          - generic [ref=f3e476]: 2K+ bought in past month
+                        - generic [ref=f3e479]:
+                          - generic [ref=f3e480]:
+                            - link "Limited time deal" [ref=f3e482] [cursor=pointer]:
+                              - /url: /deals
+                            - generic [ref=f3e488]:
+                              - generic [ref=f3e489]: Price, product page
+                              - 'link "₹18,497 M.R.P: ₹26,999 M.R.P: ₹26,999" [ref=f3e490] [cursor=pointer]':
+                                - /url: /OnePlus-36-Months-Smoothness-Military-Grade-Durability/dp/B0H7SB1JH7/ref=sr_1_3?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-3
+                                - generic [ref=f3e491]:
+                                  - generic [ref=f3e492]: ₹18,497
+                                  - generic [aria-hidden] [ref=f3e493]: ₹18,497
+                                - generic [ref=f3e494]: "M.R.P: ₹26,999"
+                                - generic [ref=f3e495]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e496]:
+                                    - generic [ref=f3e497]: ₹26,999
+                                    - text: ₹26,999
+                              - text: (31% off)
+                            - generic [ref=f3e501]:
+                              - generic [ref=f3e502]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e503]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e506]:
+                            - generic [ref=f3e507]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e509]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e524] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e525]
+                            - generic [aria-hidden] [ref=f3e526]: Add to cart
+                          - group "colours available" [ref=f3e528]:
+                            - list [ref=f3e529]:
+                              - generic [ref=f3e530]:
+                                - listitem:
+                                  - link "Burgundy Red":
+                                    - /url: /OnePlus-36-Months-Smoothness-Military-Grade-Durability/dp/B0H7SB1JH7/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-3
+                                    - generic [ref=f3e531] [cursor=pointer]
+                              - generic [ref=f3e533]:
+                                - listitem:
+                                  - link "Ice Blue":
+                                    - /url: /OnePlus-36-Months-Smoothness-Military-Grade-Durability/dp/B0H7S8V4WC/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-3
+                                    - generic [ref=f3e534] [cursor=pointer]
+                  - listitem [ref=f3e538]:
+                    - generic [ref=f3e544]:
+                      - generic [ref=f3e546]:
+                        - generic "Amazon's Choice" [ref=f3e549]:
+                          - group "Amazon's Choice for \"Mobile\"" [ref=f3e552]:
+                            - generic [ref=f3e554]: Amazon's Choice
+                        - link [aria-hidden] [ref=f3e558] [cursor=pointer]:
+                          - /url: /iQOO-Lite-Midnight-Blue-Storage/dp/B07WYJVMY6/ref=sr_1_4?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-4
+                      - generic [ref=f3e563]:
+                        - link [ref=f3e565] [cursor=pointer]:
+                          - /url: /iQOO-Lite-Midnight-Blue-Storage/dp/B07WYJVMY6/ref=sr_1_4?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-4
+                          - heading "iQOO Z11 Lite 44W 5G (Midnight Blue, 4GB RAM, 64GB Storage)" [level=2] [ref=f3e566]
+                        - generic [ref=f3e567]:
+                          - generic [ref=f3e568]:
+                            - text: "4.1"
+                            - button "4.1 out of 5 stars, rating details" [ref=f3e570] [cursor=pointer]:
+                              - generic [ref=f3e572]: 4.1 out of 5 stars
+                            - link "389 ratings" [ref=f3e574] [cursor=pointer]:
+                              - /url: /iQOO-Lite-Midnight-Blue-Storage/dp/B07WYJVMY6/ref=sr_1_4?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-4#customerReviews
+                              - text: (389)
+                          - generic [ref=f3e575]: 1K+ bought in past month
+                        - generic [ref=f3e578]:
+                          - generic [ref=f3e581]:
+                            - generic [ref=f3e582]: Price, product page
+                            - 'link "₹17,499 M.R.P: ₹30,999 M.R.P: ₹30,999" [ref=f3e583] [cursor=pointer]':
+                              - /url: /iQOO-Lite-Midnight-Blue-Storage/dp/B07WYJVMY6/ref=sr_1_4?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-4
+                              - generic [ref=f3e584]:
+                                - generic [ref=f3e585]: ₹17,499
+                                - generic [aria-hidden] [ref=f3e586]: ₹17,499
+                              - generic [ref=f3e587]: "M.R.P: ₹30,999"
+                              - generic [ref=f3e588]:
+                                - text: "M.R.P:"
+                                - generic [ref=f3e589]:
+                                  - generic [ref=f3e590]: ₹30,999
+                                  - text: ₹30,999
+                            - text: (44% off)
+                          - generic [ref=f3e593]:
+                            - generic [ref=f3e594]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e596]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e611] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e612]
+                            - generic [aria-hidden] [ref=f3e613]: Add to cart
+                          - group "colours available" [ref=f3e615]:
+                            - list [ref=f3e616]:
+                              - generic [ref=f3e617]:
+                                - listitem:
+                                  - link "Midnight Blue":
+                                    - /url: /iQOO-Lite-Midnight-Blue-Storage/dp/B07WYJVMY6/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-4
+                                    - generic [ref=f3e618] [cursor=pointer]
+                              - generic [ref=f3e620]:
+                                - listitem:
+                                  - link "Solar Flame":
+                                    - /url: /iQOO-Lite-Midnight-Blue-Storage/dp/B07WYMJPVS/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-4
+                                    - generic [ref=f3e621] [cursor=pointer]
+                  - listitem [ref=f3e625]:
+                    - generic [ref=f3e631]:
+                      - link [aria-hidden] [ref=f3e637] [cursor=pointer]:
+                        - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYF57G9/ref=sr_1_5?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-5
+                      - generic [ref=f3e642]:
+                        - link [ref=f3e644] [cursor=pointer]:
+                          - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYF57G9/ref=sr_1_5?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-5
+                          - heading "OnePlus Nord CE6 Lite | 8GB+256GB | Vivid Mint | Segment's Fastest Dimensity 7400 Apex Processor | 7000mAh Battery | Segment's Highest 144Hz Refresh Rate | 50MP Main Camera, 4K Video Recording" [level=2] [ref=f3e645]
+                        - generic [ref=f3e646]:
+                          - generic [ref=f3e647]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=f3e649] [cursor=pointer]:
+                              - generic [ref=f3e651]: 4.3 out of 5 stars
+                            - link "1,188 ratings" [ref=f3e653] [cursor=pointer]:
+                              - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYF57G9/ref=sr_1_5?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-5#customerReviews
+                              - text: (1.1K)
+                          - generic [ref=f3e654]: 1K+ bought in past month
+                        - generic [ref=f3e657]:
+                          - generic [ref=f3e658]:
+                            - link "Limited time deal" [ref=f3e660] [cursor=pointer]:
+                              - /url: /deals
+                            - generic [ref=f3e666]:
+                              - generic [ref=f3e667]: Price, product page
+                              - 'link "₹33,997 M.R.P: ₹36,999 M.R.P: ₹36,999" [ref=f3e668] [cursor=pointer]':
+                                - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYF57G9/ref=sr_1_5?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-5
+                                - generic [ref=f3e669]:
+                                  - generic [ref=f3e670]: ₹33,997
+                                  - generic [aria-hidden] [ref=f3e671]: ₹33,997
+                                - generic [ref=f3e672]: "M.R.P: ₹36,999"
+                                - generic [ref=f3e673]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e674]:
+                                    - generic [ref=f3e675]: ₹36,999
+                                    - text: ₹36,999
+                              - text: (8% off)
+                            - generic [ref=f3e679]:
+                              - generic [ref=f3e680]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e681]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e684]:
+                            - generic [ref=f3e685]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e687]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e702] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e703]
+                            - generic [aria-hidden] [ref=f3e704]: Add to cart
+                          - group "colours available" [ref=f3e706]:
+                            - list [ref=f3e707]:
+                              - generic [ref=f3e708]:
+                                - listitem:
+                                  - link "Vivid Mint":
+                                    - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYF57G9/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-5
+                                    - generic [ref=f3e709] [cursor=pointer]
+                              - generic [ref=f3e711]:
+                                - listitem:
+                                  - link "Hyper Black":
+                                    - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYFM7QZ/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-5
+                                    - generic [ref=f3e712] [cursor=pointer]
+                  - listitem [ref=f3e716]:
+                    - generic [ref=f3e722]:
+                      - link [aria-hidden] [ref=f3e728] [cursor=pointer]:
+                        - /url: /Lava-Storage-Display-Fingerprint-Phone-Cover/dp/B0HDPBG7R1/ref=sr_1_6?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-6
+                      - generic [ref=f3e733]:
+                        - link [ref=f3e735] [cursor=pointer]:
+                          - /url: /Lava-Storage-Display-Fingerprint-Phone-Cover/dp/B0HDPBG7R1/ref=sr_1_6?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-6
+                          - heading "Lava Bold N4 Lite (Ghost Silver, 3GB RAM, 32GB Storage) | 6.56\" qHD Display | 8MP Rear Camera | 5000 mAh Battery | Free Service @ Home | Fingerprint Reader | Charger & Phone-Cover in Box" [level=2] [ref=f3e736]
+                        - generic [ref=f3e737]:
+                          - generic [ref=f3e738]:
+                            - text: "3.7"
+                            - button "3.7 out of 5 stars, rating details" [ref=f3e740] [cursor=pointer]:
+                              - generic [ref=f3e742]: 3.7 out of 5 stars
+                            - link "293 ratings" [ref=f3e744] [cursor=pointer]:
+                              - /url: /Lava-Storage-Display-Fingerprint-Phone-Cover/dp/B0HDPBG7R1/ref=sr_1_6?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-6#customerReviews
+                              - text: (293)
+                          - generic [ref=f3e745]: 2K+ bought in past month
+                        - generic [ref=f3e748]:
+                          - generic [ref=f3e749]:
+                            - generic [ref=f3e751]:
+                              - generic [ref=f3e752]: Price, product page
+                              - 'link "₹8,299 M.R.P: ₹9,999 M.R.P: ₹9,999" [ref=f3e753] [cursor=pointer]':
+                                - /url: /Lava-Storage-Display-Fingerprint-Phone-Cover/dp/B0HDPBG7R1/ref=sr_1_6?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-6
+                                - generic [ref=f3e754]:
+                                  - generic [ref=f3e755]: ₹8,299
+                                  - generic [aria-hidden] [ref=f3e756]: ₹8,299
+                                - generic [ref=f3e757]: "M.R.P: ₹9,999"
+                                - generic [ref=f3e758]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e759]:
+                                    - generic [ref=f3e760]: ₹9,999
+                                    - text: ₹9,999
+                              - text: (17% off)
+                            - generic [ref=f3e764]:
+                              - generic [ref=f3e765]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e766]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e769]:
+                            - generic [ref=f3e770]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e772]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e787] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e788]
+                            - generic [aria-hidden] [ref=f3e789]: Add to cart
+                          - group "colours available" [ref=f3e791]:
+                            - list [ref=f3e792]:
+                              - generic [ref=f3e793]:
+                                - listitem:
+                                  - link "Ghost Silver":
+                                    - /url: /Lava-Storage-Display-Fingerprint-Phone-Cover/dp/B0HDPBG7R1/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-6
+                                    - generic [ref=f3e794] [cursor=pointer]
+                              - generic [ref=f3e796]:
+                                - listitem:
+                                  - link "Empire Gold":
+                                    - /url: /Lava-Storage-Display-Fingerprint-Phone-Cover/dp/B0HDPDGKJ4/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-6
+                                    - generic [ref=f3e797] [cursor=pointer]
+                  - listitem [ref=f3e801]:
+                    - generic [ref=f3e807]:
+                      - link [aria-hidden] [ref=f3e813] [cursor=pointer]:
+                        - /url: /iQOO-Charging-Dimensity-OriginOS-Creation/dp/B0H1X65XCL/ref=sr_1_7?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-7
+                      - generic [ref=f3e818]:
+                        - link [ref=f3e820] [cursor=pointer]:
+                          - /url: /iQOO-Charging-Dimensity-OriginOS-Creation/dp/B0H1X65XCL/ref=sr_1_7?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-7
+                          - heading "iQOO Z11 Lite 44W 5G (Solar Flame, 6GB RAM, 256GB Storage) | 6500mAh Battery with 44W Fast Charging* | Dimensity 6300 with 579k+ AnTuTu Score* | OriginOS 6.0 with AI Creation* & Private Space*" [level=2] [ref=f3e821]
+                        - generic [ref=f3e822]:
+                          - generic [ref=f3e823]:
+                            - text: "4.0"
+                            - button "4.0 out of 5 stars, rating details" [ref=f3e825] [cursor=pointer]:
+                              - generic [ref=f3e827]: 4.0 out of 5 stars
+                            - link "288 ratings" [ref=f3e829] [cursor=pointer]:
+                              - /url: /iQOO-Charging-Dimensity-OriginOS-Creation/dp/B0H1X65XCL/ref=sr_1_7?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-7#customerReviews
+                              - text: (288)
+                          - generic [ref=f3e830]: 400+ bought in past month
+                        - generic [ref=f3e833]:
+                          - generic [ref=f3e836]:
+                            - generic [ref=f3e837]: Price, product page
+                            - 'link "₹26,499 M.R.P: ₹42,499 M.R.P: ₹42,499" [ref=f3e838] [cursor=pointer]':
+                              - /url: /iQOO-Charging-Dimensity-OriginOS-Creation/dp/B0H1X65XCL/ref=sr_1_7?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-7
+                              - generic [ref=f3e839]:
+                                - generic [ref=f3e840]: ₹26,499
+                                - generic [aria-hidden] [ref=f3e841]: ₹26,499
+                              - generic [ref=f3e842]: "M.R.P: ₹42,499"
+                              - generic [ref=f3e843]:
+                                - text: "M.R.P:"
+                                - generic [ref=f3e844]:
+                                  - generic [ref=f3e845]: ₹42,499
+                                  - text: ₹42,499
+                            - text: (38% off)
+                          - generic [ref=f3e848]:
+                            - generic [ref=f3e849]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e851]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e866] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e867]
+                            - generic [aria-hidden] [ref=f3e868]: Add to cart
+                          - group "colours available" [ref=f3e870]:
+                            - list [ref=f3e871]:
+                              - generic [ref=f3e872]:
+                                - listitem:
+                                  - link "Solar Flame":
+                                    - /url: /iQOO-Charging-Dimensity-OriginOS-Creation/dp/B0H1X65XCL/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-7
+                                    - generic [ref=f3e873] [cursor=pointer]
+                              - generic [ref=f3e875]:
+                                - listitem:
+                                  - link "Midnight Blue":
+                                    - /url: /iQOO-Charging-Dimensity-OriginOS-Creation/dp/B0H1X19T3Y/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-7
+                                    - generic [ref=f3e876] [cursor=pointer]
+                  - listitem [ref=f3e880]:
+                    - generic [ref=f3e886]:
+                      - link [aria-hidden] [ref=f3e892] [cursor=pointer]:
+                        - /url: /OnePlus-Midnight-Smoothness-Military-Grade-Durability/dp/B0H3LB843J/ref=sr_1_8?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-8
+                      - generic [ref=f3e897]:
+                        - link [ref=f3e899] [cursor=pointer]:
+                          - /url: /OnePlus-Midnight-Smoothness-Military-Grade-Durability/dp/B0H3LB843J/ref=sr_1_8?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-8
+                          - heading "OnePlus N6 | 4GB+128GB | Midnight Green | Segment's Biggest 8000mAh Battery | Segment's Fastest 45W Charging | 48-Month Smoothness | Smooth 120Hz Display | 50MP Camera | Military-Grade Durability" [level=2] [ref=f3e900]
+                        - generic [ref=f3e901]:
+                          - generic [ref=f3e902]:
+                            - text: "3.7"
+                            - button "3.7 out of 5 stars, rating details" [ref=f3e904] [cursor=pointer]:
+                              - generic [ref=f3e906]: 3.7 out of 5 stars
+                            - link "866 ratings" [ref=f3e908] [cursor=pointer]:
+                              - /url: /OnePlus-Midnight-Smoothness-Military-Grade-Durability/dp/B0H3LB843J/ref=sr_1_8?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-8#customerReviews
+                              - text: (866)
+                          - generic [ref=f3e909]: 1K+ bought in past month
+                        - generic [ref=f3e912]:
+                          - generic [ref=f3e913]:
+                            - link "Limited time deal" [ref=f3e915] [cursor=pointer]:
+                              - /url: /deals
+                            - generic [ref=f3e921]:
+                              - generic [ref=f3e922]: Price, product page
+                              - 'link "₹23,997 M.R.P: ₹30,999 M.R.P: ₹30,999" [ref=f3e923] [cursor=pointer]':
+                                - /url: /OnePlus-Midnight-Smoothness-Military-Grade-Durability/dp/B0H3LB843J/ref=sr_1_8?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-8
+                                - generic [ref=f3e924]:
+                                  - generic [ref=f3e925]: ₹23,997
+                                  - generic [aria-hidden] [ref=f3e926]: ₹23,997
+                                - generic [ref=f3e927]: "M.R.P: ₹30,999"
+                                - generic [ref=f3e928]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e929]:
+                                    - generic [ref=f3e930]: ₹30,999
+                                    - text: ₹30,999
+                              - text: (23% off)
+                            - generic [ref=f3e934]:
+                              - generic [ref=f3e935]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e936]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e939]:
+                            - generic [ref=f3e940]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e942]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e957] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e958]
+                            - generic [aria-hidden] [ref=f3e959]: Add to cart
+                          - group "colours available" [ref=f3e961]:
+                            - list [ref=f3e962]:
+                              - generic [ref=f3e963]:
+                                - listitem:
+                                  - link "Midnight Green":
+                                    - /url: /OnePlus-Midnight-Smoothness-Military-Grade-Durability/dp/B0H3LB843J/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-8
+                                    - generic [ref=f3e964] [cursor=pointer]
+                              - generic [ref=f3e966]:
+                                - listitem:
+                                  - link "Fresh Mint":
+                                    - /url: /OnePlus-Midnight-Smoothness-Military-Grade-Durability/dp/B0H3LBSGF8/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-8
+                                    - generic [ref=f3e967] [cursor=pointer]
+                  - listitem [ref=f3e971]:
+                    - generic [ref=f3e977]:
+                      - link [aria-hidden] [ref=f3e983] [cursor=pointer]:
+                        - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYGLNH7/ref=sr_1_9?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-9
+                      - generic [ref=f3e988]:
+                        - link [ref=f3e990] [cursor=pointer]:
+                          - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYGLNH7/ref=sr_1_9?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-9
+                          - heading "OnePlus Nord CE6 Lite | 8GB+128GB | Vivid Mint | Segment's Fastest Dimensity 7400 Apex Processor | 7000mAh Battery | Segment's Highest 144Hz Refresh Rate | 50MP Main Camera, 4K Video Recording" [level=2] [ref=f3e991]
+                        - generic [ref=f3e992]:
+                          - generic [ref=f3e993]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=f3e995] [cursor=pointer]:
+                              - generic [ref=f3e997]: 4.3 out of 5 stars
+                            - link "1,883 ratings" [ref=f3e999] [cursor=pointer]:
+                              - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYGLNH7/ref=sr_1_9?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-9#customerReviews
+                              - text: (1.8K)
+                          - generic [ref=f3e1000]: 500+ bought in past month
+                        - generic [ref=f3e1003]:
+                          - generic [ref=f3e1004]:
+                            - generic [ref=f3e1006]:
+                              - generic [ref=f3e1007]: Price, product page
+                              - 'link "₹30,997 M.R.P: ₹33,999 M.R.P: ₹33,999" [ref=f3e1008] [cursor=pointer]':
+                                - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYGLNH7/ref=sr_1_9?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-9
+                                - generic [ref=f3e1009]:
+                                  - generic [ref=f3e1010]: ₹30,997
+                                  - generic [aria-hidden] [ref=f3e1011]: ₹30,997
+                                - generic [ref=f3e1012]: "M.R.P: ₹33,999"
+                                - generic [ref=f3e1013]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e1014]:
+                                    - generic [ref=f3e1015]: ₹33,999
+                                    - text: ₹33,999
+                              - text: (9% off)
+                            - generic [ref=f3e1019]:
+                              - generic [ref=f3e1020]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1021]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1024]:
+                            - generic [ref=f3e1025]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e1027]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e1042] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1043]
+                            - generic [aria-hidden] [ref=f3e1044]: Add to cart
+                          - group "colours available" [ref=f3e1046]:
+                            - list [ref=f3e1047]:
+                              - generic [ref=f3e1048]:
+                                - listitem:
+                                  - link "Vivid Mint":
+                                    - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYGLNH7/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-9
+                                    - generic [ref=f3e1049] [cursor=pointer]
+                              - generic [ref=f3e1051]:
+                                - listitem:
+                                  - link "Hyper Black":
+                                    - /url: /OnePlus-Segments-Dimensity-Processor-Recording/dp/B0GVYXPZBS/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-9
+                                    - generic [ref=f3e1052] [cursor=pointer]
+                  - listitem [ref=f3e1056]:
+                    - generic [ref=f3e1062]:
+                      - link [aria-hidden] [ref=f3e1068] [cursor=pointer]:
+                        - /url: /iQOO-Eclipse-Black-256GB-Storage/dp/B07WXRR2VH/ref=sr_1_10?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-10
+                      - generic [ref=f3e1073]:
+                        - link [ref=f3e1075] [cursor=pointer]:
+                          - /url: /iQOO-Eclipse-Black-256GB-Storage/dp/B07WXRR2VH/ref=sr_1_10?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-10
+                          - heading "iQOO Z11x 5G (Eclipse Black, 8GB RAM, 256GB Storage)" [level=2] [ref=f3e1076]
+                        - generic [ref=f3e1077]:
+                          - generic [ref=f3e1078]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=f3e1080] [cursor=pointer]:
+                              - generic [ref=f3e1082]: 4.2 out of 5 stars
+                            - link "1,329 ratings" [ref=f3e1084] [cursor=pointer]:
+                              - /url: /iQOO-Eclipse-Black-256GB-Storage/dp/B07WXRR2VH/ref=sr_1_10?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-10#customerReviews
+                              - text: (1.3K)
+                          - generic [ref=f3e1085]: 200+ bought in past month
+                        - generic [ref=f3e1088]:
+                          - generic [ref=f3e1091]:
+                            - generic [ref=f3e1092]: Price, product page
+                            - 'link "₹34,999 M.R.P: ₹56,999 M.R.P: ₹56,999" [ref=f3e1093] [cursor=pointer]':
+                              - /url: /iQOO-Eclipse-Black-256GB-Storage/dp/B07WXRR2VH/ref=sr_1_10?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-10
+                              - generic [ref=f3e1094]:
+                                - generic [ref=f3e1095]: ₹34,999
+                                - generic [aria-hidden] [ref=f3e1096]: ₹34,999
+                              - generic [ref=f3e1097]: "M.R.P: ₹56,999"
+                              - generic [ref=f3e1098]:
+                                - text: "M.R.P:"
+                                - generic [ref=f3e1099]:
+                                  - generic [ref=f3e1100]: ₹56,999
+                                  - text: ₹56,999
+                            - text: (39% off)
+                          - generic [ref=f3e1101]: FREE delivery Wed, 23 Dec
+                          - generic [ref=f3e1119] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1120]
+                            - generic [aria-hidden] [ref=f3e1121]: Add to cart
+                          - group "colours available" [ref=f3e1123]:
+                            - list [ref=f3e1124]:
+                              - generic [ref=f3e1125]:
+                                - listitem:
+                                  - link "Eclipse Black":
+                                    - /url: /iQOO-Eclipse-Black-256GB-Storage/dp/B07WXRR2VH/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-10
+                                    - generic [ref=f3e1126] [cursor=pointer]
+                              - generic [ref=f3e1128]:
+                                - listitem:
+                                  - link "Matrix Green":
+                                    - /url: /iQOO-Eclipse-Black-256GB-Storage/dp/B0HGLPSYR4/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-10
+                                    - generic [ref=f3e1129] [cursor=pointer]
+                  - listitem [ref=f3e1133]:
+                    - generic [ref=f3e1139]:
+                      - link [aria-hidden] [ref=f3e1145] [cursor=pointer]:
+                        - /url: /Itel-6000mAh-Smartphone-Charging-Octa-Core/dp/B0HJ2L72NP/ref=sr_1_11?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-11
+                      - generic [ref=f3e1150]:
+                        - link [ref=f3e1152] [cursor=pointer]:
+                          - /url: /Itel-6000mAh-Smartphone-Charging-Octa-Core/dp/B0HJ2L72NP/ref=sr_1_11?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-11
+                          - heading "Itel Zeno 300 | 6000mAh Mega Battery Smartphone | 18W Type-C Fast Charging | 6.56” HD+ 90Hz Display | Unisoc T7100 Octa-Core | 4GB + 8GB RAM, 64GB Storage | Android 16 Go | Black" [level=2] [ref=f3e1153]
+                        - generic [ref=f3e1154]:
+                          - generic [ref=f3e1155]:
+                            - text: "3.3"
+                            - button "3.3 out of 5 stars, rating details" [ref=f3e1157] [cursor=pointer]:
+                              - generic [ref=f3e1159]: 3.3 out of 5 stars
+                            - link "129 ratings" [ref=f3e1161] [cursor=pointer]:
+                              - /url: /Itel-6000mAh-Smartphone-Charging-Octa-Core/dp/B0HJ2L72NP/ref=sr_1_11?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-11#customerReviews
+                              - text: (129)
+                          - generic [ref=f3e1162]: 300+ bought in past month
+                        - generic [ref=f3e1165]:
+                          - generic [ref=f3e1166]:
+                            - generic [ref=f3e1168]:
+                              - generic [ref=f3e1169]: Price, product page
+                              - 'link "₹9,499 M.R.P: ₹14,999 M.R.P: ₹14,999" [ref=f3e1170] [cursor=pointer]':
+                                - /url: /Itel-6000mAh-Smartphone-Charging-Octa-Core/dp/B0HJ2L72NP/ref=sr_1_11?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-11
+                                - generic [ref=f3e1171]:
+                                  - generic [ref=f3e1172]: ₹9,499
+                                  - generic [aria-hidden] [ref=f3e1173]: ₹9,499
+                                - generic [ref=f3e1174]: "M.R.P: ₹14,999"
+                                - generic [ref=f3e1175]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e1176]:
+                                    - generic [ref=f3e1177]: ₹14,999
+                                    - text: ₹14,999
+                              - text: (37% off)
+                            - generic [ref=f3e1181]:
+                              - generic [ref=f3e1182]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1183]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1186]:
+                            - generic [ref=f3e1187]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e1189]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e1204] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1205]
+                            - generic [aria-hidden] [ref=f3e1206]: Add to cart
+                          - group "colours available" [ref=f3e1208]:
+                            - list [ref=f3e1209]:
+                              - generic [ref=f3e1210]:
+                                - listitem:
+                                  - link "Classic Black":
+                                    - /url: /Itel-6000mAh-Smartphone-Charging-Octa-Core/dp/B0HJ2L72NP/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-11
+                                    - generic [ref=f3e1211] [cursor=pointer]
+                              - generic [ref=f3e1213]:
+                                - listitem:
+                                  - link "Lavender Purple":
+                                    - /url: /Itel-6000mAh-Smartphone-Charging-Octa-Core/dp/B0HJ2WM92Y/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-11
+                                    - generic [ref=f3e1214] [cursor=pointer]
+                              - generic [ref=f3e1216]:
+                                - listitem:
+                                  - link "Silver Mist":
+                                    - /url: /Itel-6000mAh-Smartphone-Charging-Octa-Core/dp/B0HJ2PR3FN/ref=cs_sr_dp_3?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-11
+                                    - generic [ref=f3e1217] [cursor=pointer]
+                  - listitem [ref=f3e1221]:
+                    - generic [ref=f3e1227]:
+                      - link [aria-hidden] [ref=f3e1233] [cursor=pointer]:
+                        - /url: /OnePlus-Snapdragon-Segments-Fastest-Response/dp/B0GWLV615M/ref=sr_1_12?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-12
+                      - generic [ref=f3e1238]:
+                        - link [ref=f3e1240] [cursor=pointer]:
+                          - /url: /OnePlus-Snapdragon-Segments-Fastest-Response/dp/B0GWLV615M/ref=sr_1_12?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-12
+                          - heading "OnePlus Nord CE6 | 8GB+256GB | Lunar Pearl | Snapdragon 7s Gen 4 | Segment's Fastest Touch Response | 8000mAh Battery | 144Hz 1.5K AMOLED Display | 50MP Main + 32MP Selfie 4K Cameras | IP66,68,69,69K" [level=2] [ref=f3e1241]
+                        - generic [ref=f3e1242]:
+                          - generic [ref=f3e1243]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=f3e1245] [cursor=pointer]:
+                              - generic [ref=f3e1247]: 4.3 out of 5 stars
+                            - link "4,699 ratings" [ref=f3e1249] [cursor=pointer]:
+                              - /url: /OnePlus-Snapdragon-Segments-Fastest-Response/dp/B0GWLV615M/ref=sr_1_12?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-12#customerReviews
+                              - text: (4.6K)
+                          - generic [ref=f3e1250]: 500+ bought in past month
+                        - generic [ref=f3e1253]:
+                          - generic [ref=f3e1254]:
+                            - generic [ref=f3e1256]:
+                              - generic [ref=f3e1257]: Price, product page
+                              - 'link "₹41,997 M.R.P: ₹43,999 M.R.P: ₹43,999" [ref=f3e1258] [cursor=pointer]':
+                                - /url: /OnePlus-Snapdragon-Segments-Fastest-Response/dp/B0GWLV615M/ref=sr_1_12?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-12
+                                - generic [ref=f3e1259]:
+                                  - generic [ref=f3e1260]: ₹41,997
+                                  - generic [aria-hidden] [ref=f3e1261]: ₹41,997
+                                - generic [ref=f3e1262]: "M.R.P: ₹43,999"
+                                - generic [ref=f3e1263]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e1264]:
+                                    - generic [ref=f3e1265]: ₹43,999
+                                    - text: ₹43,999
+                              - text: (5% off)
+                            - generic [ref=f3e1269]:
+                              - generic [ref=f3e1270]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1271]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1274]:
+                            - generic [ref=f3e1275]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e1277]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e1292] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1293]
+                            - generic [aria-hidden] [ref=f3e1294]: Add to cart
+                          - group "colours available" [ref=f3e1296]:
+                            - list [ref=f3e1297]:
+                              - generic [ref=f3e1298]:
+                                - listitem:
+                                  - link "Lunar Pearl":
+                                    - /url: /OnePlus-Snapdragon-Segments-Fastest-Response/dp/B0GWLV615M/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-12
+                                    - generic [ref=f3e1299] [cursor=pointer]
+                              - generic [ref=f3e1301]:
+                                - listitem:
+                                  - link "Fresh Blue":
+                                    - /url: /OnePlus-Snapdragon-Segments-Fastest-Response/dp/B0GWLDWKF3/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-12
+                                    - generic [ref=f3e1302] [cursor=pointer]
+                              - generic [ref=f3e1304]:
+                                - listitem:
+                                  - link "Pitch Black":
+                                    - /url: /OnePlus-Snapdragon-Segments-Fastest-Response/dp/B0GWLJL55D/ref=cs_sr_dp_3?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-12
+                                    - generic [ref=f3e1305] [cursor=pointer]
+                  - listitem [ref=f3e1309]:
+                    - generic [ref=f3e1315]:
+                      - link [aria-hidden] [ref=f3e1321] [cursor=pointer]:
+                        - /url: /Samsung-Storage-Smoothest-Refresh-Upgrades/dp/B0GN1P5CSY/ref=sr_1_13?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-13
+                      - generic [ref=f3e1326]:
+                        - link [ref=f3e1328] [cursor=pointer]:
+                          - /url: /Samsung-Storage-Smoothest-Refresh-Upgrades/dp/B0GN1P5CSY/ref=sr_1_13?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-13
+                          - heading "Samsung Galaxy M17e 5G Mobile (Vibe Violet, 4GB RAM, 128GB Storage, Monster 6000mAh Battery) | 120 Hz Refresh Rate | IP54 Rating | 6 Gen OS Upgrades | 50MP Dual Camera | Knox Security | AI" [level=2] [ref=f3e1329]
+                        - generic [ref=f3e1330]:
+                          - generic [ref=f3e1331]:
+                            - text: "3.9"
+                            - button "3.9 out of 5 stars, rating details" [ref=f3e1333] [cursor=pointer]:
+                              - generic [ref=f3e1335]: 3.9 out of 5 stars
+                            - link "1,359 ratings" [ref=f3e1337] [cursor=pointer]:
+                              - /url: /Samsung-Storage-Smoothest-Refresh-Upgrades/dp/B0GN1P5CSY/ref=sr_1_13?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-13#customerReviews
+                              - text: (1.3K)
+                          - generic [ref=f3e1338]: 500+ bought in past month
+                        - generic [ref=f3e1341]:
+                          - generic [ref=f3e1342]:
+                            - generic [ref=f3e1344]:
+                              - generic [ref=f3e1345]: Price, product page
+                              - link "₹17,999" [ref=f3e1346] [cursor=pointer]:
+                                - /url: /Samsung-Storage-Smoothest-Refresh-Upgrades/dp/B0GN1P5CSY/ref=sr_1_13?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-13
+                                - generic [ref=f3e1347]:
+                                  - generic [ref=f3e1348]: ₹17,999
+                                  - generic [aria-hidden] [ref=f3e1349]: ₹17,999
+                            - generic [ref=f3e1353]:
+                              - generic [ref=f3e1354]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1355]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1358]:
+                            - generic [ref=f3e1359]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e1361]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e1376] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1377]
+                            - generic [aria-hidden] [ref=f3e1378]: Add to cart
+                          - group "colours available" [ref=f3e1380]:
+                            - list [ref=f3e1381]:
+                              - generic [ref=f3e1382]:
+                                - listitem:
+                                  - link "Vibe Violet":
+                                    - /url: /Samsung-Storage-Smoothest-Refresh-Upgrades/dp/B0GN1P5CSY/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-13
+                                    - generic [ref=f3e1383] [cursor=pointer]
+                              - generic [ref=f3e1385]:
+                                - listitem:
+                                  - link "Blitz Blue":
+                                    - /url: /Samsung-Storage-Smoothest-Refresh-Upgrades/dp/B0GN24SV22/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-13
+                                    - generic [ref=f3e1386] [cursor=pointer]
+                  - listitem [ref=f3e1390]:
+                    - generic [ref=f3e1396]:
+                      - link [aria-hidden] [ref=f3e1402] [cursor=pointer]:
+                        - /url: /iQOO-Dimensity-Processor-OriginOS-Security/dp/B0HG929FR4/ref=sr_1_14?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-14
+                      - generic [ref=f3e1407]:
+                        - link [ref=f3e1409] [cursor=pointer]:
+                          - /url: /iQOO-Dimensity-Processor-OriginOS-Security/dp/B0HG929FR4/ref=sr_1_14?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-14
+                          - heading "iQOO Z11xa 5G (Titan Black, 8GB RAM, 128 GB Storage) | Massive 7200mAh Battery | Dimensity 7400 Turbo Processor | OriginOS 6 with 4 Years of Security Updates*" [level=2] [ref=f3e1410]
+                        - generic [ref=f3e1411]:
+                          - generic [ref=f3e1412]:
+                            - text: "4.1"
+                            - button "4.1 out of 5 stars, rating details" [ref=f3e1414] [cursor=pointer]:
+                              - generic [ref=f3e1416]: 4.1 out of 5 stars
+                            - link "917 ratings" [ref=f3e1418] [cursor=pointer]:
+                              - /url: /iQOO-Dimensity-Processor-OriginOS-Security/dp/B0HG929FR4/ref=sr_1_14?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-14#customerReviews
+                              - text: (917)
+                          - generic [ref=f3e1419]: 500+ bought in past month
+                        - generic [ref=f3e1422]:
+                          - generic [ref=f3e1423]:
+                            - generic [ref=f3e1425]:
+                              - generic [ref=f3e1426]: Price, product page
+                              - 'link "₹28,999 M.R.P: ₹40,999 M.R.P: ₹40,999" [ref=f3e1427] [cursor=pointer]':
+                                - /url: /iQOO-Dimensity-Processor-OriginOS-Security/dp/B0HG929FR4/ref=sr_1_14?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-14
+                                - generic [ref=f3e1428]:
+                                  - generic [ref=f3e1429]: ₹28,999
+                                  - generic [aria-hidden] [ref=f3e1430]: ₹28,999
+                                - generic [ref=f3e1431]: "M.R.P: ₹40,999"
+                                - generic [ref=f3e1432]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e1433]:
+                                    - generic [ref=f3e1434]: ₹40,999
+                                    - text: ₹40,999
+                              - text: (29% off)
+                            - generic [ref=f3e1438]:
+                              - generic [ref=f3e1439]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1440]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1443]:
+                            - generic [ref=f3e1444]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e1446]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e1461] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1462]
+                            - generic [aria-hidden] [ref=f3e1463]: Add to cart
+                          - group "colours available" [ref=f3e1465]:
+                            - list [ref=f3e1466]:
+                              - generic [ref=f3e1467]:
+                                - listitem:
+                                  - link "Titan Black":
+                                    - /url: /iQOO-Dimensity-Processor-OriginOS-Security/dp/B0HG929FR4/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-14
+                                    - generic [ref=f3e1468] [cursor=pointer]
+                              - generic [ref=f3e1470]:
+                                - listitem:
+                                  - link "Prismatic Green":
+                                    - /url: /iQOO-Dimensity-Processor-OriginOS-Security/dp/B0HG96MZ9P/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-14
+                                    - generic [ref=f3e1471] [cursor=pointer]
+                  - listitem [ref=f3e1475]:
+                    - generic [ref=f3e1481]:
+                      - link [aria-hidden] [ref=f3e1487] [cursor=pointer]:
+                        - /url: /Tecno-Midnight-6500mAh-Charger-Protection/dp/B0GW5XR5J6/ref=sr_1_15?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-15
+                      - generic [ref=f3e1492]:
+                        - link [ref=f3e1494] [cursor=pointer]:
+                          - /url: /Tecno-Midnight-6500mAh-Charger-Protection/dp/B0GW5XR5J6/ref=sr_1_15?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-15
+                          - heading "Tecno POP X 5G (Midnight Blue, 4GB+128GB) | 6500mAh+45W Fast Charger | IP64 Pro | MIL-STD 810H Protection | Upto 12GB* RAM | Fastest 8X Network Speed* with URSP | 120Hz Smooth Display | 50MP Camera" [level=2] [ref=f3e1495]
+                        - generic [ref=f3e1496]:
+                          - generic [ref=f3e1497]:
+                            - text: "3.8"
+                            - button "3.8 out of 5 stars, rating details" [ref=f3e1499] [cursor=pointer]:
+                              - generic [ref=f3e1501]: 3.8 out of 5 stars
+                            - link "285 ratings" [ref=f3e1503] [cursor=pointer]:
+                              - /url: /Tecno-Midnight-6500mAh-Charger-Protection/dp/B0GW5XR5J6/ref=sr_1_15?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-15#customerReviews
+                              - text: (285)
+                          - generic [ref=f3e1504]: 300+ bought in past month
+                        - generic [ref=f3e1507]:
+                          - generic [ref=f3e1508]:
+                            - link "Limited time deal" [ref=f3e1510] [cursor=pointer]:
+                              - /url: /deals
+                            - generic [ref=f3e1516]:
+                              - generic [ref=f3e1517]: Price, product page
+                              - 'link "₹15,999 M.R.P: ₹27,999 M.R.P: ₹27,999" [ref=f3e1518] [cursor=pointer]':
+                                - /url: /Tecno-Midnight-6500mAh-Charger-Protection/dp/B0GW5XR5J6/ref=sr_1_15?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-15
+                                - generic [ref=f3e1519]:
+                                  - generic [ref=f3e1520]: ₹15,999
+                                  - generic [aria-hidden] [ref=f3e1521]: ₹15,999
+                                - generic [ref=f3e1522]: "M.R.P: ₹27,999"
+                                - generic [ref=f3e1523]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e1524]:
+                                    - generic [ref=f3e1525]: ₹27,999
+                                    - text: ₹27,999
+                              - text: (43% off)
+                            - generic [ref=f3e1529]:
+                              - generic [ref=f3e1530]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1531]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1534]:
+                            - generic [ref=f3e1535]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e1537]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e1552] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1553]
+                            - generic [aria-hidden] [ref=f3e1554]: Add to cart
+                          - group "colours available" [ref=f3e1556]:
+                            - list [ref=f3e1557]:
+                              - generic [ref=f3e1558]:
+                                - listitem:
+                                  - link "Midnight Blue":
+                                    - /url: /Tecno-Midnight-6500mAh-Charger-Protection/dp/B0GW5XR5J6/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-15
+                                    - generic [ref=f3e1559] [cursor=pointer]
+                              - generic [ref=f3e1561]:
+                                - listitem:
+                                  - link "Ripple Green":
+                                    - /url: /Tecno-Midnight-6500mAh-Charger-Protection/dp/B0GW61YKQK/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-15
+                                    - generic [ref=f3e1562] [cursor=pointer]
+                  - listitem [ref=f3e1566]:
+                    - generic [ref=f3e1572]:
+                      - link [aria-hidden] [ref=f3e1578] [cursor=pointer]:
+                        - /url: /Storage-Segments-Fastest-Processor-Smoothest/dp/B0GS5Y7QBF/ref=sr_1_16?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-16
+                      - generic [ref=f3e1583]:
+                        - link [ref=f3e1585] [cursor=pointer]:
+                          - /url: /Storage-Segments-Fastest-Processor-Smoothest/dp/B0GS5Y7QBF/ref=sr_1_16?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-16
+                          - heading "REDMI A7 Pro 5G (Mist Blue, 4GB RAM, 64GB Storage) | Segment's Fastest Processor | Segment's Largest Battery | Segment's Largest & Smoothest 6.9in 120Hz Display" [level=2] [ref=f3e1586]
+                        - generic [ref=f3e1587]:
+                          - generic [ref=f3e1588]:
+                            - text: "3.5"
+                            - button "3.5 out of 5 stars, rating details" [ref=f3e1590] [cursor=pointer]:
+                              - generic [ref=f3e1592]: 3.5 out of 5 stars
+                            - link "3,834 ratings" [ref=f3e1594] [cursor=pointer]:
+                              - /url: /Storage-Segments-Fastest-Processor-Smoothest/dp/B0GS5Y7QBF/ref=sr_1_16?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-16#customerReviews
+                              - text: (3.8K)
+                          - generic [ref=f3e1595]: 100+ bought in past month
+                        - generic [ref=f3e1598]:
+                          - generic [ref=f3e1599]:
+                            - generic [ref=f3e1601]:
+                              - generic [ref=f3e1602]: Price, product page
+                              - link "₹15,999" [ref=f3e1603] [cursor=pointer]:
+                                - /url: /Storage-Segments-Fastest-Processor-Smoothest/dp/B0GS5Y7QBF/ref=sr_1_16?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-16
+                                - generic [ref=f3e1604]:
+                                  - generic [ref=f3e1605]: ₹15,999
+                                  - generic [aria-hidden] [ref=f3e1606]: ₹15,999
+                            - generic [ref=f3e1610]:
+                              - generic [ref=f3e1611]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1612]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1615]:
+                            - generic [ref=f3e1616]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e1618]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e1633] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1634]
+                            - generic [aria-hidden] [ref=f3e1635]: Add to cart
+                          - group "colours available" [ref=f3e1637]:
+                            - list [ref=f3e1638]:
+                              - generic [ref=f3e1639]:
+                                - listitem:
+                                  - link "Mist Blue":
+                                    - /url: /Storage-Segments-Fastest-Processor-Smoothest/dp/B0GS5Y7QBF/ref=cs_sr_dp_1?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-16
+                                    - generic [ref=f3e1640] [cursor=pointer]
+                              - generic [ref=f3e1642]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /Storage-Segments-Fastest-Processor-Smoothest/dp/B0GS5SM6JR/ref=cs_sr_dp_2?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-16
+                                    - generic [ref=f3e1643] [cursor=pointer]
+                              - generic [ref=f3e1645]:
+                                - listitem:
+                                  - link "Sunset Orange":
+                                    - /url: /Storage-Segments-Fastest-Processor-Smoothest/dp/B0GS5N7M97/ref=cs_sr_dp_3?crid=10AZSOYCWLO4V&dd=JSG2S0i66zMZx6P_nmN4Iw%2C%2C&dib=eyJ2IjoiMSJ9.ucnqQvs1tuTx8lcrOgPvlIXHAi7jzcSXQnpVfQ0Mc9XNhV0BkEaEduHbWG1aV3AzxWyt8_FXGykepB06RpK7DFcKPu6TS5fCvO_8eho5hUBfa8tqoxlb7YBSuYo_i2ecrg5pwoMdxNckUlOi9hNP9NMcu_K8tFGwjpnp2fVfcgkJif1jVNzTrpzr8jaWXZe7dPhHrUEPDOnIta9csOKDhpnVrjMIA_LD2cLs1ZM0Rl8.cEWpaeR9XRt92PxXm0-Llr4mVdjHeDseDq504FapKBQ&dib_tag=se&keywords=Mobile&qid=1797666252&refinements=p_90%3A6741118031&rnid=6741116031&sprefix=mobile%2Caps%2C240&sr=8-16
+                                    - generic [ref=f3e1646] [cursor=pointer]
+            - generic [ref=f3e1655]:
+              - generic "Related searches in Mobile" [ref=f3e1656]:
+                - heading "Related searches" [level=2] [ref=f3e1659]
+              - list [ref=f3e1661]:
+                - generic [ref=f3e1662]:
+                  - listitem [ref=f3e1663]:
+                    - link "mobile vivo" [ref=f3e1665] [cursor=pointer]:
+                      - /url: /s?k=mobile+vivo&ref=rsl_sug_0_0&pd_rd_w=Euqpn&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=Fx7Ub&pd_rd_r=134073f3-49fd-4b0e-b75a-174921797d67&qid=1797666252
+                  - listitem [ref=f3e1671]:
+                    - link "samsung mobiles" [ref=f3e1673] [cursor=pointer]:
+                      - /url: /s?k=samsung+mobiles&ref=rsl_sug_0_3&pd_rd_w=Euqpn&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=Fx7Ub&pd_rd_r=134073f3-49fd-4b0e-b75a-174921797d67&qid=1797666252
+                - generic [ref=f3e1679]:
+                  - listitem [ref=f3e1680]:
+                    - link "mobile 5g" [ref=f3e1682] [cursor=pointer]:
+                      - /url: /s?k=mobile+5g&ref=rsl_sug_0_1&pd_rd_w=Euqpn&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=Fx7Ub&pd_rd_r=134073f3-49fd-4b0e-b75a-174921797d67&qid=1797666252
+                  - listitem [ref=f3e1688]:
+                    - link "mobile oppo" [ref=f3e1690] [cursor=pointer]:
+                      - /url: /s?k=mobile+oppo&ref=rsl_sug_0_4&pd_rd_w=Euqpn&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=Fx7Ub&pd_rd_r=134073f3-49fd-4b0e-b75a-174921797d67&qid=1797666252
+                - generic [ref=f3e1696]:
+                  - listitem [ref=f3e1697]:
+                    - link "mobiles under 10000" [ref=f3e1699] [cursor=pointer]:
+                      - /url: /s?k=mobiles+under+10000&ref=rsl_sug_0_2&pd_rd_w=Euqpn&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=Fx7Ub&pd_rd_r=134073f3-49fd-4b0e-b75a-174921797d67&qid=1797666252
+                  - listitem [ref=f3e1705]:
+                    - link "iphone" [ref=f3e1707] [cursor=pointer]:
+                      - /url: /s?k=iphone&ref=rsl_sug_0_5&pd_rd_w=Euqpn&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=Fx7Ub&pd_rd_r=134073f3-49fd-4b0e-b75a-174921797d67&qid=1797666252
+            - navigation "pagination" [ref=f3e1715]:
+              - list [ref=f3e1717]:
+                - listitem [ref=f3e1718]:
+                  - button "Previous" [disabled] [ref=f3e1720]
+                - listitem [ref=f3e1723]:
+                  - button "Page 1" [ref=f3e1725]: "1"
+                - listitem [ref=f3e1726]:
+                  - button "Go to page 2" [ref=f3e1728] [cursor=pointer]: "2"
+                - listitem [ref=f3e1729]:
+                  - button "Go to page 3" [ref=f3e1731] [cursor=pointer]: "3"
+                - listitem [aria-hidden] [ref=f3e1732]:
+                  - img [aria-hidden] [ref=f3e1735]: ...
+                - listitem [ref=f3e1737]:
+                  - button "20" [disabled] [ref=f3e1739]
+                - listitem [ref=f3e1740]:
+                  - button "Go to next page, page 2" [ref=f3e1742] [cursor=pointer]: Next
+            - generic [ref=f3e1748]:
+              - generic [ref=f3e1749]:
+                - heading "Brands related to your search" [ref=f3e1750]
+                - button "Leave feedback on Sponsored ad" [ref=f3e1755] [cursor=pointer]: Sponsored
+              - list [ref=f3e1760]:
+                - listitem [ref=f3e1761]:
+                  - generic [ref=f3e1762]:
+                    - link [aria-hidden] [ref=f3e1763] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgoiyKlGUksqiYZPxT2ymy0Pg3aRsntpPSdGNN7IltNbHdGTdpWWTPG7BB4h1Y8BI8ADwDO1ZdorSABGf1Xd17dO89lXD3648P3x_WniGeGx1547EjHtunjS1uf29GsvQ6WMXd0IxWPZI7UBOG5uFeyPsLpF9f4KFrQpdLjBtbiFbeE16UWqLU4qUWPN_2tekuMkdd0-v5tReVRxFhF2Ve1J6OHc_UB7bTOzeN-vutyu6mE0zLWe0xXuB3edZKs_rLhGFASZgvFiSLcJnmGWCELtOQAEYwDRMwLWeNByQLes4-v7ialymYUpxFIKQEl-mSgN8bQYhpxECB06wkFIR5VpKs5Kt9TQ-EoX8SGKZ_PBoMG0plC1ZvP__8dvvFqFf_uDeHCAWbN54LEEIoCB2oiEJHkPidnuMd7uhDfX9Qe21oSC-sHpDRWru8V4zWmrucJZmI_tVai9eau9bQHcT1qh6b1_bRMkSpfrb0RJX_tF35uJ2UZcEO2-3VatX6m0yblTklrF3gmLRFi9Mty0CA7_AGEA1ZBFrHQuBA0BV0IMuKxStv7gwBJTPV1wIEJVFUFPmtopx7vK2LaDAGCEKZh1DujvvWROpwFjqZNIsooFFQzJOIqmUzYTgIaZBGKmzOiwCzNGOqBm331J0omvzqDo_0rm3c44nkj5zN5OUVoTdqP5-mc7Kp2Twv1f-zbbKoCHAUxDS_KtRNzpzCC5woSYogNlMVF6yJNx-cTfpdl15Mx_ovoTfb_w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F4F1CFFDA-292D-4D74-B9FA-53C8A5778F28%3Fstore_ref%3DSB_A0644887W88ZR2GC4AOU-A0072007HUMFY691FALY%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GQVQY8B7%2CB0GQVJCHGD%2CB0GQVL6STN%26lp_query%3DMobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300018231466834%26i%3Daps%26aref%3DXYMHQrkbUC&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=OESOq&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=lzmkC&pd_rd_r=57488760-eebc-41f2-b298-d3e3298f616a
+                    - generic:
+                      - generic:
+                        - link [ref=f3e1764] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgoiyKlGUksqiYZPxT2ymy0Pg3aRsntpPSdGNN7IltNbHdGTdpWWTPG7BB4h1Y8BI8ADwDO1ZdorSABGf1Xd17dO89lXD3648P3x_WniGeGx1547EjHtunjS1uf29GsvQ6WMXd0IxWPZI7UBOG5uFeyPsLpF9f4KFrQpdLjBtbiFbeE16UWqLU4qUWPN_2tekuMkdd0-v5tReVRxFhF2Ve1J6OHc_UB7bTOzeN-vutyu6mE0zLWe0xXuB3edZKs_rLhGFASZgvFiSLcJnmGWCELtOQAEYwDRMwLWeNByQLes4-v7ialymYUpxFIKQEl-mSgN8bQYhpxECB06wkFIR5VpKs5Kt9TQ-EoX8SGKZ_PBoMG0plC1ZvP__8dvvFqFf_uDeHCAWbN54LEEIoCB2oiEJHkPidnuMd7uhDfX9Qe21oSC-sHpDRWru8V4zWmrucJZmI_tVai9eau9bQHcT1qh6b1_bRMkSpfrb0RJX_tF35uJ2UZcEO2-3VatX6m0yblTklrF3gmLRFi9Mty0CA7_AGEA1ZBFrHQuBA0BV0IMuKxStv7gwBJTPV1wIEJVFUFPmtopx7vK2LaDAGCEKZh1DujvvWROpwFjqZNIsooFFQzJOIqmUzYTgIaZBGKmzOiwCzNGOqBm331J0omvzqDo_0rm3c44nkj5zN5OUVoTdqP5-mc7Kp2Twv1f-zbbKoCHAUxDS_KtRNzpzCC5woSYogNlMVF6yJNx-cTfpdl15Mx_ovoTfb_w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F4F1CFFDA-292D-4D74-B9FA-53C8A5778F28%3Fstore_ref%3DSB_A0644887W88ZR2GC4AOU-A0072007HUMFY691FALY%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GQVQY8B7%2CB0GQVJCHGD%2CB0GQVL6STN%26lp_query%3DMobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300018231466834%26i%3Daps%26aref%3DXYMHQrkbUC&ref_=sbx_be_s_3psl_mbd_mb0_asin&pd_rd_w=OESOq&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=lzmkC&pd_rd_r=57488760-eebc-41f2-b298-d3e3298f616a
+                          - img "Sponsored ad from Apple India. \"Feature stacked. Value packed.\" Shop Apple India." [ref=f3e1765]
+                        - generic:
+                          - link [aria-hidden]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgoiyKlGUksqiYZPxT2ymy0Pg3aRsntpPSdGNN7IltNbHdGTdpWWTPG7BB4h1Y8BI8ADwDO1ZdorSABGf1Xd17dO89lXD3648P3x_WniGeGx1547EjHtunjS1uf29GsvQ6WMXd0IxWPZI7UBOG5uFeyPsLpF9f4KFrQpdLjBtbiFbeE16UWqLU4qUWPN_2tekuMkdd0-v5tReVRxFhF2Ve1J6OHc_UB7bTOzeN-vutyu6mE0zLWe0xXuB3edZKs_rLhGFASZgvFiSLcJnmGWCELtOQAEYwDRMwLWeNByQLes4-v7ialymYUpxFIKQEl-mSgN8bQYhpxECB06wkFIR5VpKs5Kt9TQ-EoX8SGKZ_PBoMG0plC1ZvP__8dvvFqFf_uDeHCAWbN54LEEIoCB2oiEJHkPidnuMd7uhDfX9Qe21oSC-sHpDRWru8V4zWmrucJZmI_tVai9eau9bQHcT1qh6b1_bRMkSpfrb0RJX_tF35uJ2UZcEO2-3VatX6m0yblTklrF3gmLRFi9Mty0CA7_AGEA1ZBFrHQuBA0BV0IMuKxStv7gwBJTPV1wIEJVFUFPmtopx7vK2LaDAGCEKZh1DujvvWROpwFjqZNIsooFFQzJOIqmUzYTgIaZBGKmzOiwCzNGOqBm331J0omvzqDo_0rm3c44nkj5zN5OUVoTdqP5-mc7Kp2Twv1f-zbbKoCHAUxDS_KtRNzpzCC5woSYogNlMVF6yJNx-cTfpdl15Mx_ovoTfb_w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F4F1CFFDA-292D-4D74-B9FA-53C8A5778F28%3Fstore_ref%3DSB_A0644887W88ZR2GC4AOU-A0072007HUMFY691FALY%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GQVQY8B7%2CB0GQVJCHGD%2CB0GQVL6STN%26lp_query%3DMobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300018231466834%26i%3Daps%26aref%3DXYMHQrkbUC&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=OESOq&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=lzmkC&pd_rd_r=57488760-eebc-41f2-b298-d3e3298f616a
+                          - generic:
+                            - generic:
+                              - link "Apple India" [ref=f3e1766] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgoiyKlGUksqiYZPxT2ymy0Pg3aRsntpPSdGNN7IltNbHdGTdpWWTPG7BB4h1Y8BI8ADwDO1ZdorSABGf1Xd17dO89lXD3648P3x_WniGeGx1547EjHtunjS1uf29GsvQ6WMXd0IxWPZI7UBOG5uFeyPsLpF9f4KFrQpdLjBtbiFbeE16UWqLU4qUWPN_2tekuMkdd0-v5tReVRxFhF2Ve1J6OHc_UB7bTOzeN-vutyu6mE0zLWe0xXuB3edZKs_rLhGFASZgvFiSLcJnmGWCELtOQAEYwDRMwLWeNByQLes4-v7ialymYUpxFIKQEl-mSgN8bQYhpxECB06wkFIR5VpKs5Kt9TQ-EoX8SGKZ_PBoMG0plC1ZvP__8dvvFqFf_uDeHCAWbN54LEEIoCB2oiEJHkPidnuMd7uhDfX9Qe21oSC-sHpDRWru8V4zWmrucJZmI_tVai9eau9bQHcT1qh6b1_bRMkSpfrb0RJX_tF35uJ2UZcEO2-3VatX6m0yblTklrF3gmLRFi9Mty0CA7_AGEA1ZBFrHQuBA0BV0IMuKxStv7gwBJTPV1wIEJVFUFPmtopx7vK2LaDAGCEKZh1DujvvWROpwFjqZNIsooFFQzJOIqmUzYTgIaZBGKmzOiwCzNGOqBm331J0omvzqDo_0rm3c44nkj5zN5OUVoTdqP5-mc7Kp2Twv1f-zbbKoCHAUxDS_KtRNzpzCC5woSYogNlMVF6yJNx-cTfpdl15Mx_ovoTfb_w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F4F1CFFDA-292D-4D74-B9FA-53C8A5778F28%3Fstore_ref%3DSB_A0644887W88ZR2GC4AOU-A0072007HUMFY691FALY%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GQVQY8B7%2CB0GQVJCHGD%2CB0GQVL6STN%26lp_query%3DMobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300018231466834%26i%3Daps%26aref%3DXYMHQrkbUC&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=OESOq&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=lzmkC&pd_rd_r=57488760-eebc-41f2-b298-d3e3298f616a
+                                - img "Apple India" [ref=f3e1767]
+                              - link "Feature stacked. Value packed." [ref=f3e1768] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgoiyKlGUksqiYZPxT2ymy0Pg3aRsntpPSdGNN7IltNbHdGTdpWWTPG7BB4h1Y8BI8ADwDO1ZdorSABGf1Xd17dO89lXD3648P3x_WniGeGx1547EjHtunjS1uf29GsvQ6WMXd0IxWPZI7UBOG5uFeyPsLpF9f4KFrQpdLjBtbiFbeE16UWqLU4qUWPN_2tekuMkdd0-v5tReVRxFhF2Ve1J6OHc_UB7bTOzeN-vutyu6mE0zLWe0xXuB3edZKs_rLhGFASZgvFiSLcJnmGWCELtOQAEYwDRMwLWeNByQLes4-v7ialymYUpxFIKQEl-mSgN8bQYhpxECB06wkFIR5VpKs5Kt9TQ-EoX8SGKZ_PBoMG0plC1ZvP__8dvvFqFf_uDeHCAWbN54LEEIoCB2oiEJHkPidnuMd7uhDfX9Qe21oSC-sHpDRWru8V4zWmrucJZmI_tVai9eau9bQHcT1qh6b1_bRMkSpfrb0RJX_tF35uJ2UZcEO2-3VatX6m0yblTklrF3gmLRFi9Mty0CA7_AGEA1ZBFrHQuBA0BV0IMuKxStv7gwBJTPV1wIEJVFUFPmtopx7vK2LaDAGCEKZh1DujvvWROpwFjqZNIsooFFQzJOIqmUzYTgIaZBGKmzOiwCzNGOqBm331J0omvzqDo_0rm3c44nkj5zN5OUVoTdqP5-mc7Kp2Twv1f-zbbKoCHAUxDS_KtRNzpzCC5woSYogNlMVF6yJNx-cTfpdl15Mx_ovoTfb_w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F4F1CFFDA-292D-4D74-B9FA-53C8A5778F28%3Fstore_ref%3DSB_A0644887W88ZR2GC4AOU-A0072007HUMFY691FALY%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GQVQY8B7%2CB0GQVJCHGD%2CB0GQVL6STN%26lp_query%3DMobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300018231466834%26i%3Daps%26aref%3DXYMHQrkbUC&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=OESOq&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=lzmkC&pd_rd_r=57488760-eebc-41f2-b298-d3e3298f616a
+                              - link "Shop Apple India" [ref=f3e1771] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgoiyKlGUksqiYZPxT2ymy0Pg3aRsntpPSdGNN7IltNbHdGTdpWWTPG7BB4h1Y8BI8ADwDO1ZdorSABGf1Xd17dO89lXD3648P3x_WniGeGx1547EjHtunjS1uf29GsvQ6WMXd0IxWPZI7UBOG5uFeyPsLpF9f4KFrQpdLjBtbiFbeE16UWqLU4qUWPN_2tekuMkdd0-v5tReVRxFhF2Ve1J6OHc_UB7bTOzeN-vutyu6mE0zLWe0xXuB3edZKs_rLhGFASZgvFiSLcJnmGWCELtOQAEYwDRMwLWeNByQLes4-v7ialymYUpxFIKQEl-mSgN8bQYhpxECB06wkFIR5VpKs5Kt9TQ-EoX8SGKZ_PBoMG0plC1ZvP__8dvvFqFf_uDeHCAWbN54LEEIoCB2oiEJHkPidnuMd7uhDfX9Qe21oSC-sHpDRWru8V4zWmrucJZmI_tVai9eau9bQHcT1qh6b1_bRMkSpfrb0RJX_tF35uJ2UZcEO2-3VatX6m0yblTklrF3gmLRFi9Mty0CA7_AGEA1ZBFrHQuBA0BV0IMuKxStv7gwBJTPV1wIEJVFUFPmtopx7vK2LaDAGCEKZh1DujvvWROpwFjqZNIsooFFQzJOIqmUzYTgIaZBGKmzOiwCzNGOqBm331J0omvzqDo_0rm3c44nkj5zN5OUVoTdqP5-mc7Kp2Twv1f-zbbKoCHAUxDS_KtRNzpzCC5woSYogNlMVF6yJNx-cTfpdl15Mx_ovoTfb_w&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F4F1CFFDA-292D-4D74-B9FA-53C8A5778F28%3Fstore_ref%3DSB_A0644887W88ZR2GC4AOU-A0072007HUMFY691FALY%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0GQVQY8B7%2CB0GQVJCHGD%2CB0GQVL6STN%26lp_query%3DMobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300018231466834%26i%3Daps%26aref%3DXYMHQrkbUC&ref_=sbx_be_s_3psl_mbd_mb0_cta&pd_rd_w=OESOq&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=lzmkC&pd_rd_r=57488760-eebc-41f2-b298-d3e3298f616a
+                                - generic [ref=f3e1774]:
+                                  - text: Shop Apple
+                                  - generic [ref=f3e1775]: India
+                - listitem [ref=f3e1778]:
+                  - generic [ref=f3e1779]:
+                    - link [aria-hidden] [ref=f3e1780] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVWQAkgoiyKlGUksqiYZMYzcZwiC9mOc22d1M4FurEm9sSxcGxnxkkKi-yReAB2SH0U1t2x4hngIVDKRYJ_9R2d8-uc8-e849vvn77dLzzRJDTq2eOxRfrtSekAnZ7MWRxeu9ug45n-tssSC-p4aJ6dbIYBpaA_qNuzwJNXJr9aRx3NfiQRuULkiiRX4NWho8-ONXPUMe2uU3iWe-Az8TZL0sLjsWWbxqBtda_MZvHDQe5433Fn2bzwkC7p-ySuhHHx-UJQwJmXLJcs9mkWJjEQjG9CjwHBKPcWYJbNS_dY7HatU2m5jrIQzDiNfeBxRrNww8DvjcCj3BcgpWGcMQ68JM5YnEn5C91w8dA5d5um0x8NhiUld4DyPz5-vb350izm_7j3h-BURKWnEoSwIZMGlmpEJkg66lr22ZExNE4HhZdNXTPSVhfUtZ2--qVA2-mXm_kiJtq_2unBTr_c6dodBMW8EZjX7d7G00Lj9cYmqnRzmPt8uMiyVJxVq9vttvI3marIEs5ENaUBq7aw0qo3cQNICtIBQYYBFA21AKrpEGoKwgoyX90ZXM7mqqO7Gqxh0qjLuDdCNaen92vk3AYalOq43pDwhECIlcmlgbRpOfVd7rtptPC5mpUXgroed0NfheUodakIY6HqsNOa4oZdm77Y4-RN27GsO5yiWkeR95OrNePv1ItkFkZsX4soydT_0y0LP3Wp7wY8WacqhlBChCgKhBBhUg5Vmooy3f-AQt_qjq8nK-8naBzbPQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FF38F7D39-281B-41CC-8A1F-15B00A81381E%3Fstore_ref%3DSB_A05349763JT15SJBK54LR-A02737923V40038VQC1AW%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HFW39R5W%2CB0HFVYGSNN%2CB0HFW15H86%26lp_query%3DMobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300214488000134%26i%3Daps%26aref%3D1idNIUxVqc&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=OESOq&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=lzmkC&pd_rd_r=57488760-eebc-41f2-b298-d3e3298f616a
+                    - generic:
+                      - generic:
+                        - link [ref=f3e1781] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVWQAkgoiyKlGUksqiYZMYzcZwiC9mOc22d1M4FurEm9sSxcGxnxkkKi-yReAB2SH0U1t2x4hngIVDKRYJ_9R2d8-uc8-e849vvn77dLzzRJDTq2eOxRfrtSekAnZ7MWRxeu9ug45n-tssSC-p4aJ6dbIYBpaA_qNuzwJNXJr9aRx3NfiQRuULkiiRX4NWho8-ONXPUMe2uU3iWe-Az8TZL0sLjsWWbxqBtda_MZvHDQe5433Fn2bzwkC7p-ySuhHHx-UJQwJmXLJcs9mkWJjEQjG9CjwHBKPcWYJbNS_dY7HatU2m5jrIQzDiNfeBxRrNww8DvjcCj3BcgpWGcMQ68JM5YnEn5C91w8dA5d5um0x8NhiUld4DyPz5-vb350izm_7j3h-BURKWnEoSwIZMGlmpEJkg66lr22ZExNE4HhZdNXTPSVhfUtZ2--qVA2-mXm_kiJtq_2unBTr_c6dodBMW8EZjX7d7G00Lj9cYmqnRzmPt8uMiyVJxVq9vttvI3marIEs5ENaUBq7aw0qo3cQNICtIBQYYBFA21AKrpEGoKwgoyX90ZXM7mqqO7Gqxh0qjLuDdCNaen92vk3AYalOq43pDwhECIlcmlgbRpOfVd7rtptPC5mpUXgroed0NfheUodakIY6HqsNOa4oZdm77Y4-RN27GsO5yiWkeR95OrNePv1ItkFkZsX4soydT_0y0LP3Wp7wY8WacqhlBChCgKhBBhUg5Vmooy3f-AQt_qjq8nK-8naBzbPQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FF38F7D39-281B-41CC-8A1F-15B00A81381E%3Fstore_ref%3DSB_A05349763JT15SJBK54LR-A02737923V40038VQC1AW%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HFW39R5W%2CB0HFVYGSNN%2CB0HFW15H86%26lp_query%3DMobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300214488000134%26i%3Daps%26aref%3D1idNIUxVqc&ref_=sbx_be_s_3psl_mbd_mb1_asin&pd_rd_w=OESOq&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=lzmkC&pd_rd_r=57488760-eebc-41f2-b298-d3e3298f616a
+                          - img "Sponsored ad from Xiaomi Phones. \"Redmi Note 17 Pro Series 5G | Sale Is Live.\" Shop Xiaomi Phones." [ref=f3e1782]
+                        - generic:
+                          - link [aria-hidden]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVWQAkgoiyKlGUksqiYZMYzcZwiC9mOc22d1M4FurEm9sSxcGxnxkkKi-yReAB2SH0U1t2x4hngIVDKRYJ_9R2d8-uc8-e849vvn77dLzzRJDTq2eOxRfrtSekAnZ7MWRxeu9ug45n-tssSC-p4aJ6dbIYBpaA_qNuzwJNXJr9aRx3NfiQRuULkiiRX4NWho8-ONXPUMe2uU3iWe-Az8TZL0sLjsWWbxqBtda_MZvHDQe5433Fn2bzwkC7p-ySuhHHx-UJQwJmXLJcs9mkWJjEQjG9CjwHBKPcWYJbNS_dY7HatU2m5jrIQzDiNfeBxRrNww8DvjcCj3BcgpWGcMQ68JM5YnEn5C91w8dA5d5um0x8NhiUld4DyPz5-vb350izm_7j3h-BURKWnEoSwIZMGlmpEJkg66lr22ZExNE4HhZdNXTPSVhfUtZ2--qVA2-mXm_kiJtq_2unBTr_c6dodBMW8EZjX7d7G00Lj9cYmqnRzmPt8uMiyVJxVq9vttvI3marIEs5ENaUBq7aw0qo3cQNICtIBQYYBFA21AKrpEGoKwgoyX90ZXM7mqqO7Gqxh0qjLuDdCNaen92vk3AYalOq43pDwhECIlcmlgbRpOfVd7rtptPC5mpUXgroed0NfheUodakIY6HqsNOa4oZdm77Y4-RN27GsO5yiWkeR95OrNePv1ItkFkZsX4soydT_0y0LP3Wp7wY8WacqhlBChCgKhBBhUg5Vmooy3f-AQt_qjq8nK-8naBzbPQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FF38F7D39-281B-41CC-8A1F-15B00A81381E%3Fstore_ref%3DSB_A05349763JT15SJBK54LR-A02737923V40038VQC1AW%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HFW39R5W%2CB0HFVYGSNN%2CB0HFW15H86%26lp_query%3DMobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300214488000134%26i%3Daps%26aref%3D1idNIUxVqc&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=OESOq&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=lzmkC&pd_rd_r=57488760-eebc-41f2-b298-d3e3298f616a
+                          - generic:
+                            - generic:
+                              - link "Xiaomi Phones" [ref=f3e1783] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVWQAkgoiyKlGUksqiYZMYzcZwiC9mOc22d1M4FurEm9sSxcGxnxkkKi-yReAB2SH0U1t2x4hngIVDKRYJ_9R2d8-uc8-e849vvn77dLzzRJDTq2eOxRfrtSekAnZ7MWRxeu9ug45n-tssSC-p4aJ6dbIYBpaA_qNuzwJNXJr9aRx3NfiQRuULkiiRX4NWho8-ONXPUMe2uU3iWe-Az8TZL0sLjsWWbxqBtda_MZvHDQe5433Fn2bzwkC7p-ySuhHHx-UJQwJmXLJcs9mkWJjEQjG9CjwHBKPcWYJbNS_dY7HatU2m5jrIQzDiNfeBxRrNww8DvjcCj3BcgpWGcMQ68JM5YnEn5C91w8dA5d5um0x8NhiUld4DyPz5-vb350izm_7j3h-BURKWnEoSwIZMGlmpEJkg66lr22ZExNE4HhZdNXTPSVhfUtZ2--qVA2-mXm_kiJtq_2unBTr_c6dodBMW8EZjX7d7G00Lj9cYmqnRzmPt8uMiyVJxVq9vttvI3marIEs5ENaUBq7aw0qo3cQNICtIBQYYBFA21AKrpEGoKwgoyX90ZXM7mqqO7Gqxh0qjLuDdCNaen92vk3AYalOq43pDwhECIlcmlgbRpOfVd7rtptPC5mpUXgroed0NfheUodakIY6HqsNOa4oZdm77Y4-RN27GsO5yiWkeR95OrNePv1ItkFkZsX4soydT_0y0LP3Wp7wY8WacqhlBChCgKhBBhUg5Vmooy3f-AQt_qjq8nK-8naBzbPQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FF38F7D39-281B-41CC-8A1F-15B00A81381E%3Fstore_ref%3DSB_A05349763JT15SJBK54LR-A02737923V40038VQC1AW%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HFW39R5W%2CB0HFVYGSNN%2CB0HFW15H86%26lp_query%3DMobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300214488000134%26i%3Daps%26aref%3D1idNIUxVqc&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=OESOq&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=lzmkC&pd_rd_r=57488760-eebc-41f2-b298-d3e3298f616a
+                                - img "Xiaomi Phones" [ref=f3e1784]
+                              - link "Redmi Note 17 Pro Series 5G | Sale Is Live" [ref=f3e1785] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVWQAkgoiyKlGUksqiYZMYzcZwiC9mOc22d1M4FurEm9sSxcGxnxkkKi-yReAB2SH0U1t2x4hngIVDKRYJ_9R2d8-uc8-e849vvn77dLzzRJDTq2eOxRfrtSekAnZ7MWRxeu9ug45n-tssSC-p4aJ6dbIYBpaA_qNuzwJNXJr9aRx3NfiQRuULkiiRX4NWho8-ONXPUMe2uU3iWe-Az8TZL0sLjsWWbxqBtda_MZvHDQe5433Fn2bzwkC7p-ySuhHHx-UJQwJmXLJcs9mkWJjEQjG9CjwHBKPcWYJbNS_dY7HatU2m5jrIQzDiNfeBxRrNww8DvjcCj3BcgpWGcMQ68JM5YnEn5C91w8dA5d5um0x8NhiUld4DyPz5-vb350izm_7j3h-BURKWnEoSwIZMGlmpEJkg66lr22ZExNE4HhZdNXTPSVhfUtZ2--qVA2-mXm_kiJtq_2unBTr_c6dodBMW8EZjX7d7G00Lj9cYmqnRzmPt8uMiyVJxVq9vttvI3marIEs5ENaUBq7aw0qo3cQNICtIBQYYBFA21AKrpEGoKwgoyX90ZXM7mqqO7Gqxh0qjLuDdCNaen92vk3AYalOq43pDwhECIlcmlgbRpOfVd7rtptPC5mpUXgroed0NfheUodakIY6HqsNOa4oZdm77Y4-RN27GsO5yiWkeR95OrNePv1ItkFkZsX4soydT_0y0LP3Wp7wY8WacqhlBChCgKhBBhUg5Vmooy3f-AQt_qjq8nK-8naBzbPQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FF38F7D39-281B-41CC-8A1F-15B00A81381E%3Fstore_ref%3DSB_A05349763JT15SJBK54LR-A02737923V40038VQC1AW%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HFW39R5W%2CB0HFVYGSNN%2CB0HFW15H86%26lp_query%3DMobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300214488000134%26i%3Daps%26aref%3D1idNIUxVqc&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=OESOq&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=lzmkC&pd_rd_r=57488760-eebc-41f2-b298-d3e3298f616a
+                              - link "Shop Xiaomi Phones" [ref=f3e1788] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVWQAkgoiyKlGUksqiYZMYzcZwiC9mOc22d1M4FurEm9sSxcGxnxkkKi-yReAB2SH0U1t2x4hngIVDKRYJ_9R2d8-uc8-e849vvn77dLzzRJDTq2eOxRfrtSekAnZ7MWRxeu9ug45n-tssSC-p4aJ6dbIYBpaA_qNuzwJNXJr9aRx3NfiQRuULkiiRX4NWho8-ONXPUMe2uU3iWe-Az8TZL0sLjsWWbxqBtda_MZvHDQe5433Fn2bzwkC7p-ySuhHHx-UJQwJmXLJcs9mkWJjEQjG9CjwHBKPcWYJbNS_dY7HatU2m5jrIQzDiNfeBxRrNww8DvjcCj3BcgpWGcMQ68JM5YnEn5C91w8dA5d5um0x8NhiUld4DyPz5-vb350izm_7j3h-BURKWnEoSwIZMGlmpEJkg66lr22ZExNE4HhZdNXTPSVhfUtZ2--qVA2-mXm_kiJtq_2unBTr_c6dodBMW8EZjX7d7G00Lj9cYmqnRzmPt8uMiyVJxVq9vttvI3marIEs5ENaUBq7aw0qo3cQNICtIBQYYBFA21AKrpEGoKwgoyX90ZXM7mqqO7Gqxh0qjLuDdCNaen92vk3AYalOq43pDwhECIlcmlgbRpOfVd7rtptPC5mpUXgroed0NfheUodakIY6HqsNOa4oZdm77Y4-RN27GsO5yiWkeR95OrNePv1ItkFkZsX4soydT_0y0LP3Wp7wY8WacqhlBChCgKhBBhUg5Vmooy3f-AQt_qjq8nK-8naBzbPQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FF38F7D39-281B-41CC-8A1F-15B00A81381E%3Fstore_ref%3DSB_A05349763JT15SJBK54LR-A02737923V40038VQC1AW%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HFW39R5W%2CB0HFVYGSNN%2CB0HFW15H86%26lp_query%3DMobile%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300214488000134%26i%3Daps%26aref%3D1idNIUxVqc&ref_=sbx_be_s_3psl_mbd_mb1_cta&pd_rd_w=OESOq&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=0R64CPTGY2PKMC0EHHGZ&pd_rd_wg=lzmkC&pd_rd_r=57488760-eebc-41f2-b298-d3e3298f616a
+                                - generic [ref=f3e1791]:
+                                  - text: Shop Xiaomi
+                                  - generic [ref=f3e1792]: Phones
+            - generic [ref=f3e1800]:
+              - heading "Need help?" [level=2] [ref=f3e1803]
+              - generic [ref=f3e1804]:
+                - link "Visit the help section" [ref=f3e1805] [cursor=pointer]:
+                  - /url: /gp/help/customer/display.html?nodeId=201889520
+                - text: or
+                - link "contact us" [ref=f3e1806] [cursor=pointer]:
+                  - /url: /gp/help/customer/contact-us
+          - link "Go back to filtering menu" [ref=f3e1807] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForFilterOptions"
+        - dialog "Filters" [ref=f3e1808]:
+          - generic [ref=f3e1809]:
+            - link "Skip to main search results" [ref=f3e1810] [cursor=pointer]:
+              - /url: "#s-skipLinkTargetForMainSearchResults"
+            - generic [ref=f3e1816]:
+              - group [ref=f3e1817]:
+                - heading "Popular Shopping Ideas" [level=2] [ref=f3e1818]
+                - list [ref=f3e1819]:
+                  - listitem [ref=f3e1820]:
+                    - link "Samsung" [ref=f3e1822] [cursor=pointer]:
+                      - /url: /s?k=samsung+mobile&ref=sr_nr_p_rag_integrated_qb_0
+                  - listitem [ref=f3e1823]:
+                    - link "6gb + 128gb" [ref=f3e1825] [cursor=pointer]:
+                      - /url: /s?k=6+gb+ram+128gb+storage+mobile&ref=sr_nr_p_rag_integrated_qb_1
+                  - listitem [ref=f3e1826]:
+                    - link "Budget" [ref=f3e1828] [cursor=pointer]:
+                      - /url: /s?k=mobile+under+15000&ref=sr_nr_p_rag_integrated_qb_2
+                  - listitem [ref=f3e1829]:
+                    - link "Under ₹21,000" [ref=f3e1831] [cursor=pointer]:
+                      - /url: /s?k=mobile+under+21000&ref=sr_nr_p_rag_integrated_qb_3
+                  - listitem [ref=f3e1832]:
+                    - button "See more" [ref=f3e1835] [cursor=pointer]
+              - separator [aria-hidden] [ref=f3e1837]
+              - group [ref=f3e1838]:
+                - heading "Delivery Day" [level=2] [ref=f3e1839]
+                - generic "Delivery Day" [ref=f3e1840]:
+                  - link "Clear" [ref=f3e1841] [cursor=pointer]:
+                    - /url: /s?k=Mobile&dc&crid=10AZSOYCWLO4V&qid=1797666252&sprefix=mobile%2Caps%2C240&ref=sr_ex_p_90_0&ds=v1%3AkrtPTggEWBuA2trTmWEmpGZlhc2e67cn7%2B9DA6nfy7o
+                - list "Delivery Day" [ref=f3e1843]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e1844]:
+                    - link "Remove the filter Get It by Tomorrow to expand results" [ref=f3e1846] [cursor=pointer]:
+                      - /url: /s?k=Mobile&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=6741116031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_90_1&ds=v1%3APb9rlftR%2FOa9Zsp9iwErgHh0tcKduZlAwv6JSl%2BQAis
+                      - checkbox [checked] [aria-hidden] [ref=f3e1849]
+                      - text: Get It by Tomorrow
+                  - listitem "Popular Shopping Ideas" [ref=f3e1851]:
+                    - link "Apply the filter Get It in 2 Days to narrow results" [ref=f3e1853] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A20912642031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=6741116031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_90_2&ds=v1%3At6rgMpmkJUvong3jZlZbM%2BvP5qxU%2BpkwVE94W8%2BaXdo
+                      - checkbox [aria-hidden] [ref=f3e1856]
+                      - text: Get It in 2 Days
+                - heading "Eligible for Free Delivery" [level=2] [ref=f3e1858]
+                - list "Eligible for Free Delivery" [ref=f3e1859]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e1860]:
+                    - link "Apply the filter Free Shipping to narrow results" [ref=f3e1862] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_free_shipping_eligible%3A205563695031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=205563694031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3Aby0gvizDA%2FKROT9mkwjSSoi61Pgjd1x%2BlXaSar7qWdc
+                      - checkbox [aria-hidden] [ref=f3e1865]
+                      - text: Free Shipping
+                      - generic [ref=f3e1867]: Get FREE Shipping on eligible orders shipped by Amazon
+              - group [ref=f3e1868]:
+                - heading "Customer Reviews" [level=2] [ref=f3e1869]
+                - list "Customer Reviews" [ref=f3e1870]:
+                  - listitem [ref=f3e1871]:
+                    - link "Apply the filter 4 Stars & Up to narrow results" [ref=f3e1874] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_72%3A1318476031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=1318475031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_72_1&ds=v1%3Ax62pRVRGZoXx3vyyWUZ9i4yJ%2ByaSDpU10aMu%2BEV9YYg
+                      - generic [ref=f3e1875]: 4 Stars
+                      - text: "& Up"
+              - group [ref=f3e1877]:
+                - heading "Brands" [level=2] [ref=f3e1878]
+                - list "Brands" [ref=f3e1879]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e1880]:
+                    - link "Apply the filter OnePlus to narrow results" [ref=f3e1882] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_123%3A253649&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=91049095031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_123_1&ds=v1%3AnE9VidoCAUawIisPCaun%2BAcc81j6SU7TYI8eJ925jAw
+                      - checkbox [aria-hidden] [ref=f3e1885]
+                      - text: OnePlus
+                  - listitem "Popular Shopping Ideas" [ref=f3e1887]:
+                    - link "Apply the filter OPPO to narrow results" [ref=f3e1889] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_123%3A559198&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=91049095031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_123_2&ds=v1%3AuaqQJQ11EIA6NXIsUb8aPG2HAk8gw8YaS2wDt1xy2rY
+                      - checkbox [aria-hidden] [ref=f3e1892]
+                      - text: OPPO
+                  - listitem "Popular Shopping Ideas" [ref=f3e1894]:
+                    - link "Apply the filter Xiaomi to narrow results" [ref=f3e1896] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_123%3A338933&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=91049095031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_123_3&ds=v1%3AP%2Fs2x4Kr8bn1HDhaEbLIcHOu2NZweLUpixQwRhGeJgk
+                      - checkbox [aria-hidden] [ref=f3e1899]
+                      - text: Xiaomi
+                  - listitem "Popular Shopping Ideas" [ref=f3e1901]:
+                    - link "Apply the filter Motorola to narrow results" [ref=f3e1903] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_123%3A146762&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=91049095031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_123_4&ds=v1%3AI%2B2SniQ5ULSF53%2FWvFyRfZZYrsSimuyoGcxpK4Rit8k
+                      - checkbox [aria-hidden] [ref=f3e1906]
+                      - text: Motorola
+                  - listitem "Popular Shopping Ideas" [ref=f3e1908]:
+                    - link "Apply the filter Nokia to narrow results" [ref=f3e1910] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_123%3A329744&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=91049095031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_123_5&ds=v1%3AAYp%2FICw2ANa33w%2FhHB8VYjXw6p9Aztazbk75CSRmGkA
+                      - checkbox [aria-hidden] [ref=f3e1913]
+                      - text: Nokia
+                  - listitem "Popular Shopping Ideas" [ref=f3e1915]:
+                    - link "Apply the filter Redmi to narrow results" [ref=f3e1917] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_123%3A339703&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=91049095031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_123_6&ds=v1%3AkH4c%2FoxmE7%2FfVHstYhd6eEHYyksqZi4nk0XCNFVvWCk
+                      - checkbox [aria-hidden] [ref=f3e1920]
+                      - text: Redmi
+              - group [ref=f3e1922]:
+                - generic [ref=f3e1923]:
+                  - generic [ref=f3e1924]: Price
+                  - generic [ref=f3e1927]:
+                    - generic [ref=f3e1928]:
+                      - generic [ref=f3e1929]: ₹1,350
+                      - generic [aria-hidden] [ref=f3e1930]: –
+                      - generic [ref=f3e1931]: ₹57,100+
+                    - generic [ref=f3e1934]:
+                      - generic:
+                        - slider "Minimum price": "0"
+                      - generic [ref=f3e1935]:
+                        - slider "Maximum price": "172"
+                - list [ref=f3e1936]:
+                  - listitem [ref=f3e1937]:
+                    - link "Up to ₹2,000" [ref=f3e1939] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_36%3A-200000&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=1318502031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_36_1&ds=v1%3A%2FOPKq%2FbClScIa0sdQ9C9ASS%2FV4dRkt7p7jeNfygqSog
+                  - listitem [ref=f3e1940]:
+                    - link "₹2,000 - ₹26,000" [ref=f3e1942] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_36%3A200000-2600000&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=1318502031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_36_2&ds=v1%3A4%2FQ16GNzoZdNd3%2B%2BxYeHe1I2MG6wRraQ%2BeduHhDuSgY
+                  - listitem [ref=f3e1943]:
+                    - link "Over ₹26,000" [ref=f3e1945] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_36%3A2600000-&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=1318502031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_36_3&ds=v1%3A2YjbgmP4JurSxQ9G7%2FjVMNP2QzY5L653ZCkbr5%2FstZs
+                - heading "Deals & Discounts" [level=2] [ref=f3e1946]
+                - list "Deals & Discounts" [ref=f3e1947]:
+                  - listitem [ref=f3e1948]:
+                    - link "All Discounts" [ref=f3e1950] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_deal_type%3A26921226031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=26921223031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_deal_type_1&ds=v1%3AR9YP%2BLSE4D64gnoPw7AgksBf8uSsBbQYPGH7NDqBGtY
+                  - listitem [ref=f3e1951]:
+                    - link "Today's Deals" [ref=f3e1953] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_deal_type%3A26921224031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=26921223031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_deal_type_2&ds=v1%3Aqlx8GVUPFFAr92xq8L3da1%2FyklmBXGMJ9tnFtLq4OH4
+              - group [ref=f3e1954]:
+                - heading "Discount" [level=2] [ref=f3e1955]
+                - list "Discount" [ref=f3e1956]:
+                  - listitem [ref=f3e1957]:
+                    - link "10% Off or more" [ref=f3e1959] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_pct-off-with-tax%3A2665399031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=2665398031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3A4vmoSV4I0zMZ7kZ9IHmg68JF3Rc%2Bb8w4SUNypa8tYGk
+                  - listitem [ref=f3e1960]:
+                    - link "25% Off or more" [ref=f3e1962] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_pct-off-with-tax%3A2665400031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=2665398031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_pct-off-with-tax_2&ds=v1%3Aj6nmR2JZ3AT205S8ogMQtsvHVMPC2tv4Vw5KSSkxSjc
+                  - listitem [ref=f3e1963]:
+                    - link "35% Off or more" [ref=f3e1965] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_pct-off-with-tax%3A2665402031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=2665398031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_pct-off-with-tax_3&ds=v1%3AZe2vqvv%2FI8IgtBH842kwGHdCWdRkWnCmXEDflWx4P5A
+                  - listitem [ref=f3e1966]:
+                    - generic [ref=f3e1967]: 50% Off or more
+                  - listitem [ref=f3e1968]:
+                    - generic [ref=f3e1969]: 60% Off or more
+                  - listitem [ref=f3e1970]:
+                    - generic [ref=f3e1971]: 70% Off or more
+              - group [ref=f3e1972]:
+                - heading "Colour" [level=2] [ref=f3e1973]
+                - list "Colour" [ref=f3e1974]:
+                  - listitem [ref=f3e1975]:
+                    - generic:
+                      - link "Apply the filter Black to narrow results":
+                        - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_size_two_browse-vebin%3A15563995031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=15563994031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_1&ds=v1%3A6GMWzC2S%2BqoHXfqfl8kYT4Tu14qvKrZIjXToLvIgYTM
+                        - generic [ref=f3e1976] [cursor=pointer]
+                  - listitem [ref=f3e1977]:
+                    - generic:
+                      - link "Apply the filter Orange to narrow results":
+                        - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_size_two_browse-vebin%3A15564002031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=15563994031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_2&ds=v1%3ARsszbDbFb1lvoRfUGQWNtj2Tb8AeEbH4ufOTw3AYU5I
+                        - generic [ref=f3e1978] [cursor=pointer]
+                  - listitem [ref=f3e1979]:
+                    - generic:
+                      - link "Apply the filter Gold to narrow results":
+                        - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_size_two_browse-vebin%3A15564009031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=15563994031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_3&ds=v1%3A7U7kKrio2jJY8zFBRTowJvM2%2BsIPjKcPokWGuTEtKns
+                        - generic [ref=f3e1980] [cursor=pointer]
+                  - listitem [ref=f3e1981]:
+                    - generic:
+                      - link "Apply the filter Green to narrow results":
+                        - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_size_two_browse-vebin%3A15564005031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=15563994031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_size_two_browse-vebin_4&ds=v1%3A08VIXCrluQdBIPJP9vvBzXTa3e6FD%2FNOeux2O2HJJP0
+                        - generic [ref=f3e1982] [cursor=pointer]
+              - group [ref=f3e1983]:
+                - heading "Pay On Delivery" [level=2] [ref=f3e1984]
+                - list "Pay On Delivery" [ref=f3e1985]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e1986]:
+                    - link "Apply the filter Eligible for Pay On Delivery to narrow results" [ref=f3e1988] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_is_cod_eligible%3A4931671031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=4931670031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3A1sd4BvBxUsJ%2F4v0Q0o924OA8IBpFROSuW1a%2FXM57NLc
+                      - checkbox [aria-hidden] [ref=f3e1991]
+                      - text: Eligible for Pay On Delivery
+              - group [ref=f3e1993]:
+                - heading "Seller" [level=2] [ref=f3e1994]
+                - list "Seller" [ref=f3e1995]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e1996]:
+                    - link "Apply the filter Dawntech Etel! to narrow results" [ref=f3e1998] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_6%3AAQUYM0O99MFUT&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=1318474031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_6_1&ds=v1%3Aou5VX38jOX9pJgd9WZYnbE4x66FpgsKcC9c8s7aFlC4
+                      - checkbox [aria-hidden] [ref=f3e2001]
+                      - text: Dawntech Etel!
+                  - listitem "Popular Shopping Ideas" [ref=f3e2003]:
+                    - link "Apply the filter Clicktech Retail Private Ltd to narrow results" [ref=f3e2005] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_6%3AAJ6SIZC8YQDZX&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=1318474031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_6_2&ds=v1%3AvyUSiis3K5GpG0w87lfedkVJ%2F1MUplY2kiu3luUV6vU
+                      - checkbox [aria-hidden] [ref=f3e2008]
+                      - text: Clicktech Retail Private Ltd
+                  - listitem [ref=f3e2010]:
+                    - button "See more, Seller" [ref=f3e2013] [cursor=pointer]: See more
+              - group [ref=f3e2015]:
+                - heading "Item Condition" [level=2] [ref=f3e2016]
+                - list "Item Condition" [ref=f3e2017]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2018]:
+                    - link "Apply the filter New to narrow results" [ref=f3e2020] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_condition-type%3A8609960031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=8609959031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_condition-type_1&ds=v1%3A53Ag55BhZf%2Bc61%2F8iVkUEn%2BIF%2FLVyx71GI1FQhsQSt8
+                      - checkbox [aria-hidden] [ref=f3e2023]
+                      - text: New
+              - group [ref=f3e2025]:
+                - heading "Availability" [level=2] [ref=f3e2026]
+                - list "Availability" [ref=f3e2027]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2028]:
+                    - link "Apply the filter Include Out of Stock to narrow results" [ref=f3e2030] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_availability%3A1318485031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=1318483031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_availability_2&ds=v1%3AZ3n4xREMzuXEef0iN5meBdAQ3qHbCEWpy01NPZzBJE8
+                      - checkbox [aria-hidden] [ref=f3e2033]
+                      - text: Include Out of Stock
+              - group [ref=f3e2035]:
+                - heading "New Arrivals" [level=2] [ref=f3e2036]
+                - list "New Arrivals" [ref=f3e2037]:
+                  - listitem [ref=f3e2038]:
+                    - link "Last 30 days" [ref=f3e2040] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_date_first_available_absolute%3A1318487031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=1318486031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_date_first_available_absolute_1&ds=v1%3AuAkKMNPz4osQEw91rM%2Fvizcf%2FtpvNBuj2f3hBeNKc%2Bw
+                  - listitem [ref=f3e2041]:
+                    - link "Last 90 days" [ref=f3e2043] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_date_first_available_absolute%3A1318488031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=1318486031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_date_first_available_absolute_2&ds=v1%3A9yW9iNG%2BAzO6xaHk9qG3OWQnS9JhYx3NpaSLzJRdNCk
+              - group [ref=f3e2044]:
+                - heading "Battery Type" [level=2] [ref=f3e2045]
+                - list "Battery Type" [ref=f3e2046]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2047]:
+                    - link "Apply the filter Lithium-Ion to narrow results" [ref=f3e2049] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015500034111%3A100427319031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100427310031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015500034111_1&ds=v1%3AjMhz%2F0pLBulZAlYY2K6bSwWKdqqNKLi8W5xspAznXKs
+                      - checkbox [aria-hidden] [ref=f3e2052]
+                      - text: Lithium-Ion
+              - group [ref=f3e2054]:
+                - heading "Jack Type" [level=2] [ref=f3e2055]
+                - list "Jack Type" [ref=f3e2056]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2057]:
+                    - link "Apply the filter 3.5 mm to narrow results" [ref=f3e2059] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015501406111%3A100427563031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100427546031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015501406111_1&ds=v1%3AlWLMvoeoDVIZamzo17u%2F5W%2FvSi8fyfAxj6Eb58oepCQ
+                      - checkbox [aria-hidden] [ref=f3e2062]
+                      - text: 3.5 mm
+              - group [ref=f3e2064]:
+                - heading "Display Resolution" [level=2] [ref=f3e2065]
+                - list "Display Resolution" [ref=f3e2066]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2067]:
+                    - link "Apply the filter 240 x 320 to narrow results" [ref=f3e2069] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002090229111%3A27345197031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27345181031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002090229111_1&ds=v1%3AwRzpbZK7IXH%2F7rI%2FnUI347GHsvBSvS6q4HFdJNFRHAQ
+                      - checkbox [aria-hidden] [ref=f3e2072]
+                      - text: 240 x 320
+              - group [ref=f3e2074]:
+                - heading "Included Components" [level=2] [ref=f3e2075]
+                - list "Included Components" [ref=f3e2076]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2077]:
+                    - link "Apply the filter Power Adapter to narrow results" [ref=f3e2079] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101013594324111%3A66008624031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=66008593031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101013594324111_1&ds=v1%3A8%2FAexYXjEMQtbsLLxuECIMWcNQm%2BLo6%2BLvrAKQ02tFA
+                      - checkbox [aria-hidden] [ref=f3e2082]
+                      - text: Power Adapter
+                  - listitem "Popular Shopping Ideas" [ref=f3e2084]:
+                    - link "Apply the filter Phone Case to narrow results" [ref=f3e2086] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101013594324111%3A66008623031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=66008593031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101013594324111_2&ds=v1%3AtcKQZzj6i9%2BRZj%2FFv3GG3QgWJDrtQ1ADRsP32DecAAw
+                      - checkbox [aria-hidden] [ref=f3e2089]
+                      - text: Phone Case
+                  - listitem "Popular Shopping Ideas" [ref=f3e2091]:
+                    - link "Apply the filter Quick Start Guide to narrow results" [ref=f3e2093] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101013594324111%3A213480632031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=66008593031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101013594324111_3&ds=v1%3A0yneVw1jf%2BVp6otL5H1mtTTPaln6PHLEXnrPU5%2F3xyo
+                      - checkbox [aria-hidden] [ref=f3e2096]
+                      - text: Quick Start Guide
+                  - listitem "Popular Shopping Ideas" [ref=f3e2098]:
+                    - link "Apply the filter SIM Tray Ejector to narrow results" [ref=f3e2100] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101013594324111%3A66008617031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=66008593031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101013594324111_4&ds=v1%3AIk3ZRcHl8NITkkxV6Stant7s1f73Eh6sJ6mcUSwEeyI
+                      - checkbox [aria-hidden] [ref=f3e2103]
+                      - text: SIM Tray Ejector
+                  - listitem "Popular Shopping Ideas" [ref=f3e2105]:
+                    - link "Apply the filter USB Cable to narrow results" [ref=f3e2107] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101013594324111%3A66008618031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=66008593031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101013594324111_5&ds=v1%3A9%2FrVL1yc0a7eSbaCNWhtNqCfdo2buANY7TsS4bBhrFg
+                      - checkbox [aria-hidden] [ref=f3e2110]
+                      - text: USB Cable
+              - group [ref=f3e2112]:
+                - heading "Country of Origin" [level=2] [ref=f3e2113]
+                - list "Country of Origin" [ref=f3e2114]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2115]:
+                    - link "Apply the filter India to narrow results" [ref=f3e2117] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_country_of_origin-bin%3AIN&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=215263484031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_country_of_origin-bin_1&ds=v1%3Ap%2FhKzLmGgOMG5vYrx1DmOnWRAjdQToPCd9QVxZssxsg
+                      - checkbox [aria-hidden] [ref=f3e2120]
+                      - text: India
+                  - listitem "Popular Shopping Ideas" [ref=f3e2122]:
+                    - link "Apply the filter China to narrow results" [ref=f3e2124] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_country_of_origin-bin%3ACN&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=215263484031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_country_of_origin-bin_2&ds=v1%3AWYfXDjBhTXeLlM1oGEQBeLFvmblUW8rIsYLVY2WwVLM
+                      - checkbox [aria-hidden] [ref=f3e2127]
+                      - text: China
+              - group [ref=f3e2129]:
+                - heading "Effective Video Resolution" [level=2] [ref=f3e2130]
+                - list "Effective Video Resolution" [ref=f3e2131]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2132]:
+                    - link "Apply the filter 3 MP & above to narrow results" [ref=f3e2134] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015501384111%3A100427324031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100427312031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015501384111_1&ds=v1%3A9wwxioPn08Cl1OQEb7sS2h%2BZBptRTQpPVk3qmZRsTuY
+                      - checkbox [aria-hidden] [ref=f3e2137]
+                      - text: 3 MP & above
+              - group [ref=f3e2139]:
+                - heading "Wireless Network Technology" [level=2] [ref=f3e2140]
+                - list "Wireless Network Technology" [ref=f3e2141]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2142]:
+                    - link "Apply the filter GSM to narrow results" [ref=f3e2144] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015498571111%3A100436155031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100436133031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015498571111_1&ds=v1%3AcrNbR28xjZRcz%2B%2B38LbswS0yIgTF7Vrvfbi1%2FdU7QE8
+                      - checkbox [aria-hidden] [ref=f3e2147]
+                      - text: GSM
+                  - listitem "Popular Shopping Ideas" [ref=f3e2149]:
+                    - link "Apply the filter LTE to narrow results" [ref=f3e2151] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015498571111%3A100436153031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100436133031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015498571111_2&ds=v1%3An3FGcxq2V%2BxyVjLkLNclcwDaYEG%2FtL0u5bbWSoFoVKI
+                      - checkbox [aria-hidden] [ref=f3e2154]
+                      - text: LTE
+                  - listitem "Popular Shopping Ideas" [ref=f3e2156]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=f3e2158] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015498571111%3A100436151031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100436133031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015498571111_3&ds=v1%3AxYCrbrBmn1IPZtE28EtsKewcA7ixpE366rR25QeBC68
+                      - checkbox [aria-hidden] [ref=f3e2161]
+                      - text: Wi-Fi
+              - group [ref=f3e2163]:
+                - heading "GPS Navigation" [level=2] [ref=f3e2164]
+                - list "GPS Navigation" [ref=f3e2165]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2166]:
+                    - link "Apply the filter False to narrow results" [ref=f3e2168] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015364874111%3A96329644031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=96329629031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015364874111_1&ds=v1%3AClNlnqfppg35OfRD6CBlxChqOT%2FBn7ENWaRf%2FMURQYQ
+                      - checkbox [aria-hidden] [ref=f3e2171]
+                      - text: "False"
+                  - listitem "Popular Shopping Ideas" [ref=f3e2173]:
+                    - link "Apply the filter True to narrow results" [ref=f3e2175] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015364874111%3A96329643031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=96329629031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015364874111_2&ds=v1%3A14DCfi231d98uxCr1XGmPpplUNXPlmCJUtRRDtRJhJk
+                      - checkbox [aria-hidden] [ref=f3e2178]
+                      - text: "True"
+              - group [ref=f3e2180]:
+                - heading "Sim Card Size" [level=2] [ref=f3e2181]
+                - list "Sim Card Size" [ref=f3e2182]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2183]:
+                    - link "Apply the filter Nano to narrow results" [ref=f3e2185] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002989370111%3A27179455031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27179438031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002989370111_1&ds=v1%3AC5RfYyoHHgty0RSlOTNpd%2Ba%2F6UNqI5KvNtiRdWlbG9U
+                      - checkbox [aria-hidden] [ref=f3e2188]
+                      - text: Nano
+              - group [ref=f3e2190]:
+                - heading "Input" [level=2] [ref=f3e2191]
+                - list "Input" [ref=f3e2192]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2193]:
+                    - link "Apply the filter Touchscreen to narrow results" [ref=f3e2195] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002097072111%3A27362061031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27362059031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002097072111_1&ds=v1%3A5nmG7uX%2Fy0MCEMtjaEPkuNBmIvECHwADZehaRas4whM
+                      - checkbox [aria-hidden] [ref=f3e2198]
+                      - text: Touchscreen
+                  - listitem "Popular Shopping Ideas" [ref=f3e2200]:
+                    - link "Apply the filter Buttons to narrow results" [ref=f3e2202] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002097072111%3A27362063031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27362059031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002097072111_2&ds=v1%3A8whH%2B7c%2BT3U4F2JucDSp42qzGrYJIWlT8kXjfAWr5oI
+                      - checkbox [aria-hidden] [ref=f3e2205]
+                      - text: Buttons
+                  - listitem "Popular Shopping Ideas" [ref=f3e2207]:
+                    - link "Apply the filter Keypad to narrow results" [ref=f3e2209] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002097072111%3A27362068031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27362059031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002097072111_3&ds=v1%3AYtLhLRpYAl75SLug43d%2BgPtni8oCzYnJWkOi0%2FTcnpg
+                      - checkbox [aria-hidden] [ref=f3e2212]
+                      - text: Keypad
+              - group [ref=f3e2214]:
+                - heading "Rear Camera Photo Sensor Resolution" [level=2] [ref=f3e2215]
+                - list "Rear Camera Photo Sensor Resolution" [ref=f3e2216]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2217]:
+                    - link "Apply the filter Up to 9.9 MP to narrow results" [ref=f3e2219] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003477899111%3A42253779031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=42253749031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003477899111_1&ds=v1%3Ackg7dXdHKUuJb65V4lXPL6IBCXve5QXdFnrLxVz9ntY
+                      - checkbox [aria-hidden] [ref=f3e2222]
+                      - text: Up to 9.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=f3e2224]:
+                    - link "Apply the filter 16 MP & Above to narrow results" [ref=f3e2226] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003477899111%3A42253778031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=42253749031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003477899111_2&ds=v1%3A7oNPtjcLu%2FDUq24VMJTmClRiA5NKPBnLGCIVLhpPlWg
+                      - checkbox [aria-hidden] [ref=f3e2229]
+                      - text: 16 MP & Above
+              - group [ref=f3e2231]:
+                - heading "Connector Type" [level=2] [ref=f3e2232]
+                - list "Connector Type" [ref=f3e2233]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2234]:
+                    - link "Apply the filter 3.5mm Jack to narrow results" [ref=f3e2236] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002085485111%3A27403492031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27403487031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002085485111_1&ds=v1%3AupIAhyu72CbH%2F%2FbkZ0kMRRgNR8wpeGDWLJe2BeVXb%2Fc
+                      - checkbox [aria-hidden] [ref=f3e2239]
+                      - text: 3.5mm Jack
+                  - listitem "Popular Shopping Ideas" [ref=f3e2241]:
+                    - link "Apply the filter USB Type C to narrow results" [ref=f3e2243] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002085485111%3A27403491031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27403487031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002085485111_2&ds=v1%3A9iZHapx2oTHXhET03gdgqkeSLH1C5grjmMda2GVLL0g
+                      - checkbox [aria-hidden] [ref=f3e2246]
+                      - text: USB Type C
+              - group [ref=f3e2248]:
+                - heading "Cellular Technology" [level=2] [ref=f3e2249]
+                - list "Cellular Technology" [ref=f3e2250]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2251]:
+                    - link "Apply the filter 2G to narrow results" [ref=f3e2253] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003469290111%3A33962380031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=33962288031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003469290111_1&ds=v1%3ADEHHbXCJu7j6DGDSKG3YeiaQOfgcPhCNejwc4Etdi5Q
+                      - checkbox [aria-hidden] [ref=f3e2256]
+                      - text: 2G
+                  - listitem "Popular Shopping Ideas" [ref=f3e2258]:
+                    - link "Apply the filter 5G to narrow results" [ref=f3e2260] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003469290111%3A33962382031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=33962288031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003469290111_2&ds=v1%3AmsHYahdaHqDDtU5zlEncWDjedwSwYdwVwoeudKCkAlk
+                      - checkbox [aria-hidden] [ref=f3e2263]
+                      - text: 5G
+              - group [ref=f3e2265]:
+                - heading "Screen Size" [level=2] [ref=f3e2266]
+                - list "Screen Size" [ref=f3e2267]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2268]:
+                    - link "Apply the filter Up to 12.9 cm to narrow results" [ref=f3e2270] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_feature_browse-bin%3A212266965031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=212266959031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3A4fVx8e7lAd%2FOG3CaLjOmCP0i4jamkK%2BqS51%2BGWbJ2Kc
+                      - checkbox [aria-hidden] [ref=f3e2273]
+                      - text: Up to 12.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f3e2275]:
+                    - link "Apply the filter 15 to 17.9 cm to narrow results" [ref=f3e2277] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_feature_browse-bin%3A212266964031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=212266959031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3Afld7AQv7nx44GQxlITC6Ide%2FmBn0njZQFVpFPDU%2B3S4
+                      - checkbox [aria-hidden] [ref=f3e2280]
+                      - text: 15 to 17.9 cm
+              - group [ref=f3e2282]:
+                - heading "Supported Satellite Navigation System" [level=2] [ref=f3e2283]
+                - list "Supported Satellite Navigation System" [ref=f3e2284]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2285]:
+                    - link "Apply the filter GPS to narrow results" [ref=f3e2287] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015498432111%3A100424905031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100424895031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015498432111_1&ds=v1%3ADRZCxKOdKUN5eS55GXa87EIouWLLKiy2iMhD%2BgMfi7I
+                      - checkbox [aria-hidden] [ref=f3e2290]
+                      - text: GPS
+                  - listitem "Popular Shopping Ideas" [ref=f3e2292]:
+                    - link "Apply the filter GLONASS to narrow results" [ref=f3e2294] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015498432111%3A100424903031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100424895031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015498432111_2&ds=v1%3Apq0pcSV474Ke%2FKna%2FnKIoN1Vadl90BFG%2Fv4ZO0H%2B%2BLU
+                      - checkbox [aria-hidden] [ref=f3e2297]
+                      - text: GLONASS
+                  - listitem "Popular Shopping Ideas" [ref=f3e2299]:
+                    - link "Apply the filter Galileo to narrow results" [ref=f3e2301] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015498432111%3A100424904031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100424895031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015498432111_3&ds=v1%3AjcbJznsDgZHQDm5NQLzScBWIF1zS6DYoTeDNWCcEpXA
+                      - checkbox [aria-hidden] [ref=f3e2304]
+                      - text: Galileo
+                  - listitem "Popular Shopping Ideas" [ref=f3e2306]:
+                    - link "Apply the filter QZSS to narrow results" [ref=f3e2308] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015498432111%3A100424902031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100424895031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015498432111_4&ds=v1%3AM2i2iL8%2FEiOwOkc6IjmpI6QSLCTEE%2FgGN0zOqFNjhHk
+                      - checkbox [aria-hidden] [ref=f3e2311]
+                      - text: QZSS
+              - group [ref=f3e2313]:
+                - heading "Mobile Phone Primary Camera Resolution" [level=2] [ref=f3e2314]
+                - list "Mobile Phone Primary Camera Resolution" [ref=f3e2315]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2316]:
+                    - link "Apply the filter Up to 3.9 MP to narrow results" [ref=f3e2318] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_feature_fourteen_browse-bin%3A21329551031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=21345983031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_feature_fourteen_browse-bin_1&ds=v1%3AaLVSL8NhlOk5PyT%2Faj7V7%2FYfTFYnABjLLKrkoQg1tEg
+                      - checkbox [aria-hidden] [ref=f3e2321]
+                      - text: Up to 3.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=f3e2323]:
+                    - link "Apply the filter 4 - 7.9 MP to narrow results" [ref=f3e2325] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_feature_fourteen_browse-bin%3A21329552031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=21345983031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_feature_fourteen_browse-bin_2&ds=v1%3AgcFABc%2BCugHV1UPP5p%2BZCVrXJHwv9ceiijapkBboUyg
+                      - checkbox [aria-hidden] [ref=f3e2328]
+                      - text: 4 - 7.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=f3e2330]:
+                    - link "Apply the filter 32 MP & Above to narrow results" [ref=f3e2332] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_feature_fourteen_browse-bin%3A21329559031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=21345983031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_feature_fourteen_browse-bin_3&ds=v1%3AqLu6EMiF%2BOI6%2BpQXyok0zDfxWSGh5akvF5ZipYOzcCM
+                      - checkbox [aria-hidden] [ref=f3e2335]
+                      - text: 32 MP & Above
+              - group [ref=f3e2337]:
+                - heading "Camera Resolution" [level=2] [ref=f3e2338]
+                - list "Camera Resolution" [ref=f3e2339]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2340]:
+                    - link "Apply the filter Up to 2.9 MP to narrow results" [ref=f3e2342] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1004151207091%3A1898703031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=1898694031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1004151207091_1&ds=v1%3AECGmfVx6ZipmVuS8IeAnyoNcxTw6Ub9boxlF92NCP54
+                      - checkbox [aria-hidden] [ref=f3e2345]
+                      - text: Up to 2.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=f3e2347]:
+                    - link "Apply the filter 3 to 4.9 MP to narrow results" [ref=f3e2349] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1004151207091%3A1898704031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=1898694031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1004151207091_2&ds=v1%3ArmdFLFqtxQD%2FBJJ48h4lRh5AI5SMlLHrOxbeUvYTgKo
+                      - checkbox [aria-hidden] [ref=f3e2352]
+                      - text: 3 to 4.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=f3e2354]:
+                    - link "Apply the filter 20 MP & above to narrow results" [ref=f3e2356] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1004151207091%3A1898707031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=1898694031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1004151207091_3&ds=v1%3AuS5cn009Byq3bAtg8ZI4QSjF8arbH6Sk09zJYS8DIhs
+                      - checkbox [aria-hidden] [ref=f3e2359]
+                      - text: 20 MP & above
+              - group [ref=f3e2361]:
+                - heading "Length" [level=2] [ref=f3e2362]
+                - list "Length" [ref=f3e2363]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2364]:
+                    - link "Apply the filter 10 to 12.9 cm to narrow results" [ref=f3e2366] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015506536111%3A100445397031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100445361031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015506536111_1&ds=v1%3A98zPEkBMAQfCOLbusr1hxbth3tCjgR2wWY7Mxk4S2qw
+                      - checkbox [aria-hidden] [ref=f3e2369]
+                      - text: 10 to 12.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f3e2371]:
+                    - link "Apply the filter 13 to 14.9 cm to narrow results" [ref=f3e2373] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015506536111%3A100445396031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100445361031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015506536111_2&ds=v1%3AJFUW3phdvlwNC62InaXcWw%2FmRb%2F6kVCOttqzUIztO4o
+                      - checkbox [aria-hidden] [ref=f3e2376]
+                      - text: 13 to 14.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f3e2378]:
+                    - link "Apply the filter 15 cm & above to narrow results" [ref=f3e2380] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015506536111%3A100445398031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100445361031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015506536111_3&ds=v1%3AgJ5YSTLDHhf9z0nR8sQJYlm7LkkUIJvcldr4oy67%2Fb4
+                      - checkbox [aria-hidden] [ref=f3e2383]
+                      - text: 15 cm & above
+              - group [ref=f3e2385]:
+                - heading "SIM Card Slot Count" [level=2] [ref=f3e2386]
+                - list "SIM Card Slot Count" [ref=f3e2387]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2388]:
+                    - link "Apply the filter Single SIM to narrow results" [ref=f3e2390] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002989427111%3A27179458031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27179439031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002989427111_1&ds=v1%3A2utAxZrJf6XeWYl9Mfuh84dpJ2qBQf8vVHauc1vYrU0
+                      - checkbox [aria-hidden] [ref=f3e2393]
+                      - text: Single SIM
+                  - listitem "Popular Shopping Ideas" [ref=f3e2395]:
+                    - link "Apply the filter Dual SIM to narrow results" [ref=f3e2397] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002989427111%3A27179459031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27179439031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002989427111_2&ds=v1%3A7m2LaYcAF5L8%2F7BmCS3KhGWG0czKr0GmiNxPRr035ng
+                      - checkbox [aria-hidden] [ref=f3e2400]
+                      - text: Dual SIM
+              - group [ref=f3e2402]:
+                - heading "Security Feature" [level=2] [ref=f3e2403]
+                - list "Security Feature" [ref=f3e2404]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2405]:
+                    - link "Apply the filter Fingerprint Recognition to narrow results" [ref=f3e2407] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002085472111%3A27355812031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27355796031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002085472111_1&ds=v1%3Ay87IE0%2BjoadOxUnioMO7HTY2valSvhRhUt0WubyxdwQ
+                      - checkbox [aria-hidden] [ref=f3e2410]
+                      - text: Fingerprint Recognition
+              - group [ref=f3e2412]:
+                - heading "Phone Talk Time" [level=2] [ref=f3e2413]
+                - list "Phone Talk Time" [ref=f3e2414]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2415]:
+                    - link "Apply the filter 25 h & above to narrow results" [ref=f3e2417] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015498402111%3A100424911031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100424897031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015498402111_1&ds=v1%3AlHJ1WFuxiox1XDJ9X8H4XtSXOBQRkh1%2Bfgr7WFHHNlk
+                      - checkbox [aria-hidden] [ref=f3e2420]
+                      - text: 25 h & above
+              - group [ref=f3e2422]:
+                - heading "Width" [level=2] [ref=f3e2423]
+                - list "Width" [ref=f3e2424]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2425]:
+                    - link "Apply the filter 5 to 7.9 cm to narrow results" [ref=f3e2427] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015506639111%3A100445394031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100445360031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015506639111_1&ds=v1%3ALG93waYW%2Fel5ul6Dlp0iONys%2FeVh6S1NPn0xyDMWfT4
+                      - checkbox [aria-hidden] [ref=f3e2430]
+                      - text: 5 to 7.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f3e2432]:
+                    - link "Apply the filter 8 cm & above to narrow results" [ref=f3e2434] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015506639111%3A100445391031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100445360031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015506639111_2&ds=v1%3A%2BTS%2BCAV0gVpGDSgaVpy9seOBUKh3H7onv7mEshJxlhs
+                      - checkbox [aria-hidden] [ref=f3e2437]
+                      - text: 8 cm & above
+              - group [ref=f3e2439]:
+                - heading "Front Camera Resolution" [level=2] [ref=f3e2440]
+                - list "Front Camera Resolution" [ref=f3e2441]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2442]:
+                    - link "Apply the filter 7.0 to 9.9 MP to narrow results" [ref=f3e2444] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003565058111%3A61505201031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=61505195031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003565058111_1&ds=v1%3AD1VloaOWhfdZdwr4mVhrd1JSu8PBxU5y3I8e3wHsRY0
+                      - checkbox [aria-hidden] [ref=f3e2447]
+                      - text: 7.0 to 9.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=f3e2449]:
+                    - link "Apply the filter 13.0 MP & above to narrow results" [ref=f3e2451] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003565058111%3A61505197031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=61505195031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003565058111_2&ds=v1%3AV%2Fyw78Z7fuzOy2yR3HoguvKzHqvPmccuZeXN9cYBOPQ
+                      - checkbox [aria-hidden] [ref=f3e2454]
+                      - text: 13.0 MP & above
+              - group [ref=f3e2456]:
+                - heading "Processor Speed" [level=2] [ref=f3e2457]
+                - list "Processor Speed" [ref=f3e2458]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2459]:
+                    - link "Apply the filter 2 - 2.4 GHz to narrow results" [ref=f3e2461] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_feature_nine_browse-bin%3A8561126031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=8561123031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_feature_nine_browse-bin_1&ds=v1%3AQx2BbV%2FOFlcM0SU622AhxEoWmCxGhGtmGkJxTgERjwY
+                      - checkbox [aria-hidden] [ref=f3e2464]
+                      - text: 2 - 2.4 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f3e2466]:
+                    - link "Apply the filter 2.5 GHz & Above to narrow results" [ref=f3e2468] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_feature_nine_browse-bin%3A8561127031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=8561123031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_feature_nine_browse-bin_2&ds=v1%3Axwjayutg2rvZnxAz9GuW0V1sV4%2FKrLBy4T2wwkfIJRQ
+                      - checkbox [aria-hidden] [ref=f3e2471]
+                      - text: 2.5 GHz & Above
+              - group [ref=f3e2473]:
+                - heading "Display Type" [level=2] [ref=f3e2474]
+                - list "Display Type" [ref=f3e2475]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2476]:
+                    - link "Apply the filter AMOLED to narrow results" [ref=f3e2478] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101013595158111%3A66009619031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=66009617031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101013595158111_1&ds=v1%3AFHvyX4unadzu7TB4xyIgUsgpET2FUGTk3oEBLcjYK54
+                      - checkbox [aria-hidden] [ref=f3e2481]
+                      - text: AMOLED
+                  - listitem "Popular Shopping Ideas" [ref=f3e2483]:
+                    - link "Apply the filter LCD to narrow results" [ref=f3e2485] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101013595158111%3A66009618031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=66009617031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101013595158111_2&ds=v1%3AaRrH59VZGjyanFRTtgpmpeMyWCYPfURj63nZnPaa584
+                      - checkbox [aria-hidden] [ref=f3e2488]
+                      - text: LCD
+              - group [ref=f3e2490]:
+                - heading "RAM Size" [level=2] [ref=f3e2491]
+                - list "RAM Size" [ref=f3e2492]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2493]:
+                    - link "Apply the filter Up to 1.9 GB to narrow results" [ref=f3e2495] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003495121111%3A44897294031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=44897277031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003495121111_1&ds=v1%3A5hnfMIQMYrBTjZlgeH54ej04ax%2FcEaYjaEh372h6UWw
+                      - checkbox [aria-hidden] [ref=f3e2498]
+                      - text: Up to 1.9 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2500]:
+                    - link "Apply the filter 4 to 5.9 GB to narrow results" [ref=f3e2502] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003495121111%3A44897296031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=44897277031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003495121111_2&ds=v1%3AJi5LiPAujIFhnrS%2BqBASsP41feR5ASlIu%2FSQWOtQ5Lg
+                      - checkbox [aria-hidden] [ref=f3e2505]
+                      - text: 4 to 5.9 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2507]:
+                    - link "Apply the filter 6 to 7.9 GB to narrow results" [ref=f3e2509] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003495121111%3A44897287031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=44897277031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003495121111_3&ds=v1%3AcAJ5gtPAPAImGIVwBIN3ssHWUsNrwAwSqQk6O6vGlrc
+                      - checkbox [aria-hidden] [ref=f3e2512]
+                      - text: 6 to 7.9 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2514]:
+                    - link "Apply the filter 8 to 9.9 GB to narrow results" [ref=f3e2516] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003495121111%3A44897288031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=44897277031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003495121111_4&ds=v1%3ADawgyf5%2FlU%2B6uhqeQCHMY19pWKxPjweCK%2FPJ9nAuSH8
+                      - checkbox [aria-hidden] [ref=f3e2519]
+                      - text: 8 to 9.9 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2521]:
+                    - link "Apply the filter 10 GB & Above to narrow results" [ref=f3e2523] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003495121111%3A44897292031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=44897277031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003495121111_5&ds=v1%3Ayzs50%2FF3uphrMYV8mQz%2Fi%2B%2FJ%2BFTWOvUygZAL56dX9xg
+                      - checkbox [aria-hidden] [ref=f3e2526]
+                      - text: 10 GB & Above
+              - group [ref=f3e2528]:
+                - heading "Display Refresh Rate in Hertz" [level=2] [ref=f3e2529]
+                - list "Display Refresh Rate in Hertz" [ref=f3e2530]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2531]:
+                    - link "Apply the filter 120 to narrow results" [ref=f3e2533] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101017397158111%3A214852071031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=214852064031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101017397158111_1&ds=v1%3Amgh3ZcS5BDEIK9I0gUtooIlDkQ180gkbykegOxLkUYM
+                      - checkbox [aria-hidden] [ref=f3e2536]
+                      - text: "120"
+                  - listitem "Popular Shopping Ideas" [ref=f3e2538]:
+                    - link "Apply the filter 144 to narrow results" [ref=f3e2540] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101017397158111%3A214852068031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=214852064031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101017397158111_2&ds=v1%3ANVDLct1d3iTTZw%2Bon%2FgBTe3QHwOykJdOik%2B8oW82TtA
+                      - checkbox [aria-hidden] [ref=f3e2543]
+                      - text: "144"
+              - group [ref=f3e2545]:
+                - heading "Battery Capacity" [level=2] [ref=f3e2546]
+                - list "Battery Capacity" [ref=f3e2547]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2548]:
+                    - link "Apply the filter Up to 2,999 mAh to narrow results" [ref=f3e2550] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015098008111%3A91805328031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=91805324031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015098008111_1&ds=v1%3AdhKvtGjnV8QM0BKS%2FklKO5TD8vbjwQHl41mBsaHtX0g
+                      - checkbox [aria-hidden] [ref=f3e2553]
+                      - text: Up to 2,999 mAh
+                  - listitem "Popular Shopping Ideas" [ref=f3e2555]:
+                    - link "Apply the filter 4,000 to 4,999 mAh to narrow results" [ref=f3e2557] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015098008111%3A91805325031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=91805324031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015098008111_2&ds=v1%3APVDl0M3d0tFWjtnZt5ubkUkfAOtyiThMBcv4jqg%2FExU
+                      - checkbox [aria-hidden] [ref=f3e2560]
+                      - text: 4,000 to 4,999 mAh
+                  - listitem "Popular Shopping Ideas" [ref=f3e2562]:
+                    - link "Apply the filter 6,000 mAh & Above to narrow results" [ref=f3e2564] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015098008111%3A92071917031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=91805324031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015098008111_3&ds=v1%3Arm5vHvUPxgkejX5OPsr7PInV1lnMZo9863Dd6N7GO9U
+                      - checkbox [aria-hidden] [ref=f3e2567]
+                      - text: 6,000 mAh & Above
+              - group [ref=f3e2569]:
+                - heading "Weight" [level=2] [ref=f3e2570]
+                - list "Weight" [ref=f3e2571]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2572]:
+                    - link "Apply the filter Up to 141.9 g to narrow results" [ref=f3e2574] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003491669111%3A42659590031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=42659587031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003491669111_1&ds=v1%3A%2F4MZzbvATMhJVcMRP9KAmRmbo%2B5jUyRLTw5uA5nshPs
+                      - checkbox [aria-hidden] [ref=f3e2577]
+                      - text: Up to 141.9 g
+                  - listitem "Popular Shopping Ideas" [ref=f3e2579]:
+                    - link "Apply the filter 142 to 197.9 g to narrow results" [ref=f3e2581] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003491669111%3A42659588031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=42659587031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003491669111_2&ds=v1%3A%2BHaOOmukQTjx0ad1%2F7YPPFa6zmSFU2dCB1OVG09cxkQ
+                      - checkbox [aria-hidden] [ref=f3e2584]
+                      - text: 142 to 197.9 g
+                  - listitem "Popular Shopping Ideas" [ref=f3e2586]:
+                    - link "Apply the filter 198 to 254.9 g to narrow results" [ref=f3e2588] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003491669111%3A42659589031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=42659587031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003491669111_3&ds=v1%3A1DNK8aEyoeJflt4FeVCAyOLr2dTzNHi8aRkKdzGjy10
+                      - checkbox [aria-hidden] [ref=f3e2591]
+                      - text: 198 to 254.9 g
+              - group [ref=f3e2593]:
+                - heading "Storage Capacity" [level=2] [ref=f3e2594]
+                - list "Storage Capacity" [ref=f3e2595]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2596]:
+                    - link "Apply the filter Up to 3.9 GB to narrow results" [ref=f3e2598] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003492455111%3A44349049031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=44349045031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003492455111_1&ds=v1%3AINkNWU4HB%2BsVHbLuB288sDAFmLOGDH%2BlP5%2Fmvt2rJ20
+                      - checkbox [aria-hidden] [ref=f3e2601]
+                      - text: Up to 3.9 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2603]:
+                    - link "Apply the filter 128 GB to narrow results" [ref=f3e2605] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003492455111%3A81332994031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=44349045031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003492455111_2&ds=v1%3ATM20zs8EZtOtkHAhNcs%2BgvpPEn0243lcvOojsdXBC9Y
+                      - checkbox [aria-hidden] [ref=f3e2608]
+                      - text: 128 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2610]:
+                    - link "Apply the filter 256 GB to narrow results" [ref=f3e2612] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003492455111%3A81332996031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=44349045031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003492455111_3&ds=v1%3AjFSq4IUId6a6BRb%2B817ZHG7%2BpnGXFQG7EPo%2BGubZGSA
+                      - checkbox [aria-hidden] [ref=f3e2615]
+                      - text: 256 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2617]:
+                    - link "Apply the filter 512 GB & above to narrow results" [ref=f3e2619] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003492455111%3A92070749031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=44349045031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003492455111_4&ds=v1%3A9CBgdpmVQrpV8HTAVFzCEoonw3pfA99MFinj60RbC%2B0
+                      - checkbox [aria-hidden] [ref=f3e2622]
+                      - text: 512 GB & above
+              - group [ref=f3e2624]:
+                - heading "Market Version" [level=2] [ref=f3e2625]
+                - list "Market Version" [ref=f3e2626]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2627]:
+                    - link "Apply the filter Indian Version to narrow results" [ref=f3e2629] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101018080644111%3A222422521031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=222422518031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101018080644111_1&ds=v1%3AvPCqAl3k5x%2FCXBXOG3IwpsgjkmX4nxRVt4K7ban5KsI
+                      - checkbox [aria-hidden] [ref=f3e2632]
+                      - text: Indian Version
+              - group [ref=f3e2634]:
+                - heading "Battery Life" [level=2] [ref=f3e2635]
+                - list "Battery Life" [ref=f3e2636]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2637]:
+                    - link "Apply the filter 13 to 18.9 h to narrow results" [ref=f3e2639] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003486052111%3A42062132031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=42062008031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003486052111_1&ds=v1%3ATMHtfikCrq3OeuT2Hv45jLO7ZFtJLX%2BdhgvI2kJjg%2B8
+                      - checkbox [aria-hidden] [ref=f3e2642]
+                      - text: 13 to 18.9 h
+                  - listitem "Popular Shopping Ideas" [ref=f3e2644]:
+                    - link "Apply the filter 19 h & above to narrow results" [ref=f3e2646] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003486052111%3A42062130031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=42062008031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003486052111_2&ds=v1%3ARwAv0qo8P4vdZSvqoGBRzDJAKllgESWwQpq2Bqdv9DY
+                      - checkbox [aria-hidden] [ref=f3e2649]
+                      - text: 19 h & above
+              - group [ref=f3e2651]:
+                - heading "Connectivity" [level=2] [ref=f3e2652]
+                - list "Connectivity" [ref=f3e2653]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2654]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=f3e2656] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002112230111%3A27363277031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27363274031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002112230111_1&ds=v1%3A0Kf2d3FN00QTI2o8Y0wkyqrr2koX6EwYUVk1VnxD7Ys
+                      - checkbox [aria-hidden] [ref=f3e2659]
+                      - text: Bluetooth
+                  - listitem "Popular Shopping Ideas" [ref=f3e2661]:
+                    - link "Apply the filter Infrared to narrow results" [ref=f3e2663] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002112230111%3A27363275031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27363274031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002112230111_2&ds=v1%3AQWYnwE6HMLxLEJiPASyVFKDMzCmiN0YIGuWsTXe0a60
+                      - checkbox [aria-hidden] [ref=f3e2666]
+                      - text: Infrared
+                  - listitem "Popular Shopping Ideas" [ref=f3e2668]:
+                    - link "Apply the filter NFC to narrow results" [ref=f3e2670] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002112230111%3A27363279031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27363274031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002112230111_3&ds=v1%3AGXUMavXT1xJdlNMKMFsAy53I95wqz9dqIMQhr%2B%2Fkh5g
+                      - checkbox [aria-hidden] [ref=f3e2673]
+                      - text: NFC
+                  - listitem "Popular Shopping Ideas" [ref=f3e2675]:
+                    - link "Apply the filter USB to narrow results" [ref=f3e2677] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002112230111%3A27363276031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27363274031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002112230111_4&ds=v1%3AUV%2FRRBxIKOIIqCbhOwQwL4M4T3Y4PjhWy9TFHDtcYXU
+                      - checkbox [aria-hidden] [ref=f3e2680]
+                      - text: USB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2682]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=f3e2684] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002112230111%3A27363278031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27363274031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002112230111_5&ds=v1%3AaoU3zdSb9KnnbkPO%2FinIFulyZi3n7kB0t%2BNaWj5Uvsg
+                      - checkbox [aria-hidden] [ref=f3e2687]
+                      - text: Wi-Fi
+              - group [ref=f3e2689]:
+                - heading "Purpose" [level=2] [ref=f3e2690]
+                - list "Purpose" [ref=f3e2691]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2692]:
+                    - link "Apply the filter Photography to narrow results" [ref=f3e2694] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101016756045111%3A207854437031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=207854435031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101016756045111_1&ds=v1%3A0Tz4gISTtcWfNqBSQySrPSxbkEQPndtRTH1IWEeZtL0
+                      - checkbox [aria-hidden] [ref=f3e2697]
+                      - text: Photography
+                  - listitem "Popular Shopping Ideas" [ref=f3e2699]:
+                    - link "Apply the filter Gaming to narrow results" [ref=f3e2701] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101016756045111%3A207854436031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=207854435031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101016756045111_2&ds=v1%3AKUMD%2BycKflzaePcRtF%2FsAmP8Qey4BDMn%2B6ACDSChZbQ
+                      - checkbox [aria-hidden] [ref=f3e2704]
+                      - text: Gaming
+                  - listitem "Popular Shopping Ideas" [ref=f3e2706]:
+                    - link "Apply the filter Streaming to narrow results" [ref=f3e2708] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101016756045111%3A207854438031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=207854435031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101016756045111_3&ds=v1%3ACpdFyA2w8iBjo3riGqm8%2FT3p2cBMv4KNEoTUcKREfJk
+                      - checkbox [aria-hidden] [ref=f3e2711]
+                      - text: Streaming
+                  - listitem "Popular Shopping Ideas" [ref=f3e2713]:
+                    - link "Apply the filter Video Conferencing to narrow results" [ref=f3e2715] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101016756045111%3A207854439031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=207854435031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101016756045111_4&ds=v1%3ALp8cp7rUSoulYpnu2m8fHQZGJpW0XH2Re3GggzSFmRo
+                      - checkbox [aria-hidden] [ref=f3e2718]
+                      - text: Video Conferencing
+              - group [ref=f3e2720]:
+                - heading "Aspect Ratio" [level=2] [ref=f3e2721]
+                - list "Aspect Ratio" [ref=f3e2722]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2723]:
+                    - link "Apply the filter 16:9 to narrow results" [ref=f3e2725] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015688486111%3A204879948031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=204879945031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015688486111_1&ds=v1%3AQ2SbHFs5IHoIgKeWXE8otJcnGD2tZ6jHyVewNo5VvTE
+                      - checkbox [aria-hidden] [ref=f3e2728]
+                      - text: 16:9
+              - group [ref=f3e2730]:
+                - heading "Video Capture Resolution" [level=2] [ref=f3e2731]
+                - list "Video Capture Resolution" [ref=f3e2732]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2733]:
+                    - link "Apply the filter 1080p to narrow results" [ref=f3e2735] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003305462111%3A28430295031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=28430291031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003305462111_1&ds=v1%3AJq4K7xahXrhlv1UBb14Cmisbae68JDI8ZEGIKtPaL8c
+                      - checkbox [aria-hidden] [ref=f3e2738]
+                      - text: 1080p
+                  - listitem "Popular Shopping Ideas" [ref=f3e2740]:
+                    - link "Apply the filter 4k to narrow results" [ref=f3e2742] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003305462111%3A28430294031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=28430291031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003305462111_2&ds=v1%3A%2BjJ6q%2Fwq4wzGdwr2ICCpLJxhGng3WqnZRTTGCD8r59w
+                      - checkbox [aria-hidden] [ref=f3e2745]
+                      - text: 4k
+                  - listitem "Popular Shopping Ideas" [ref=f3e2747]:
+                    - link "Apply the filter 8k to narrow results" [ref=f3e2749] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003305462111%3A28430296031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=28430291031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003305462111_3&ds=v1%3APDhbDM%2Fvx%2BV0uwZ1lSFHazd6hFSjdbv1nSuzpvdQN9w
+                      - checkbox [aria-hidden] [ref=f3e2752]
+                      - text: 8k
+              - group [ref=f3e2754]:
+                - heading "Camera Modes" [level=2] [ref=f3e2755]
+                - list "Camera Modes" [ref=f3e2756]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2757]:
+                    - link "Apply the filter High Dynamic Range to narrow results" [ref=f3e2759] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002252610111%3A27316767031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27316761031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002252610111_1&ds=v1%3ASGiC5tHwF8xPolO0ow3fXdks%2BOXkN6Qf9h3QggurvMU
+                      - checkbox [aria-hidden] [ref=f3e2762]
+                      - text: High Dynamic Range
+                  - listitem "Popular Shopping Ideas" [ref=f3e2764]:
+                    - link "Apply the filter Automatic to narrow results" [ref=f3e2766] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002252610111%3A27316764031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27316761031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002252610111_2&ds=v1%3APCdBaThY7Z6DCgR9zw7FlKFzCvbbNE7J2AFRGg3PASg
+                      - checkbox [aria-hidden] [ref=f3e2769]
+                      - text: Automatic
+                  - listitem "Popular Shopping Ideas" [ref=f3e2771]:
+                    - link "Apply the filter Macro to narrow results" [ref=f3e2773] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002252610111%3A27316769031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27316761031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002252610111_3&ds=v1%3AN0Ot26bfvIAip7%2F4XVhfafAEjp91IBCI2IrADvL0ca4
+                      - checkbox [aria-hidden] [ref=f3e2776]
+                      - text: Macro
+                  - listitem "Popular Shopping Ideas" [ref=f3e2778]:
+                    - link "Apply the filter Portrait to narrow results" [ref=f3e2780] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1002252610111%3A27316773031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=27316761031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1002252610111_4&ds=v1%3AqFb2pR5PYbj%2F1Azhw%2BGqUPK95PXnKZnpyao%2BDm%2BpJF0
+                      - checkbox [aria-hidden] [ref=f3e2783]
+                      - text: Portrait
+              - group [ref=f3e2785]:
+                - heading "Flash" [level=2] [ref=f3e2786]
+                - list "Flash" [ref=f3e2787]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2788]:
+                    - link "Apply the filter Dual LED to narrow results" [ref=f3e2790] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015500208111%3A100427322031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100427311031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015500208111_1&ds=v1%3AqWvB%2B1p7yOhwsS48n5P9iOFNtK7a%2FiCpPo%2FQL7dq%2FEU
+                      - checkbox [aria-hidden] [ref=f3e2793]
+                      - text: Dual LED
+                  - listitem "Popular Shopping Ideas" [ref=f3e2795]:
+                    - link "Apply the filter LED to narrow results" [ref=f3e2797] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015500208111%3A100427321031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100427311031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015500208111_2&ds=v1%3ArSajG3SBsBtaKRuxOId8K6s2f%2FE0zBof8FbiblhFhrc
+                      - checkbox [aria-hidden] [ref=f3e2800]
+                      - text: LED
+              - group [ref=f3e2802]:
+                - heading "Operating System" [level=2] [ref=f3e2803]
+                - list "Operating System" [ref=f3e2804]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2805]:
+                    - link "Apply the filter Android 14 to narrow results" [ref=f3e2807] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-1003517064111%3A206818075031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=51258619031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-1003517064111_1&ds=v1%3A1FyYDPFNEq6EuV0q%2BnMgu1nfDEbkfWKGx0orWSUBbzY
+                      - checkbox [aria-hidden] [ref=f3e2810]
+                      - text: Android 14
+              - group [ref=f3e2812]:
+                - heading "Average Battery Life Talk Time" [level=2] [ref=f3e2813]
+                - list "Average Battery Life Talk Time" [ref=f3e2814]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2815]:
+                    - link "Apply the filter 25 to 29 h to narrow results" [ref=f3e2817] [cursor=pointer]:
+                      - /url: /s?k=Mobile&rh=p_90%3A6741118031%2Cp_n_g-101015499897111%3A100427048031&dc&crid=10AZSOYCWLO4V&qid=1797666252&rnid=100427040031&sprefix=mobile%2Caps%2C240&ref=sr_nr_p_n_g-101015499897111_1&ds=v1%3AJ2kbO4%2BmFZ8tUVTVsCp4GKg0g2FUsNIA4MNrTfuzCdc
+                      - checkbox [aria-hidden] [ref=f3e2820]
+                      - text: 25 to 29 h
+    - complementary "Your recently viewed items and featured recommendations" [ref=f3e2822]:
+      - generic [ref=f3e2830]:
+        - heading "See personalized recommendations" [level=2] [ref=f3e2831]
+        - link "Sign in" [ref=f3e2834] [cursor=pointer]:
+          - /url: https://www.amazon.in/ap/signin?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fref%3Drhf_sign_in&openid.assoc_handle=inflex&openid.pape.max_auth_age=0
+        - generic [ref=f3e2835]:
+          - text: New customer?
+          - link "Start here." [ref=f3e2836] [cursor=pointer]:
+            - /url: https://www.amazon.in/ap/register?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fref%3Drhf_sign_in&openid.assoc_handle=inflex
+    - generic [ref=f3e2837]:
+      - button "Back to top" [ref=f3e2838] [cursor=pointer]
+      - generic [ref=f3e2840]:
+        - generic [ref=f3e2841]:
+          - heading "Get to Know Us" [level=6] [ref=f3e2842]
+          - list [ref=f3e2843]:
+            - listitem [ref=f3e2844]:
+              - link "About Amazon" [ref=f3e2845] [cursor=pointer]:
+                - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f3e2846]:
+              - link "Careers" [ref=f3e2847] [cursor=pointer]:
+                - /url: https://amazon.jobs
+            - listitem [ref=f3e2848]:
+              - link "Press Releases" [ref=f3e2849] [cursor=pointer]:
+                - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f3e2850]:
+              - link "Amazon Science" [ref=f3e2851] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=f3e2853]:
+          - heading "Connect with Us" [level=6] [ref=f3e2854]
+          - list [ref=f3e2855]:
+            - listitem [ref=f3e2856]:
+              - link "Facebook" [ref=f3e2857] [cursor=pointer]:
+                - /url: https://www.facebook.com/AmazonIN
+            - listitem [ref=f3e2858]:
+              - link "Twitter" [ref=f3e2859] [cursor=pointer]:
+                - /url: https://x.com/AmazonIN
+            - listitem [ref=f3e2860]:
+              - link "Instagram" [ref=f3e2861] [cursor=pointer]:
+                - /url: https://www.instagram.com/amazondotin
+        - generic [ref=f3e2863]:
+          - heading "Make Money with Us" [level=6] [ref=f3e2864]
+          - list [ref=f3e2865]:
+            - listitem [ref=f3e2866]:
+              - link "Sell on Amazon" [ref=f3e2867] [cursor=pointer]:
+                - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+            - listitem [ref=f3e2868]:
+              - link "Sell under Amazon Accelerator" [ref=f3e2869] [cursor=pointer]:
+                - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+            - listitem [ref=f3e2870]:
+              - link "Protect and Build Your Brand" [ref=f3e2871] [cursor=pointer]:
+                - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+            - listitem [ref=f3e2872]:
+              - link "Amazon Global Selling" [ref=f3e2873] [cursor=pointer]:
+                - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+            - listitem [ref=f3e2874]:
+              - link "Supply to Amazon" [ref=f3e2875] [cursor=pointer]:
+                - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+            - listitem [ref=f3e2876]:
+              - link "Become an Affiliate" [ref=f3e2877] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+            - listitem [ref=f3e2878]:
+              - link "Fulfilment by Amazon" [ref=f3e2879] [cursor=pointer]:
+                - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+            - listitem [ref=f3e2880]:
+              - link "Advertise Your Products" [ref=f3e2881] [cursor=pointer]:
+                - /url: https://advertising.amazon.in/?ref=Amz.in
+            - listitem [ref=f3e2882]:
+              - link "Amazon Pay on Merchants" [ref=f3e2883] [cursor=pointer]:
+                - /url: https://www.amazonpay.in/merchant?ref_=footer_mm_apay
+        - generic [ref=f3e2885]:
+          - heading "Let Us Help You" [level=6] [ref=f3e2886]
+          - list [ref=f3e2887]:
+            - listitem [ref=f3e2888]:
+              - link "Your Account" [ref=f3e2889] [cursor=pointer]:
+                - /url: /gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=f3e2890]:
+              - link "Returns Centre" [ref=f3e2891] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=f3e2892]:
+              - link "Recalls and Product Safety Alerts" [ref=f3e2893] [cursor=pointer]:
+                - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+            - listitem [ref=f3e2894]:
+              - link "100% Purchase Protection" [ref=f3e2895] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+            - listitem [ref=f3e2896]:
+              - link "Amazon App Download" [ref=f3e2897] [cursor=pointer]:
+                - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+            - listitem [ref=f3e2898]:
+              - link "Help" [ref=f3e2899] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+      - generic [ref=f3e2901]:
+        - link "Amazon India Home" [ref=f3e2904] [cursor=pointer]:
+          - /url: /ref=footer_logo
+        - generic [ref=f3e2907]:
+          - generic [ref=f3e2908]:
+            - link "Choose a language for shopping. Current selection is English." [ref=f3e2909] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=f3e2911]: English
+            - button "Expand to Change Language or Country" [ref=f3e2912] [cursor=pointer]
+          - button "Choose a country/region for shopping. The current selection is India." [ref=f3e2913] [cursor=pointer]:
+            - generic [ref=f3e2915]: India
+      - generic "More on Amazon" [ref=f3e2916]:
+        - generic "More on Amazon" [ref=f3e2917]:
+          - list [ref=f3e2918]:
+            - listitem [ref=f3e2919]:
+              - link [ref=f3e2920] [cursor=pointer]:
+                - /url: https://www.abebooks.com/
+                - heading "AbeBooks" [level=5] [ref=f3e2921]
+                - generic [ref=f3e2922]: Books, art& collectibles
+            - listitem [aria-hidden] [ref=f3e2923]
+            - listitem [ref=f3e2924]:
+              - link [ref=f3e2925] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=f3e2926]
+                - generic [ref=f3e2927]: Scalable CloudComputing Services
+            - listitem [aria-hidden] [ref=f3e2928]
+            - listitem [ref=f3e2929]:
+              - link [ref=f3e2930] [cursor=pointer]:
+                - /url: https://www.audible.in/
+                - heading "Audible" [level=5] [ref=f3e2931]
+                - generic [ref=f3e2932]: DownloadAudio Books
+            - listitem [aria-hidden] [ref=f3e2933]
+            - listitem [ref=f3e2934]:
+              - link [ref=f3e2935] [cursor=pointer]:
+                - /url: https://www.imdb.com/
+                - heading "IMDb" [level=5] [ref=f3e2936]
+                - generic [ref=f3e2937]: Movies, TV& Celebrities
+          - list [ref=f3e2938]:
+            - listitem [ref=f3e2939]:
+              - link [ref=f3e2940] [cursor=pointer]:
+                - /url: https://www.shopbop.com/
+                - heading "Shopbop" [level=5] [ref=f3e2941]
+                - generic [ref=f3e2942]: DesignerFashion Brands
+            - listitem [aria-hidden] [ref=f3e2943]
+            - listitem [ref=f3e2944]:
+              - link [ref=f3e2945] [cursor=pointer]:
+                - /url: /business?ref=footer_aingw
+                - heading "Amazon Business" [level=5] [ref=f3e2946]
+                - generic [ref=f3e2947]: Everything ForYour Business
+            - listitem [aria-hidden] [ref=f3e2948]
+            - listitem [ref=f3e2949]:
+              - link "Amazon Music Stream millions of songs" [ref=f3e2950] [cursor=pointer]:
+                - /url: /music/player?ref=footer_apm
+                - heading "Amazon Music" [level=5] [ref=f3e2951]
+                - generic [ref=f3e2952]: Stream millions of songs
+            - listitem [aria-hidden] [ref=f3e2953]
+            - listitem [aria-hidden] [ref=f3e2954]
+      - generic [ref=f3e2955]:
+        - list [ref=f3e2956]:
+          - listitem [ref=f3e2957]:
+            - link "Conditions of Use & Sale" [ref=f3e2958] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+          - listitem [ref=f3e2959]:
+            - link "Privacy Notice" [ref=f3e2960] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+          - listitem [ref=f3e2961]:
+            - link "Interest-Based Ads" [ref=f3e2962] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+        - generic [ref=f3e2963]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=f3e2965]:
+      - iframe [ref=f5e2]
+  - status
+```
+
+# Test source
+
+```ts
+  377 | 		requireSome(compared, 'At least one product card showed a discount to compare with the filter');
+  378 | 
+  379 | 	});
+  380 | 
+  381 | 
+  382 | 
+  383 | if (appliesTo("Screen Size", searchTerm)) sharded(`${searchTerm}: verifyingDisplaySizeFilterFunctionality `,async ({page},testInfo)=> {
+  384 | 		
+  385 | 				
+  386 | 		
+  387 | 	  const landingPage = new AmazonLandingPage(page);
+  388 |   const productPage = new ProductListingPage(page);
+  389 |   const genericUtility = new GenericUtility(page,testInfo);
+  390 | 	const sharedFilterFlows = new SharedFilterFlows(page,testInfo);
+  391 |   const testName: string = testInfo.title;
+  392 | 
+  393 | 	
+  394 | 		await landingPage.openingLandingPage();
+  395 | 		await genericUtility.clearBlockers();
+  396 | 		await landingPage.givingInputWithinSearchBar(searchTerm);
+  397 | 		await landingPage.clickingOnSubmitSearchButton();
+  398 | 
+  399 | 		await genericUtility.clearBlockers();
+  400 | 		const heading: string = headingFor("Screen Size", searchTerm);
+  401 | 		await genericUtility.requireFilter(heading);
+  402 | 
+  403 | 
+  404 | 
+  405 | 		let results:Map<string,string | number |boolean |null |string[]>[] =await sharedFilterFlows.applyFilterAndValidateProductsWithResult(productPage.getFilterOptionsByHeading(heading), heading);
+  406 | 
+  407 | 		// 1. Filter applied: every option should have been clicked and shown as applied.
+  408 | 		expect.soft(sharedFilterFlows.notAppliedOptions.length, `Every filter option was applied (not applied: ${sharedFilterFlows.notAppliedOptions.join(', ') || 'none'})`).toBe(0);
+  409 | 		// 2. Data extracted: drop products whose page details were not read (not a filter defect).
+  410 | 		results = genericUtility.onlyCapturedProducts(results, testName);
+  411 | 		// 3. List has data: nothing validated means nothing was checked, so fail instead of passing.
+  412 | 		requireSome(results.length, 'At least one product was validated (the filter returned products and a product page could be read)');
+  413 | 
+  414 | 
+  415 |     		console.log(`[${testName}] Retrieved ${results.length} results from applyFilterAndValidateProductsWithResult.`);
+  416 | 		
+  417 | 
+  418 | 		let compared:number = 0;
+  419 | 		let skipped:number = 0;
+  420 | 		let mismatched:number = 0;
+  421 | 		for (const product of results) {
+  422 | 			const filter:string = genericUtility.safeLower(product.get("filter"));
+  423 | 			const title:string = genericUtility.safeLower(product.get("title"));
+  424 | 			const keyFeatures:string = genericUtility.safeLower(product.get("keyFeatures"));
+  425 | 			const about :string= genericUtility.safeLower(product.get("about"));
+  426 | 			const techDetails:string = genericUtility.safeLower(product.get("techDetails"));
+  427 | 			const match = rangeMatch(filter, ["screen size"], { title, keyFeatures, about, techDetails });
+  428 | 
+  429 | 			// 4. Comparable: without a Screen Size row in the spec table nothing can be said, so the product is skipped.
+  430 | 			if (match.status === "unknown") {
+  431 | 				console.warn(`[${testName}] No usable Screen Size row for filter '${filter}' on product '${title}'; not counting it as a mismatch`);
+  432 | 				skipped++;
+  433 | 				continue;
+  434 | 			}
+  435 | 			compared++;
+  436 | 
+  437 | 			if (match.status === "mismatch") {
+  438 | 				mismatched++;
+  439 | 				console.error(`[${testName}] Mismatch found for filter '${filter}' on product '${title}' (row says: ${match.rowValue})`);
+  440 | 				console.debug(`[${testName}] Key Features: ${keyFeatures}`);
+  441 | 				console.debug(`[${testName}] About: ${about}`);
+  442 | 				console.debug(`[${testName}] Tech Details: ${techDetails}`);
+  443 | 
+  444 | 				expect.soft(match.status, `Filter '${filter}' does not fit the product (Screen Size row says: ${match.rowValue}): ${title.slice(0, 80)}`).toBe("match");
+  445 | 			} else {
+  446 | 				console.log(`[${testName}] Filter '${filter}' fits the Screen Size row (${match.rowValue}) on '${title.slice(0, 60)}'`);
+  447 | 			}
+  448 | 		}
+  449 | 		console.log(`[${testName}] Summary: ${results.length} products read, ${compared} compared, ${skipped} skipped (nothing to compare), ${mismatched} did not fit the filter.`);
+  450 | 		// 5. Something compared: if no product could be compared, nothing was checked, so fail instead of passing.
+  451 | 		requireSome(compared, 'At least one product could be compared with the Screen Size filter');
+  452 | 
+  453 | 	});
+  454 | 
+  455 | 
+  456 | 
+  457 | for (const { option, name } of deliveryDayTests) {
+  458 | if (appliesTo(option, searchTerm)) sharded(`${searchTerm}: ${name} `, async ({ page }, testInfo) => {
+  459 | 	const landingPage = new AmazonLandingPage(page);
+  460 | 	const genericUtility = new GenericUtility(page, testInfo);
+  461 | 	const sharedFilterFlows = new SharedFilterFlows(page, testInfo);
+  462 | 
+  463 | 	await landingPage.openingLandingPage();
+  464 | 	await genericUtility.clearBlockers();
+  465 | 	await landingPage.givingInputWithinSearchBar(searchTerm);
+  466 | 	await landingPage.clickingOnSubmitSearchButton();
+  467 | 	await genericUtility.clearBlockers();
+  468 | 
+  469 | 	// An option the page does not offer is a skip with the reason, never a pass. Amazon shows Get It Today only when same-day delivery exists.
+  470 | 	const missing: string = await genericUtility.deliveryOptionMissingReason(option, searchTerm);
+  471 | 	testInfo.skip(missing !== "", missing);
+  472 | 
+  473 | 	const result = await sharedFilterFlows.applyDeliveryDayOptionAndCheckCards(option);
+  474 | 	// The check could be made (the option was selected, cards were read, something was judged): a hard check.
+  475 | 	expect(result.ready, result.message).toBe(true);
+  476 | 	// Strict: one card that does not fit fails the test; the message lists every such card.
+> 477 | 	expect.soft(result.valid, result.message).toBe(true);
+      |                                            ^ Error: 'Get It by Tomorrow': 1 of 16 judged card(s) do not show a date in [Today | 19 Dec | Tomorrow | 20 Dec]:
+  478 | });
+  479 | }
+  480 | 
+  481 | if (appliesTo("Display Type", searchTerm)) sharded(`${searchTerm}: verifyingDisplayTypeFilterFunctionality `,async ({page},testInfo)=> {
+  482 | 		
+  483 | 				
+  484 | 		
+  485 | 	  const landingPage = new AmazonLandingPage(page);
+  486 |   const productPage = new ProductListingPage(page);
+  487 |   const genericUtility = new GenericUtility(page,testInfo);
+  488 | 	const sharedFilterFlows = new SharedFilterFlows(page,testInfo);
+  489 |   const testName: string = testInfo.title;
+  490 | 
+  491 | 	
+  492 | 		await landingPage.openingLandingPage();
+  493 | 		await genericUtility.clearBlockers();
+  494 | 		await landingPage.givingInputWithinSearchBar(searchTerm);
+  495 | 		await landingPage.clickingOnSubmitSearchButton();
+  496 | 
+  497 | 		await genericUtility.clearBlockers();
+  498 | 		await genericUtility.requireFilter("Display Type");
+  499 | 
+  500 | 
+  501 | 
+  502 | 		let results:Map<string,string | number |boolean |null |string[]>[] =await sharedFilterFlows.applyFilterAndValidateProductsWithResult(productPage.listDisplayTypeOptionsBy,"displaytype");
+  503 | 
+  504 | 		// 1. Filter applied: every option should have been clicked and shown as applied.
+  505 | 		expect.soft(sharedFilterFlows.notAppliedOptions.length, `Every filter option was applied (not applied: ${sharedFilterFlows.notAppliedOptions.join(', ') || 'none'})`).toBe(0);
+  506 | 		// 2. Data extracted: drop products whose page details were not read (not a filter defect).
+  507 | 		results = genericUtility.onlyCapturedProducts(results, testName);
+  508 | 		// 3. List has data: nothing validated means nothing was checked, so fail instead of passing.
+  509 | 		requireSome(results.length, 'At least one product was validated (the filter returned products and a product page could be read)');
+  510 | 
+  511 | 
+  512 |     		console.log(`[${testName}] Retrieved ${results.length} results from applyFilterAndValidateProductsWithResult.`);
+  513 | 		
+  514 | 
+  515 | 		let compared:number = 0;
+  516 | 		let skipped:number = 0;
+  517 | 		let mismatched:number = 0;
+  518 | 		for (const product of results) {
+  519 | 			const filter:string = genericUtility.safeLower(product.get("filter"));
+  520 | 			const title:string = genericUtility.safeLower(product.get("title"));
+  521 | 			const keyFeatures:string = genericUtility.safeLower(product.get("keyFeatures"));
+  522 | 			const about :string= genericUtility.safeLower(product.get("about"));
+  523 | 			const techDetails:string = genericUtility.safeLower(product.get("techDetails"));
+  524 | 			const match = displayTypeMatch(filter, { title, keyFeatures, about, techDetails });
+  525 | 
+  526 | 			// 4. Comparable: a product with no Display Type row cannot be judged, so it is counted as skipped, not as a mismatch.
+  527 | 			if (match.status === "unknown") {
+  528 | 				console.warn(`[${testName}] No Display Type row on product '${title}'; not counting it as a mismatch`);
+  529 | 				skipped++;
+  530 | 				continue;
+  531 | 			}
+  532 | 			compared++;
+  533 | 
+  534 | 			if (match.status === "mismatch") {
+  535 | 				mismatched++;
+  536 | 				console.error(`[${testName}] Mismatch found for filter '${filter}' on product '${title}' (row says: ${match.rowValue})`);
+  537 | 				// Into the test log (console lines are not in it): the row and the display lines of the page, to tell Amazon's own contradiction from a matcher gap.
+  538 | 				const displayLines: string = `${techDetails}\n${keyFeatures}`.split("\n").filter((line: string) => /display|screen/i.test(line)).map((line: string) => line.trim().slice(0, 120)).slice(0, 6).join(" || ");
+  539 | 				log.warn(`Display Type mismatch for '${filter}' on '${title.slice(0, 80)}': the row says '${match.rowValue}' (source ${match.source}); display lines on the page: ${displayLines || "none"}`);
+  540 | 				console.debug(`[${testName}] Key Features: ${keyFeatures}`);
+  541 | 				console.debug(`[${testName}] About: ${about}`);
+  542 | 				console.debug(`[${testName}] Tech Details: ${techDetails}`);
+  543 | 
+  544 | 				expect.soft(match.status, `Filter '${filter}' does not fit the product (Display Type row says: ${match.rowValue}): ${title.slice(0, 80)}`).toBe("match");
+  545 | 			} else {
+  546 | 				console.log(`[${testName}] Filter '${filter}' found in the Display Type row (${match.rowValue}) on '${title.slice(0, 60)}'`);
+  547 | 			}
+  548 | 		}
+  549 | 		console.log(`[${testName}] Summary: ${results.length} products read, ${compared} compared, ${skipped} skipped (nothing to compare), ${mismatched} did not fit the filter.`);
+  550 | 		// 5. Something compared: if no product could be compared, nothing was checked, so fail instead of passing.
+  551 | 		requireSome(compared, 'At least one product could be compared with the Display Type filter');
+  552 | 
+  553 | 	});
+  554 | 
+  555 | 
+  556 | 
+  557 | if (appliesTo("Rear Camera Photo Sensor Resolution", searchTerm)) sharded(`${searchTerm}: verifyingRearCameraPhotoSensorResolutionFilterFunctionality `,async ({page},testInfo)=> {
+  558 | 		
+  559 | 				
+  560 | 		
+  561 | 	  const landingPage = new AmazonLandingPage(page);
+  562 |   const productPage = new ProductListingPage(page);
+  563 |   const genericUtility = new GenericUtility(page,testInfo);
+  564 | 	const sharedFilterFlows = new SharedFilterFlows(page,testInfo);
+  565 |   const testName: string = testInfo.title;
+  566 | 
+  567 | 	
+  568 | 		await landingPage.openingLandingPage();
+  569 | 		await genericUtility.clearBlockers();
+  570 | 		await landingPage.givingInputWithinSearchBar(searchTerm);
+  571 | 		await landingPage.clickingOnSubmitSearchButton();
+  572 | 
+  573 | 		await genericUtility.clearBlockers();
+  574 | 		await genericUtility.requireFilter("Rear Camera Photo Sensor Resolution");
+  575 | 
+  576 | 
+  577 | 
+```

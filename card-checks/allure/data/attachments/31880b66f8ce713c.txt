@@ -1,0 +1,27 @@
+2026-12-19 07:44:38.487 INFO  [Test] Started 'Mobile: Eligible for Free Delivery filter, checked on the cards' (project: chromium, worker 2)
+
+2026-12-19 07:44:38.674 INFO  [CardChecks] ============ RULE: Mobile Eligible for Free Delivery: every option is applied; the card prints a "FREE delivery" line; every judged card must fit ============
+
+2026-12-19 07:44:38.676 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-19 07:44:38.676 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:44:41.281 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-19 07:44:47.187 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-19 07:44:47.469 INFO  [GenericUtility] In the left navigation: 'Eligible for Free Delivery'
+2026-12-19 07:44:48.023 INFO  [GenericUtility] 'Eligible for Free Delivery': the options settled at 1 option(s)
+2026-12-19 07:44:48.058 INFO  [CardFilterFlows] 'Eligible for Free Delivery' options on the page: [Free Shipping Get FREE Shipping on eligible orders shipped by Amazon]
+2026-12-19 07:44:48.059 INFO  [RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+
+2026-12-19 07:44:48.059 INFO  [CardFilterFlows] ============ FILTER 'Eligible for Free Delivery': checking 1 of 1 option(s) ============
+
+2026-12-19 07:44:48.059 INFO  [CardFilterFlows] ============ OPTION 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon' (1 of 1) ============
+2026-12-19 07:44:48.059 INFO  [CardFilterFlows] Clicking 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon'
+2026-12-19 07:44:50.002 INFO  [CardFilterFlows] 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon' applied after 1943 ms: the "Clear" link of the filter shows
+2026-12-19 07:44:51.051 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:52.252 INFO  [CardFilterFlows] 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:52.259 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon'
+2026-12-19 07:44:54.003 INFO  [CardFilterFlows] 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon' cleared
+
+2026-12-19 07:44:54.003 INFO  [CardFilterFlows] ============ FILTER 'Eligible for Free Delivery' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-19 07:44:54.003 INFO  [CardChecks] Saved what was read to collected/Mobile__Eligible_for_Free_Delivery.json
+2026-12-19 07:44:54.007 INFO  [CardChecks] CHECK Mobile Eligible for Free Delivery 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:44:54.012 INFO  [Test] Finished 'Mobile: Eligible for Free Delivery filter, checked on the cards': passed (expected passed) in 15421 ms

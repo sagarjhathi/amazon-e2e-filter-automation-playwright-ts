@@ -1,0 +1,57 @@
+2026-12-19 07:44:34.783 INFO  [Test] Started 'Mobile: Price range filter, checked on the cards' (project: chromium, worker 2)
+
+2026-12-19 07:44:34.910 INFO  [CardChecks] ============ RULE: Mobile Price: every range is applied; the URL and both sliders show the range, and every card price is inside it; every judged card must fit ============
+
+2026-12-19 07:44:34.911 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-19 07:44:34.911 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:44:36.745 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-19 07:44:41.232 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-19 07:44:46.464 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-19 07:44:47.014 INFO  [GenericUtility] 'Price': the options settled at 5 option(s)
+2026-12-19 07:44:47.019 INFO  [RunConfig] Filter options (standard run): limit all, 5 on the page, using 5
+
+2026-12-19 07:44:47.019 INFO  [CardFilterFlows] ============ FILTER 'Price': checking up to 5 range(s) ============
+
+2026-12-19 07:44:47.030 INFO  [CardFilterFlows] ============ PRICE RANGE 'Up to ₹1,300' (position 1 of 5) ============
+2026-12-19 07:44:47.030 INFO  [CardFilterFlows] 'Up to ₹1,300': its link says no minimum to 130000 paise; clicking it
+2026-12-19 07:44:49.947 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:50.567 INFO  [CardFilterFlows] 'Up to ₹1,300': the URL shows '-130000' (expected '-130000'), the sliders read '₹96' to '₹1,300'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:50.570 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Up to ₹1,300'
+2026-12-19 07:44:52.212 INFO  [CardFilterFlows] 'Up to ₹1,300' cleared
+
+2026-12-19 07:44:52.223 INFO  [CardFilterFlows] ============ PRICE RANGE '₹1,300 - ₹14,000' (position 2 of 5) ============
+2026-12-19 07:44:52.223 INFO  [CardFilterFlows] '₹1,300 - ₹14,000': its link says from 130000 paise to 1400000 paise; clicking it
+2026-12-19 07:44:55.007 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:55.646 INFO  [CardFilterFlows] '₹1,300 - ₹14,000': the URL shows '130000-1400000' (expected '130000-1400000'), the sliders read '₹1,300' to '₹14,000'; read 16 card(s): 16 with a price, 14 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:55.648 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹1,300 - ₹14,000'
+2026-12-19 07:44:57.305 INFO  [CardFilterFlows] '₹1,300 - ₹14,000' cleared
+
+2026-12-19 07:44:57.317 INFO  [CardFilterFlows] ============ PRICE RANGE '₹14,000 - ₹29,000' (position 3 of 5) ============
+2026-12-19 07:44:57.318 INFO  [CardFilterFlows] '₹14,000 - ₹29,000': its link says from 1400000 paise to 2900000 paise; clicking it
+2026-12-19 07:45:00.124 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:45:00.478 INFO  [CardFilterFlows] '₹14,000 - ₹29,000': the URL shows '1400000-2900000' (expected '1400000-2900000'), the sliders read '₹14,000' to '₹29,000'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:45:00.481 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹14,000 - ₹29,000'
+2026-12-19 07:45:02.104 INFO  [CardFilterFlows] '₹14,000 - ₹29,000' cleared
+
+2026-12-19 07:45:02.116 INFO  [CardFilterFlows] ============ PRICE RANGE '₹29,000 - ₹45,000' (position 4 of 5) ============
+2026-12-19 07:45:02.116 INFO  [CardFilterFlows] '₹29,000 - ₹45,000': its link says from 2900000 paise to 4500000 paise; clicking it
+2026-12-19 07:45:04.987 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:45:05.356 INFO  [CardFilterFlows] '₹29,000 - ₹45,000': the URL shows '2900000-4500000' (expected '2900000-4500000'), the sliders read '₹29,000' to '₹45,000'; read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:45:05.359 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹29,000 - ₹45,000'
+2026-12-19 07:45:07.006 INFO  [CardFilterFlows] '₹29,000 - ₹45,000' cleared
+
+2026-12-19 07:45:07.012 INFO  [CardFilterFlows] ============ PRICE RANGE 'Over ₹47,000' (position 5 of 5) ============
+2026-12-19 07:45:07.013 INFO  [CardFilterFlows] 'Over ₹47,000': its link says from 4700000 paise to no maximum; clicking it
+2026-12-19 07:45:09.770 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:45:10.354 INFO  [CardFilterFlows] 'Over ₹47,000': the URL shows '4700000-' (expected '4700000-'), the sliders read '₹47,000' to '₹227,400+'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:45:10.357 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Over ₹47,000'
+2026-12-19 07:45:12.050 INFO  [CardFilterFlows] 'Over ₹47,000' cleared
+
+2026-12-19 07:45:12.050 INFO  [CardFilterFlows] ============ FILTER 'Price' DONE: 5 range(s) read, not applied: none ============
+2026-12-19 07:45:12.051 INFO  [CardChecks] Saved what was read to collected/Mobile__Price.json
+2026-12-19 07:45:12.056 INFO  [CardChecks] CHECK Mobile Price 'Up to ₹1,300': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:45:12.059 INFO  [CardChecks] CHECK Mobile Price '₹1,300 - ₹14,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:45:12.061 INFO  [CardChecks] CHECK Mobile Price '₹14,000 - ₹29,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:45:12.062 INFO  [CardChecks] CHECK Mobile Price '₹29,000 - ₹45,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:45:12.063 INFO  [CardChecks] CHECK Mobile Price 'Over ₹47,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:45:12.064 INFO  [Test] Finished 'Mobile: Price range filter, checked on the cards': passed (expected passed) in 37214 ms

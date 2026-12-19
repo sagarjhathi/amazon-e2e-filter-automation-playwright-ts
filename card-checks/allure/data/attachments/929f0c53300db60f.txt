@@ -1,0 +1,58 @@
+2026-12-19 07:47:54.971 INFO  [Test] Started 'Tablet: Price range filter, checked on the cards' (project: chromium, worker 3)
+
+2026-12-19 07:47:55.019 INFO  [CardChecks] ============ RULE: Tablet Price: every range is applied; the URL and both sliders show the range, and every card price is inside it; every judged card must fit ============
+
+2026-12-19 07:47:55.019 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-19 07:47:55.025 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:47:57.234 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-19 07:48:02.641 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-19 07:48:03.347 INFO  [GenericUtility] 'Price': the options settled at 5 option(s)
+2026-12-19 07:48:03.412 INFO  [RunConfig] Filter options (standard run): limit all, 5 on the page, using 5
+
+2026-12-19 07:48:03.412 INFO  [CardFilterFlows] ============ FILTER 'Price': checking up to 5 range(s) ============
+
+2026-12-19 07:48:03.481 INFO  [CardFilterFlows] ============ PRICE RANGE 'Up to ₹900' (position 1 of 5) ============
+2026-12-19 07:48:03.481 INFO  [CardFilterFlows] 'Up to ₹900': its link says no minimum to 90000 paise; clicking it
+2026-12-19 07:48:06.625 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:48:07.220 INFO  [CardFilterFlows] 'Up to ₹900': the URL shows '-90000' (expected '-90000'), the sliders read '₹245' to '₹900'; read 16 card(s): 15 with a price, 16 with a rating, 14 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:48:07.223 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Up to ₹900'
+2026-12-19 07:48:08.968 INFO  [CardFilterFlows] 'Up to ₹900' cleared
+
+2026-12-19 07:48:09.077 INFO  [CardFilterFlows] ============ PRICE RANGE '₹900 - ₹12,000' (position 2 of 5) ============
+2026-12-19 07:48:09.077 INFO  [CardFilterFlows] '₹900 - ₹12,000': its link says from 90000 paise to 1200000 paise; clicking it
+2026-12-19 07:48:12.096 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:48:12.699 INFO  [CardFilterFlows] '₹900 - ₹12,000': the URL shows '90000-1200000' (expected '90000-1200000'), the sliders read '₹900' to '₹12,000'; read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:48:12.702 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹900 - ₹12,000'
+2026-12-19 07:48:14.339 INFO  [CardFilterFlows] '₹900 - ₹12,000' cleared
+
+2026-12-19 07:48:14.376 INFO  [CardFilterFlows] ============ PRICE RANGE '₹12,000 - ₹21,000' (position 3 of 5) ============
+2026-12-19 07:48:14.376 INFO  [CardFilterFlows] '₹12,000 - ₹21,000': its link says from 1200000 paise to 2100000 paise; clicking it
+2026-12-19 07:48:17.263 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:48:17.756 INFO  [CardFilterFlows] '₹12,000 - ₹21,000': the URL shows '1200000-2100000' (expected '1200000-2100000'), the sliders read '₹12,000' to '₹21,000'; read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:48:17.759 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹12,000 - ₹21,000'
+2026-12-19 07:48:19.376 INFO  [CardFilterFlows] '₹12,000 - ₹21,000' cleared
+
+2026-12-19 07:48:19.389 INFO  [CardFilterFlows] ============ PRICE RANGE '₹21,000 - ₹25,500' (position 4 of 5) ============
+2026-12-19 07:48:19.389 INFO  [CardFilterFlows] '₹21,000 - ₹25,500': its link says from 2100000 paise to 2550000 paise; clicking it
+2026-12-19 07:48:22.174 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:48:22.542 INFO  [CardFilterFlows] '₹21,000 - ₹25,500': the URL shows '2100000-2550000' (expected '2100000-2550000'), the sliders read '₹21,000' to '₹25,500'; read 16 card(s): 16 with a price, 15 with a rating, 14 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:48:22.545 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹21,000 - ₹25,500'
+2026-12-19 07:48:24.147 INFO  [CardFilterFlows] '₹21,000 - ₹25,500' cleared
+
+2026-12-19 07:48:24.156 INFO  [CardFilterFlows] ============ PRICE RANGE 'Over ₹25,500' (position 5 of 5) ============
+2026-12-19 07:48:24.156 INFO  [CardFilterFlows] 'Over ₹25,500': its link says from 2550000 paise to no maximum; clicking it
+2026-12-19 07:48:27.022 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:48:27.495 INFO  [CardFilterFlows] 'Over ₹25,500': the URL shows '2550000-' (expected '2550000-'), the sliders read '₹25,500' to '₹258,100+'; read 16 card(s): 16 with a price, 16 with a rating, 14 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:48:27.498 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Over ₹25,500'
+2026-12-19 07:48:29.138 INFO  [CardFilterFlows] 'Over ₹25,500' cleared
+
+2026-12-19 07:48:29.138 INFO  [CardFilterFlows] ============ FILTER 'Price' DONE: 5 range(s) read, not applied: none ============
+2026-12-19 07:48:29.139 INFO  [CardChecks] Saved what was read to collected/Tablet__Price.json
+2026-12-19 07:48:29.141 INFO  [CardChecks] CHECK Tablet Price 'Up to ₹900': 15 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-19 07:48:29.141 WARN  [CardChecks] Tablet Price 'Up to ₹900': do not fit: Portronics Ruffpad 12M | 12-Inch Re-Writ  [the card shows no price]
+2026-12-19 07:48:29.143 INFO  [CardChecks] CHECK Tablet Price '₹900 - ₹12,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:48:29.144 INFO  [CardChecks] CHECK Tablet Price '₹12,000 - ₹21,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:48:29.146 INFO  [CardChecks] CHECK Tablet Price '₹21,000 - ₹25,500': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:48:29.147 INFO  [CardChecks] CHECK Tablet Price 'Over ₹25,500': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:48:29.204 INFO  [Test] Finished 'Tablet: Price range filter, checked on the cards': failed (expected passed) in 34176 ms
+2026-12-19 07:48:29.204 ERROR [Test] Failure: Error: Tablet Price 'Up to ₹900': the share that fits must be at least 1. Not fitting: Portronics Ruffpad 12M | 12-Inch Re-Writ  [the card shows no price] |  | expect(received).toBeGreaterThanOrEqual(expected)

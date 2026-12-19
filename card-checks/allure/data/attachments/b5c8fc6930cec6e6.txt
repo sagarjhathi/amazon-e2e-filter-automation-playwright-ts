@@ -1,0 +1,7 @@
+[RunConfig] Filter options (standard run): limit all, 6 on the page, using 6
+Speaker Discount '10% Off or more': 15 of 16 fit, 1 show no value (counted as not fitting); do not fit: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)]
+Speaker Discount '25% Off or more': 15 of 16 fit, 1 show no value (counted as not fitting); do not fit: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)]
+Speaker Discount '35% Off or more': 15 of 16 fit, 1 show no value (counted as not fitting); do not fit: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)]
+Speaker Discount '50% Off or more': 15 of 16 fit, 1 show no value (counted as not fitting); do not fit: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)]
+Speaker Discount '60% Off or more': 14 of 16 fit, 1 show no value (counted as not fitting); do not fit: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)] | Storio Rechargeable Wireless Mini Portable Bluetoo
+Speaker Discount '70% Off or more': 15 of 16 fit, 0 show no value; do not fit: E GATE Atom S21 Bluetooth Wireless Speaker with Ph

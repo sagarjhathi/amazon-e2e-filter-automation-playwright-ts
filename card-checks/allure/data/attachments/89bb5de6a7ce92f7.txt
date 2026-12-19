@@ -1,0 +1,6 @@
+[RunConfig] Filter options (standard run): limit all, 5 on the page, using 5
+Laptop Price 'Up to ₹40,000': 16 of 16 fit, 0 show no value
+Laptop Price '₹40,000 - ₹87,000': 16 of 16 fit, 0 show no value
+Laptop Price '₹87,000 - ₹160,000': 16 of 16 fit, 0 show no value
+Laptop Price '₹160,000 - ₹290,000': 16 of 16 fit, 0 show no value
+Laptop Price 'Over ₹290,000': 16 of 16 fit, 0 show no value

@@ -1,0 +1,96 @@
+2026-12-19 07:51:04.968 INFO  [Test] Started 'Speaker: Top Brands filter, checked on the product pages' (project: chromium, worker 6)
+
+2026-12-19 07:51:05.022 INFO  [CardChecks] ============ RULE: Speaker Top Brands: the filter is applied; each product page read must show the Top Brand card; every judged product page must fit ============
+
+2026-12-19 07:51:05.022 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2026-12-19 07:51:05.022 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:51:07.016 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-19 07:51:11.483 INFO  [CardFilterFlows] Searching for 'Speaker'
+2026-12-19 07:51:16.790 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Speaker)
+2026-12-19 07:51:17.740 INFO  [GenericUtility] 'Computers & Accessories Brands': the options settled at 1 option(s)
+2026-12-19 07:51:17.774 INFO  [CardFilterFlows] 'Computers & Accessories Brands' options on the page: [Top Brands]
+2026-12-19 07:51:17.775 INFO  [RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+
+2026-12-19 07:51:17.775 INFO  [CardFilterFlows] ============ FILTER 'Computers & Accessories Brands': checking 1 of 1 option(s), only [Top Brands] was asked for ============
+
+2026-12-19 07:51:17.775 INFO  [CardFilterFlows] ============ OPTION 'Top Brands' (1 of 1) ============
+2026-12-19 07:51:17.775 INFO  [CardFilterFlows] Clicking 'Top Brands'
+2026-12-19 07:51:19.688 INFO  [CardFilterFlows] 'Top Brands' applied after 1913 ms: the "Clear" link of the filter shows
+2026-12-19 07:51:20.715 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:51:21.149 INFO  [CardFilterFlows] 'Top Brands': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:51:21.157 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Top Brands'
+2026-12-19 07:51:22.805 INFO  [CardFilterFlows] 'Top Brands' cleared
+
+2026-12-19 07:51:22.805 INFO  [CardFilterFlows] ============ FILTER 'Computers & Accessories Brands' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-19 07:51:22.807 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:51:22.807 INFO  [ProductPageFlows] Product 1 of 16: B07YNV41FT 'Zebronics ZEB-COUNTY 3W Wireless Bluetooth Portable Speaker With Suppo'
+2026-12-19 07:51:26.604 INFO  [ProductPageFlows] Product B07YNV41FT: the page loaded (amazon.in/dp/B07YNV41FT?th=1)
+2026-12-19 07:51:26.609 INFO  [ProductPageFlows] Product B07YNV41FT: it is a product page (its title is there); reading it
+2026-12-19 07:51:26.682 INFO  [ProductPageFlows] Product B07YNV41FT: Top Brand card 'Top Brand'
+2026-12-19 07:51:28.695 INFO  [ProductPageFlows] Product 2 of 16: B095HBHKHB 'Portronics SoundDrum 1 12W TWS Portable Bluetooth Speaker with Powerfu'
+2026-12-19 07:51:32.557 INFO  [ProductPageFlows] Product B095HBHKHB: the page loaded (amazon.in/dp/B095HBHKHB?th=1)
+2026-12-19 07:51:32.563 INFO  [ProductPageFlows] Product B095HBHKHB: it is a product page (its title is there); reading it
+2026-12-19 07:51:32.667 INFO  [ProductPageFlows] Product B095HBHKHB: Top Brand card 'Top Brand'
+2026-12-19 07:51:34.689 INFO  [ProductPageFlows] Product 3 of 16: B09NCFVNK9 'JBL Go Essential with Rich Base, Wireless Ultra Portable Bluetooth Spe'
+2026-12-19 07:51:38.359 INFO  [ProductPageFlows] Product B09NCFVNK9: the page loaded (amazon.in/dp/B09NCFVNK9?th=1)
+2026-12-19 07:51:38.367 INFO  [ProductPageFlows] Product B09NCFVNK9: it is a product page (its title is there); reading it
+2026-12-19 07:51:38.463 INFO  [ProductPageFlows] Product B09NCFVNK9: Top Brand card 'Top Brand'
+2026-12-19 07:51:40.493 INFO  [ProductPageFlows] Product 4 of 16: B0B3XX8P9C 'JBL Flip Essential 2, Wireless Portable Bluetooth Speaker with Deep Ba'
+2026-12-19 07:51:44.318 INFO  [ProductPageFlows] Product B0B3XX8P9C: the page loaded (amazon.in/dp/B0B3XX8P9C)
+2026-12-19 07:51:44.330 INFO  [ProductPageFlows] Product B0B3XX8P9C: it is a product page (its title is there); reading it
+2026-12-19 07:51:44.446 INFO  [ProductPageFlows] Product B0B3XX8P9C: Top Brand card 'Top Brand'
+2026-12-19 07:51:46.466 INFO  [ProductPageFlows] Product 5 of 16: B09V7WS4PP 'JBL Flip 6 Wireless Portable Bluetooth Speaker Pro Sound, Upto 12 Hour'
+2026-12-19 07:51:50.553 INFO  [ProductPageFlows] Product B09V7WS4PP: the page loaded (amazon.in/dp/B09V7WS4PP?th=1)
+2026-12-19 07:51:50.564 INFO  [ProductPageFlows] Product B09V7WS4PP: it is a product page (its title is there); reading it
+2026-12-19 07:51:50.704 INFO  [ProductPageFlows] Product B09V7WS4PP: Top Brand card 'Top Brand'
+2026-12-19 07:51:52.744 INFO  [ProductPageFlows] Product 6 of 16: B09P53B3M5 'ZEBRONICS Zeb-Buddy 100 Portable BT v5.0 Speaker with TWS, 20W RMS, Wi'
+2026-12-19 07:51:56.563 INFO  [ProductPageFlows] Product B09P53B3M5: the page loaded (amazon.in/dp/B09P53B3M5)
+2026-12-19 07:51:56.571 INFO  [ProductPageFlows] Product B09P53B3M5: it is a product page (its title is there); reading it
+2026-12-19 07:51:56.646 INFO  [ProductPageFlows] Product B09P53B3M5: Top Brand card 'Top Brand'
+2026-12-19 07:51:58.665 INFO  [ProductPageFlows] Product 7 of 16: B08K9PX15C 'ZEBRONICS Wonder BAR 10, 2.0 USB Computer Speakers, 10 Watts, 2-in-1 D'
+2026-12-19 07:52:02.616 INFO  [ProductPageFlows] Product B08K9PX15C: the page loaded (amazon.in/dp/B08K9PX15C?th=1)
+2026-12-19 07:52:02.658 INFO  [ProductPageFlows] Product B08K9PX15C: it is a product page (its title is there); reading it
+2026-12-19 07:52:02.825 INFO  [ProductPageFlows] Product B08K9PX15C: Top Brand card 'Top Brand'
+2026-12-19 07:52:04.861 INFO  [ProductPageFlows] Product 8 of 16: B0CX5C6WP3 'JBL Go 4, Wireless Ultra Portable Bluetooth Speaker, Pro Sound, Vibran'
+2026-12-19 07:52:09.444 INFO  [ProductPageFlows] Product B0CX5C6WP3: the page loaded (amazon.in/dp/B0CX5C6WP3?th=1)
+2026-12-19 07:52:09.473 INFO  [ProductPageFlows] Product B0CX5C6WP3: it is a product page (its title is there); reading it
+2026-12-19 07:52:09.630 INFO  [ProductPageFlows] Product B0CX5C6WP3: Top Brand card 'Top Brand'
+2026-12-19 07:52:11.666 INFO  [ProductPageFlows] Product 9 of 16: B0C29CL98P 'Sony SRS-XB100 Portable Bluetooth Speaker, Extra Bass, IP67 Waterproof'
+2026-12-19 07:52:14.726 INFO  [ProductPageFlows] Product B0C29CL98P: the page loaded (amazon.in/dp/B0C29CL98P?th=1)
+2026-12-19 07:52:14.730 INFO  [ProductPageFlows] Product B0C29CL98P: it is a product page (its title is there); reading it
+2026-12-19 07:52:14.774 INFO  [ProductPageFlows] Product B0C29CL98P: Top Brand card 'Top Brand'
+2026-12-19 07:52:16.790 INFO  [ProductPageFlows] Product 10 of 16: B07ZZCBQZD 'Zebronics Zeb-Pluto 2.0 Multimedia Speaker with Aux Connectivity,USB P'
+2026-12-19 07:52:20.806 INFO  [ProductPageFlows] Product B07ZZCBQZD: the page loaded (amazon.in/dp/B07ZZCBQZD)
+2026-12-19 07:52:20.811 INFO  [ProductPageFlows] Product B07ZZCBQZD: it is a product page (its title is there); reading it
+2026-12-19 07:52:20.881 INFO  [ProductPageFlows] Product B07ZZCBQZD: Top Brand card 'Top Brand'
+2026-12-19 07:52:22.898 INFO  [ProductPageFlows] Product 11 of 16: B08FB396L1 'JBL Go 3, Wireless Ultra Portable Bluetooth Speaker, Pro Sound, Vibran'
+2026-12-19 07:52:26.960 INFO  [ProductPageFlows] Product B08FB396L1: the page loaded (amazon.in/dp/B08FB396L1?th=1)
+2026-12-19 07:52:26.974 INFO  [ProductPageFlows] Product B08FB396L1: it is a product page (its title is there); reading it
+2026-12-19 07:52:27.082 INFO  [ProductPageFlows] Product B08FB396L1: Top Brand card 'Top Brand'
+2026-12-19 07:52:29.110 INFO  [ProductPageFlows] Product 12 of 16: B09V2W1PRB 'Portronics SoundDrum P 20W Portable Bluetooth Speaker with 6-7 hrs Pla'
+2026-12-19 07:52:31.938 INFO  [ProductPageFlows] Product B09V2W1PRB: the page loaded (amazon.in/dp/B09V2W1PRB?th=1)
+2026-12-19 07:52:31.942 INFO  [ProductPageFlows] Product B09V2W1PRB: it is a product page (its title is there); reading it
+2026-12-19 07:52:31.976 INFO  [ProductPageFlows] Product B09V2W1PRB: Top Brand card 'Top Brand'
+2026-12-19 07:52:33.988 INFO  [ProductPageFlows] Product 13 of 16: B08SBH499M 'ZEBRONICS Zeb-Warrior II 10 watts 2.0 Multimedia Speaker with RGB Ligh'
+2026-12-19 07:52:36.724 INFO  [ProductPageFlows] Product B08SBH499M: the page loaded (amazon.in/dp/B08SBH499M)
+2026-12-19 07:52:36.738 INFO  [ProductPageFlows] Product B08SBH499M: it is a product page (its title is there); reading it
+2026-12-19 07:52:36.776 INFO  [ProductPageFlows] Product B08SBH499M: Top Brand card 'Top Brand'
+2026-12-19 07:52:38.785 INFO  [ProductPageFlows] Product 14 of 16: B07R5DY9YP 'E GATE Atom S21 Bluetooth Wireless Speaker with Phone Stand | 5W | 52m'
+2026-12-19 07:52:41.595 INFO  [ProductPageFlows] Product B07R5DY9YP: the page loaded (amazon.in/dp/B07R5DY9YP?th=1)
+2026-12-19 07:52:41.598 INFO  [ProductPageFlows] Product B07R5DY9YP: it is a product page (its title is there); reading it
+2026-12-19 07:52:46.614 INFO  [ProductPageFlows] The element was not in the page after 5s; reloading the page and waiting again
+2026-12-19 07:52:55.516 INFO  [ProductPageFlows] Product B07R5DY9YP: Top Brand card 'none'
+2026-12-19 07:52:57.638 INFO  [ProductPageFlows] Product 15 of 16: B0DVZS821P 'jbl Mini Bluetooth Speaker Ultra 4D with Loud Stereo Sound and Long Pl'
+2026-12-19 07:53:00.679 INFO  [ProductPageFlows] Product B0DVZS821P: the page loaded (amazon.in/dp/B0DVZS821P?th=1)
+2026-12-19 07:53:00.683 INFO  [ProductPageFlows] Product B0DVZS821P: it is a product page (its title is there); reading it
+2026-12-19 07:53:00.719 INFO  [ProductPageFlows] Product B0DVZS821P: Top Brand card 'Top Brand'
+2026-12-19 07:53:02.739 INFO  [ProductPageFlows] Product 16 of 16: B09XXW54QG 'Marshall Emberton II 20 W Wireless Bluetooth Portable Outdoor Speaker '
+2026-12-19 07:53:05.935 INFO  [ProductPageFlows] Product B09XXW54QG: the page loaded (amazon.in/dp/B09XXW54QG?th=1)
+2026-12-19 07:53:05.939 INFO  [ProductPageFlows] Product B09XXW54QG: it is a product page (its title is there); reading it
+2026-12-19 07:53:05.980 INFO  [ProductPageFlows] Product B09XXW54QG: Top Brand card 'Top Brand'
+2026-12-19 07:53:08.020 INFO  [CardChecks] Saved what was read to collected/Speaker__Top_Brands_pages.json
+2026-12-19 07:53:08.021 INFO  [CardChecks] CHECK Speaker Top Brand card on the product pages: 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:53:08.021 WARN  [CardChecks] Speaker Top Brand card on the product pages: do not fit: B07R5DY9YP (Top Brands)
+2026-12-19 07:53:08.077 INFO  [Test] Finished 'Speaker: Top Brands filter, checked on the product pages': failed (expected passed) in 123056 ms
+2026-12-19 07:53:08.078 ERROR [Test] Failure: Error: Speaker Top Brand card on the product pages: the share that fits must be at least 1. Not fitting: B07R5DY9YP (Top Brands) |  | expect(received).toBeGreaterThanOrEqual(expected)

@@ -1,0 +1,14 @@
+2026-12-19 07:45:06.694 INFO  [Test] Started 'Mobile: price, M.R.P. and printed discount of each card agree' (project: chromium, worker 1)
+
+2026-12-19 07:45:06.722 INFO  [CardChecks] ============ RULE: Mobile card self-check: (M.R.P. - price) / M.R.P. rounds to the printed discount; every judged card must fit ============
+
+2026-12-19 07:45:06.723 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-19 07:45:06.723 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:45:08.388 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-19 07:45:12.851 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-19 07:45:17.921 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-19 07:45:19.026 INFO  [CardChecks] Saved what was read to collected/Mobile__Card_self-check.json
+2026-12-19 07:45:19.027 INFO  [CardChecks] CHECK Mobile card self-check: 15 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-19 07:45:19.027 WARN  [CardChecks] Mobile card self-check: do not fit: Samsung Galaxy F07 (Green, 64 GB) (4 GB  [the card does not show all of price, M.R.P. and printed discount]
+2026-12-19 07:45:19.092 INFO  [Test] Finished 'Mobile: price, M.R.P. and printed discount of each card agree': failed (expected passed) in 12335 ms
+2026-12-19 07:45:19.092 ERROR [Test] Failure: Error: Mobile card self-check: the share that fits must be at least 1. Not fitting: Samsung Galaxy F07 (Green, 64 GB) (4 GB  [the card does not show all of price, M.R.P. and printed discount] |  | expect(received).toBeGreaterThanOrEqual(expected)

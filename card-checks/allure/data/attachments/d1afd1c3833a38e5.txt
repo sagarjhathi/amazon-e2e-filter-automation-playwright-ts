@@ -1,0 +1,41 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (standard run): limit all, 40 on the page, using 40
+Headphones Brands 'Sony': 16 of 16 fit, 0 show no value
+Headphones Brands 'boAt': 16 of 16 fit, 0 show no value
+Headphones Brands 'JBL': 16 of 16 fit, 0 show no value
+Headphones Brands 'Bose': 9 of 9 fit, 0 show no value
+Headphones Brands 'Sennheiser': 16 of 16 fit, 0 show no value
+Headphones Brands 'Skullcandy': 16 of 16 fit, 0 show no value
+Headphones Brands 'realme': 16 of 16 fit, 0 show no value
+Headphones Brands 'ZEBRONICS': 16 of 16 fit, 0 show no value
+Headphones Brands 'PHILIPS': 16 of 16 fit, 0 show no value
+Headphones Brands 'Jabra': 16 of 16 fit, 0 show no value
+Headphones Brands 'Audio-Technica': 16 of 16 fit, 0 show no value
+Headphones Brands 'Samsung': 16 of 16 fit, 0 show no value
+Headphones Brands 'Soundcore': 16 of 16 fit, 0 show no value
+Headphones Brands 'AKG': 16 of 16 fit, 0 show no value
+Headphones Brands 'Portronics': 16 of 16 fit, 0 show no value
+Headphones Brands 'pTron': 16 of 16 fit, 0 show no value
+Headphones Brands 'Noise': 16 of 16 fit, 0 show no value
+Headphones Brands 'Razer': 16 of 16 fit, 0 show no value
+Headphones Brands 'OPPO': 16 of 16 fit, 0 show no value
+Headphones Brands 'Panasonic': 16 of 16 fit, 0 show no value
+Headphones Brands 'Plantronics': 15 of 16 fit, 0 show no value; do not fit: Stereo Mobile Headphone/headset
+Headphones Brands 'Mivi': 16 of 16 fit, 0 show no value
+Headphones Brands 'Shure': 15 of 16 fit, 0 show no value; do not fit: SVX14/PGA31 DIVERSITY HEADSET SYSTEM
+Headphones Brands 'beyerdynamic': 15 of 16 fit, 0 show no value; do not fit: Replacement Buttonable Headband for beyerdymanic H
+Headphones Brands 'Koss': 16 of 16 fit, 0 show no value
+Headphones Brands 'truke': 16 of 16 fit, 0 show no value
+Headphones Brands 'Bowers & Wilkins': 16 of 16 fit, 0 show no value
+Headphones Brands 'Dyson': 5 of 5 fit, 0 show no value
+Headphones Brands 'Creative': 16 of 16 fit, 0 show no value
+Headphones Brands 'Ant Esports': 7 of 9 fit, 0 show no value; do not fit: Ant Glory 20 Professional Wireless Bluetooth 5.4 O | ANT Glory 10 Wired USB Headset, On Ear Headphones 
+Headphones Brands 'HP': 16 of 16 fit, 0 show no value
+Headphones Brands 'Edifier': 16 of 16 fit, 0 show no value
+Headphones Brands 'Leaf Studios': 7 of 7 fit, 0 show no value
+Headphones Brands 'JLab': 16 of 16 fit, 0 show no value
+Headphones Brands 'Lenovo': 16 of 16 fit, 0 show no value
+Headphones Brands 'BLAUPUNKT': 10 of 10 fit, 0 show no value
+Headphones Brands 'SpinBot': 8 of 8 fit, 0 show no value
+Headphones Brands 'Huawei': 4 of 4 fit, 0 show no value
+Headphones Brands 'Ambrane': 16 of 16 fit, 0 show no value

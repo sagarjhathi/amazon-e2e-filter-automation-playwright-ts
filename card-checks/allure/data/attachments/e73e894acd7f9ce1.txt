@@ -1,0 +1,73 @@
+2026-12-19 07:46:57.024 INFO  [Test] Started 'Headphones: rating on the card equals the rating on the product page' (project: chromium, worker 4)
+
+2026-12-19 07:46:57.181 INFO  [CardChecks] ============ RULE: Headphones rating: the rating on the card equals the rating on the product page (within 0.1); every judged product page must fit ============
+
+2026-12-19 07:46:57.182 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-19 07:46:57.182 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:46:59.872 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-19 07:47:05.299 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Headphones)
+
+2026-12-19 07:47:07.092 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 15 to open, of 15 card(s) given (the limit is none) ============
+2026-12-19 07:47:07.092 INFO  [ProductPageFlows] Product 1 of 15: B0FQJNJPPV 'pTron Studio w/ 60Hrs Playtime, Wireless Over-Ear Headphones with HD M'
+2026-12-19 07:47:10.802 INFO  [ProductPageFlows] Product B0FQJNJPPV: the page loaded (amazon.in/dp/B0FQJNJPPV?th=1)
+2026-12-19 07:47:10.813 INFO  [ProductPageFlows] Product B0FQJNJPPV: it is a product page (its title is there); reading it
+2026-12-19 07:47:10.823 INFO  [ProductPageFlows] Product B0FQJNJPPV: rating '3.8 out of 5 stars'
+2026-12-19 07:47:12.846 INFO  [ProductPageFlows] Product 2 of 15: B0FC2W8WJM 'boAt Rockerz 411, 40Ms Low Latency, 40Hrs Battery, 40Mm Drivers, ENx T'
+2026-12-19 07:47:16.811 INFO  [ProductPageFlows] Product B0FC2W8WJM: the page loaded (amazon.in/dp/B0FC2W8WJM?th=1)
+2026-12-19 07:47:16.817 INFO  [ProductPageFlows] Product B0FC2W8WJM: it is a product page (its title is there); reading it
+2026-12-19 07:47:16.824 INFO  [ProductPageFlows] Product B0FC2W8WJM: rating '4.2 out of 5 stars'
+2026-12-19 07:47:18.838 INFO  [ProductPageFlows] Product 3 of 15: B0HNN14N6R 'Wireless Bluetooth 5.0 Over-Ear Headphones with Cushioned Ear Cups, Ad'
+2026-12-19 07:47:22.389 INFO  [ProductPageFlows] Product B0HNN14N6R: the page loaded (amazon.in/dp/B0HNN14N6R?th=1)
+2026-12-19 07:47:22.392 INFO  [ProductPageFlows] Product B0HNN14N6R: it is a product page (its title is there); reading it
+2026-12-19 07:47:22.398 INFO  [ProductPageFlows] Product B0HNN14N6R: rating '2.0 out of 5 stars'
+2026-12-19 07:47:24.409 INFO  [ProductPageFlows] Product 4 of 15: B0HMCJJWS1 'P9 Wireless Bluetooth 5.0 Over Ear Headphones, Foldable Headset'
+2026-12-19 07:47:28.087 INFO  [ProductPageFlows] Product B0HMCJJWS1: the page loaded (amazon.in/dp/B0HMCJJWS1?th=1)
+2026-12-19 07:47:28.090 INFO  [ProductPageFlows] Product B0HMCJJWS1: it is a product page (its title is there); reading it
+2026-12-19 07:47:28.094 INFO  [ProductPageFlows] Product B0HMCJJWS1: rating '3.4 out of 5 stars'
+2026-12-19 07:47:30.104 INFO  [ProductPageFlows] Product 5 of 15: B0HK7SFX5X 'ZEBRONICS Thunder Neo (2026 Upgrade) Wireless Headphone, BT v6.0, True'
+2026-12-19 07:47:33.827 INFO  [ProductPageFlows] Product B0HK7SFX5X: the page loaded (amazon.in/dp/B0HK7SFX5X?th=1)
+2026-12-19 07:47:33.830 INFO  [ProductPageFlows] Product B0HK7SFX5X: it is a product page (its title is there); reading it
+2026-12-19 07:47:33.836 INFO  [ProductPageFlows] Product B0HK7SFX5X: rating '4.0 out of 5 stars'
+2026-12-19 07:47:35.848 INFO  [ProductPageFlows] Product 6 of 15: B0G48KWP3C 'boAt BassHeads 210 Wired Earphones with 10mm Drivers, Signature Sound,'
+2026-12-19 07:47:39.822 INFO  [ProductPageFlows] Product B0G48KWP3C: the page loaded (amazon.in/dp/B0G48KWP3C?th=1)
+2026-12-19 07:47:39.827 INFO  [ProductPageFlows] Product B0G48KWP3C: it is a product page (its title is there); reading it
+2026-12-19 07:47:39.834 INFO  [ProductPageFlows] Product B0G48KWP3C: rating '4.0 out of 5 stars'
+2026-12-19 07:47:41.867 INFO  [ProductPageFlows] Product 7 of 15: B0DGTTKCJX 'boAt Rockerz 480, RGB LEDs,6 Light Modes, 40mm Drivers,Beast Mode, 60H'
+2026-12-19 07:47:46.199 INFO  [ProductPageFlows] Product B0DGTTKCJX: the page loaded (amazon.in/dp/B0DGTTKCJX?th=1)
+2026-12-19 07:47:46.214 INFO  [ProductPageFlows] Product B0DGTTKCJX: it is a product page (its title is there); reading it
+2026-12-19 07:47:46.228 INFO  [ProductPageFlows] Product B0DGTTKCJX: rating '4.1 out of 5 stars'
+2026-12-19 07:47:48.245 INFO  [ProductPageFlows] Product 8 of 15: B09R24HMNW 'ZEBRONICS Bro 3.5Mm Wired in Ear Earphones, in-Line Mic, Deep Bass, 1.'
+2026-12-19 07:47:52.323 INFO  [ProductPageFlows] Product B09R24HMNW: the page loaded (amazon.in/dp/B09R24HMNW?th=1)
+2026-12-19 07:47:52.330 INFO  [ProductPageFlows] Product B09R24HMNW: it is a product page (its title is there); reading it
+2026-12-19 07:47:52.338 INFO  [ProductPageFlows] Product B09R24HMNW: rating '3.5 out of 5 stars'
+2026-12-19 07:47:54.358 INFO  [ProductPageFlows] Product 9 of 15: B0HSP1C2R3 'Wireless Bluetooth Headphones with 20 Hours Playtime, Hi-Fi Stereo Sou'
+2026-12-19 07:47:58.062 INFO  [ProductPageFlows] Product B0HSP1C2R3: the page loaded (amazon.in/dp/B0HSP1C2R3)
+2026-12-19 07:47:58.079 INFO  [ProductPageFlows] Product B0HSP1C2R3: it is a product page (its title is there); reading it
+2026-12-19 07:47:58.095 INFO  [ProductPageFlows] Product B0HSP1C2R3: rating '2.9 out of 5 stars'
+2026-12-19 07:48:00.121 INFO  [ProductPageFlows] Product 10 of 15: B09B5CPV71 'Zebronics Thunder (2026 Upgrade) Wireless Headphones, BT v6.0, True 60'
+2026-12-19 07:48:04.149 INFO  [ProductPageFlows] Product B09B5CPV71: the page loaded (amazon.in/dp/B09B5CPV71?th=1)
+2026-12-19 07:48:04.156 INFO  [ProductPageFlows] Product B09B5CPV71: it is a product page (its title is there); reading it
+2026-12-19 07:48:04.164 INFO  [ProductPageFlows] Product B09B5CPV71: rating '3.8 out of 5 stars'
+2026-12-19 07:48:06.184 INFO  [ProductPageFlows] Product 11 of 15: B0H3VRDFN2 'PHILIPS TAH4050 Wireless Bluetooth Headphones with Mic, 40mm Dynamic D'
+2026-12-19 07:48:10.015 INFO  [ProductPageFlows] Product B0H3VRDFN2: the page loaded (amazon.in/dp/B0H3VRDFN2?th=1)
+2026-12-19 07:48:10.028 INFO  [ProductPageFlows] Product B0H3VRDFN2: it is a product page (its title is there); reading it
+2026-12-19 07:48:10.043 INFO  [ProductPageFlows] Product B0H3VRDFN2: rating '4.1 out of 5 stars'
+2026-12-19 07:48:12.077 INFO  [ProductPageFlows] Product 12 of 15: B0H29V5PRZ 'INVICTO 47 Wireless Bluetooth Headphones Over Ear with Mic (Black)'
+2026-12-19 07:48:15.864 INFO  [ProductPageFlows] Product B0H29V5PRZ: the page loaded (amazon.in/dp/B0H29V5PRZ)
+2026-12-19 07:48:15.893 INFO  [ProductPageFlows] Product B0H29V5PRZ: it is a product page (its title is there); reading it
+2026-12-19 07:48:15.913 INFO  [ProductPageFlows] Product B0H29V5PRZ: rating '3.1 out of 5 stars'
+2026-12-19 07:48:17.934 INFO  [ProductPageFlows] Product 13 of 15: B0HFS9YGBL 'boAt Rockerz 430 Gen 2 Wireless Headphones with 50mm Drivers, Up to 60'
+2026-12-19 07:48:21.496 INFO  [ProductPageFlows] Product B0HFS9YGBL: the page loaded (amazon.in/dp/B0HFS9YGBL?th=1)
+2026-12-19 07:48:21.499 INFO  [ProductPageFlows] Product B0HFS9YGBL: it is a product page (its title is there); reading it
+2026-12-19 07:48:21.504 INFO  [ProductPageFlows] Product B0HFS9YGBL: rating '3.5 out of 5 stars'
+2026-12-19 07:48:23.516 INFO  [ProductPageFlows] Product 14 of 15: B0G599TLD9 'Portronics Muffs M6 Over Ear Wireless Bluetooth Headphone with Upto 40'
+2026-12-19 07:48:27.258 INFO  [ProductPageFlows] Product B0G599TLD9: the page loaded (amazon.in/dp/B0G599TLD9?th=1)
+2026-12-19 07:48:27.268 INFO  [ProductPageFlows] Product B0G599TLD9: it is a product page (its title is there); reading it
+2026-12-19 07:48:27.275 INFO  [ProductPageFlows] Product B0G599TLD9: rating '4.1 out of 5 stars'
+2026-12-19 07:48:29.289 INFO  [ProductPageFlows] Product 15 of 15: B0BS1RT9S2 'Sony WH-CH520 Wireless Bluetooth Headphones On Ear with Mic, Up to 50H'
+2026-12-19 07:48:33.222 INFO  [ProductPageFlows] Product B0BS1RT9S2: the page loaded (amazon.in/dp/B0BS1RT9S2?th=1)
+2026-12-19 07:48:33.227 INFO  [ProductPageFlows] Product B0BS1RT9S2: it is a product page (its title is there); reading it
+2026-12-19 07:48:33.235 INFO  [ProductPageFlows] Product B0BS1RT9S2: rating '4.2 out of 5 stars'
+2026-12-19 07:48:35.246 INFO  [CardChecks] Saved what was read to collected/Headphones__Rating_pages.json
+2026-12-19 07:48:35.247 INFO  [CardChecks] CHECK Headphones card rating against product page: 15 of 15 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:48:35.255 INFO  [Test] Finished 'Headphones: rating on the card equals the rating on the product page': passed (expected passed) in 98145 ms

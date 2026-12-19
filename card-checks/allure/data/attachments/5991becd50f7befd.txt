@@ -1,0 +1,56 @@
+2026-12-19 07:44:12.376 INFO  [Test] Started 'Laptop: Price range filter, checked on the cards' (project: chromium, worker 0)
+
+2026-12-19 07:44:14.228 INFO  [CardChecks] ============ RULE: Laptop Price: every range is applied; the URL and both sliders show the range, and every card price is inside it; every judged card must fit ============
+
+2026-12-19 07:44:14.229 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-19 07:44:14.229 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:44:16.814 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-19 07:44:21.951 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2026-12-19 07:44:22.591 INFO  [GenericUtility] 'Price': the options settled at 5 option(s)
+2026-12-19 07:44:22.598 INFO  [RunConfig] Filter options (standard run): limit all, 5 on the page, using 5
+
+2026-12-19 07:44:22.599 INFO  [CardFilterFlows] ============ FILTER 'Price': checking up to 5 range(s) ============
+
+2026-12-19 07:44:22.615 INFO  [CardFilterFlows] ============ PRICE RANGE 'Up to ₹40,000' (position 1 of 5) ============
+2026-12-19 07:44:22.615 INFO  [CardFilterFlows] 'Up to ₹40,000': its link says no minimum to 4000000 paise; clicking it
+2026-12-19 07:44:25.464 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:26.082 INFO  [CardFilterFlows] 'Up to ₹40,000': the URL shows '-4000000' (expected '-4000000'), the sliders read '₹295' to '₹40,000'; read 16 card(s): 16 with a price, 14 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:26.086 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Up to ₹40,000'
+2026-12-19 07:44:27.757 INFO  [CardFilterFlows] 'Up to ₹40,000' cleared
+
+2026-12-19 07:44:27.769 INFO  [CardFilterFlows] ============ PRICE RANGE '₹40,000 - ₹87,000' (position 2 of 5) ============
+2026-12-19 07:44:27.769 INFO  [CardFilterFlows] '₹40,000 - ₹87,000': its link says from 4000000 paise to 8700000 paise; clicking it
+2026-12-19 07:44:30.598 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:31.116 INFO  [CardFilterFlows] '₹40,000 - ₹87,000': the URL shows '4000000-8700000' (expected '4000000-8700000'), the sliders read '₹40,000' to '₹87,000'; read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:31.118 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹40,000 - ₹87,000'
+2026-12-19 07:44:32.746 INFO  [CardFilterFlows] '₹40,000 - ₹87,000' cleared
+
+2026-12-19 07:44:32.757 INFO  [CardFilterFlows] ============ PRICE RANGE '₹87,000 - ₹160,000' (position 3 of 5) ============
+2026-12-19 07:44:32.757 INFO  [CardFilterFlows] '₹87,000 - ₹160,000': its link says from 8700000 paise to 16000000 paise; clicking it
+2026-12-19 07:44:35.531 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:36.128 INFO  [CardFilterFlows] '₹87,000 - ₹160,000': the URL shows '8700000-16000000' (expected '8700000-16000000'), the sliders read '₹87,000' to '₹160,000'; read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:36.131 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹87,000 - ₹160,000'
+2026-12-19 07:44:37.795 INFO  [CardFilterFlows] '₹87,000 - ₹160,000' cleared
+
+2026-12-19 07:44:37.804 INFO  [CardFilterFlows] ============ PRICE RANGE '₹160,000 - ₹290,000' (position 4 of 5) ============
+2026-12-19 07:44:37.805 INFO  [CardFilterFlows] '₹160,000 - ₹290,000': its link says from 16000000 paise to 29000000 paise; clicking it
+2026-12-19 07:44:40.562 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:41.069 INFO  [CardFilterFlows] '₹160,000 - ₹290,000': the URL shows '16000000-29000000' (expected '16000000-29000000'), the sliders read '₹160,000' to '₹290,000'; read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:41.072 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹160,000 - ₹290,000'
+2026-12-19 07:44:42.675 INFO  [CardFilterFlows] '₹160,000 - ₹290,000' cleared
+
+2026-12-19 07:44:42.686 INFO  [CardFilterFlows] ============ PRICE RANGE 'Over ₹290,000' (position 5 of 5) ============
+2026-12-19 07:44:42.686 INFO  [CardFilterFlows] 'Over ₹290,000': its link says from 29000000 paise to no maximum; clicking it
+2026-12-19 07:44:45.446 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:45.913 INFO  [CardFilterFlows] 'Over ₹290,000': the URL shows '29000000-' (expected '29000000-'), the sliders read '₹290,000' to '₹552,800+'; read 16 card(s): 16 with a price, 11 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:45.915 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Over ₹290,000'
+2026-12-19 07:44:47.520 INFO  [CardFilterFlows] 'Over ₹290,000' cleared
+
+2026-12-19 07:44:47.520 INFO  [CardFilterFlows] ============ FILTER 'Price' DONE: 5 range(s) read, not applied: none ============
+2026-12-19 07:44:47.521 INFO  [CardChecks] Saved what was read to collected/Laptop__Price.json
+2026-12-19 07:44:47.526 INFO  [CardChecks] CHECK Laptop Price 'Up to ₹40,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:44:47.530 INFO  [CardChecks] CHECK Laptop Price '₹40,000 - ₹87,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:44:47.532 INFO  [CardChecks] CHECK Laptop Price '₹87,000 - ₹160,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:44:47.533 INFO  [CardChecks] CHECK Laptop Price '₹160,000 - ₹290,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:44:47.534 INFO  [CardChecks] CHECK Laptop Price 'Over ₹290,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:44:47.535 INFO  [Test] Finished 'Laptop: Price range filter, checked on the cards': passed (expected passed) in 33364 ms

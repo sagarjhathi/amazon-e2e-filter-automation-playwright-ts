@@ -1,0 +1,131 @@
+[RunConfig] Filter options (standard run): limit all, 3 on the page, using 3
+[RunConfig] Products (standard run): limit all, 16 on the page, using 16
+[RunConfig] Products (standard run): limit all, 16 on the page, using 16
+[RunConfig] Products (standard run): limit all, 17 on the page, using 17
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Retrieved 49 results from applyFilterAndValidateProductsWithResult.
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'acer smartchoice aspire one, intel core celeron n4500, 8gb l'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'acer aspire 3 (2026),amd ryzen 3 3200u, 8gb ddr4 ram/256 ssd'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'bellaluz b410 laptop | 14.1" hd display | 8gb ddr4 ram | 256'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'acer aspire 3, amd ryzen 3-5300u, 8gb ram/256gb ssd, 15.6"/3'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'samsung galaxy book4 15.6" full hd screen | intel core i5 13'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'acer aspire lite, 13th gen intel core i3-1305u, 8gb ram, 512'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'acer one 14 amd ryzen 3 3250u laptop (8gb ram/512gb ssd/wind'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'lenovo v15 g4 amd ryzen 5 7520u 15.6 inch fhd laptop'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'acer smartchoice aspire one, intel core celeron n4500, 12gb '
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'lenovo ideapad slim 3 smartchoice 13th gen intel core i7-136'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on '𝗟𝗲𝗻𝗼𝘃𝗼model e14 intei core i3 10th gen processor | 8gb'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'lenovo v15 g4 amd athlon silver 7120u laptop 8gb ddr5 ram, 5'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'acer swift pro ai pc,intel core ultra 5 processor 125h,offic'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'acer aspire lite, amd ryzen 7 7730u, office 2024 + m365 basi'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'lenovo loq amd ryzen 7 250 | nvidia rtx 5050 8gb (16gb ram/5'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'lcd' found in the Display Type row (lcd) on 'lenovo smartchoice thinkbook 16, amd ryzen 5 220 (coequal r5'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'asus vivobook 15 (2026),intel core 3 100u,(i3-14th gen),inte'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'hp 16 (2026), amd athlon dual core silver 10 - (8 gb ddr5/51'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'hp 15 (2026), amd ryzen 3 quad core 7335u - (8 gb ddr5/512 g'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'hp 255 g10 laptop for home or work, 16gb ram ddr5, 512gb ssd'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'hp 14 (2026), amd athlon dual core silver 10 - (8 gb ddr5/51'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'lenovo v14 laptop, intel core i5-13420h 13th gen processor, '
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'asus chromebook cm1405 (2026), smartchoice, mediatek kompani'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'hp 15 (2026), amd ryzen 3 quad core 7335u - (8 gb ddr5/512 g'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'acer aspire 3 laptop a325-45 | 15.6" (39.62 cm) hd display |'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'hp 15 (2026), amd ryzen 5 hexa core 7535u - (8 gb ddr5/512 g'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'hp professional 15 (2026), intel core i3 13th gen 1315u - (1'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'lenovo 14 (2026) intel core i5 13th gen 13420h - (16 gb ddr5'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'dell 15 (previously inspiron) laptop, 14th gen intel core i3'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'acer one 15 smart laptop ao15-41m-g2 (39.62 cm) amd ryzen 3 '
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (lcd) on 'lenovo v15 g4 amd athlon silver 7120u laptop 8gb ddr5 ram, 5'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'led' found in the Display Type row (led) on 'hp professional 15 (2026), intel (i3 14th gen) core 3 100u -'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'lenovo yoga slim 7 smartchoice aura edition intel evo core u'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Key Features: 
+[Laptop: verifyingDisplayTypeFilterFunctionality ] About: about this item
+processor: intel core ultra 5 115u processor (1.5 ghz base clock, up to 4.2 ghz max boost clock, 10 mb l3 cache, 8 cores) | memory: | storage:
+operating system: windows 11 home|preinstalled software: mso
+display: 14.0" display with oled (organic light-emitting diode) technology, wuxga 1920 x 1200, high-brightness (400 nits, typical value) acercinecrystal | intel graphics
+ports : 1 x usb 3.2 port, 2 x usb type-c port with dc-in
+camera : fhd camera | microphone : single built-in microphones| keyboard : 80-/81-/84-key acer backlit keyboard layout with international language support including indicators of capslock and co-pilot key
+› see more product details
+see more
+about this item
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Tech Details: color silver
+hard drive size 512 gb
+operating system windows 11 home
+other special features of the product backlit keyboard
+graphics description integrated
+graphics co processor intel graphics
+hard disk description ssd
+item weight 1 kg 100 g
+video processor intel
+specific uses for product business, entertainment, student
+webcam capability no
+form factor ultra-portable
+hard drive interface solid state
+voltage 240 volts
+graphics ram type sdram
+compatible devices external displays, mice, keyboards, storage devices, printers, bluetooth accessories
+warranty type limited
+item dimensions l x w x thickness 31.4l x 1.5w x 21.9th centimeters
+video output hdmi, usb
+screen size 14 inches
+scanner resolution 1920 x 1200
+native resolution 1920 x 1200 pixels
+display type lcd
+maximum display resolution 1920 x 1200
+display technology oled
+ram memory installed 16 gb
+ram memory technology lpddr 5
+ram memory maximum size 16 gb
+system ram type sdram
+drivememory storage capacity 16 gb
+battery cell type lithium ion
+lithium battery energy content 50 watt hours
+human interface types touch pad
+keyboard description backlit
+processor type intel core ultra 5
+processor speed 1.5 ghz
+processor count 1
+processor brand intel
+cpu model number ultra 5 115u
+cpu model generation 1st generation
+cpu model speed maximum 4.2 ghz
+brand name acer
+model name swift lite 14
+country of origin india
+model year 2025
+model number sfl14-54m
+box contents ‎1u (contains laptop 1n, power cord 1n, adapter 1n, user manual 1n)
+manufacturer acer, acer india pvt ltd, r.s. no: 38/2, sedarapet main road, sedarapet, villianur commune, puducherry-605111
+unit count 1.0 count
+number of items 1
+importer contact information acer india private limited embassy heights, 6th floor, no. 13, magrath road, next to hosmat hospital, bangalore, india – 560025
+item type name laptop
+manufacturer contact information acer india pvt ltd, r.s. no: 38/2, sedarapet main road, sedarapet, villianur commune, puducherry-605111
+packer contact information huaqin, nanchang huaqin electronic technology co., ltd. no. 2999 tianxiang road, high-tech zone, nanchang , jiangxi, china
+warranty description 1 year manufacturer
+manufacturer part number sfl14-54m
+best sellers rank #37,777 in computers & accessories (see top 100 in computers & accessories) #917 in traditional laptops
+asin b0fj2kgqn3
+customer reviews 3.6 3.6 out of 5 stars (39) var dpacrhasregisteredarclinkclickaction; p.when('a', 'ready').execute(function(a) { if (dpacrhasregisteredarclinkclickaction !== true) { dpacrhasregisteredarclinkclickaction = true; a.declarative( 'acrlink-click-metrics', 'click', { "allowlinkdefault": true }, function (event) { if (window.ue) { ue.count("acrlinkclickcount", (ue.count("acrlinkclickcount") || 0) + 1); } } ); } }); p.when('a', 'cf').execute(function(a) { a.declarative('acrstarslink-click-metrics', 'click', { "allowlinkdefault" : true }, function(event){ if(window.ue) { ue.count("acrstarslinkwithpopoverclickcount", (ue.count("acrstarslinkwithpopoverclickcount") || 0) + 1); } }); }); 3.6 out of 5 stars
+network connectivity technology usb
+wireless technology bluetooth
+computer wireless type bluetooth
+bluetooth support? no
+wi-fi generation wifi 6
+total usb ports 3
+hardware interface usb
+number of ports 3
+total hdmi port 1
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'hp omnibook 5 ● intel core 5 series 3 processor 320 ● 8gb lp'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'lenovo yoga slim 7 intel core ultra 7 155h 14"(35.5cm) wuxga'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'asus vivobook s14 (2026),amd ryzen ai 7 445,amd radeon igpu,'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'hp omnibook 5 ● intel core 5 series 3 processor 320 ● 8gb lp'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'asus zenbook 14 (2026),smartchoice,intel core ultra 9 285h,i'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'hp omen transcend 14 ai gaming laptop 14.0" 2.8k (intel ultr'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'lenovo yoga slim 7 amd ryzen ai 7 345 (16gb ram/512gb ssd/14'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'lenovo ideapad pro 5 (2026) amd ryzen ai 9 465 (32gb ram/1tb'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'lenovo legion pro 5 2025 intel core ultra 9 290hx plus | nvi'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'lenovo legion pro 7 (2026) intel core ultra 9 290hx plus | n'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'lenovo legion pro 5 2025 intel core ultra 7 251hx | nvidia r'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'asus rog zephyrus duo 16 (2026),intel core ultra 9 386h (ser'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'lenovo yoga slim 7 smartchoice aura edition intel evo core u'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Filter 'oled' found in the Display Type row (oled) on 'hp probook 440 g11 business laptop | intel core ultra 5 125u'
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Summary: 49 products read, 48 compared, 1 skipped (nothing to compare), 1 did not fit the filter.

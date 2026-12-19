@@ -1,0 +1,383 @@
+2026-12-19 07:43:33.309 INFO  [Test] Started 'Laptop: verifyingDisplayTypeFilterFunctionality ' (project: chromium, attempt 1 of 2, worker 0)
+2026-12-19 07:43:39.656 INFO  [GenericUtility] In the left navigation: 'Display Type'
+2026-12-19 07:43:40.213 INFO  [GenericUtility] 'displaytype': the options settled at 3 option(s)
+2026-12-19 07:43:40.214 INFO  [RunConfig] Filter options (standard run): limit all, 3 on the page, using 3
+
+2026-12-19 07:43:40.216 INFO  [SharedFilterFlows] ============ FILTER 'displaytype': 3 option(s) on the page, checking 3 (url: www.amazon.in/s?k=Laptop, title: 'Amazon.in : Laptop') ============
+2026-12-19 07:43:40.816 INFO  [GenericUtility] 'displaytype': the options settled at 3 option(s)
+
+2026-12-19 07:43:40.819 INFO  [SharedFilterFlows] ============ OPTION 1 of 3: 'LCD' ============
+2026-12-19 07:43:41.813 INFO  [SharedFilterFlows] 'LCD' clicked; waiting for it to show as selected
+2026-12-19 07:43:42.380 INFO  [SharedFilterFlows] 'LCD' APPLIED in 1.6s: it shows as selected
+2026-12-19 07:43:42.901 INFO  [RunConfig] Products (standard run): limit all, 16 on the page, using 16
+2026-12-19 07:43:42.901 INFO  [SharedFilterFlows] 'LCD': 16 product(s) listed, reading 16 product page(s)
+2026-12-19 07:43:42.976 INFO  [SharedFilterFlows] 'LCD' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:43:44.732 INFO  [SharedFilterFlows] 'LCD' product 1: product tab opened
+2026-12-19 07:43:46.497 INFO  [SharedFilterFlows] 'LCD' product 1: product page loaded (www.amazon.in/Acer-Smartchoice-Celeron-Graphics-A114-45/dp/B0H8S8QYXF/ref=sr_1_1)
+2026-12-19 07:43:51.690 WARN  [SharedFilterFlows] 'LCD' product 1: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:43:51.716 INFO  [SharedFilterFlows] 'LCD' product 1: text read (characters: title 194, key features 0, about 992, tech details 3095)
+2026-12-19 07:43:51.733 INFO  [SharedFilterFlows] 'LCD' product 1: product tab closed
+2026-12-19 07:43:51.733 INFO  [SharedFilterFlows] 'LCD' product 1: READ, text found for: title, about, techDetails
+2026-12-19 07:43:51.801 INFO  [SharedFilterFlows] 'LCD' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:43:52.968 INFO  [SharedFilterFlows] 'LCD' product 2: product tab opened
+2026-12-19 07:43:54.590 INFO  [SharedFilterFlows] 'LCD' product 2: product page loaded (www.amazon.in/Acer-Aspire-Display-11Home-A325-39/dp/B0HJ85P481/ref=sr_1_2)
+2026-12-19 07:43:59.734 WARN  [SharedFilterFlows] 'LCD' product 2: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:43:59.760 INFO  [SharedFilterFlows] 'LCD' product 2: text read (characters: title 151, key features 0, about 812, tech details 3096)
+2026-12-19 07:43:59.771 INFO  [SharedFilterFlows] 'LCD' product 2: product tab closed
+2026-12-19 07:43:59.771 INFO  [SharedFilterFlows] 'LCD' product 2: READ, text found for: title, about, techDetails
+2026-12-19 07:43:59.883 INFO  [SharedFilterFlows] 'LCD' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:44:00.971 INFO  [SharedFilterFlows] 'LCD' product 3: product tab opened
+2026-12-19 07:44:02.622 INFO  [SharedFilterFlows] 'LCD' product 3: product page loaded (www.amazon.in/Bellaluz-B410-Quad-Core-Processor-Graphics/dp/B0HJ2GCZDT/ref=sr_1_3)
+2026-12-19 07:44:07.718 WARN  [SharedFilterFlows] 'LCD' product 3: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:44:07.755 INFO  [SharedFilterFlows] 'LCD' product 3: text read (characters: title 198, key features 0, about 2152, tech details 4177)
+2026-12-19 07:44:07.768 INFO  [SharedFilterFlows] 'LCD' product 3: product tab closed
+2026-12-19 07:44:07.768 INFO  [SharedFilterFlows] 'LCD' product 3: READ, text found for: title, about, techDetails
+2026-12-19 07:44:07.845 INFO  [SharedFilterFlows] 'LCD' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:44:08.893 INFO  [SharedFilterFlows] 'LCD' product 4: product tab opened
+2026-12-19 07:44:10.563 INFO  [SharedFilterFlows] 'LCD' product 4: product page loaded (www.amazon.in/Acer-3-5300U-Display-Graphics-A325-42/dp/B0H75VW13K/ref=sr_1_4_mod_primary_new)
+2026-12-19 07:44:15.680 WARN  [SharedFilterFlows] 'LCD' product 4: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:44:15.707 INFO  [SharedFilterFlows] 'LCD' product 4: text read (characters: title 187, key features 0, about 760, tech details 3105)
+2026-12-19 07:44:15.718 INFO  [SharedFilterFlows] 'LCD' product 4: product tab closed
+2026-12-19 07:44:15.718 INFO  [SharedFilterFlows] 'LCD' product 4: READ, text found for: title, about, techDetails
+2026-12-19 07:44:15.782 INFO  [SharedFilterFlows] 'LCD' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:44:17.043 INFO  [SharedFilterFlows] 'LCD' product 5: product tab opened
+2026-12-19 07:44:18.995 INFO  [SharedFilterFlows] 'LCD' product 5: product page loaded (www.amazon.in/Samsung-Processor-ms-Office-Fingerprint-NP750XGJ-LG7IN/dp/B0FMS373M7/ref=sr_1_5)
+2026-12-19 07:44:24.130 WARN  [SharedFilterFlows] 'LCD' product 5: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:44:24.164 INFO  [SharedFilterFlows] 'LCD' product 5: text read (characters: title 197, key features 0, about 203, tech details 3607)
+2026-12-19 07:44:24.182 INFO  [SharedFilterFlows] 'LCD' product 5: product tab closed
+2026-12-19 07:44:24.182 INFO  [SharedFilterFlows] 'LCD' product 5: READ, text found for: title, about, techDetails
+2026-12-19 07:44:24.267 INFO  [SharedFilterFlows] 'LCD' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:44:25.405 INFO  [SharedFilterFlows] 'LCD' product 6: product tab opened
+2026-12-19 07:44:27.339 INFO  [SharedFilterFlows] 'LCD' product 6: product page loaded (www.amazon.in/Acer-i3-1305U-Premium-Windows-AL15-53/dp/B0DB1SDB87/ref=sr_1_6)
+2026-12-19 07:44:32.506 WARN  [SharedFilterFlows] 'LCD' product 6: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:44:32.537 INFO  [SharedFilterFlows] 'LCD' product 6: text read (characters: title 176, key features 0, about 912, tech details 3318)
+2026-12-19 07:44:32.553 INFO  [SharedFilterFlows] 'LCD' product 6: product tab closed
+2026-12-19 07:44:32.553 INFO  [SharedFilterFlows] 'LCD' product 6: READ, text found for: title, about, techDetails
+2026-12-19 07:44:32.652 INFO  [SharedFilterFlows] 'LCD' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:44:33.770 INFO  [SharedFilterFlows] 'LCD' product 7: product tab opened
+2026-12-19 07:44:35.706 INFO  [SharedFilterFlows] 'LCD' product 7: product page loaded (www.amazon.in/Acer-Processor-Graphics-Windows-Z2-493/dp/B0C3R5VWP3/ref=sr_1_7)
+2026-12-19 07:44:40.925 WARN  [SharedFilterFlows] 'LCD' product 7: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:44:40.981 INFO  [SharedFilterFlows] 'LCD' product 7: text read (characters: title 147, key features 0, about 725, tech details 3472)
+2026-12-19 07:44:41.008 INFO  [SharedFilterFlows] 'LCD' product 7: product tab closed
+2026-12-19 07:44:41.008 INFO  [SharedFilterFlows] 'LCD' product 7: READ, text found for: title, about, techDetails
+2026-12-19 07:44:41.076 INFO  [SharedFilterFlows] 'LCD' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:44:42.194 INFO  [SharedFilterFlows] 'LCD' product 8: product tab opened
+2026-12-19 07:44:43.997 INFO  [SharedFilterFlows] 'LCD' product 8: product page loaded (www.amazon.in/Lenovo-Ryzen-7520U-15-6-Laptop/dp/B0F29HNJL1/ref=sr_1_8)
+2026-12-19 07:44:49.165 WARN  [SharedFilterFlows] 'LCD' product 8: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:44:49.194 INFO  [SharedFilterFlows] 'LCD' product 8: text read (characters: title 52, key features 0, about 1405, tech details 3743)
+2026-12-19 07:44:49.210 INFO  [SharedFilterFlows] 'LCD' product 8: product tab closed
+2026-12-19 07:44:49.210 INFO  [SharedFilterFlows] 'LCD' product 8: READ, text found for: title, about, techDetails
+2026-12-19 07:44:49.313 INFO  [SharedFilterFlows] 'LCD' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:44:50.425 INFO  [SharedFilterFlows] 'LCD' product 9: product tab opened
+2026-12-19 07:44:52.039 INFO  [SharedFilterFlows] 'LCD' product 9: product page loaded (www.amazon.in/Acer-Smartchoice-Celeron-Graphics-A114-45/dp/B0HCYM4FCZ/ref=sr_1_9)
+2026-12-19 07:44:57.171 WARN  [SharedFilterFlows] 'LCD' product 9: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:44:57.204 INFO  [SharedFilterFlows] 'LCD' product 9: text read (characters: title 195, key features 0, about 992, tech details 3098)
+2026-12-19 07:44:57.216 INFO  [SharedFilterFlows] 'LCD' product 9: product tab closed
+2026-12-19 07:44:57.217 INFO  [SharedFilterFlows] 'LCD' product 9: READ, text found for: title, about, techDetails
+2026-12-19 07:44:57.294 INFO  [SharedFilterFlows] 'LCD' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:44:58.429 INFO  [SharedFilterFlows] 'LCD' product 10: product tab opened
+2026-12-19 07:45:00.427 INFO  [SharedFilterFlows] 'LCD' product 10: product page loaded (www.amazon.in/Lenovo-Smartchoice-i7-13620H-Keyboard-83K101JGIN/dp/B0H94K2RSC/ref=sr_1_10)
+2026-12-19 07:45:05.611 WARN  [SharedFilterFlows] 'LCD' product 10: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:45:05.644 INFO  [SharedFilterFlows] 'LCD' product 10: text read (characters: title 200, key features 0, about 725, tech details 5890)
+2026-12-19 07:45:05.658 INFO  [SharedFilterFlows] 'LCD' product 10: product tab closed
+2026-12-19 07:45:05.659 INFO  [SharedFilterFlows] 'LCD' product 10: READ, text found for: title, about, techDetails
+2026-12-19 07:45:05.764 INFO  [SharedFilterFlows] 'LCD' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:45:06.892 INFO  [SharedFilterFlows] 'LCD' product 11: product tab opened
+2026-12-19 07:45:08.429 INFO  [SharedFilterFlows] 'LCD' product 11: product page loaded (www.amazon.in/%F0%9D%97%9F%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%BC%F0%9D%98%83%F0%9D%97%BCModel-E14-Processor-14-inch-Condition/dp/B0HV51HTLS/ref=sr_1_11)
+2026-12-19 07:45:08.489 INFO  [SharedFilterFlows] 'LCD' product 11: all 4 sections found after 0.1s
+2026-12-19 07:45:08.532 INFO  [SharedFilterFlows] 'LCD' product 11: text read (characters: title 145, key features 289, about 841, tech details 2947)
+2026-12-19 07:45:08.543 INFO  [SharedFilterFlows] 'LCD' product 11: product tab closed
+2026-12-19 07:45:08.543 INFO  [SharedFilterFlows] 'LCD' product 11: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-19 07:45:08.608 INFO  [SharedFilterFlows] 'LCD' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:45:09.723 INFO  [SharedFilterFlows] 'LCD' product 12: product tab opened
+2026-12-19 07:45:11.365 INFO  [SharedFilterFlows] 'LCD' product 12: product page loaded (www.amazon.in/Lenovo-V15-Lifetime-Validity-Warranty/dp/B0CL7CMTXS/ref=sr_1_12)
+2026-12-19 07:45:16.507 WARN  [SharedFilterFlows] 'LCD' product 12: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:45:16.541 INFO  [SharedFilterFlows] 'LCD' product 12: text read (characters: title 169, key features 0, about 1290, tech details 2730)
+2026-12-19 07:45:16.556 INFO  [SharedFilterFlows] 'LCD' product 12: product tab closed
+2026-12-19 07:45:16.556 INFO  [SharedFilterFlows] 'LCD' product 12: READ, text found for: title, about, techDetails
+2026-12-19 07:45:16.628 INFO  [SharedFilterFlows] 'LCD' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:45:17.742 INFO  [SharedFilterFlows] 'LCD' product 13: product tab opened
+2026-12-19 07:45:19.317 INFO  [SharedFilterFlows] 'LCD' product 13: product page loaded (www.amazon.in/Acer-Processor-Display-SFP14-55-Keyboard/dp/B0HNT6CYM7/ref=sr_1_13)
+2026-12-19 07:45:19.341 INFO  [SharedFilterFlows] 'LCD' product 13: all 4 sections found after 0.0s
+2026-12-19 07:45:19.499 INFO  [SharedFilterFlows] 'LCD' product 13: text read (characters: title 199, key features 251, about 691, tech details 3172)
+2026-12-19 07:45:19.524 INFO  [SharedFilterFlows] 'LCD' product 13: product tab closed
+2026-12-19 07:45:19.524 INFO  [SharedFilterFlows] 'LCD' product 13: READ, text found for: title, keyFeatures, about, techDetails
+2026-12-19 07:45:19.591 INFO  [SharedFilterFlows] 'LCD' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:45:20.707 INFO  [SharedFilterFlows] 'LCD' product 14: product tab opened
+2026-12-19 07:45:22.564 INFO  [SharedFilterFlows] 'LCD' product 14: product page loaded (www.amazon.in/Aspire-7-7730U-Windows-Office-AL15-41/dp/B0FCXZ85YX/ref=sr_1_14_mod_primary_new)
+2026-12-19 07:45:27.690 WARN  [SharedFilterFlows] 'LCD' product 14: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:45:27.721 INFO  [SharedFilterFlows] 'LCD' product 14: text read (characters: title 182, key features 0, about 858, tech details 3577)
+2026-12-19 07:45:27.733 INFO  [SharedFilterFlows] 'LCD' product 14: product tab closed
+2026-12-19 07:45:27.733 INFO  [SharedFilterFlows] 'LCD' product 14: READ, text found for: title, about, techDetails
+2026-12-19 07:45:27.801 INFO  [SharedFilterFlows] 'LCD' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:45:28.928 INFO  [SharedFilterFlows] 'LCD' product 15: product tab opened
+2026-12-19 07:45:30.668 INFO  [SharedFilterFlows] 'LCD' product 15: product page loaded (www.amazon.in/Lenovo-NVIDIA-Refresh-Windows-83JG00H0IN/dp/B0H6PQTXFH/ref=sr_1_15)
+2026-12-19 07:45:35.850 WARN  [SharedFilterFlows] 'LCD' product 15: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:45:35.878 INFO  [SharedFilterFlows] 'LCD' product 15: text read (characters: title 183, key features 0, about 1153, tech details 5576)
+2026-12-19 07:45:35.893 INFO  [SharedFilterFlows] 'LCD' product 15: product tab closed
+2026-12-19 07:45:35.893 INFO  [SharedFilterFlows] 'LCD' product 15: READ, text found for: title, about, techDetails
+2026-12-19 07:45:35.999 INFO  [SharedFilterFlows] 'LCD' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:45:37.109 INFO  [SharedFilterFlows] 'LCD' product 16: product tab opened
+2026-12-19 07:45:38.586 INFO  [SharedFilterFlows] 'LCD' product 16: product page loaded (www.amazon.in/Lenovo-ThinkBook-21UTA01JIG-Fingerprint-Warranty/dp/B0GRHYHG9L/ref=sr_1_16)
+2026-12-19 07:45:43.715 WARN  [SharedFilterFlows] 'LCD' product 16: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:45:43.739 INFO  [SharedFilterFlows] 'LCD' product 16: text read (characters: title 200, key features 0, about 1515, tech details 3429)
+2026-12-19 07:45:43.763 INFO  [SharedFilterFlows] 'LCD' product 16: product tab closed
+2026-12-19 07:45:43.763 INFO  [SharedFilterFlows] 'LCD' product 16: READ, text found for: title, about, techDetails
+2026-12-19 07:45:44.971 INFO  [SharedFilterFlows] 'LCD' cleared; it no longer shows as selected
+2026-12-19 07:45:44.971 INFO  [SharedFilterFlows] 'LCD' finished in 124.2s: 16 product result(s) so far, 0 of this option's products not read
+2026-12-19 07:45:45.594 INFO  [GenericUtility] 'displaytype': the options settled at 3 option(s)
+
+2026-12-19 07:45:45.597 INFO  [SharedFilterFlows] ============ OPTION 2 of 3: 'LED' ============
+2026-12-19 07:45:46.490 INFO  [SharedFilterFlows] 'LED' clicked; waiting for it to show as selected
+2026-12-19 07:45:47.467 INFO  [SharedFilterFlows] 'LED' APPLIED in 1.9s: it shows as selected
+2026-12-19 07:45:47.981 INFO  [RunConfig] Products (standard run): limit all, 16 on the page, using 16
+2026-12-19 07:45:47.981 INFO  [SharedFilterFlows] 'LED': 16 product(s) listed, reading 16 product page(s)
+2026-12-19 07:45:48.054 INFO  [SharedFilterFlows] 'LED' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:45:49.777 INFO  [SharedFilterFlows] 'LED' product 1: product tab opened
+2026-12-19 07:45:51.566 INFO  [SharedFilterFlows] 'LED' product 1: product page loaded (www.amazon.in/ASUS-Vivobook-i3-14th-Windows-X1504VAP-IN005WS/dp/B0H8P1NCMN/ref=sr_1_1)
+2026-12-19 07:45:56.705 WARN  [SharedFilterFlows] 'LED' product 1: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:45:56.738 INFO  [SharedFilterFlows] 'LED' product 1: text read (characters: title 197, key features 0, about 1207, tech details 3558)
+2026-12-19 07:45:56.750 INFO  [SharedFilterFlows] 'LED' product 1: product tab closed
+2026-12-19 07:45:56.751 INFO  [SharedFilterFlows] 'LED' product 1: READ, text found for: title, about, techDetails
+2026-12-19 07:45:56.883 INFO  [SharedFilterFlows] 'LED' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:45:58.051 INFO  [SharedFilterFlows] 'LED' product 2: product tab opened
+2026-12-19 07:45:59.626 INFO  [SharedFilterFlows] 'LED' product 2: product page loaded (www.amazon.in/HP-16-Athlon-Dual-Silver/dp/B0HM5BXKBC/ref=sr_1_2)
+2026-12-19 07:46:04.834 WARN  [SharedFilterFlows] 'LED' product 2: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:46:04.859 INFO  [SharedFilterFlows] 'LED' product 2: text read (characters: title 195, key features 0, about 1155, tech details 2748)
+2026-12-19 07:46:04.868 INFO  [SharedFilterFlows] 'LED' product 2: product tab closed
+2026-12-19 07:46:04.869 INFO  [SharedFilterFlows] 'LED' product 2: READ, text found for: title, about, techDetails
+2026-12-19 07:46:04.977 INFO  [SharedFilterFlows] 'LED' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:46:05.989 INFO  [SharedFilterFlows] 'LED' product 3: product tab opened
+2026-12-19 07:46:07.690 INFO  [SharedFilterFlows] 'LED' product 3: product page loaded (www.amazon.in/HP-15-Ryzen-Quad-7335U/dp/B0HLS25M5T/ref=sr_1_3)
+2026-12-19 07:46:12.828 WARN  [SharedFilterFlows] 'LED' product 3: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:46:12.868 INFO  [SharedFilterFlows] 'LED' product 3: text read (characters: title 194, key features 0, about 1041, tech details 3521)
+2026-12-19 07:46:12.878 INFO  [SharedFilterFlows] 'LED' product 3: product tab closed
+2026-12-19 07:46:12.878 INFO  [SharedFilterFlows] 'LED' product 3: READ, text found for: title, about, techDetails
+2026-12-19 07:46:12.962 INFO  [SharedFilterFlows] 'LED' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:46:13.940 INFO  [SharedFilterFlows] 'LED' product 4: product tab opened
+2026-12-19 07:46:15.871 INFO  [SharedFilterFlows] 'LED' product 4: product page loaded (www.amazon.in/HP-255-Laptop-i5-1135G7-Windows/dp/B0DCSYTVDD/ref=sr_1_4)
+2026-12-19 07:46:21.039 WARN  [SharedFilterFlows] 'LED' product 4: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:46:21.096 INFO  [SharedFilterFlows] 'LED' product 4: text read (characters: title 139, key features 0, about 1075, tech details 3385)
+2026-12-19 07:46:21.119 INFO  [SharedFilterFlows] 'LED' product 4: product tab closed
+2026-12-19 07:46:21.119 INFO  [SharedFilterFlows] 'LED' product 4: READ, text found for: title, about, techDetails
+2026-12-19 07:46:21.217 INFO  [SharedFilterFlows] 'LED' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:46:22.364 INFO  [SharedFilterFlows] 'LED' product 5: product tab opened
+2026-12-19 07:46:23.883 INFO  [SharedFilterFlows] 'LED' product 5: product page loaded (www.amazon.in/HP-14-Athlon-Dual-Silver/dp/B0HM5638S9/ref=sr_1_5)
+2026-12-19 07:46:29.117 WARN  [SharedFilterFlows] 'LED' product 5: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:46:29.146 INFO  [SharedFilterFlows] 'LED' product 5: text read (characters: title 196, key features 0, about 1148, tech details 3445)
+2026-12-19 07:46:29.157 INFO  [SharedFilterFlows] 'LED' product 5: product tab closed
+2026-12-19 07:46:29.157 INFO  [SharedFilterFlows] 'LED' product 5: READ, text found for: title, about, techDetails
+2026-12-19 07:46:29.236 INFO  [SharedFilterFlows] 'LED' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:46:30.198 INFO  [SharedFilterFlows] 'LED' product 6: product tab opened
+2026-12-19 07:46:31.945 INFO  [SharedFilterFlows] 'LED' product 6: product page loaded (www.amazon.in/Lenovo-i5-13420H-Processor-14-Inch-Business/dp/B0H93GYSMW/ref=sr_1_6)
+2026-12-19 07:46:37.244 WARN  [SharedFilterFlows] 'LED' product 6: after 5.3s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:46:37.291 INFO  [SharedFilterFlows] 'LED' product 6: text read (characters: title 148, key features 0, about 2761, tech details 3390)
+2026-12-19 07:46:37.308 INFO  [SharedFilterFlows] 'LED' product 6: product tab closed
+2026-12-19 07:46:37.308 INFO  [SharedFilterFlows] 'LED' product 6: READ, text found for: title, about, techDetails
+2026-12-19 07:46:37.382 INFO  [SharedFilterFlows] 'LED' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:46:38.479 INFO  [SharedFilterFlows] 'LED' product 7: product tab opened
+2026-12-19 07:46:40.349 INFO  [SharedFilterFlows] 'LED' product 7: product page loaded (www.amazon.in/ASUS-Chromebook-Smartchoice-Processor-CM1405CM4A-S60034/dp/B0H2J8DDKH/ref=sr_1_7)
+2026-12-19 07:46:45.588 WARN  [SharedFilterFlows] 'LED' product 7: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:46:45.617 INFO  [SharedFilterFlows] 'LED' product 7: text read (characters: title 190, key features 0, about 818, tech details 3569)
+2026-12-19 07:46:45.631 INFO  [SharedFilterFlows] 'LED' product 7: product tab closed
+2026-12-19 07:46:45.631 INFO  [SharedFilterFlows] 'LED' product 7: READ, text found for: title, about, techDetails
+2026-12-19 07:46:45.698 INFO  [SharedFilterFlows] 'LED' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:46:46.603 INFO  [SharedFilterFlows] 'LED' product 8: product tab opened
+2026-12-19 07:46:48.296 INFO  [SharedFilterFlows] 'LED' product 8: product page loaded (www.amazon.in/HP-15-Ryzen-Quad-7335U/dp/B0HLS25C4T/ref=sr_1_8)
+2026-12-19 07:46:53.409 WARN  [SharedFilterFlows] 'LED' product 8: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:46:53.439 INFO  [SharedFilterFlows] 'LED' product 8: text read (characters: title 189, key features 0, about 1039, tech details 2708)
+2026-12-19 07:46:53.449 INFO  [SharedFilterFlows] 'LED' product 8: product tab closed
+2026-12-19 07:46:53.449 INFO  [SharedFilterFlows] 'LED' product 8: READ, text found for: title, about, techDetails
+2026-12-19 07:46:53.526 INFO  [SharedFilterFlows] 'LED' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:46:54.654 INFO  [SharedFilterFlows] 'LED' product 9: product tab opened
+2026-12-19 07:46:56.336 INFO  [SharedFilterFlows] 'LED' product 9: product page loaded (www.amazon.in/Acer-A325-45-Display-Celeron-Graphics/dp/B0HJ2P9R9S/ref=sr_1_9)
+2026-12-19 07:47:01.475 WARN  [SharedFilterFlows] 'LED' product 9: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:47:01.502 INFO  [SharedFilterFlows] 'LED' product 9: text read (characters: title 171, key features 0, about 843, tech details 2969)
+2026-12-19 07:47:01.512 INFO  [SharedFilterFlows] 'LED' product 9: product tab closed
+2026-12-19 07:47:01.512 INFO  [SharedFilterFlows] 'LED' product 9: READ, text found for: title, about, techDetails
+2026-12-19 07:47:01.628 INFO  [SharedFilterFlows] 'LED' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:47:02.759 INFO  [SharedFilterFlows] 'LED' product 10: product tab opened
+2026-12-19 07:47:04.341 INFO  [SharedFilterFlows] 'LED' product 10: product page loaded (www.amazon.in/HP-15-Ryzen-Hexa-7535U/dp/B0HLSYTPR9/ref=sr_1_10)
+2026-12-19 07:47:09.486 WARN  [SharedFilterFlows] 'LED' product 10: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:47:09.518 INFO  [SharedFilterFlows] 'LED' product 10: text read (characters: title 182, key features 0, about 1044, tech details 3464)
+2026-12-19 07:47:09.530 INFO  [SharedFilterFlows] 'LED' product 10: product tab closed
+2026-12-19 07:47:09.530 INFO  [SharedFilterFlows] 'LED' product 10: READ, text found for: title, about, techDetails
+2026-12-19 07:47:09.608 INFO  [SharedFilterFlows] 'LED' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:47:10.723 INFO  [SharedFilterFlows] 'LED' product 11: product tab opened
+2026-12-19 07:47:12.224 INFO  [SharedFilterFlows] 'LED' product 11: product page loaded (www.amazon.in/HP-Professional-15-Intel-1315U/dp/B0H93Z1916/ref=sr_1_11)
+2026-12-19 07:47:17.323 WARN  [SharedFilterFlows] 'LED' product 11: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:47:17.361 INFO  [SharedFilterFlows] 'LED' product 11: text read (characters: title 193, key features 0, about 1032, tech details 3458)
+2026-12-19 07:47:17.372 INFO  [SharedFilterFlows] 'LED' product 11: product tab closed
+2026-12-19 07:47:17.372 INFO  [SharedFilterFlows] 'LED' product 11: READ, text found for: title, about, techDetails
+2026-12-19 07:47:17.480 INFO  [SharedFilterFlows] 'LED' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:47:18.605 INFO  [SharedFilterFlows] 'LED' product 12: product tab opened
+2026-12-19 07:47:20.168 INFO  [SharedFilterFlows] 'LED' product 12: product page loaded (www.amazon.in/Lenovo-14-Intel-Core-13420H/dp/B0HL4T3QXJ/ref=sr_1_12)
+2026-12-19 07:47:25.295 WARN  [SharedFilterFlows] 'LED' product 12: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:47:25.325 INFO  [SharedFilterFlows] 'LED' product 12: text read (characters: title 199, key features 0, about 2763, tech details 3471)
+2026-12-19 07:47:25.335 INFO  [SharedFilterFlows] 'LED' product 12: product tab closed
+2026-12-19 07:47:25.335 INFO  [SharedFilterFlows] 'LED' product 12: READ, text found for: title, about, techDetails
+2026-12-19 07:47:25.417 INFO  [SharedFilterFlows] 'LED' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:47:26.544 INFO  [SharedFilterFlows] 'LED' product 13: product tab opened
+2026-12-19 07:47:28.418 INFO  [SharedFilterFlows] 'LED' product 13: product page loaded (www.amazon.in/Dell-Previously-Inspiron-Processor-Display/dp/B0FZKZTXSN/ref=sr_1_13)
+2026-12-19 07:47:33.553 WARN  [SharedFilterFlows] 'LED' product 13: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:47:33.593 INFO  [SharedFilterFlows] 'LED' product 13: text read (characters: title 198, key features 0, about 896, tech details 3179)
+2026-12-19 07:47:33.616 INFO  [SharedFilterFlows] 'LED' product 13: product tab closed
+2026-12-19 07:47:33.616 INFO  [SharedFilterFlows] 'LED' product 13: READ, text found for: title, about, techDetails
+2026-12-19 07:47:33.735 INFO  [SharedFilterFlows] 'LED' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:47:34.854 INFO  [SharedFilterFlows] 'LED' product 14: product tab opened
+2026-12-19 07:47:36.909 INFO  [SharedFilterFlows] 'LED' product 14: product page loaded (www.amazon.in/Acer-AO15-41M-G2-Graphics-High-Speed-Ultra-Fast/dp/B0H4MMW5JZ/ref=sr_1_14_mod_primary_new)
+2026-12-19 07:47:42.133 WARN  [SharedFilterFlows] 'LED' product 14: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:47:42.166 INFO  [SharedFilterFlows] 'LED' product 14: text read (characters: title 196, key features 0, about 1347, tech details 3114)
+2026-12-19 07:47:42.181 INFO  [SharedFilterFlows] 'LED' product 14: product tab closed
+2026-12-19 07:47:42.181 INFO  [SharedFilterFlows] 'LED' product 14: READ, text found for: title, about, techDetails
+2026-12-19 07:47:42.255 INFO  [SharedFilterFlows] 'LED' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:47:43.395 INFO  [SharedFilterFlows] 'LED' product 15: product tab opened
+2026-12-19 07:47:45.013 INFO  [SharedFilterFlows] 'LED' product 15: product page loaded (www.amazon.in/Lenovo-V15-Lifetime-Validity-Warranty/dp/B0CL7CMTXS/ref=sr_1_15)
+2026-12-19 07:47:50.187 WARN  [SharedFilterFlows] 'LED' product 15: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:47:50.220 INFO  [SharedFilterFlows] 'LED' product 15: text read (characters: title 169, key features 0, about 1290, tech details 2730)
+2026-12-19 07:47:50.234 INFO  [SharedFilterFlows] 'LED' product 15: product tab closed
+2026-12-19 07:47:50.234 INFO  [SharedFilterFlows] 'LED' product 15: READ, text found for: title, about, techDetails
+2026-12-19 07:47:50.343 INFO  [SharedFilterFlows] 'LED' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:47:51.465 INFO  [SharedFilterFlows] 'LED' product 16: product tab opened
+2026-12-19 07:47:53.284 INFO  [SharedFilterFlows] 'LED' product 16: product page loaded (www.amazon.in/HP-Professional-15-Intel-14th/dp/B0GHSYD43X/ref=sr_1_16_mod_primary_new)
+2026-12-19 07:47:58.533 WARN  [SharedFilterFlows] 'LED' product 16: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:47:58.573 INFO  [SharedFilterFlows] 'LED' product 16: text read (characters: title 156, key features 0, about 775, tech details 3586)
+2026-12-19 07:47:58.600 INFO  [SharedFilterFlows] 'LED' product 16: product tab closed
+2026-12-19 07:47:58.600 INFO  [SharedFilterFlows] 'LED' product 16: READ, text found for: title, about, techDetails
+2026-12-19 07:47:59.832 INFO  [SharedFilterFlows] 'LED' cleared; it no longer shows as selected
+2026-12-19 07:47:59.832 INFO  [SharedFilterFlows] 'LED' finished in 134.2s: 32 product result(s) so far, 0 of this option's products not read
+2026-12-19 07:48:00.498 INFO  [GenericUtility] 'displaytype': the options settled at 3 option(s)
+
+2026-12-19 07:48:00.501 INFO  [SharedFilterFlows] ============ OPTION 3 of 3: 'OLED' ============
+2026-12-19 07:48:01.437 INFO  [SharedFilterFlows] 'OLED' clicked; waiting for it to show as selected
+2026-12-19 07:48:01.946 INFO  [SharedFilterFlows] 'OLED' APPLIED in 1.4s: it shows as selected
+2026-12-19 07:48:02.474 INFO  [RunConfig] Products (standard run): limit all, 17 on the page, using 17
+2026-12-19 07:48:02.474 INFO  [SharedFilterFlows] 'OLED': 17 product(s) listed, reading 17 product page(s)
+2026-12-19 07:48:02.537 INFO  [SharedFilterFlows] 'OLED' product 1: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:48:04.267 INFO  [SharedFilterFlows] 'OLED' product 1: product tab opened
+2026-12-19 07:48:05.934 INFO  [SharedFilterFlows] 'OLED' product 1: product page loaded (www.amazon.in/Lenovo-Smartchoice-Copilot-Windows-83JX005FIN/dp/B0F5Q8R92V/ref=sr_1_1)
+2026-12-19 07:48:11.145 WARN  [SharedFilterFlows] 'OLED' product 1: after 5.2s found title, about; not on this page: keyFeatures, techDetails
+2026-12-19 07:48:11.177 INFO  [SharedFilterFlows] 'OLED' product 1: text read (characters: title 188, key features 0, about 776, tech details 0)
+2026-12-19 07:48:11.177 WARN  [SharedFilterFlows] 'OLED' product 1: the technical details table was empty, so a spec filter can find nothing to compare
+2026-12-19 07:48:11.198 INFO  [SharedFilterFlows] 'OLED' product 1: product tab closed
+2026-12-19 07:48:11.199 INFO  [SharedFilterFlows] 'OLED' product 1: READ, text found for: title, about
+2026-12-19 07:48:11.268 INFO  [SharedFilterFlows] 'OLED' product 2: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:48:12.313 INFO  [SharedFilterFlows] 'OLED' product 2: product tab opened
+2026-12-19 07:48:13.976 INFO  [SharedFilterFlows] 'OLED' product 2: product page loaded (www.amazon.in/Lenovo-Smartchoice-Copilot-Seashell-83JX00H2IN/dp/B0HF7X1XS1/ref=sr_1_2)
+2026-12-19 07:48:19.096 WARN  [SharedFilterFlows] 'OLED' product 2: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:48:19.129 INFO  [SharedFilterFlows] 'OLED' product 2: text read (characters: title 200, key features 0, about 866, tech details 5957)
+2026-12-19 07:48:19.139 INFO  [SharedFilterFlows] 'OLED' product 2: product tab closed
+2026-12-19 07:48:19.140 INFO  [SharedFilterFlows] 'OLED' product 2: READ, text found for: title, about, techDetails
+2026-12-19 07:48:19.208 INFO  [SharedFilterFlows] 'OLED' product 3: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:48:20.063 INFO  [SharedFilterFlows] 'OLED' product 3: product tab opened
+2026-12-19 07:48:21.764 INFO  [SharedFilterFlows] 'OLED' product 3: product page loaded (www.amazon.in/Silver-SFL14-54M-Backlit-Keyboard-Premium/dp/B0FJ2KGQN3/ref=sr_1_3)
+2026-12-19 07:48:27.024 WARN  [SharedFilterFlows] 'OLED' product 3: after 5.3s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:48:27.056 INFO  [SharedFilterFlows] 'OLED' product 3: text read (characters: title 173, key features 0, about 703, tech details 3277)
+2026-12-19 07:48:27.071 INFO  [SharedFilterFlows] 'OLED' product 3: product tab closed
+2026-12-19 07:48:27.072 INFO  [SharedFilterFlows] 'OLED' product 3: READ, text found for: title, about, techDetails
+2026-12-19 07:48:27.150 INFO  [SharedFilterFlows] 'OLED' product 4: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:48:28.372 INFO  [SharedFilterFlows] 'OLED' product 4: product tab opened
+2026-12-19 07:48:30.114 INFO  [SharedFilterFlows] 'OLED' product 4: product page loaded (www.amazon.in/HP-OmniBook-Processor-Office24%E2%97%8F-mh0017TU%E2%97%8F/dp/B0HM3FJ35T/ref=sxin_14_sbv_search_btf)
+2026-12-19 07:48:35.344 WARN  [SharedFilterFlows] 'OLED' product 4: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:48:35.385 INFO  [SharedFilterFlows] 'OLED' product 4: text read (characters: title 200, key features 0, about 1387, tech details 2526)
+2026-12-19 07:48:35.399 INFO  [SharedFilterFlows] 'OLED' product 4: product tab closed
+2026-12-19 07:48:35.399 INFO  [SharedFilterFlows] 'OLED' product 4: READ, text found for: title, about, techDetails
+2026-12-19 07:48:35.472 INFO  [SharedFilterFlows] 'OLED' product 5: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:48:36.616 INFO  [SharedFilterFlows] 'OLED' product 5: product tab opened
+2026-12-19 07:48:38.372 INFO  [SharedFilterFlows] 'OLED' product 5: product page loaded (www.amazon.in/Lenovo-WUXGA-OLED-400Nits-Speakers-83CV00D3IN/dp/B0FK59XW2C/ref=sr_1_4)
+2026-12-19 07:48:43.577 WARN  [SharedFilterFlows] 'OLED' product 5: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:48:43.613 INFO  [SharedFilterFlows] 'OLED' product 5: text read (characters: title 184, key features 0, about 718, tech details 5883)
+2026-12-19 07:48:43.626 INFO  [SharedFilterFlows] 'OLED' product 5: product tab closed
+2026-12-19 07:48:43.626 INFO  [SharedFilterFlows] 'OLED' product 5: READ, text found for: title, about, techDetails
+2026-12-19 07:48:43.698 INFO  [SharedFilterFlows] 'OLED' product 6: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:48:44.831 INFO  [SharedFilterFlows] 'OLED' product 6: product tab opened
+2026-12-19 07:48:46.325 INFO  [SharedFilterFlows] 'OLED' product 6: product page loaded (www.amazon.in/ASUS-Vivobook-Radeon-Windows-M3407GA-SF052WS/dp/B0H8P64MJQ/ref=sr_1_5)
+2026-12-19 07:48:51.499 WARN  [SharedFilterFlows] 'OLED' product 6: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:48:51.527 INFO  [SharedFilterFlows] 'OLED' product 6: text read (characters: title 197, key features 0, about 1251, tech details 2696)
+2026-12-19 07:48:51.535 INFO  [SharedFilterFlows] 'OLED' product 6: product tab closed
+2026-12-19 07:48:51.536 INFO  [SharedFilterFlows] 'OLED' product 6: READ, text found for: title, about, techDetails
+2026-12-19 07:48:51.638 INFO  [SharedFilterFlows] 'OLED' product 7: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:48:52.782 INFO  [SharedFilterFlows] 'OLED' product 7: product tab opened
+2026-12-19 07:48:54.318 INFO  [SharedFilterFlows] 'OLED' product 7: product page loaded (www.amazon.in/HP-OmniBook-Processor-Office24%E2%97%8F-mh0017TU%E2%97%8F/dp/B0HM3FJ35T/ref=sr_1_6)
+2026-12-19 07:48:59.553 WARN  [SharedFilterFlows] 'OLED' product 7: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:48:59.583 INFO  [SharedFilterFlows] 'OLED' product 7: text read (characters: title 200, key features 0, about 1387, tech details 2526)
+2026-12-19 07:48:59.594 INFO  [SharedFilterFlows] 'OLED' product 7: product tab closed
+2026-12-19 07:48:59.594 INFO  [SharedFilterFlows] 'OLED' product 7: READ, text found for: title, about, techDetails
+2026-12-19 07:48:59.660 INFO  [SharedFilterFlows] 'OLED' product 8: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:49:00.774 INFO  [SharedFilterFlows] 'OLED' product 8: product tab opened
+2026-12-19 07:49:02.794 INFO  [SharedFilterFlows] 'OLED' product 8: product page loaded (www.amazon.in/ASUS-Zenbook-Smartchoice-Screen-UX3405CA-QL1692WS/dp/B0H8P96YRY/ref=sr_1_7)
+2026-12-19 07:49:07.962 WARN  [SharedFilterFlows] 'OLED' product 8: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:49:07.997 INFO  [SharedFilterFlows] 'OLED' product 8: text read (characters: title 198, key features 0, about 1691, tech details 3454)
+2026-12-19 07:49:08.014 INFO  [SharedFilterFlows] 'OLED' product 8: product tab closed
+2026-12-19 07:49:08.014 INFO  [SharedFilterFlows] 'OLED' product 8: READ, text found for: title, about, techDetails
+2026-12-19 07:49:08.120 INFO  [SharedFilterFlows] 'OLED' product 9: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:49:09.246 INFO  [SharedFilterFlows] 'OLED' product 9: product tab opened
+2026-12-19 07:49:10.801 INFO  [SharedFilterFlows] 'OLED' product 9: product page loaded (www.amazon.in/HP-Transcend-GeForce-LPDDR5X-Expander/dp/B0FYQFBWMB/ref=sr_1_8)
+2026-12-19 07:49:15.946 WARN  [SharedFilterFlows] 'OLED' product 9: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:49:15.987 INFO  [SharedFilterFlows] 'OLED' product 9: text read (characters: title 155, key features 0, about 736, tech details 2395)
+2026-12-19 07:49:15.999 INFO  [SharedFilterFlows] 'OLED' product 9: product tab closed
+2026-12-19 07:49:15.999 INFO  [SharedFilterFlows] 'OLED' product 9: READ, text found for: title, about, techDetails
+2026-12-19 07:49:16.070 INFO  [SharedFilterFlows] 'OLED' product 10: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:49:17.083 INFO  [SharedFilterFlows] 'OLED' product 10: product tab opened
+2026-12-19 07:49:18.544 INFO  [SharedFilterFlows] 'OLED' product 10: product page loaded (www.amazon.in/Lenovo-Copilot-Windows-Microsoft-83JY00B1IN/dp/B0HN7PWKQL/ref=sr_1_9)
+2026-12-19 07:49:23.665 WARN  [SharedFilterFlows] 'OLED' product 10: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:49:23.696 INFO  [SharedFilterFlows] 'OLED' product 10: text read (characters: title 186, key features 0, about 786, tech details 5168)
+2026-12-19 07:49:23.707 INFO  [SharedFilterFlows] 'OLED' product 10: product tab closed
+2026-12-19 07:49:23.707 INFO  [SharedFilterFlows] 'OLED' product 10: READ, text found for: title, about, techDetails
+2026-12-19 07:49:23.805 INFO  [SharedFilterFlows] 'OLED' product 11: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:49:24.740 INFO  [SharedFilterFlows] 'OLED' product 11: product tab opened
+2026-12-19 07:49:26.203 INFO  [SharedFilterFlows] 'OLED' product 11: product page loaded (www.amazon.in/Lenovo-IdeaPad-35-56cm-Next-Gen-83SG0017IN/dp/B0HLDVHJNQ/ref=sr_1_10)
+2026-12-19 07:49:31.338 WARN  [SharedFilterFlows] 'OLED' product 11: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:49:31.366 INFO  [SharedFilterFlows] 'OLED' product 11: text read (characters: title 175, key features 0, about 849, tech details 5615)
+2026-12-19 07:49:31.377 INFO  [SharedFilterFlows] 'OLED' product 11: product tab closed
+2026-12-19 07:49:31.377 INFO  [SharedFilterFlows] 'OLED' product 11: READ, text found for: title, about, techDetails
+2026-12-19 07:49:31.464 INFO  [SharedFilterFlows] 'OLED' product 12: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:49:32.573 INFO  [SharedFilterFlows] 'OLED' product 12: product tab opened
+2026-12-19 07:49:34.001 INFO  [SharedFilterFlows] 'OLED' product 12: product page loaded (www.amazon.in/Lenovo-40-64cm-Windows-83F300D8IN-Powered/dp/B0HJH4D4GP/ref=sr_1_11)
+2026-12-19 07:49:39.120 WARN  [SharedFilterFlows] 'OLED' product 12: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:49:39.146 INFO  [SharedFilterFlows] 'OLED' product 12: text read (characters: title 199, key features 0, about 1259, tech details 5134)
+2026-12-19 07:49:39.155 INFO  [SharedFilterFlows] 'OLED' product 12: product tab closed
+2026-12-19 07:49:39.155 INFO  [SharedFilterFlows] 'OLED' product 12: READ, text found for: title, about, techDetails
+2026-12-19 07:49:39.222 INFO  [SharedFilterFlows] 'OLED' product 13: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:49:40.131 INFO  [SharedFilterFlows] 'OLED' product 13: product tab opened
+2026-12-19 07:49:41.651 INFO  [SharedFilterFlows] 'OLED' product 13: product page loaded (www.amazon.in/Lenovo-Legion-NVIDIA-Windows-83F500Q6IN/dp/B0H947951L/ref=sr_1_12)
+2026-12-19 07:49:46.798 WARN  [SharedFilterFlows] 'OLED' product 13: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:49:46.825 INFO  [SharedFilterFlows] 'OLED' product 13: text read (characters: title 178, key features 0, about 1400, tech details 5653)
+2026-12-19 07:49:46.834 INFO  [SharedFilterFlows] 'OLED' product 13: product tab closed
+2026-12-19 07:49:46.834 INFO  [SharedFilterFlows] 'OLED' product 13: READ, text found for: title, about, techDetails
+2026-12-19 07:49:46.905 INFO  [SharedFilterFlows] 'OLED' product 14: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:49:48.118 INFO  [SharedFilterFlows] 'OLED' product 14: product tab opened
+2026-12-19 07:49:49.481 INFO  [SharedFilterFlows] 'OLED' product 14: product page loaded (www.amazon.in/Lenovo-40-64cm-Windows-83F300D7IN-Powered/dp/B0HJH7PBN7/ref=sr_1_13)
+2026-12-19 07:49:54.577 WARN  [SharedFilterFlows] 'OLED' product 14: after 5.1s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:49:54.604 INFO  [SharedFilterFlows] 'OLED' product 14: text read (characters: title 193, key features 0, about 1253, tech details 4858)
+2026-12-19 07:49:54.613 INFO  [SharedFilterFlows] 'OLED' product 14: product tab closed
+2026-12-19 07:49:54.613 INFO  [SharedFilterFlows] 'OLED' product 14: READ, text found for: title, about, techDetails
+2026-12-19 07:49:54.680 INFO  [SharedFilterFlows] 'OLED' product 15: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:49:55.793 INFO  [SharedFilterFlows] 'OLED' product 15: product tab opened
+2026-12-19 07:49:57.609 INFO  [SharedFilterFlows] 'OLED' product 15: product page loaded (www.amazon.in/ASUS-Zephyrus-5090-24GB-Office-GX651AX-SR099WS/dp/B0H25RSXK8/ref=sr_1_14)
+2026-12-19 07:50:02.761 WARN  [SharedFilterFlows] 'OLED' product 15: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:50:02.790 INFO  [SharedFilterFlows] 'OLED' product 15: text read (characters: title 196, key features 0, about 1329, tech details 3540)
+2026-12-19 07:50:02.801 INFO  [SharedFilterFlows] 'OLED' product 15: product tab closed
+2026-12-19 07:50:02.801 INFO  [SharedFilterFlows] 'OLED' product 15: READ, text found for: title, about, techDetails
+2026-12-19 07:50:02.890 INFO  [SharedFilterFlows] 'OLED' product 16: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:50:04.022 INFO  [SharedFilterFlows] 'OLED' product 16: product tab opened
+2026-12-19 07:50:05.886 INFO  [SharedFilterFlows] 'OLED' product 16: product page loaded (www.amazon.in/Lenovo-Smartchoice-Copilot-Windows-83JX00ENIN/dp/B0HF7T1M74/ref=sr_1_15)
+2026-12-19 07:50:11.076 WARN  [SharedFilterFlows] 'OLED' product 16: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:50:11.159 INFO  [SharedFilterFlows] 'OLED' product 16: text read (characters: title 198, key features 0, about 854, tech details 5974)
+2026-12-19 07:50:11.170 INFO  [SharedFilterFlows] 'OLED' product 16: product tab closed
+2026-12-19 07:50:11.170 INFO  [SharedFilterFlows] 'OLED' product 16: READ, text found for: title, about, techDetails
+2026-12-19 07:50:11.246 INFO  [SharedFilterFlows] 'OLED' product 17: opening it in a new tab (attempt 1 of 2)
+2026-12-19 07:50:12.362 INFO  [SharedFilterFlows] 'OLED' product 17: product tab opened
+2026-12-19 07:50:13.938 INFO  [SharedFilterFlows] 'OLED' product 17: product page loaded (www.amazon.in/HP-ProBook-Business-Display-Graphics/dp/B0H3Q1SMPR/ref=sr_1_16)
+2026-12-19 07:50:19.110 WARN  [SharedFilterFlows] 'OLED' product 17: after 5.2s found title, about, techDetails; not on this page: keyFeatures
+2026-12-19 07:50:19.138 INFO  [SharedFilterFlows] 'OLED' product 17: text read (characters: title 157, key features 0, about 991, tech details 2548)
+2026-12-19 07:50:19.148 INFO  [SharedFilterFlows] 'OLED' product 17: product tab closed
+2026-12-19 07:50:19.148 INFO  [SharedFilterFlows] 'OLED' product 17: READ, text found for: title, about, techDetails
+2026-12-19 07:50:20.412 INFO  [SharedFilterFlows] 'OLED' cleared; it no longer shows as selected
+2026-12-19 07:50:20.413 INFO  [SharedFilterFlows] 'OLED' finished in 139.9s: 49 product result(s) so far, 0 of this option's products not read
+
+2026-12-19 07:50:20.413 INFO  [SharedFilterFlows] ============ FILTER 'displaytype' DONE in 400.8s: 49 product result(s), 0 not read; options not applied: none ============
+2026-12-19 07:50:20.422 WARN  [Test] Display Type mismatch for 'oled' on 'acer swift lite 14, intel core ultra 5 115u processor, 16 gb, 512 gb, wuxga oled': the row says 'lcd' (source row); display lines on the page: compatible devices external displays, mice, keyboards, storage devices, printers, bluetooth accessories || screen size 14 inches || display type lcd || maximum display resolution 1920 x 1200 || display technology oled
+2026-12-19 07:50:20.551 INFO  [Test] Finished 'Laptop: verifyingDisplayTypeFilterFunctionality ': failed (expected passed) in 406919 ms
+2026-12-19 07:50:20.551 ERROR [Test] Failure: Error: Filter 'oled' does not fit the product (Display Type row says: lcd): acer swift lite 14, intel core ultra 5 115u processor, 16 gb, 512 gb, wuxga oled |  | expect(received).toBe(expected) // Object.is equality
+2026-12-19 07:50:20.552 INFO  [Test] Failed on assertions only: the retry will stop at once with 'Not retried'

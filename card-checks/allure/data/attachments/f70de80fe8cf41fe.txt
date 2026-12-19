@@ -1,0 +1,9 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (standard run): limit all, 7 on the page, using 7
+Speaker Seller 'PKG PVT Ltd': 16 of 16 fit, 0 show no value
+Speaker Seller 'BuyGlobal_Store': 16 of 16 fit, 0 show no value
+Speaker Seller 'Geeta Enterprises Store': 16 of 16 fit, 0 show no value
+Speaker Seller 'Violet US store': 16 of 16 fit, 0 show no value
+Speaker Seller 'STS Shop': 16 of 16 fit, 0 show no value
+Speaker Seller 'Nothing Solution': 16 of 16 fit, 0 show no value
+Speaker Seller 'BUY CRAVINGS': 16 of 16 fit, 0 show no value

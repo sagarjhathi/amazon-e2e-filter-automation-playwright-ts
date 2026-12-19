@@ -1,0 +1,6 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (standard run): limit all, 4 on the page, using 4
+Speaker Price 'Up to ₹1,000': 16 of 16 fit, 0 show no value
+Speaker Price '₹1,000 - ₹2,100': 16 of 16 fit, 0 show no value
+Speaker Price '₹2,100 - ₹4,700': 15 of 16 fit, 0 show no value; do not fit: ZEBRONICS 42 Watts Bluetooth Soundbar, 7 ₹1,999
+Speaker Price 'Over ₹4,700': 16 of 16 fit, 0 show no value

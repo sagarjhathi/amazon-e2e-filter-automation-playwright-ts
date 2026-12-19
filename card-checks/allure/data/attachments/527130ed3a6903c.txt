@@ -1,0 +1,94 @@
+2026-12-19 07:49:10.311 INFO  [Test] Started 'Speaker: Pay On Delivery filter, checked on the product pages' (project: chromium, worker 6)
+
+2026-12-19 07:49:10.479 INFO  [CardChecks] ============ RULE: Speaker Pay On Delivery: the filter is applied; each product page read must show the Pay on Delivery card (a product that cannot be shipped to the location is not judged); every judged product page must fit ============
+
+2026-12-19 07:49:10.480 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2026-12-19 07:49:10.483 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:49:12.583 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-19 07:49:17.211 INFO  [CardFilterFlows] Searching for 'Speaker'
+2026-12-19 07:49:22.282 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Speaker)
+2026-12-19 07:49:22.510 INFO  [GenericUtility] In the left navigation: 'Pay On Delivery'
+2026-12-19 07:49:23.088 INFO  [GenericUtility] 'Pay On Delivery': the options settled at 1 option(s)
+2026-12-19 07:49:23.124 INFO  [CardFilterFlows] 'Pay On Delivery' options on the page: [Eligible for Pay On Delivery]
+2026-12-19 07:49:23.124 INFO  [RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+
+2026-12-19 07:49:23.124 INFO  [CardFilterFlows] ============ FILTER 'Pay On Delivery': checking 1 of 1 option(s) ============
+
+2026-12-19 07:49:23.124 INFO  [CardFilterFlows] ============ OPTION 'Eligible for Pay On Delivery' (1 of 1) ============
+2026-12-19 07:49:23.124 INFO  [CardFilterFlows] Clicking 'Eligible for Pay On Delivery'
+2026-12-19 07:49:24.988 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery' applied after 1864 ms: the "Clear" link of the filter shows
+2026-12-19 07:49:26.010 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:49:26.594 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:49:26.603 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Eligible for Pay On Delivery'
+2026-12-19 07:49:28.245 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery' cleared
+
+2026-12-19 07:49:28.245 INFO  [CardFilterFlows] ============ FILTER 'Pay On Delivery' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-19 07:49:28.249 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:49:28.249 INFO  [ProductPageFlows] Product 1 of 16: B0GHHVS81T 'Jbl Mini Bluetooth Speaker Ultra Wireless Speaker with Heavy Metal Ele'
+2026-12-19 07:49:31.883 INFO  [ProductPageFlows] Product B0GHHVS81T: the page loaded (amazon.in/dp/B0GHHVS81T)
+2026-12-19 07:49:31.888 INFO  [ProductPageFlows] Product B0GHHVS81T: it is a product page (its title is there); reading it
+2026-12-19 07:49:31.944 INFO  [ProductPageFlows] Product B0GHHVS81T: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:49:33.961 INFO  [ProductPageFlows] Product 2 of 16: B07YNV41FT 'Zebronics ZEB-COUNTY 3W Wireless Bluetooth Portable Speaker With Suppo'
+2026-12-19 07:49:37.631 INFO  [ProductPageFlows] Product B07YNV41FT: the page loaded (amazon.in/dp/B07YNV41FT?th=1)
+2026-12-19 07:49:37.638 INFO  [ProductPageFlows] Product B07YNV41FT: it is a product page (its title is there); reading it
+2026-12-19 07:49:37.750 INFO  [ProductPageFlows] Product B07YNV41FT: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:49:39.771 INFO  [ProductPageFlows] Product 3 of 16: B0DJ3FFC8R 'ZEBRONICS Astra 35 Portable Speaker, 16W, Upto 8H Backup, Passive Radi'
+2026-12-19 07:49:43.602 INFO  [ProductPageFlows] Product B0DJ3FFC8R: the page loaded (amazon.in/dp/B0DJ3FFC8R)
+2026-12-19 07:49:43.609 INFO  [ProductPageFlows] Product B0DJ3FFC8R: it is a product page (its title is there); reading it
+2026-12-19 07:49:43.682 INFO  [ProductPageFlows] Product B0DJ3FFC8R: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:49:45.699 INFO  [ProductPageFlows] Product 4 of 16: B0FHHQQNZY 'Dubstep Pop 1400 Portable Bluetooth Speaker | 14W Loud Sound, Deep Bas'
+2026-12-19 07:49:49.704 INFO  [ProductPageFlows] Product B0FHHQQNZY: the page loaded (amazon.in/dp/B0FHHQQNZY?th=1)
+2026-12-19 07:49:49.711 INFO  [ProductPageFlows] Product B0FHHQQNZY: it is a product page (its title is there); reading it
+2026-12-19 07:49:49.828 INFO  [ProductPageFlows] Product B0FHHQQNZY: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:49:51.854 INFO  [ProductPageFlows] Product 5 of 16: B0DH8C24SS 'boAt Stone 193 Pro /190 Pro with 5W Signature Sound, Up to 12hrs of Pl'
+2026-12-19 07:49:55.710 INFO  [ProductPageFlows] Product B0DH8C24SS: the page loaded (amazon.in/dp/B0DH8C24SS?th=1)
+2026-12-19 07:49:55.718 INFO  [ProductPageFlows] Product B0DH8C24SS: it is a product page (its title is there); reading it
+2026-12-19 07:49:55.831 INFO  [ProductPageFlows] Product B0DH8C24SS: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:49:57.847 INFO  [ProductPageFlows] Product 6 of 16: B09NCFVNK9 'JBL Go Essential with Rich Base, Wireless Ultra Portable Bluetooth Spe'
+2026-12-19 07:50:01.840 INFO  [ProductPageFlows] Product B09NCFVNK9: the page loaded (amazon.in/dp/B09NCFVNK9?th=1)
+2026-12-19 07:50:01.858 INFO  [ProductPageFlows] Product B09NCFVNK9: it is a product page (its title is there); reading it
+2026-12-19 07:50:02.023 INFO  [ProductPageFlows] Product B09NCFVNK9: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:50:04.067 INFO  [ProductPageFlows] Product 7 of 16: B095HBHKHB 'Portronics SoundDrum 1 12W TWS Portable Bluetooth Speaker with Powerfu'
+2026-12-19 07:50:08.250 INFO  [ProductPageFlows] Product B095HBHKHB: the page loaded (amazon.in/dp/B095HBHKHB?th=1)
+2026-12-19 07:50:08.272 INFO  [ProductPageFlows] Product B095HBHKHB: it is a product page (its title is there); reading it
+2026-12-19 07:50:08.480 INFO  [ProductPageFlows] Product B095HBHKHB: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:50:10.543 INFO  [ProductPageFlows] Product 8 of 16: B0HNWFFJYF 'ZEBRONICS Igloo 10 2.0 Desktop Speaker,10W (5W + 5W) Output, USB Power'
+2026-12-19 07:50:14.276 INFO  [ProductPageFlows] Product B0HNWFFJYF: the page loaded (amazon.in/dp/B0HNWFFJYF?th=1)
+2026-12-19 07:50:14.280 INFO  [ProductPageFlows] Product B0HNWFFJYF: it is a product page (its title is there); reading it
+2026-12-19 07:50:14.339 INFO  [ProductPageFlows] Product B0HNWFFJYF: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:50:16.352 INFO  [ProductPageFlows] Product 9 of 16: B0DRSMQB6V 'TOYTONIC Wireless Karaoke Speaker with Microphone'
+2026-12-19 07:50:20.014 INFO  [ProductPageFlows] Product B0DRSMQB6V: the page loaded (amazon.in/dp/B0DRSMQB6V)
+2026-12-19 07:50:20.018 INFO  [ProductPageFlows] Product B0DRSMQB6V: it is a product page (its title is there); reading it
+2026-12-19 07:50:20.103 INFO  [ProductPageFlows] Product B0DRSMQB6V: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:50:22.127 INFO  [ProductPageFlows] Product 10 of 16: B0H367SSG2 'boAt Stone 350 Plus, 12W Signature Sound, Up to 8Hrs of Playtime, Type'
+2026-12-19 07:50:25.809 INFO  [ProductPageFlows] Product B0H367SSG2: the page loaded (amazon.in/dp/B0H367SSG2?th=1)
+2026-12-19 07:50:25.815 INFO  [ProductPageFlows] Product B0H367SSG2: it is a product page (its title is there); reading it
+2026-12-19 07:50:25.867 INFO  [ProductPageFlows] Product B0H367SSG2: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:50:27.879 INFO  [ProductPageFlows] Product 11 of 16: B0H1RD7GTK 'Xiaomi Sound Outdoor Speaker (Gold) | |30W Hi-Quality Speaker with Mic'
+2026-12-19 07:50:31.735 INFO  [ProductPageFlows] Product B0H1RD7GTK: the page loaded (amazon.in/dp/B0H1RD7GTK?th=1)
+2026-12-19 07:50:31.742 INFO  [ProductPageFlows] Product B0H1RD7GTK: it is a product page (its title is there); reading it
+2026-12-19 07:50:31.868 INFO  [ProductPageFlows] Product B0H1RD7GTK: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:50:33.883 INFO  [ProductPageFlows] Product 12 of 16: B0HP9KS58Y 'ZEBRONICS Sonic Pod 15 Bluetooth Speaker, 5W RMS, Upto 10H Backup, BT '
+2026-12-19 07:50:37.636 INFO  [ProductPageFlows] Product B0HP9KS58Y: the page loaded (amazon.in/dp/B0HP9KS58Y?th=1)
+2026-12-19 07:50:37.647 INFO  [ProductPageFlows] Product B0HP9KS58Y: it is a product page (its title is there); reading it
+2026-12-19 07:50:37.726 INFO  [ProductPageFlows] Product B0HP9KS58Y: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:50:39.766 INFO  [ProductPageFlows] Product 13 of 16: B0DB29X1YX 'ZEBRONICS Igloo 1, 2.0 USB Computer Speakers, 8 Watts, Multicolor LED,'
+2026-12-19 07:50:43.738 INFO  [ProductPageFlows] Product B0DB29X1YX: the page loaded (amazon.in/dp/B0DB29X1YX?th=1)
+2026-12-19 07:50:43.749 INFO  [ProductPageFlows] Product B0DB29X1YX: it is a product page (its title is there); reading it
+2026-12-19 07:50:43.886 INFO  [ProductPageFlows] Product B0DB29X1YX: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:50:45.930 INFO  [ProductPageFlows] Product 14 of 16: B09B8M1M51 'Amazon Echo Dot (5th Gen), smart speaker with Alexa+, vibrant sound, m'
+2026-12-19 07:50:50.027 INFO  [ProductPageFlows] Product B09B8M1M51: the page loaded (amazon.in/dp/B09B8M1M51?th=1)
+2026-12-19 07:50:50.083 INFO  [ProductPageFlows] Product B09B8M1M51: it is a product page (its title is there); reading it
+2026-12-19 07:50:50.345 INFO  [ProductPageFlows] Product B09B8M1M51: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:50:52.373 INFO  [ProductPageFlows] Product 15 of 16: B0D771Y8WP 'pTron Newly Launched Fusion Tunes 10W Mini Bluetooth Speaker, Wireless'
+2026-12-19 07:50:56.389 INFO  [ProductPageFlows] Product B0D771Y8WP: the page loaded (amazon.in/dp/B0D771Y8WP?th=1)
+2026-12-19 07:50:56.414 INFO  [ProductPageFlows] Product B0D771Y8WP: it is a product page (its title is there); reading it
+2026-12-19 07:50:56.548 INFO  [ProductPageFlows] Product B0D771Y8WP: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:50:58.575 INFO  [ProductPageFlows] Product 16 of 16: B0DY1BW5Q3 'Xiaomi Sound Outdoor Speaker (Black) | 30W Hi-Quality Speaker with Mic'
+2026-12-19 07:51:02.645 INFO  [ProductPageFlows] Product B0DY1BW5Q3: the page loaded (amazon.in/dp/B0DY1BW5Q3?th=1)
+2026-12-19 07:51:02.664 INFO  [ProductPageFlows] Product B0DY1BW5Q3: it is a product page (its title is there); reading it
+2026-12-19 07:51:02.832 INFO  [ProductPageFlows] Product B0DY1BW5Q3: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:51:04.865 INFO  [CardChecks] Saved what was read to collected/Speaker__Pay_On_Delivery_pages.json
+2026-12-19 07:51:04.865 INFO  [CardChecks] CHECK Speaker Pay on Delivery card on the product pages: 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:51:04.869 INFO  [Test] Finished 'Speaker: Pay On Delivery filter, checked on the product pages': passed (expected passed) in 114466 ms

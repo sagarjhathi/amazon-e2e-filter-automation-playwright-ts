@@ -1,0 +1,13 @@
+2026-12-19 07:45:37.330 INFO  [Test] Started 'Headphones: price, M.R.P. and printed discount of each card agree' (project: chromium, worker 2)
+
+2026-12-19 07:45:37.370 INFO  [CardChecks] ============ RULE: Headphones card self-check: (M.R.P. - price) / M.R.P. rounds to the printed discount; every judged card must fit ============
+
+2026-12-19 07:45:37.370 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-19 07:45:37.370 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:45:39.259 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-19 07:45:44.361 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Headphones)
+2026-12-19 07:45:45.816 INFO  [CardChecks] Saved what was read to collected/Headphones__Card_self-check.json
+2026-12-19 07:45:45.817 INFO  [CardChecks] CHECK Headphones card self-check: 15 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-19 07:45:45.817 WARN  [CardChecks] Headphones card self-check: do not fit: P9 Wireless Bluetooth 5.0 Over Ear Headp [the card does not show all of price, M.R.P. and printed discount]
+2026-12-19 07:45:45.935 INFO  [Test] Finished 'Headphones: price, M.R.P. and printed discount of each card agree': failed (expected passed) in 8488 ms
+2026-12-19 07:45:45.936 ERROR [Test] Failure: Error: Headphones card self-check: the share that fits must be at least 1. Not fitting: P9 Wireless Bluetooth 5.0 Over Ear Headp [the card does not show all of price, M.R.P. and printed discount] |  | expect(received).toBeGreaterThanOrEqual(expected)

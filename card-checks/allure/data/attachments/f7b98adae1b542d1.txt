@@ -1,0 +1,27 @@
+2026-12-19 07:43:36.946 INFO  [Test] Started 'Laptop: Eligible for Free Delivery filter, checked on the cards' (project: chromium, worker 1)
+
+2026-12-19 07:43:37.356 INFO  [CardChecks] ============ RULE: Laptop Eligible for Free Delivery: every option is applied; the card prints a "FREE delivery" line; every judged card must fit ============
+
+2026-12-19 07:43:37.357 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-19 07:43:37.357 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:43:40.267 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-19 07:43:46.167 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2026-12-19 07:43:46.998 INFO  [GenericUtility] In the left navigation: 'Eligible for Free Delivery'
+2026-12-19 07:43:47.636 INFO  [GenericUtility] 'Eligible for Free Delivery': the options settled at 1 option(s)
+2026-12-19 07:43:47.688 INFO  [CardFilterFlows] 'Eligible for Free Delivery' options on the page: [Free Shipping Get FREE Shipping on eligible orders shipped by Amazon]
+2026-12-19 07:43:47.689 INFO  [RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+
+2026-12-19 07:43:47.689 INFO  [CardFilterFlows] ============ FILTER 'Eligible for Free Delivery': checking 1 of 1 option(s) ============
+
+2026-12-19 07:43:47.689 INFO  [CardFilterFlows] ============ OPTION 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon' (1 of 1) ============
+2026-12-19 07:43:47.689 INFO  [CardFilterFlows] Clicking 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon'
+2026-12-19 07:43:49.637 INFO  [CardFilterFlows] 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon' applied after 1948 ms: the "Clear" link of the filter shows
+2026-12-19 07:43:50.668 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:43:51.196 INFO  [CardFilterFlows] 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:43:51.199 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon'
+2026-12-19 07:43:52.860 INFO  [CardFilterFlows] 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon' cleared
+
+2026-12-19 07:43:52.860 INFO  [CardFilterFlows] ============ FILTER 'Eligible for Free Delivery' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-19 07:43:52.861 INFO  [CardChecks] Saved what was read to collected/Laptop__Eligible_for_Free_Delivery.json
+2026-12-19 07:43:52.865 INFO  [CardChecks] CHECK Laptop Eligible for Free Delivery 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:43:52.869 INFO  [Test] Finished 'Laptop: Eligible for Free Delivery filter, checked on the cards': passed (expected passed) in 15635 ms

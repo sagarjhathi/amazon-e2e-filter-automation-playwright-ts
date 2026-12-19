@@ -1,0 +1,13 @@
+2026-12-19 08:02:52.364 INFO  [Test] Started 'Tablet: price, M.R.P. and printed discount of each card agree' (project: chromium, worker 1)
+
+2026-12-19 08:02:52.400 INFO  [CardChecks] ============ RULE: Tablet card self-check: (M.R.P. - price) / M.R.P. rounds to the printed discount; every judged card must fit ============
+
+2026-12-19 08:02:52.400 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-19 08:02:52.400 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 08:02:54.844 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-19 08:02:59.858 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-19 08:03:00.720 INFO  [CardChecks] Saved what was read to collected/Tablet__Card_self-check.json
+2026-12-19 08:03:00.721 INFO  [CardChecks] CHECK Tablet card self-check: 15 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-19 08:03:00.721 WARN  [CardChecks] Tablet card self-check: do not fit: Samsung Galaxy Tab A11+ [Smartchoice], 1 [the card does not show all of price, M.R.P. and printed discount]
+2026-12-19 08:03:00.791 INFO  [Test] Finished 'Tablet: price, M.R.P. and printed discount of each card agree': failed (expected passed) in 8358 ms
+2026-12-19 08:03:00.792 ERROR [Test] Failure: Error: Tablet card self-check: the share that fits must be at least 1. Not fitting: Samsung Galaxy Tab A11+ [Smartchoice], 1 [the card does not show all of price, M.R.P. and printed discount] |  | expect(received).toBeGreaterThanOrEqual(expected)

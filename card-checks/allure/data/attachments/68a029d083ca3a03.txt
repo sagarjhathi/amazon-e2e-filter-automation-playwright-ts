@@ -1,0 +1,2 @@
+Captcha detected. Attempt 1
+Mobile card self-check: 15 of 16 fit, 1 show no value (counted as not fitting); do not fit: Samsung Galaxy F07 (Green, 64 GB) (4 GB  [the card does not show all of price, M.R.P. and printed discount]

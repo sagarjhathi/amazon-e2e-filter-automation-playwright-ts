@@ -1,0 +1,52 @@
+2026-12-19 07:48:35.361 INFO  [Test] Started 'Speaker: Price range filter, checked on the cards' (project: chromium, worker 4)
+
+2026-12-19 07:48:35.415 INFO  [CardChecks] ============ RULE: Speaker Price: every range is applied; the URL and both sliders show the range, and every card price is inside it; every judged card must fit ============
+
+2026-12-19 07:48:35.415 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2026-12-19 07:48:35.415 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:48:37.264 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-19 07:48:41.957 INFO  [CardFilterFlows] Searching for 'Speaker'
+2026-12-19 07:48:47.308 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Speaker)
+2026-12-19 07:48:47.854 INFO  [GenericUtility] 'Price': the options settled at 4 option(s)
+2026-12-19 07:48:47.868 INFO  [RunConfig] Filter options (standard run): limit all, 4 on the page, using 4
+
+2026-12-19 07:48:47.868 INFO  [CardFilterFlows] ============ FILTER 'Price': checking up to 4 range(s) ============
+
+2026-12-19 07:48:47.896 INFO  [CardFilterFlows] ============ PRICE RANGE 'Up to ₹1,000' (position 1 of 4) ============
+2026-12-19 07:48:47.896 INFO  [CardFilterFlows] 'Up to ₹1,000': its link says no minimum to 100000 paise; clicking it
+2026-12-19 07:48:51.043 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:48:51.657 INFO  [CardFilterFlows] 'Up to ₹1,000': the URL shows '-100000' (expected '-100000'), the sliders read '₹98' to '₹1,000'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:48:51.660 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Up to ₹1,000'
+2026-12-19 07:48:53.361 INFO  [CardFilterFlows] 'Up to ₹1,000' cleared
+
+2026-12-19 07:48:53.385 INFO  [CardFilterFlows] ============ PRICE RANGE '₹1,000 - ₹2,100' (position 2 of 4) ============
+2026-12-19 07:48:53.386 INFO  [CardFilterFlows] '₹1,000 - ₹2,100': its link says from 100000 paise to 210000 paise; clicking it
+2026-12-19 07:48:56.306 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:48:56.981 INFO  [CardFilterFlows] '₹1,000 - ₹2,100': the URL shows '100000-210000' (expected '100000-210000'), the sliders read '₹1,000' to '₹2,100'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:48:56.985 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹1,000 - ₹2,100'
+2026-12-19 07:48:58.820 INFO  [CardFilterFlows] '₹1,000 - ₹2,100' cleared
+
+2026-12-19 07:48:58.829 INFO  [CardFilterFlows] ============ PRICE RANGE '₹2,100 - ₹4,700' (position 3 of 4) ============
+2026-12-19 07:48:58.829 INFO  [CardFilterFlows] '₹2,100 - ₹4,700': its link says from 210000 paise to 470000 paise; clicking it
+2026-12-19 07:49:01.710 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:49:02.205 INFO  [CardFilterFlows] '₹2,100 - ₹4,700': the URL shows '210000-470000' (expected '210000-470000'), the sliders read '₹2,100' to '₹4,700'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:49:02.210 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹2,100 - ₹4,700'
+2026-12-19 07:49:03.898 INFO  [CardFilterFlows] '₹2,100 - ₹4,700' cleared
+
+2026-12-19 07:49:03.910 INFO  [CardFilterFlows] ============ PRICE RANGE 'Over ₹4,700' (position 4 of 4) ============
+2026-12-19 07:49:03.910 INFO  [CardFilterFlows] 'Over ₹4,700': its link says from 470000 paise to no maximum; clicking it
+2026-12-19 07:49:06.762 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:49:07.374 INFO  [CardFilterFlows] 'Over ₹4,700': the URL shows '470000-' (expected '470000-'), the sliders read '₹4,700' to '₹457,300+'; read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:49:07.383 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Over ₹4,700'
+2026-12-19 07:49:09.141 INFO  [CardFilterFlows] 'Over ₹4,700' cleared
+
+2026-12-19 07:49:09.141 INFO  [CardFilterFlows] ============ FILTER 'Price' DONE: 4 range(s) read, not applied: none ============
+2026-12-19 07:49:09.142 INFO  [CardChecks] Saved what was read to collected/Speaker__Price.json
+2026-12-19 07:49:09.144 INFO  [CardChecks] CHECK Speaker Price 'Up to ₹1,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:49:09.145 INFO  [CardChecks] CHECK Speaker Price '₹1,000 - ₹2,100': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:49:09.147 INFO  [CardChecks] Price: B0DX74CK7R "ZEBRONICS 42 Watts Bluetooth Soundbar, 7 Hours Pla" price ₹1,999 is outside 2100 to 4700; the card shows: ₹1,999₹1,999 M.R.P: ₹3,999M.R.P: ₹3,999₹3,999 (50% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Tue, 22 DecService: InstallationAdd to cart
+2026-12-19 07:49:09.147 INFO  [CardChecks] CHECK Speaker Price '₹2,100 - ₹4,700': 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:49:09.147 WARN  [CardChecks] Speaker Price '₹2,100 - ₹4,700': do not fit: ZEBRONICS 42 Watts Bluetooth Soundbar, 7 ₹1,999
+2026-12-19 07:49:09.149 INFO  [CardChecks] CHECK Speaker Price 'Over ₹4,700': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:49:09.195 INFO  [Test] Finished 'Speaker: Price range filter, checked on the cards': failed (expected passed) in 33789 ms
+2026-12-19 07:49:09.196 ERROR [Test] Failure: Error: Speaker Price '₹2,100 - ₹4,700': the share that fits must be at least 1. Not fitting: ZEBRONICS 42 Watts Bluetooth Soundbar, 7 ₹1,999 |  | expect(received).toBeGreaterThanOrEqual(expected)

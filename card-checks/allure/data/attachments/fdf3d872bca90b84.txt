@@ -1,0 +1,92 @@
+2026-12-19 07:44:04.252 INFO  [Test] Started 'Laptop: Top Brands filter, checked on the product pages' (project: chromium, worker 1)
+
+2026-12-19 07:44:04.313 INFO  [CardChecks] ============ RULE: Laptop Top Brands: the filter is applied; each product page read must show the Top Brand card; every judged product page must fit ============
+
+2026-12-19 07:44:04.314 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-19 07:44:04.314 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:44:06.611 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-19 07:44:12.218 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2026-12-19 07:44:13.010 INFO  [GenericUtility] 'Computers & Accessories Brands': the options settled at 1 option(s)
+2026-12-19 07:44:13.054 INFO  [CardFilterFlows] 'Computers & Accessories Brands' options on the page: [Top Brands]
+2026-12-19 07:44:13.054 INFO  [RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+
+2026-12-19 07:44:13.054 INFO  [CardFilterFlows] ============ FILTER 'Computers & Accessories Brands': checking 1 of 1 option(s), only [Top Brands] was asked for ============
+
+2026-12-19 07:44:13.054 INFO  [CardFilterFlows] ============ OPTION 'Top Brands' (1 of 1) ============
+2026-12-19 07:44:13.055 INFO  [CardFilterFlows] Clicking 'Top Brands'
+2026-12-19 07:44:15.055 INFO  [CardFilterFlows] 'Top Brands' applied after 2000 ms: the "Clear" link of the filter shows
+2026-12-19 07:44:16.085 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:44:16.762 INFO  [CardFilterFlows] 'Top Brands': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:44:16.772 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Top Brands'
+2026-12-19 07:44:18.522 INFO  [CardFilterFlows] 'Top Brands' cleared
+
+2026-12-19 07:44:18.522 INFO  [CardFilterFlows] ============ FILTER 'Computers & Accessories Brands' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-19 07:44:18.525 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:44:18.525 INFO  [ProductPageFlows] Product 1 of 16: B0DCSYTVDD 'HP 255 G10 Laptop for Home or Work, 16GB RAM DDR5, 512GB SSD, 15.6" Fu'
+2026-12-19 07:44:22.678 INFO  [ProductPageFlows] Product B0DCSYTVDD: the page loaded (amazon.in/dp/B0DCSYTVDD?th=1)
+2026-12-19 07:44:22.685 INFO  [ProductPageFlows] Product B0DCSYTVDD: it is a product page (its title is there); reading it
+2026-12-19 07:44:22.800 INFO  [ProductPageFlows] Product B0DCSYTVDD: Top Brand card 'Top Brand'
+2026-12-19 07:44:24.821 INFO  [ProductPageFlows] Product 2 of 16: B0G8YPTR6F 'acer Aspire 3, Intel Core Celeron N4500, 12GB LPDDR4X RAM, 256GB SSD, '
+2026-12-19 07:44:28.888 INFO  [ProductPageFlows] Product B0G8YPTR6F: the page loaded (amazon.in/dp/B0G8YPTR6F?th=1)
+2026-12-19 07:44:28.893 INFO  [ProductPageFlows] Product B0G8YPTR6F: it is a product page (its title is there); reading it
+2026-12-19 07:44:28.971 INFO  [ProductPageFlows] Product B0G8YPTR6F: Top Brand card 'Top Brand'
+2026-12-19 07:44:30.985 INFO  [ProductPageFlows] Product 3 of 16: B0H5VZHTGV 'HP 15 Laptop, (14th Gen Core i5) Intel Core 5-120U (24GB RAM, 512GB SS'
+2026-12-19 07:44:35.246 INFO  [ProductPageFlows] Product B0H5VZHTGV: the page loaded (amazon.in/dp/B0H5VZHTGV?th=1)
+2026-12-19 07:44:35.262 INFO  [ProductPageFlows] Product B0H5VZHTGV: it is a product page (its title is there); reading it
+2026-12-19 07:44:35.412 INFO  [ProductPageFlows] Product B0H5VZHTGV: Top Brand card 'Top Brand'
+2026-12-19 07:44:37.434 INFO  [ProductPageFlows] Product 4 of 16: B0D2Y31YX4 'Primebook WiFi (2026) | 4GB RAM, 64GB Storage (Expandable Upto 512GB) '
+2026-12-19 07:44:41.454 INFO  [ProductPageFlows] Product B0D2Y31YX4: the page loaded (amazon.in/dp/B0D2Y31YX4?th=1)
+2026-12-19 07:44:41.474 INFO  [ProductPageFlows] Product B0D2Y31YX4: it is a product page (its title is there); reading it
+2026-12-19 07:44:41.696 INFO  [ProductPageFlows] Product B0D2Y31YX4: Top Brand card 'Top Brand'
+2026-12-19 07:44:43.744 INFO  [ProductPageFlows] Product 5 of 16: B0GVJYFTQX 'HP Premium EP Series (Intel 13th Gen Core i7-1355U, 16GB RAM, 512GB SS'
+2026-12-19 07:44:47.532 INFO  [ProductPageFlows] Product B0GVJYFTQX: the page loaded (amazon.in/dp/B0GVJYFTQX)
+2026-12-19 07:44:47.538 INFO  [ProductPageFlows] Product B0GVJYFTQX: it is a product page (its title is there); reading it
+2026-12-19 07:44:47.647 INFO  [ProductPageFlows] Product B0GVJYFTQX: Top Brand card 'Top Brand'
+2026-12-19 07:44:49.665 INFO  [ProductPageFlows] Product 6 of 16: B0GVKFYGSB 'HP 15 Laptop, Intel (14th Gen) Core 5 120U (24GB DDR5, 512GB SSD), Mic'
+2026-12-19 07:44:53.844 INFO  [ProductPageFlows] Product B0GVKFYGSB: the page loaded (amazon.in/dp/B0GVKFYGSB?th=1)
+2026-12-19 07:44:53.850 INFO  [ProductPageFlows] Product B0GVKFYGSB: it is a product page (its title is there); reading it
+2026-12-19 07:44:53.942 INFO  [ProductPageFlows] Product B0GVKFYGSB: Top Brand card 'Top Brand'
+2026-12-19 07:44:55.958 INFO  [ProductPageFlows] Product 7 of 16: B0BY1VKP2D 'acer One 14 AMD Ryzen 3 3250U Processor (8GB RAM/256GB SSD/AMD Radeon '
+2026-12-19 07:44:59.692 INFO  [ProductPageFlows] Product B0BY1VKP2D: the page loaded (amazon.in/dp/B0BY1VKP2D)
+2026-12-19 07:44:59.700 INFO  [ProductPageFlows] Product B0BY1VKP2D: it is a product page (its title is there); reading it
+2026-12-19 07:44:59.805 INFO  [ProductPageFlows] Product B0BY1VKP2D: Top Brand card 'Top Brand'
+2026-12-19 07:45:01.823 INFO  [ProductPageFlows] Product 8 of 16: B0FN3W3KXV 'Samsung Galaxy Book4 Edge Laptop 15.6" FHD Anti-Glare Qualcomm 8-core '
+2026-12-19 07:45:05.790 INFO  [ProductPageFlows] Product B0FN3W3KXV: the page loaded (amazon.in/dp/B0FN3W3KXV?th=1)
+2026-12-19 07:45:05.797 INFO  [ProductPageFlows] Product B0FN3W3KXV: it is a product page (its title is there); reading it
+2026-12-19 07:45:05.875 INFO  [ProductPageFlows] Product B0FN3W3KXV: Top Brand card 'Top Brand'
+2026-12-19 07:45:07.891 INFO  [ProductPageFlows] Product 9 of 16: B0HTFP66C1 'HP 15, AMD Ryzen 3 7320U (8GB LPDDR4, 512GB SSD) FHD, Anti-Glare, Micr'
+2026-12-19 07:45:11.976 INFO  [ProductPageFlows] Product B0HTFP66C1: the page loaded (amazon.in/dp/B0HTFP66C1?th=1)
+2026-12-19 07:45:11.984 INFO  [ProductPageFlows] Product B0HTFP66C1: it is a product page (its title is there); reading it
+2026-12-19 07:45:12.252 INFO  [ProductPageFlows] Product B0HTFP66C1: Top Brand card 'Top Brand'
+2026-12-19 07:45:14.267 INFO  [ProductPageFlows] Product 10 of 16: B077KRQTCK 'Acer Aspire 3 (2026) Intel Core i5 13th Gen 1334U - (16 GB/512 GB SSD/'
+2026-12-19 07:45:18.212 INFO  [ProductPageFlows] Product B077KRQTCK: the page loaded (amazon.in/dp/B077KRQTCK)
+2026-12-19 07:45:18.224 INFO  [ProductPageFlows] Product B077KRQTCK: it is a product page (its title is there); reading it
+2026-12-19 07:45:18.368 INFO  [ProductPageFlows] Product B077KRQTCK: Top Brand card 'Top Brand'
+2026-12-19 07:45:20.390 INFO  [ProductPageFlows] Product 11 of 16: B0F2W11726 'Acer TravelLite TL04-51M 14"/35.56 cm Premium Thin & Light Laptop, Int'
+2026-12-19 07:45:24.131 INFO  [ProductPageFlows] Product B0F2W11726: the page loaded (amazon.in/dp/B0F2W11726)
+2026-12-19 07:45:24.139 INFO  [ProductPageFlows] Product B0F2W11726: it is a product page (its title is there); reading it
+2026-12-19 07:45:24.226 INFO  [ProductPageFlows] Product B0F2W11726: Top Brand card 'Top Brand'
+2026-12-19 07:45:26.241 INFO  [ProductPageFlows] Product 12 of 16: B09MM58Y7Q 'Lenovo IdeaPad 1 AMD Ryzen 5 5500U 15.6" HD Thin and Light Laptop (8GB'
+2026-12-19 07:45:30.506 INFO  [ProductPageFlows] Product B09MM58Y7Q: the page loaded (amazon.in/dp/B09MM58Y7Q?th=1)
+2026-12-19 07:45:30.514 INFO  [ProductPageFlows] Product B09MM58Y7Q: it is a product page (its title is there); reading it
+2026-12-19 07:45:30.651 INFO  [ProductPageFlows] Product B09MM58Y7Q: Top Brand card 'Top Brand'
+2026-12-19 07:45:32.670 INFO  [ProductPageFlows] Product 13 of 16: B0GDQ1JHS4 'Acer TravelLite TL04-41M 14.0" Lightweight Laptop (35.56 cm) AMD Ryzen'
+2026-12-19 07:45:36.545 INFO  [ProductPageFlows] Product B0GDQ1JHS4: the page loaded (amazon.in/dp/B0GDQ1JHS4?th=1)
+2026-12-19 07:45:36.572 INFO  [ProductPageFlows] Product B0GDQ1JHS4: it is a product page (its title is there); reading it
+2026-12-19 07:45:36.678 INFO  [ProductPageFlows] Product B0GDQ1JHS4: Top Brand card 'Top Brand'
+2026-12-19 07:45:38.691 INFO  [ProductPageFlows] Product 14 of 16: B0DBZTSTM7 'Lenovo V15 G4 15.6" FHD Business Laptop Computer, 13th Gen Intel Octa-'
+2026-12-19 07:45:42.457 INFO  [ProductPageFlows] Product B0DBZTSTM7: the page loaded (amazon.in/dp/B0DBZTSTM7?th=1)
+2026-12-19 07:45:42.467 INFO  [ProductPageFlows] Product B0DBZTSTM7: it is a product page (its title is there); reading it
+2026-12-19 07:45:42.548 INFO  [ProductPageFlows] Product B0DBZTSTM7: Top Brand card 'Top Brand'
+2026-12-19 07:45:44.569 INFO  [ProductPageFlows] Product 15 of 16: B0G9239R5S 'HP Victus, AMD Ryzen 7 7445HS, 4GB RTX 2050, 16GB DDR5(Upgradable) 512'
+2026-12-19 07:45:48.791 INFO  [ProductPageFlows] Product B0G9239R5S: the page loaded (amazon.in/dp/B0G9239R5S?th=1)
+2026-12-19 07:45:48.804 INFO  [ProductPageFlows] Product B0G9239R5S: it is a product page (its title is there); reading it
+2026-12-19 07:45:48.956 INFO  [ProductPageFlows] Product B0G9239R5S: Top Brand card 'Top Brand'
+2026-12-19 07:45:50.975 INFO  [ProductPageFlows] Product 16 of 16: B0GKFNY8CY 'HP 15 Laptop | AMD Ryzen 7 5825U |16GB DDR4 RAM | 512GB SSD |15.6" (39'
+2026-12-19 07:45:54.967 INFO  [ProductPageFlows] Product B0GKFNY8CY: the page loaded (amazon.in/dp/B0GKFNY8CY)
+2026-12-19 07:45:54.979 INFO  [ProductPageFlows] Product B0GKFNY8CY: it is a product page (its title is there); reading it
+2026-12-19 07:45:55.087 INFO  [ProductPageFlows] Product B0GKFNY8CY: Top Brand card 'Top Brand'
+2026-12-19 07:45:57.103 INFO  [CardChecks] Saved what was read to collected/Laptop__Top_Brands_pages.json
+2026-12-19 07:45:57.104 INFO  [CardChecks] CHECK Laptop Top Brand card on the product pages: 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:45:57.106 INFO  [Test] Finished 'Laptop: Top Brands filter, checked on the product pages': passed (expected passed) in 112854 ms

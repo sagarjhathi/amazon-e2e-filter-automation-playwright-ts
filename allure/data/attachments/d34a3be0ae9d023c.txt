@@ -1,0 +1,7 @@
+[Tablet: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product '2021 apple 10.2-inch (25.91 cm) ipad with a13 bionic chip (wi-fi + cellular, 256gb) - space grey (9th generation)'; not counting it as a mismatch
+[Tablet: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'apple ipad mini, standard glass, wi-fi, 128gb - midnight'; not counting it as a mismatch
+[Tablet: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'apple ipad mini, standard glass, wi-fi, 128gb - starlight'; not counting it as a mismatch
+[Tablet: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'apple ipad mini, standard glass, wi-fi, 256gb - midnight'; not counting it as a mismatch
+[Tablet: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'apple ipad mini, standard glass, wi-fi + cellular, 128gb - midnight'; not counting it as a mismatch
+[Tablet: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'apple ipad mini, nano-texture glass, wi-fi, 512gb - midnight'; not counting it as a mismatch
+[Tablet: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'apple ipad mini, nano-texture glass, wi-fi, 256gb - midnight'; not counting it as a mismatch

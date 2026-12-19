@@ -1,0 +1,41 @@
+[RunConfig] Filter options (standard run): limit all, 40 on the page, using 40
+Speaker Brands 'JBL': 16 of 16 fit, 0 show no value
+Speaker Brands 'boAt': 16 of 16 fit, 0 show no value
+Speaker Brands 'Bose': 16 of 16 fit, 0 show no value
+Speaker Brands 'Sony': 16 of 16 fit, 0 show no value
+Speaker Brands 'Marshall': 16 of 16 fit, 0 show no value
+Speaker Brands 'ZEBRONICS': 16 of 16 fit, 0 show no value
+Speaker Brands 'Portronics': 16 of 16 fit, 0 show no value
+Speaker Brands 'PHILIPS': 16 of 16 fit, 0 show no value
+Speaker Brands 'Tribit': 13 of 13 fit, 0 show no value
+Speaker Brands 'Logitech': 7 of 7 fit, 0 show no value
+Speaker Brands 'YAMAHA': 16 of 16 fit, 0 show no value
+Speaker Brands 'Creative': 16 of 16 fit, 0 show no value
+Speaker Brands 'Edifier': 16 of 16 fit, 0 show no value
+Speaker Brands 'Klipsch': 16 of 16 fit, 0 show no value
+Speaker Brands 'Sonos': 16 of 16 fit, 0 show no value
+Speaker Brands 'Ahuja': 16 of 16 fit, 0 show no value
+Speaker Brands 'Polk Audio': 16 of 16 fit, 0 show no value
+Speaker Brands 'Bang & Olufsen': 13 of 13 fit, 0 show no value
+Speaker Brands 'Samsung': 16 of 16 fit, 0 show no value
+Speaker Brands 'Intex': 16 of 16 fit, 0 show no value
+Speaker Brands 'Carvaan': 16 of 16 fit, 0 show no value
+Speaker Brands 'OBAGE': 9 of 9 fit, 0 show no value
+Speaker Brands 'Honeywell': 16 of 16 fit, 0 show no value
+Speaker Brands 'PIONEER': 16 of 16 fit, 0 show no value
+Speaker Brands 'Bowers & Wilkins': 8 of 8 fit, 0 show no value
+Speaker Brands 'Mackie': 16 of 16 fit, 0 show no value
+Speaker Brands 'Altec Lansing': 16 of 16 fit, 0 show no value
+Speaker Brands 'Skullcandy': 2 of 2 fit, 0 show no value
+Speaker Brands 'Focal': 16 of 16 fit, 0 show no value
+Speaker Brands 'KEF': 15 of 16 fit, 0 show no value; do not fit: P1 Desk Pad Black
+Speaker Brands 'GOVO': 15 of 15 fit, 0 show no value
+Speaker Brands 'Studiomaster': 3 of 3 fit, 0 show no value
+Speaker Brands 'Elac': 10 of 10 fit, 0 show no value
+Speaker Brands 'EarFun': 3 of 3 fit, 0 show no value
+Speaker Brands 'Toreto': 16 of 16 fit, 0 show no value
+Speaker Brands 'TRONICA': 16 of 16 fit, 0 show no value
+Speaker Brands 'Clarion': 11 of 11 fit, 0 show no value
+Speaker Brands 'FRONTECH': 16 of 16 fit, 0 show no value
+Speaker Brands 'Redragon': 11 of 11 fit, 0 show no value
+Speaker Brands 'iGear': 15 of 15 fit, 0 show no value

@@ -1,0 +1,3179 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: AmazonAll.spec.ts >> Laptop: verifyingDisplayTypeFilterFunctionality 
+- Location: tests/AmazonAll.spec.ts:94:6
+
+# Error details
+
+```
+Error: Filter 'oled' does not fit the product (Display Type row says: lcd): acer swift lite 14, intel core ultra 5 115u processor, 16 gb, 512 gb, wuxga oled
+
+expect(received).toBe(expected) // Object.is equality
+
+Expected: "match"
+Received: "mismatch"
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - navigation "Shortcuts menu" [ref=f3e3]:
+      - heading "Skip to" [level=2] [ref=f3e4]
+      - list "Skip to" [ref=f3e5]:
+        - listitem [ref=f3e6]:
+          - link "main content" [ref=f3e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+        - listitem [ref=f3e8]:
+          - link "Results" [ref=f3e9] [cursor=pointer]:
+            - /url: .s-asin a:has(h2)
+      - separator [aria-hidden] [ref=f3e10]
+      - heading "Keyboard shortcuts" [level=2] [ref=f3e11]
+      - list "Keyboard shortcuts" [ref=f3e12]:
+        - listitem [ref=f3e13]:
+          - link "Search, alt, forward slash" [ref=f3e14] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f3e15]:
+              - generic [ref=f3e16]: Search
+              - generic [ref=f3e17]:
+                - generic [ref=f3e18]: alt
+                - generic [ref=f3e19]: +
+                - generic [ref=f3e20]: /
+        - listitem [ref=f3e21]:
+          - link "Cart, shift, alt, c" [ref=f3e22] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f3e23]:
+              - generic [ref=f3e24]: Cart
+              - generic [ref=f3e25]:
+                - generic [ref=f3e26]: shift
+                - generic [ref=f3e27]: +
+                - generic [ref=f3e28]: alt
+                - generic [ref=f3e29]: +
+                - generic [ref=f3e30]: C
+        - listitem [ref=f3e31]:
+          - link "Home, shift, alt, h" [ref=f3e32] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f3e33]:
+              - generic [ref=f3e34]: Home
+              - generic [ref=f3e35]:
+                - generic [ref=f3e36]: shift
+                - generic [ref=f3e37]: +
+                - generic [ref=f3e38]: alt
+                - generic [ref=f3e39]: +
+                - generic [ref=f3e40]: H
+        - listitem [ref=f3e41]:
+          - link "Your orders, shift, alt, o" [ref=f3e42] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f3e43]:
+              - generic [ref=f3e44]: Orders
+              - generic [ref=f3e45]:
+                - generic [ref=f3e46]: shift
+                - generic [ref=f3e47]: +
+                - generic [ref=f3e48]: alt
+                - generic [ref=f3e49]: +
+                - generic [ref=f3e50]: O
+        - listitem [ref=f3e51]:
+          - button "Show/hide shortcuts, shift, alt, z" [ref=f3e52] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f3e53]:
+              - generic [ref=f3e54]: Show/Hide shortcuts
+              - generic [ref=f3e55]:
+                - generic [ref=f3e56]: shift
+                - generic [ref=f3e57]: +
+                - generic [ref=f3e58]: alt
+                - generic [ref=f3e59]: +
+                - generic [ref=f3e60]: Z
+      - generic [ref=f3e61]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=f3e67]:
+      - navigation "Primary" [ref=f3e68]:
+        - generic [ref=f3e69]:
+          - generic [ref=f3e70]:
+            - link "Amazon.in" [ref=f3e72] [cursor=pointer]:
+              - /url: /ref=nav_logo
+              - generic: .in
+            - button "Delivering to Mumbai 400001 Update location" [ref=f3e75] [cursor=pointer]:
+              - generic [ref=f3e77]:
+                - generic [ref=f3e78]: Delivering to Mumbai 400001
+                - generic [ref=f3e79]: Update location
+          - search [ref=f3e82]:
+            - generic [ref=f3e85]:
+              - generic [ref=f3e86]: All
+              - combobox "Select the department you want to search in" [ref=f3e89] [cursor=pointer]:
+                - option "All Categories" [selected]
+                - option "Alexa Skills"
+                - option "Amazon Devices"
+                - option "Amazon Fashion"
+                - option "Amazon Fresh Meat"
+                - option "Amazon Pharmacy"
+                - option "Appliances"
+                - option "Apps & Games"
+                - option "Audible Audiobooks"
+                - option "Baby"
+                - option "Beauty"
+                - option "Books"
+                - option "Car & Motorbike"
+                - option "Clothing & Accessories"
+                - option "Collectibles"
+                - option "Computers & Accessories"
+                - option "Deals"
+                - option "Electronics"
+                - option "Furniture"
+                - option "Garden & Outdoors"
+                - option "Gift Cards"
+                - option "Grocery & Gourmet Foods"
+                - option "Health & Personal Care"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Jewellery"
+                - option "Kindle Store"
+                - option "Luggage & Bags"
+                - option "Luxury Beauty"
+                - option "Movies & TV Shows"
+                - option "MP3 Music"
+                - option "Music"
+                - option "Musical Instruments"
+                - option "Office Products"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Shoes & Handbags"
+                - option "Software"
+                - option "Sports, Fitness & Outdoors"
+                - option "Subscribe & Save"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Under ₹500"
+                - option "Video Games"
+                - option "Watches"
+            - searchbox "Search Amazon.in" [ref=f3e92]: Laptop
+            - generic "Go" [ref=f3e95] [cursor=pointer]:
+              - button "Go" [ref=f3e96]
+          - generic [ref=f3e98]:
+            - generic [ref=f3e99]:
+              - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=f3e100] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+                - generic [ref=f3e103]:
+                  - img "India" [ref=f3e104]
+                  - generic [ref=f3e105]: EN
+              - button "Expand to Change Language or Country" [ref=f3e106] [cursor=pointer]
+            - generic [ref=f3e107]:
+              - link "Hello, sign in Account & Lists" [ref=f3e108] [cursor=pointer]:
+                - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%3Fk%3DLaptop%26crid%3DUTNM8TIC52V4%26sprefix%3Dlaptop%252Caps%252C262%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=f3e109]: Hello, sign in
+                - generic [ref=f3e111]: Account & Lists
+              - button "Expand Account and Lists" [ref=f3e112] [cursor=pointer]
+            - link "Returns & Orders" [ref=f3e113] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=f3e114]: Returns
+              - generic [ref=f3e115]: "& Orders"
+            - link "0 items in cart" [ref=f3e116] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [aria-hidden] [ref=f3e118]: "0"
+              - generic [aria-hidden] [ref=f3e121]: Cart
+        - generic [ref=f3e122]:
+          - button "Open All Categories Menu" [ref=f3e124] [cursor=pointer]:
+            - generic [ref=f3e126]: All
+          - list [ref=f3e130]:
+            - listitem [ref=f3e131]:
+              - link "Amazon Pay" [ref=f3e133] [cursor=pointer]:
+                - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+            - listitem [ref=f3e134]:
+              - link "Mobiles" [ref=f3e136] [cursor=pointer]:
+                - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+            - listitem [ref=f3e137]:
+              - link "Today's Deals" [ref=f3e139] [cursor=pointer]:
+                - /url: /deals?ref_=nav_cs_gb
+            - listitem [ref=f3e140]:
+              - link "Coupons" [ref=f3e142] [cursor=pointer]:
+                - /url: /coupons?ref_=nav_cs_coupons
+            - listitem [ref=f3e143]:
+              - link "Flights" [ref=f3e145] [cursor=pointer]:
+                - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+            - listitem [ref=f3e146]:
+              - link "Customer Service" [ref=f3e148] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+            - listitem [ref=f3e149]:
+              - link "Bestsellers" [ref=f3e151] [cursor=pointer]:
+                - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+            - listitem [ref=f3e152]:
+              - link "Audible" [ref=f3e154] [cursor=pointer]:
+                - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+            - listitem [ref=f3e155]:
+              - link "New Releases" [ref=f3e157] [cursor=pointer]:
+                - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+            - listitem [ref=f3e158]:
+              - link "Fashion" [ref=f3e160] [cursor=pointer]:
+                - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+            - listitem [ref=f3e161]:
+              - link "Electronics" [ref=f3e163] [cursor=pointer]:
+                - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+            - listitem [ref=f3e164]:
+              - link "Computers" [ref=f3e166] [cursor=pointer]:
+                - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+            - listitem [ref=f3e167]:
+              - link "Books" [ref=f3e169] [cursor=pointer]:
+                - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+            - listitem [ref=f3e170]:
+              - link "Car & Motorbike" [ref=f3e172] [cursor=pointer]:
+                - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+            - listitem [ref=f3e173]:
+              - link "Gift Cards" [ref=f3e175] [cursor=pointer]:
+                - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+            - listitem [ref=f3e176]:
+              - link "Sports, Fitness & Outdoors" [ref=f3e178] [cursor=pointer]:
+                - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+            - listitem [ref=f3e179]:
+              - link "Fresh Meat" [ref=f3e181] [cursor=pointer]:
+                - /url: /freshmeat?ref_=nav_cs_fm
+            - listitem [ref=f3e182]:
+              - link "Grocery & Gourmet Foods" [ref=f3e184] [cursor=pointer]:
+                - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+            - listitem [ref=f3e185]:
+              - link "Home & Kitchen" [ref=f3e187] [cursor=pointer]:
+                - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+            - listitem [ref=f3e188]:
+              - link "Video Games" [ref=f3e190] [cursor=pointer]:
+                - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+            - listitem [ref=f3e191]:
+              - link "Baby" [ref=f3e193] [cursor=pointer]:
+                - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+            - listitem [ref=f3e194]:
+              - link "Toys & Games" [ref=f3e196] [cursor=pointer]:
+                - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+            - listitem [ref=f3e197]:
+              - link "Pet Supplies" [ref=f3e199] [cursor=pointer]:
+                - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+            - listitem [ref=f3e200]:
+              - link "Custom Products" [ref=f3e202] [cursor=pointer]:
+                - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+            - listitem [ref=f3e203]:
+              - link "Home Improvement" [ref=f3e205] [cursor=pointer]:
+                - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+            - listitem [ref=f3e206]:
+              - link "Subscribe & Save" [ref=f3e208] [cursor=pointer]:
+                - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+            - listitem [ref=f3e209]:
+              - link "Beauty & Personal Care" [ref=f3e211] [cursor=pointer]:
+                - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+            - listitem [ref=f3e212]:
+              - generic [ref=f3e213]:
+                - link "Prime" [ref=f3e214] [cursor=pointer]:
+                  - /url: /prime?ref_=nav_cs_primelink_nonmember
+                - button "Prime Details" [ref=f3e215] [cursor=pointer]
+            - listitem [ref=f3e216]:
+              - link "AmazonBasics" [ref=f3e218] [cursor=pointer]:
+                - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+            - listitem [ref=f3e219]:
+              - link "Health, Household & Personal Care" [ref=f3e221] [cursor=pointer]:
+                - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+        - dialog [ref=f3e224]
+    - generic [ref=f3e226]:
+      - heading [level=1] [ref=f3e229]:
+        - generic [ref=f3e230]:
+          - heading "1-16 of over 50,000 results for \"Laptop\"" [level=2] [ref=f3e235]
+          - generic [ref=f3e240]:
+            - generic [aria-hidden] [ref=f3e241]: "Sort by:"
+            - combobox "Sort by:" [ref=f3e242]:
+              - option "Featured" [selected]
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low"'
+              - option "Avg. Customer Review"
+              - option "Newest Arrivals"
+              - option "Best Sellers"
+            - generic [aria-hidden] [ref=f3e245] [cursor=pointer]: Sort by:Featured
+      - generic [ref=f3e247]:
+        - generic [ref=f3e249]:
+          - generic [ref=f3e251]:
+            - generic [ref=f3e255]:
+              - link "Sponsored ad from Dell - Peripheral. \"Dell Multi Device Wireless Keyboard & Mouse Combo.\" Shop Dell - Peripheral." [ref=f3e256] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kL9u01AUxtVWQAkgqgwtykaGDBU3sR03doqs6vpvnKSOYzu0dLFu7JvYqmPf-t6kpUN2JBArGw_CxMYrIN6BB2BCKQiJgW_6js75dD79KtHu5x8fv92vPoECH_S9ycQRB9ar-hZ_uD_DeXoT4hbRb30bFrm1iN0lOt6PXkuDy0VMggXQs-yM3Fqrvjf2Hglipyl2mrLc5C62fXW6C42gZ3i2Xz2oPIgxvWQFqT6eOJ6hjSzHvjD02vutyu5mEyI2qz5EC3Rb5M00rz2jU7DM01mKY0AxKqMEEDTHgK_fw3loO4cCnQKW4AWOQVRkGY5YWuTgzxMQoTKmgKA0Z7gEUZEznDPhuepBRw-10XBoaIE9cvzQd6E3GBqhbviDYOTWTypb3N7Xn98_fPmk1w7QkhWAElReZhgkFAGGWZnS-tM2x3GcLMlSlz_i2h1hx3a84x3N1Q5H1Ze6CjVi2kCCa_Xqt-ZwrY5XszQZwX-1VudrdbxW4Z2Z1_a0uXFj9VcRTLXzlScqwrvtytvthDFCj1ut6-vr5l9ILcqKEtPWBkxL0HhRM2UT6IYqA1HWDCDDIwhMkzdhV-UMUeqe3AXCEs8UXw0hJ0limxMFTRsGpjFQLT4YAsgdCbLQ7Qh9WbbPzmz7vDueNEgclnFIsiQuFdZIKAqjMkxjhWtkJEQ0zamict2g3eMF69ULletJp17bO5U2VnRF15f4zeXVEpdvlCEirCCbmWYFU_4DuZEqiNAG2rR14_k0OE3tHvoFYmzZnw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_bkgd&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+              - generic [ref=f3e257]:
+                - generic [ref=f3e259]:
+                  - link "Dell - Peripheral" [ref=f3e261] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kL9u01AUxtVWQAkgqgwtykaGDBU3sR03doqs6vpvnKSOYzu0dLFu7JvYqmPf-t6kpUN2JBArGw_CxMYrIN6BB2BCKQiJgW_6js75dD79KtHu5x8fv92vPoECH_S9ycQRB9ar-hZ_uD_DeXoT4hbRb30bFrm1iN0lOt6PXkuDy0VMggXQs-yM3Fqrvjf2Hglipyl2mrLc5C62fXW6C42gZ3i2Xz2oPIgxvWQFqT6eOJ6hjSzHvjD02vutyu5mEyI2qz5EC3Rb5M00rz2jU7DM01mKY0AxKqMEEDTHgK_fw3loO4cCnQKW4AWOQVRkGY5YWuTgzxMQoTKmgKA0Z7gEUZEznDPhuepBRw-10XBoaIE9cvzQd6E3GBqhbviDYOTWTypb3N7Xn98_fPmk1w7QkhWAElReZhgkFAGGWZnS-tM2x3GcLMlSlz_i2h1hx3a84x3N1Q5H1Ze6CjVi2kCCa_Xqt-ZwrY5XszQZwX-1VudrdbxW4Z2Z1_a0uXFj9VcRTLXzlScqwrvtytvthDFCj1ut6-vr5l9ILcqKEtPWBkxL0HhRM2UT6IYqA1HWDCDDIwhMkzdhV-UMUeqe3AXCEs8UXw0hJ0limxMFTRsGpjFQLT4YAsgdCbLQ7Qh9WbbPzmz7vDueNEgclnFIsiQuFdZIKAqjMkxjhWtkJEQ0zamict2g3eMF69ULletJp17bO5U2VnRF15f4zeXVEpdvlCEirCCbmWYFU_4DuZEqiNAG2rR14_k0OE3tHvoFYmzZnw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_logo&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                    - img "Dell - Peripheral" [ref=f3e263]
+                  - generic [ref=f3e265]:
+                    - link "Dell Multi Device Wireless Keyboard & Mouse Combo" [ref=f3e266] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kL9u01AUxtVWQAkgqgwtykaGDBU3sR03doqs6vpvnKSOYzu0dLFu7JvYqmPf-t6kpUN2JBArGw_CxMYrIN6BB2BCKQiJgW_6js75dD79KtHu5x8fv92vPoECH_S9ycQRB9ar-hZ_uD_DeXoT4hbRb30bFrm1iN0lOt6PXkuDy0VMggXQs-yM3Fqrvjf2Hglipyl2mrLc5C62fXW6C42gZ3i2Xz2oPIgxvWQFqT6eOJ6hjSzHvjD02vutyu5mEyI2qz5EC3Rb5M00rz2jU7DM01mKY0AxKqMEEDTHgK_fw3loO4cCnQKW4AWOQVRkGY5YWuTgzxMQoTKmgKA0Z7gEUZEznDPhuepBRw-10XBoaIE9cvzQd6E3GBqhbviDYOTWTypb3N7Xn98_fPmk1w7QkhWAElReZhgkFAGGWZnS-tM2x3GcLMlSlz_i2h1hx3a84x3N1Q5H1Ze6CjVi2kCCa_Xqt-ZwrY5XszQZwX-1VudrdbxW4Z2Z1_a0uXFj9VcRTLXzlScqwrvtytvthDFCj1ut6-vr5l9ILcqKEtPWBkxL0HhRM2UT6IYqA1HWDCDDIwhMkzdhV-UMUeqe3AXCEs8UXw0hJ0limxMFTRsGpjFQLT4YAsgdCbLQ7Qh9WbbPzmz7vDueNEgclnFIsiQuFdZIKAqjMkxjhWtkJEQ0zamict2g3eMF69ULletJp17bO5U2VnRF15f4zeXVEpdvlCEirCCbmWYFU_4DuZEqiNAG2rR14_k0OE3tHvoFYmzZnw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_hl&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                      - generic [ref=f3e267]:
+                        - generic [ref=f3e268]: Dell Multi Device Wireless Keyboard & Mouse Combo
+                        - generic [aria-hidden] [ref=f3e269]: Dell Multi Device Wireless Keyboard & Mouse Combo
+                    - generic [ref=f3e270]:
+                      - button "Leave feedback on Sponsored ad" [ref=f3e274] [cursor=pointer]: Sponsored
+                      - generic [ref=f3e276]: "|"
+                      - generic [ref=f3e277]: Top 10 best-selling brand in this category
+                      - generic [ref=f3e278]: "|"
+                      - link "Shop Dell - Peripheral" [ref=f3e280] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kL9u01AUxtVWQAkgqgwtykaGDBU3sR03doqs6vpvnKSOYzu0dLFu7JvYqmPf-t6kpUN2JBArGw_CxMYrIN6BB2BCKQiJgW_6js75dD79KtHu5x8fv92vPoECH_S9ycQRB9ar-hZ_uD_DeXoT4hbRb30bFrm1iN0lOt6PXkuDy0VMggXQs-yM3Fqrvjf2Hglipyl2mrLc5C62fXW6C42gZ3i2Xz2oPIgxvWQFqT6eOJ6hjSzHvjD02vutyu5mEyI2qz5EC3Rb5M00rz2jU7DM01mKY0AxKqMEEDTHgK_fw3loO4cCnQKW4AWOQVRkGY5YWuTgzxMQoTKmgKA0Z7gEUZEznDPhuepBRw-10XBoaIE9cvzQd6E3GBqhbviDYOTWTypb3N7Xn98_fPmk1w7QkhWAElReZhgkFAGGWZnS-tM2x3GcLMlSlz_i2h1hx3a84x3N1Q5H1Ze6CjVi2kCCa_Xqt-ZwrY5XszQZwX-1VudrdbxW4Z2Z1_a0uXFj9VcRTLXzlScqwrvtytvthDFCj1ut6-vr5l9ILcqKEtPWBkxL0HhRM2UT6IYqA1HWDCDDIwhMkzdhV-UMUeqe3AXCEs8UXw0hJ0limxMFTRsGpjFQLT4YAsgdCbLQ7Qh9WbbPzmz7vDueNEgclnFIsiQuFdZIKAqjMkxjhWtkJEQ0zamict2g3eMF69ULletJp17bO5U2VnRF15f4zeXVEpdvlCEirCCbmWYFU_4DuZEqiNAG2rR14_k0OE3tHvoFYmzZnw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_cta&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                        - generic [ref=f3e283]:
+                          - text: Shop Dell -
+                          - generic [ref=f3e284]: Peripheral
+                - group [ref=f3e287]:
+                  - generic [ref=f3e289]:
+                    - group [ref=f3e291]:
+                      - list [ref=f3e292]:
+                        - listitem [ref=f3e293]:
+                          - generic [ref=f3e295]:
+                            - link [aria-hidden] [ref=f3e296] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTFVHjhMWMYScLFiSHXiiFYppJb5YCFihlHGfTnPYc2hOgPdMeYMKCNzAuTIw7H8SVO1_B-A4-gCvjJSZ-qz_5Fn_yVaLyp-8fvt6rPtZEwR96i4UrjezLekloni1xSm4DzFHzMHe0LLU3aLqF_bPodXe02iDqb4C5Xr-iB3s39GbeQ1GSW5Lc6vVa_PWduR6WNcsfWJ4zr55X7iNcrFhGq48WrmcZE9t1ri2z9qZUKf8yAWTL6gO4gYcsbZG09rQIwTYlS4IRKDDMowRQGGMg1O_iNHDcpliEgCV4gxGIsvUaR4xkKfh7AiKYowJQSFKGcxBlKcMpE5_pnuaagTEZjy3DdybuPJhPNW80tgLTmo_8ybR-USnxp19-fHv7-aNZO4dbloGCwny1xiApIGCY5aSoP2nzPM_3ur2uInT4tiyeOK7XPzGmRnNSfW7qmkFfOKCrHfWbP8TaUZ_tliSZaP9z1OOjPjvq2u8R106N2Lq1h7tII8bVzpNU8X2p8q6UMEaLPsft9_vWv0hcTDm45xCn84rfHgiifXlBUZCjgK4TlKuskRQwiPKAIJVv3BCkCl2lK8uyLCiNIlcFIABFEnCIOwpAYicEkoJ4EIqCBAQxijqhLEcKv2wQFdKiAXO8VKcoDv2XxBnAnzGRsuA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09T3H12GV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_0_bkgd&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                            - link [ref=f3e298] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTFVHjhMWMYScLFiSHXiiFYppJb5YCFihlHGfTnPYc2hOgPdMeYMKCNzAuTIw7H8SVO1_B-A4-gCvjJSZ-qz_5Fn_yVaLyp-8fvt6rPtZEwR96i4UrjezLekloni1xSm4DzFHzMHe0LLU3aLqF_bPodXe02iDqb4C5Xr-iB3s39GbeQ1GSW5Lc6vVa_PWduR6WNcsfWJ4zr55X7iNcrFhGq48WrmcZE9t1ri2z9qZUKf8yAWTL6gO4gYcsbZG09rQIwTYlS4IRKDDMowRQGGMg1O_iNHDcpliEgCV4gxGIsvUaR4xkKfh7AiKYowJQSFKGcxBlKcMpE5_pnuaagTEZjy3DdybuPJhPNW80tgLTmo_8ybR-USnxp19-fHv7-aNZO4dbloGCwny1xiApIGCY5aSoP2nzPM_3ur2uInT4tiyeOK7XPzGmRnNSfW7qmkFfOKCrHfWbP8TaUZ_tliSZaP9z1OOjPjvq2u8R106N2Lq1h7tII8bVzpNU8X2p8q6UMEaLPsft9_vWv0hcTDm45xCn84rfHgiifXlBUZCjgK4TlKuskRQwiPKAIJVv3BCkCl2lK8uyLCiNIlcFIABFEnCIOwpAYicEkoJ4EIqCBAQxijqhLEcKv2wQFdKiAXO8VKcoDv2XxBnAnzGRsuA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09T3H12GV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_0_img&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                              - img "Dell KM3322W Wireless USB Keyboard and Mouse Combo, Anti-Fade & Spill-Resistant Keys, up to 36 Month Battery Life, 3Y Advance Exchange Warranty - Black" [ref=f3e301]
+                            - generic [ref=f3e303]:
+                              - link [aria-hidden] [ref=f3e304] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTFVHjhMWMYScLFiSHXiiFYppJb5YCFihlHGfTnPYc2hOgPdMeYMKCNzAuTIw7H8SVO1_B-A4-gCvjJSZ-qz_5Fn_yVaLyp-8fvt6rPtZEwR96i4UrjezLekloni1xSm4DzFHzMHe0LLU3aLqF_bPodXe02iDqb4C5Xr-iB3s39GbeQ1GSW5Lc6vVa_PWduR6WNcsfWJ4zr55X7iNcrFhGq48WrmcZE9t1ri2z9qZUKf8yAWTL6gO4gYcsbZG09rQIwTYlS4IRKDDMowRQGGMg1O_iNHDcpliEgCV4gxGIsvUaR4xkKfh7AiKYowJQSFKGcxBlKcMpE5_pnuaagTEZjy3DdybuPJhPNW80tgLTmo_8ybR-USnxp19-fHv7-aNZO4dbloGCwny1xiApIGCY5aSoP2nzPM_3ur2uInT4tiyeOK7XPzGmRnNSfW7qmkFfOKCrHfWbP8TaUZ_tliSZaP9z1OOjPjvq2u8R106N2Lq1h7tII8bVzpNU8X2p8q6UMEaLPsft9_vWv0hcTDm45xCn84rfHgiifXlBUZCjgK4TlKuskRQwiPKAIJVv3BCkCl2lK8uyLCiNIlcFIABFEnCIOwpAYicEkoJ4EIqCBAQxijqhLEcKv2wQFdKiAXO8VKcoDv2XxBnAnzGRsuA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09T3H12GV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_0_bkgd&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                              - link "Dell KM3322W Wireless USB Keyboard and Mouse Combo, Anti-Fade & Spill-Resistant Keys, up to 36 Month Battery Life, 3Y Advance Exchange Warranty - Black" [ref=f3e307] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTFVHjhMWMYScLFiSHXiiFYppJb5YCFihlHGfTnPYc2hOgPdMeYMKCNzAuTIw7H8SVO1_B-A4-gCvjJSZ-qz_5Fn_yVaLyp-8fvt6rPtZEwR96i4UrjezLekloni1xSm4DzFHzMHe0LLU3aLqF_bPodXe02iDqb4C5Xr-iB3s39GbeQ1GSW5Lc6vVa_PWduR6WNcsfWJ4zr55X7iNcrFhGq48WrmcZE9t1ri2z9qZUKf8yAWTL6gO4gYcsbZG09rQIwTYlS4IRKDDMowRQGGMg1O_iNHDcpliEgCV4gxGIsvUaR4xkKfh7AiKYowJQSFKGcxBlKcMpE5_pnuaagTEZjy3DdybuPJhPNW80tgLTmo_8ybR-USnxp19-fHv7-aNZO4dbloGCwny1xiApIGCY5aSoP2nzPM_3ur2uInT4tiyeOK7XPzGmRnNSfW7qmkFfOKCrHfWbP8TaUZ_tliSZaP9z1OOjPjvq2u8R106N2Lq1h7tII8bVzpNU8X2p8q6UMEaLPsft9_vWv0hcTDm45xCn84rfHgiifXlBUZCjgK4TlKuskRQwiPKAIJVv3BCkCl2lK8uyLCiNIlcFIABFEnCIOwpAYicEkoJ4EIqCBAQxijqhLEcKv2wQFdKiAXO8VKcoDv2XxBnAnzGRsuA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09T3H12GV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_0_title&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                                - generic [ref=f3e308]:
+                                  - generic [ref=f3e309]: Dell KM3322W Wireless USB Keyboard and Mouse Combo, Anti-Fade & Spill-Resistant Keys, up to 36 Month Battery Life, 3Y Advance Exchange Warranty - Black
+                                  - generic [aria-hidden] [ref=f3e310]: Dell KM3322W Wireless USB Keyboard and Mouse Combo…
+                              - link "Rated 4.1 out of 5 stars by 16221 reviews. Go to review section." [ref=f3e311] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTFVHjhMWMYScLFiSHXiiFYppJb5YCFihlHGfTnPYc2hOgPdMeYMKCNzAuTIw7H8SVO1_B-A4-gCvjJSZ-qz_5Fn_yVaLyp-8fvt6rPtZEwR96i4UrjezLekloni1xSm4DzFHzMHe0LLU3aLqF_bPodXe02iDqb4C5Xr-iB3s39GbeQ1GSW5Lc6vVa_PWduR6WNcsfWJ4zr55X7iNcrFhGq48WrmcZE9t1ri2z9qZUKf8yAWTL6gO4gYcsbZG09rQIwTYlS4IRKDDMowRQGGMg1O_iNHDcpliEgCV4gxGIsvUaR4xkKfh7AiKYowJQSFKGcxBlKcMpE5_pnuaagTEZjy3DdybuPJhPNW80tgLTmo_8ybR-USnxp19-fHv7-aNZO4dbloGCwny1xiApIGCY5aSoP2nzPM_3ur2uInT4tiyeOK7XPzGmRnNSfW7qmkFfOKCrHfWbP8TaUZ_tliSZaP9z1OOjPjvq2u8R106N2Lq1h7tII8bVzpNU8X2p8q6UMEaLPsft9_vWv0hcTDm45xCn84rfHgiifXlBUZCjgK4TlKuskRQwiPKAIJVv3BCkCl2lK8uyLCiNIlcFIABFEnCIOwpAYicEkoJ4EIqCBAQxijqhLEcKv2wQFdKiAXO8VKcoDv2XxBnAnzGRsuA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09T3H12GV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_0_rating&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197#customerReviews
+                                - generic [ref=f3e312]:
+                                  - generic [ref=f3e313]: "4.1"
+                                  - generic [ref=f3e314]: 4.1 out of 5 stars.
+                                  - generic [ref=f3e316]: (16.2k)
+                              - link "₹1,429.00" [ref=f3e318] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTFVHjhMWMYScLFiSHXiiFYppJb5YCFihlHGfTnPYc2hOgPdMeYMKCNzAuTIw7H8SVO1_B-A4-gCvjJSZ-qz_5Fn_yVaLyp-8fvt6rPtZEwR96i4UrjezLekloni1xSm4DzFHzMHe0LLU3aLqF_bPodXe02iDqb4C5Xr-iB3s39GbeQ1GSW5Lc6vVa_PWduR6WNcsfWJ4zr55X7iNcrFhGq48WrmcZE9t1ri2z9qZUKf8yAWTL6gO4gYcsbZG09rQIwTYlS4IRKDDMowRQGGMg1O_iNHDcpliEgCV4gxGIsvUaR4xkKfh7AiKYowJQSFKGcxBlKcMpE5_pnuaagTEZjy3DdybuPJhPNW80tgLTmo_8ybR-USnxp19-fHv7-aNZO4dbloGCwny1xiApIGCY5aSoP2nzPM_3ur2uInT4tiyeOK7XPzGmRnNSfW7qmkFfOKCrHfWbP8TaUZ_tliSZaP9z1OOjPjvq2u8R106N2Lq1h7tII8bVzpNU8X2p8q6UMEaLPsft9_vWv0hcTDm45xCn84rfHgiifXlBUZCjgK4TlKuskRQwiPKAIJVv3BCkCl2lK8uyLCiNIlcFIABFEnCIOwpAYicEkoJ4EIqCBAQxijqhLEcKv2wQFdKiAXO8VKcoDv2XxBnAnzGRsuA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09T3H12GV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_0_price&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                                - generic [ref=f3e320]:
+                                  - generic [ref=f3e321]: ₹1,429.00
+                                  - generic [aria-hidden] [ref=f3e322]:
+                                    - text: ₹
+                                    - generic [ref=f3e323]:
+                                      - text: 1,429
+                                      - generic [ref=f3e324]: .
+                                    - text: "00"
+                              - generic [ref=f3e325]: "M.R.P: ₹2,499.00"
+                        - listitem [ref=f3e328]:
+                          - generic [ref=f3e330]:
+                            - link [aria-hidden] [ref=f3e331] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAceqG0FNNMehPKpUABHWfTnPactidAe6Y9wIQFb2BcmBh3Pogrd76C8R18AFfGS0z8Vn_yLf7kK4enn75_-Hqv8lgXhcXAWy5dadh7WSsJjfMIp-TWxxy1DnNHz9LeBk23sHsevlaGqw2iiw2w1utX9NDbDbyZ91CU5KYkNzudJn99Z24Ep7q96NueM69clO8jXKxYRiuPlq5nm5Oe61zbVvVNqXz6y_iQRZUHcAMPWdokafVpEYBtSiKCESgwzMMEUBhjINTu4tR33IZYBIAleIMRCLP1GoeMZCn4ewJCmKMCUEhShnMQZinDKROfGZ7uWr45GY1sc-FM3Lk_n-recGT7lj0fLibT2mW5xJ99-fHt7eePVvUCblkGCgrz1RqDpICAYZaTovakxfM831E6iiq0-ZYsnjiu1z0xp2ZjUnluGbpJXzhA0Y_GzR9i_WjMdhFJJvr_HI34aMyOhv57xNUzM7Zve4NdqBPzaudJmvi-VH5XShijRZfj9vt9818kLqYc3HOIM_i-MvZa3li5pMjPkU_XCco1Vk8K6Ie5T5DG128I0gRFVWRZlgW1XuSaAESgSgIOcFsFSGwHQFIRDwJRkIAghmE7kOVQ5aM60SAt6jDHkTZFcbAYE6cPfwI_krMA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H7MR3RM7%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_1_bkgd&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                            - link [ref=f3e333] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAceqG0FNNMehPKpUABHWfTnPactidAe6Y9wIQFb2BcmBh3Pogrd76C8R18AFfGS0z8Vn_yLf7kK4enn75_-Hqv8lgXhcXAWy5dadh7WSsJjfMIp-TWxxy1DnNHz9LeBk23sHsevlaGqw2iiw2w1utX9NDbDbyZ91CU5KYkNzudJn99Z24Ep7q96NueM69clO8jXKxYRiuPlq5nm5Oe61zbVvVNqXz6y_iQRZUHcAMPWdokafVpEYBtSiKCESgwzMMEUBhjINTu4tR33IZYBIAleIMRCLP1GoeMZCn4ewJCmKMCUEhShnMQZinDKROfGZ7uWr45GY1sc-FM3Lk_n-recGT7lj0fLibT2mW5xJ99-fHt7eePVvUCblkGCgrz1RqDpICAYZaTovakxfM831E6iiq0-ZYsnjiu1z0xp2ZjUnluGbpJXzhA0Y_GzR9i_WjMdhFJJvr_HI34aMyOhv57xNUzM7Zve4NdqBPzaudJmvi-VH5XShijRZfj9vt9818kLqYc3HOIM_i-MvZa3li5pMjPkU_XCco1Vk8K6Ie5T5DG128I0gRFVWRZlgW1XuSaAESgSgIOcFsFSGwHQFIRDwJRkIAghmE7kOVQ5aM60SAt6jDHkTZFcbAYE6cPfwI_krMA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H7MR3RM7%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_1_img&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                              - img "Dell Pro 7 Rechargeable Compact Keyboard & Mouse KM746 – Sleek Design, Wireless Freedom, Long Battery Life, Perfect for Work & Travel" [ref=f3e336]
+                            - generic [ref=f3e338]:
+                              - link [aria-hidden] [ref=f3e339] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAceqG0FNNMehPKpUABHWfTnPactidAe6Y9wIQFb2BcmBh3Pogrd76C8R18AFfGS0z8Vn_yLf7kK4enn75_-Hqv8lgXhcXAWy5dadh7WSsJjfMIp-TWxxy1DnNHz9LeBk23sHsevlaGqw2iiw2w1utX9NDbDbyZ91CU5KYkNzudJn99Z24Ep7q96NueM69clO8jXKxYRiuPlq5nm5Oe61zbVvVNqXz6y_iQRZUHcAMPWdokafVpEYBtSiKCESgwzMMEUBhjINTu4tR33IZYBIAleIMRCLP1GoeMZCn4ewJCmKMCUEhShnMQZinDKROfGZ7uWr45GY1sc-FM3Lk_n-recGT7lj0fLibT2mW5xJ99-fHt7eePVvUCblkGCgrz1RqDpICAYZaTovakxfM831E6iiq0-ZYsnjiu1z0xp2ZjUnluGbpJXzhA0Y_GzR9i_WjMdhFJJvr_HI34aMyOhv57xNUzM7Zve4NdqBPzaudJmvi-VH5XShijRZfj9vt9818kLqYc3HOIM_i-MvZa3li5pMjPkU_XCco1Vk8K6Ie5T5DG128I0gRFVWRZlgW1XuSaAESgSgIOcFsFSGwHQFIRDwJRkIAghmE7kOVQ5aM60SAt6jDHkTZFcbAYE6cPfwI_krMA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H7MR3RM7%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_1_bkgd&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                              - link "Dell Pro 7 Rechargeable Compact Keyboard & Mouse KM746 – Sleek Design, Wireless Freedom, Long Battery Life, Perfect for Work & Travel" [ref=f3e342] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAceqG0FNNMehPKpUABHWfTnPactidAe6Y9wIQFb2BcmBh3Pogrd76C8R18AFfGS0z8Vn_yLf7kK4enn75_-Hqv8lgXhcXAWy5dadh7WSsJjfMIp-TWxxy1DnNHz9LeBk23sHsevlaGqw2iiw2w1utX9NDbDbyZ91CU5KYkNzudJn99Z24Ep7q96NueM69clO8jXKxYRiuPlq5nm5Oe61zbVvVNqXz6y_iQRZUHcAMPWdokafVpEYBtSiKCESgwzMMEUBhjINTu4tR33IZYBIAleIMRCLP1GoeMZCn4ewJCmKMCUEhShnMQZinDKROfGZ7uWr45GY1sc-FM3Lk_n-recGT7lj0fLibT2mW5xJ99-fHt7eePVvUCblkGCgrz1RqDpICAYZaTovakxfM831E6iiq0-ZYsnjiu1z0xp2ZjUnluGbpJXzhA0Y_GzR9i_WjMdhFJJvr_HI34aMyOhv57xNUzM7Zve4NdqBPzaudJmvi-VH5XShijRZfj9vt9818kLqYc3HOIM_i-MvZa3li5pMjPkU_XCco1Vk8K6Ie5T5DG128I0gRFVWRZlgW1XuSaAESgSgIOcFsFSGwHQFIRDwJRkIAghmE7kOVQ5aM60SAt6jDHkTZFcbAYE6cPfwI_krMA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H7MR3RM7%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_1_title&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                                - generic [ref=f3e343]:
+                                  - generic [ref=f3e344]: Dell Pro 7 Rechargeable Compact Keyboard & Mouse KM746 – Sleek Design, Wireless Freedom, Long Battery Life, Perfect for Work & Travel
+                                  - generic [aria-hidden] [ref=f3e345]: Dell Pro 7 Rechargeable Compact Keyboard & Mouse…
+                              - link "Rated 5 out of 5 stars by 3 reviews. Go to review section." [ref=f3e346] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAceqG0FNNMehPKpUABHWfTnPactidAe6Y9wIQFb2BcmBh3Pogrd76C8R18AFfGS0z8Vn_yLf7kK4enn75_-Hqv8lgXhcXAWy5dadh7WSsJjfMIp-TWxxy1DnNHz9LeBk23sHsevlaGqw2iiw2w1utX9NDbDbyZ91CU5KYkNzudJn99Z24Ep7q96NueM69clO8jXKxYRiuPlq5nm5Oe61zbVvVNqXz6y_iQRZUHcAMPWdokafVpEYBtSiKCESgwzMMEUBhjINTu4tR33IZYBIAleIMRCLP1GoeMZCn4ewJCmKMCUEhShnMQZinDKROfGZ7uWr45GY1sc-FM3Lk_n-recGT7lj0fLibT2mW5xJ99-fHt7eePVvUCblkGCgrz1RqDpICAYZaTovakxfM831E6iiq0-ZYsnjiu1z0xp2ZjUnluGbpJXzhA0Y_GzR9i_WjMdhFJJvr_HI34aMyOhv57xNUzM7Zve4NdqBPzaudJmvi-VH5XShijRZfj9vt9818kLqYc3HOIM_i-MvZa3li5pMjPkU_XCco1Vk8K6Ie5T5DG128I0gRFVWRZlgW1XuSaAESgSgIOcFsFSGwHQFIRDwJRkIAghmE7kOVQ5aM60SAt6jDHkTZFcbAYE6cPfwI_krMA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H7MR3RM7%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_1_rating&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197#customerReviews
+                                - generic [ref=f3e347]:
+                                  - generic [ref=f3e348]: "5"
+                                  - generic [ref=f3e349]: 5 out of 5 stars.
+                                  - generic [ref=f3e351]: (3)
+                              - link "₹6,282.00" [ref=f3e353] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAceqG0FNNMehPKpUABHWfTnPactidAe6Y9wIQFb2BcmBh3Pogrd76C8R18AFfGS0z8Vn_yLf7kK4enn75_-Hqv8lgXhcXAWy5dadh7WSsJjfMIp-TWxxy1DnNHz9LeBk23sHsevlaGqw2iiw2w1utX9NDbDbyZ91CU5KYkNzudJn99Z24Ep7q96NueM69clO8jXKxYRiuPlq5nm5Oe61zbVvVNqXz6y_iQRZUHcAMPWdokafVpEYBtSiKCESgwzMMEUBhjINTu4tR33IZYBIAleIMRCLP1GoeMZCn4ewJCmKMCUEhShnMQZinDKROfGZ7uWr45GY1sc-FM3Lk_n-recGT7lj0fLibT2mW5xJ99-fHt7eePVvUCblkGCgrz1RqDpICAYZaTovakxfM831E6iiq0-ZYsnjiu1z0xp2ZjUnluGbpJXzhA0Y_GzR9i_WjMdhFJJvr_HI34aMyOhv57xNUzM7Zve4NdqBPzaudJmvi-VH5XShijRZfj9vt9818kLqYc3HOIM_i-MvZa3li5pMjPkU_XCco1Vk8K6Ie5T5DG128I0gRFVWRZlgW1XuSaAESgSgIOcFsFSGwHQFIRDwJRkIAghmE7kOVQ5aM60SAt6jDHkTZFcbAYE6cPfwI_krMA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H7MR3RM7%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_1_price&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                                - generic [ref=f3e355]:
+                                  - generic [ref=f3e356]: ₹6,282.00
+                                  - generic [aria-hidden] [ref=f3e357]:
+                                    - text: ₹
+                                    - generic [ref=f3e358]:
+                                      - text: 6,282
+                                      - generic [ref=f3e359]: .
+                                    - text: "00"
+                              - generic [ref=f3e360]: "M.R.P: ₹15,299.00"
+                        - listitem [aria-hidden] [ref=f3e363]:
+                          - generic [ref=f3e365]:
+                            - link [aria-hidden] [ref=f3e366] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAceqG0FNNMehMKWEoLXmbTnPYc2hOgPdMeYMKCNzAuTIw7H8SVO1_B-A4-gCvjJSZ-qz_5Fn_yVePTT98_fL1Te6iLwnzkLxauNB68aFSE1vkSZ-QmxBy1DoGj59lgg7wt7J_Hr5XxaoPofAOs9folPQx2I3_m3xcluS3J7V6vzV_dCozoVLfnQ9t3gtpF9S7C5YrltPZg4fq2OR24zpVt1d9Uqqe_TAjZsnYPbuAhz9okqz8uI7DNyJJgBEoMizgFFCYYCI3bOAsdtyWWEWAp3mAE4ny9xjEjeQb-noAYFqgEFJKM4QLEecZwxsQnhq-7VmhOJxPbnDtTNwgDT_fHEzu07GA8n3qNy2qFP_vy49vbzx-t-gXcshyUFBarNQZpCQHDrCBl41GH53m-p_QUVejyHVk8cVy_f2J6Zmtae2oZukmfOUDRj8b1HxL9aMx2S5JO9f85GsnRmB0N_fdI6mdmYt8MRrtYJ-arnS9p4vtK9V0lZYyWfY7b7_ftf5G4hHJwzyHO4IeSJ3mBIlxSFBYopOsUFRprpiUM4yIkSOOb1wRpgqIqsizLgtosC00AHaBKAo5wVwVI7EZAUhEPIlGQgCDGcTeS5Vjll02iQVo2YYGXmoeSaP6cOEP4EzPGsuU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H4P4PS71%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_2_bkgd&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                            - link [ref=f3e368] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAceqG0FNNMehMKWEoLXmbTnPYc2hOgPdMeYMKCNzAuTIw7H8SVO1_B-A4-gCvjJSZ-qz_5Fn_yVePTT98_fL1Te6iLwnzkLxauNB68aFSE1vkSZ-QmxBy1DoGj59lgg7wt7J_Hr5XxaoPofAOs9folPQx2I3_m3xcluS3J7V6vzV_dCozoVLfnQ9t3gtpF9S7C5YrltPZg4fq2OR24zpVt1d9Uqqe_TAjZsnYPbuAhz9okqz8uI7DNyJJgBEoMizgFFCYYCI3bOAsdtyWWEWAp3mAE4ny9xjEjeQb-noAYFqgEFJKM4QLEecZwxsQnhq-7VmhOJxPbnDtTNwgDT_fHEzu07GA8n3qNy2qFP_vy49vbzx-t-gXcshyUFBarNQZpCQHDrCBl41GH53m-p_QUVejyHVk8cVy_f2J6Zmtae2oZukmfOUDRj8b1HxL9aMx2S5JO9f85GsnRmB0N_fdI6mdmYt8MRrtYJ-arnS9p4vtK9V0lZYyWfY7b7_ftf5G4hHJwzyHO4IeSJ3mBIlxSFBYopOsUFRprpiUM4yIkSOOb1wRpgqIqsizLgtosC00AHaBKAo5wVwVI7EZAUhEPIlGQgCDGcTeS5Vjll02iQVo2YYGXmoeSaP6cOEP4EzPGsuU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H4P4PS71%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_2_img&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                            - generic [ref=f3e373]:
+                              - link [aria-hidden] [ref=f3e374] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAceqG0FNNMehMKWEoLXmbTnPYc2hOgPdMeYMKCNzAuTIw7H8SVO1_B-A4-gCvjJSZ-qz_5Fn_yVePTT98_fL1Te6iLwnzkLxauNB68aFSE1vkSZ-QmxBy1DoGj59lgg7wt7J_Hr5XxaoPofAOs9folPQx2I3_m3xcluS3J7V6vzV_dCozoVLfnQ9t3gtpF9S7C5YrltPZg4fq2OR24zpVt1d9Uqqe_TAjZsnYPbuAhz9okqz8uI7DNyJJgBEoMizgFFCYYCI3bOAsdtyWWEWAp3mAE4ny9xjEjeQb-noAYFqgEFJKM4QLEecZwxsQnhq-7VmhOJxPbnDtTNwgDT_fHEzu07GA8n3qNy2qFP_vy49vbzx-t-gXcshyUFBarNQZpCQHDrCBl41GH53m-p_QUVejyHVk8cVy_f2J6Zmtae2oZukmfOUDRj8b1HxL9aMx2S5JO9f85GsnRmB0N_fdI6mdmYt8MRrtYJ-arnS9p4vtK9V0lZYyWfY7b7_ftf5G4hHJwzyHO4IeSJ3mBIlxSFBYopOsUFRprpiUM4yIkSOOb1wRpgqIqsizLgtosC00AHaBKAo5wVwVI7EZAUhEPIlGQgCDGcTeS5Vjll02iQVo2YYGXmoeSaP6cOEP4EzPGsuU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H4P4PS71%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_2_bkgd&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                              - link [ref=f3e377] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAceqG0FNNMehMKWEoLXmbTnPYc2hOgPdMeYMKCNzAuTIw7H8SVO1_B-A4-gCvjJSZ-qz_5Fn_yVePTT98_fL1Te6iLwnzkLxauNB68aFSE1vkSZ-QmxBy1DoGj59lgg7wt7J_Hr5XxaoPofAOs9folPQx2I3_m3xcluS3J7V6vzV_dCozoVLfnQ9t3gtpF9S7C5YrltPZg4fq2OR24zpVt1d9Uqqe_TAjZsnYPbuAhz9okqz8uI7DNyJJgBEoMizgFFCYYCI3bOAsdtyWWEWAp3mAE4ny9xjEjeQb-noAYFqgEFJKM4QLEecZwxsQnhq-7VmhOJxPbnDtTNwgDT_fHEzu07GA8n3qNy2qFP_vy49vbzx-t-gXcshyUFBarNQZpCQHDrCBl41GH53m-p_QUVejyHVk8cVy_f2J6Zmtae2oZukmfOUDRj8b1HxL9aMx2S5JO9f85GsnRmB0N_fdI6mdmYt8MRrtYJ-arnS9p4vtK9V0lZYyWfY7b7_ftf5G4hHJwzyHO4IeSJ3mBIlxSFBYopOsUFRprpiUM4yIkSOOb1wRpgqIqsizLgtosC00AHaBKAo5wVwVI7EZAUhEPIlGQgCDGcTeS5Vjll02iQVo2YYGXmoeSaP6cOEP4EzPGsuU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H4P4PS71%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_2_title&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                                - generic [ref=f3e378]:
+                                  - generic [ref=f3e379]: Dell Pro 7 Slim Wireless Keyboard & Mouse Combo KM726, Dual Connectivity (Bluetooth 5.0+2.4GHz RF Dongle), Slim Scissor‑Switch Keys, Silent Plus Optical Mouse up to 6000 DPI, Ergonomic Compact Design
+                                  - generic [aria-hidden] [ref=f3e380]: Dell Pro 7 Slim Wireless Keyboard & Mouse Combo K…
+                              - link [ref=f3e381] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAceqG0FNNMehMKWEoLXmbTnPYc2hOgPdMeYMKCNzAuTIw7H8SVO1_B-A4-gCvjJSZ-qz_5Fn_yVePTT98_fL1Te6iLwnzkLxauNB68aFSE1vkSZ-QmxBy1DoGj59lgg7wt7J_Hr5XxaoPofAOs9folPQx2I3_m3xcluS3J7V6vzV_dCozoVLfnQ9t3gtpF9S7C5YrltPZg4fq2OR24zpVt1d9Uqqe_TAjZsnYPbuAhz9okqz8uI7DNyJJgBEoMizgFFCYYCI3bOAsdtyWWEWAp3mAE4ny9xjEjeQb-noAYFqgEFJKM4QLEecZwxsQnhq-7VmhOJxPbnDtTNwgDT_fHEzu07GA8n3qNy2qFP_vy49vbzx-t-gXcshyUFBarNQZpCQHDrCBl41GH53m-p_QUVejyHVk8cVy_f2J6Zmtae2oZukmfOUDRj8b1HxL9aMx2S5JO9f85GsnRmB0N_fdI6mdmYt8MRrtYJ-arnS9p4vtK9V0lZYyWfY7b7_ftf5G4hHJwzyHO4IeSJ3mBIlxSFBYopOsUFRprpiUM4yIkSOOb1wRpgqIqsizLgtosC00AHaBKAo5wVwVI7EZAUhEPIlGQgCDGcTeS5Vjll02iQVo2YYGXmoeSaP6cOEP4EzPGsuU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H4P4PS71%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_2_rating&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197#customerReviews
+                                - generic [ref=f3e382]:
+                                  - generic [ref=f3e383]: "4.2"
+                                  - generic [ref=f3e384]: 4.2 out of 5 stars.
+                                  - generic [ref=f3e386]: (5)
+                              - link [ref=f3e388] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMuO0lAAhoMTdUSNExYzhp0sWJAceqG0FNNMehMKWEoLXmbTnPYc2hOgPdMeYMKCNzAuTIw7H8SVO1_B-A4-gCvjJSZ-qz_5Fn_yVePTT98_fL1Te6iLwnzkLxauNB68aFSE1vkSZ-QmxBy1DoGj59lgg7wt7J_Hr5XxaoPofAOs9folPQx2I3_m3xcluS3J7V6vzV_dCozoVLfnQ9t3gtpF9S7C5YrltPZg4fq2OR24zpVt1d9Uqqe_TAjZsnYPbuAhz9okqz8uI7DNyJJgBEoMizgFFCYYCI3bOAsdtyWWEWAp3mAE4ny9xjEjeQb-noAYFqgEFJKM4QLEecZwxsQnhq-7VmhOJxPbnDtTNwgDT_fHEzu07GA8n3qNy2qFP_vy49vbzx-t-gXcshyUFBarNQZpCQHDrCBl41GH53m-p_QUVejyHVk8cVy_f2J6Zmtae2oZukmfOUDRj8b1HxL9aMx2S5JO9f85GsnRmB0N_fdI6mdmYt8MRrtYJ-arnS9p4vtK9V0lZYyWfY7b7_ftf5G4hHJwzyHO4IeSJ3mBIlxSFBYopOsUFRprpiUM4yIkSOOb1wRpgqIqsizLgtosC00AHaBKAo5wVwVI7EZAUhEPIlGQgCDGcTeS5Vjll02iQVo2YYGXmoeSaP6cOEP4EzPGsuU&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H4P4PS71%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_s_sparkle_sbtcd_asin_2_price&pd_rd_w=3Uvl9&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=hUUQC&pd_rd_r=b58da06f-86e7-4513-9a86-7dc374f2f197
+                                - generic [ref=f3e390]:
+                                  - generic [ref=f3e391]: ₹6,999.00
+                                  - generic [aria-hidden] [ref=f3e392]:
+                                    - text: ₹
+                                    - generic [ref=f3e393]:
+                                      - text: 6,999
+                                      - generic [ref=f3e394]: .
+                                    - text: "00"
+                              - generic [ref=f3e395]: "M.R.P: ₹14,999.00"
+                    - button "Next page" [ref=f3e399] [cursor=pointer]
+            - generic [ref=f3e404]:
+              - generic [ref=f3e407]:
+                - heading "Results" [level=2] [ref=f3e408]
+                - generic [ref=f3e409]: Check each product page for other buying options.
+              - generic:
+                - list:
+                  - listitem [ref=f3e410]:
+                    - generic [ref=f3e416]:
+                      - link [aria-hidden] [ref=f3e422] [cursor=pointer]:
+                        - /url: /Acer-Aspire-Display-11Home-A325-39/dp/B0HJ85P481/ref=sr_1_1?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-1
+                      - generic [ref=f3e427]:
+                        - link [ref=f3e429] [cursor=pointer]:
+                          - /url: /Acer-Aspire-Display-11Home-A325-39/dp/B0HJ85P481/ref=sr_1_1?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-1
+                          - heading "Acer Aspire 3 (2026),AMD Ryzen 3 3200U, 8GB DDR4 RAM/256 SSD, 39.62 cm /15.6\" FHD IPS Display, Win 11Home, Silver, 1.7 Kg, A325-39, Thin & Light Laptop" [level=2] [ref=f3e430]
+                        - generic [ref=f3e431]:
+                          - generic [ref=f3e432]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=f3e434] [cursor=pointer]:
+                              - generic [ref=f3e436]: 4.3 out of 5 stars
+                            - link "3 ratings" [ref=f3e438] [cursor=pointer]:
+                              - /url: /Acer-Aspire-Display-11Home-A325-39/dp/B0HJ85P481/ref=sr_1_1?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-1#customerReviews
+                              - text: (3)
+                          - generic [ref=f3e439]: 100+ bought in past month
+                        - generic [ref=f3e442]:
+                          - generic [ref=f3e443]:
+                            - generic [ref=f3e445]:
+                              - generic [ref=f3e446]: Price, product page
+                              - 'link "₹36,990 M.R.P: ₹79,999 M.R.P: ₹79,999" [ref=f3e447] [cursor=pointer]':
+                                - /url: /Acer-Aspire-Display-11Home-A325-39/dp/B0HJ85P481/ref=sr_1_1?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-1
+                                - generic [ref=f3e448]:
+                                  - generic [ref=f3e449]: ₹36,990
+                                  - generic [aria-hidden] [ref=f3e450]: ₹36,990
+                                - generic [ref=f3e451]: "M.R.P: ₹79,999"
+                                - generic [ref=f3e452]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e453]:
+                                    - generic [ref=f3e454]: ₹79,999
+                                    - text: ₹79,999
+                              - text: (54% off)
+                            - generic [ref=f3e458]:
+                              - generic [ref=f3e459]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e460]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e463]:
+                            - generic [ref=f3e464]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e466]: Or fastest delivery Tomorrow, 20 Dec
+                          - generic [ref=f3e468]: "Service: Device Setup"
+                          - generic [ref=f3e483] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e484]
+                            - generic [aria-hidden] [ref=f3e485]: Add to cart
+                  - listitem [ref=f3e488]:
+                    - generic [ref=f3e494]:
+                      - link [aria-hidden] [ref=f3e500] [cursor=pointer]:
+                        - /url: /Acer-Smartchoice-Celeron-Graphics-A114-45/dp/B0H8S8QYXF/ref=sr_1_2?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-2
+                      - generic [ref=f3e505]:
+                        - link [ref=f3e507] [cursor=pointer]:
+                          - /url: /Acer-Smartchoice-Celeron-Graphics-A114-45/dp/B0H8S8QYXF/ref=sr_1_2?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-2
+                          - heading "Acer Smartchoice Aspire One, Intel Core Celeron N4500, 8GB LPDDR4 RAM/ 256GB SSD, 14.0\"/35.56cm WXGA Display, Intel UHD Graphics, Win 11 Home, Pure Silver, 1.3 Kg, A114-45, Thin and Light Laptop" [level=2] [ref=f3e508]
+                        - generic [ref=f3e509]:
+                          - generic [ref=f3e510]:
+                            - text: "2.4"
+                            - button "2.4 out of 5 stars, rating details" [ref=f3e512] [cursor=pointer]:
+                              - generic [ref=f3e514]: 2.4 out of 5 stars
+                            - link "46 ratings" [ref=f3e516] [cursor=pointer]:
+                              - /url: /Acer-Smartchoice-Celeron-Graphics-A114-45/dp/B0H8S8QYXF/ref=sr_1_2?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-2#customerReviews
+                              - text: (46)
+                          - generic [ref=f3e517]: 100+ bought in past month
+                        - generic [ref=f3e520]:
+                          - generic [ref=f3e521]:
+                            - generic [ref=f3e523]:
+                              - generic [ref=f3e524]: Price, product page
+                              - 'link "₹29,990 M.R.P: ₹70,999 M.R.P: ₹70,999" [ref=f3e525] [cursor=pointer]':
+                                - /url: /Acer-Smartchoice-Celeron-Graphics-A114-45/dp/B0H8S8QYXF/ref=sr_1_2?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-2
+                                - generic [ref=f3e526]:
+                                  - generic [ref=f3e527]: ₹29,990
+                                  - generic [aria-hidden] [ref=f3e528]: ₹29,990
+                                - generic [ref=f3e529]: "M.R.P: ₹70,999"
+                                - generic [ref=f3e530]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e531]:
+                                    - generic [ref=f3e532]: ₹70,999
+                                    - text: ₹70,999
+                              - text: (58% off)
+                            - generic [ref=f3e536]:
+                              - generic [ref=f3e537]: Save extra with No Cost EMI
+                              - generic [aria-hidden] [ref=f3e538]: Save extra with No Cost EMI
+                          - generic [ref=f3e541]:
+                            - generic [ref=f3e542]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e544]: Or fastest delivery Tomorrow, 20 Dec
+                          - generic [ref=f3e546]: "Service: Device Setup"
+                          - generic [ref=f3e561] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e562]
+                            - generic [aria-hidden] [ref=f3e563]: Add to cart
+                  - listitem [ref=f3e566]:
+                    - generic [ref=f3e572]:
+                      - link [aria-hidden] [ref=f3e578] [cursor=pointer]:
+                        - /url: /ASUS-Vivobook-i3-14th-Windows-X1504VAP-IN005WS/dp/B0H8P1NCMN/ref=sr_1_3?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-3
+                      - generic [ref=f3e583]:
+                        - link [ref=f3e585] [cursor=pointer]:
+                          - /url: /ASUS-Vivobook-i3-14th-Windows-X1504VAP-IN005WS/dp/B0H8P1NCMN/ref=sr_1_3?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-3
+                          - heading "ASUS Vivobook 15 (2026),Intel Core 3 100U,(i3-14th Gen),Intel iGPU,8GB RAM,512GB SSD,FHD,15.6\"(39.6 cm),Windows 11,M365 Basic(1Y),Office 2024,Cool Silver,1.7 Kg,X1504VAP-IN005WS,Thin & Light Laptop" [level=2] [ref=f3e586]
+                        - generic [ref=f3e587]:
+                          - generic [ref=f3e588]:
+                            - text: "4.1"
+                            - button "4.1 out of 5 stars, rating details" [ref=f3e590] [cursor=pointer]:
+                              - generic [ref=f3e592]: 4.1 out of 5 stars
+                            - link "35 ratings" [ref=f3e594] [cursor=pointer]:
+                              - /url: /ASUS-Vivobook-i3-14th-Windows-X1504VAP-IN005WS/dp/B0H8P1NCMN/ref=sr_1_3?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-3#customerReviews
+                              - text: (35)
+                          - generic [ref=f3e595]: 300+ bought in past month
+                        - generic [ref=f3e598]:
+                          - generic [ref=f3e599]:
+                            - link "Limited time deal" [ref=f3e601] [cursor=pointer]:
+                              - /url: /deals
+                            - generic [ref=f3e607]:
+                              - generic [ref=f3e608]: Price, product page
+                              - 'link "₹48,990 M.R.P: ₹86,990 M.R.P: ₹86,990" [ref=f3e609] [cursor=pointer]':
+                                - /url: /ASUS-Vivobook-i3-14th-Windows-X1504VAP-IN005WS/dp/B0H8P1NCMN/ref=sr_1_3?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-3
+                                - generic [ref=f3e610]:
+                                  - generic [ref=f3e611]: ₹48,990
+                                  - generic [aria-hidden] [ref=f3e612]: ₹48,990
+                                - generic [ref=f3e613]: "M.R.P: ₹86,990"
+                                - generic [ref=f3e614]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e615]:
+                                    - generic [ref=f3e616]: ₹86,990
+                                    - text: ₹86,990
+                              - text: (44% off)
+                            - generic [ref=f3e620]:
+                              - generic [ref=f3e621]: 10% Off on select cards
+                              - generic [aria-hidden] [ref=f3e622]: 10% Off on select cards
+                          - generic [ref=f3e625]:
+                            - generic [ref=f3e626]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e628]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e630]: "Service: Device Setup"
+                          - generic [ref=f3e645] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e646]
+                            - generic [aria-hidden] [ref=f3e647]: Add to cart
+            - generic [ref=f3e657]:
+              - 'link "Sponsored video; click to navigate to featured product page. Apple 2026 MacBook Neo 13″ Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage, 1080p FaceTime HD Camera; Indigo" [ref=f3e661] [cursor=pointer]':
+                - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTk1PgmAAnrnKqJzjUBtH2zq08SEhos2190VCdINEsfLCQBAoRQKC8sDv6NCf6FKHfknn7vUX2tLVek7Pnq89SLfw9vn4voHuAroy6KiaJjNdcVjOVRp7iYdfD-8U58KliSlcPNSvQNVM1W2aYQmGJTiOoEZrfWgWgDBoC6rUR_eRTcuObuJ5gO5osirwiihLI6GF8cjBytAj2wjHrh7Y4Xg-NWJb9_yp59u6GU_QLWNmLOY-4fkYEpkJvsyW121fl-RyFclRpaeXj-ev1xZWXO3hy3q5SFMUTVWOKZZiuTpH5yVZbeT5c_5IQU9aEPDBmYTXQAZvl3BABnvJxHMV8B8ZdDLYyyD4IQ5W4h3hXuwkY-Dxl4nKNOkhMnDjOIgaJJmmKfH7mbQCElKiyjIi02ZPjdCeNGejyOlobo1tHQaWHlq61_yLrKRg6lphM_4Gct58Tw&v=c1&r=https://www.amazon.in/dp/B0GR64G4H6?aref=mZsgJUh76D&pd_rd_i=B0GR64G4H6&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pd_rd_wg=s9kHZ&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_w=oLlDd&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+              - generic [ref=f3e671]:
+                - link [aria-hidden] [ref=f3e677] [cursor=pointer]:
+                  - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTk1PgmAAnrnKqJzjUBtH2zq08SEhos2190VCdINEsfLCQBAoRQKC8sDv6NCf6FKHfknn7vUX2tLVek7Pnq89SLfw9vn4voHuAroy6KiaJjNdcVjOVRp7iYdfD-8U58KliSlcPNSvQNVM1W2aYQmGJTiOoEZrfWgWgDBoC6rUR_eRTcuObuJ5gO5osirwiihLI6GF8cjBytAj2wjHrh7Y4Xg-NWJb9_yp59u6GU_QLWNmLOY-4fkYEpkJvsyW121fl-RyFclRpaeXj-ev1xZWXO3hy3q5SFMUTVWOKZZiuTpH5yVZbeT5c_5IQU9aEPDBmYTXQAZvl3BABnvJxHMV8B8ZdDLYyyD4IQ5W4h3hXuwkY-Dxl4nKNOkhMnDjOIgaJJmmKfH7mbQCElKiyjIi02ZPjdCeNGejyOlobo1tHQaWHlq61_yLrKRg6lphM_4Gct58Tw&v=c1&r=https://www.amazon.in/Apple-2026-MacBook-Laptop-chip/dp/B0GR64G4H6/ref=sxin_14_sbv_search_btf?aref=mZsgJUh76D&content-id=amzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece%3Aamzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece&crid=UTNM8TIC52V4&cv_ct_cx=Laptop&keywords=Laptop&pd_rd_i=B0GR64G4H6&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3&pd_rd_w=oLlDd&pd_rd_wg=s9kHZ&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&qid=1797666619&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=laptop%2Caps%2C262&sr=1-1-bc174091-0cdb-4802-a37c-8b1bf6a53413
+                - generic [ref=f3e682]:
+                  - generic [ref=f3e683]:
+                    - generic [ref=f3e684]: Sponsored
+                    - link [ref=f3e688] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTk1PgmAAnrnKqJzjUBtH2zq08SEhos2190VCdINEsfLCQBAoRQKC8sDv6NCf6FKHfknn7vUX2tLVek7Pnq89SLfw9vn4voHuAroy6KiaJjNdcVjOVRp7iYdfD-8U58KliSlcPNSvQNVM1W2aYQmGJTiOoEZrfWgWgDBoC6rUR_eRTcuObuJ5gO5osirwiihLI6GF8cjBytAj2wjHrh7Y4Xg-NWJb9_yp59u6GU_QLWNmLOY-4fkYEpkJvsyW121fl-RyFclRpaeXj-ev1xZWXO3hy3q5SFMUTVWOKZZiuTpH5yVZbeT5c_5IQU9aEPDBmYTXQAZvl3BABnvJxHMV8B8ZdDLYyyD4IQ5W4h3hXuwkY-Dxl4nKNOkhMnDjOIgaJJmmKfH7mbQCElKiyjIi02ZPjdCeNGejyOlobo1tHQaWHlq61_yLrKRg6lphM_4Gct58Tw&v=c1&r=https://www.amazon.in/Apple-2026-MacBook-Laptop-chip/dp/B0GR64G4H6/ref=sxin_14_sbv_search_btf?aref=mZsgJUh76D&content-id=amzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece%3Aamzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece&crid=UTNM8TIC52V4&cv_ct_cx=Laptop&keywords=Laptop&pd_rd_i=B0GR64G4H6&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3&pd_rd_w=oLlDd&pd_rd_wg=s9kHZ&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&qid=1797666619&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=laptop%2Caps%2C262&sr=1-1-bc174091-0cdb-4802-a37c-8b1bf6a53413
+                      - 'heading "Apple 2026 MacBook Neo 13″ Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage, 1080p FaceTime HD Camera; Indigo" [level=2] [ref=f3e689]'
+                  - generic [ref=f3e690]:
+                    - generic [ref=f3e691]: Number 1 Top-Rated
+                    - generic [ref=f3e692]:
+                      - text: "4.7"
+                      - button "4.7 out of 5 stars, rating details" [ref=f3e694] [cursor=pointer]:
+                        - generic [ref=f3e696]: 4.7 out of 5 stars
+                      - link "552 ratings" [ref=f3e698] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTk1PgmAAnrnKqJzjUBtH2zq08SEhos2190VCdINEsfLCQBAoRQKC8sDv6NCf6FKHfknn7vUX2tLVek7Pnq89SLfw9vn4voHuAroy6KiaJjNdcVjOVRp7iYdfD-8U58KliSlcPNSvQNVM1W2aYQmGJTiOoEZrfWgWgDBoC6rUR_eRTcuObuJ5gO5osirwiihLI6GF8cjBytAj2wjHrh7Y4Xg-NWJb9_yp59u6GU_QLWNmLOY-4fkYEpkJvsyW121fl-RyFclRpaeXj-ev1xZWXO3hy3q5SFMUTVWOKZZiuTpH5yVZbeT5c_5IQU9aEPDBmYTXQAZvl3BABnvJxHMV8B8ZdDLYyyD4IQ5W4h3hXuwkY-Dxl4nKNOkhMnDjOIgaJJmmKfH7mbQCElKiyjIi02ZPjdCeNGejyOlobo1tHQaWHlq61_yLrKRg6lphM_4Gct58Tw&v=c1&r=https://www.amazon.in/Apple-2026-MacBook-Laptop-chip/dp/B0GR64G4H6/ref=sxin_14_sbv_search_btf?aref=mZsgJUh76D&content-id=amzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece%3Aamzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece&crid=UTNM8TIC52V4&cv_ct_cx=Laptop&keywords=Laptop&pd_rd_i=B0GR64G4H6&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3&pd_rd_w=oLlDd&pd_rd_wg=s9kHZ&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&qid=1797666619&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=laptop%2Caps%2C262&sr=1-1-bc174091-0cdb-4802-a37c-8b1bf6a53413#customerReviews
+                        - text: (552)
+                    - generic [ref=f3e699]: 2K+ bought in past month
+                  - generic [ref=f3e702]:
+                    - generic [ref=f3e703]:
+                      - generic [ref=f3e705]:
+                        - generic [ref=f3e706]: Price, product page
+                        - 'link "₹71,990 M.R.P: ₹79,900 M.R.P: ₹79,900" [ref=f3e707] [cursor=pointer]':
+                          - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTk1PgmAAnrnKqJzjUBtH2zq08SEhos2190VCdINEsfLCQBAoRQKC8sDv6NCf6FKHfknn7vUX2tLVek7Pnq89SLfw9vn4voHuAroy6KiaJjNdcVjOVRp7iYdfD-8U58KliSlcPNSvQNVM1W2aYQmGJTiOoEZrfWgWgDBoC6rUR_eRTcuObuJ5gO5osirwiihLI6GF8cjBytAj2wjHrh7Y4Xg-NWJb9_yp59u6GU_QLWNmLOY-4fkYEpkJvsyW121fl-RyFclRpaeXj-ev1xZWXO3hy3q5SFMUTVWOKZZiuTpH5yVZbeT5c_5IQU9aEPDBmYTXQAZvl3BABnvJxHMV8B8ZdDLYyyD4IQ5W4h3hXuwkY-Dxl4nKNOkhMnDjOIgaJJmmKfH7mbQCElKiyjIi02ZPjdCeNGejyOlobo1tHQaWHlq61_yLrKRg6lphM_4Gct58Tw&v=c1&r=https://www.amazon.in/Apple-2026-MacBook-Laptop-chip/dp/B0GR64G4H6/ref=sxin_14_sbv_search_btf?aref=mZsgJUh76D&content-id=amzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece%3Aamzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece&crid=UTNM8TIC52V4&cv_ct_cx=Laptop&keywords=Laptop&pd_rd_i=B0GR64G4H6&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3&pd_rd_w=oLlDd&pd_rd_wg=s9kHZ&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&qid=1797666619&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=laptop%2Caps%2C262&sr=1-1-bc174091-0cdb-4802-a37c-8b1bf6a53413
+                          - generic [ref=f3e708]:
+                            - generic [ref=f3e709]: ₹71,990
+                            - generic [aria-hidden] [ref=f3e710]: ₹71,990
+                          - generic [ref=f3e711]: "M.R.P: ₹79,900"
+                          - generic [ref=f3e712]:
+                            - text: "M.R.P:"
+                            - generic [ref=f3e713]:
+                              - generic [ref=f3e714]: ₹79,900
+                              - text: ₹79,900
+                        - text: (10% off)
+                      - generic [ref=f3e718]:
+                        - generic [ref=f3e719]: Up to 5% back with Amazon Pay ICICI card
+                        - generic [aria-hidden] [ref=f3e720]: Up to 5% back with Amazon Pay ICI...
+                    - generic [ref=f3e721]: FREE delivery Wed, 23 Dec
+            - generic [ref=f3e728]:
+              - link "Sponsored ad from Dell - Peripheral. \"Dell Multi Device Wireless Keyboard & Mouse Combo.\" Shop Dell - Peripheral." [ref=f3e729] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu00AUVVsBJbyqLEAKuyCCVDHJ2J74UWQh23ESt6mTOk5buhmN7XFi4dpTj5s-FvkFtmwQfANbVuz4BcQ_8AGsUNqC1LM6V_ec-ziVcv3b748_71YfGaLgb3uTiYt2evv1FWHzVUzSMM9wTCRJEaQgIIGKiCBpmhopgqq1RTmO5bi99XSuXPpocp5dUIn0lDBIiiJ6Z3gPRCQ3kdxU1SY8Wh2bwbph-33bc8bVZ5V7EeXvy5xVH05cz7aGPdc5sju1ryuVFzcdzCkpwhlmtAjzlJQUJ1maZBQHZVy9T47JZZ41k6z2nAcgTAnnSQiuLeBaCJhQv0Mz7LibbR6AckaPaQTCPE1pWCZ5BuYiuNkFQlJEHDCSZCUtQJhnJc1K8aXpGW4HW8PBwLZ8Z-iOseMOHNfGA2ffxh17vOMPR3W5sgI3fvz59eH7507t8b-R10fUn0gQQqgqqqIJbSjJ4prjeltr1sjaHFbfdEzDYl0HKMbCPLnG1FiYe_M4mQ2N21iY04W5tzCNKzKtbVhT-7y3PQ-NxDqce0gXv6xWPq3OypLxrVbr7Oys-T-lFi_zgvIWI1PaEi0BWV21Czq2qQKkWjZQjbYBul2ha2gmtJGivb0y4ILG-tjEBlQUJEEkWtbA79o7Zk_wB8CAbVEVNVncVlXn4MBxDrW9SYNFuIgwS2dRoZeNGSc4LHAS6bCRMkx4knHdhJov9QWxt__ahH1l15O8XWVJ0QiNxoqwVJ6c0uJCHxBW5mxZ8zQv9dvZNnjEMInwtMhPmb7MGUGoyEiAbQk1Ep0w3iDLD0bRNPB3E6dP_gKop-17&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300040076410534%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_bkgd&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+              - generic [ref=f3e730]:
+                - generic [ref=f3e732]:
+                  - link "Dell - Peripheral" [ref=f3e734] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu00AUVVsBJbyqLEAKuyCCVDHJ2J74UWQh23ESt6mTOk5buhmN7XFi4dpTj5s-FvkFtmwQfANbVuz4BcQ_8AGsUNqC1LM6V_ec-ziVcv3b748_71YfGaLgb3uTiYt2evv1FWHzVUzSMM9wTCRJEaQgIIGKiCBpmhopgqq1RTmO5bi99XSuXPpocp5dUIn0lDBIiiJ6Z3gPRCQ3kdxU1SY8Wh2bwbph-33bc8bVZ5V7EeXvy5xVH05cz7aGPdc5sju1ryuVFzcdzCkpwhlmtAjzlJQUJ1maZBQHZVy9T47JZZ41k6z2nAcgTAnnSQiuLeBaCJhQv0Mz7LibbR6AckaPaQTCPE1pWCZ5BuYiuNkFQlJEHDCSZCUtQJhnJc1K8aXpGW4HW8PBwLZ8Z-iOseMOHNfGA2ffxh17vOMPR3W5sgI3fvz59eH7507t8b-R10fUn0gQQqgqqqIJbSjJ4prjeltr1sjaHFbfdEzDYl0HKMbCPLnG1FiYe_M4mQ2N21iY04W5tzCNKzKtbVhT-7y3PQ-NxDqce0gXv6xWPq3OypLxrVbr7Oys-T-lFi_zgvIWI1PaEi0BWV21Czq2qQKkWjZQjbYBul2ha2gmtJGivb0y4ILG-tjEBlQUJEEkWtbA79o7Zk_wB8CAbVEVNVncVlXn4MBxDrW9SYNFuIgwS2dRoZeNGSc4LHAS6bCRMkx4knHdhJov9QWxt__ahH1l15O8XWVJ0QiNxoqwVJ6c0uJCHxBW5mxZ8zQv9dvZNnjEMInwtMhPmb7MGUGoyEiAbQk1Ep0w3iDLD0bRNPB3E6dP_gKop-17&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300040076410534%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_logo&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                    - img "Dell - Peripheral" [ref=f3e736]
+                  - generic [ref=f3e738]:
+                    - link "Dell Multi Device Wireless Keyboard & Mouse Combo" [ref=f3e739] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu00AUVVsBJbyqLEAKuyCCVDHJ2J74UWQh23ESt6mTOk5buhmN7XFi4dpTj5s-FvkFtmwQfANbVuz4BcQ_8AGsUNqC1LM6V_ec-ziVcv3b748_71YfGaLgb3uTiYt2evv1FWHzVUzSMM9wTCRJEaQgIIGKiCBpmhopgqq1RTmO5bi99XSuXPpocp5dUIn0lDBIiiJ6Z3gPRCQ3kdxU1SY8Wh2bwbph-33bc8bVZ5V7EeXvy5xVH05cz7aGPdc5sju1ryuVFzcdzCkpwhlmtAjzlJQUJ1maZBQHZVy9T47JZZ41k6z2nAcgTAnnSQiuLeBaCJhQv0Mz7LibbR6AckaPaQTCPE1pWCZ5BuYiuNkFQlJEHDCSZCUtQJhnJc1K8aXpGW4HW8PBwLZ8Z-iOseMOHNfGA2ffxh17vOMPR3W5sgI3fvz59eH7507t8b-R10fUn0gQQqgqqqIJbSjJ4prjeltr1sjaHFbfdEzDYl0HKMbCPLnG1FiYe_M4mQ2N21iY04W5tzCNKzKtbVhT-7y3PQ-NxDqce0gXv6xWPq3OypLxrVbr7Oys-T-lFi_zgvIWI1PaEi0BWV21Czq2qQKkWjZQjbYBul2ha2gmtJGivb0y4ILG-tjEBlQUJEEkWtbA79o7Zk_wB8CAbVEVNVncVlXn4MBxDrW9SYNFuIgwS2dRoZeNGSc4LHAS6bCRMkx4knHdhJov9QWxt__ahH1l15O8XWVJ0QiNxoqwVJ6c0uJCHxBW5mxZ8zQv9dvZNnjEMInwtMhPmb7MGUGoyEiAbQk1Ep0w3iDLD0bRNPB3E6dP_gKop-17&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300040076410534%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_hl&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                      - generic [ref=f3e740]:
+                        - generic [ref=f3e741]: Dell Multi Device Wireless Keyboard & Mouse Combo
+                        - generic [aria-hidden] [ref=f3e742]: Dell Multi Device Wireless Keyboard & Mouse Combo
+                    - generic [ref=f3e743]:
+                      - button "Leave feedback on Sponsored ad" [ref=f3e747] [cursor=pointer]: Sponsored
+                      - generic [ref=f3e749]: "|"
+                      - generic [ref=f3e750]: Top 10 best-selling brand in this category
+                      - generic [ref=f3e751]: "|"
+                      - link "Shop Dell - Peripheral" [ref=f3e753] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMtu00AUVVsBJbyqLEAKuyCCVDHJ2J74UWQh23ESt6mTOk5buhmN7XFi4dpTj5s-FvkFtmwQfANbVuz4BcQ_8AGsUNqC1LM6V_ec-ziVcv3b748_71YfGaLgb3uTiYt2evv1FWHzVUzSMM9wTCRJEaQgIIGKiCBpmhopgqq1RTmO5bi99XSuXPpocp5dUIn0lDBIiiJ6Z3gPRCQ3kdxU1SY8Wh2bwbph-33bc8bVZ5V7EeXvy5xVH05cz7aGPdc5sju1ryuVFzcdzCkpwhlmtAjzlJQUJ1maZBQHZVy9T47JZZ41k6z2nAcgTAnnSQiuLeBaCJhQv0Mz7LibbR6AckaPaQTCPE1pWCZ5BuYiuNkFQlJEHDCSZCUtQJhnJc1K8aXpGW4HW8PBwLZ8Z-iOseMOHNfGA2ffxh17vOMPR3W5sgI3fvz59eH7507t8b-R10fUn0gQQqgqqqIJbSjJ4prjeltr1sjaHFbfdEzDYl0HKMbCPLnG1FiYe_M4mQ2N21iY04W5tzCNKzKtbVhT-7y3PQ-NxDqce0gXv6xWPq3OypLxrVbr7Oys-T-lFi_zgvIWI1PaEi0BWV21Czq2qQKkWjZQjbYBul2ha2gmtJGivb0y4ILG-tjEBlQUJEEkWtbA79o7Zk_wB8CAbVEVNVncVlXn4MBxDrW9SYNFuIgwS2dRoZeNGSc4LHAS6bCRMkx4knHdhJov9QWxt__ahH1l15O8XWVJ0QiNxoqwVJ6c0uJCHxBW5mxZ8zQv9dvZNnjEMInwtMhPmb7MGUGoyEiAbQk1Ep0w3iDLD0bRNPB3E6dP_gKop-17&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300040076410534%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_cta&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                        - generic [ref=f3e756]:
+                          - text: Shop Dell -
+                          - generic [ref=f3e757]: Peripheral
+                - group [ref=f3e761]:
+                  - group [ref=f3e765]:
+                    - list [ref=f3e766]:
+                      - listitem [ref=f3e767]:
+                        - generic [ref=f3e769]:
+                          - link [aria-hidden] [ref=f3e770] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLhTqrmKFwm1ykzQ_lSBJGtvM1GQmTYvO5nJz7017MZNkktCOs-gruBDEne_g1pU7X0F8Bx_AlWBHwbM6cH6-j9Os97_8_Pj9RuuuJcHoMJzPfeVovOg0YO9pglOSZyjBsqxBOY5xrCsYyoahUw3qxkBSk0RNBsMHa-0yUuYX2Vsm47FGYl6W9LUV3pYUta-ofV3vi6fXZna8b7nRxA29Weth8yZl1Zs6L1p35n7oOsHY907dUftzo_n4SkEVwyVZoYKVJE9xzRDPUp4xFNdJ6xY-w5d51udZ-1EVA5LiquIE7CJgZwQF7FxnGfL83qCKQb1iZ4wCkqcpIzXPM7CWwNUtQHBJK1BgntWsBCTPapbV0hM7tPwRcoLp1HUiL_BnyPOnnu-iqbdw0cidHUXBcUdtNsSDb79-vPv6adS-97dy90TnviyKoqhrumbAgSir0p7nh8M959jpBa1nI9tyihce0Kytfb7D0traJ-uErwLrf2zt5dY-2drWH7JsHzhL92J8uCYWd16tQ8WUPjSa7xurui6qoSBsNpv-v5WEZSHgjUAFWzQieQKl8eJ5QVFJUZGuaGnW3VWFESkRp6bYPefUhJqhqaqqQqNblSYEEBgJVZhKVCAmsgQUCGNg4JgAmlBDo1QkmNIuN3FRdXHJEvOYLuPoJfcm-DdkAcLK&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09T3H12GV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_0_bkgd&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                          - link [ref=f3e772] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLhTqrmKFwm1ykzQ_lSBJGtvM1GQmTYvO5nJz7017MZNkktCOs-gruBDEne_g1pU7X0F8Bx_AlWBHwbM6cH6-j9Os97_8_Pj9RuuuJcHoMJzPfeVovOg0YO9pglOSZyjBsqxBOY5xrCsYyoahUw3qxkBSk0RNBsMHa-0yUuYX2Vsm47FGYl6W9LUV3pYUta-ofV3vi6fXZna8b7nRxA29Weth8yZl1Zs6L1p35n7oOsHY907dUftzo_n4SkEVwyVZoYKVJE9xzRDPUp4xFNdJ6xY-w5d51udZ-1EVA5LiquIE7CJgZwQF7FxnGfL83qCKQb1iZ4wCkqcpIzXPM7CWwNUtQHBJK1BgntWsBCTPapbV0hM7tPwRcoLp1HUiL_BnyPOnnu-iqbdw0cidHUXBcUdtNsSDb79-vPv6adS-97dy90TnviyKoqhrumbAgSir0p7nh8M959jpBa1nI9tyihce0Kytfb7D0traJ-uErwLrf2zt5dY-2drWH7JsHzhL92J8uCYWd16tQ8WUPjSa7xurui6qoSBsNpv-v5WEZSHgjUAFWzQieQKl8eJ5QVFJUZGuaGnW3VWFESkRp6bYPefUhJqhqaqqQqNblSYEEBgJVZhKVCAmsgQUCGNg4JgAmlBDo1QkmNIuN3FRdXHJEvOYLuPoJfcm-DdkAcLK&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09T3H12GV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_0_img&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                            - img "Dell KM3322W Wireless USB Keyboard and Mouse Combo, Anti-Fade & Spill-Resistant Keys, up to 36 Month Battery Life, 3Y Advance Exchange Warranty - Black" [ref=f3e775]
+                          - generic [ref=f3e776]:
+                            - link [aria-hidden] [ref=f3e777] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLhTqrmKFwm1ykzQ_lSBJGtvM1GQmTYvO5nJz7017MZNkktCOs-gruBDEne_g1pU7X0F8Bx_AlWBHwbM6cH6-j9Os97_8_Pj9RuuuJcHoMJzPfeVovOg0YO9pglOSZyjBsqxBOY5xrCsYyoahUw3qxkBSk0RNBsMHa-0yUuYX2Vsm47FGYl6W9LUV3pYUta-ofV3vi6fXZna8b7nRxA29Weth8yZl1Zs6L1p35n7oOsHY907dUftzo_n4SkEVwyVZoYKVJE9xzRDPUp4xFNdJ6xY-w5d51udZ-1EVA5LiquIE7CJgZwQF7FxnGfL83qCKQb1iZ4wCkqcpIzXPM7CWwNUtQHBJK1BgntWsBCTPapbV0hM7tPwRcoLp1HUiL_BnyPOnnu-iqbdw0cidHUXBcUdtNsSDb79-vPv6adS-97dy90TnviyKoqhrumbAgSir0p7nh8M959jpBa1nI9tyihce0Kytfb7D0traJ-uErwLrf2zt5dY-2drWH7JsHzhL92J8uCYWd16tQ8WUPjSa7xurui6qoSBsNpv-v5WEZSHgjUAFWzQieQKl8eJ5QVFJUZGuaGnW3VWFESkRp6bYPefUhJqhqaqqQqNblSYEEBgJVZhKVCAmsgQUCGNg4JgAmlBDo1QkmNIuN3FRdXHJEvOYLuPoJfcm-DdkAcLK&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09T3H12GV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_0_bkgd&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                            - link "Dell KM3322W Wireless USB Keyboard and Mouse Combo, Anti-Fade & Spill-Resistant Keys, up to 36 Month Battery Life, 3Y Advance Exchange Warranty - Black" [ref=f3e779] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLhTqrmKFwm1ykzQ_lSBJGtvM1GQmTYvO5nJz7017MZNkktCOs-gruBDEne_g1pU7X0F8Bx_AlWBHwbM6cH6-j9Os97_8_Pj9RuuuJcHoMJzPfeVovOg0YO9pglOSZyjBsqxBOY5xrCsYyoahUw3qxkBSk0RNBsMHa-0yUuYX2Vsm47FGYl6W9LUV3pYUta-ofV3vi6fXZna8b7nRxA29Weth8yZl1Zs6L1p35n7oOsHY907dUftzo_n4SkEVwyVZoYKVJE9xzRDPUp4xFNdJ6xY-w5d51udZ-1EVA5LiquIE7CJgZwQF7FxnGfL83qCKQb1iZ4wCkqcpIzXPM7CWwNUtQHBJK1BgntWsBCTPapbV0hM7tPwRcoLp1HUiL_BnyPOnnu-iqbdw0cidHUXBcUdtNsSDb79-vPv6adS-97dy90TnviyKoqhrumbAgSir0p7nh8M959jpBa1nI9tyihce0Kytfb7D0traJ-uErwLrf2zt5dY-2drWH7JsHzhL92J8uCYWd16tQ8WUPjSa7xurui6qoSBsNpv-v5WEZSHgjUAFWzQieQKl8eJ5QVFJUZGuaGnW3VWFESkRp6bYPefUhJqhqaqqQqNblSYEEBgJVZhKVCAmsgQUCGNg4JgAmlBDo1QkmNIuN3FRdXHJEvOYLuPoJfcm-DdkAcLK&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09T3H12GV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_0_title&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                              - generic [ref=f3e780]:
+                                - generic [ref=f3e781]: Dell KM3322W Wireless USB Keyboard and Mouse Combo, Anti-Fade & Spill-Resistant Keys, up to 36 Month Battery Life, 3Y Advance Exchange Warranty - Black
+                                - generic [aria-hidden] [ref=f3e782]: Dell KM3322W Wireless USB Keyboard and Mouse Combo, Anti-Fade & Spill-Resistant Keys, up to 36 Month Battery Life, 3Y Advance Exchange Warranty -…
+                            - link "Rated 4.1 out of 5 stars by 16221 reviews. Go to review section." [ref=f3e783] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLhTqrmKFwm1ykzQ_lSBJGtvM1GQmTYvO5nJz7017MZNkktCOs-gruBDEne_g1pU7X0F8Bx_AlWBHwbM6cH6-j9Os97_8_Pj9RuuuJcHoMJzPfeVovOg0YO9pglOSZyjBsqxBOY5xrCsYyoahUw3qxkBSk0RNBsMHa-0yUuYX2Vsm47FGYl6W9LUV3pYUta-ofV3vi6fXZna8b7nRxA29Weth8yZl1Zs6L1p35n7oOsHY907dUftzo_n4SkEVwyVZoYKVJE9xzRDPUp4xFNdJ6xY-w5d51udZ-1EVA5LiquIE7CJgZwQF7FxnGfL83qCKQb1iZ4wCkqcpIzXPM7CWwNUtQHBJK1BgntWsBCTPapbV0hM7tPwRcoLp1HUiL_BnyPOnnu-iqbdw0cidHUXBcUdtNsSDb79-vPv6adS-97dy90TnviyKoqhrumbAgSir0p7nh8M959jpBa1nI9tyihce0Kytfb7D0traJ-uErwLrf2zt5dY-2drWH7JsHzhL92J8uCYWd16tQ8WUPjSa7xurui6qoSBsNpv-v5WEZSHgjUAFWzQieQKl8eJ5QVFJUZGuaGnW3VWFESkRp6bYPefUhJqhqaqqQqNblSYEEBgJVZhKVCAmsgQUCGNg4JgAmlBDo1QkmNIuN3FRdXHJEvOYLuPoJfcm-DdkAcLK&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09T3H12GV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_0_rating&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3#customerReviews
+                              - generic [ref=f3e784]:
+                                - generic [ref=f3e785]: "4.1"
+                                - generic [ref=f3e786]: 4.1 out of 5 stars.
+                                - generic [ref=f3e788]: 16,221
+                            - link "₹1,429.00" [ref=f3e790] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLhTqrmKFwm1ykzQ_lSBJGtvM1GQmTYvO5nJz7017MZNkktCOs-gruBDEne_g1pU7X0F8Bx_AlWBHwbM6cH6-j9Os97_8_Pj9RuuuJcHoMJzPfeVovOg0YO9pglOSZyjBsqxBOY5xrCsYyoahUw3qxkBSk0RNBsMHa-0yUuYX2Vsm47FGYl6W9LUV3pYUta-ofV3vi6fXZna8b7nRxA29Weth8yZl1Zs6L1p35n7oOsHY907dUftzo_n4SkEVwyVZoYKVJE9xzRDPUp4xFNdJ6xY-w5d51udZ-1EVA5LiquIE7CJgZwQF7FxnGfL83qCKQb1iZ4wCkqcpIzXPM7CWwNUtQHBJK1BgntWsBCTPapbV0hM7tPwRcoLp1HUiL_BnyPOnnu-iqbdw0cidHUXBcUdtNsSDb79-vPv6adS-97dy90TnviyKoqhrumbAgSir0p7nh8M959jpBa1nI9tyihce0Kytfb7D0traJ-uErwLrf2zt5dY-2drWH7JsHzhL92J8uCYWd16tQ8WUPjSa7xurui6qoSBsNpv-v5WEZSHgjUAFWzQieQKl8eJ5QVFJUZGuaGnW3VWFESkRp6bYPefUhJqhqaqqQqNblSYEEBgJVZhKVCAmsgQUCGNg4JgAmlBDo1QkmNIuN3FRdXHJEvOYLuPoJfcm-DdkAcLK&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB09T3H12GV%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_0_price&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                              - generic [ref=f3e792]:
+                                - generic [ref=f3e793]: ₹1,429.00
+                                - generic [aria-hidden] [ref=f3e794]:
+                                  - text: ₹
+                                  - generic [ref=f3e795]:
+                                    - text: 1,429
+                                    - generic [ref=f3e796]: .
+                                  - text: "00"
+                            - generic [ref=f3e797]: "M.R.P: ₹2,499.00"
+                      - listitem [ref=f3e800]:
+                        - generic [ref=f3e802]:
+                          - link [aria-hidden] [ref=f3e803] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFwp1V7FC4TTX5lIJkqSxzUybdNJ2GGdzODnnJDmYSTJJaMdZ9BVcCOLOd3Dryp2vIL6DD-BKsKPgt_rgu_w_X7Pe__Lz4_dbrfumKCwPg9XKk4_GJ52G0HseoRTnGYyQJKmCFIYo1GQkSLquEVXQ9IGoRJESDYaP1urVUl5dZm-phMYqDllZktdmcFeUlb6s9DWtz5_dWFjhvuksJ07gLlqPm7cJrd7UedG6t_ICx_bHnnvmjNqfG82n1wqsKCpxAgta4jxFNYUsS1lGYVhHrTvoHF3lWZ9l7SdVCHCKqophsIuAnREUQucmzaDr9QZVCOqEnlMCcJ6mFNcsz8BaBNe3AEYlqUCBWFbTEuA8q2lWi8-swPRG0PanU8deur63gK43dT0HTt0TB46cxdHSn3eUZoM_-Pbrx7uvn0btB38rd090Hko8z_Oaqqm6MOAlRdxzvWC4Z8_tnt96MbJMu3jlAtXcWhc7xObWOl5HLPHN_7G14q11vLXMPyRuH9ixczk-XGOT2afrQDbED43m-0ZS10U15LjNZtP_txIXFxzacISz-Ik6C6Rgpr4sCCwJLNKElEbdTSoEcQkZMfjuBSOGoOqqoiiKoHer0hCACPSIyFTBCuAjSQSyIIRARyEGJCK6SgiPESFdZqCi6qKSRsacxOFyxtwJ-g1yAsLq&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H7MR3RM7%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_1_bkgd&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                          - link [ref=f3e805] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFwp1V7FC4TTX5lIJkqSxzUybdNJ2GGdzODnnJDmYSTJJaMdZ9BVcCOLOd3Dryp2vIL6DD-BKsKPgt_rgu_w_X7Pe__Lz4_dbrfumKCwPg9XKk4_GJ52G0HseoRTnGYyQJKmCFIYo1GQkSLquEVXQ9IGoRJESDYaP1urVUl5dZm-phMYqDllZktdmcFeUlb6s9DWtz5_dWFjhvuksJ07gLlqPm7cJrd7UedG6t_ICx_bHnnvmjNqfG82n1wqsKCpxAgta4jxFNYUsS1lGYVhHrTvoHF3lWZ9l7SdVCHCKqophsIuAnREUQucmzaDr9QZVCOqEnlMCcJ6mFNcsz8BaBNe3AEYlqUCBWFbTEuA8q2lWi8-swPRG0PanU8deur63gK43dT0HTt0TB46cxdHSn3eUZoM_-Pbrx7uvn0btB38rd090Hko8z_Oaqqm6MOAlRdxzvWC4Z8_tnt96MbJMu3jlAtXcWhc7xObWOl5HLPHN_7G14q11vLXMPyRuH9ixczk-XGOT2afrQDbED43m-0ZS10U15LjNZtP_txIXFxzacISz-Ik6C6Rgpr4sCCwJLNKElEbdTSoEcQkZMfjuBSOGoOqqoiiKoHer0hCACPSIyFTBCuAjSQSyIIRARyEGJCK6SgiPESFdZqCi6qKSRsacxOFyxtwJ-g1yAsLq&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H7MR3RM7%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_1_img&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                            - img "Dell Pro 7 Rechargeable Compact Keyboard & Mouse KM746 – Sleek Design, Wireless Freedom, Long Battery Life, Perfect for Work & Travel" [ref=f3e808]
+                          - generic [ref=f3e809]:
+                            - link [aria-hidden] [ref=f3e810] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFwp1V7FC4TTX5lIJkqSxzUybdNJ2GGdzODnnJDmYSTJJaMdZ9BVcCOLOd3Dryp2vIL6DD-BKsKPgt_rgu_w_X7Pe__Lz4_dbrfumKCwPg9XKk4_GJ52G0HseoRTnGYyQJKmCFIYo1GQkSLquEVXQ9IGoRJESDYaP1urVUl5dZm-phMYqDllZktdmcFeUlb6s9DWtz5_dWFjhvuksJ07gLlqPm7cJrd7UedG6t_ICx_bHnnvmjNqfG82n1wqsKCpxAgta4jxFNYUsS1lGYVhHrTvoHF3lWZ9l7SdVCHCKqophsIuAnREUQucmzaDr9QZVCOqEnlMCcJ6mFNcsz8BaBNe3AEYlqUCBWFbTEuA8q2lWi8-swPRG0PanU8deur63gK43dT0HTt0TB46cxdHSn3eUZoM_-Pbrx7uvn0btB38rd090Hko8z_Oaqqm6MOAlRdxzvWC4Z8_tnt96MbJMu3jlAtXcWhc7xObWOl5HLPHN_7G14q11vLXMPyRuH9ixczk-XGOT2afrQDbED43m-0ZS10U15LjNZtP_txIXFxzacISz-Ik6C6Rgpr4sCCwJLNKElEbdTSoEcQkZMfjuBSOGoOqqoiiKoHer0hCACPSIyFTBCuAjSQSyIIRARyEGJCK6SgiPESFdZqCi6qKSRsacxOFyxtwJ-g1yAsLq&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H7MR3RM7%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_1_bkgd&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                            - link "Dell Pro 7 Rechargeable Compact Keyboard & Mouse KM746 – Sleek Design, Wireless Freedom, Long Battery Life, Perfect for Work & Travel" [ref=f3e812] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFwp1V7FC4TTX5lIJkqSxzUybdNJ2GGdzODnnJDmYSTJJaMdZ9BVcCOLOd3Dryp2vIL6DD-BKsKPgt_rgu_w_X7Pe__Lz4_dbrfumKCwPg9XKk4_GJ52G0HseoRTnGYyQJKmCFIYo1GQkSLquEVXQ9IGoRJESDYaP1urVUl5dZm-phMYqDllZktdmcFeUlb6s9DWtz5_dWFjhvuksJ07gLlqPm7cJrd7UedG6t_ICx_bHnnvmjNqfG82n1wqsKCpxAgta4jxFNYUsS1lGYVhHrTvoHF3lWZ9l7SdVCHCKqophsIuAnREUQucmzaDr9QZVCOqEnlMCcJ6mFNcsz8BaBNe3AEYlqUCBWFbTEuA8q2lWi8-swPRG0PanU8deur63gK43dT0HTt0TB46cxdHSn3eUZoM_-Pbrx7uvn0btB38rd090Hko8z_Oaqqm6MOAlRdxzvWC4Z8_tnt96MbJMu3jlAtXcWhc7xObWOl5HLPHN_7G14q11vLXMPyRuH9ixczk-XGOT2afrQDbED43m-0ZS10U15LjNZtP_txIXFxzacISz-Ik6C6Rgpr4sCCwJLNKElEbdTSoEcQkZMfjuBSOGoOqqoiiKoHer0hCACPSIyFTBCuAjSQSyIIRARyEGJCK6SgiPESFdZqCi6qKSRsacxOFyxtwJ-g1yAsLq&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H7MR3RM7%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_1_title&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                              - generic [ref=f3e813]:
+                                - generic [ref=f3e814]: Dell Pro 7 Rechargeable Compact Keyboard & Mouse KM746 – Sleek Design, Wireless Freedom, Long Battery Life, Perfect for Work & Travel
+                                - generic [aria-hidden] [ref=f3e815]: Dell Pro 7 Rechargeable Compact Keyboard & Mouse KM746 – Sleek Design, Wireless Freedom, Long Battery Life, Perfect for Work & Travel
+                            - link "Rated 5 out of 5 stars by 3 reviews. Go to review section." [ref=f3e816] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFwp1V7FC4TTX5lIJkqSxzUybdNJ2GGdzODnnJDmYSTJJaMdZ9BVcCOLOd3Dryp2vIL6DD-BKsKPgt_rgu_w_X7Pe__Lz4_dbrfumKCwPg9XKk4_GJ52G0HseoRTnGYyQJKmCFIYo1GQkSLquEVXQ9IGoRJESDYaP1urVUl5dZm-phMYqDllZktdmcFeUlb6s9DWtz5_dWFjhvuksJ07gLlqPm7cJrd7UedG6t_ICx_bHnnvmjNqfG82n1wqsKCpxAgta4jxFNYUsS1lGYVhHrTvoHF3lWZ9l7SdVCHCKqophsIuAnREUQucmzaDr9QZVCOqEnlMCcJ6mFNcsz8BaBNe3AEYlqUCBWFbTEuA8q2lWi8-swPRG0PanU8deur63gK43dT0HTt0TB46cxdHSn3eUZoM_-Pbrx7uvn0btB38rd090Hko8z_Oaqqm6MOAlRdxzvWC4Z8_tnt96MbJMu3jlAtXcWhc7xObWOl5HLPHN_7G14q11vLXMPyRuH9ixczk-XGOT2afrQDbED43m-0ZS10U15LjNZtP_txIXFxzacISz-Ik6C6Rgpr4sCCwJLNKElEbdTSoEcQkZMfjuBSOGoOqqoiiKoHer0hCACPSIyFTBCuAjSQSyIIRARyEGJCK6SgiPESFdZqCi6qKSRsacxOFyxtwJ-g1yAsLq&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H7MR3RM7%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_1_rating&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3#customerReviews
+                              - generic [ref=f3e817]:
+                                - generic [ref=f3e818]: "5"
+                                - generic [ref=f3e819]: 5 out of 5 stars.
+                                - generic [ref=f3e821]: "3"
+                            - link "₹6,282.00" [ref=f3e823] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFwp1V7FC4TTX5lIJkqSxzUybdNJ2GGdzODnnJDmYSTJJaMdZ9BVcCOLOd3Dryp2vIL6DD-BKsKPgt_rgu_w_X7Pe__Lz4_dbrfumKCwPg9XKk4_GJ52G0HseoRTnGYyQJKmCFIYo1GQkSLquEVXQ9IGoRJESDYaP1urVUl5dZm-phMYqDllZktdmcFeUlb6s9DWtz5_dWFjhvuksJ07gLlqPm7cJrd7UedG6t_ICx_bHnnvmjNqfG82n1wqsKCpxAgta4jxFNYUsS1lGYVhHrTvoHF3lWZ9l7SdVCHCKqophsIuAnREUQucmzaDr9QZVCOqEnlMCcJ6mFNcsz8BaBNe3AEYlqUCBWFbTEuA8q2lWi8-swPRG0PanU8deur63gK43dT0HTt0TB46cxdHSn3eUZoM_-Pbrx7uvn0btB38rd090Hko8z_Oaqqm6MOAlRdxzvWC4Z8_tnt96MbJMu3jlAtXcWhc7xObWOl5HLPHN_7G14q11vLXMPyRuH9ixczk-XGOT2afrQDbED43m-0ZS10U15LjNZtP_txIXFxzacISz-Ik6C6Rgpr4sCCwJLNKElEbdTSoEcQkZMfjuBSOGoOqqoiiKoHer0hCACPSIyFTBCuAjSQSyIIRARyEGJCK6SgiPESFdZqCi6qKSRsacxOFyxtwJ-g1yAsLq&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H7MR3RM7%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_1_price&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                              - generic [ref=f3e825]:
+                                - generic [ref=f3e826]: ₹6,282.00
+                                - generic [aria-hidden] [ref=f3e827]:
+                                  - text: ₹
+                                  - generic [ref=f3e828]:
+                                    - text: 6,282
+                                    - generic [ref=f3e829]: .
+                                  - text: "00"
+                            - generic [ref=f3e830]: "M.R.P: ₹15,299.00"
+                      - listitem [ref=f3e833]:
+                        - generic [ref=f3e835]:
+                          - link [aria-hidden] [ref=f3e836] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLhTqrmKFwm1ykzQ_lSBJGtvM1LSTpoPO5nJz701zMZNkktCOs-gruBDEne_g1pU7X0F8Bx_AlWBHwbM6cH6-j9Os97_8_Pj9RuuuJcHwMFgufeVofNJpwN7TGKckz1CMZVmDchThSFcwlA1DpxrUjYGkxrEaD4YP1tplqCwvsrdMxmONRLws6WsruC0pal9R-7reF0-vLexo33LDiRt4i9bD5k3Kqjd1XrTuLP3AdWZj3zt1R-3PjebjKwVVDJckQQUrSZ7imiGepTxjKKrj1i18hi_zrM-z9qMqAiTFVcUJ2EXAzggK2LnOMuT5vUEVgTphZ4wCkqcpIzXPM7CWwNUtQHBJK1BgntWsBCTPapbV0hM7sPwRcmbTqeuE3sxfIM-fer6Lpt6Ji0bu4iiczTtqsyEefPv1493XT6P2vb-Vuyc692VRFEVd0zUDDkRZlfY8PxjuOXOnN2s9G9mWU7zwgGZt7fMdVtbWPl7HPJlZ_2Nrr7b28da2_pBV-8BZuRfjwzWxuPNqHSim9KHRfN9I6rqohoKw2Wz6_1YSVoWANwIVbHGizJX5QoPPC4pKioo0oaVZd5MKI1IiTk2xe86pCTVDU1VVhUa3Kk0IZGDEVGEqUYEYyxJQIIyAgSMCaEwNjVKRYEq73MRF1cUli805XUXhS-5N8G9mNsLP&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H4P4PS71%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_2_bkgd&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                          - link [ref=f3e838] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLhTqrmKFwm1ykzQ_lSBJGtvM1LSTpoPO5nJz701zMZNkktCOs-gruBDEne_g1pU7X0F8Bx_AlWBHwbM6cH6-j9Os97_8_Pj9RuuuJcHwMFgufeVofNJpwN7TGKckz1CMZVmDchThSFcwlA1DpxrUjYGkxrEaD4YP1tplqCwvsrdMxmONRLws6WsruC0pal9R-7reF0-vLexo33LDiRt4i9bD5k3Kqjd1XrTuLP3AdWZj3zt1R-3PjebjKwVVDJckQQUrSZ7imiGepTxjKKrj1i18hi_zrM-z9qMqAiTFVcUJ2EXAzggK2LnOMuT5vUEVgTphZ4wCkqcpIzXPM7CWwNUtQHBJK1BgntWsBCTPapbV0hM7sPwRcmbTqeuE3sxfIM-fer6Lpt6Ji0bu4iiczTtqsyEefPv1493XT6P2vb-Vuyc692VRFEVd0zUDDkRZlfY8PxjuOXOnN2s9G9mWU7zwgGZt7fMdVtbWPl7HPJlZ_2Nrr7b28da2_pBV-8BZuRfjwzWxuPNqHSim9KHRfN9I6rqohoKw2Wz6_1YSVoWANwIVbHGizJX5QoPPC4pKioo0oaVZd5MKI1IiTk2xe86pCTVDU1VVhUa3Kk0IZGDEVGEqUYEYyxJQIIyAgSMCaEwNjVKRYEq73MRF1cUli805XUXhS-5N8G9mNsLP&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H4P4PS71%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_2_img&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                            - img "Dell Pro 7 Slim Wireless Keyboard & Mouse Combo KM726, Dual Connectivity (Bluetooth 5.0+2.4GHz RF Dongle), Slim Scissor‑Switch Keys, Silent Plus Optical Mouse up to 6000 DPI, Ergonomic Compact Design" [ref=f3e841]
+                          - generic [ref=f3e842]:
+                            - link [aria-hidden] [ref=f3e843] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLhTqrmKFwm1ykzQ_lSBJGtvM1LSTpoPO5nJz701zMZNkktCOs-gruBDEne_g1pU7X0F8Bx_AlWBHwbM6cH6-j9Os97_8_Pj9RuuuJcHwMFgufeVofNJpwN7TGKckz1CMZVmDchThSFcwlA1DpxrUjYGkxrEaD4YP1tplqCwvsrdMxmONRLws6WsruC0pal9R-7reF0-vLexo33LDiRt4i9bD5k3Kqjd1XrTuLP3AdWZj3zt1R-3PjebjKwVVDJckQQUrSZ7imiGepTxjKKrj1i18hi_zrM-z9qMqAiTFVcUJ2EXAzggK2LnOMuT5vUEVgTphZ4wCkqcpIzXPM7CWwNUtQHBJK1BgntWsBCTPapbV0hM7sPwRcmbTqeuE3sxfIM-fer6Lpt6Ji0bu4iiczTtqsyEefPv1493XT6P2vb-Vuyc692VRFEVd0zUDDkRZlfY8PxjuOXOnN2s9G9mWU7zwgGZt7fMdVtbWPl7HPJlZ_2Nrr7b28da2_pBV-8BZuRfjwzWxuPNqHSim9KHRfN9I6rqohoKw2Wz6_1YSVoWANwIVbHGizJX5QoPPC4pKioo0oaVZd5MKI1IiTk2xe86pCTVDU1VVhUa3Kk0IZGDEVGEqUYEYyxJQIIyAgSMCaEwNjVKRYEq73MRF1cUli805XUXhS-5N8G9mNsLP&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H4P4PS71%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_2_bkgd&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                            - link "Dell Pro 7 Slim Wireless Keyboard & Mouse Combo KM726, Dual Connectivity (Bluetooth 5.0+2.4GHz RF Dongle), Slim Scissor‑Switch Keys, Silent Plus Optical Mouse up to 6000 DPI, Ergonomic Compact Design" [ref=f3e845] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLhTqrmKFwm1ykzQ_lSBJGtvM1LSTpoPO5nJz701zMZNkktCOs-gruBDEne_g1pU7X0F8Bx_AlWBHwbM6cH6-j9Os97_8_Pj9RuuuJcHwMFgufeVofNJpwN7TGKckz1CMZVmDchThSFcwlA1DpxrUjYGkxrEaD4YP1tplqCwvsrdMxmONRLws6WsruC0pal9R-7reF0-vLexo33LDiRt4i9bD5k3Kqjd1XrTuLP3AdWZj3zt1R-3PjebjKwVVDJckQQUrSZ7imiGepTxjKKrj1i18hi_zrM-z9qMqAiTFVcUJ2EXAzggK2LnOMuT5vUEVgTphZ4wCkqcpIzXPM7CWwNUtQHBJK1BgntWsBCTPapbV0hM7sPwRcmbTqeuE3sxfIM-fer6Lpt6Ji0bu4iiczTtqsyEefPv1493XT6P2vb-Vuyc692VRFEVd0zUDDkRZlfY8PxjuOXOnN2s9G9mWU7zwgGZt7fMdVtbWPl7HPJlZ_2Nrr7b28da2_pBV-8BZuRfjwzWxuPNqHSim9KHRfN9I6rqohoKw2Wz6_1YSVoWANwIVbHGizJX5QoPPC4pKioo0oaVZd5MKI1IiTk2xe86pCTVDU1VVhUa3Kk0IZGDEVGEqUYEYyxJQIIyAgSMCaEwNjVKRYEq73MRF1cUli805XUXhS-5N8G9mNsLP&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H4P4PS71%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_2_title&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                              - generic [ref=f3e846]:
+                                - generic [ref=f3e847]: Dell Pro 7 Slim Wireless Keyboard & Mouse Combo KM726, Dual Connectivity (Bluetooth 5.0+2.4GHz RF Dongle), Slim Scissor‑Switch Keys, Silent Plus Optical Mouse up to 6000 DPI, Ergonomic Compact Design
+                                - generic [aria-hidden] [ref=f3e848]: Dell Pro 7 Slim Wireless Keyboard & Mouse Combo KM726, Dual Connectivity (Bluetooth 5.0+2.4GHz RF Dongle), Slim Scissor‑Switch Keys, Silent Plus Optica…
+                            - link "Rated 4.2 out of 5 stars by 5 reviews. Go to review section." [ref=f3e849] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLhTqrmKFwm1ykzQ_lSBJGtvM1LSTpoPO5nJz701zMZNkktCOs-gruBDEne_g1pU7X0F8Bx_AlWBHwbM6cH6-j9Os97_8_Pj9RuuuJcHwMFgufeVofNJpwN7TGKckz1CMZVmDchThSFcwlA1DpxrUjYGkxrEaD4YP1tplqCwvsrdMxmONRLws6WsruC0pal9R-7reF0-vLexo33LDiRt4i9bD5k3Kqjd1XrTuLP3AdWZj3zt1R-3PjebjKwVVDJckQQUrSZ7imiGepTxjKKrj1i18hi_zrM-z9qMqAiTFVcUJ2EXAzggK2LnOMuT5vUEVgTphZ4wCkqcpIzXPM7CWwNUtQHBJK1BgntWsBCTPapbV0hM7sPwRcmbTqeuE3sxfIM-fer6Lpt6Ji0bu4iiczTtqsyEefPv1493XT6P2vb-Vuyc692VRFEVd0zUDDkRZlfY8PxjuOXOnN2s9G9mWU7zwgGZt7fMdVtbWPl7HPJlZ_2Nrr7b28da2_pBV-8BZuRfjwzWxuPNqHSim9KHRfN9I6rqohoKw2Wz6_1YSVoWANwIVbHGizJX5QoPPC4pKioo0oaVZd5MKI1IiTk2xe86pCTVDU1VVhUa3Kk0IZGDEVGEqUYEYyxJQIIyAgSMCaEwNjVKRYEq73MRF1cUli805XUXhS-5N8G9mNsLP&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H4P4PS71%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_2_rating&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3#customerReviews
+                              - generic [ref=f3e850]:
+                                - generic [ref=f3e851]: "4.2"
+                                - generic [ref=f3e852]: 4.2 out of 5 stars.
+                                - generic [ref=f3e854]: "5"
+                            - link "₹6,999.00" [ref=f3e856] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLhTqrmKFwm1ykzQ_lSBJGtvM1LSTpoPO5nJz701zMZNkktCOs-gruBDEne_g1pU7X0F8Bx_AlWBHwbM6cH6-j9Os97_8_Pj9RuuuJcHwMFgufeVofNJpwN7TGKckz1CMZVmDchThSFcwlA1DpxrUjYGkxrEaD4YP1tplqCwvsrdMxmONRLws6WsruC0pal9R-7reF0-vLexo33LDiRt4i9bD5k3Kqjd1XrTuLP3AdWZj3zt1R-3PjebjKwVVDJckQQUrSZ7imiGepTxjKKrj1i18hi_zrM-z9qMqAiTFVcUJ2EXAzggK2LnOMuT5vUEVgTphZ4wCkqcpIzXPM7CWwNUtQHBJK1BgntWsBCTPapbV0hM7sPwRcmbTqeuE3sxfIM-fer6Lpt6Ji0bu4iiczTtqsyEefPv1493XT6P2vb-Vuyc692VRFEVd0zUDDkRZlfY8PxjuOXOnN2s9G9mWU7zwgGZt7fMdVtbWPl7HPJlZ_2Nrr7b28da2_pBV-8BZuRfjwzWxuPNqHSim9KHRfN9I6rqohoKw2Wz6_1YSVoWANwIVbHGizJX5QoPPC4pKioo0oaVZd5MKI1IiTk2xe86pCTVDU1VVhUa3Kk0IZGDEVGEqUYEYyxJQIIyAgSMCaEwNjVKRYEq73MRF1cUli805XUXhS-5N8G9mNsLP&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H4P4PS71%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1797666619%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx__sbtcd2_asin_2_price&pd_rd_w=0Thtt&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=s9kHZ&pd_rd_r=9e56ce20-5316-46e8-97ac-57c7272d88c3
+                              - generic [ref=f3e858]:
+                                - generic [ref=f3e859]: ₹6,999.00
+                                - generic [aria-hidden] [ref=f3e860]:
+                                  - text: ₹
+                                  - generic [ref=f3e861]:
+                                    - text: 6,999
+                                    - generic [ref=f3e862]: .
+                                  - text: "00"
+                            - generic [ref=f3e863]: "M.R.P: ₹14,999.00"
+            - generic [ref=f3e869]:
+              - generic [ref=f3e874]:
+                - heading "Highly rated" [level=2] [ref=f3e876]
+                - generic [ref=f3e877]:
+                  - button "View Sponsored information or leave ad feedback" [ref=f3e879] [cursor=pointer]: Sponsored
+                  - text: "| Based on star rating and number of customer ratings"
+              - region "Highly rated" [ref=f3e881]:
+                - list [ref=f3e887]:
+                  - listitem "1 of 5" [ref=f3e888]:
+                    - generic [ref=f3e895]:
+                      - link [aria-hidden] [ref=f3e898] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcwNjM5MjAxMDEzMjo6MDo6&url=%2FPrimebook-Storage-14-1-Inch-MediaTek-Keyboard%2Fdp%2FB0FFM8M9B5%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0FFM8M9B5%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-1-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DNLGjhb5MHj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=NLGjhb5MHj&sp_cr=ZAZ
+                      - generic [ref=f3e901]:
+                        - link [ref=f3e903] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcwNjM5MjAxMDEzMjo6MDo6&url=%2FPrimebook-Storage-14-1-Inch-MediaTek-Keyboard%2Fdp%2FB0FFM8M9B5%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0FFM8M9B5%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-1-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DNLGjhb5MHj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=NLGjhb5MHj&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Primebook 2 Pro (2026) AI Laptop | 8GB RAM, 128GB UFS Storage (Expandable upto 1TB) | 14.1-Inch FHD IPS Display | 14 Hrs Battery | MediaTek Helio G99 | PrimeOS 3.0 (Android)| Thin & Light Laptop, Gray" [level=2] [ref=f3e904]: Primebook 2 Pro (2026) AI Laptop | 8GB RAM, 128GB UFS Storage (Expandable upto 1TB) | 14.1-Inch FHD IPS Display | 14 Hrs Battery | MediaTek Helio G99 | PrimeOS 3.0 (Android)| Thin & Light Laptop, Gray
+                        - generic [ref=f3e905]:
+                          - generic [ref=f3e906]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=f3e908] [cursor=pointer]:
+                              - generic [ref=f3e910]: 4.3 out of 5 stars
+                            - link "1,122 ratings" [ref=f3e912] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcwNjM5MjAxMDEzMjo6MDo6&url=%2FPrimebook-Storage-14-1-Inch-MediaTek-Keyboard%2Fdp%2FB0FFM8M9B5%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0FFM8M9B5%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-1-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DNLGjhb5MHj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=NLGjhb5MHj&sp_cr=ZAZ#customerReviews
+                              - text: (1.1K)
+                          - generic [ref=f3e913]: 200+ bought in past month
+                        - generic [ref=f3e914]:
+                          - generic [ref=f3e916]:
+                            - generic [ref=f3e917]: Price, product page
+                            - 'link "₹27,990 M.R.P: ₹39,990 M.R.P: ₹39,990" [ref=f3e918] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcwNjM5MjAxMDEzMjo6MDo6&url=%2FPrimebook-Storage-14-1-Inch-MediaTek-Keyboard%2Fdp%2FB0FFM8M9B5%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0FFM8M9B5%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-1-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DNLGjhb5MHj%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=NLGjhb5MHj&sp_cr=ZAZ
+                              - generic [ref=f3e919]:
+                                - generic [ref=f3e920]: ₹27,990
+                                - generic [aria-hidden] [ref=f3e921]: ₹27,990
+                              - generic [ref=f3e922]: "M.R.P: ₹39,990"
+                              - generic [ref=f3e923]:
+                                - text: "M.R.P:"
+                                - generic [ref=f3e924]:
+                                  - generic [ref=f3e925]: ₹39,990
+                                  - text: ₹39,990
+                            - text: (30% off)
+                          - generic [ref=f3e929]:
+                            - generic [ref=f3e930]: Save extra with No Cost EMI
+                            - generic [aria-hidden] [ref=f3e931]: Save extra with No Cost EMI
+                        - generic [ref=f3e935]:
+                          - generic [ref=f3e936]: FREE delivery Mon, 21 Dec
+                          - generic [ref=f3e938]: Or fastest delivery Tomorrow, 20 Dec
+                        - generic [ref=f3e940]: "Service: Device Setup"
+                        - generic [ref=f3e955] [cursor=pointer]:
+                          - button "Add to cart" [ref=f3e956]
+                          - generic [aria-hidden] [ref=f3e957]: Add to cart
+                  - listitem "2 of 5" [ref=f3e958]:
+                    - generic [ref=f3e965]:
+                      - link [aria-hidden] [ref=f3e968] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTYyMDYxNDU5ODAzMjo6MTo6&url=%2FHP-Anti-Glare-Micro-Edge-Office24-Privacy%2Fdp%2FB0HTFP66C1%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0HTFP66C1%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-2-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DJAIXixLpkP%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=JAIXixLpkP&sp_cr=ZAZ
+                      - generic [ref=f3e971]:
+                        - link [ref=f3e973] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTYyMDYxNDU5ODAzMjo6MTo6&url=%2FHP-Anti-Glare-Micro-Edge-Office24-Privacy%2Fdp%2FB0HTFP66C1%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0HTFP66C1%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-2-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DJAIXixLpkP%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=JAIXixLpkP&sp_cr=ZAZ
+                          - heading "Sponsored Ad - HP 15, AMD Ryzen 3 7320U (8GB LPDDR4, 512GB SSD) FHD, Anti-Glare, Micro-Edge, 15.6''/39.6cm, Win11, M365 Basic(1yr)* Office24, Silver, 1.59kg, FHD Camera w/Privacy Shutter Laptop" [level=2] [ref=f3e974]: HP 15, AMD Ryzen 3 7320U (8GB LPDDR4, 512GB SSD) FHD, Anti-Glare, Micro-Edge, 15.6''/39.6cm, Win11, M365 Basic(1yr)* Office24, Silver, 1.59kg, FHD Camera w/Privacy Shutter Laptop
+                        - generic [ref=f3e976]:
+                          - text: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=f3e978] [cursor=pointer]:
+                            - generic [ref=f3e980]: 4.0 out of 5 stars
+                          - link "199 ratings" [ref=f3e982] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTYyMDYxNDU5ODAzMjo6MTo6&url=%2FHP-Anti-Glare-Micro-Edge-Office24-Privacy%2Fdp%2FB0HTFP66C1%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0HTFP66C1%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-2-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DJAIXixLpkP%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=JAIXixLpkP&sp_cr=ZAZ#customerReviews
+                            - text: (199)
+                        - generic [ref=f3e983]:
+                          - generic [ref=f3e985]:
+                            - generic [ref=f3e986]: Price, product page
+                            - 'link "₹51,990 M.R.P: ₹83,823 M.R.P: ₹83,823" [ref=f3e987] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTYyMDYxNDU5ODAzMjo6MTo6&url=%2FHP-Anti-Glare-Micro-Edge-Office24-Privacy%2Fdp%2FB0HTFP66C1%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0HTFP66C1%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-2-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DJAIXixLpkP%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=JAIXixLpkP&sp_cr=ZAZ
+                              - generic [ref=f3e988]:
+                                - generic [ref=f3e989]: ₹51,990
+                                - generic [aria-hidden] [ref=f3e990]: ₹51,990
+                              - generic [ref=f3e991]: "M.R.P: ₹83,823"
+                              - generic [ref=f3e992]:
+                                - text: "M.R.P:"
+                                - generic [ref=f3e993]:
+                                  - generic [ref=f3e994]: ₹83,823
+                                  - text: ₹83,823
+                            - text: (38% off)
+                          - generic [ref=f3e998]:
+                            - generic [ref=f3e999]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [aria-hidden] [ref=f3e1000]: Up to 5% back with Amazon Pay...
+                        - generic [ref=f3e1004]:
+                          - generic [ref=f3e1005]: FREE delivery Mon, 21 Dec
+                          - generic [ref=f3e1007]: Or fastest delivery Tomorrow, 20 Dec
+                        - generic [ref=f3e1009]: "Service: Device Setup"
+                        - generic [ref=f3e1024] [cursor=pointer]:
+                          - button "Add to cart" [ref=f3e1025]
+                          - generic [aria-hidden] [ref=f3e1026]: Add to cart
+                  - listitem "3 of 5" [ref=f3e1027]:
+                    - generic [ref=f3e1034]:
+                      - link [aria-hidden] [ref=f3e1037] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcwNjM5MjAxMDAzMjo6Mjo6&url=%2FPrimebook-Storage-15-6-Inch-MediaTek-Keyboard%2Fdp%2FB0FFMQB3KL%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0FFMQB3KL%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-3-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DzUANlRM61Y%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=zUANlRM61Y&sp_cr=ZAZ
+                      - generic [ref=f3e1040]:
+                        - link [ref=f3e1042] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcwNjM5MjAxMDAzMjo6Mjo6&url=%2FPrimebook-Storage-15-6-Inch-MediaTek-Keyboard%2Fdp%2FB0FFMQB3KL%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0FFMQB3KL%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-3-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DzUANlRM61Y%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=zUANlRM61Y&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Primebook 2 Max (2026) AI Laptop | 8GB RAM, 256GB UFS Storage (Expandable upto 1TB) | 15.6-Inch FHD IPS Display | 12Hrs Battery | MediaTek Helio G99 | PrimeOS 3.0 (Android) | Thin & Light Laptop, Gray" [level=2] [ref=f3e1043]: Primebook 2 Max (2026) AI Laptop | 8GB RAM, 256GB UFS Storage (Expandable upto 1TB) | 15.6-Inch FHD IPS Display | 12Hrs Battery | MediaTek Helio G99 | PrimeOS 3.0 (Android) | Thin & Light Laptop, Gray
+                        - generic [ref=f3e1044]:
+                          - generic [ref=f3e1045]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=f3e1047] [cursor=pointer]:
+                              - generic [ref=f3e1049]: 4.2 out of 5 stars
+                            - link "1,085 ratings" [ref=f3e1051] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcwNjM5MjAxMDAzMjo6Mjo6&url=%2FPrimebook-Storage-15-6-Inch-MediaTek-Keyboard%2Fdp%2FB0FFMQB3KL%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0FFMQB3KL%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-3-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DzUANlRM61Y%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=zUANlRM61Y&sp_cr=ZAZ#customerReviews
+                              - text: (1K)
+                          - generic [ref=f3e1052]: 100+ bought in past month
+                        - generic [ref=f3e1053]:
+                          - generic [ref=f3e1055]:
+                            - generic [ref=f3e1056]: Price, product page
+                            - 'link "₹32,990 M.R.P: ₹44,990 M.R.P: ₹44,990" [ref=f3e1057] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDcwNjM5MjAxMDAzMjo6Mjo6&url=%2FPrimebook-Storage-15-6-Inch-MediaTek-Keyboard%2Fdp%2FB0FFMQB3KL%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0FFMQB3KL%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-3-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DzUANlRM61Y%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=zUANlRM61Y&sp_cr=ZAZ
+                              - generic [ref=f3e1058]:
+                                - generic [ref=f3e1059]: ₹32,990
+                                - generic [aria-hidden] [ref=f3e1060]: ₹32,990
+                              - generic [ref=f3e1061]: "M.R.P: ₹44,990"
+                              - generic [ref=f3e1062]:
+                                - text: "M.R.P:"
+                                - generic [ref=f3e1063]:
+                                  - generic [ref=f3e1064]: ₹44,990
+                                  - text: ₹44,990
+                            - text: (27% off)
+                          - generic [ref=f3e1068]:
+                            - generic [ref=f3e1069]: Save extra with No Cost EMI
+                            - generic [aria-hidden] [ref=f3e1070]: Save extra with No Cost EMI
+                        - generic [ref=f3e1074]:
+                          - generic [ref=f3e1075]: FREE delivery Mon, 21 Dec
+                          - generic [ref=f3e1077]: Or fastest delivery Tomorrow, 20 Dec
+                        - generic [ref=f3e1079]: "Service: Device Setup"
+                        - generic [ref=f3e1094] [cursor=pointer]:
+                          - button "Add to cart" [ref=f3e1095]
+                          - generic [aria-hidden] [ref=f3e1096]: Add to cart
+                  - listitem "4 of 5" [ref=f3e1097]:
+                    - generic [ref=f3e1104]:
+                      - link [aria-hidden] [ref=f3e1107] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTMzNjE0NjY4MDAzMjo6Mzo6&url=%2FHP-i5-13450HX-15-6-inch-Backlit-fa2650TX%2Fdp%2FB0HHSL7XHM%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0HHSL7XHM%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-4-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DZOXCUWiuNv%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ZOXCUWiuNv&sp_cr=ZAZ
+                      - generic [ref=f3e1110]:
+                        - link [ref=f3e1112] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTMzNjE0NjY4MDAzMjo6Mzo6&url=%2FHP-i5-13450HX-15-6-inch-Backlit-fa2650TX%2Fdp%2FB0HHSL7XHM%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0HHSL7XHM%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-4-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DZOXCUWiuNv%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ZOXCUWiuNv&sp_cr=ZAZ
+                          - heading "Sponsored Ad - HP Victus Gaming Laptop, 13th Gen Intel Core i5-13450HX, 6GB RTX 4050 GPU, 15.6-inch (39.6 cm), FHD, IPS, 144Hz, 300 nits, 16GB DDR5, 512GB SSD, RGB Backlit KB, B&O (Silver, 2.29 kg), fa2650TX" [level=2] [ref=f3e1113]: HP Victus Gaming Laptop, 13th Gen Intel Core i5-13450HX, 6GB RTX 4050 GPU, 15.6-inch (39.6 cm), FHD, IPS, 144Hz, 300 nits, 16GB DDR5, 512GB SSD, RGB Backlit KB, B&O (Silver, 2.29 kg), fa2650TX
+                        - generic [ref=f3e1115]:
+                          - text: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=f3e1117] [cursor=pointer]:
+                            - generic [ref=f3e1119]: 4.4 out of 5 stars
+                          - link "309 ratings" [ref=f3e1121] [cursor=pointer]:
+                            - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTMzNjE0NjY4MDAzMjo6Mzo6&url=%2FHP-i5-13450HX-15-6-inch-Backlit-fa2650TX%2Fdp%2FB0HHSL7XHM%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0HHSL7XHM%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-4-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DZOXCUWiuNv%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ZOXCUWiuNv&sp_cr=ZAZ#customerReviews
+                            - text: (309)
+                        - generic [ref=f3e1122]:
+                          - generic [ref=f3e1124]:
+                            - generic [ref=f3e1125]: Price, product page
+                            - 'link "₹1,24,990 M.R.P: ₹1,81,237 M.R.P: ₹1,81,237" [ref=f3e1126] [cursor=pointer]':
+                              - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMTMzNjE0NjY4MDAzMjo6Mzo6&url=%2FHP-i5-13450HX-15-6-inch-Backlit-fa2650TX%2Fdp%2FB0HHSL7XHM%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0HHSL7XHM%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-4-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DZOXCUWiuNv%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=ZOXCUWiuNv&sp_cr=ZAZ
+                              - generic [ref=f3e1127]:
+                                - generic [ref=f3e1128]: ₹1,24,990
+                                - generic [aria-hidden] [ref=f3e1129]: ₹1,24,990
+                              - generic [ref=f3e1130]: "M.R.P: ₹1,81,237"
+                              - generic [ref=f3e1131]:
+                                - text: "M.R.P:"
+                                - generic [ref=f3e1132]:
+                                  - generic [ref=f3e1133]: ₹1,81,237
+                                  - text: ₹1,81,237
+                            - text: (31% off)
+                          - generic [ref=f3e1137]:
+                            - generic [ref=f3e1138]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [aria-hidden] [ref=f3e1139]: Up to 5% back with Amazon Pay...
+                        - generic [ref=f3e1140]: FREE delivery Sun, 27 Dec
+                        - generic [ref=f3e1146]: "Service: Device Setup"
+                        - generic [ref=f3e1161] [cursor=pointer]:
+                          - button "Add to cart" [ref=f3e1162]
+                          - generic [aria-hidden] [ref=f3e1163]: Add to cart
+                  - listitem "5 of 5" [ref=f3e1164]:
+                    - generic [ref=f3e1171]:
+                      - link [aria-hidden] [ref=f3e1174] [cursor=pointer]:
+                        - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDYyMTQ2MTg5MTEzMjo6NDo6&url=%2FPrimebook-Upgradable-MediaTek-G99-PrimeOS3-0%2Fdp%2FB0FDLB7BQZ%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0FDLB7BQZ%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-5-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DE8O8DLTkwq%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=E8O8DLTkwq&sp_cr=ZAZ
+                      - generic [ref=f3e1177]:
+                        - link [ref=f3e1179] [cursor=pointer]:
+                          - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDYyMTQ2MTg5MTEzMjo6NDo6&url=%2FPrimebook-Upgradable-MediaTek-G99-PrimeOS3-0%2Fdp%2FB0FDLB7BQZ%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0FDLB7BQZ%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-5-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DE8O8DLTkwq%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=E8O8DLTkwq&sp_cr=ZAZ
+                          - heading "Sponsored Ad - Primebook 2 Neo (2026) | 8GB RAM, 128GB Storage (Expandable Upto 512GB) | MediaTek Helio G99 | Android 15 (PrimeOS 3.0) | 11.6-Inch HD IPS Display | Type-C Fast Charging | Thin & Light AI Laptop" [level=2] [ref=f3e1180]: Primebook 2 Neo (2026) | 8GB RAM, 128GB Storage (Expandable Upto 512GB) | MediaTek Helio G99 | Android 15 (PrimeOS 3.0) | 11.6-Inch HD IPS Display | Type-C Fast Charging | Thin & Light AI Laptop
+                        - generic [ref=f3e1181]:
+                          - generic [ref=f3e1182]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=f3e1184] [cursor=pointer]:
+                              - generic [ref=f3e1186]: 4.3 out of 5 stars
+                            - link "608 ratings" [ref=f3e1188] [cursor=pointer]:
+                              - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDYyMTQ2MTg5MTEzMjo6NDo6&url=%2FPrimebook-Upgradable-MediaTek-G99-PrimeOS3-0%2Fdp%2FB0FDLB7BQZ%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0FDLB7BQZ%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-5-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DE8O8DLTkwq%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=E8O8DLTkwq&sp_cr=ZAZ#customerReviews
+                              - text: (608)
+                          - generic [ref=f3e1189]: 50+ bought in past month
+                        - generic [ref=f3e1192]:
+                          - generic [ref=f3e1193]: Price, product page
+                          - 'link "₹22,990 M.R.P: ₹36,990 M.R.P: ₹36,990" [ref=f3e1194] [cursor=pointer]':
+                            - /url: /sspa/click?ie=UTF8&spc=MTozNzA2MTc5ODg3NzMyMzA2OjE3OTc2NjY2MTk6c3Bfc2VhcmNoX3RoZW1hdGljOjMwMDYyMTQ2MTg5MTEzMjo6NDo6&url=%2FPrimebook-Upgradable-MediaTek-G99-PrimeOS3-0%2Fdp%2FB0FDLB7BQZ%2Fref%3Dsxin_16_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%253Aamzn1.sym.18a6c655-0208-4ac5-8f88-f2ae711486f5%26crid%3DUTNM8TIC52V4%26cv_ct_cx%3DLaptop%26keywords%3DLaptop%26pd_rd_i%3DB0FDLB7BQZ%26pd_rd_r%3D9e56ce20-5316-46e8-97ac-57c7272d88c3%26pd_rd_w%3DXqFgK%26pd_rd_wg%3Ds9kHZ%26pf_rd_p%3D18a6c655-0208-4ac5-8f88-f2ae711486f5%26pf_rd_r%3DZ1RYFFHT6ZSVH4SVF52A%26qid%3D1797666619%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sprefix%3Dlaptop%252Caps%252C262%26sr%3D1-5-ced4eeeb-b190-41d6-902a-1ecb3fb8b7c4-spons%26aref%3DE8O8DLTkwq%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=E8O8DLTkwq&sp_cr=ZAZ
+                            - generic [ref=f3e1195]:
+                              - generic [ref=f3e1196]: ₹22,990
+                              - generic [aria-hidden] [ref=f3e1197]: ₹22,990
+                            - generic [ref=f3e1198]: "M.R.P: ₹36,990"
+                            - generic [ref=f3e1199]:
+                              - text: "M.R.P:"
+                              - generic [ref=f3e1200]:
+                                - generic [ref=f3e1201]: ₹36,990
+                                - text: ₹36,990
+                          - text: (38% off)
+                        - generic [ref=f3e1205]:
+                          - generic [ref=f3e1206]: FREE delivery Mon, 21 Dec
+                          - generic [ref=f3e1208]: Or fastest delivery Tomorrow 8 am - 12 pm
+                        - generic [ref=f3e1210]: "Service: Device Setup"
+                        - generic [ref=f3e1225] [cursor=pointer]:
+                          - button "Add to cart" [ref=f3e1226]
+                          - generic [aria-hidden] [ref=f3e1227]: Add to cart
+            - generic [ref=f3e1229]:
+              - heading "More results" [level=2] [ref=f3e1233]
+              - generic:
+                - list:
+                  - listitem [ref=f3e1234]:
+                    - generic [ref=f3e1240]:
+                      - link [aria-hidden] [ref=f3e1246] [cursor=pointer]:
+                        - /url: /HP-15-Ryzen-Quad-7335U/dp/B0HLS25M5T/ref=sr_1_4?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-4
+                      - generic [ref=f3e1251]:
+                        - link [ref=f3e1253] [cursor=pointer]:
+                          - /url: /HP-15-Ryzen-Quad-7335U/dp/B0HLS25M5T/ref=sr_1_4?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-4
+                          - heading "HP 15 (2026), AMD Ryzen 3 Quad Core 7335U - (8 GB DDR5/512 GB SSD/AMD Radeon 660M Graphics/Windows 11 Pro) Thin and Light Business Laptop/15.6\" FHD/Fingerprint/Silver/Copilot Key/1.5 Kg/MSO 2024" [level=2] [ref=f3e1254]
+                        - generic [ref=f3e1255]:
+                          - generic [ref=f3e1256]:
+                            - text: "2.7"
+                            - button "2.7 out of 5 stars, rating details" [ref=f3e1258] [cursor=pointer]:
+                              - generic [ref=f3e1260]: 2.7 out of 5 stars
+                            - link "16 ratings" [ref=f3e1262] [cursor=pointer]:
+                              - /url: /HP-15-Ryzen-Quad-7335U/dp/B0HLS25M5T/ref=sr_1_4?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-4#customerReviews
+                              - text: (16)
+                          - generic [ref=f3e1263]: 200+ bought in past month
+                        - generic [ref=f3e1266]:
+                          - generic [ref=f3e1267]:
+                            - generic [ref=f3e1269]:
+                              - generic [ref=f3e1270]: Price, product page
+                              - 'link "₹42,490 M.R.P: ₹75,000 M.R.P: ₹75,000" [ref=f3e1271] [cursor=pointer]':
+                                - /url: /HP-15-Ryzen-Quad-7335U/dp/B0HLS25M5T/ref=sr_1_4?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-4
+                                - generic [ref=f3e1272]:
+                                  - generic [ref=f3e1273]: ₹42,490
+                                  - generic [aria-hidden] [ref=f3e1274]: ₹42,490
+                                - generic [ref=f3e1275]: "M.R.P: ₹75,000"
+                                - generic [ref=f3e1276]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e1277]:
+                                    - generic [ref=f3e1278]: ₹75,000
+                                    - text: ₹75,000
+                              - text: (43% off)
+                            - generic [ref=f3e1282]:
+                              - generic [ref=f3e1283]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1284]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1285]: FREE delivery Tue, 22 Dec
+                          - generic [ref=f3e1290]: "Service: Device Setup"
+                          - generic [ref=f3e1305] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1306]
+                            - generic [aria-hidden] [ref=f3e1307]: Add to cart
+                  - listitem [ref=f3e1310]:
+                    - generic [ref=f3e1316]:
+                      - link [aria-hidden] [ref=f3e1322] [cursor=pointer]:
+                        - /url: /HP-255-Laptop-i5-1135G7-Windows/dp/B0DCSYTVDD/ref=sr_1_5?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-5
+                      - generic [ref=f3e1327]:
+                        - link [ref=f3e1329] [cursor=pointer]:
+                          - /url: /HP-255-Laptop-i5-1135G7-Windows/dp/B0DCSYTVDD/ref=sr_1_5?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-5
+                          - heading "HP 255 G10 Laptop for Home or Work, 16GB RAM DDR5, 512GB SSD, 15.6\" Full HD, Ryzen 3 7335U (Beats Intel i5-1135G7), HDMI, USB-C, Windows 11" [level=2] [ref=f3e1330]
+                        - generic [ref=f3e1331]:
+                          - generic [ref=f3e1332]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=f3e1334] [cursor=pointer]:
+                              - generic [ref=f3e1336]: 4.3 out of 5 stars
+                            - link "979 ratings" [ref=f3e1338] [cursor=pointer]:
+                              - /url: /HP-255-Laptop-i5-1135G7-Windows/dp/B0DCSYTVDD/ref=sr_1_5?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-5#customerReviews
+                              - text: (979)
+                          - generic [ref=f3e1339]: 100+ bought in past month
+                        - generic [ref=f3e1342]:
+                          - generic [ref=f3e1343]:
+                            - generic [ref=f3e1345]:
+                              - generic [ref=f3e1346]: Price, product page
+                              - 'link "₹53,850 M.R.P: ₹1,12,990 M.R.P: ₹1,12,990" [ref=f3e1347] [cursor=pointer]':
+                                - /url: /HP-255-Laptop-i5-1135G7-Windows/dp/B0DCSYTVDD/ref=sr_1_5?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-5
+                                - generic [ref=f3e1348]:
+                                  - generic [ref=f3e1349]: ₹53,850
+                                  - generic [aria-hidden] [ref=f3e1350]: ₹53,850
+                                - generic [ref=f3e1351]: "M.R.P: ₹1,12,990"
+                                - generic [ref=f3e1352]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e1353]:
+                                    - generic [ref=f3e1354]: ₹1,12,990
+                                    - text: ₹1,12,990
+                              - text: (52% off)
+                            - generic [ref=f3e1358]:
+                              - generic [ref=f3e1359]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1360]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1361]: FREE delivery Tue, 22 Dec
+                          - generic [ref=f3e1366]: "Service: Device Setup"
+                          - generic [ref=f3e1381] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1382]
+                            - generic [aria-hidden] [ref=f3e1383]: Add to cart
+                  - listitem [ref=f3e1386]:
+                    - generic [ref=f3e1392]:
+                      - link [aria-hidden] [ref=f3e1398] [cursor=pointer]:
+                        - /url: /Bellaluz-B410-Quad-Core-Processor-Graphics/dp/B0HJ2GCZDT/ref=sr_1_6?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-6
+                      - generic [ref=f3e1403]:
+                        - link [ref=f3e1405] [cursor=pointer]:
+                          - /url: /Bellaluz-B410-Quad-Core-Processor-Graphics/dp/B0HJ2GCZDT/ref=sr_1_6?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-6
+                          - heading "Bellaluz B410 Laptop | 14.1\" HD Display | 8GB DDR4 RAM | 256GB Storage| Intel N4100 Quad-Core Processor with UHD 4K Graphics | Windows 11 Pro | 1 + 3 Yr Warranty | Thin & Light Laptop for Office Use" [level=2] [ref=f3e1406]
+                        - generic [ref=f3e1407]:
+                          - generic [ref=f3e1408]:
+                            - text: "4.4"
+                            - button "4.4 out of 5 stars, rating details" [ref=f3e1410] [cursor=pointer]:
+                              - generic [ref=f3e1412]: 4.4 out of 5 stars
+                            - link "29 ratings" [ref=f3e1414] [cursor=pointer]:
+                              - /url: /Bellaluz-B410-Quad-Core-Processor-Graphics/dp/B0HJ2GCZDT/ref=sr_1_6?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-6#customerReviews
+                              - text: (29)
+                          - generic [ref=f3e1415]: 100+ bought in past month
+                        - generic [ref=f3e1418]:
+                          - generic [ref=f3e1421]:
+                            - generic [ref=f3e1422]: Price, product page
+                            - 'link "₹24,999 M.R.P: ₹44,999 M.R.P: ₹44,999" [ref=f3e1423] [cursor=pointer]':
+                              - /url: /Bellaluz-B410-Quad-Core-Processor-Graphics/dp/B0HJ2GCZDT/ref=sr_1_6?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-6
+                              - generic [ref=f3e1424]:
+                                - generic [ref=f3e1425]: ₹24,999
+                                - generic [aria-hidden] [ref=f3e1426]: ₹24,999
+                              - generic [ref=f3e1427]: "M.R.P: ₹44,999"
+                              - generic [ref=f3e1428]:
+                                - text: "M.R.P:"
+                                - generic [ref=f3e1429]:
+                                  - generic [ref=f3e1430]: ₹44,999
+                                  - text: ₹44,999
+                            - text: (44% off)
+                          - generic [ref=f3e1431]: FREE delivery Wed, 23 Dec
+                          - generic [ref=f3e1449] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1450]
+                            - generic [aria-hidden] [ref=f3e1451]: Add to cart
+                  - listitem [ref=f3e1454]:
+                    - generic [ref=f3e1460]:
+                      - link [aria-hidden] [ref=f3e1466] [cursor=pointer]:
+                        - /url: /HP-15-Ryzen-Quad-7335U/dp/B0HLS25C4T/ref=sr_1_7?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-7
+                      - generic [ref=f3e1471]:
+                        - link [ref=f3e1473] [cursor=pointer]:
+                          - /url: /HP-15-Ryzen-Quad-7335U/dp/B0HLS25C4T/ref=sr_1_7?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-7
+                          - heading "HP 15 (2026), AMD Ryzen 3 Quad Core 7335U - (8 GB DDR5/512 GB SSD/AMD Radeon 660M Graphics/Windows 11 Pro) Thin and Light Business Laptop/15.6\" HD Display/Silver/Copilot Key/1.5 Kg/MSO 2024" [level=2] [ref=f3e1474]
+                        - generic [ref=f3e1475]: 50+ bought in past month
+                        - generic [ref=f3e1479]:
+                          - generic [ref=f3e1480]:
+                            - generic [ref=f3e1482]:
+                              - generic [ref=f3e1483]: Price, product page
+                              - 'link "₹43,710 M.R.P: ₹1,20,899 M.R.P: ₹1,20,899" [ref=f3e1484] [cursor=pointer]':
+                                - /url: /HP-15-Ryzen-Quad-7335U/dp/B0HLS25C4T/ref=sr_1_7?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-7
+                                - generic [ref=f3e1485]:
+                                  - generic [ref=f3e1486]: ₹43,710
+                                  - generic [aria-hidden] [ref=f3e1487]: ₹43,710
+                                - generic [ref=f3e1488]: "M.R.P: ₹1,20,899"
+                                - generic [ref=f3e1489]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e1490]:
+                                    - generic [ref=f3e1491]: ₹1,20,899
+                                    - text: ₹1,20,899
+                              - text: (64% off)
+                            - generic [ref=f3e1495]:
+                              - generic [ref=f3e1496]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1497]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1498]: FREE delivery Tue, 22 Dec
+                          - generic [ref=f3e1503]: "Service: Device Setup"
+                          - generic [ref=f3e1518] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1519]
+                            - generic [aria-hidden] [ref=f3e1520]: Add to cart
+                  - listitem [ref=f3e1523]:
+                    - generic [ref=f3e1529]:
+                      - link [aria-hidden] [ref=f3e1535] [cursor=pointer]:
+                        - /url: /Primebook-Expandable-11-6-Inch-MT8183-Processor/dp/B0D2Y31YX4/ref=sr_1_8?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-8
+                      - generic [ref=f3e1540]:
+                        - link [ref=f3e1542] [cursor=pointer]:
+                          - /url: /Primebook-Expandable-11-6-Inch-MT8183-Processor/dp/B0D2Y31YX4/ref=sr_1_8?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-8
+                          - heading "Primebook WiFi (2026) | 4GB RAM, 64GB Storage (Expandable Upto 512GB) | 11.6-Inch HD IPS Display | MediaTek MT8183 Processor | PrimeOS (Android) | Thin and Light Laptop (1.0 Kg, Type-C Charging)" [level=2] [ref=f3e1543]
+                        - generic [ref=f3e1544]:
+                          - generic [ref=f3e1545]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=f3e1547] [cursor=pointer]:
+                              - generic [ref=f3e1549]: 4.2 out of 5 stars
+                            - link "448 ratings" [ref=f3e1551] [cursor=pointer]:
+                              - /url: /Primebook-Expandable-11-6-Inch-MT8183-Processor/dp/B0D2Y31YX4/ref=sr_1_8?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-8#customerReviews
+                              - text: (448)
+                          - generic [ref=f3e1552]: 200+ bought in past month
+                        - generic [ref=f3e1555]:
+                          - generic [ref=f3e1556]:
+                            - generic [ref=f3e1558]:
+                              - generic [ref=f3e1559]: Price, product page
+                              - 'link "₹14,990 M.R.P: ₹29,990 M.R.P: ₹29,990" [ref=f3e1560] [cursor=pointer]':
+                                - /url: /Primebook-Expandable-11-6-Inch-MT8183-Processor/dp/B0D2Y31YX4/ref=sr_1_8?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-8
+                                - generic [ref=f3e1561]:
+                                  - generic [ref=f3e1562]: ₹14,990
+                                  - generic [aria-hidden] [ref=f3e1563]: ₹14,990
+                                - generic [ref=f3e1564]: "M.R.P: ₹29,990"
+                                - generic [ref=f3e1565]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e1566]:
+                                    - generic [ref=f3e1567]: ₹29,990
+                                    - text: ₹29,990
+                              - text: (50% off)
+                            - generic [ref=f3e1571]:
+                              - generic [ref=f3e1572]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1573]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1574]: FREE delivery Mon, 21 Dec
+                          - generic [ref=f3e1579]: "Service: Device Setup"
+                          - generic [ref=f3e1594] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1595]
+                            - generic [aria-hidden] [ref=f3e1596]: Add to cart
+                  - listitem [ref=f3e1599]:
+                    - generic [ref=f3e1605]:
+                      - link [aria-hidden] [ref=f3e1611] [cursor=pointer]:
+                        - /url: /Lenovo-i5-13420H-Processor-14-Inch-Business/dp/B0H93GYSMW/ref=sr_1_9?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-9
+                      - generic [ref=f3e1616]:
+                        - link [ref=f3e1618] [cursor=pointer]:
+                          - /url: /Lenovo-i5-13420H-Processor-14-Inch-Business/dp/B0H93GYSMW/ref=sr_1_9?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-9
+                          - heading "Lenovo V14 Laptop, Intel Core i5-13420H 13th Gen Processor, 8GB RAM, 512GB SSD, 14-Inch FHD Display, Windows 11 Pro, MS Office 2024, Business Laptop" [level=2] [ref=f3e1619]
+                        - generic [ref=f3e1620]:
+                          - generic [ref=f3e1621]:
+                            - text: "4.0"
+                            - button "4.0 out of 5 stars, rating details" [ref=f3e1623] [cursor=pointer]:
+                              - generic [ref=f3e1625]: 4.0 out of 5 stars
+                            - link "24 ratings" [ref=f3e1627] [cursor=pointer]:
+                              - /url: /Lenovo-i5-13420H-Processor-14-Inch-Business/dp/B0H93GYSMW/ref=sr_1_9?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-9#customerReviews
+                              - text: (24)
+                          - generic [ref=f3e1628]: 400+ bought in past month
+                        - generic [ref=f3e1631]:
+                          - generic [ref=f3e1632]:
+                            - generic [ref=f3e1634]:
+                              - generic [ref=f3e1635]: Price, product page
+                              - 'link "₹59,690 M.R.P: ₹1,45,899 M.R.P: ₹1,45,899" [ref=f3e1636] [cursor=pointer]':
+                                - /url: /Lenovo-i5-13420H-Processor-14-Inch-Business/dp/B0H93GYSMW/ref=sr_1_9?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-9
+                                - generic [ref=f3e1637]:
+                                  - generic [ref=f3e1638]: ₹59,690
+                                  - generic [aria-hidden] [ref=f3e1639]: ₹59,690
+                                - generic [ref=f3e1640]: "M.R.P: ₹1,45,899"
+                                - generic [ref=f3e1641]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e1642]:
+                                    - generic [ref=f3e1643]: ₹1,45,899
+                                    - text: ₹1,45,899
+                              - text: (59% off)
+                            - generic [ref=f3e1647]:
+                              - generic [ref=f3e1648]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1649]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1650]: FREE delivery Tue, 22 Dec
+                          - generic [ref=f3e1655]: "Service: Device Setup"
+                          - generic [ref=f3e1670] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1671]
+                            - generic [aria-hidden] [ref=f3e1672]: Add to cart
+                  - listitem [ref=f3e1675]:
+                    - generic [ref=f3e1681]:
+                      - link [aria-hidden] [ref=f3e1687] [cursor=pointer]:
+                        - /url: /Acer-i3-1305U-Premium-Windows-AL15-53/dp/B0DB1SDB87/ref=sr_1_10?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-10
+                      - generic [ref=f3e1692]:
+                        - link [ref=f3e1694] [cursor=pointer]:
+                          - /url: /Acer-i3-1305U-Premium-Windows-AL15-53/dp/B0DB1SDB87/ref=sr_1_10?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-10
+                          - heading "Acer Aspire Lite, 13th Gen Intel Core i3-1305U, 8GB RAM, 512GB SSD, FHD, 15.6\"/39.62cm, Windows 11 Home, Steel Gray, 1.59KG, AL15-53, Metal Body, Thin and Light Premium, Laptop" [level=2] [ref=f3e1695]
+                        - generic [ref=f3e1696]:
+                          - generic [ref=f3e1697]:
+                            - text: "4.0"
+                            - button "4.0 out of 5 stars, rating details" [ref=f3e1699] [cursor=pointer]:
+                              - generic [ref=f3e1701]: 4.0 out of 5 stars
+                            - link "612 ratings" [ref=f3e1703] [cursor=pointer]:
+                              - /url: /Acer-i3-1305U-Premium-Windows-AL15-53/dp/B0DB1SDB87/ref=sr_1_10?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-10#customerReviews
+                              - text: (612)
+                          - generic [ref=f3e1704]: 50+ bought in past month
+                        - generic [ref=f3e1707]:
+                          - generic [ref=f3e1710]:
+                            - generic [ref=f3e1711]: Price, product page
+                            - 'link "₹46,350 M.R.P: ₹65,000 M.R.P: ₹65,000" [ref=f3e1712] [cursor=pointer]':
+                              - /url: /Acer-i3-1305U-Premium-Windows-AL15-53/dp/B0DB1SDB87/ref=sr_1_10?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-10
+                              - generic [ref=f3e1713]:
+                                - generic [ref=f3e1714]: ₹46,350
+                                - generic [aria-hidden] [ref=f3e1715]: ₹46,350
+                              - generic [ref=f3e1716]: "M.R.P: ₹65,000"
+                              - generic [ref=f3e1717]:
+                                - text: "M.R.P:"
+                                - generic [ref=f3e1718]:
+                                  - generic [ref=f3e1719]: ₹65,000
+                                  - text: ₹65,000
+                            - text: (29% off)
+                          - generic [ref=f3e1720]: FREE delivery Tue, 22 Dec
+                          - generic [ref=f3e1725]: "Service: Device Setup"
+                          - generic [ref=f3e1740] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1741]
+                            - generic [aria-hidden] [ref=f3e1742]: Add to cart
+                  - listitem [ref=f3e1745]:
+                    - generic [ref=f3e1751]:
+                      - link [aria-hidden] [ref=f3e1757] [cursor=pointer]:
+                        - /url: /Acer-A325-45-Display-Celeron-Graphics/dp/B0HJ2P9R9S/ref=sr_1_11?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-11
+                      - generic [ref=f3e1762]:
+                        - link [ref=f3e1764] [cursor=pointer]:
+                          - /url: /Acer-A325-45-Display-Celeron-Graphics/dp/B0HJ2P9R9S/ref=sr_1_11?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-11
+                          - heading "Acer Aspire 3 Laptop A325-45 | 15.6\" (39.62 cm) HD Display | Intel Celeron N4500 | 8GB LPDDR4 RAM | 256GB SSD | Windows 11 Home | Intel UHD Graphics | Pure Silver | 1.7 Kg" [level=2] [ref=f3e1765]
+                        - generic [ref=f3e1766]:
+                          - generic [ref=f3e1767]:
+                            - text: "3.0"
+                            - button "3.0 out of 5 stars, rating details" [ref=f3e1769] [cursor=pointer]:
+                              - generic [ref=f3e1771]: 3.0 out of 5 stars
+                            - link "3 ratings" [ref=f3e1773] [cursor=pointer]:
+                              - /url: /Acer-A325-45-Display-Celeron-Graphics/dp/B0HJ2P9R9S/ref=sr_1_11?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-11#customerReviews
+                              - text: (3)
+                          - generic [ref=f3e1774]: 50+ bought in past month
+                        - generic [ref=f3e1777]:
+                          - generic [ref=f3e1780]:
+                            - generic [ref=f3e1781]: Price, product page
+                            - 'link "₹33,850 M.R.P: ₹67,999 M.R.P: ₹67,999" [ref=f3e1782] [cursor=pointer]':
+                              - /url: /Acer-A325-45-Display-Celeron-Graphics/dp/B0HJ2P9R9S/ref=sr_1_11?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-11
+                              - generic [ref=f3e1783]:
+                                - generic [ref=f3e1784]: ₹33,850
+                                - generic [aria-hidden] [ref=f3e1785]: ₹33,850
+                              - generic [ref=f3e1786]: "M.R.P: ₹67,999"
+                              - generic [ref=f3e1787]:
+                                - text: "M.R.P:"
+                                - generic [ref=f3e1788]:
+                                  - generic [ref=f3e1789]: ₹67,999
+                                  - text: ₹67,999
+                            - text: (50% off)
+                          - generic [ref=f3e1790]: FREE delivery Mon, 21 Dec
+                          - generic [ref=f3e1795]: "Service: Device Setup"
+                          - generic [ref=f3e1810] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1811]
+                            - generic [aria-hidden] [ref=f3e1812]: Add to cart
+                  - listitem [ref=f3e1815]:
+                    - generic [ref=f3e1821]:
+                      - link [aria-hidden] [ref=f3e1827] [cursor=pointer]:
+                        - /url: /ASUS-Chromebook-Smartchoice-Processor-CM1405CM4A-S60034/dp/B0H2J8DDKH/ref=sr_1_12?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-12
+                      - generic [ref=f3e1832]:
+                        - link [ref=f3e1834] [cursor=pointer]:
+                          - /url: /ASUS-Chromebook-Smartchoice-Processor-CM1405CM4A-S60034/dp/B0H2J8DDKH/ref=sr_1_12?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-12
+                          - heading "ASUS Chromebook CM1405 (2026), Smartchoice, MediaTek Kompanio 540 Processor, 4GB RAM, 64GB SSD, FHD, 14\"(35.5 cm), 60Hz, Chrome OS, Pure Grey, 1.37 Kg, CM1405CM4A-S60034, Thin & Light Laptop" [level=2] [ref=f3e1835]
+                        - generic [ref=f3e1836]:
+                          - generic [ref=f3e1837]:
+                            - text: "3.8"
+                            - button "3.8 out of 5 stars, rating details" [ref=f3e1839] [cursor=pointer]:
+                              - generic [ref=f3e1841]: 3.8 out of 5 stars
+                            - link "96 ratings" [ref=f3e1843] [cursor=pointer]:
+                              - /url: /ASUS-Chromebook-Smartchoice-Processor-CM1405CM4A-S60034/dp/B0H2J8DDKH/ref=sr_1_12?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-12#customerReviews
+                              - text: (96)
+                          - generic [ref=f3e1844]: 100+ bought in past month
+                        - generic [ref=f3e1847]:
+                          - generic [ref=f3e1848]:
+                            - generic [ref=f3e1850]:
+                              - generic [ref=f3e1851]: Price, product page
+                              - 'link "₹28,990 M.R.P: ₹37,990 M.R.P: ₹37,990" [ref=f3e1852] [cursor=pointer]':
+                                - /url: /ASUS-Chromebook-Smartchoice-Processor-CM1405CM4A-S60034/dp/B0H2J8DDKH/ref=sr_1_12?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-12
+                                - generic [ref=f3e1853]:
+                                  - generic [ref=f3e1854]: ₹28,990
+                                  - generic [aria-hidden] [ref=f3e1855]: ₹28,990
+                                - generic [ref=f3e1856]: "M.R.P: ₹37,990"
+                                - generic [ref=f3e1857]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e1858]:
+                                    - generic [ref=f3e1859]: ₹37,990
+                                    - text: ₹37,990
+                              - text: (24% off)
+                            - generic [ref=f3e1863]:
+                              - generic [ref=f3e1864]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1865]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1868]:
+                            - generic [ref=f3e1869]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e1871]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e1873]: "Service: Device Setup"
+                          - generic [ref=f3e1888] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1889]
+                            - generic [aria-hidden] [ref=f3e1890]: Add to cart
+                  - listitem [ref=f3e1893]:
+                    - generic [ref=f3e1899]:
+                      - link [aria-hidden] [ref=f3e1905] [cursor=pointer]:
+                        - /url: /HP-Professional-15-Intel-1315U/dp/B0H93Z1916/ref=sr_1_13?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-13
+                      - generic [ref=f3e1910]:
+                        - link [ref=f3e1912] [cursor=pointer]:
+                          - /url: /HP-Professional-15-Intel-1315U/dp/B0H93Z1916/ref=sr_1_13?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-13
+                          - heading "HP Professional 15 (2026), Intel Core i3 13th Gen 1315U - (16 GB/512 GB SSD/Intel UHD Graphics/Windows 11 Pro) Thin and Light Business Laptop/15.6\" HD Display/Turbo Silver/1.5 kg/MS Office 2024" [level=2] [ref=f3e1913]
+                        - generic [ref=f3e1914]:
+                          - generic [ref=f3e1915]:
+                            - text: "5.0"
+                            - button "5.0 out of 5 stars, rating details" [ref=f3e1917] [cursor=pointer]:
+                              - generic [ref=f3e1919]: 5.0 out of 5 stars
+                            - link "3 ratings" [ref=f3e1921] [cursor=pointer]:
+                              - /url: /HP-Professional-15-Intel-1315U/dp/B0H93Z1916/ref=sr_1_13?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-13#customerReviews
+                              - text: (3)
+                          - generic [ref=f3e1922]: 50+ bought in past month
+                        - generic [ref=f3e1925]:
+                          - generic [ref=f3e1926]:
+                            - generic [ref=f3e1928]:
+                              - generic [ref=f3e1929]: Price, product page
+                              - 'link "₹57,250 M.R.P: ₹85,000 M.R.P: ₹85,000" [ref=f3e1930] [cursor=pointer]':
+                                - /url: /HP-Professional-15-Intel-1315U/dp/B0H93Z1916/ref=sr_1_13?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-13
+                                - generic [ref=f3e1931]:
+                                  - generic [ref=f3e1932]: ₹57,250
+                                  - generic [aria-hidden] [ref=f3e1933]: ₹57,250
+                                - generic [ref=f3e1934]: "M.R.P: ₹85,000"
+                                - generic [ref=f3e1935]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e1936]:
+                                    - generic [ref=f3e1937]: ₹85,000
+                                    - text: ₹85,000
+                              - text: (33% off)
+                            - generic [ref=f3e1941]:
+                              - generic [ref=f3e1942]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e1943]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e1944]: FREE delivery Tue, 22 Dec
+                          - generic [ref=f3e1949]: "Service: Device Setup"
+                          - generic [ref=f3e1964] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e1965]
+                            - generic [aria-hidden] [ref=f3e1966]: Add to cart
+                  - listitem [ref=f3e1969]:
+                    - generic [ref=f3e1975]:
+                      - link [aria-hidden] [ref=f3e1981] [cursor=pointer]:
+                        - /url: /Lenovo-Ryzen-7520U-15-6-Laptop/dp/B0F29HNJL1/ref=sr_1_14?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-14
+                      - generic [ref=f3e1986]:
+                        - generic [ref=f3e1987]:
+                          - link [ref=f3e1988] [cursor=pointer]:
+                            - /url: /Lenovo-Ryzen-7520U-15-6-Laptop/dp/B0F29HNJL1/ref=sr_1_14?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-14
+                            - heading "Lenovo V15 G4 AMD Ryzen 5 7520U 15.6 inch FHD Laptop" [level=2] [ref=f3e1989]
+                          - generic "15.6\" FHD Laptop 16GB DDR5 5500MHz RAM | 512GB NVMe SSD | Windows 11" [ref=f3e1991]
+                        - generic [ref=f3e1992]:
+                          - generic [ref=f3e1993]:
+                            - text: "4.0"
+                            - button "4.0 out of 5 stars, rating details" [ref=f3e1995] [cursor=pointer]:
+                              - generic [ref=f3e1997]: 4.0 out of 5 stars
+                            - link "555 ratings" [ref=f3e1999] [cursor=pointer]:
+                              - /url: /Lenovo-Ryzen-7520U-15-6-Laptop/dp/B0F29HNJL1/ref=sr_1_14?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-14#customerReviews
+                              - text: (555)
+                          - generic [ref=f3e2000]: 300+ bought in past month
+                        - generic [ref=f3e2003]:
+                          - generic [ref=f3e2004]:
+                            - generic [ref=f3e2006]:
+                              - generic [ref=f3e2007]: Price, product page
+                              - 'link "₹59,160 M.R.P: ₹78,990 M.R.P: ₹78,990" [ref=f3e2008] [cursor=pointer]':
+                                - /url: /Lenovo-Ryzen-7520U-15-6-Laptop/dp/B0F29HNJL1/ref=sr_1_14?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-14
+                                - generic [ref=f3e2009]:
+                                  - generic [ref=f3e2010]: ₹59,160
+                                  - generic [aria-hidden] [ref=f3e2011]: ₹59,160
+                                - generic [ref=f3e2012]: "M.R.P: ₹78,990"
+                                - generic [ref=f3e2013]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e2014]:
+                                    - generic [ref=f3e2015]: ₹78,990
+                                    - text: ₹78,990
+                              - text: (25% off)
+                            - generic [ref=f3e2019]:
+                              - generic [ref=f3e2020]: Save extra with No Cost EMI
+                              - generic [aria-hidden] [ref=f3e2021]: Save extra with No Cost EMI
+                          - generic [ref=f3e2022]: FREE delivery Mon, 21 Dec
+                          - generic [ref=f3e2027]: "Service: Device Setup"
+                          - generic [ref=f3e2042] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e2043]
+                            - generic [aria-hidden] [ref=f3e2044]: Add to cart
+                  - listitem [ref=f3e2047]:
+                    - generic [ref=f3e2053]:
+                      - link [aria-hidden] [ref=f3e2059] [cursor=pointer]:
+                        - /url: /Dell-Previously-Inspiron-Processor-Display/dp/B0FZKZTXSN/ref=sr_1_15?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-15
+                      - generic [ref=f3e2064]:
+                        - link [ref=f3e2066] [cursor=pointer]:
+                          - /url: /Dell-Previously-Inspiron-Processor-Display/dp/B0FZKZTXSN/ref=sr_1_15?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-15
+                          - heading "Dell 15 (Previously Inspiron) Laptop, 14th Gen Intel Core i3/Core 3 100U Processor, 8GB DDR4, 512 SSD, 15.6\" FHD IPS 250 nit Display, Windows 11 Home, Microsoft Office Home 2024,Carbon Black, 1.63Kg" [level=2] [ref=f3e2067]
+                        - generic [ref=f3e2068]:
+                          - generic [ref=f3e2069]:
+                            - text: "4.1"
+                            - button "4.1 out of 5 stars, rating details" [ref=f3e2071] [cursor=pointer]:
+                              - generic [ref=f3e2073]: 4.1 out of 5 stars
+                            - link "445 ratings" [ref=f3e2075] [cursor=pointer]:
+                              - /url: /Dell-Previously-Inspiron-Processor-Display/dp/B0FZKZTXSN/ref=sr_1_15?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-15#customerReviews
+                              - text: (445)
+                          - generic [ref=f3e2076]: 100+ bought in past month
+                        - generic [ref=f3e2079]:
+                          - generic [ref=f3e2080]:
+                            - generic [ref=f3e2082]:
+                              - generic [ref=f3e2083]: Price, product page
+                              - 'link "₹57,990 M.R.P: ₹62,598 M.R.P: ₹62,598" [ref=f3e2084] [cursor=pointer]':
+                                - /url: /Dell-Previously-Inspiron-Processor-Display/dp/B0FZKZTXSN/ref=sr_1_15?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-15
+                                - generic [ref=f3e2085]:
+                                  - generic [ref=f3e2086]: ₹57,990
+                                  - generic [aria-hidden] [ref=f3e2087]: ₹57,990
+                                - generic [ref=f3e2088]: "M.R.P: ₹62,598"
+                                - generic [ref=f3e2089]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e2090]:
+                                    - generic [ref=f3e2091]: ₹62,598
+                                    - text: ₹62,598
+                              - text: (7% off)
+                            - generic [ref=f3e2095]:
+                              - generic [ref=f3e2096]: Save extra with No Cost EMI
+                              - generic [aria-hidden] [ref=f3e2097]: Save extra with No Cost EMI
+                          - generic [ref=f3e2100]:
+                            - generic [ref=f3e2101]: FREE delivery Mon, 21 Dec
+                            - generic [ref=f3e2103]: Or fastest delivery Tomorrow 8 am - 12 pm
+                          - generic [ref=f3e2105]: "Service: Device Setup"
+                          - generic [ref=f3e2120] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e2121]
+                            - generic [aria-hidden] [ref=f3e2122]: Add to cart
+                          - group "colours available" [ref=f3e2124]:
+                            - list [ref=f3e2125]:
+                              - generic [ref=f3e2126]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /Dell-Previously-Inspiron-Processor-Display/dp/B0FZKZTXSN/ref=cs_sr_dp_1?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-15
+                                    - generic [ref=f3e2127] [cursor=pointer]
+                              - generic [ref=f3e2129]:
+                                - listitem:
+                                  - link "Carbon Black":
+                                    - /url: /Dell-Previously-Inspiron-Processor-Display/dp/B0FFHG2VGJ/ref=cs_sr_dp_2?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-15
+                                    - generic [ref=f3e2130] [cursor=pointer]
+                              - generic [ref=f3e2132]:
+                                - listitem:
+                                  - link "Carbon Grey":
+                                    - /url: /Dell-Previously-Inspiron-Processor-Display/dp/B0FG2RJ9NC/ref=cs_sr_dp_3?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-15
+                                    - generic [ref=f3e2133] [cursor=pointer]
+                  - listitem [ref=f3e2137]:
+                    - generic [ref=f3e2143]:
+                      - link [aria-hidden] [ref=f3e2149] [cursor=pointer]:
+                        - /url: /Lenovo-14-Intel-Core-13420H/dp/B0HL4T3QXJ/ref=sr_1_16?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-16
+                      - generic [ref=f3e2154]:
+                        - link [ref=f3e2156] [cursor=pointer]:
+                          - /url: /Lenovo-14-Intel-Core-13420H/dp/B0HL4T3QXJ/ref=sr_1_16?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-16
+                          - heading "Lenovo 14 (2026) Intel Core i5 13th Gen 13420H - (16 GB DDR5/512 GB SSD/Intel UHD Graphics/Windows 11 Pro) Thin and Light Business Laptop/14.0\" FHD Display/Luna Grey/Copilot Key/1.4 kg/MS Office 2024" [level=2] [ref=f3e2157]
+                        - generic [ref=f3e2158]:
+                          - generic [ref=f3e2159]:
+                            - text: "4.4"
+                            - button "4.4 out of 5 stars, rating details" [ref=f3e2161] [cursor=pointer]:
+                              - generic [ref=f3e2163]: 4.4 out of 5 stars
+                            - link "4 ratings" [ref=f3e2165] [cursor=pointer]:
+                              - /url: /Lenovo-14-Intel-Core-13420H/dp/B0HL4T3QXJ/ref=sr_1_16?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-16#customerReviews
+                              - text: (4)
+                          - generic [ref=f3e2166]: 100+ bought in past month
+                        - generic [ref=f3e2169]:
+                          - generic [ref=f3e2170]:
+                            - generic [ref=f3e2172]:
+                              - generic [ref=f3e2173]: Price, product page
+                              - 'link "₹69,440 M.R.P: ₹1,45,899 M.R.P: ₹1,45,899" [ref=f3e2174] [cursor=pointer]':
+                                - /url: /Lenovo-14-Intel-Core-13420H/dp/B0HL4T3QXJ/ref=sr_1_16?crid=UTNM8TIC52V4&dib=eyJ2IjoiMSJ9.tgZeQqY_L6Yq-j5HjNfjn_occ5oA6gb8pqq8yKa5ClG4TrMrsLgXKxLKWu7hI6ATDtmm_6rKM-3P_-BsMxyzz7V8oIF80yK1Wd3GmYl--9RWVC8J_cNA1xjjb4Stpxh2DMe0y5beWKBTCN3vViJqmtRYRY6TLw-fsW2Tejg_dSH-Z0Q72VF3ZqQiXr3GzQ4rTDJHwCba5nKyuPVrW4bWBRCNG0v3jxlTT-BIofcg76Y.FAlgZNmvzGy9osD1lePVHY09cNwEE0RiZFaia0uWyIA&dib_tag=se&keywords=Laptop&qid=1797666619&sprefix=laptop%2Caps%2C262&sr=8-16
+                                - generic [ref=f3e2175]:
+                                  - generic [ref=f3e2176]: ₹69,440
+                                  - generic [aria-hidden] [ref=f3e2177]: ₹69,440
+                                - generic [ref=f3e2178]: "M.R.P: ₹1,45,899"
+                                - generic [ref=f3e2179]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f3e2180]:
+                                    - generic [ref=f3e2181]: ₹1,45,899
+                                    - text: ₹1,45,899
+                              - text: (52% off)
+                            - generic [ref=f3e2185]:
+                              - generic [ref=f3e2186]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f3e2187]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f3e2188]: FREE delivery Tue, 22 Dec
+                          - generic [ref=f3e2193]: "Service: Device Setup"
+                          - generic [ref=f3e2208] [cursor=pointer]:
+                            - button "Add to cart" [ref=f3e2209]
+                            - generic [aria-hidden] [ref=f3e2210]: Add to cart
+            - generic [ref=f3e2220]:
+              - link "Sponsored video; click to navigate to featured product page. HP OmniBook 5 ● Intel Core 5 Series 3 Processor 320 ● 8GB LPDDR5● 512GB SSD● 2K OLED ● Gorilla Glass 3 ● 14''/35.6cm ● Win11● Office24● Silver● 1.16kg● mh0017TU● GaN Charger ● 42hrs Battery ●AI Laptop" [ref=f3e2224] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk?p=eAFVjs9PgnAAxWeuMvplHGrjaFuHNhEQ0Wys8UVUsCARzXlhKAgsBYLvwHXg7_DY_9G69U90bN37G9rSar3T23ufvT2kk3v-XL5tofscRWqS2u_LdKc1KGTI-jFfvHNmgle-DpNFzfSMqgESylZ3KZrBaQav1XBitNED4xwnaG1BFXvoCbJtWtE99AN0ry-rAq-0ZHEkNDAJOV0XemQZ4cTRAyuc-DMDWvrYh9Cf62M4RXeMufHoe7jrYUfROC6u2OKKKGxani7KBQbJEPmnl4_l-2sDO1jP_jCHFEGQxAVBViiqwtAklRVltZ7lb_lzBb1sAI4PmmKxyqXgYSWbS0E3nrqOwv1XCuwUdFPAfRsby_O2sGhJ8YRz-WGs0iw1QDQHwiCql0pJkuC_30tmUAJE-6bclMoV7coIrSlbCxSgtDUYD88CUw9N3WX_kHUUzBwzZOEX1L9_jw&v=c1&r=https://www.amazon.in/dp/B0HM3FJ35T?aref=8pOBOHTtvX&pd_rd_i=B0HM3FJ35T&pf_rd_p=08151b05-d55c-46d5-8d3d-169dbffb31f2&pd_rd_wg=vMgPy&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_w=87MmA&pd_rd_r=8e2e0f15-8241-4f14-bb23-b5796fdb7fbd
+              - generic [ref=f3e2234]:
+                - link [aria-hidden] [ref=f3e2240] [cursor=pointer]:
+                  - /url: https://sponsored-ads.amazon.in/clk?p=eAFVjs9PgnAAxWeuMvplHGrjaFuHNhEQ0Wys8UVUsCARzXlhKAgsBYLvwHXg7_DY_9G69U90bN37G9rSar3T23ufvT2kk3v-XL5tofscRWqS2u_LdKc1KGTI-jFfvHNmgle-DpNFzfSMqgESylZ3KZrBaQav1XBitNED4xwnaG1BFXvoCbJtWtE99AN0ry-rAq-0ZHEkNDAJOV0XemQZ4cTRAyuc-DMDWvrYh9Cf62M4RXeMufHoe7jrYUfROC6u2OKKKGxani7KBQbJEPmnl4_l-2sDO1jP_jCHFEGQxAVBViiqwtAklRVltZ7lb_lzBb1sAI4PmmKxyqXgYSWbS0E3nrqOwv1XCuwUdFPAfRsby_O2sGhJ8YRz-WGs0iw1QDQHwiCql0pJkuC_30tmUAJE-6bclMoV7coIrSlbCxSgtDUYD88CUw9N3WX_kHUUzBwzZOEX1L9_jw&v=c1&r=https://www.amazon.in/HP-OmniBook-Processor-Office24%E2%97%8F-mh0017TU%E2%97%8F/dp/B0HM3FJ35T/ref=sxbs_sbv_search_btf?aref=8pOBOHTtvX&content-id=amzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2%3Aamzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2&crid=UTNM8TIC52V4&cv_ct_cx=Laptop&keywords=Laptop&pd_rd_i=B0HM3FJ35T&pd_rd_r=8e2e0f15-8241-4f14-bb23-b5796fdb7fbd&pd_rd_w=87MmA&pd_rd_wg=vMgPy&pf_rd_p=08151b05-d55c-46d5-8d3d-169dbffb31f2&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&qid=1797666619&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=laptop%2Caps%2C262&sr=1-1-c6261b0d-51ee-49e4-be21-2fbbc07beaa1
+                - generic [ref=f3e2245]:
+                  - generic [ref=f3e2246]:
+                    - generic [ref=f3e2247]: Sponsored
+                    - link [ref=f3e2251] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk?p=eAFVjs9PgnAAxWeuMvplHGrjaFuHNhEQ0Wys8UVUsCARzXlhKAgsBYLvwHXg7_DY_9G69U90bN37G9rSar3T23ufvT2kk3v-XL5tofscRWqS2u_LdKc1KGTI-jFfvHNmgle-DpNFzfSMqgESylZ3KZrBaQav1XBitNED4xwnaG1BFXvoCbJtWtE99AN0ry-rAq-0ZHEkNDAJOV0XemQZ4cTRAyuc-DMDWvrYh9Cf62M4RXeMufHoe7jrYUfROC6u2OKKKGxani7KBQbJEPmnl4_l-2sDO1jP_jCHFEGQxAVBViiqwtAklRVltZ7lb_lzBb1sAI4PmmKxyqXgYSWbS0E3nrqOwv1XCuwUdFPAfRsby_O2sGhJ8YRz-WGs0iw1QDQHwiCql0pJkuC_30tmUAJE-6bclMoV7coIrSlbCxSgtDUYD88CUw9N3WX_kHUUzBwzZOEX1L9_jw&v=c1&r=https://www.amazon.in/HP-OmniBook-Processor-Office24%E2%97%8F-mh0017TU%E2%97%8F/dp/B0HM3FJ35T/ref=sxbs_sbv_search_btf?aref=8pOBOHTtvX&content-id=amzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2%3Aamzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2&crid=UTNM8TIC52V4&cv_ct_cx=Laptop&keywords=Laptop&pd_rd_i=B0HM3FJ35T&pd_rd_r=8e2e0f15-8241-4f14-bb23-b5796fdb7fbd&pd_rd_w=87MmA&pd_rd_wg=vMgPy&pf_rd_p=08151b05-d55c-46d5-8d3d-169dbffb31f2&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&qid=1797666619&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=laptop%2Caps%2C262&sr=1-1-c6261b0d-51ee-49e4-be21-2fbbc07beaa1
+                      - heading "HP OmniBook 5 ● Intel Core 5 Series 3 Processor 320 ● 8GB LPDDR5● 512GB SSD● 2K OLED ● Gorilla Glass 3 ● 14''/35.6cm ● Win11● Office24● Silver● 1.16kg● mh0017TU● GaN Charger ● 42hrs Battery ●AI Laptop" [level=2] [ref=f3e2252]
+                  - generic [ref=f3e2254]:
+                    - text: "3.0"
+                    - button "3.0 out of 5 stars, rating details" [ref=f3e2256] [cursor=pointer]:
+                      - generic [ref=f3e2258]: 3.0 out of 5 stars
+                    - link "6 ratings" [ref=f3e2260] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk?p=eAFVjs9PgnAAxWeuMvplHGrjaFuHNhEQ0Wys8UVUsCARzXlhKAgsBYLvwHXg7_DY_9G69U90bN37G9rSar3T23ufvT2kk3v-XL5tofscRWqS2u_LdKc1KGTI-jFfvHNmgle-DpNFzfSMqgESylZ3KZrBaQav1XBitNED4xwnaG1BFXvoCbJtWtE99AN0ry-rAq-0ZHEkNDAJOV0XemQZ4cTRAyuc-DMDWvrYh9Cf62M4RXeMufHoe7jrYUfROC6u2OKKKGxani7KBQbJEPmnl4_l-2sDO1jP_jCHFEGQxAVBViiqwtAklRVltZ7lb_lzBb1sAI4PmmKxyqXgYSWbS0E3nrqOwv1XCuwUdFPAfRsby_O2sGhJ8YRz-WGs0iw1QDQHwiCql0pJkuC_30tmUAJE-6bclMoV7coIrSlbCxSgtDUYD88CUw9N3WX_kHUUzBwzZOEX1L9_jw&v=c1&r=https://www.amazon.in/HP-OmniBook-Processor-Office24%E2%97%8F-mh0017TU%E2%97%8F/dp/B0HM3FJ35T/ref=sxbs_sbv_search_btf?aref=8pOBOHTtvX&content-id=amzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2%3Aamzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2&crid=UTNM8TIC52V4&cv_ct_cx=Laptop&keywords=Laptop&pd_rd_i=B0HM3FJ35T&pd_rd_r=8e2e0f15-8241-4f14-bb23-b5796fdb7fbd&pd_rd_w=87MmA&pd_rd_wg=vMgPy&pf_rd_p=08151b05-d55c-46d5-8d3d-169dbffb31f2&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&qid=1797666619&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=laptop%2Caps%2C262&sr=1-1-c6261b0d-51ee-49e4-be21-2fbbc07beaa1#customerReviews
+                      - text: (6)
+                  - generic [ref=f3e2263]:
+                    - generic [ref=f3e2264]:
+                      - generic [ref=f3e2266]:
+                        - generic [ref=f3e2267]: Price, product page
+                        - 'link "₹1,04,749 M.R.P: ₹1,94,947 M.R.P: ₹1,94,947" [ref=f3e2268] [cursor=pointer]':
+                          - /url: https://sponsored-ads.amazon.in/clk?p=eAFVjs9PgnAAxWeuMvplHGrjaFuHNhEQ0Wys8UVUsCARzXlhKAgsBYLvwHXg7_DY_9G69U90bN37G9rSar3T23ufvT2kk3v-XL5tofscRWqS2u_LdKc1KGTI-jFfvHNmgle-DpNFzfSMqgESylZ3KZrBaQav1XBitNED4xwnaG1BFXvoCbJtWtE99AN0ry-rAq-0ZHEkNDAJOV0XemQZ4cTRAyuc-DMDWvrYh9Cf62M4RXeMufHoe7jrYUfROC6u2OKKKGxani7KBQbJEPmnl4_l-2sDO1jP_jCHFEGQxAVBViiqwtAklRVltZ7lb_lzBb1sAI4PmmKxyqXgYSWbS0E3nrqOwv1XCuwUdFPAfRsby_O2sGhJ8YRz-WGs0iw1QDQHwiCql0pJkuC_30tmUAJE-6bclMoV7coIrSlbCxSgtDUYD88CUw9N3WX_kHUUzBwzZOEX1L9_jw&v=c1&r=https://www.amazon.in/HP-OmniBook-Processor-Office24%E2%97%8F-mh0017TU%E2%97%8F/dp/B0HM3FJ35T/ref=sxbs_sbv_search_btf?aref=8pOBOHTtvX&content-id=amzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2%3Aamzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2&crid=UTNM8TIC52V4&cv_ct_cx=Laptop&keywords=Laptop&pd_rd_i=B0HM3FJ35T&pd_rd_r=8e2e0f15-8241-4f14-bb23-b5796fdb7fbd&pd_rd_w=87MmA&pd_rd_wg=vMgPy&pf_rd_p=08151b05-d55c-46d5-8d3d-169dbffb31f2&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&qid=1797666619&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=laptop%2Caps%2C262&sr=1-1-c6261b0d-51ee-49e4-be21-2fbbc07beaa1
+                          - generic [ref=f3e2269]:
+                            - generic [ref=f3e2270]: ₹1,04,749
+                            - generic [aria-hidden] [ref=f3e2271]: ₹1,04,749
+                          - generic [ref=f3e2272]: "M.R.P: ₹1,94,947"
+                          - generic [ref=f3e2273]:
+                            - text: "M.R.P:"
+                            - generic [ref=f3e2274]:
+                              - generic [ref=f3e2275]: ₹1,94,947
+                              - text: ₹1,94,947
+                        - text: (46% off)
+                      - generic [ref=f3e2279]:
+                        - generic [ref=f3e2280]: Up to 5% back with Amazon Pay ICICI card
+                        - generic [aria-hidden] [ref=f3e2281]: Up to 5% back with Amazon Pay ICI...
+                    - generic [ref=f3e2282]:
+                      - generic [ref=f3e2283]: FREE delivery Thu, 24 Dec
+                      - generic "Only 2 left in stock." [ref=f3e2288]
+            - generic [ref=f3e2294]:
+              - generic "Related searches in Laptop" [ref=f3e2295]:
+                - heading "Related searches" [level=2] [ref=f3e2298]
+              - list [ref=f3e2300]:
+                - generic [ref=f3e2301]:
+                  - listitem [ref=f3e2302]:
+                    - link "laptop hp" [ref=f3e2304] [cursor=pointer]:
+                      - /url: /s?k=laptop+hp&ref=rsl_sug_0_0&pd_rd_w=0TuMN&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=vMgPy&pd_rd_r=8e2e0f15-8241-4f14-bb23-b5796fdb7fbd&qid=1797666619
+                  - listitem [ref=f3e2310]:
+                    - link "hp laptops" [ref=f3e2312] [cursor=pointer]:
+                      - /url: /s?k=hp+laptops&ref=rsl_sug_0_3&pd_rd_w=0TuMN&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=vMgPy&pd_rd_r=8e2e0f15-8241-4f14-bb23-b5796fdb7fbd&qid=1797666619
+                - generic [ref=f3e2318]:
+                  - listitem [ref=f3e2319]:
+                    - link "macbook" [ref=f3e2321] [cursor=pointer]:
+                      - /url: /s?k=macbook&ref=rsl_sug_0_1&pd_rd_w=0TuMN&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=vMgPy&pd_rd_r=8e2e0f15-8241-4f14-bb23-b5796fdb7fbd&qid=1797666619
+                  - listitem [ref=f3e2327]:
+                    - link "laptops under 20000" [ref=f3e2329] [cursor=pointer]:
+                      - /url: /s?k=laptops+under+20000&ref=rsl_sug_0_4&pd_rd_w=0TuMN&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=vMgPy&pd_rd_r=8e2e0f15-8241-4f14-bb23-b5796fdb7fbd&qid=1797666619
+                - generic [ref=f3e2335]:
+                  - listitem [ref=f3e2336]:
+                    - link "laptop dell" [ref=f3e2338] [cursor=pointer]:
+                      - /url: /s?k=laptop+dell&ref=rsl_sug_0_2&pd_rd_w=0TuMN&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=vMgPy&pd_rd_r=8e2e0f15-8241-4f14-bb23-b5796fdb7fbd&qid=1797666619
+                  - listitem [ref=f3e2344]:
+                    - link "laptop i5" [ref=f3e2346] [cursor=pointer]:
+                      - /url: /s?k=laptop+i5&ref=rsl_sug_0_5&pd_rd_w=0TuMN&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=vMgPy&pd_rd_r=8e2e0f15-8241-4f14-bb23-b5796fdb7fbd&qid=1797666619
+            - navigation "pagination" [ref=f3e2354]:
+              - list [ref=f3e2356]:
+                - listitem [ref=f3e2357]:
+                  - button "Previous" [disabled] [ref=f3e2359]
+                - listitem [ref=f3e2362]:
+                  - button "Page 1" [ref=f3e2364]: "1"
+                - listitem [ref=f3e2365]:
+                  - button "Go to page 2" [ref=f3e2367] [cursor=pointer]: "2"
+                - listitem [ref=f3e2368]:
+                  - button "Go to page 3" [ref=f3e2370] [cursor=pointer]: "3"
+                - listitem [aria-hidden] [ref=f3e2371]:
+                  - img [aria-hidden] [ref=f3e2374]: ...
+                - listitem [ref=f3e2376]:
+                  - button "20" [disabled] [ref=f3e2378]
+                - listitem [ref=f3e2379]:
+                  - button "Go to next page, page 2" [ref=f3e2381] [cursor=pointer]: Next
+            - generic [ref=f3e2387]:
+              - separator [aria-hidden] [ref=f3e2388]
+              - generic [ref=f3e2389]:
+                - heading "Brands related to your search" [ref=f3e2390]
+                - button "Leave feedback on Sponsored ad" [ref=f3e2395] [cursor=pointer]: Sponsored
+                - generic [ref=f3e2399]:
+                  - generic [ref=f3e2401]:
+                    - generic:
+                      - generic:
+                        - link [aria-hidden]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu01AQhtVWQAkgoiyKlGUksqg4yfElsV1kIduxE-fqOE4aurFO7BPHxbFdn9MkZZE9K7bsKvEarNjxCoh34AFYIZeLBP_qH838mpmv4B1_-v7h6_3SE4VlnK49nQ75XntWOWBOT5Y4DneuNSU3u6gl0Ub70tE6r89O4G43Y6N5b2DN-srgcr2j3dl2bD9i-WaNb9ZEsQYvDifq4ljRnY5um5PSs8IDH5M3NElLj6dDW9dG7aF5obfK7w4Kx3nHXdBl6SFao7dJXAvj8vMVQSDDXrJe49hHNExiQHC2CT0MCEaZtwILuqzcw7FrDk_Z9XVEQ7DIUOwDL8OIhhsMfm8EHsp8AlIUxhRnwEtiimPKFgeq5nLWpO-29EnPGVkVsXAAi19-fHv_-bZVLv5J54dwKYkqTzkIIRQFUZCYBuSa7JE5tM-ONEs7HZVetlRFSw0TCMpevfqlQNmr480yXI2Uf7VXg7063qvKnQnKRS3Qd-3uxlNCbb6xeZn9eFi4PVxRmpKzen273db-kqkTmmSY1FMU4DqrMbxmiAZo6aoIeFHTgag0FGAYjKFIKtR5QXp1F3AzvJQnqqtAQeA5yLOa1ncMvae2GacPFNhgRVZqsl1RNM_PTXMujafV1Hcz302jlZ_JtLoiyPUyN_RlWI1SF5EwJrIKJYfrMGx79kKFHWFgc_ZAyC1v8dZEYPLJq2uc3ch9lNIkzWsSJVT-n26V-KmLfDfIkutUzknzEApNnoENjq-GMkpJFeU_WH6wcAah2UE_AQwr3FI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300040076410534%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                        - link [ref=f3e2402] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu01AQhtVWQAkgoiyKlGUksqg4yfElsV1kIduxE-fqOE4aurFO7BPHxbFdn9MkZZE9K7bsKvEarNjxCoh34AFYIZeLBP_qH838mpmv4B1_-v7h6_3SE4VlnK49nQ75XntWOWBOT5Y4DneuNSU3u6gl0Ub70tE6r89O4G43Y6N5b2DN-srgcr2j3dl2bD9i-WaNb9ZEsQYvDifq4ljRnY5um5PSs8IDH5M3NElLj6dDW9dG7aF5obfK7w4Kx3nHXdBl6SFao7dJXAvj8vMVQSDDXrJe49hHNExiQHC2CT0MCEaZtwILuqzcw7FrDk_Z9XVEQ7DIUOwDL8OIhhsMfm8EHsp8AlIUxhRnwEtiimPKFgeq5nLWpO-29EnPGVkVsXAAi19-fHv_-bZVLv5J54dwKYkqTzkIIRQFUZCYBuSa7JE5tM-ONEs7HZVetlRFSw0TCMpevfqlQNmr480yXI2Uf7VXg7063qvKnQnKRS3Qd-3uxlNCbb6xeZn9eFi4PVxRmpKzen273db-kqkTmmSY1FMU4DqrMbxmiAZo6aoIeFHTgag0FGAYjKFIKtR5QXp1F3AzvJQnqqtAQeA5yLOa1ncMvae2GacPFNhgRVZqsl1RNM_PTXMujafV1Hcz302jlZ_JtLoiyPUyN_RlWI1SF5EwJrIKJYfrMGx79kKFHWFgc_ZAyC1v8dZEYPLJq2uc3ch9lNIkzWsSJVT-n26V-KmLfDfIkutUzknzEApNnoENjq-GMkpJFeU_WH6wcAah2UE_AQwr3FI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300040076410534%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                          - img "Dell - Peripheral" [ref=f3e2403]
+                        - generic [ref=f3e2405]:
+                          - generic [ref=f3e2406]:
+                            - link [aria-hidden] [ref=f3e2407] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu01AQhtVWQAkgoiyKlGUksqg4yfElsV1kIduxE-fqOE4aurFO7BPHxbFdn9MkZZE9K7bsKvEarNjxCoh34AFYIZeLBP_qH838mpmv4B1_-v7h6_3SE4VlnK49nQ75XntWOWBOT5Y4DneuNSU3u6gl0Ub70tE6r89O4G43Y6N5b2DN-srgcr2j3dl2bD9i-WaNb9ZEsQYvDifq4ljRnY5um5PSs8IDH5M3NElLj6dDW9dG7aF5obfK7w4Kx3nHXdBl6SFao7dJXAvj8vMVQSDDXrJe49hHNExiQHC2CT0MCEaZtwILuqzcw7FrDk_Z9XVEQ7DIUOwDL8OIhhsMfm8EHsp8AlIUxhRnwEtiimPKFgeq5nLWpO-29EnPGVkVsXAAi19-fHv_-bZVLv5J54dwKYkqTzkIIRQFUZCYBuSa7JE5tM-ONEs7HZVetlRFSw0TCMpevfqlQNmr480yXI2Uf7VXg7063qvKnQnKRS3Qd-3uxlNCbb6xeZn9eFi4PVxRmpKzen273db-kqkTmmSY1FMU4DqrMbxmiAZo6aoIeFHTgag0FGAYjKFIKtR5QXp1F3AzvJQnqqtAQeA5yLOa1ncMvae2GacPFNhgRVZqsl1RNM_PTXMujafV1Hcz302jlZ_JtLoiyPUyN_RlWI1SF5EwJrIKJYfrMGx79kKFHWFgc_ZAyC1v8dZEYPLJq2uc3ch9lNIkzWsSJVT-n26V-KmLfDfIkutUzknzEApNnoENjq-GMkpJFeU_WH6wcAah2UE_AQwr3FI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300040076410534%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                            - link [ref=f3e2408] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu01AQhtVWQAkgoiyKlGUksqg4yfElsV1kIduxE-fqOE4aurFO7BPHxbFdn9MkZZE9K7bsKvEarNjxCoh34AFYIZeLBP_qH838mpmv4B1_-v7h6_3SE4VlnK49nQ75XntWOWBOT5Y4DneuNSU3u6gl0Ub70tE6r89O4G43Y6N5b2DN-srgcr2j3dl2bD9i-WaNb9ZEsQYvDifq4ljRnY5um5PSs8IDH5M3NElLj6dDW9dG7aF5obfK7w4Kx3nHXdBl6SFao7dJXAvj8vMVQSDDXrJe49hHNExiQHC2CT0MCEaZtwILuqzcw7FrDk_Z9XVEQ7DIUOwDL8OIhhsMfm8EHsp8AlIUxhRnwEtiimPKFgeq5nLWpO-29EnPGVkVsXAAi19-fHv_-bZVLv5J54dwKYkqTzkIIRQFUZCYBuSa7JE5tM-ONEs7HZVetlRFSw0TCMpevfqlQNmr480yXI2Uf7VXg7063qvKnQnKRS3Qd-3uxlNCbb6xeZn9eFi4PVxRmpKzen273db-kqkTmmSY1FMU4DqrMbxmiAZo6aoIeFHTgag0FGAYjKFIKtR5QXp1F3AzvJQnqqtAQeA5yLOa1ncMvae2GacPFNhgRVZqsl1RNM_PTXMujafV1Hcz302jlZ_JtLoiyPUyN_RlWI1SF5EwJrIKJYfrMGx79kKFHWFgc_ZAyC1v8dZEYPLJq2uc3ch9lNIkzWsSJVT-n26V-KmLfDfIkutUzknzEApNnoENjq-GMkpJFeU_WH6wcAah2UE_AQwr3FI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300040076410534%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                              - img "Dell - Peripheral" [ref=f3e2410]
+                          - generic [ref=f3e2411]:
+                            - link [aria-hidden] [ref=f3e2412] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu01AQhtVWQAkgoiyKlGUksqg4yfElsV1kIduxE-fqOE4aurFO7BPHxbFdn9MkZZE9K7bsKvEarNjxCoh34AFYIZeLBP_qH838mpmv4B1_-v7h6_3SE4VlnK49nQ75XntWOWBOT5Y4DneuNSU3u6gl0Ub70tE6r89O4G43Y6N5b2DN-srgcr2j3dl2bD9i-WaNb9ZEsQYvDifq4ljRnY5um5PSs8IDH5M3NElLj6dDW9dG7aF5obfK7w4Kx3nHXdBl6SFao7dJXAvj8vMVQSDDXrJe49hHNExiQHC2CT0MCEaZtwILuqzcw7FrDk_Z9XVEQ7DIUOwDL8OIhhsMfm8EHsp8AlIUxhRnwEtiimPKFgeq5nLWpO-29EnPGVkVsXAAi19-fHv_-bZVLv5J54dwKYkqTzkIIRQFUZCYBuSa7JE5tM-ONEs7HZVetlRFSw0TCMpevfqlQNmr480yXI2Uf7VXg7063qvKnQnKRS3Qd-3uxlNCbb6xeZn9eFi4PVxRmpKzen273db-kqkTmmSY1FMU4DqrMbxmiAZo6aoIeFHTgag0FGAYjKFIKtR5QXp1F3AzvJQnqqtAQeA5yLOa1ncMvae2GacPFNhgRVZqsl1RNM_PTXMujafV1Hcz302jlZ_JtLoiyPUyN_RlWI1SF5EwJrIKJYfrMGx79kKFHWFgc_ZAyC1v8dZEYPLJq2uc3ch9lNIkzWsSJVT-n26V-KmLfDfIkutUzknzEApNnoENjq-GMkpJFeU_WH6wcAah2UE_AQwr3FI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300040076410534%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                            - link "Dell Multi Device Wireless Keyboard & Mouse Combo" [ref=f3e2413] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu01AQhtVWQAkgoiyKlGUksqg4yfElsV1kIduxE-fqOE4aurFO7BPHxbFdn9MkZZE9K7bsKvEarNjxCoh34AFYIZeLBP_qH838mpmv4B1_-v7h6_3SE4VlnK49nQ75XntWOWBOT5Y4DneuNSU3u6gl0Ub70tE6r89O4G43Y6N5b2DN-srgcr2j3dl2bD9i-WaNb9ZEsQYvDifq4ljRnY5um5PSs8IDH5M3NElLj6dDW9dG7aF5obfK7w4Kx3nHXdBl6SFao7dJXAvj8vMVQSDDXrJe49hHNExiQHC2CT0MCEaZtwILuqzcw7FrDk_Z9XVEQ7DIUOwDL8OIhhsMfm8EHsp8AlIUxhRnwEtiimPKFgeq5nLWpO-29EnPGVkVsXAAi19-fHv_-bZVLv5J54dwKYkqTzkIIRQFUZCYBuSa7JE5tM-ONEs7HZVetlRFSw0TCMpevfqlQNmr480yXI2Uf7VXg7063qvKnQnKRS3Qd-3uxlNCbb6xeZn9eFi4PVxRmpKzen273db-kqkTmmSY1FMU4DqrMbxmiAZo6aoIeFHTgag0FGAYjKFIKtR5QXp1F3AzvJQnqqtAQeA5yLOa1ncMvae2GacPFNhgRVZqsl1RNM_PTXMujafV1Hcz302jlZ_JtLoiyPUyN_RlWI1SF5EwJrIKJYfrMGx79kKFHWFgc_ZAyC1v8dZEYPLJq2uc3ch9lNIkzWsSJVT-n26V-KmLfDfIkutUzknzEApNnoENjq-GMkpJFeU_WH6wcAah2UE_AQwr3FI&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F2C14CF8F-DEB8-48CE-8A5A-FF1FA9B0E479%3Fstore_ref%3DSB_A07743042CCLTFEKBG1TL-A05282962J88IWWIIX9QU%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB09T3H12GV%2CB0H7MR3RM7%2CB0H4P4PS71%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300040076410534%26i%3Daps%26aref%3DPdgbTMiIHa&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                  - generic [ref=f3e2418]:
+                    - generic:
+                      - generic:
+                        - link [aria-hidden]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVyK-GiKIsiZRmJLComscf3Igt5bCfNpU5iJ6XtxprYk8Qlsd2ZSdKyyJ43YIGQ2CDxAmx4AtaseAmeAaVcJPhX39E5v845fyHa-_Lj7fe7pUcWFIdtfzTy5E7zpLIjHuxPSJpchf0Ru76aOwZXmhdD--jscP_4etxfXmQeRYEKV1319DJ5ma39B1BWa7Ja0_WacL4boPGe5Q6PXL8VlJ4U7sWEveJZXno48nzX7jW91rnrlN_sFPa2nXDMJ6X7eIFfZ2ktSctPZwwDSqJssSBpjHmSpYARukoiAhjBNJqBMZ9U7pA0bHkHcLGc8wSMKU5jEFGCebIi4PdGEGEaM5DjJOWEgihLOUk5LB4jO5T6QTd03KAz7PUrWmFHLH7-9O3ju6-3y8U_7u0hUs7mlcdQEERd01XDEBRDh7dann94y-7bB73ScwdZdt5oAc3aoMtfmlobNFhNklnP-lcbNN2gwQZZNzAtF-2pe9VsryIrsU9XvmzCD7uF97szznN2WK-v1-va32DqjGeUsHqOp6SuarojGCICkqZYQNYMG6CGoYKGqtiao1rI1uCLG0NIycQMUGgJimEYkiB1FandMJzO-cC1gSWIqmxAXTKcsxOkBK7Xg6iaxyGNw3w-i6nJqzOGw4iGSWwK1XkeYpakzETCUfO00Wgi6dkNngQDw99ip-1B2YfbycsloddmF-c8y7c1m2fc_D_cKovzEMfhlGbL3ISCICsKVBRBhIZeTUycsyrevtBL7ElsjTQW_AQKa9uH&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F678D091B-375A-479C-BF96-F65C7D6ABC72%3Fstore_ref%3DSB_A05999303L53JF9DKZQEC-A016492839DYVB5SENO2B%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HGXFFGB3%2CB0HGXVSQ9R%2CB0HKJN24R2%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20045525501298%26i%3Daps%26aref%3DOiCfdAU7sS&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                        - link [ref=f3e2419] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVyK-GiKIsiZRmJLComscf3Igt5bCfNpU5iJ6XtxprYk8Qlsd2ZSdKyyJ43YIGQ2CDxAmx4AtaseAmeAaVcJPhX39E5v845fyHa-_Lj7fe7pUcWFIdtfzTy5E7zpLIjHuxPSJpchf0Ru76aOwZXmhdD--jscP_4etxfXmQeRYEKV1319DJ5ma39B1BWa7Ja0_WacL4boPGe5Q6PXL8VlJ4U7sWEveJZXno48nzX7jW91rnrlN_sFPa2nXDMJ6X7eIFfZ2ktSctPZwwDSqJssSBpjHmSpYARukoiAhjBNJqBMZ9U7pA0bHkHcLGc8wSMKU5jEFGCebIi4PdGEGEaM5DjJOWEgihLOUk5LB4jO5T6QTd03KAz7PUrWmFHLH7-9O3ju6-3y8U_7u0hUs7mlcdQEERd01XDEBRDh7dann94y-7bB73ScwdZdt5oAc3aoMtfmlobNFhNklnP-lcbNN2gwQZZNzAtF-2pe9VsryIrsU9XvmzCD7uF97szznN2WK-v1-va32DqjGeUsHqOp6SuarojGCICkqZYQNYMG6CGoYKGqtiao1rI1uCLG0NIycQMUGgJimEYkiB1FandMJzO-cC1gSWIqmxAXTKcsxOkBK7Xg6iaxyGNw3w-i6nJqzOGw4iGSWwK1XkeYpakzETCUfO00Wgi6dkNngQDw99ip-1B2YfbycsloddmF-c8y7c1m2fc_D_cKovzEMfhlGbL3ISCICsKVBRBhIZeTUycsyrevtBL7ElsjTQW_AQKa9uH&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F678D091B-375A-479C-BF96-F65C7D6ABC72%3Fstore_ref%3DSB_A05999303L53JF9DKZQEC-A016492839DYVB5SENO2B%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HGXFFGB3%2CB0HGXVSQ9R%2CB0HKJN24R2%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20045525501298%26i%3Daps%26aref%3DOiCfdAU7sS&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                          - img "Lenovo" [ref=f3e2420]
+                        - generic [ref=f3e2422]:
+                          - generic [ref=f3e2423]:
+                            - link [aria-hidden] [ref=f3e2424] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVyK-GiKIsiZRmJLComscf3Igt5bCfNpU5iJ6XtxprYk8Qlsd2ZSdKyyJ43YIGQ2CDxAmx4AtaseAmeAaVcJPhX39E5v845fyHa-_Lj7fe7pUcWFIdtfzTy5E7zpLIjHuxPSJpchf0Ru76aOwZXmhdD--jscP_4etxfXmQeRYEKV1319DJ5ma39B1BWa7Ja0_WacL4boPGe5Q6PXL8VlJ4U7sWEveJZXno48nzX7jW91rnrlN_sFPa2nXDMJ6X7eIFfZ2ktSctPZwwDSqJssSBpjHmSpYARukoiAhjBNJqBMZ9U7pA0bHkHcLGc8wSMKU5jEFGCebIi4PdGEGEaM5DjJOWEgihLOUk5LB4jO5T6QTd03KAz7PUrWmFHLH7-9O3ju6-3y8U_7u0hUs7mlcdQEERd01XDEBRDh7dann94y-7bB73ScwdZdt5oAc3aoMtfmlobNFhNklnP-lcbNN2gwQZZNzAtF-2pe9VsryIrsU9XvmzCD7uF97szznN2WK-v1-va32DqjGeUsHqOp6SuarojGCICkqZYQNYMG6CGoYKGqtiao1rI1uCLG0NIycQMUGgJimEYkiB1FandMJzO-cC1gSWIqmxAXTKcsxOkBK7Xg6iaxyGNw3w-i6nJqzOGw4iGSWwK1XkeYpakzETCUfO00Wgi6dkNngQDw99ip-1B2YfbycsloddmF-c8y7c1m2fc_D_cKovzEMfhlGbL3ISCICsKVBRBhIZeTUycsyrevtBL7ElsjTQW_AQKa9uH&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F678D091B-375A-479C-BF96-F65C7D6ABC72%3Fstore_ref%3DSB_A05999303L53JF9DKZQEC-A016492839DYVB5SENO2B%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HGXFFGB3%2CB0HGXVSQ9R%2CB0HKJN24R2%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20045525501298%26i%3Daps%26aref%3DOiCfdAU7sS&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                            - link [ref=f3e2425] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVyK-GiKIsiZRmJLComscf3Igt5bCfNpU5iJ6XtxprYk8Qlsd2ZSdKyyJ43YIGQ2CDxAmx4AtaseAmeAaVcJPhX39E5v845fyHa-_Lj7fe7pUcWFIdtfzTy5E7zpLIjHuxPSJpchf0Ru76aOwZXmhdD--jscP_4etxfXmQeRYEKV1319DJ5ma39B1BWa7Ja0_WacL4boPGe5Q6PXL8VlJ4U7sWEveJZXno48nzX7jW91rnrlN_sFPa2nXDMJ6X7eIFfZ2ktSctPZwwDSqJssSBpjHmSpYARukoiAhjBNJqBMZ9U7pA0bHkHcLGc8wSMKU5jEFGCebIi4PdGEGEaM5DjJOWEgihLOUk5LB4jO5T6QTd03KAz7PUrWmFHLH7-9O3ju6-3y8U_7u0hUs7mlcdQEERd01XDEBRDh7dann94y-7bB73ScwdZdt5oAc3aoMtfmlobNFhNklnP-lcbNN2gwQZZNzAtF-2pe9VsryIrsU9XvmzCD7uF97szznN2WK-v1-va32DqjGeUsHqOp6SuarojGCICkqZYQNYMG6CGoYKGqtiao1rI1uCLG0NIycQMUGgJimEYkiB1FandMJzO-cC1gSWIqmxAXTKcsxOkBK7Xg6iaxyGNw3w-i6nJqzOGw4iGSWwK1XkeYpakzETCUfO00Wgi6dkNngQDw99ip-1B2YfbycsloddmF-c8y7c1m2fc_D_cKovzEMfhlGbL3ISCICsKVBRBhIZeTUycsyrevtBL7ElsjTQW_AQKa9uH&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F678D091B-375A-479C-BF96-F65C7D6ABC72%3Fstore_ref%3DSB_A05999303L53JF9DKZQEC-A016492839DYVB5SENO2B%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HGXFFGB3%2CB0HGXVSQ9R%2CB0HKJN24R2%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20045525501298%26i%3Daps%26aref%3DOiCfdAU7sS&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                              - img "Lenovo" [ref=f3e2427]
+                          - generic [ref=f3e2428]:
+                            - link [aria-hidden] [ref=f3e2429] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVyK-GiKIsiZRmJLComscf3Igt5bCfNpU5iJ6XtxprYk8Qlsd2ZSdKyyJ43YIGQ2CDxAmx4AtaseAmeAaVcJPhX39E5v845fyHa-_Lj7fe7pUcWFIdtfzTy5E7zpLIjHuxPSJpchf0Ru76aOwZXmhdD--jscP_4etxfXmQeRYEKV1319DJ5ma39B1BWa7Ja0_WacL4boPGe5Q6PXL8VlJ4U7sWEveJZXno48nzX7jW91rnrlN_sFPa2nXDMJ6X7eIFfZ2ktSctPZwwDSqJssSBpjHmSpYARukoiAhjBNJqBMZ9U7pA0bHkHcLGc8wSMKU5jEFGCebIi4PdGEGEaM5DjJOWEgihLOUk5LB4jO5T6QTd03KAz7PUrWmFHLH7-9O3ju6-3y8U_7u0hUs7mlcdQEERd01XDEBRDh7dann94y-7bB73ScwdZdt5oAc3aoMtfmlobNFhNklnP-lcbNN2gwQZZNzAtF-2pe9VsryIrsU9XvmzCD7uF97szznN2WK-v1-va32DqjGeUsHqOp6SuarojGCICkqZYQNYMG6CGoYKGqtiao1rI1uCLG0NIycQMUGgJimEYkiB1FandMJzO-cC1gSWIqmxAXTKcsxOkBK7Xg6iaxyGNw3w-i6nJqzOGw4iGSWwK1XkeYpakzETCUfO00Wgi6dkNngQDw99ip-1B2YfbycsloddmF-c8y7c1m2fc_D_cKovzEMfhlGbL3ISCICsKVBRBhIZeTUycsyrevtBL7ElsjTQW_AQKa9uH&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F678D091B-375A-479C-BF96-F65C7D6ABC72%3Fstore_ref%3DSB_A05999303L53JF9DKZQEC-A016492839DYVB5SENO2B%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HGXFFGB3%2CB0HGXVSQ9R%2CB0HKJN24R2%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20045525501298%26i%3Daps%26aref%3DOiCfdAU7sS&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                            - link "AI experiences with Intel® on Lenovo Laptops" [ref=f3e2430] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVyK-GiKIsiZRmJLComscf3Igt5bCfNpU5iJ6XtxprYk8Qlsd2ZSdKyyJ43YIGQ2CDxAmx4AtaseAmeAaVcJPhX39E5v845fyHa-_Lj7fe7pUcWFIdtfzTy5E7zpLIjHuxPSJpchf0Ru76aOwZXmhdD--jscP_4etxfXmQeRYEKV1319DJ5ma39B1BWa7Ja0_WacL4boPGe5Q6PXL8VlJ4U7sWEveJZXno48nzX7jW91rnrlN_sFPa2nXDMJ6X7eIFfZ2ktSctPZwwDSqJssSBpjHmSpYARukoiAhjBNJqBMZ9U7pA0bHkHcLGc8wSMKU5jEFGCebIi4PdGEGEaM5DjJOWEgihLOUk5LB4jO5T6QTd03KAz7PUrWmFHLH7-9O3ju6-3y8U_7u0hUs7mlcdQEERd01XDEBRDh7dann94y-7bB73ScwdZdt5oAc3aoMtfmlobNFhNklnP-lcbNN2gwQZZNzAtF-2pe9VsryIrsU9XvmzCD7uF97szznN2WK-v1-va32DqjGeUsHqOp6SuarojGCICkqZYQNYMG6CGoYKGqtiao1rI1uCLG0NIycQMUGgJimEYkiB1FandMJzO-cC1gSWIqmxAXTKcsxOkBK7Xg6iaxyGNw3w-i6nJqzOGw4iGSWwK1XkeYpakzETCUfO00Wgi6dkNngQDw99ip-1B2YfbycsloddmF-c8y7c1m2fc_D_cKovzEMfhlGbL3ISCICsKVBRBhIZeTUycsyrevtBL7ElsjTQW_AQKa9uH&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F678D091B-375A-479C-BF96-F65C7D6ABC72%3Fstore_ref%3DSB_A05999303L53JF9DKZQEC-A016492839DYVB5SENO2B%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HGXFFGB3%2CB0HGXVSQ9R%2CB0HKJN24R2%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20045525501298%26i%3Daps%26aref%3DOiCfdAU7sS&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                  - generic [ref=f3e2435]:
+                    - generic:
+                      - generic:
+                        - link [aria-hidden]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVWQAkgoiyKlGUksqg6ydjja5GFPE6aa53USXrJxprYE8eQ2O7MNE27yBrWbNghIfEArFmx5wV4CZ4BpVwk-Ffn6Jxf5z9fLtj98uP99_uFJ7YsDdveaOQqncZpaUva35vSJF75_RG_Wc1rplAbr4ZO8-Jw7zYKKHKl9uXYNeGKuJXo1jk68R7JilZRtIphVOB4e4Anu3Z92Kx7rUHhWe5BSPlrkWaFxyPXqzu9htsa12vFt1u53c3En4hp4SFZkNs0qcRJ8fmME8BokC4WNAmJiNMEcMqWcUABp4QFMzAR09I9mvgtd19eXM1FDCaMJCEIGCUiXlLw-yIICAs5yEicCMpAkCaCJkLOH2PHR_1B16_VB51hr18yclty_tvnr-_efKoV83_cmyAo4_PSUwQhlDRFV6FuIKTJOy3XO9xx-s5-r_Cihm0nO2oB3V7jy1-K7DU-WU7jWc_-V2scrfHJGtt3RVTMO1F91WgvAzt2zpeeYskft3MftmdCZPywWr2-vq78JVPlImWUVzMS0aqu1UzzSJGBLDkaUDTkAFO3JYBt2bSR5JiqCl_eGXxGp9YA-zZUFKjoCPVGRt8ca51RX20BGyJdNxQNeWfnp16nO7YHF41yFvos9LP5LGSWKM848QPmx6EFy_PMJzxOuIWhaeimiY_lAwxNve2i5pl2gCFWleEZ6jY3m5dXlN1YXZKJNNv0fJ4K63-6ZR5mPgn9iKVXmbUhrSEV6pIkI6SUY4tkvEw2P1x0JsupyibHzZ-l1dr6&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F76D99F42-21C6-463C-97A1-BA29A31C9550%3Fstore_ref%3DSB_A04404733OU8P9Z6KUP5I-A03778463RWXVRKLZASYG%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB098799BM2%2CB097JN3HW6%2CB0B54TW3LH%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300063507112334%26i%3Daps%26aref%3DYKbvf5rbMH&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                        - link [ref=f3e2436] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVWQAkgoiyKlGUksqg6ydjja5GFPE6aa53USXrJxprYE8eQ2O7MNE27yBrWbNghIfEArFmx5wV4CZ4BpVwk-Ffn6Jxf5z9fLtj98uP99_uFJ7YsDdveaOQqncZpaUva35vSJF75_RG_Wc1rplAbr4ZO8-Jw7zYKKHKl9uXYNeGKuJXo1jk68R7JilZRtIphVOB4e4Anu3Z92Kx7rUHhWe5BSPlrkWaFxyPXqzu9htsa12vFt1u53c3En4hp4SFZkNs0qcRJ8fmME8BokC4WNAmJiNMEcMqWcUABp4QFMzAR09I9mvgtd19eXM1FDCaMJCEIGCUiXlLw-yIICAs5yEicCMpAkCaCJkLOH2PHR_1B16_VB51hr18yclty_tvnr-_efKoV83_cmyAo4_PSUwQhlDRFV6FuIKTJOy3XO9xx-s5-r_Cihm0nO2oB3V7jy1-K7DU-WU7jWc_-V2scrfHJGtt3RVTMO1F91WgvAzt2zpeeYskft3MftmdCZPywWr2-vq78JVPlImWUVzMS0aqu1UzzSJGBLDkaUDTkAFO3JYBt2bSR5JiqCl_eGXxGp9YA-zZUFKjoCPVGRt8ca51RX20BGyJdNxQNeWfnp16nO7YHF41yFvos9LP5LGSWKM848QPmx6EFy_PMJzxOuIWhaeimiY_lAwxNve2i5pl2gCFWleEZ6jY3m5dXlN1YXZKJNNv0fJ4K63-6ZR5mPgn9iKVXmbUhrSEV6pIkI6SUY4tkvEw2P1x0JsupyibHzZ-l1dr6&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F76D99F42-21C6-463C-97A1-BA29A31C9550%3Fstore_ref%3DSB_A04404733OU8P9Z6KUP5I-A03778463RWXVRKLZASYG%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB098799BM2%2CB097JN3HW6%2CB0B54TW3LH%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300063507112334%26i%3Daps%26aref%3DYKbvf5rbMH&ref_=sbx_be_s_3psl_mbd_mb2_ls&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                          - img "Laptrix" [ref=f3e2437]
+                        - generic [ref=f3e2439]:
+                          - generic [ref=f3e2440]:
+                            - link [aria-hidden] [ref=f3e2441] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVWQAkgoiyKlGUksqg6ydjja5GFPE6aa53USXrJxprYE8eQ2O7MNE27yBrWbNghIfEArFmx5wV4CZ4BpVwk-Ffn6Jxf5z9fLtj98uP99_uFJ7YsDdveaOQqncZpaUva35vSJF75_RG_Wc1rplAbr4ZO8-Jw7zYKKHKl9uXYNeGKuJXo1jk68R7JilZRtIphVOB4e4Anu3Z92Kx7rUHhWe5BSPlrkWaFxyPXqzu9htsa12vFt1u53c3En4hp4SFZkNs0qcRJ8fmME8BokC4WNAmJiNMEcMqWcUABp4QFMzAR09I9mvgtd19eXM1FDCaMJCEIGCUiXlLw-yIICAs5yEicCMpAkCaCJkLOH2PHR_1B16_VB51hr18yclty_tvnr-_efKoV83_cmyAo4_PSUwQhlDRFV6FuIKTJOy3XO9xx-s5-r_Cihm0nO2oB3V7jy1-K7DU-WU7jWc_-V2scrfHJGtt3RVTMO1F91WgvAzt2zpeeYskft3MftmdCZPywWr2-vq78JVPlImWUVzMS0aqu1UzzSJGBLDkaUDTkAFO3JYBt2bSR5JiqCl_eGXxGp9YA-zZUFKjoCPVGRt8ca51RX20BGyJdNxQNeWfnp16nO7YHF41yFvos9LP5LGSWKM848QPmx6EFy_PMJzxOuIWhaeimiY_lAwxNve2i5pl2gCFWleEZ6jY3m5dXlN1YXZKJNNv0fJ4K63-6ZR5mPgn9iKVXmbUhrSEV6pIkI6SUY4tkvEw2P1x0JsupyibHzZ-l1dr6&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F76D99F42-21C6-463C-97A1-BA29A31C9550%3Fstore_ref%3DSB_A04404733OU8P9Z6KUP5I-A03778463RWXVRKLZASYG%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB098799BM2%2CB097JN3HW6%2CB0B54TW3LH%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300063507112334%26i%3Daps%26aref%3DYKbvf5rbMH&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                            - link [ref=f3e2442] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVWQAkgoiyKlGUksqg6ydjja5GFPE6aa53USXrJxprYE8eQ2O7MNE27yBrWbNghIfEArFmx5wV4CZ4BpVwk-Ffn6Jxf5z9fLtj98uP99_uFJ7YsDdveaOQqncZpaUva35vSJF75_RG_Wc1rplAbr4ZO8-Jw7zYKKHKl9uXYNeGKuJXo1jk68R7JilZRtIphVOB4e4Anu3Z92Kx7rUHhWe5BSPlrkWaFxyPXqzu9htsa12vFt1u53c3En4hp4SFZkNs0qcRJ8fmME8BokC4WNAmJiNMEcMqWcUABp4QFMzAR09I9mvgtd19eXM1FDCaMJCEIGCUiXlLw-yIICAs5yEicCMpAkCaCJkLOH2PHR_1B16_VB51hr18yclty_tvnr-_efKoV83_cmyAo4_PSUwQhlDRFV6FuIKTJOy3XO9xx-s5-r_Cihm0nO2oB3V7jy1-K7DU-WU7jWc_-V2scrfHJGtt3RVTMO1F91WgvAzt2zpeeYskft3MftmdCZPywWr2-vq78JVPlImWUVzMS0aqu1UzzSJGBLDkaUDTkAFO3JYBt2bSR5JiqCl_eGXxGp9YA-zZUFKjoCPVGRt8ca51RX20BGyJdNxQNeWfnp16nO7YHF41yFvos9LP5LGSWKM848QPmx6EFy_PMJzxOuIWhaeimiY_lAwxNve2i5pl2gCFWleEZ6jY3m5dXlN1YXZKJNNv0fJ4K63-6ZR5mPgn9iKVXmbUhrSEV6pIkI6SUY4tkvEw2P1x0JsupyibHzZ-l1dr6&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F76D99F42-21C6-463C-97A1-BA29A31C9550%3Fstore_ref%3DSB_A04404733OU8P9Z6KUP5I-A03778463RWXVRKLZASYG%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB098799BM2%2CB097JN3HW6%2CB0B54TW3LH%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300063507112334%26i%3Daps%26aref%3DYKbvf5rbMH&ref_=sbx_be_s_3psl_mbd_mb2_logo&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                              - img "Laptrix" [ref=f3e2444]
+                          - generic [ref=f3e2445]:
+                            - link [aria-hidden] [ref=f3e2446] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVWQAkgoiyKlGUksqg6ydjja5GFPE6aa53USXrJxprYE8eQ2O7MNE27yBrWbNghIfEArFmx5wV4CZ4BpVwk-Ffn6Jxf5z9fLtj98uP99_uFJ7YsDdveaOQqncZpaUva35vSJF75_RG_Wc1rplAbr4ZO8-Jw7zYKKHKl9uXYNeGKuJXo1jk68R7JilZRtIphVOB4e4Anu3Z92Kx7rUHhWe5BSPlrkWaFxyPXqzu9htsa12vFt1u53c3En4hp4SFZkNs0qcRJ8fmME8BokC4WNAmJiNMEcMqWcUABp4QFMzAR09I9mvgtd19eXM1FDCaMJCEIGCUiXlLw-yIICAs5yEicCMpAkCaCJkLOH2PHR_1B16_VB51hr18yclty_tvnr-_efKoV83_cmyAo4_PSUwQhlDRFV6FuIKTJOy3XO9xx-s5-r_Cihm0nO2oB3V7jy1-K7DU-WU7jWc_-V2scrfHJGtt3RVTMO1F91WgvAzt2zpeeYskft3MftmdCZPywWr2-vq78JVPlImWUVzMS0aqu1UzzSJGBLDkaUDTkAFO3JYBt2bSR5JiqCl_eGXxGp9YA-zZUFKjoCPVGRt8ca51RX20BGyJdNxQNeWfnp16nO7YHF41yFvos9LP5LGSWKM848QPmx6EFy_PMJzxOuIWhaeimiY_lAwxNve2i5pl2gCFWleEZ6jY3m5dXlN1YXZKJNNv0fJ4K63-6ZR5mPgn9iKVXmbUhrSEV6pIkI6SUY4tkvEw2P1x0JsupyibHzZ-l1dr6&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F76D99F42-21C6-463C-97A1-BA29A31C9550%3Fstore_ref%3DSB_A04404733OU8P9Z6KUP5I-A03778463RWXVRKLZASYG%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB098799BM2%2CB097JN3HW6%2CB0B54TW3LH%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300063507112334%26i%3Daps%26aref%3DYKbvf5rbMH&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+                            - link "WISTAR Laptop Accessories" [ref=f3e2447] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtu00AUhtVWQAkgoiyKlGUksqg6ydjja5GFPE6aa53USXrJxprYE8eQ2O7MNE27yBrWbNghIfEArFmx5wV4CZ4BpVwk-Ffn6Jxf5z9fLtj98uP99_uFJ7YsDdveaOQqncZpaUva35vSJF75_RG_Wc1rplAbr4ZO8-Jw7zYKKHKl9uXYNeGKuJXo1jk68R7JilZRtIphVOB4e4Anu3Z92Kx7rUHhWe5BSPlrkWaFxyPXqzu9htsa12vFt1u53c3En4hp4SFZkNs0qcRJ8fmME8BokC4WNAmJiNMEcMqWcUABp4QFMzAR09I9mvgtd19eXM1FDCaMJCEIGCUiXlLw-yIICAs5yEicCMpAkCaCJkLOH2PHR_1B16_VB51hr18yclty_tvnr-_efKoV83_cmyAo4_PSUwQhlDRFV6FuIKTJOy3XO9xx-s5-r_Cihm0nO2oB3V7jy1-K7DU-WU7jWc_-V2scrfHJGtt3RVTMO1F91WgvAzt2zpeeYskft3MftmdCZPywWr2-vq78JVPlImWUVzMS0aqu1UzzSJGBLDkaUDTkAFO3JYBt2bSR5JiqCl_eGXxGp9YA-zZUFKjoCPVGRt8ca51RX20BGyJdNxQNeWfnp16nO7YHF41yFvos9LP5LGSWKM848QPmx6EFy_PMJzxOuIWhaeimiY_lAwxNve2i5pl2gCFWleEZ6jY3m5dXlN1YXZKJNNv0fJ4K63-6ZR5mPgn9iKVXmbUhrSEV6pIkI6SUY4tkvEw2P1x0JsupyibHzZ-l1dr6&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F76D99F42-21C6-463C-97A1-BA29A31C9550%3Fstore_ref%3DSB_A04404733OU8P9Z6KUP5I-A03778463RWXVRKLZASYG%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB098799BM2%2CB097JN3HW6%2CB0B54TW3LH%26lp_query%3DLaptop%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300063507112334%26i%3Daps%26aref%3DYKbvf5rbMH&ref_=sbx_be_s_3psl_mbd_mb2_hl&pd_rd_w=TyojP&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=Z1RYFFHT6ZSVH4SVF52A&pd_rd_wg=pvpLK&pd_rd_r=621164be-080e-462a-90ca-50799f684fd1
+            - generic [ref=f3e2456]:
+              - heading "Need help?" [level=2] [ref=f3e2459]
+              - generic [ref=f3e2460]:
+                - link "Visit the help section" [ref=f3e2461] [cursor=pointer]:
+                  - /url: /gp/help/customer/display.html?nodeId=201889520
+                - text: or
+                - link "contact us" [ref=f3e2462] [cursor=pointer]:
+                  - /url: /gp/help/customer/contact-us
+          - link "Go back to filtering menu" [ref=f3e2463] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForFilterOptions"
+        - dialog "Filters" [ref=f3e2464]:
+          - generic [ref=f3e2465]:
+            - link "Skip to main search results" [ref=f3e2466] [cursor=pointer]:
+              - /url: "#s-skipLinkTargetForMainSearchResults"
+            - generic [ref=f3e2472]:
+              - group [ref=f3e2473]:
+                - heading "Popular Shopping Ideas" [level=2] [ref=f3e2474]
+                - list [ref=f3e2475]:
+                  - listitem [ref=f3e2476]:
+                    - link "Under 30000" [ref=f3e2478] [cursor=pointer]:
+                      - /url: /s?k=laptop+under+30000&ref=sr_nr_p_rag_integrated_qb_0
+                  - listitem [ref=f3e2479]:
+                    - link "Refurbished" [ref=f3e2481] [cursor=pointer]:
+                      - /url: /s?k=refurbished+laptop&ref=sr_nr_p_rag_integrated_qb_1
+                  - listitem [ref=f3e2482]:
+                    - link "Core I5" [ref=f3e2484] [cursor=pointer]:
+                      - /url: /s?k=core+i5+laptop&ref=sr_nr_p_rag_integrated_qb_2
+                  - listitem [ref=f3e2485]:
+                    - link "Dell I7" [ref=f3e2487] [cursor=pointer]:
+                      - /url: /s?k=dell+laptop+i7&ref=sr_nr_p_rag_integrated_qb_3
+                  - listitem [ref=f3e2488]:
+                    - button "See more" [ref=f3e2491] [cursor=pointer]
+              - separator [aria-hidden] [ref=f3e2493]
+              - group [ref=f3e2494]:
+                - heading "Delivery Day" [level=2] [ref=f3e2495]
+                - list "Delivery Day" [ref=f3e2496]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2497]:
+                    - link "Apply the filter Get It by Tomorrow to narrow results" [ref=f3e2499] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_90%3A6741118031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=6741116031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_90_1&ds=v1%3AEInY%2BVN5AehZNLQ4I%2FPBWzAyX6090qsK333Ourr%2BhL4
+                      - checkbox [aria-hidden] [ref=f3e2502]
+                      - text: Get It by Tomorrow
+                  - listitem "Popular Shopping Ideas" [ref=f3e2504]:
+                    - link "Apply the filter Get It in 2 Days to narrow results" [ref=f3e2506] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_90%3A20912642031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=6741116031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_90_2&ds=v1%3AUyIt4jhNGLDg%2FfAmvjTz9dPGvY%2FfeLcTzYMzsUiclc4
+                      - checkbox [aria-hidden] [ref=f3e2509]
+                      - text: Get It in 2 Days
+                - heading "Eligible for Free Delivery" [level=2] [ref=f3e2511]
+                - list "Eligible for Free Delivery" [ref=f3e2512]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2513]:
+                    - link "Apply the filter Free Shipping to narrow results" [ref=f3e2515] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=205563694031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AtUXbrDWicHBXqmRT3UFJ1bDeSz%2BuH5tKu4wvsC5tBfw
+                      - checkbox [aria-hidden] [ref=f3e2518]
+                      - text: Free Shipping
+                      - generic [ref=f3e2520]: Get FREE Shipping on eligible orders shipped by Amazon
+              - group [ref=f3e2521]:
+                - heading "Brands" [level=2] [ref=f3e2522]
+                - list "Brands" [ref=f3e2523]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2524]:
+                    - link "Apply the filter HP to narrow results" [ref=f3e2526] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_123%3A308445&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=91049095031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_123_1&ds=v1%3A%2Be4e0JJnquNd7gCbHlG%2FwXwQ8%2B6mAi4SFT7g6E%2FYwIM
+                      - checkbox [aria-hidden] [ref=f3e2529]
+                      - text: HP
+                  - listitem "Popular Shopping Ideas" [ref=f3e2531]:
+                    - link "Apply the filter Dell to narrow results" [ref=f3e2533] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_123%3A241862&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=91049095031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_123_2&ds=v1%3Ae5iaYEgHkTJrunieQ%2B1VEeYCTtcEKE%2BK5eAP%2B5gNcNw
+                      - checkbox [aria-hidden] [ref=f3e2536]
+                      - text: Dell
+                  - listitem "Popular Shopping Ideas" [ref=f3e2538]:
+                    - link "Apply the filter Lenovo to narrow results" [ref=f3e2540] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_123%3A391242&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=91049095031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_123_3&ds=v1%3ACgUX19ok6w4X77%2BgfQTeyzJj%2FSqmFtQwKAc88EbjNBI
+                      - checkbox [aria-hidden] [ref=f3e2543]
+                      - text: Lenovo
+                  - listitem "Popular Shopping Ideas" [ref=f3e2545]:
+                    - link "Apply the filter ASUS to narrow results" [ref=f3e2547] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_123%3A219979&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=91049095031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_123_4&ds=v1%3AaV3SZeTkor5LH%2Ffc%2B29dLu%2FvGdFbjKE9q%2FYQsN58eM0
+                      - checkbox [aria-hidden] [ref=f3e2550]
+                      - text: ASUS
+                  - listitem "Popular Shopping Ideas" [ref=f3e2552]:
+                    - link "Apply the filter Apple to narrow results" [ref=f3e2554] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_123%3A110955&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=91049095031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_123_5&ds=v1%3AN11qdfQvpp8ZGcvX%2FqM6rPWQK9o2LjetqlFLB6Uz1SA
+                      - checkbox [aria-hidden] [ref=f3e2557]
+                      - text: Apple
+                  - listitem "Popular Shopping Ideas" [ref=f3e2559]:
+                    - link "Apply the filter Acer to narrow results" [ref=f3e2561] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_123%3A247341&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=91049095031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_123_6&ds=v1%3AB7y0DTa%2BbFHGZb53Qt%2BRvgOiv11c0kr5jyh8YO%2BSOKM
+                      - checkbox [aria-hidden] [ref=f3e2564]
+                      - text: Acer
+                  - listitem "Popular Shopping Ideas" [ref=f3e2566]:
+                    - link "Apply the filter Samsung to narrow results" [ref=f3e2568] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_123%3A46655&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=91049095031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_123_7&ds=v1%3A4jnaxjHOLXGwQscUzDCCWDG78U3Jwff3diDW3nLAhsI
+                      - checkbox [aria-hidden] [ref=f3e2571]
+                      - text: Samsung
+                  - listitem [ref=f3e2573]:
+                    - button "See more, Brands" [ref=f3e2576] [cursor=pointer]: See more
+              - group [ref=f3e2578]:
+                - heading "Customer Reviews" [level=2] [ref=f3e2579]
+                - list "Customer Reviews" [ref=f3e2580]:
+                  - listitem [ref=f3e2581]:
+                    - link "Apply the filter 4 Stars & Up to narrow results" [ref=f3e2584] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_72%3A1318476031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1318475031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_72_1&ds=v1%3A9ABAj0pslYr0SyAbWuxjgan5yzKyMo0W3WqLIbTrJkY
+                      - generic [ref=f3e2585]: 4 Stars
+                      - text: "& Up"
+              - group [ref=f3e2587]:
+                - heading "Screen Size" [level=2] [ref=f3e2588]
+                - list "Screen Size" [ref=f3e2589]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2590]:
+                    - link "Apply the filter Up to 34 cm to narrow results" [ref=f3e2592] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_feature_two_browse-bin%3A212642714031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=212642710031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_feature_two_browse-bin_1&ds=v1%3AV0mq%2FGt2dkei6aqtYCkot2fXfFZDVSB6mnDkZSyVTCw
+                      - checkbox [aria-hidden] [ref=f3e2595]
+                      - text: Up to 34 cm
+                  - listitem "Popular Shopping Ideas" [ref=f3e2597]:
+                    - link "Apply the filter 35 to 39 cm to narrow results" [ref=f3e2599] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_feature_two_browse-bin%3A212642716031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=212642710031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_feature_two_browse-bin_2&ds=v1%3ARcaVqyjMktL3XQHFlfx2QlzaTJAt%2FmC%2B8paHQsoIxqo
+                      - checkbox [aria-hidden] [ref=f3e2602]
+                      - text: 35 to 39 cm
+                  - listitem "Popular Shopping Ideas" [ref=f3e2604]:
+                    - link "Apply the filter 40 cm & above to narrow results" [ref=f3e2606] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_feature_two_browse-bin%3A212642717031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=212642710031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_feature_two_browse-bin_3&ds=v1%3ANkC47NCn53fMSPEnVW4JV9OwX7ZWFDUSaG04sfGcRF8
+                      - checkbox [aria-hidden] [ref=f3e2609]
+                      - text: 40 cm & above
+              - group [ref=f3e2611]:
+                - heading "RAM Size" [level=2] [ref=f3e2612]
+                - list "RAM Size" [ref=f3e2613]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2614]:
+                    - link "Apply the filter 64 GB to narrow results" [ref=f3e2616] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119721111%3A27399072031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27399067031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119721111_1&ds=v1%3A4mirNruHwka9dYD6AfzaY56WK9xAtg6YfeoBaPGibnw
+                      - checkbox [aria-hidden] [ref=f3e2619]
+                      - text: 64 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2621]:
+                    - link "Apply the filter 32 GB to narrow results" [ref=f3e2623] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119721111%3A27399073031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27399067031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119721111_2&ds=v1%3A5%2F2bYSzQEfmCsFGDWssx%2F7dcMccaVLOQxWg7uQAl1v0
+                      - checkbox [aria-hidden] [ref=f3e2626]
+                      - text: 32 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2628]:
+                    - link "Apply the filter 16 GB to narrow results" [ref=f3e2630] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119721111%3A27399069031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27399067031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119721111_3&ds=v1%3AJGqHeZi80reM%2FfW%2BRhntPB8BIz0LKC5bvtN5lKHurmc
+                      - checkbox [aria-hidden] [ref=f3e2633]
+                      - text: 16 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2635]:
+                    - link "Apply the filter 8 GB to narrow results" [ref=f3e2637] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119721111%3A27399070031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27399067031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119721111_4&ds=v1%3A6N6E2eOwbFRnIv8m%2FSUo8%2FpZqAKecDCY2Ad6R6xfvn4
+                      - checkbox [aria-hidden] [ref=f3e2640]
+                      - text: 8 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2642]:
+                    - link "Apply the filter 4 GB to narrow results" [ref=f3e2644] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119721111%3A27399071031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27399067031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119721111_5&ds=v1%3AXxr7%2F73S%2B5NWKz30GKeK6oj8d%2Fko66HRj%2Fw8gPcO0Lc
+                      - checkbox [aria-hidden] [ref=f3e2647]
+                      - text: 4 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2649]:
+                    - link "Apply the filter 2 GB to narrow results" [ref=f3e2651] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119721111%3A27399068031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27399067031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119721111_6&ds=v1%3AVyUdOe1rqoN9cYn9nZd9nH%2Fzrtv%2Bg6HtTaUZN4pWhr8
+                      - checkbox [aria-hidden] [ref=f3e2654]
+                      - text: 2 GB
+              - group [ref=f3e2656]:
+                - heading "Discount" [level=2] [ref=f3e2657]
+                - list "Discount" [ref=f3e2658]:
+                  - listitem [ref=f3e2659]:
+                    - link "10% Off or more" [ref=f3e2661] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_pct-off-with-tax%3A2665399031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=2665398031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3AzBX0GWDiLqd1V%2BXxIdp5OupY0xqMNYS0dqMhU912Kss
+                  - listitem [ref=f3e2662]:
+                    - link "25% Off or more" [ref=f3e2664] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_pct-off-with-tax%3A2665400031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=2665398031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_pct-off-with-tax_2&ds=v1%3AZXfczU24AKZlOQmWapwDBpcv48ifb1eJ4e%2Fi6pcj4sY
+                  - listitem [ref=f3e2665]:
+                    - link "35% Off or more" [ref=f3e2667] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_pct-off-with-tax%3A2665402031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=2665398031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_pct-off-with-tax_3&ds=v1%3AnddJPr%2Bw5MMfn68e2XITK7enKJMh4ZOZAqYLTw0wLoY
+                  - listitem [ref=f3e2668]:
+                    - link "50% Off or more" [ref=f3e2670] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_pct-off-with-tax%3A2665401031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=2665398031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_pct-off-with-tax_4&ds=v1%3AWBPve5IZFvprVxsDFZ7myLL2B7EmDVCOmv9FYc%2F6TJ8
+                  - listitem [ref=f3e2671]:
+                    - link "60% Off or more" [ref=f3e2673] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_pct-off-with-tax%3A27060456031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=2665398031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_pct-off-with-tax_5&ds=v1%3ADFNqgss8my4LCKJx6yWWjlsNtm7jT4GHZSCnhNSu%2FzY
+                  - listitem [ref=f3e2674]:
+                    - link "70% Off or more" [ref=f3e2676] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_pct-off-with-tax%3A27060457031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=2665398031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_pct-off-with-tax_6&ds=v1%3ADVx0cP09nR8Z7WK3e2Ee1kjwCYh%2F5N4jnpbjl7uPQh0
+              - group [ref=f3e2677]:
+                - heading "Computers & Accessories Brands" [level=2] [ref=f3e2678]
+                - list "Computers & Accessories Brands" [ref=f3e2679]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2680]:
+                    - link "Apply the filter Top Brands to narrow results" [ref=f3e2682] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=30678571031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3A4HBXqQJj0aElhIYa%2F%2FphVhcLMEwgYdkdMYfCudXqlxc
+                      - checkbox [aria-hidden] [ref=f3e2685]
+                      - text: Top Brands
+              - group [ref=f3e2687]:
+                - generic [ref=f3e2688]:
+                  - generic [ref=f3e2689]: Price
+                  - generic [ref=f3e2692]:
+                    - generic [ref=f3e2693]:
+                      - generic [ref=f3e2694]: ₹295
+                      - generic [aria-hidden] [ref=f3e2695]: –
+                      - generic [ref=f3e2696]: ₹490,700+
+                    - generic [ref=f3e2699]:
+                      - generic:
+                        - slider "Minimum price": "0"
+                      - generic [ref=f3e2700]:
+                        - slider "Maximum price": "189"
+                - list [ref=f3e2701]:
+                  - listitem [ref=f3e2702]:
+                    - link "Up to ₹40,000" [ref=f3e2704] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_36%3A-4000000&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=7252027031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_36_1&ds=v1%3Ag4T9X5k7%2FscvbMbTseBV7oUicj19hQhSjEsE9Yg5lOw
+                  - listitem [ref=f3e2705]:
+                    - link "₹40,000 - ₹80,000" [ref=f3e2707] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_36%3A4000000-8000000&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=7252027031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_36_2&ds=v1%3AnrE6rllWqYem90aNs9PbEZDi8LgwrB0gxVdp5ABwwy4
+                  - listitem [ref=f3e2708]:
+                    - link "₹80,000 - ₹145,000" [ref=f3e2710] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_36%3A8000000-14500000&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=7252027031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_36_3&ds=v1%3A7VqwCwGd2knYTfb%2FBNItE9sRjrL4leVD1rYhnbVwZTQ
+                  - listitem [ref=f3e2711]:
+                    - link "₹145,000 - ₹240,000" [ref=f3e2713] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_36%3A14500000-24000000&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=7252027031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_36_4&ds=v1%3AEcGlL6bNwUEf3DCgNx891zjz9Jy%2FlhIhraPQMWPSLe0
+                  - listitem [ref=f3e2714]:
+                    - link "Over ₹240,000" [ref=f3e2716] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_36%3A24000000-&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=7252027031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_36_5&ds=v1%3A0c6akYH7FH5CYu0GGJ8zB9WimjRfCwkarty6p3FTt8M
+                - heading "Deals & Discounts" [level=2] [ref=f3e2717]
+                - list "Deals & Discounts" [ref=f3e2718]:
+                  - listitem [ref=f3e2719]:
+                    - link "All Discounts" [ref=f3e2721] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_deal_type%3A26921226031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=26921223031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_deal_type_1&ds=v1%3AK2g2IwdCsHAkGXeVeX87HCRRjTVxO0TfhrY1gcTWg8U
+                  - listitem [ref=f3e2722]:
+                    - link "Buy More, Save More" [ref=f3e2724] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_deal_type%3A210770213031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=26921223031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_deal_type_2&ds=v1%3AXT49F%2BmVeYRXXzfgzGReLl5x9OqHXGBid0lBbKUevBU
+                  - listitem [ref=f3e2725]:
+                    - link "Today's Deals" [ref=f3e2727] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_deal_type%3A26921224031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=26921223031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_deal_type_3&ds=v1%3AKFmCsJjBNdchpI5HLrYEMuIYy75I5wFeDLD7F0qJwoY
+              - group [ref=f3e2728]:
+                - heading "Connectivity" [level=2] [ref=f3e2729]
+                - list "Connectivity" [ref=f3e2730]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2731]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=f3e2733] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003127918111%3A60046729031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27390962031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003127918111_1&ds=v1%3AkG3SAzaM0YhGamTErbUf%2BZZ4w0JEpk0cTroCHinD%2BBo
+                      - checkbox [aria-hidden] [ref=f3e2736]
+                      - text: Wi-Fi
+                  - listitem "Popular Shopping Ideas" [ref=f3e2738]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=f3e2740] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003127918111%3A56611008031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27390962031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003127918111_2&ds=v1%3AinMeq0qjnyYQPJNOPpGCaSxReE34hIhx8UGBySphXGg
+                      - checkbox [aria-hidden] [ref=f3e2743]
+                      - text: Bluetooth
+                  - listitem "Popular Shopping Ideas" [ref=f3e2745]:
+                    - link "Apply the filter USB to narrow results" [ref=f3e2747] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003127918111%3A27390965031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27390962031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003127918111_3&ds=v1%3Ar7OEZ%2Fc5R%2FE%2F9Ex%2FgwamzW%2BSVrc6bf1rzhlA8ZxyHyw
+                      - checkbox [aria-hidden] [ref=f3e2750]
+                      - text: USB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2752]:
+                    - link "Apply the filter Ethernet to narrow results" [ref=f3e2754] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003127918111%3A27390963031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27390962031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003127918111_4&ds=v1%3AlPBiA7Hn9HMPgyf34WfmhkovArZlY%2Bmgj7cnXGxf39A
+                      - checkbox [aria-hidden] [ref=f3e2757]
+                      - text: Ethernet
+                  - listitem "Popular Shopping Ideas" [ref=f3e2759]:
+                    - link "Apply the filter HDMI to narrow results" [ref=f3e2761] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003127918111%3A27390964031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27390962031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003127918111_5&ds=v1%3AgbSxGHNuRxANcEJ5QWeAd3JR%2FTE0tyjUMmPV9Q%2Bt3mk
+                      - checkbox [aria-hidden] [ref=f3e2764]
+                      - text: HDMI
+              - group [ref=f3e2766]:
+                - heading "Pay On Delivery" [level=2] [ref=f3e2767]
+                - list "Pay On Delivery" [ref=f3e2768]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2769]:
+                    - link "Apply the filter Eligible for Pay On Delivery to narrow results" [ref=f3e2771] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_is_cod_eligible%3A4931671031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=4931670031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3Aq7%2FVPfeWUoJncxb5CiGRW1%2FYhNaAurrn8qVDFsr4ifA
+                      - checkbox [aria-hidden] [ref=f3e2774]
+                      - text: Eligible for Pay On Delivery
+              - group [ref=f3e2776]:
+                - heading "Item Condition" [level=2] [ref=f3e2777]
+                - list "Item Condition" [ref=f3e2778]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2779]:
+                    - link "Apply the filter New to narrow results" [ref=f3e2781] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_condition-type%3A8609960031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=8609959031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_condition-type_1&ds=v1%3AdTEZnLa%2Bys%2FZtZNYb5E5xcFa%2FczLdaSH8AB6%2BGMc5Lw
+                      - checkbox [aria-hidden] [ref=f3e2784]
+                      - text: New
+              - group [ref=f3e2786]:
+                - heading "Display Type" [level=2] [ref=f3e2787]
+                - list "Display Type" [ref=f3e2788]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2789]:
+                    - link "Apply the filter LCD to narrow results" [ref=f3e2791] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003210526111%3A27969052031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27969049031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003210526111_1&ds=v1%3AuMRkYpaGEf8XMcJSFrSnkHcqDiUHo6afvj6bBNv82uQ
+                      - checkbox [aria-hidden] [ref=f3e2794]
+                      - text: LCD
+                  - listitem "Popular Shopping Ideas" [ref=f3e2796]:
+                    - link "Apply the filter LED to narrow results" [ref=f3e2798] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003210526111%3A27969054031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27969049031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003210526111_2&ds=v1%3Ahpq9XCoJDRLbGuaYKtSSj%2BpBxLLT9WPtxqDaBhhdDOc
+                      - checkbox [aria-hidden] [ref=f3e2801]
+                      - text: LED
+                  - listitem "Popular Shopping Ideas" [ref=f3e2803]:
+                    - link "Apply the filter OLED to narrow results" [ref=f3e2805] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003210526111%3A27969053031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27969049031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003210526111_3&ds=v1%3AwQmLjs2TFQy2sCMm36X24kF5ZHJPHIsWBNEeCmAGbVw
+                      - checkbox [aria-hidden] [ref=f3e2808]
+                      - text: OLED
+              - group [ref=f3e2810]:
+                - heading "Cellular Technology" [level=2] [ref=f3e2811]
+                - list "Cellular Technology" [ref=f3e2812]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2813]:
+                    - link "Apply the filter 4G to narrow results" [ref=f3e2815] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101016791036111%3A210762178031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=210762176031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101016791036111_1&ds=v1%3A4FHUFKQKJqjc5P9jX3Vijy7Znr8q0sedg176lr9Chrk
+                      - checkbox [aria-hidden] [ref=f3e2818]
+                      - text: 4G
+                  - listitem "Popular Shopping Ideas" [ref=f3e2820]:
+                    - link "Apply the filter 5G to narrow results" [ref=f3e2822] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101016791036111%3A210762177031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=210762176031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101016791036111_2&ds=v1%3A8Cr9047pHjCvFEHtVUm3Ru1b0EVmcFzvV0j6JeOgPeg
+                      - checkbox [aria-hidden] [ref=f3e2825]
+                      - text: 5G
+              - group [ref=f3e2827]:
+                - heading "HDD Size" [level=2] [ref=f3e2828]
+                - list "HDD Size" [ref=f3e2829]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2830]:
+                    - link "Apply the filter Up to 159 GB to narrow results" [ref=f3e2832] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_pattern_browse-bin%3A1464443031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1464442031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_pattern_browse-bin_1&ds=v1%3A5B4K%2BiXP1hGM50lcPIFKXkYlMDRVpdc3mOnflk2%2FONo
+                      - checkbox [aria-hidden] [ref=f3e2835]
+                      - text: Up to 159 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2837]:
+                    - generic [ref=f3e2838]:
+                      - checkbox [disabled] [aria-hidden] [ref=f3e2841]
+                      - text: 160 - 249 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2843]:
+                    - link "Apply the filter 250 - 499 GB to narrow results" [ref=f3e2845] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_pattern_browse-bin%3A1464445031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1464442031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_pattern_browse-bin_3&ds=v1%3AQ5KIZVXjrx%2BCmdl8PbkQaratU326uQUxUaTHR%2F6vMQo
+                      - checkbox [aria-hidden] [ref=f3e2848]
+                      - text: 250 - 499 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2850]:
+                    - link "Apply the filter 500 - 999 GB to narrow results" [ref=f3e2852] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_pattern_browse-bin%3A1464446031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1464442031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_pattern_browse-bin_4&ds=v1%3AlV04KviidQA32sf6p73dtj5Q2hkkfmKoUFPS0PWd1PA
+                      - checkbox [aria-hidden] [ref=f3e2855]
+                      - text: 500 - 999 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e2857]:
+                    - link "Apply the filter 1 TB & above to narrow results" [ref=f3e2859] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_pattern_browse-bin%3A8609969031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1464442031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_pattern_browse-bin_5&ds=v1%3A0%2Bp55NkURxlG7yWLB4DgxRzM8S5FlgYYa0EN4BE2Kpg
+                      - checkbox [aria-hidden] [ref=f3e2862]
+                      - text: 1 TB & above
+              - group [ref=f3e2864]:
+                - heading "Availability" [level=2] [ref=f3e2865]
+                - list "Availability" [ref=f3e2866]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2867]:
+                    - link "Apply the filter Include Out of Stock to narrow results" [ref=f3e2869] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_availability%3A1318485031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1318483031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_availability_2&ds=v1%3AKBydSyXQArlZfq2WqoWIRPI2CZ0eDquZzAFnCCCrSWY
+                      - checkbox [aria-hidden] [ref=f3e2872]
+                      - text: Include Out of Stock
+              - group [ref=f3e2874]:
+                - heading "Operating System" [level=2] [ref=f3e2875]
+                - list "Operating System" [ref=f3e2876]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2877]:
+                    - link "Apply the filter Windows 11 Home to narrow results" [ref=f3e2879] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1004198069091%3A27413118031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1464447031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1004198069091_1&ds=v1%3AfDPZy%2FXesgn05g7F2qnhm4HyOXiT73836xesheHwoMo
+                      - checkbox [aria-hidden] [ref=f3e2882]
+                      - text: Windows 11 Home
+                  - listitem "Popular Shopping Ideas" [ref=f3e2884]:
+                    - link "Apply the filter Windows 11 Pro to narrow results" [ref=f3e2886] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1004198069091%3A27413117031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1464447031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1004198069091_2&ds=v1%3AJDR3%2BHpYN%2F%2FYdue%2FURzAixhQFTCgqig%2Bcywvnop%2B7dc
+                      - checkbox [aria-hidden] [ref=f3e2889]
+                      - text: Windows 11 Pro
+                  - listitem "Popular Shopping Ideas" [ref=f3e2891]:
+                    - link "Apply the filter Chrome to narrow results" [ref=f3e2893] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1004198069091%3A2646411031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1464447031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1004198069091_3&ds=v1%3AoMzX0SVijl7asWssnF%2B14G8ltSsOVbKnrAAnFx0%2BxiY
+                      - checkbox [aria-hidden] [ref=f3e2896]
+                      - text: Chrome
+                  - listitem "Popular Shopping Ideas" [ref=f3e2898]:
+                    - link "Apply the filter Windows 10 Pro to narrow results" [ref=f3e2900] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1004198069091%3A27413122031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1464447031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1004198069091_4&ds=v1%3AmHAdM4xUpZhxlyhnlaOPD1uiFV2%2FwTP0Q5D6R3iMdLc
+                      - checkbox [aria-hidden] [ref=f3e2903]
+                      - text: Windows 10 Pro
+                  - listitem "Popular Shopping Ideas" [ref=f3e2905]:
+                    - link "Apply the filter Mac OS to narrow results" [ref=f3e2907] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1004198069091%3A1464491031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1464447031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1004198069091_5&ds=v1%3AOjT1f1ie74VZV8MfZe9FO3Bjz4zM869CcQJ307N3GlQ
+                      - checkbox [aria-hidden] [ref=f3e2910]
+                      - text: Mac OS
+                  - listitem "Popular Shopping Ideas" [ref=f3e2912]:
+                    - link "Apply the filter DOS to narrow results" [ref=f3e2914] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1004198069091%3A1464493031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1464447031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1004198069091_6&ds=v1%3A7fztWktOkADUhXRoFaR2umYtQlUvUnhfiPLM9E%2FW1Y8
+                      - checkbox [aria-hidden] [ref=f3e2917]
+                      - text: DOS
+              - group [ref=f3e2919]:
+                - heading "Seller" [level=2] [ref=f3e2920]
+                - list "Seller" [ref=f3e2921]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2922]:
+                    - link "Apply the filter Clicktech Retail Private Ltd to narrow results" [ref=f3e2924] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_6%3AAJ6SIZC8YQDZX&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1318474031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_6_1&ds=v1%3AlwFJmlCoVhoQnfugZ7dH6V4lD4iIORlLYsKQ%2F%2B90S7s
+                      - checkbox [aria-hidden] [ref=f3e2927]
+                      - text: Clicktech Retail Private Ltd
+                  - listitem "Popular Shopping Ideas" [ref=f3e2929]:
+                    - link "Apply the filter RST Digital to narrow results" [ref=f3e2931] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_6%3AA3R5PBH2DYJ6PH&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1318474031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_6_2&ds=v1%3AWHhsqKw6zENhv3JzNJ2%2F%2BalT2CVLIFVkLeMRJLupMLY
+                      - checkbox [aria-hidden] [ref=f3e2934]
+                      - text: RST Digital
+                  - listitem [ref=f3e2936]:
+                    - button "See more, Seller" [ref=f3e2939] [cursor=pointer]: See more
+              - group [ref=f3e2941]:
+                - heading "CPU Manufacturer" [level=2] [ref=f3e2942]
+                - list "CPU Manufacturer" [ref=f3e2943]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2944]:
+                    - link "Apply the filter AMD to narrow results" [ref=f3e2946] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003123814111%3A27387161031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387108031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003123814111_1&ds=v1%3AMWXW2UhNexjQy3LaXoVtBxhIxbtUxFPjMc0uf8jwUFQ
+                      - checkbox [aria-hidden] [ref=f3e2949]
+                      - text: AMD
+                  - listitem "Popular Shopping Ideas" [ref=f3e2951]:
+                    - link "Apply the filter Apple to narrow results" [ref=f3e2953] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003123814111%3A27387162031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387108031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003123814111_2&ds=v1%3AUEN6By9DfgQEqaOSaQA5SgIMiqeYatZ2KjHMyMsIEHk
+                      - checkbox [aria-hidden] [ref=f3e2956]
+                      - text: Apple
+                  - listitem "Popular Shopping Ideas" [ref=f3e2958]:
+                    - link "Apply the filter Intel to narrow results" [ref=f3e2960] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003123814111%3A27387168031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387108031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003123814111_3&ds=v1%3AjrqSQEhj%2FOkrK1P2cDuh7o3NhnCT1GjW5yommj3UthI
+                      - checkbox [aria-hidden] [ref=f3e2963]
+                      - text: Intel
+                  - listitem "Popular Shopping Ideas" [ref=f3e2965]:
+                    - link "Apply the filter MediaTek to narrow results" [ref=f3e2967] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003123814111%3A27387165031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387108031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003123814111_4&ds=v1%3AYvw8RbCamgWhk1tAnTL6NZVTAyQ6YkYvVjRUslIuXks
+                      - checkbox [aria-hidden] [ref=f3e2970]
+                      - text: MediaTek
+                  - listitem "Popular Shopping Ideas" [ref=f3e2972]:
+                    - link "Apply the filter Qualcomm to narrow results" [ref=f3e2974] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003123814111%3A27387166031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387108031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003123814111_5&ds=v1%3AknnlBk5xUbEIbbep2VIY9YyZybXIFStOKngcgTKmoOQ
+                      - checkbox [aria-hidden] [ref=f3e2977]
+                      - text: Qualcomm
+              - group [ref=f3e2979]:
+                - heading "Processor Speed" [level=2] [ref=f3e2980]
+                - list "Processor Speed" [ref=f3e2981]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e2982]:
+                    - link "Apply the filter 1 to 1.59 GHz to narrow results" [ref=f3e2984] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1001660211111%3A49894966031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=49894961031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1001660211111_1&ds=v1%3AAB1VlqVCuH5HaHBeHq7oBBt5prLXvVLSHwCnMQUfDHw
+                      - checkbox [aria-hidden] [ref=f3e2987]
+                      - text: 1 to 1.59 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f3e2989]:
+                    - link "Apply the filter 1.60 to 1.79 GHz to narrow results" [ref=f3e2991] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1001660211111%3A49894968031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=49894961031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1001660211111_2&ds=v1%3Apu6zYzps1vnCm6y4fgJbjMKvN7FAi0yJ%2Bfj3BW98dWY
+                      - checkbox [aria-hidden] [ref=f3e2994]
+                      - text: 1.60 to 1.79 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f3e2996]:
+                    - link "Apply the filter 1.80 to 1.99 GHz to narrow results" [ref=f3e2998] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1001660211111%3A49894962031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=49894961031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1001660211111_3&ds=v1%3AqrNefvqnVC22p2Vb5%2FT5c31xcD7nt%2Fv6N8v%2F7oQ%2B9x4
+                      - checkbox [aria-hidden] [ref=f3e3001]
+                      - text: 1.80 to 1.99 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f3e3003]:
+                    - link "Apply the filter 2.00 to 2.49 GHz to narrow results" [ref=f3e3005] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1001660211111%3A49894963031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=49894961031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1001660211111_4&ds=v1%3AfDyyr%2FBzHowlQ6XjcELtNA%2FdCZd3qtG%2BJ4v4q%2FLiCaU
+                      - checkbox [aria-hidden] [ref=f3e3008]
+                      - text: 2.00 to 2.49 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f3e3010]:
+                    - link "Apply the filter 2.50 to 2.99 GHz to narrow results" [ref=f3e3012] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1001660211111%3A49894969031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=49894961031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1001660211111_5&ds=v1%3AYeYOs1Om2DwabIYp8gGr5%2FPiIdYWi8tg2N8SdEMqeXc
+                      - checkbox [aria-hidden] [ref=f3e3015]
+                      - text: 2.50 to 2.99 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f3e3017]:
+                    - link "Apply the filter 3.00 to 3.49 GHz to narrow results" [ref=f3e3019] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1001660211111%3A49894965031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=49894961031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1001660211111_6&ds=v1%3A5BLWDYn%2B%2BFZnOr57zzDd2utZcEnPPLDJgIF0ivaXGZc
+                      - checkbox [aria-hidden] [ref=f3e3022]
+                      - text: 3.00 to 3.49 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f3e3024]:
+                    - link "Apply the filter 3.50 to 3.99 GHz to narrow results" [ref=f3e3026] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1001660211111%3A49894964031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=49894961031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1001660211111_7&ds=v1%3ATBnQqJA1dKPkS2hVrYrkjCWtyJBTsj36276s6Uackyk
+                      - checkbox [aria-hidden] [ref=f3e3029]
+                      - text: 3.50 to 3.99 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f3e3031]:
+                    - link "Apply the filter 4.0 GHz & Above to narrow results" [ref=f3e3033] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1001660211111%3A49894967031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=49894961031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1001660211111_8&ds=v1%3A0f2t0yQeO1G11o%2BUvMhvIQxcPIhRnz%2Bo0Q%2BFnqdItkg
+                      - checkbox [aria-hidden] [ref=f3e3036]
+                      - text: 4.0 GHz & Above
+              - group [ref=f3e3038]:
+                - heading "Special Features" [level=2] [ref=f3e3039]
+                - list "Special Features" [ref=f3e3040]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3041]:
+                    - link "Apply the filter Anti Glare Coating to narrow results" [ref=f3e3043] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101013586527111%3A65990424031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=65990423031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101013586527111_1&ds=v1%3AHYcw97Utc70AG%2Fp1h67qrefDkqWJtQZL%2BlaaH8I36lU
+                      - checkbox [aria-hidden] [ref=f3e3046]
+                      - text: Anti Glare Coating
+                  - listitem "Popular Shopping Ideas" [ref=f3e3048]:
+                    - link "Apply the filter HD Audio to narrow results" [ref=f3e3050] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101013586527111%3A65990429031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=65990423031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101013586527111_2&ds=v1%3AY1DMh%2FBzsK29ZFxpxcwySC%2FzrJPxywiPvM1rRilwNxc
+                      - checkbox [aria-hidden] [ref=f3e3053]
+                      - text: HD Audio
+                  - listitem "Popular Shopping Ideas" [ref=f3e3055]:
+                    - link "Apply the filter Backlit Keyboard to narrow results" [ref=f3e3057] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101013586527111%3A65990430031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=65990423031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101013586527111_3&ds=v1%3A%2BIonuBJgn2DwRP338z285WTEQbclOHKnYHFXM%2FAAOZI
+                      - checkbox [aria-hidden] [ref=f3e3060]
+                      - text: Backlit Keyboard
+                  - listitem "Popular Shopping Ideas" [ref=f3e3062]:
+                    - link "Apply the filter Fingerprint Reader to narrow results" [ref=f3e3064] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101013586527111%3A65990425031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=65990423031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101013586527111_4&ds=v1%3ALv%2FXjNshAzbUX7YyoWaSdBQv%2FJf6r2hllEnDqmnslAY
+                      - checkbox [aria-hidden] [ref=f3e3067]
+                      - text: Fingerprint Reader
+                  - listitem "Popular Shopping Ideas" [ref=f3e3069]:
+                    - link "Apply the filter Memory Card Slot to narrow results" [ref=f3e3071] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101013586527111%3A65990426031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=65990423031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101013586527111_5&ds=v1%3A9FZS45049oGCWI4SDWYWq8YtakZy9xiYJotrbl3r15M
+                      - checkbox [aria-hidden] [ref=f3e3074]
+                      - text: Memory Card Slot
+                  - listitem "Popular Shopping Ideas" [ref=f3e3076]:
+                    - link "Apply the filter Numeric Keypad to narrow results" [ref=f3e3078] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101013586527111%3A65990431031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=65990423031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101013586527111_6&ds=v1%3A%2B3m53qSXQkQJues01l8MIbP4NEHZWpsM5EumuwSUZdw
+                      - checkbox [aria-hidden] [ref=f3e3081]
+                      - text: Numeric Keypad
+                  - listitem "Popular Shopping Ideas" [ref=f3e3083]:
+                    - link "Apply the filter Spill Resistant to narrow results" [ref=f3e3085] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101013586527111%3A65990427031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=65990423031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101013586527111_7&ds=v1%3AmiEgCyJqYXlVVTqnWdXQNq1X%2F8zNQPd8sjkw3jNUmLU
+                      - checkbox [aria-hidden] [ref=f3e3088]
+                      - text: Spill Resistant
+                  - listitem [ref=f3e3090]:
+                    - button "See more, Special Features" [ref=f3e3093] [cursor=pointer]: See more
+              - group [ref=f3e3095]:
+                - heading "Display Resolution" [level=2] [ref=f3e3096]
+                - list "Display Resolution" [ref=f3e3097]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3098]:
+                    - link "Apply the filter 1080p to narrow results" [ref=f3e3100] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003409261111%3A29613187031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=29613139031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003409261111_1&ds=v1%3AU2aH%2FYtIbaRJenjOnHw4Xt77v6aY82f%2Fm64GlvhbeZw
+                      - checkbox [aria-hidden] [ref=f3e3103]
+                      - text: 1080p
+                  - listitem "Popular Shopping Ideas" [ref=f3e3105]:
+                    - link "Apply the filter 720p to narrow results" [ref=f3e3107] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003409261111%3A29613182031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=29613139031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003409261111_2&ds=v1%3A9%2FktQrXD6I%2F9pQ399Wk1hMeMDR%2BY%2BYFQBBnU1ToIJik
+                      - checkbox [aria-hidden] [ref=f3e3110]
+                      - text: 720p
+              - group [ref=f3e3112]:
+                - heading "New Arrivals" [level=2] [ref=f3e3113]
+                - list "New Arrivals" [ref=f3e3114]:
+                  - listitem [ref=f3e3115]:
+                    - link "Last 30 days" [ref=f3e3117] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_date_first_available_absolute%3A1318487031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1318486031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_date_first_available_absolute_1&ds=v1%3AjcRAqZqn%2Bcnq%2BzB6QQ3d25AMIA122s3FDmuJA5U1WXo
+                  - listitem [ref=f3e3118]:
+                    - link "Last 90 days" [ref=f3e3120] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_date_first_available_absolute%3A1318488031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=1318486031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_date_first_available_absolute_2&ds=v1%3A0LzkWXekIVDdmEESju4lXqFqWrrEH3J%2B%2BLAaLjpK5KQ
+              - group [ref=f3e3121]:
+                - heading "Weight" [level=2] [ref=f3e3122]
+                - list "Weight" [ref=f3e3123]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3124]:
+                    - link "Apply the filter Up to 0.9 kg to narrow results" [ref=f3e3126] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1004196842091%3A27387109031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387105031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1004196842091_1&ds=v1%3AFl%2BicUKWIfqXE4BGHSmDMRP%2Bv8%2FosNg%2Bd80%2BbtaHRGA
+                      - checkbox [aria-hidden] [ref=f3e3129]
+                      - text: Up to 0.9 kg
+                  - listitem "Popular Shopping Ideas" [ref=f3e3131]:
+                    - link "Apply the filter 1.0 to 1.4 kg to narrow results" [ref=f3e3133] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1004196842091%3A27387113031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387105031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1004196842091_2&ds=v1%3Az0b7rhoCuGLghxggVjOUMUhOFltpRbkN7xf0F4hChIU
+                      - checkbox [aria-hidden] [ref=f3e3136]
+                      - text: 1.0 to 1.4 kg
+                  - listitem "Popular Shopping Ideas" [ref=f3e3138]:
+                    - link "Apply the filter 1.5 to 1.9 kg to narrow results" [ref=f3e3140] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1004196842091%3A27387112031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387105031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1004196842091_3&ds=v1%3AeOHsq%2BT%2F7%2B%2FvR3DqRytm%2BsjfuqijMYCfanNzgIVk7mg
+                      - checkbox [aria-hidden] [ref=f3e3143]
+                      - text: 1.5 to 1.9 kg
+                  - listitem "Popular Shopping Ideas" [ref=f3e3145]:
+                    - link "Apply the filter 2.0 to 2.4 kg to narrow results" [ref=f3e3147] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1004196842091%3A27387111031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387105031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1004196842091_4&ds=v1%3ARMkKvzxCNlIaWzcrtEufpR2zXOlH45a4p%2BZaKhMwy9s
+                      - checkbox [aria-hidden] [ref=f3e3150]
+                      - text: 2.0 to 2.4 kg
+                  - listitem "Popular Shopping Ideas" [ref=f3e3152]:
+                    - link "Apply the filter 2.5 kg & above to narrow results" [ref=f3e3154] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1004196842091%3A27387110031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387105031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1004196842091_5&ds=v1%3AYcBq1Jk2q%2Ft%2Bqg89NJAMgteUUZYywgzGtwROaiUWPZU
+                      - checkbox [aria-hidden] [ref=f3e3157]
+                      - text: 2.5 kg & above
+              - group [ref=f3e3159]:
+                - heading "Battery Life" [level=2] [ref=f3e3160]
+                - list "Battery Life" [ref=f3e3161]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3162]:
+                    - link "Apply the filter Up to 6.9 h to narrow results" [ref=f3e3164] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_feature_browse-bin%3A211747853031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=211747852031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3AdpuIicRXh0FR4NrhqelDcEZz8JNB5Tlcf2T5LConJ1I
+                      - checkbox [aria-hidden] [ref=f3e3167]
+                      - text: Up to 6.9 h
+                  - listitem "Popular Shopping Ideas" [ref=f3e3169]:
+                    - link "Apply the filter 7 to 7.9 h to narrow results" [ref=f3e3171] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_feature_browse-bin%3A211747854031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=211747852031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3AEHxogKl5E12ox%2FLtSuM7SMCbf8m1IXGfT1G06V1y6Bk
+                      - checkbox [aria-hidden] [ref=f3e3174]
+                      - text: 7 to 7.9 h
+                  - listitem "Popular Shopping Ideas" [ref=f3e3176]:
+                    - link "Apply the filter 8 to 8.9 h to narrow results" [ref=f3e3178] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_feature_browse-bin%3A211747855031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=211747852031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3AsKAcdYEeKeI6%2FUHmEL%2BeTyzIwYHYsvrZFQsDaqadoCw
+                      - checkbox [aria-hidden] [ref=f3e3181]
+                      - text: 8 to 8.9 h
+                  - listitem "Popular Shopping Ideas" [ref=f3e3183]:
+                    - link "Apply the filter 9 h & above to narrow results" [ref=f3e3185] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_feature_browse-bin%3A211747856031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=211747852031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_feature_browse-bin_4&ds=v1%3A3Zj8EKdZrz8s3MX6wrH4lWfB%2B3I%2FSFD9GQ2DZ2sxaNM
+                      - checkbox [aria-hidden] [ref=f3e3188]
+                      - text: 9 h & above
+              - group [ref=f3e3190]:
+                - heading "Hard Drive Type" [level=2] [ref=f3e3191]
+                - list "Hard Drive Type" [ref=f3e3192]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3193]:
+                    - link "Apply the filter Emmc to narrow results" [ref=f3e3195] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101014849667111%3A88223414031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=88223392031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101014849667111_1&ds=v1%3ABk68P4fXdaSuNxMtL3LXJj5ID4jrOJ4HHeOHf%2B87aAk
+                      - checkbox [aria-hidden] [ref=f3e3198]
+                      - text: Emmc
+                  - listitem "Popular Shopping Ideas" [ref=f3e3200]:
+                    - link "Apply the filter HDD to narrow results" [ref=f3e3202] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101014849667111%3A88223415031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=88223392031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101014849667111_2&ds=v1%3AGGS93Ir%2BYVFbitedpbUvxILGb6WyeOj3MA4vdXelYSg
+                      - checkbox [aria-hidden] [ref=f3e3205]
+                      - text: HDD
+                  - listitem "Popular Shopping Ideas" [ref=f3e3207]:
+                    - link "Apply the filter SSD to narrow results" [ref=f3e3209] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101014849667111%3A88223413031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=88223392031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101014849667111_3&ds=v1%3A4PARfU8hX3DCW5sOtc8eDYfZQeCOdafEVyHC953mK%2FE
+                      - checkbox [aria-hidden] [ref=f3e3212]
+                      - text: SSD
+              - group [ref=f3e3214]:
+                - heading "Audio Output Type" [level=2] [ref=f3e3215]
+                - list "Audio Output Type" [ref=f3e3216]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3217]:
+                    - link "Apply the filter Headphones to narrow results" [ref=f3e3219] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015499305111%3A100426084031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100426042031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015499305111_1&ds=v1%3ABTdgf%2FD1LoFtScwRA%2FJH3ZNqB%2F0koksBspC%2FVIdyBoE
+                      - checkbox [aria-hidden] [ref=f3e3222]
+                      - text: Headphones
+                  - listitem "Popular Shopping Ideas" [ref=f3e3224]:
+                    - link "Apply the filter Speakers to narrow results" [ref=f3e3226] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015499305111%3A100426083031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100426042031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015499305111_2&ds=v1%3AVxXVJy0%2FZofxnisIzUFInoxOkTy39gaSV5YNDf5R5JA
+                      - checkbox [aria-hidden] [ref=f3e3229]
+                      - text: Speakers
+              - group [ref=f3e3231]:
+                - heading "Purpose" [level=2] [ref=f3e3232]
+                - list "Purpose" [ref=f3e3233]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3234]:
+                    - link "Apply the filter Working to narrow results" [ref=f3e3236] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101016745300111%3A207751473031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=207751463031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101016745300111_1&ds=v1%3Am4SkmmnvhhH%2B31Bl5pj%2FDChrJCzARmnu35Yxbdnt3ro
+                      - checkbox [aria-hidden] [ref=f3e3239]
+                      - text: Working
+                  - listitem "Popular Shopping Ideas" [ref=f3e3241]:
+                    - link "Apply the filter Learning to narrow results" [ref=f3e3243] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101016745300111%3A207751474031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=207751463031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101016745300111_2&ds=v1%3AKCCKkxsghu7Oxp3qhJprHRcx3PMEcuHw6NA%2BvjRUTi0
+                      - checkbox [aria-hidden] [ref=f3e3246]
+                      - text: Learning
+                  - listitem "Popular Shopping Ideas" [ref=f3e3248]:
+                    - link "Apply the filter Video Conferencing to narrow results" [ref=f3e3250] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101016745300111%3A207751472031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=207751463031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101016745300111_3&ds=v1%3AQdsz1y2RDymxl5zKD91BfKqX%2F6WV8JJ7GH0kqLgO9tM
+                      - checkbox [aria-hidden] [ref=f3e3253]
+                      - text: Video Conferencing
+                  - listitem "Popular Shopping Ideas" [ref=f3e3255]:
+                    - link "Apply the filter Browsing Internet to narrow results" [ref=f3e3257] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101016745300111%3A207751468031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=207751463031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101016745300111_4&ds=v1%3A5sgNNooMq2oe7y1pm%2FxP57M08yXUTyCHJMoXCVv2G3M
+                      - checkbox [aria-hidden] [ref=f3e3260]
+                      - text: Browsing Internet
+                  - listitem "Popular Shopping Ideas" [ref=f3e3262]:
+                    - link "Apply the filter Gaming to narrow results" [ref=f3e3264] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101016745300111%3A207751466031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=207751463031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101016745300111_5&ds=v1%3AAOD%2BsiqE7rlGzH%2Bn1HpnMlp3ATzHiLO%2FPHr3P9yD4%2Fc
+                      - checkbox [aria-hidden] [ref=f3e3267]
+                      - text: Gaming
+                  - listitem "Popular Shopping Ideas" [ref=f3e3269]:
+                    - link "Apply the filter Music Listening to narrow results" [ref=f3e3271] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101016745300111%3A207751464031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=207751463031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101016745300111_6&ds=v1%3ArM8CfWhhQ9yHRJKCuGXPnLGOeodu328WQOH13doItDk
+                      - checkbox [aria-hidden] [ref=f3e3274]
+                      - text: Music Listening
+                  - listitem "Popular Shopping Ideas" [ref=f3e3276]:
+                    - link "Apply the filter Photo Editing to narrow results" [ref=f3e3278] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101016745300111%3A207751465031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=207751463031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101016745300111_7&ds=v1%3A846jfq%2Bmx3QGKxEdUIXRpnmIwc7unR4gkDQftlCCYfc
+                      - checkbox [aria-hidden] [ref=f3e3281]
+                      - text: Photo Editing
+                  - listitem [ref=f3e3283]:
+                    - button "See more, Purpose" [ref=f3e3286] [cursor=pointer]: See more
+              - group [ref=f3e3288]:
+                - heading "Display Refresh Rate in Hertz" [level=2] [ref=f3e3289]
+                - list "Display Refresh Rate in Hertz" [ref=f3e3290]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3291]:
+                    - link "Apply the filter 60 to narrow results" [ref=f3e3293] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101017397117111%3A214852168031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=214852166031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101017397117111_1&ds=v1%3AzYaE6gN6SpNqIU3XmuadZ%2FJSXhL5SXzpfWqyDsJWZDc
+                      - checkbox [aria-hidden] [ref=f3e3296]
+                      - text: "60"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3298]:
+                    - link "Apply the filter 90 to narrow results" [ref=f3e3300] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101017397117111%3A214852167031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=214852166031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101017397117111_2&ds=v1%3A4WacXMbAM9q6rKXy8znU3aq5Xh0P%2FZ0ybOuoeWVB8oo
+                      - checkbox [aria-hidden] [ref=f3e3303]
+                      - text: "90"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3305]:
+                    - link "Apply the filter 120 to narrow results" [ref=f3e3307] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101017397117111%3A214852178031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=214852166031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101017397117111_3&ds=v1%3ArAOSL0usfrVZNn7rGtIitCGpWQzIRdDX%2BwRWluabEPg
+                      - checkbox [aria-hidden] [ref=f3e3310]
+                      - text: "120"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3312]:
+                    - link "Apply the filter 144 to narrow results" [ref=f3e3314] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101017397117111%3A214852174031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=214852166031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101017397117111_4&ds=v1%3Ahf9tfvFikmtUdoimCcwj1n0SwNaEi5kq5pNKXc7mN0Q
+                      - checkbox [aria-hidden] [ref=f3e3317]
+                      - text: "144"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3319]:
+                    - link "Apply the filter 165 to narrow results" [ref=f3e3321] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101017397117111%3A214852181031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=214852166031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101017397117111_5&ds=v1%3ATIgV3bVVGHnh%2BI0CJnd%2Bm%2BJJtnl%2B42agvgQAk8jdPHo
+                      - checkbox [aria-hidden] [ref=f3e3324]
+                      - text: "165"
+              - group [ref=f3e3326]:
+                - heading "Cell Composition" [level=2] [ref=f3e3327]
+                - list "Cell Composition" [ref=f3e3328]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3329]:
+                    - link "Apply the filter Lithium Ion to narrow results" [ref=f3e3331] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015499352111%3A100426076031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100426040031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015499352111_1&ds=v1%3AJFakpfecXqKyp4IhczwnaV8oO9wSxNdNRHlcqhO4MV0
+                      - checkbox [aria-hidden] [ref=f3e3334]
+                      - text: Lithium Ion
+                  - listitem "Popular Shopping Ideas" [ref=f3e3336]:
+                    - link "Apply the filter Lithium Polymer to narrow results" [ref=f3e3338] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015499352111%3A100426065031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100426040031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015499352111_2&ds=v1%3A%2FC8u2c%2FlSvOwLmtv25CrPImsXcc8kVcDDxUoMOTXpOU
+                      - checkbox [aria-hidden] [ref=f3e3341]
+                      - text: Lithium Polymer
+                  - listitem "Popular Shopping Ideas" [ref=f3e3343]:
+                    - link "Apply the filter Other Than Listed to narrow results" [ref=f3e3345] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015499352111%3A204236259031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100426040031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015499352111_3&ds=v1%3AgpdfAacV6dvpOOm1iWiecUdUJjwYI1Slpi5zFAYGVtc
+                      - checkbox [aria-hidden] [ref=f3e3348]
+                      - text: Other Than Listed
+                  - listitem "Popular Shopping Ideas" [ref=f3e3350]:
+                    - link "Apply the filter NiMH to narrow results" [ref=f3e3352] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015499352111%3A100426049031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100426040031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015499352111_4&ds=v1%3AUVHPQBn2BbLXqA10YOCucismILuOXs%2BPeqtzXJWEpsg
+                      - checkbox [aria-hidden] [ref=f3e3355]
+                      - text: NiMH
+              - group [ref=f3e3357]:
+                - heading "Graphics Memory" [level=2] [ref=f3e3358]
+                - list "Graphics Memory" [ref=f3e3359]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3360]:
+                    - link "Apply the filter 8 GB & Above to narrow results" [ref=f3e3362] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119464111%3A27387117031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387106031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119464111_1&ds=v1%3AdojuvXq8kymWssq%2BnGd0P0Nm7YJBtEqJYoqNHtF6SuU
+                      - checkbox [aria-hidden] [ref=f3e3365]
+                      - text: 8 GB & Above
+                  - listitem "Popular Shopping Ideas" [ref=f3e3367]:
+                    - link "Apply the filter 6 to 7 GB to narrow results" [ref=f3e3369] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119464111%3A27387118031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387106031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119464111_2&ds=v1%3A9oA5HNT7iBPpO6SB5FtrPkwWzDpYIb9quUsF7B0Ba8k
+                      - checkbox [aria-hidden] [ref=f3e3372]
+                      - text: 6 to 7 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e3374]:
+                    - link "Apply the filter 4 to 5 GB to narrow results" [ref=f3e3376] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119464111%3A27387116031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387106031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119464111_3&ds=v1%3AwIpUKCkXilHRvdmE9z1QTCOBP9fs65IEoBCjTUwUWbo
+                      - checkbox [aria-hidden] [ref=f3e3379]
+                      - text: 4 to 5 GB
+                  - listitem "Popular Shopping Ideas" [ref=f3e3381]:
+                    - link "Apply the filter Up to 1 GB to narrow results" [ref=f3e3383] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119464111%3A27387114031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27387106031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119464111_4&ds=v1%3AxWaZnrd1JP2wClajEDFPBnBPVQ5vUfMOf%2F0A1ernkbc
+                      - checkbox [aria-hidden] [ref=f3e3386]
+                      - text: Up to 1 GB
+              - group [ref=f3e3388]:
+                - heading "Memory Slots" [level=2] [ref=f3e3389]
+                - list "Memory Slots" [ref=f3e3390]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3391]:
+                    - link "Apply the filter 1 to narrow results" [ref=f3e3393] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496484111%3A100436233031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436137031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496484111_1&ds=v1%3AvOt254I2slHS104fF9CV55%2BRyR%2BCrqSzVjZBUu0cSzQ
+                      - checkbox [aria-hidden] [ref=f3e3396]
+                      - text: "1"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3398]:
+                    - link "Apply the filter 2 to narrow results" [ref=f3e3400] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496484111%3A100436223031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436137031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496484111_2&ds=v1%3AohQrmFhhTGcpPXsJbiH2M7udkRjYT8LS65rK9q747iA
+                      - checkbox [aria-hidden] [ref=f3e3403]
+                      - text: "2"
+              - group [ref=f3e3405]:
+                - heading "Security Feature" [level=2] [ref=f3e3406]
+                - list "Security Feature" [ref=f3e3407]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3408]:
+                    - link "Apply the filter Fingerprint Recognition to narrow results" [ref=f3e3410] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1002980455111%3A27023470031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27023468031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1002980455111_1&ds=v1%3Ap0x1S4AaHZvgZs9uh1wzpZ51EFi5SUlR5%2FlD1LvKAow
+                      - checkbox [aria-hidden] [ref=f3e3413]
+                      - text: Fingerprint Recognition
+                  - listitem "Popular Shopping Ideas" [ref=f3e3415]:
+                    - link "Apply the filter Face Recognition to narrow results" [ref=f3e3417] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1002980455111%3A27023471031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27023468031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1002980455111_2&ds=v1%3AG7hhtzAgoKJh81jTP6klTaghOTJhpdk8zpKQSLkkWKs
+                      - checkbox [aria-hidden] [ref=f3e3420]
+                      - text: Face Recognition
+              - group [ref=f3e3422]:
+                - heading "Keyboard Type" [level=2] [ref=f3e3423]
+                - list "Keyboard Type" [ref=f3e3424]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3425]:
+                    - link "Apply the filter Backlit to narrow results" [ref=f3e3427] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496308111%3A100436218031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436136031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496308111_1&ds=v1%3A63VSeO7qS2SD1%2FpNQUE4O0sRyLIjiNg09m9JXmURlbA
+                      - checkbox [aria-hidden] [ref=f3e3430]
+                      - text: Backlit
+                  - listitem "Popular Shopping Ideas" [ref=f3e3432]:
+                    - link "Apply the filter Chiclet to narrow results" [ref=f3e3434] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496308111%3A100436220031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436136031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496308111_2&ds=v1%3Ao5ZmbHLjl%2Fp12%2BQS93RUnxGWGMcLzoufhRSkqRK83DM
+                      - checkbox [aria-hidden] [ref=f3e3437]
+                      - text: Chiclet
+                  - listitem "Popular Shopping Ideas" [ref=f3e3439]:
+                    - link "Apply the filter Ergonomic to narrow results" [ref=f3e3441] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496308111%3A100436219031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436136031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496308111_3&ds=v1%3AJhEKXHl0Idn965JEzl8Ot1qFX2GsagnADTQXCplIb6Y
+                      - checkbox [aria-hidden] [ref=f3e3444]
+                      - text: Ergonomic
+                  - listitem "Popular Shopping Ideas" [ref=f3e3446]:
+                    - link "Apply the filter Full Size to narrow results" [ref=f3e3448] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496308111%3A221078364031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436136031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496308111_4&ds=v1%3A8EXmAZxDcrUDPmBMdaQLv11ZS%2Bl0r1no3akh90LN63k
+                      - checkbox [aria-hidden] [ref=f3e3451]
+                      - text: Full Size
+                  - listitem "Popular Shopping Ideas" [ref=f3e3453]:
+                    - link "Apply the filter Gaming to narrow results" [ref=f3e3455] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496308111%3A100436217031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436136031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496308111_5&ds=v1%3AwnN3oQsRsjcNBKND40QQ0IaP9IQaEWHcZ3sOx4w%2B7y0
+                      - checkbox [aria-hidden] [ref=f3e3458]
+                      - text: Gaming
+                  - listitem "Popular Shopping Ideas" [ref=f3e3460]:
+                    - link "Apply the filter Mechanical to narrow results" [ref=f3e3462] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496308111%3A100436221031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436136031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496308111_6&ds=v1%3ArVzp95FcYCrKY5EynCw4aMTbhdHIEl9OQSw5zLbI1rM
+                      - checkbox [aria-hidden] [ref=f3e3465]
+                      - text: Mechanical
+              - group [ref=f3e3467]:
+                - heading "Model Year" [level=2] [ref=f3e3468]
+                - list "Model Year" [ref=f3e3469]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3470]:
+                    - link "Apply the filter Up to 2020 to narrow results" [ref=f3e3472] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496666111%3A100424523031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100424517031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496666111_1&ds=v1%3A4%2FIQ20d5h1wM%2BIwnTlbTYnRP2gQ2rDUdCK0WZ7IQUqg
+                      - checkbox [aria-hidden] [ref=f3e3475]
+                      - text: Up to 2020
+                  - listitem "Popular Shopping Ideas" [ref=f3e3477]:
+                    - link "Apply the filter 2021 to narrow results" [ref=f3e3479] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496666111%3A100424522031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100424517031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496666111_2&ds=v1%3AOZxPb18gRxcJvHJ8FZzftYZeWOa92RkBuslHMcKxD9I
+                      - checkbox [aria-hidden] [ref=f3e3482]
+                      - text: "2021"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3484]:
+                    - link "Apply the filter 2022 to narrow results" [ref=f3e3486] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496666111%3A100424526031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100424517031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496666111_3&ds=v1%3APTvTvqDViqKc5nBhMxXgP57Por5H2pLui6lXCu6Vp80
+                      - checkbox [aria-hidden] [ref=f3e3489]
+                      - text: "2022"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3491]:
+                    - link "Apply the filter 2023 to narrow results" [ref=f3e3493] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496666111%3A100424525031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100424517031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496666111_4&ds=v1%3At41MW5Y%2BNDGFP0BWue%2FtoZADZT1k1FJkavEeEahyLyA
+                      - checkbox [aria-hidden] [ref=f3e3496]
+                      - text: "2023"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3498]:
+                    - link "Apply the filter 2024 to narrow results" [ref=f3e3500] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015496666111%3A100424524031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100424517031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015496666111_5&ds=v1%3ARUX9yGONok2NIksRdD4VMtfhco9dgzo2j5EpNvSpuLQ
+                      - checkbox [aria-hidden] [ref=f3e3503]
+                      - text: "2024"
+              - group [ref=f3e3505]:
+                - heading "Hard Disk Interface" [level=2] [ref=f3e3506]
+                - list "Hard Disk Interface" [ref=f3e3507]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3508]:
+                    - link "Apply the filter Solid State to narrow results" [ref=f3e3510] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495806111%3A100436201031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436135031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495806111_1&ds=v1%3Ao5HEQn3%2BebAm4HzBrxFA7XPzt%2Fy4lvtqyMlaHPI8fKs
+                      - checkbox [aria-hidden] [ref=f3e3513]
+                      - text: Solid State
+                  - listitem "Popular Shopping Ideas" [ref=f3e3515]:
+                    - link "Apply the filter PCIE x 4 to narrow results" [ref=f3e3517] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495806111%3A100436191031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436135031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495806111_2&ds=v1%3AKgyBuZDLOFNJOIBdPkuxgl0H9Y7kiJfIuI1Sjb8uA%2BE
+                      - checkbox [aria-hidden] [ref=f3e3520]
+                      - text: PCIE x 4
+                  - listitem "Popular Shopping Ideas" [ref=f3e3522]:
+                    - link "Apply the filter Ethernet to narrow results" [ref=f3e3524] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495806111%3A100436210031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436135031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495806111_3&ds=v1%3AhRU4EQ%2BhCr1U0gkHjXeS%2BxZ9qZ6lV%2BQJw10z4dTeuUY
+                      - checkbox [aria-hidden] [ref=f3e3527]
+                      - text: Ethernet
+                  - listitem "Popular Shopping Ideas" [ref=f3e3529]:
+                    - link "Apply the filter Serial ATA to narrow results" [ref=f3e3531] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495806111%3A100436197031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436135031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495806111_4&ds=v1%3AzRp%2BpMO4CR5xOPZd4qK6G7QHYAF%2B6QuDJeZwiIM4iaM
+                      - checkbox [aria-hidden] [ref=f3e3534]
+                      - text: Serial ATA
+                  - listitem "Popular Shopping Ideas" [ref=f3e3536]:
+                    - link "Apply the filter EIO to narrow results" [ref=f3e3538] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495806111%3A100436181031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436135031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495806111_5&ds=v1%3Av3uaUrCGdNHCekStX9eRd27OdJaAhYF3I%2BGKY6wfaiw
+                      - checkbox [aria-hidden] [ref=f3e3541]
+                      - text: EIO
+                  - listitem "Popular Shopping Ideas" [ref=f3e3543]:
+                    - link "Apply the filter eSATA to narrow results" [ref=f3e3545] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495806111%3A100436182031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436135031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495806111_6&ds=v1%3AmrD817bZhqSX5apDxF1giYDE9vxomPzu3D7gIj7VsO0
+                      - checkbox [aria-hidden] [ref=f3e3548]
+                      - text: eSATA
+                  - listitem "Popular Shopping Ideas" [ref=f3e3550]:
+                    - link "Apply the filter PCIE x 2 to narrow results" [ref=f3e3552] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495806111%3A100436214031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436135031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495806111_7&ds=v1%3A%2B3%2FN71QHtk5T8ZKAPLTGIdmdyzGGsCPohqJBozJEKFA
+                      - checkbox [aria-hidden] [ref=f3e3555]
+                      - text: PCIE x 2
+                  - listitem [ref=f3e3557]:
+                    - button "See more, Hard Disk Interface" [ref=f3e3560] [cursor=pointer]: See more
+              - group [ref=f3e3562]:
+                - heading "Average Standby Battery Life" [level=2] [ref=f3e3563]
+                - list "Average Standby Battery Life" [ref=f3e3564]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3565]:
+                    - link "Apply the filter 11 h & above to narrow results" [ref=f3e3567] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015499336111%3A100426080031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100426041031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015499336111_1&ds=v1%3AMcel4IWTcO7tQa9nFIBP2sgMUfD8abp5Ws0mmgxOsAw
+                      - checkbox [aria-hidden] [ref=f3e3570]
+                      - text: 11 h & above
+                  - listitem "Popular Shopping Ideas" [ref=f3e3572]:
+                    - link "Apply the filter 9 to 10.9 h to narrow results" [ref=f3e3574] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015499336111%3A100426079031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100426041031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015499336111_2&ds=v1%3A18BO8K0rdWQXEXZU1fUEPNOMBjRHZHf2Qb0QV6H6uug
+                      - checkbox [aria-hidden] [ref=f3e3577]
+                      - text: 9 to 10.9 h
+                  - listitem "Popular Shopping Ideas" [ref=f3e3579]:
+                    - link "Apply the filter 7 to 8.9 h to narrow results" [ref=f3e3581] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015499336111%3A100426081031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100426041031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015499336111_3&ds=v1%3A2XcuF8Vx1UQPAo6lGtvt6ogOsdh%2FbzJHBkS%2BIhv1Vao
+                      - checkbox [aria-hidden] [ref=f3e3584]
+                      - text: 7 to 8.9 h
+                  - listitem "Popular Shopping Ideas" [ref=f3e3586]:
+                    - link "Apply the filter Up to 6.9 h to narrow results" [ref=f3e3588] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015499336111%3A100426082031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100426041031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015499336111_4&ds=v1%3AehhmmAmHE%2FoyKIOGpnaPWW60cyLPNlzjXqjOzBr6cTo
+                      - checkbox [aria-hidden] [ref=f3e3591]
+                      - text: Up to 6.9 h
+              - group [ref=f3e3593]:
+                - heading "Processor Count" [level=2] [ref=f3e3594]
+                - list "Processor Count" [ref=f3e3595]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3596]:
+                    - link "Apply the filter 24 to narrow results" [ref=f3e3598] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003513532111%3A50869295031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=50869286031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003513532111_1&ds=v1%3AHXcKvumvzJS8VnhEiw%2F35%2B9ZjS2%2B0lgoY82SW%2BnIhDE
+                      - checkbox [aria-hidden] [ref=f3e3601]
+                      - text: "24"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3603]:
+                    - link "Apply the filter 18 to narrow results" [ref=f3e3605] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003513532111%3A50869305031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=50869286031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003513532111_2&ds=v1%3AkaVLF4%2B6fKZzv%2Bx%2Fw4G9CH34YbSbZjVlSc4hgwqRNU4
+                      - checkbox [aria-hidden] [ref=f3e3608]
+                      - text: "18"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3610]:
+                    - link "Apply the filter 16 to narrow results" [ref=f3e3612] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003513532111%3A50869301031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=50869286031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003513532111_3&ds=v1%3AmcIlS6KaiI5YEpLg8Z0bimpDwISCxd8zenBLamU5%2FVg
+                      - checkbox [aria-hidden] [ref=f3e3615]
+                      - text: "16"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3617]:
+                    - link "Apply the filter 14 to narrow results" [ref=f3e3619] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003513532111%3A50869299031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=50869286031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003513532111_4&ds=v1%3AYbiRF%2B%2B20B4THrJ%2BLQfsF8dnzQTI0kusaJHSudejtkc
+                      - checkbox [aria-hidden] [ref=f3e3622]
+                      - text: "14"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3624]:
+                    - link "Apply the filter 12 to narrow results" [ref=f3e3626] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003513532111%3A50869289031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=50869286031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003513532111_5&ds=v1%3Az2JtJyZW4sQy6Z%2Blt9ZSh6yRsDN%2BLr0j0ngU4cxFmxE
+                      - checkbox [aria-hidden] [ref=f3e3629]
+                      - text: "12"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3631]:
+                    - link "Apply the filter 10 to narrow results" [ref=f3e3633] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003513532111%3A50869291031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=50869286031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003513532111_6&ds=v1%3AuO0lmd7vqG%2BqSgOxiwR5lXhDicfClPfbkbXMKxOSiHE
+                      - checkbox [aria-hidden] [ref=f3e3636]
+                      - text: "10"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3638]:
+                    - link "Apply the filter 8 to narrow results" [ref=f3e3640] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003513532111%3A50869292031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=50869286031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003513532111_7&ds=v1%3AsfOaYD7aMFElgrAgEtbP%2BarW8NNmyh1WTJ24hjbG%2Bo0
+                      - checkbox [aria-hidden] [ref=f3e3643]
+                      - text: "8"
+                  - listitem [ref=f3e3645]:
+                    - button "See more, Processor Count" [ref=f3e3648] [cursor=pointer]: See more
+              - group [ref=f3e3650]:
+                - heading "GPU Manufacturer" [level=2] [ref=f3e3651]
+                - list "GPU Manufacturer" [ref=f3e3652]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3653]:
+                    - link "Apply the filter AMD to narrow results" [ref=f3e3655] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495581111%3A100436240031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436138031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495581111_1&ds=v1%3AI0RULJSU1Epo8OX1WxZI2Cc6MCBuQMYnkpV37cP5xWk
+                      - checkbox [aria-hidden] [ref=f3e3658]
+                      - text: AMD
+                  - listitem "Popular Shopping Ideas" [ref=f3e3660]:
+                    - link "Apply the filter Apple to narrow results" [ref=f3e3662] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495581111%3A100436242031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436138031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495581111_2&ds=v1%3ActuaKfSd2k36%2FBaCsRL1%2FSkdzpLhFToHTE082uodKOI
+                      - checkbox [aria-hidden] [ref=f3e3665]
+                      - text: Apple
+                  - listitem "Popular Shopping Ideas" [ref=f3e3667]:
+                    - link "Apply the filter ARM to narrow results" [ref=f3e3669] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495581111%3A100436244031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436138031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495581111_3&ds=v1%3Aa71JMP5%2FN%2FPhv4nbzFQNMpRa0hcU44Ov37%2F6UtkFm4Q
+                      - checkbox [aria-hidden] [ref=f3e3672]
+                      - text: ARM
+                  - listitem "Popular Shopping Ideas" [ref=f3e3674]:
+                    - link "Apply the filter Intel to narrow results" [ref=f3e3676] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495581111%3A100436245031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436138031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495581111_4&ds=v1%3A4oXPD8Qrh7kZXD5smNwN7ywPJov4GmB5TpVIJBXLld8
+                      - checkbox [aria-hidden] [ref=f3e3679]
+                      - text: Intel
+                  - listitem "Popular Shopping Ideas" [ref=f3e3681]:
+                    - link "Apply the filter MediaTek to narrow results" [ref=f3e3683] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495581111%3A100436241031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436138031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495581111_5&ds=v1%3AJ3%2By6eBJoMQEUkTCzjqbeao9pUVXitVTEQxymqZK6u4
+                      - checkbox [aria-hidden] [ref=f3e3686]
+                      - text: MediaTek
+                  - listitem "Popular Shopping Ideas" [ref=f3e3688]:
+                    - link "Apply the filter NVIDIA to narrow results" [ref=f3e3690] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495581111%3A100436238031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436138031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495581111_6&ds=v1%3A4Y6%2BHMPHv59RtFbcWqHKFoYPxeFIXbRR0JSsKmrAzfU
+                      - checkbox [aria-hidden] [ref=f3e3693]
+                      - text: NVIDIA
+                  - listitem "Popular Shopping Ideas" [ref=f3e3695]:
+                    - link "Apply the filter Qualcomm to narrow results" [ref=f3e3697] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495581111%3A100436239031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100436138031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495581111_7&ds=v1%3AilZ2jgl6yqupq0fLWLxs8AT1A8ZIL1n%2FNBg8eE8lbVk
+                      - checkbox [aria-hidden] [ref=f3e3700]
+                      - text: Qualcomm
+              - group [ref=f3e3702]:
+                - heading "Input" [level=2] [ref=f3e3703]
+                - list "Input" [ref=f3e3704]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3705]:
+                    - link "Apply the filter Touch Bar to narrow results" [ref=f3e3707] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1002980457111%3A28220670031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27023469031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1002980457111_1&ds=v1%3AtkKALlhHmb9%2FucuMiHcEXcjAWDWqB5YF1i8oZTIELQ0
+                      - checkbox [aria-hidden] [ref=f3e3710]
+                      - text: Touch Bar
+                  - listitem "Popular Shopping Ideas" [ref=f3e3712]:
+                    - link "Apply the filter Touch Pad to narrow results" [ref=f3e3714] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1002980457111%3A91613974031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27023469031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1002980457111_2&ds=v1%3A4cQpPWy0xgf8mpSzBuM7%2Bz0j%2FhGTULTcRzeWMU4gxwE
+                      - checkbox [aria-hidden] [ref=f3e3717]
+                      - text: Touch Pad
+                  - listitem "Popular Shopping Ideas" [ref=f3e3719]:
+                    - link "Apply the filter Touchscreen to narrow results" [ref=f3e3721] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1002980457111%3A27023475031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27023469031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1002980457111_3&ds=v1%3AhMcHMGZdqVT%2FmkjIR6Z59s2U%2BRyeFUXkPQSh%2FrVMm6w
+                      - checkbox [aria-hidden] [ref=f3e3724]
+                      - text: Touchscreen
+                  - listitem "Popular Shopping Ideas" [ref=f3e3726]:
+                    - link "Apply the filter Touchscreen with Stylus Support to narrow results" [ref=f3e3728] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1002980457111%3A27023476031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27023469031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1002980457111_4&ds=v1%3AYGMkS%2F8lzzB8D2zgVH5B3D53c89XY%2B1nbuTb8RqAkr0
+                      - checkbox [aria-hidden] [ref=f3e3731]
+                      - text: Touchscreen with Stylus Support
+              - group [ref=f3e3733]:
+                - heading "RAM Technology" [level=2] [ref=f3e3734]
+                - list "RAM Technology" [ref=f3e3735]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3736]:
+                    - link "Apply the filter DDR4 to narrow results" [ref=f3e3738] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003099804111%3A27355834031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27355800031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003099804111_1&ds=v1%3A3QbnZJYchVE%2BtlGa3dod0gQ9TtXVA%2F8yKpLnmLxqJFI
+                      - checkbox [aria-hidden] [ref=f3e3741]
+                      - text: DDR4
+                  - listitem "Popular Shopping Ideas" [ref=f3e3743]:
+                    - link "Apply the filter DDR5 to narrow results" [ref=f3e3745] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003099804111%3A27355835031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27355800031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003099804111_2&ds=v1%3A7YBznMYXhLk04Bl9mq0ZVzm7i2Tl8T6MQMp7XBBudjc
+                      - checkbox [aria-hidden] [ref=f3e3748]
+                      - text: DDR5
+                  - listitem "Popular Shopping Ideas" [ref=f3e3750]:
+                    - link "Apply the filter LPDDR3 to narrow results" [ref=f3e3752] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003099804111%3A27355833031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27355800031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003099804111_3&ds=v1%3ASuDE0j3jdBDTEx5Ee20rIp0I6CUElEouar81HkOI7U8
+                      - checkbox [aria-hidden] [ref=f3e3755]
+                      - text: LPDDR3
+                  - listitem "Popular Shopping Ideas" [ref=f3e3757]:
+                    - link "Apply the filter LPDDR4 to narrow results" [ref=f3e3759] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003099804111%3A27355832031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27355800031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003099804111_4&ds=v1%3AbtZcejx1XcCSEnNDevVq9QsdhVZs8yJDwwj1pOJFbZU
+                      - checkbox [aria-hidden] [ref=f3e3762]
+                      - text: LPDDR4
+                  - listitem "Popular Shopping Ideas" [ref=f3e3764]:
+                    - link "Apply the filter LPDDR4X to narrow results" [ref=f3e3766] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003099804111%3A27355830031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27355800031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003099804111_5&ds=v1%3AI0XvqqiJd2KWzjc7pcWV6mZEV%2B3kAKkK%2FRby%2BpKHb0k
+                      - checkbox [aria-hidden] [ref=f3e3769]
+                      - text: LPDDR4X
+                  - listitem "Popular Shopping Ideas" [ref=f3e3771]:
+                    - link "Apply the filter LPDDR5 to narrow results" [ref=f3e3773] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003099804111%3A28220671031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27355800031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003099804111_6&ds=v1%3AA8nlYXNFGmMWiZGEJ%2BcAucc5ENqdhCOpCASrTYeYuCc
+                      - checkbox [aria-hidden] [ref=f3e3776]
+                      - text: LPDDR5
+                  - listitem "Popular Shopping Ideas" [ref=f3e3778]:
+                    - link "Apply the filter LPDDR5X to narrow results" [ref=f3e3780] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003099804111%3A221218425031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27355800031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003099804111_7&ds=v1%3AD%2Fd7EwuMwy2zRUzIY4ZbACP8d2Kj8ixOzF8HPe9Qgbg
+                      - checkbox [aria-hidden] [ref=f3e3783]
+                      - text: LPDDR5X
+              - group [ref=f3e3785]:
+                - heading "Wi-Fi Generation" [level=2] [ref=f3e3786]
+                - list "Wi-Fi Generation" [ref=f3e3787]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3788]:
+                    - link "Apply the filter Wi-Fi 6 to narrow results" [ref=f3e3790] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101014910595111%3A89216019031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=89216012031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101014910595111_1&ds=v1%3A1ZfEbekXIg%2FM36njalJMQrSlHkWKn5%2FJNYjkhOVuPMQ
+                      - checkbox [aria-hidden] [ref=f3e3793]
+                      - text: Wi-Fi 6
+                  - listitem "Popular Shopping Ideas" [ref=f3e3795]:
+                    - link "Apply the filter Wi-Fi 5 to narrow results" [ref=f3e3797] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101014910595111%3A89216017031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=89216012031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101014910595111_2&ds=v1%3ANANwRSV4pTUbFODFrp0xnKuq7hDPg01QEBYI1p6%2BbHg
+                      - checkbox [aria-hidden] [ref=f3e3800]
+                      - text: Wi-Fi 5
+                  - listitem "Popular Shopping Ideas" [ref=f3e3802]:
+                    - link "Apply the filter Wi-Fi 6E to narrow results" [ref=f3e3804] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101014910595111%3A89216016031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=89216012031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101014910595111_3&ds=v1%3ASHLyn56WzX3bWrOQ9l99b0Flbi4J9ABIEcxwPij31D0
+                      - checkbox [aria-hidden] [ref=f3e3807]
+                      - text: Wi-Fi 6E
+                  - listitem "Popular Shopping Ideas" [ref=f3e3809]:
+                    - link "Apply the filter Wi-Fi 7 to narrow results" [ref=f3e3811] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101014910595111%3A89216015031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=89216012031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101014910595111_4&ds=v1%3A5ZKsz6%2BJUwUpEj0AprDBErsxltNd3MJW9A2zUOUivJE
+                      - checkbox [aria-hidden] [ref=f3e3814]
+                      - text: Wi-Fi 7
+                  - listitem "Popular Shopping Ideas" [ref=f3e3816]:
+                    - link "Apply the filter Wi-Fi 4 to narrow results" [ref=f3e3818] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101014910595111%3A89216013031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=89216012031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101014910595111_5&ds=v1%3APyFdnfCP79Ebe8wKiYV9CYU3M%2BrcP8tcn%2Bnrh1wPJng
+                      - checkbox [aria-hidden] [ref=f3e3821]
+                      - text: Wi-Fi 4
+              - group [ref=f3e3823]:
+                - heading "USB Ports" [level=2] [ref=f3e3824]
+                - list "USB Ports" [ref=f3e3825]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3826]:
+                    - link "Apply the filter 1 to narrow results" [ref=f3e3828] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101018035930111%3A222120707031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=222120704031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101018035930111_1&ds=v1%3Ax%2FNSE6VY%2BqIWMub73o3N7vx3U51333w054l2mitDLQQ
+                      - checkbox [aria-hidden] [ref=f3e3831]
+                      - text: "1"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3833]:
+                    - link "Apply the filter 2 to narrow results" [ref=f3e3835] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101018035930111%3A222120708031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=222120704031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101018035930111_2&ds=v1%3AdoIwZ%2FXEC3bJrsEOTRjzB0eXBMHp7sWGC4KrrvubPhc
+                      - checkbox [aria-hidden] [ref=f3e3838]
+                      - text: "2"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3840]:
+                    - link "Apply the filter 3 to narrow results" [ref=f3e3842] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101018035930111%3A222120710031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=222120704031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101018035930111_3&ds=v1%3AuTO3Ik2nHu6LtfSdSbT0uTYi92i41t1Z5a1tePQBGJI
+                      - checkbox [aria-hidden] [ref=f3e3845]
+                      - text: "3"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3847]:
+                    - link "Apply the filter 4 to narrow results" [ref=f3e3849] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101018035930111%3A222120705031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=222120704031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101018035930111_4&ds=v1%3AqVdbdQdzYucbYmhDCaACTywspAqSbCpDZ5DLxE1PSiA
+                      - checkbox [aria-hidden] [ref=f3e3852]
+                      - text: "4"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3854]:
+                    - link "Apply the filter 5 to narrow results" [ref=f3e3856] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101018035930111%3A222120706031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=222120704031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101018035930111_5&ds=v1%3AEKrUb3RPfn0q9Q6PTtNINxfT5N%2BaTEvm1AwacY899wY
+                      - checkbox [aria-hidden] [ref=f3e3859]
+                      - text: "5"
+                  - listitem "Popular Shopping Ideas" [ref=f3e3861]:
+                    - link "Apply the filter 6 to narrow results" [ref=f3e3863] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101018035930111%3A222120709031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=222120704031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101018035930111_6&ds=v1%3AWwSrKzoVP%2F8wvzjZ09sJXCdhFYNrIzYSOCLrP8xJzos
+                      - checkbox [aria-hidden] [ref=f3e3866]
+                      - text: "6"
+              - group [ref=f3e3868]:
+                - heading "Display Maximum Resolution" [level=2] [ref=f3e3869]
+                - list "Display Maximum Resolution" [ref=f3e3870]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3871]:
+                    - link "Apply the filter 1366 x 768 to narrow results" [ref=f3e3873] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101017641222111%3A217422861031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=217422856031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101017641222111_1&ds=v1%3A6nUGqM7BvV42beJJo5Qmk3uhx4k2OayXaLtnKnOJ96Y
+                      - checkbox [aria-hidden] [ref=f3e3876]
+                      - text: 1366 x 768
+                  - listitem "Popular Shopping Ideas" [ref=f3e3878]:
+                    - link "Apply the filter 1920 x 1080 to narrow results" [ref=f3e3880] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101017641222111%3A217422858031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=217422856031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101017641222111_2&ds=v1%3AG%2FECJ3bjC0r1SoZeIqdCM0Y6NIi4%2FoHoZAeH9I9SwzA
+                      - checkbox [aria-hidden] [ref=f3e3883]
+                      - text: 1920 x 1080
+                  - listitem "Popular Shopping Ideas" [ref=f3e3885]:
+                    - link "Apply the filter 2560 x 1440 to narrow results" [ref=f3e3887] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101017641222111%3A217422863031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=217422856031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101017641222111_3&ds=v1%3AInrDa%2BkRSb5Z50pXRxU%2FeqymMVqQp5pjrBlPRzivwK4
+                      - checkbox [aria-hidden] [ref=f3e3890]
+                      - text: 2560 x 1440
+                  - listitem "Popular Shopping Ideas" [ref=f3e3892]:
+                    - link "Apply the filter 2560 x 1600 to narrow results" [ref=f3e3894] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101017641222111%3A217422860031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=217422856031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101017641222111_4&ds=v1%3AmX4jge0oBKFdtp0uwS9Uk5tFpfBDu4HlvXPRz%2BrB8DI
+                      - checkbox [aria-hidden] [ref=f3e3897]
+                      - text: 2560 x 1600
+                  - listitem "Popular Shopping Ideas" [ref=f3e3899]:
+                    - link "Apply the filter 3456 x 2234 to narrow results" [ref=f3e3901] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101017641222111%3A217422859031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=217422856031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101017641222111_5&ds=v1%3AeAPfwk%2Fk8j%2F%2FM1%2F6RUgBru0ssOt10NtymUtq2ab5RpA
+                      - checkbox [aria-hidden] [ref=f3e3904]
+                      - text: 3456 x 2234
+              - group [ref=f3e3906]:
+                - heading "Country of Origin" [level=2] [ref=f3e3907]
+                - list "Country of Origin" [ref=f3e3908]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3909]:
+                    - link "Apply the filter India to narrow results" [ref=f3e3911] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_country_of_origin-bin%3AIN&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=215263484031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_country_of_origin-bin_1&ds=v1%3A2NZahZxx7uBd%2BdxLH6QTDIfz7DzZvPtRyaeRxoBc0rc
+                      - checkbox [aria-hidden] [ref=f3e3914]
+                      - text: India
+                  - listitem "Popular Shopping Ideas" [ref=f3e3916]:
+                    - link "Apply the filter China to narrow results" [ref=f3e3918] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_country_of_origin-bin%3ACN&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=215263484031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_country_of_origin-bin_2&ds=v1%3A2PuS%2BBB5VEU6y9v8Zs7n%2FbMxCiKR0317t9MMA%2BCL4AU
+                      - checkbox [aria-hidden] [ref=f3e3921]
+                      - text: China
+                  - listitem "Popular Shopping Ideas" [ref=f3e3923]:
+                    - link "Apply the filter United States to narrow results" [ref=f3e3925] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_country_of_origin-bin%3AUS&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=215263484031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_country_of_origin-bin_3&ds=v1%3AGwz78NW3XLbsbGCY0lCequpuNfKkhVSwb2yaRZnEHBk
+                      - checkbox [aria-hidden] [ref=f3e3928]
+                      - text: United States
+                  - listitem "Popular Shopping Ideas" [ref=f3e3930]:
+                    - link "Apply the filter Vietnam to narrow results" [ref=f3e3932] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_country_of_origin-bin%3AVN&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=215263484031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_country_of_origin-bin_4&ds=v1%3AuAuZxQqGtevNmoG9nHwCpQPQ9VpcLPfRK%2Bw5vZRdPw8
+                      - checkbox [aria-hidden] [ref=f3e3935]
+                      - text: Vietnam
+              - group [ref=f3e3937]:
+                - heading "Hardware Interface" [level=2] [ref=f3e3938]
+                - list "Hardware Interface" [ref=f3e3939]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3940]:
+                    - link "Apply the filter USB to narrow results" [ref=f3e3942] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119736111%3A27402476031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27402475031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119736111_1&ds=v1%3AZP5FFWxXswzX9zypY38mi3utqpXj2%2F%2F8EmilHBPde8A
+                      - checkbox [aria-hidden] [ref=f3e3945]
+                      - text: USB
+                  - listitem "Popular Shopping Ideas" [ref=f3e3947]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=f3e3949] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119736111%3A30107424031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27402475031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119736111_2&ds=v1%3AIGfIAUuWiVvIAvJ7U7jsSUG3Obg3EzRcWTwKPpIzFp0
+                      - checkbox [aria-hidden] [ref=f3e3952]
+                      - text: Bluetooth
+                  - listitem "Popular Shopping Ideas" [ref=f3e3954]:
+                    - link "Apply the filter HDMI to narrow results" [ref=f3e3956] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119736111%3A27402481031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27402475031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119736111_3&ds=v1%3ACrhZp7P%2FBf8LPx66XF1e%2Fb0hP7cgtWVtT%2BdTwnTxXZE
+                      - checkbox [aria-hidden] [ref=f3e3959]
+                      - text: HDMI
+                  - listitem "Popular Shopping Ideas" [ref=f3e3961]:
+                    - link "Apply the filter 3.5mm Audio to narrow results" [ref=f3e3963] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119736111%3A30107470031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27402475031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119736111_4&ds=v1%3AfwxyEcKxMyV0Qj6ckiPwHMdPE04oatAMApFd9JkkiNw
+                      - checkbox [aria-hidden] [ref=f3e3966]
+                      - text: 3.5mm Audio
+                  - listitem "Popular Shopping Ideas" [ref=f3e3968]:
+                    - link "Apply the filter 802.11 ac/b/g/n to narrow results" [ref=f3e3970] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119736111%3A30107425031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27402475031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119736111_5&ds=v1%3A6NR%2BOaamB6edJ1uWPxyGjkOLTUI8MRQVaPAxy8qQU80
+                      - checkbox [aria-hidden] [ref=f3e3973]
+                      - text: 802.11 ac/b/g/n
+                  - listitem "Popular Shopping Ideas" [ref=f3e3975]:
+                    - link "Apply the filter 802.11 b/g to narrow results" [ref=f3e3977] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119736111%3A30107345031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27402475031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119736111_6&ds=v1%3AxGIoofGXoHIHCWtg1Y1ClYBZ4GTOjy%2BdEa8wmb5Ta9E
+                      - checkbox [aria-hidden] [ref=f3e3980]
+                      - text: 802.11 b/g
+                  - listitem "Popular Shopping Ideas" [ref=f3e3982]:
+                    - link "Apply the filter Bluetooth 5 to narrow results" [ref=f3e3984] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-1003119736111%3A30107426031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=27402475031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-1003119736111_7&ds=v1%3A%2B6bNb%2Ftv4M%2BWIsEwk2aLz2grUbiZFQ4NDkqdu6PNO4s
+                      - checkbox [aria-hidden] [ref=f3e3987]
+                      - text: Bluetooth 5
+                  - listitem [ref=f3e3989]:
+                    - button "See more, Hardware Interface" [ref=f3e3992] [cursor=pointer]: See more
+              - group [ref=f3e3994]:
+                - heading "RAM Type" [level=2] [ref=f3e3995]
+                - list "RAM Type" [ref=f3e3996]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e3997]:
+                    - link "Apply the filter DDR SDRAM to narrow results" [ref=f3e3999] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495447111%3A100424336031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100424326031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495447111_1&ds=v1%3ACrsY5iLUReBH7d0QkeErSiwetfYyjR4pgFNo31Bph8A
+                      - checkbox [aria-hidden] [ref=f3e4002]
+                      - text: DDR SDRAM
+                  - listitem "Popular Shopping Ideas" [ref=f3e4004]:
+                    - link "Apply the filter DDR3 SDRAM to narrow results" [ref=f3e4006] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495447111%3A100424337031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100424326031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495447111_2&ds=v1%3Ayx6%2FcTVRBarc9bERYHCPUzeUQe2MtkwMlfMHscDuBzM
+                      - checkbox [aria-hidden] [ref=f3e4009]
+                      - text: DDR3 SDRAM
+                  - listitem "Popular Shopping Ideas" [ref=f3e4011]:
+                    - link "Apply the filter DDR4 SDRAM to narrow results" [ref=f3e4013] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495447111%3A100424338031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100424326031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495447111_3&ds=v1%3AGVccgIQBrLBAPeKd3xd9Koue71S4Sy7yz%2FGi%2FXclF%2FI
+                      - checkbox [aria-hidden] [ref=f3e4016]
+                      - text: DDR4 SDRAM
+                  - listitem "Popular Shopping Ideas" [ref=f3e4018]:
+                    - link "Apply the filter DDR5 RAM to narrow results" [ref=f3e4020] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495447111%3A100424339031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100424326031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495447111_4&ds=v1%3ACvNPrQFQ6pt8p73rmnF8sK7EQJZ%2BzDzQYhyNnR93pHc
+                      - checkbox [aria-hidden] [ref=f3e4023]
+                      - text: DDR5 RAM
+                  - listitem "Popular Shopping Ideas" [ref=f3e4025]:
+                    - link "Apply the filter DIMM to narrow results" [ref=f3e4027] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495447111%3A100424331031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100424326031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495447111_5&ds=v1%3AFJYMMhhSnxxQP4zhDVYZBcxrxoB8Ixq2FCnFIDNDAXk
+                      - checkbox [aria-hidden] [ref=f3e4030]
+                      - text: DIMM
+                  - listitem "Popular Shopping Ideas" [ref=f3e4032]:
+                    - link "Apply the filter SDRAM to narrow results" [ref=f3e4034] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495447111%3A100424333031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100424326031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495447111_6&ds=v1%3ARREJ2Ad4kEDTvwLWduRMxC2RA4xlIyt8LLFQzIXpAmM
+                      - checkbox [aria-hidden] [ref=f3e4037]
+                      - text: SDRAM
+                  - listitem "Popular Shopping Ideas" [ref=f3e4039]:
+                    - link "Apply the filter SODIMM to narrow results" [ref=f3e4041] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_g-101015495447111%3A100424332031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=100424326031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_g-101015495447111_7&ds=v1%3AEg9K9i%2BaTAakr9aXykknScdsIgchxksvIi9Xs%2FqEXBU
+                      - checkbox [aria-hidden] [ref=f3e4044]
+                      - text: SODIMM
+              - group [ref=f3e4046]:
+                - heading "Laptop Type" [level=2] [ref=f3e4047]
+                - list "Laptop Type" [ref=f3e4048]:
+                  - listitem "Popular Shopping Ideas" [ref=f3e4049]:
+                    - link "Apply the filter Ultrabook to narrow results" [ref=f3e4051] [cursor=pointer]:
+                      - /url: /s?k=Laptop&rh=p_n_feature_four_browse-bin%3A7005008031&dc&crid=UTNM8TIC52V4&qid=1797666619&rnid=7005004031&sprefix=laptop%2Caps%2C262&ref=sr_nr_p_n_feature_four_browse-bin_1&ds=v1%3AEmP7PNep8Ib%2FCboBD8JaMAJSeDHiDB1cdZBRIpJzuMY
+                      - checkbox [aria-hidden] [ref=f3e4054]
+                      - text: Ultrabook
+    - complementary "Your recently viewed items and featured recommendations" [ref=f3e4056]:
+      - generic [ref=f3e4064]:
+        - heading "See personalized recommendations" [level=2] [ref=f3e4065]
+        - link "Sign in" [ref=f3e4068] [cursor=pointer]:
+          - /url: https://www.amazon.in/ap/signin?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fref%3Drhf_sign_in&openid.assoc_handle=inflex&openid.pape.max_auth_age=0
+        - generic [ref=f3e4069]:
+          - text: New customer?
+          - link "Start here." [ref=f3e4070] [cursor=pointer]:
+            - /url: https://www.amazon.in/ap/register?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fref%3Drhf_sign_in&openid.assoc_handle=inflex
+    - generic [ref=f3e4071]:
+      - button "Back to top" [ref=f3e4072] [cursor=pointer]
+      - generic [ref=f3e4074]:
+        - generic [ref=f3e4075]:
+          - heading "Get to Know Us" [level=6] [ref=f3e4076]
+          - list [ref=f3e4077]:
+            - listitem [ref=f3e4078]:
+              - link "About Amazon" [ref=f3e4079] [cursor=pointer]:
+                - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f3e4080]:
+              - link "Careers" [ref=f3e4081] [cursor=pointer]:
+                - /url: https://amazon.jobs
+            - listitem [ref=f3e4082]:
+              - link "Press Releases" [ref=f3e4083] [cursor=pointer]:
+                - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f3e4084]:
+              - link "Amazon Science" [ref=f3e4085] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=f3e4087]:
+          - heading "Connect with Us" [level=6] [ref=f3e4088]
+          - list [ref=f3e4089]:
+            - listitem [ref=f3e4090]:
+              - link "Facebook" [ref=f3e4091] [cursor=pointer]:
+                - /url: https://www.facebook.com/AmazonIN
+            - listitem [ref=f3e4092]:
+              - link "Twitter" [ref=f3e4093] [cursor=pointer]:
+                - /url: https://x.com/AmazonIN
+            - listitem [ref=f3e4094]:
+              - link "Instagram" [ref=f3e4095] [cursor=pointer]:
+                - /url: https://www.instagram.com/amazondotin
+        - generic [ref=f3e4097]:
+          - heading "Make Money with Us" [level=6] [ref=f3e4098]
+          - list [ref=f3e4099]:
+            - listitem [ref=f3e4100]:
+              - link "Sell on Amazon" [ref=f3e4101] [cursor=pointer]:
+                - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+            - listitem [ref=f3e4102]:
+              - link "Sell under Amazon Accelerator" [ref=f3e4103] [cursor=pointer]:
+                - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+            - listitem [ref=f3e4104]:
+              - link "Protect and Build Your Brand" [ref=f3e4105] [cursor=pointer]:
+                - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+            - listitem [ref=f3e4106]:
+              - link "Amazon Global Selling" [ref=f3e4107] [cursor=pointer]:
+                - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+            - listitem [ref=f3e4108]:
+              - link "Supply to Amazon" [ref=f3e4109] [cursor=pointer]:
+                - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+            - listitem [ref=f3e4110]:
+              - link "Become an Affiliate" [ref=f3e4111] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+            - listitem [ref=f3e4112]:
+              - link "Fulfilment by Amazon" [ref=f3e4113] [cursor=pointer]:
+                - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+            - listitem [ref=f3e4114]:
+              - link "Advertise Your Products" [ref=f3e4115] [cursor=pointer]:
+                - /url: https://advertising.amazon.in/?ref=Amz.in
+            - listitem [ref=f3e4116]:
+              - link "Amazon Pay on Merchants" [ref=f3e4117] [cursor=pointer]:
+                - /url: https://www.amazonpay.in/merchant?ref_=footer_mm_apay
+        - generic [ref=f3e4119]:
+          - heading "Let Us Help You" [level=6] [ref=f3e4120]
+          - list [ref=f3e4121]:
+            - listitem [ref=f3e4122]:
+              - link "Your Account" [ref=f3e4123] [cursor=pointer]:
+                - /url: /gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=f3e4124]:
+              - link "Returns Centre" [ref=f3e4125] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=f3e4126]:
+              - link "Recalls and Product Safety Alerts" [ref=f3e4127] [cursor=pointer]:
+                - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+            - listitem [ref=f3e4128]:
+              - link "100% Purchase Protection" [ref=f3e4129] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+            - listitem [ref=f3e4130]:
+              - link "Amazon App Download" [ref=f3e4131] [cursor=pointer]:
+                - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+            - listitem [ref=f3e4132]:
+              - link "Help" [ref=f3e4133] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+      - generic [ref=f3e4135]:
+        - link "Amazon India Home" [ref=f3e4138] [cursor=pointer]:
+          - /url: /ref=footer_logo
+        - generic [ref=f3e4141]:
+          - generic [ref=f3e4142]:
+            - link "Choose a language for shopping. Current selection is English." [ref=f3e4143] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=f3e4145]: English
+            - button "Expand to Change Language or Country" [ref=f3e4146] [cursor=pointer]
+          - button "Choose a country/region for shopping. The current selection is India." [ref=f3e4147] [cursor=pointer]:
+            - generic [ref=f3e4149]: India
+      - generic "More on Amazon" [ref=f3e4150]:
+        - generic "More on Amazon" [ref=f3e4151]:
+          - list [ref=f3e4152]:
+            - listitem [ref=f3e4153]:
+              - link [ref=f3e4154] [cursor=pointer]:
+                - /url: https://www.abebooks.com/
+                - heading "AbeBooks" [level=5] [ref=f3e4155]
+                - generic [ref=f3e4156]: Books, art& collectibles
+            - listitem [aria-hidden] [ref=f3e4157]
+            - listitem [ref=f3e4158]:
+              - link [ref=f3e4159] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=f3e4160]
+                - generic [ref=f3e4161]: Scalable CloudComputing Services
+            - listitem [aria-hidden] [ref=f3e4162]
+            - listitem [ref=f3e4163]:
+              - link [ref=f3e4164] [cursor=pointer]:
+                - /url: https://www.audible.in/
+                - heading "Audible" [level=5] [ref=f3e4165]
+                - generic [ref=f3e4166]: DownloadAudio Books
+            - listitem [aria-hidden] [ref=f3e4167]
+            - listitem [ref=f3e4168]:
+              - link [ref=f3e4169] [cursor=pointer]:
+                - /url: https://www.imdb.com/
+                - heading "IMDb" [level=5] [ref=f3e4170]
+                - generic [ref=f3e4171]: Movies, TV& Celebrities
+          - list [ref=f3e4172]:
+            - listitem [ref=f3e4173]:
+              - link [ref=f3e4174] [cursor=pointer]:
+                - /url: https://www.shopbop.com/
+                - heading "Shopbop" [level=5] [ref=f3e4175]
+                - generic [ref=f3e4176]: DesignerFashion Brands
+            - listitem [aria-hidden] [ref=f3e4177]
+            - listitem [ref=f3e4178]:
+              - link [ref=f3e4179] [cursor=pointer]:
+                - /url: /business?ref=footer_aingw
+                - heading "Amazon Business" [level=5] [ref=f3e4180]
+                - generic [ref=f3e4181]: Everything ForYour Business
+            - listitem [aria-hidden] [ref=f3e4182]
+            - listitem [ref=f3e4183]:
+              - link "Amazon Music Stream millions of songs" [ref=f3e4184] [cursor=pointer]:
+                - /url: /music/player?ref=footer_apm
+                - heading "Amazon Music" [level=5] [ref=f3e4185]
+                - generic [ref=f3e4186]: Stream millions of songs
+            - listitem [aria-hidden] [ref=f3e4187]
+            - listitem [aria-hidden] [ref=f3e4188]
+      - generic [ref=f3e4189]:
+        - list [ref=f3e4190]:
+          - listitem [ref=f3e4191]:
+            - link "Conditions of Use & Sale" [ref=f3e4192] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+          - listitem [ref=f3e4193]:
+            - link "Privacy Notice" [ref=f3e4194] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+          - listitem [ref=f3e4195]:
+            - link "Interest-Based Ads" [ref=f3e4196] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+        - generic [ref=f3e4197]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=f3e4199]:
+      - iframe [ref=f5e2]
+  - status
+```
+
+# Test source
+
+```ts
+  444 | 				expect.soft(match.status, `Filter '${filter}' does not fit the product (Screen Size row says: ${match.rowValue}): ${title.slice(0, 80)}`).toBe("match");
+  445 | 			} else {
+  446 | 				console.log(`[${testName}] Filter '${filter}' fits the Screen Size row (${match.rowValue}) on '${title.slice(0, 60)}'`);
+  447 | 			}
+  448 | 		}
+  449 | 		console.log(`[${testName}] Summary: ${results.length} products read, ${compared} compared, ${skipped} skipped (nothing to compare), ${mismatched} did not fit the filter.`);
+  450 | 		// 5. Something compared: if no product could be compared, nothing was checked, so fail instead of passing.
+  451 | 		requireSome(compared, 'At least one product could be compared with the Screen Size filter');
+  452 | 
+  453 | 	});
+  454 | 
+  455 | 
+  456 | 
+  457 | for (const { option, name } of deliveryDayTests) {
+  458 | if (appliesTo(option, searchTerm)) sharded(`${searchTerm}: ${name} `, async ({ page }, testInfo) => {
+  459 | 	const landingPage = new AmazonLandingPage(page);
+  460 | 	const genericUtility = new GenericUtility(page, testInfo);
+  461 | 	const sharedFilterFlows = new SharedFilterFlows(page, testInfo);
+  462 | 
+  463 | 	await landingPage.openingLandingPage();
+  464 | 	await genericUtility.clearBlockers();
+  465 | 	await landingPage.givingInputWithinSearchBar(searchTerm);
+  466 | 	await landingPage.clickingOnSubmitSearchButton();
+  467 | 	await genericUtility.clearBlockers();
+  468 | 
+  469 | 	// An option the page does not offer is a skip with the reason, never a pass. Amazon shows Get It Today only when same-day delivery exists.
+  470 | 	const missing: string = await genericUtility.deliveryOptionMissingReason(option, searchTerm);
+  471 | 	testInfo.skip(missing !== "", missing);
+  472 | 
+  473 | 	const result = await sharedFilterFlows.applyDeliveryDayOptionAndCheckCards(option);
+  474 | 	// The check could be made (the option was selected, cards were read, something was judged): a hard check.
+  475 | 	expect(result.ready, result.message).toBe(true);
+  476 | 	// Strict: one card that does not fit fails the test; the message lists every such card.
+  477 | 	expect.soft(result.valid, result.message).toBe(true);
+  478 | });
+  479 | }
+  480 | 
+  481 | if (appliesTo("Display Type", searchTerm)) sharded(`${searchTerm}: verifyingDisplayTypeFilterFunctionality `,async ({page},testInfo)=> {
+  482 | 		
+  483 | 				
+  484 | 		
+  485 | 	  const landingPage = new AmazonLandingPage(page);
+  486 |   const productPage = new ProductListingPage(page);
+  487 |   const genericUtility = new GenericUtility(page,testInfo);
+  488 | 	const sharedFilterFlows = new SharedFilterFlows(page,testInfo);
+  489 |   const testName: string = testInfo.title;
+  490 | 
+  491 | 	
+  492 | 		await landingPage.openingLandingPage();
+  493 | 		await genericUtility.clearBlockers();
+  494 | 		await landingPage.givingInputWithinSearchBar(searchTerm);
+  495 | 		await landingPage.clickingOnSubmitSearchButton();
+  496 | 
+  497 | 		await genericUtility.clearBlockers();
+  498 | 		await genericUtility.requireFilter("Display Type");
+  499 | 
+  500 | 
+  501 | 
+  502 | 		let results:Map<string,string | number |boolean |null |string[]>[] =await sharedFilterFlows.applyFilterAndValidateProductsWithResult(productPage.listDisplayTypeOptionsBy,"displaytype");
+  503 | 
+  504 | 		// 1. Filter applied: every option should have been clicked and shown as applied.
+  505 | 		expect.soft(sharedFilterFlows.notAppliedOptions.length, `Every filter option was applied (not applied: ${sharedFilterFlows.notAppliedOptions.join(', ') || 'none'})`).toBe(0);
+  506 | 		// 2. Data extracted: drop products whose page details were not read (not a filter defect).
+  507 | 		results = genericUtility.onlyCapturedProducts(results, testName);
+  508 | 		// 3. List has data: nothing validated means nothing was checked, so fail instead of passing.
+  509 | 		requireSome(results.length, 'At least one product was validated (the filter returned products and a product page could be read)');
+  510 | 
+  511 | 
+  512 |     		console.log(`[${testName}] Retrieved ${results.length} results from applyFilterAndValidateProductsWithResult.`);
+  513 | 		
+  514 | 
+  515 | 		let compared:number = 0;
+  516 | 		let skipped:number = 0;
+  517 | 		let mismatched:number = 0;
+  518 | 		for (const product of results) {
+  519 | 			const filter:string = genericUtility.safeLower(product.get("filter"));
+  520 | 			const title:string = genericUtility.safeLower(product.get("title"));
+  521 | 			const keyFeatures:string = genericUtility.safeLower(product.get("keyFeatures"));
+  522 | 			const about :string= genericUtility.safeLower(product.get("about"));
+  523 | 			const techDetails:string = genericUtility.safeLower(product.get("techDetails"));
+  524 | 			const match = displayTypeMatch(filter, { title, keyFeatures, about, techDetails });
+  525 | 
+  526 | 			// 4. Comparable: a product with no Display Type row cannot be judged, so it is counted as skipped, not as a mismatch.
+  527 | 			if (match.status === "unknown") {
+  528 | 				console.warn(`[${testName}] No Display Type row on product '${title}'; not counting it as a mismatch`);
+  529 | 				skipped++;
+  530 | 				continue;
+  531 | 			}
+  532 | 			compared++;
+  533 | 
+  534 | 			if (match.status === "mismatch") {
+  535 | 				mismatched++;
+  536 | 				console.error(`[${testName}] Mismatch found for filter '${filter}' on product '${title}' (row says: ${match.rowValue})`);
+  537 | 				// Into the test log (console lines are not in it): the row and the display lines of the page, to tell Amazon's own contradiction from a matcher gap.
+  538 | 				const displayLines: string = `${techDetails}\n${keyFeatures}`.split("\n").filter((line: string) => /display|screen/i.test(line)).map((line: string) => line.trim().slice(0, 120)).slice(0, 6).join(" || ");
+  539 | 				log.warn(`Display Type mismatch for '${filter}' on '${title.slice(0, 80)}': the row says '${match.rowValue}' (source ${match.source}); display lines on the page: ${displayLines || "none"}`);
+  540 | 				console.debug(`[${testName}] Key Features: ${keyFeatures}`);
+  541 | 				console.debug(`[${testName}] About: ${about}`);
+  542 | 				console.debug(`[${testName}] Tech Details: ${techDetails}`);
+  543 | 
+> 544 | 				expect.soft(match.status, `Filter '${filter}' does not fit the product (Display Type row says: ${match.rowValue}): ${title.slice(0, 80)}`).toBe("match");
+      |                                                                                                                                                ^ Error: Filter 'oled' does not fit the product (Display Type row says: lcd): acer swift lite 14, intel core ultra 5 115u processor, 16 gb, 512 gb, wuxga oled
+  545 | 			} else {
+  546 | 				console.log(`[${testName}] Filter '${filter}' found in the Display Type row (${match.rowValue}) on '${title.slice(0, 60)}'`);
+  547 | 			}
+  548 | 		}
+  549 | 		console.log(`[${testName}] Summary: ${results.length} products read, ${compared} compared, ${skipped} skipped (nothing to compare), ${mismatched} did not fit the filter.`);
+  550 | 		// 5. Something compared: if no product could be compared, nothing was checked, so fail instead of passing.
+  551 | 		requireSome(compared, 'At least one product could be compared with the Display Type filter');
+  552 | 
+  553 | 	});
+  554 | 
+  555 | 
+  556 | 
+  557 | if (appliesTo("Rear Camera Photo Sensor Resolution", searchTerm)) sharded(`${searchTerm}: verifyingRearCameraPhotoSensorResolutionFilterFunctionality `,async ({page},testInfo)=> {
+  558 | 		
+  559 | 				
+  560 | 		
+  561 | 	  const landingPage = new AmazonLandingPage(page);
+  562 |   const productPage = new ProductListingPage(page);
+  563 |   const genericUtility = new GenericUtility(page,testInfo);
+  564 | 	const sharedFilterFlows = new SharedFilterFlows(page,testInfo);
+  565 |   const testName: string = testInfo.title;
+  566 | 
+  567 | 	
+  568 | 		await landingPage.openingLandingPage();
+  569 | 		await genericUtility.clearBlockers();
+  570 | 		await landingPage.givingInputWithinSearchBar(searchTerm);
+  571 | 		await landingPage.clickingOnSubmitSearchButton();
+  572 | 
+  573 | 		await genericUtility.clearBlockers();
+  574 | 		await genericUtility.requireFilter("Rear Camera Photo Sensor Resolution");
+  575 | 
+  576 | 
+  577 | 
+  578 | 		let results:Map<string,string | number |boolean |null |string[]>[] =await sharedFilterFlows.applyFilterAndValidateProductsWithResult(productPage.listMobilePhonePrimaryCameraResolutionOptionsBy,"mobilephoneprimarycameraresolution");
+  579 | 
+  580 | 		// 1. Filter applied: every option should have been clicked and shown as applied.
+  581 | 		expect.soft(sharedFilterFlows.notAppliedOptions.length, `Every filter option was applied (not applied: ${sharedFilterFlows.notAppliedOptions.join(', ') || 'none'})`).toBe(0);
+  582 | 		// 2. Data extracted: drop products whose page details were not read (not a filter defect).
+  583 | 		results = genericUtility.onlyCapturedProducts(results, testName);
+  584 | 		// 3. List has data: nothing validated means nothing was checked, so fail instead of passing.
+  585 | 		requireSome(results.length, 'At least one product was validated (the filter returned products and a product page could be read)');
+  586 | 
+  587 | 
+  588 |     		console.log(`[${testName}] Retrieved ${results.length} results from applyFilterAndValidateProductsWithResult.`);
+  589 | 		
+  590 | 
+  591 | 		let compared:number = 0;
+  592 | 		let skipped:number = 0;
+  593 | 		let mismatched:number = 0;
+  594 | 		for (const product of results) {
+  595 | 			const filter:string = genericUtility.safeLower(product.get("filter"));
+  596 | 			const title:string = genericUtility.safeLower(product.get("title"));
+  597 | 			const keyFeatures:string = genericUtility.safeLower(product.get("keyFeatures"));
+  598 | 			const about :string= genericUtility.safeLower(product.get("about"));
+  599 | 			const techDetails:string = genericUtility.safeLower(product.get("techDetails"));
+  600 | 			const match = rangeMatch(filter, ["rear facing camera photo sensor resolution"], { title, keyFeatures, about, techDetails });
+  601 | 
+  602 | 			// 4. Comparable: without a Camera Resolution row in the spec table nothing can be said, so the product is skipped.
+  603 | 			if (match.status === "unknown") {
+  604 | 				console.warn(`[${testName}] No usable Camera Resolution row for filter '${filter}' on product '${title}'; not counting it as a mismatch`);
+  605 | 				skipped++;
+  606 | 				continue;
+  607 | 			}
+  608 | 			compared++;
+  609 | 
+  610 | 			if (match.status === "mismatch") {
+  611 | 				mismatched++;
+  612 | 				console.error(`[${testName}] Mismatch found for filter '${filter}' on product '${title}' (row says: ${match.rowValue})`);
+  613 | 				console.debug(`[${testName}] Key Features: ${keyFeatures}`);
+  614 | 				console.debug(`[${testName}] About: ${about}`);
+  615 | 				console.debug(`[${testName}] Tech Details: ${techDetails}`);
+  616 | 
+  617 | 				expect.soft(match.status, `Filter '${filter}' does not fit the product (Camera Resolution row says: ${match.rowValue}): ${title.slice(0, 80)}`).toBe("match");
+  618 | 			} else {
+  619 | 				console.log(`[${testName}] Filter '${filter}' fits the Camera Resolution row (${match.rowValue}) on '${title.slice(0, 60)}'`);
+  620 | 			}
+  621 | 		}
+  622 | 		console.log(`[${testName}] Summary: ${results.length} products read, ${compared} compared, ${skipped} skipped (nothing to compare), ${mismatched} did not fit the filter.`);
+  623 | 		// 5. Something compared: if no product could be compared, nothing was checked, so fail instead of passing.
+  624 | 		requireSome(compared, 'At least one product could be compared with the Camera Resolution filter');
+  625 | 
+  626 | 	});
+  627 | 
+  628 | 
+  629 | if (appliesTo("Processor Speed", searchTerm)) sharded(`${searchTerm}: verifyingProcessorSpeedFilterFunctionality `,async ({page},testInfo)=> {
+  630 | 		
+  631 | 				
+  632 | 		
+  633 | 	  const landingPage = new AmazonLandingPage(page);
+  634 |   const productPage = new ProductListingPage(page);
+  635 |   const genericUtility = new GenericUtility(page,testInfo);
+  636 | 	const sharedFilterFlows = new SharedFilterFlows(page,testInfo);
+  637 |   const testName: string = testInfo.title;
+  638 | 
+  639 | 	
+  640 | 		await landingPage.openingLandingPage();
+  641 | 		await genericUtility.clearBlockers();
+  642 | 		await landingPage.givingInputWithinSearchBar(searchTerm);
+  643 | 		await landingPage.clickingOnSubmitSearchButton();
+  644 | 
+```

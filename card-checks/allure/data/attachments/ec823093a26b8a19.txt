@@ -1,0 +1,94 @@
+2026-12-19 07:45:12.146 INFO  [Test] Started 'Mobile: Pay On Delivery filter, checked on the product pages' (project: chromium, worker 2)
+
+2026-12-19 07:45:12.213 INFO  [CardChecks] ============ RULE: Mobile Pay On Delivery: the filter is applied; each product page read must show the Pay on Delivery card (a product that cannot be shipped to the location is not judged); every judged product page must fit ============
+
+2026-12-19 07:45:12.214 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-19 07:45:12.214 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:45:13.886 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-19 07:45:18.378 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-19 07:45:23.393 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-19 07:45:23.606 INFO  [GenericUtility] In the left navigation: 'Pay On Delivery'
+2026-12-19 07:45:24.163 INFO  [GenericUtility] 'Pay On Delivery': the options settled at 1 option(s)
+2026-12-19 07:45:24.216 INFO  [CardFilterFlows] 'Pay On Delivery' options on the page: [Eligible for Pay On Delivery]
+2026-12-19 07:45:24.217 INFO  [RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+
+2026-12-19 07:45:24.217 INFO  [CardFilterFlows] ============ FILTER 'Pay On Delivery': checking 1 of 1 option(s) ============
+
+2026-12-19 07:45:24.217 INFO  [CardFilterFlows] ============ OPTION 'Eligible for Pay On Delivery' (1 of 1) ============
+2026-12-19 07:45:24.217 INFO  [CardFilterFlows] Clicking 'Eligible for Pay On Delivery'
+2026-12-19 07:45:26.200 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery' applied after 1983 ms: the "Clear" link of the filter shows
+2026-12-19 07:45:27.225 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:45:27.716 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:45:27.740 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Eligible for Pay On Delivery'
+2026-12-19 07:45:29.403 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery' cleared
+
+2026-12-19 07:45:29.404 INFO  [CardFilterFlows] ============ FILTER 'Pay On Delivery' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-19 07:45:29.405 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:45:29.405 INFO  [ProductPageFlows] Product 1 of 16: B0G2B1S4YL 'Redmi 15C 5G Prime Edition (Dusk Purple, 4GB + 128GB) | Massive 6000mA'
+2026-12-19 07:45:33.165 INFO  [ProductPageFlows] Product B0G2B1S4YL: the page loaded (amazon.in/dp/B0G2B1S4YL?th=1)
+2026-12-19 07:45:33.169 INFO  [ProductPageFlows] Product B0G2B1S4YL: it is a product page (its title is there); reading it
+2026-12-19 07:45:33.231 INFO  [ProductPageFlows] Product B0G2B1S4YL: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:45:35.243 INFO  [ProductPageFlows] Product 2 of 16: B0FVW9B8GQ 'Motorola G06 Power (Pantone Laurel Oak, 4GB RAM, 64GB Storage) | 6.88"'
+2026-12-19 07:45:39.193 INFO  [ProductPageFlows] Product B0FVW9B8GQ: the page loaded (amazon.in/dp/B0FVW9B8GQ)
+2026-12-19 07:45:39.197 INFO  [ProductPageFlows] Product B0FVW9B8GQ: it is a product page (its title is there); reading it
+2026-12-19 07:45:39.251 INFO  [ProductPageFlows] Product B0FVW9B8GQ: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:45:41.262 INFO  [ProductPageFlows] Product 3 of 16: B0FVWCT477 'Motorola G06 (Tapestry, 4GB RAM, 64GB Storage)'
+2026-12-19 07:45:45.249 INFO  [ProductPageFlows] Product B0FVWCT477: the page loaded (amazon.in/dp/B0FVWCT477)
+2026-12-19 07:45:45.253 INFO  [ProductPageFlows] Product B0FVWCT477: it is a product page (its title is there); reading it
+2026-12-19 07:45:45.322 INFO  [ProductPageFlows] Product B0FVWCT477: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:45:47.332 INFO  [ProductPageFlows] Product 4 of 16: B0H7SB1JH7 'OnePlus N6x | 4GB+64GB | Burgundy Red | 7000mAh Battery | Power for Da'
+2026-12-19 07:45:51.103 INFO  [ProductPageFlows] Product B0H7SB1JH7: the page loaded (amazon.in/dp/B0H7SB1JH7?th=1)
+2026-12-19 07:45:51.107 INFO  [ProductPageFlows] Product B0H7SB1JH7: it is a product page (its title is there); reading it
+2026-12-19 07:45:51.201 INFO  [ProductPageFlows] Product B0H7SB1JH7: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:45:53.219 INFO  [ProductPageFlows] Product 5 of 16: B0GTRM9NQ7 'realme narzo 100 Lite 5G (Thunder Black,4GB+64GB) | 7000mAh Titan Batt'
+2026-12-19 07:45:56.730 INFO  [ProductPageFlows] Product B0GTRM9NQ7: the page loaded (amazon.in/dp/B0GTRM9NQ7?th=1)
+2026-12-19 07:45:56.735 INFO  [ProductPageFlows] Product B0GTRM9NQ7: it is a product page (its title is there); reading it
+2026-12-19 07:45:56.821 INFO  [ProductPageFlows] Product B0GTRM9NQ7: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:45:58.836 INFO  [ProductPageFlows] Product 6 of 16: B0H2WY8H5C 'Motorola Moto g37 Power 5G (Pantone Nautical Blue, 128GB Storage, 4GB '
+2026-12-19 07:46:02.961 INFO  [ProductPageFlows] Product B0H2WY8H5C: the page loaded (amazon.in/dp/B0H2WY8H5C)
+2026-12-19 07:46:02.970 INFO  [ProductPageFlows] Product B0H2WY8H5C: it is a product page (its title is there); reading it
+2026-12-19 07:46:03.044 INFO  [ProductPageFlows] Product B0H2WY8H5C: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:46:05.054 INFO  [ProductPageFlows] Product 7 of 16: B07WYJVMY6 'iQOO Z11 Lite 44W 5G (Midnight Blue, 4GB RAM, 64GB Storage)'
+2026-12-19 07:46:08.583 INFO  [ProductPageFlows] Product B07WYJVMY6: the page loaded (amazon.in/dp/B07WYJVMY6?th=1)
+2026-12-19 07:46:08.587 INFO  [ProductPageFlows] Product B07WYJVMY6: it is a product page (its title is there); reading it
+2026-12-19 07:46:08.654 INFO  [ProductPageFlows] Product B07WYJVMY6: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:46:10.664 INFO  [ProductPageFlows] Product 8 of 16: B0HDPBG7R1 'Lava Bold N4 Lite (Ghost Silver, 3GB RAM, 32GB Storage) | 6.56" qHD Di'
+2026-12-19 07:46:14.264 INFO  [ProductPageFlows] Product B0HDPBG7R1: the page loaded (amazon.in/dp/B0HDPBG7R1?th=1)
+2026-12-19 07:46:14.267 INFO  [ProductPageFlows] Product B0HDPBG7R1: it is a product page (its title is there); reading it
+2026-12-19 07:46:14.352 INFO  [ProductPageFlows] Product B0HDPBG7R1: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:46:16.362 INFO  [ProductPageFlows] Product 9 of 16: B0FNMQW9HW 'Samsung Galaxy S25 FE 5G Smartphone with Galaxy AI (JetBlack, 8GB RAM,'
+2026-12-19 07:46:20.687 INFO  [ProductPageFlows] Product B0FNMQW9HW: the page loaded (amazon.in/dp/B0FNMQW9HW?th=1)
+2026-12-19 07:46:20.692 INFO  [ProductPageFlows] Product B0FNMQW9HW: it is a product page (its title is there); reading it
+2026-12-19 07:46:20.801 INFO  [ProductPageFlows] Product B0FNMQW9HW: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:46:22.817 INFO  [ProductPageFlows] Product 10 of 16: B0GNZSK9HJ 'Samsung Galaxy F70e 5G (Spotlight Blue, 128 GB) (4 GB RAM) | 6000 mAh '
+2026-12-19 07:46:26.948 INFO  [ProductPageFlows] Product B0GNZSK9HJ: the page loaded (amazon.in/dp/B0GNZSK9HJ)
+2026-12-19 07:46:26.954 INFO  [ProductPageFlows] Product B0GNZSK9HJ: it is a product page (its title is there); reading it
+2026-12-19 07:46:27.070 INFO  [ProductPageFlows] Product B0GNZSK9HJ: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:46:29.085 INFO  [ProductPageFlows] Product 11 of 16: B0HBPQJN54 'OnePlus N6 Lite 4G | 4GB+64GB | Neo Green | Massive 7000mAh Long-Lasti'
+2026-12-19 07:46:32.825 INFO  [ProductPageFlows] Product B0HBPQJN54: the page loaded (amazon.in/dp/B0HBPQJN54?th=1)
+2026-12-19 07:46:32.833 INFO  [ProductPageFlows] Product B0HBPQJN54: it is a product page (its title is there); reading it
+2026-12-19 07:46:32.896 INFO  [ProductPageFlows] Product B0HBPQJN54: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:46:34.908 INFO  [ProductPageFlows] Product 12 of 16: B0GRBH8916 'realme P4 Lite (Beach Gold, 4GB, 64GB) | 13MP Camera | 6.74" 90Hz Disp'
+2026-12-19 07:46:38.345 INFO  [ProductPageFlows] Product B0GRBH8916: the page loaded (amazon.in/dp/B0GRBH8916)
+2026-12-19 07:46:38.361 INFO  [ProductPageFlows] Product B0GRBH8916: it is a product page (its title is there); reading it
+2026-12-19 07:46:38.445 INFO  [ProductPageFlows] Product B0GRBH8916: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:46:40.454 INFO  [ProductPageFlows] Product 13 of 16: B0GVYF57G9 'OnePlus Nord CE6 Lite | 8GB+256GB | Vivid Mint | Segment's Fastest Dim'
+2026-12-19 07:46:44.138 INFO  [ProductPageFlows] Product B0GVYF57G9: the page loaded (amazon.in/dp/B0GVYF57G9?th=1)
+2026-12-19 07:46:44.142 INFO  [ProductPageFlows] Product B0GVYF57G9: it is a product page (its title is there); reading it
+2026-12-19 07:46:44.258 INFO  [ProductPageFlows] Product B0GVYF57G9: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:46:46.281 INFO  [ProductPageFlows] Product 14 of 16: B0H3LB843J 'OnePlus N6 | 4GB+128GB | Midnight Green | Segment's Biggest 8000mAh Ba'
+2026-12-19 07:46:49.981 INFO  [ProductPageFlows] Product B0H3LB843J: the page loaded (amazon.in/dp/B0H3LB843J?th=1)
+2026-12-19 07:46:49.985 INFO  [ProductPageFlows] Product B0H3LB843J: it is a product page (its title is there); reading it
+2026-12-19 07:46:50.064 INFO  [ProductPageFlows] Product B0H3LB843J: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:46:52.080 INFO  [ProductPageFlows] Product 15 of 16: B0H1X65XCL 'iQOO Z11 Lite 44W 5G (Solar Flame, 6GB RAM, 256GB Storage) | 6500mAh B'
+2026-12-19 07:46:55.739 INFO  [ProductPageFlows] Product B0H1X65XCL: the page loaded (amazon.in/dp/B0H1X65XCL?th=1)
+2026-12-19 07:46:55.743 INFO  [ProductPageFlows] Product B0H1X65XCL: it is a product page (its title is there); reading it
+2026-12-19 07:46:55.824 INFO  [ProductPageFlows] Product B0H1X65XCL: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:46:57.847 INFO  [ProductPageFlows] Product 16 of 16: B0H8NW369M 'Zeno 100 Lite | UNISOC Octa-Core Processor | 2GB + 4GB RAM 64GB Storag'
+2026-12-19 07:47:01.435 INFO  [ProductPageFlows] Product B0H8NW369M: the page loaded (amazon.in/dp/B0H8NW369M?th=1)
+2026-12-19 07:47:01.440 INFO  [ProductPageFlows] Product B0H8NW369M: it is a product page (its title is there); reading it
+2026-12-19 07:47:01.510 INFO  [ProductPageFlows] Product B0H8NW369M: Pay on Delivery card 'Pay on Delivery'
+2026-12-19 07:47:03.525 INFO  [CardChecks] Saved what was read to collected/Mobile__Pay_On_Delivery_pages.json
+2026-12-19 07:47:03.525 INFO  [CardChecks] CHECK Mobile Pay on Delivery card on the product pages: 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:47:03.526 INFO  [Test] Finished 'Mobile: Pay On Delivery filter, checked on the product pages': passed (expected passed) in 111379 ms

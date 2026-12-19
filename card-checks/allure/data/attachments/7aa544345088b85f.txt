@@ -1,0 +1,677 @@
+2026-12-19 07:50:37.603 INFO  [Test] Started 'Speaker: Seller filter, checked on the product pages' (project: chromium, worker 6)
+
+2026-12-19 07:50:37.706 INFO  [CardChecks] ============ RULE: Speaker Seller: each option is applied; the product must be sold by that seller in the buy box or in another offer; every judged product page must fit ============
+
+2026-12-19 07:50:37.707 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2026-12-19 07:50:37.707 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:50:39.582 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-19 07:50:44.050 INFO  [CardFilterFlows] Searching for 'Speaker'
+2026-12-19 07:50:48.971 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Speaker)
+2026-12-19 07:50:49.062 INFO  [GenericUtility] In the left navigation: 'Seller'
+2026-12-19 07:50:49.596 INFO  [GenericUtility] 'Seller': the options settled at 2 option(s)
+2026-12-19 07:50:52.372 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:50:52.402 INFO  [CardFilterFlows] 'Seller' options on the page: [PKG PVT Ltd | BuyGlobal_Store | Geeta Enterprises Store | Violet US store | STS Shop | Nothing Solution | BUY CRAVINGS]
+2026-12-19 07:50:52.404 INFO  [RunConfig] Filter options (standard run): limit all, 7 on the page, using 7
+
+2026-12-19 07:50:52.404 INFO  [CardFilterFlows] ============ FILTER 'Seller': checking 7 of 7 option(s) ============
+
+2026-12-19 07:50:52.404 INFO  [CardFilterFlows] ============ OPTION 'PKG PVT Ltd' (1 of 7) ============
+2026-12-19 07:50:52.404 INFO  [CardFilterFlows] Clicking 'PKG PVT Ltd'
+2026-12-19 07:50:59.610 INFO  [CardFilterFlows] 'Seller': expanded the list (7 to 2 option(s))
+2026-12-19 07:51:01.304 INFO  [CardFilterFlows] 'PKG PVT Ltd' applied after 8900 ms: the "Clear" link of the filter shows
+2026-12-19 07:51:02.319 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:51:02.753 INFO  [CardFilterFlows] 'PKG PVT Ltd': read 16 card(s): 16 with a price, 0 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:51:02.759 INFO  [CardFilterFlows] Clicking "Clear" to remove 'PKG PVT Ltd'
+2026-12-19 07:51:04.420 INFO  [CardFilterFlows] 'PKG PVT Ltd' cleared
+
+2026-12-19 07:51:04.420 INFO  [CardFilterFlows] ============ OPTION 'BuyGlobal_Store' (2 of 7) ============
+2026-12-19 07:51:04.420 INFO  [CardFilterFlows] Clicking 'BuyGlobal_Store'
+2026-12-19 07:51:07.233 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:51:08.905 INFO  [CardFilterFlows] 'BuyGlobal_Store' applied after 4485 ms: the "Clear" link of the filter shows
+2026-12-19 07:51:09.920 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:51:10.317 INFO  [CardFilterFlows] 'BuyGlobal_Store': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:51:10.322 INFO  [CardFilterFlows] Clicking "Clear" to remove 'BuyGlobal_Store'
+2026-12-19 07:51:11.954 INFO  [CardFilterFlows] 'BuyGlobal_Store' cleared
+
+2026-12-19 07:51:11.954 INFO  [CardFilterFlows] ============ OPTION 'Geeta Enterprises Store' (3 of 7) ============
+2026-12-19 07:51:11.954 INFO  [CardFilterFlows] Clicking 'Geeta Enterprises Store'
+2026-12-19 07:51:14.671 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:51:16.370 INFO  [CardFilterFlows] 'Geeta Enterprises Store' applied after 4416 ms: the "Clear" link of the filter shows
+2026-12-19 07:51:17.385 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:51:17.716 INFO  [CardFilterFlows] 'Geeta Enterprises Store': read 16 card(s): 16 with a price, 10 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:51:17.721 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Geeta Enterprises Store'
+2026-12-19 07:51:19.313 INFO  [CardFilterFlows] 'Geeta Enterprises Store' cleared
+
+2026-12-19 07:51:19.314 INFO  [CardFilterFlows] ============ OPTION 'Violet US store' (4 of 7) ============
+2026-12-19 07:51:19.314 INFO  [CardFilterFlows] Clicking 'Violet US store'
+2026-12-19 07:51:22.211 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:51:23.898 INFO  [CardFilterFlows] 'Violet US store' applied after 4584 ms: the "Clear" link of the filter shows
+2026-12-19 07:51:24.916 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:51:25.234 INFO  [CardFilterFlows] 'Violet US store': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:51:25.245 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Violet US store'
+2026-12-19 07:51:26.892 INFO  [CardFilterFlows] 'Violet US store' cleared
+
+2026-12-19 07:51:26.892 INFO  [CardFilterFlows] ============ OPTION 'STS Shop' (5 of 7) ============
+2026-12-19 07:51:26.892 INFO  [CardFilterFlows] Clicking 'STS Shop'
+2026-12-19 07:51:29.625 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:51:31.305 INFO  [CardFilterFlows] 'STS Shop' applied after 4413 ms: the "Clear" link of the filter shows
+2026-12-19 07:51:32.330 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:51:32.773 INFO  [CardFilterFlows] 'STS Shop': read 16 card(s): 16 with a price, 16 with a rating, 0 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:51:32.779 INFO  [CardFilterFlows] Clicking "Clear" to remove 'STS Shop'
+2026-12-19 07:51:34.387 INFO  [CardFilterFlows] 'STS Shop' cleared
+
+2026-12-19 07:51:34.387 INFO  [CardFilterFlows] ============ OPTION 'Nothing Solution' (6 of 7) ============
+2026-12-19 07:51:34.388 INFO  [CardFilterFlows] Clicking 'Nothing Solution'
+2026-12-19 07:51:37.217 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:51:38.882 INFO  [CardFilterFlows] 'Nothing Solution' applied after 4494 ms: the "Clear" link of the filter shows
+2026-12-19 07:51:39.909 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:51:40.549 INFO  [CardFilterFlows] 'Nothing Solution': read 16 card(s): 16 with a price, 6 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:51:40.556 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Nothing Solution'
+2026-12-19 07:51:42.196 INFO  [CardFilterFlows] 'Nothing Solution' cleared
+
+2026-12-19 07:51:42.196 INFO  [CardFilterFlows] ============ OPTION 'BUY CRAVINGS' (7 of 7) ============
+2026-12-19 07:51:42.196 INFO  [CardFilterFlows] Clicking 'BUY CRAVINGS'
+2026-12-19 07:51:44.927 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:51:46.658 INFO  [CardFilterFlows] 'BUY CRAVINGS' applied after 4462 ms: the "Clear" link of the filter shows
+2026-12-19 07:51:47.677 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:51:48.103 INFO  [CardFilterFlows] 'BUY CRAVINGS': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:51:48.108 INFO  [CardFilterFlows] Clicking "Clear" to remove 'BUY CRAVINGS'
+2026-12-19 07:51:49.763 INFO  [CardFilterFlows] 'BUY CRAVINGS' cleared
+
+2026-12-19 07:51:49.763 INFO  [CardFilterFlows] ============ FILTER 'Seller' DONE: 7 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-19 07:51:49.766 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:51:49.766 INFO  [ProductPageFlows] Product 1 of 16: B0H6HYX6J5 'Wireless Bluetooth Speaker for Sony Xperia J Boost Bass DJ SoundDrum P'
+2026-12-19 07:51:53.229 INFO  [ProductPageFlows] Product B0H6HYX6J5: the page loaded (amazon.in/dp/B0H6HYX6J5)
+2026-12-19 07:51:53.233 INFO  [ProductPageFlows] Product B0H6HYX6J5: it is a product page (its title is there); reading it
+2026-12-19 07:51:53.247 INFO  [ProductPageFlows] Product B0H6HYX6J5: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:51:55.261 INFO  [ProductPageFlows] Product 2 of 16: B0HVCCFTZ3 'Wireless Bluetooth Speaker Compatible with Motorola Moto Pad (2026) Po'
+2026-12-19 07:51:58.504 INFO  [ProductPageFlows] Product B0HVCCFTZ3: the page loaded (amazon.in/dp/B0HVCCFTZ3)
+2026-12-19 07:51:58.507 INFO  [ProductPageFlows] Product B0HVCCFTZ3: it is a product page (its title is there); reading it
+2026-12-19 07:51:58.520 INFO  [ProductPageFlows] Product B0HVCCFTZ3: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:00.529 INFO  [ProductPageFlows] Product 3 of 16: B0HV8SRXGH 'Wireless Bluetooth Speaker Compatible with Xiaomi Redmi Note 10S, Redm'
+2026-12-19 07:52:03.907 INFO  [ProductPageFlows] Product B0HV8SRXGH: the page loaded (amazon.in/dp/B0HV8SRXGH)
+2026-12-19 07:52:03.910 INFO  [ProductPageFlows] Product B0HV8SRXGH: it is a product page (its title is there); reading it
+2026-12-19 07:52:03.924 INFO  [ProductPageFlows] Product B0HV8SRXGH: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:05.945 INFO  [ProductPageFlows] Product 4 of 16: B0HV8JWYZM 'TG-113 Portable Bluetooth Speaker Compatible with Haier Leisure L8, Ha'
+2026-12-19 07:52:08.611 INFO  [ProductPageFlows] Product B0HV8JWYZM: the page loaded (amazon.in/dp/B0HV8JWYZM)
+2026-12-19 07:52:08.613 INFO  [ProductPageFlows] Product B0HV8JWYZM: it is a product page (its title is there); reading it
+2026-12-19 07:52:08.626 INFO  [ProductPageFlows] Product B0HV8JWYZM: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:10.636 INFO  [ProductPageFlows] Product 5 of 16: B0HV8JBS8B 'TG-113 Portable Bluetooth Speaker Compatible with Haier Leisure L7, Ha'
+2026-12-19 07:52:13.961 INFO  [ProductPageFlows] Product B0HV8JBS8B: the page loaded (amazon.in/dp/B0HV8JBS8B)
+2026-12-19 07:52:13.963 INFO  [ProductPageFlows] Product B0HV8JBS8B: it is a product page (its title is there); reading it
+2026-12-19 07:52:13.976 INFO  [ProductPageFlows] Product B0HV8JBS8B: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:15.985 INFO  [ProductPageFlows] Product 6 of 16: B0HV88ZJVB 'Wireless Bluetooth Speaker Compatible with Sony Xperia Pro/SonyXperia '
+2026-12-19 07:52:19.300 INFO  [ProductPageFlows] Product B0HV88ZJVB: the page loaded (amazon.in/dp/B0HV88ZJVB)
+2026-12-19 07:52:19.311 INFO  [ProductPageFlows] Product B0HV88ZJVB: it is a product page (its title is there); reading it
+2026-12-19 07:52:19.326 INFO  [ProductPageFlows] Product B0HV88ZJVB: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:21.342 INFO  [ProductPageFlows] Product 7 of 16: B0HV8VT2P6 'TG-113 Portable Bluetooth Speaker Compatible with Xiaomi Redmi Pad 2 D'
+2026-12-19 07:52:23.919 INFO  [ProductPageFlows] Product B0HV8VT2P6: the page loaded (amazon.in/dp/B0HV8VT2P6)
+2026-12-19 07:52:23.923 INFO  [ProductPageFlows] Product B0HV8VT2P6: it is a product page (its title is there); reading it
+2026-12-19 07:52:23.938 INFO  [ProductPageFlows] Product B0HV8VT2P6: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:25.947 INFO  [ProductPageFlows] Product 8 of 16: B0HV8P7517 'TG-113 Portable Bluetooth Speaker Compatible with Infinix Hot 30 5G De'
+2026-12-19 07:52:29.322 INFO  [ProductPageFlows] Product B0HV8P7517: the page loaded (amazon.in/dp/B0HV8P7517)
+2026-12-19 07:52:29.325 INFO  [ProductPageFlows] Product B0HV8P7517: it is a product page (its title is there); reading it
+2026-12-19 07:52:29.341 INFO  [ProductPageFlows] Product B0HV8P7517: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:31.363 INFO  [ProductPageFlows] Product 9 of 16: B0HV8CPZGC 'Portable Bluetooth Speaker Compatible with Xiaomi Redmi Pad SE with RG'
+2026-12-19 07:52:33.843 INFO  [ProductPageFlows] Product B0HV8CPZGC: the page loaded (amazon.in/dp/B0HV8CPZGC)
+2026-12-19 07:52:33.846 INFO  [ProductPageFlows] Product B0HV8CPZGC: it is a product page (its title is there); reading it
+2026-12-19 07:52:33.859 INFO  [ProductPageFlows] Product B0HV8CPZGC: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:35.882 INFO  [ProductPageFlows] Product 10 of 16: B0HV8CPJWN 'Wireless Bluetooth Speaker Compatible with Xiaomi Redmi Note 10 / Xiao'
+2026-12-19 07:52:38.402 INFO  [ProductPageFlows] Product B0HV8CPJWN: the page loaded (amazon.in/dp/B0HV8CPJWN)
+2026-12-19 07:52:38.405 INFO  [ProductPageFlows] Product B0HV8CPJWN: it is a product page (its title is there); reading it
+2026-12-19 07:52:38.420 INFO  [ProductPageFlows] Product B0HV8CPJWN: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:40.429 INFO  [ProductPageFlows] Product 11 of 16: B0HV8C249W 'Portable Bluetooth Speaker Compatible with Samsung Galaxy J3 Pro with '
+2026-12-19 07:52:42.965 INFO  [ProductPageFlows] Product B0HV8C249W: the page loaded (amazon.in/dp/B0HV8C249W)
+2026-12-19 07:52:42.969 INFO  [ProductPageFlows] Product B0HV8C249W: it is a product page (its title is there); reading it
+2026-12-19 07:52:42.991 INFO  [ProductPageFlows] Product B0HV8C249W: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:45.009 INFO  [ProductPageFlows] Product 12 of 16: B0HV7ZK8D8 'Portable Bluetooth Speaker Compatible with Vivo Y70s / Y 70 s with RGB'
+2026-12-19 07:52:47.460 INFO  [ProductPageFlows] Product B0HV7ZK8D8: the page loaded (amazon.in/dp/B0HV7ZK8D8)
+2026-12-19 07:52:47.462 INFO  [ProductPageFlows] Product B0HV7ZK8D8: it is a product page (its title is there); reading it
+2026-12-19 07:52:47.480 INFO  [ProductPageFlows] Product B0HV7ZK8D8: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:49.491 INFO  [ProductPageFlows] Product 13 of 16: B0HV8WJXFC 'TG-113 Portable Bluetooth Speaker Compatible with Vivo V20 / Vivo V 20'
+2026-12-19 07:52:52.009 INFO  [ProductPageFlows] Product B0HV8WJXFC: the page loaded (amazon.in/dp/B0HV8WJXFC)
+2026-12-19 07:52:52.012 INFO  [ProductPageFlows] Product B0HV8WJXFC: it is a product page (its title is there); reading it
+2026-12-19 07:52:52.028 INFO  [ProductPageFlows] Product B0HV8WJXFC: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:54.041 INFO  [ProductPageFlows] Product 14 of 16: B0HV8KHPST 'Wireless Bluetooth Speaker Compatible with Vivo Xplay3S Portable Forkl'
+2026-12-19 07:52:56.557 INFO  [ProductPageFlows] Product B0HV8KHPST: the page loaded (amazon.in/dp/B0HV8KHPST)
+2026-12-19 07:52:56.561 INFO  [ProductPageFlows] Product B0HV8KHPST: it is a product page (its title is there); reading it
+2026-12-19 07:52:56.584 INFO  [ProductPageFlows] Product B0HV8KHPST: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:52:58.598 INFO  [ProductPageFlows] Product 15 of 16: B0HV81S4QZ 'Portable Bluetooth Speaker Compatible with Vivo G1 / G 1 with RGB LED '
+2026-12-19 07:53:01.128 INFO  [ProductPageFlows] Product B0HV81S4QZ: the page loaded (amazon.in/dp/B0HV81S4QZ)
+2026-12-19 07:53:01.130 INFO  [ProductPageFlows] Product B0HV81S4QZ: it is a product page (its title is there); reading it
+2026-12-19 07:53:01.144 INFO  [ProductPageFlows] Product B0HV81S4QZ: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:53:03.153 INFO  [ProductPageFlows] Product 16 of 16: B0HV8T35KH 'TG-113 Portable Bluetooth Speaker Compatible with Sony Xperia Pro/Sony'
+2026-12-19 07:53:05.734 INFO  [ProductPageFlows] Product B0HV8T35KH: the page loaded (amazon.in/dp/B0HV8T35KH)
+2026-12-19 07:53:05.737 INFO  [ProductPageFlows] Product B0HV8T35KH: it is a product page (its title is there); reading it
+2026-12-19 07:53:05.752 INFO  [ProductPageFlows] Product B0HV8T35KH: buy box seller 'PKG PVT Ltd', offers' sellers []
+2026-12-19 07:53:07.762 INFO  [CardChecks] CHECK Speaker Seller 'PKG PVT Ltd': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 07:53:07.763 INFO  [CardChecks] CHECK Speaker Seller 'PKG PVT Ltd': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-19 07:53:07.769 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:53:07.769 INFO  [ProductPageFlows] Product 1 of 16: B09F9GTKL8 'Creative Pebble V3 Minimalistic 2.0 USB-C Desktop Speakers with USB Au'
+2026-12-19 07:53:10.479 INFO  [ProductPageFlows] Product B09F9GTKL8: the page loaded (amazon.in/dp/B09F9GTKL8)
+2026-12-19 07:53:10.481 INFO  [ProductPageFlows] Product B09F9GTKL8: it is a product page (its title is there); reading it
+2026-12-19 07:53:10.495 INFO  [ProductPageFlows] Product B09F9GTKL8: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:53:15.611 INFO  [ProductPageFlows] Product B09F9GTKL8: the offers panel lists 10 offer(s) from 8 seller(s)
+2026-12-19 07:53:15.612 INFO  [ProductPageFlows] Product B09F9GTKL8: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, Global Delivered India, TheGlobalGenie, STS Shop, Infinitikart, Nexusmart Net, Violet US store, BuyGlobal_Store]
+2026-12-19 07:53:17.624 INFO  [ProductPageFlows] Product 2 of 16: B077FHPGM4 'Dayton Audio TCP115-4 4" Treated Paper Cone Midbass Wired Woofer 4 Ohm'
+2026-12-19 07:53:20.567 INFO  [ProductPageFlows] Product B077FHPGM4: the page loaded (amazon.in/dp/B077FHPGM4)
+2026-12-19 07:53:20.571 INFO  [ProductPageFlows] Product B077FHPGM4: it is a product page (its title is there); reading it
+2026-12-19 07:53:20.585 INFO  [ProductPageFlows] Product B077FHPGM4: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:53:28.244 INFO  [ProductPageFlows] Product B077FHPGM4: the offers panel lists 14 offer(s) from 12 seller(s)
+2026-12-19 07:53:28.244 INFO  [ProductPageFlows] Product B077FHPGM4: buy box seller 'Global Delivered India', offers' sellers [Global Delivered India, SKSB IMPORT, Trendora Global, USA Warehouse., RETAIL IMPAX, BuyGlobal_Store, Ebony US Shop, Global Klamp, TheGlobalGenie, NEXUSMART IN, Nexusmart Net, BUNCH OF GOODS]
+2026-12-19 07:53:30.255 INFO  [ProductPageFlows] Product 3 of 16: B01I4AYXNW 'Logitech - S150 Digital Speaker System, USB, Black 980-000028 (DMi EA'
+2026-12-19 07:53:32.921 INFO  [ProductPageFlows] Product B01I4AYXNW: the page loaded (amazon.in/dp/B01I4AYXNW)
+2026-12-19 07:53:32.925 INFO  [ProductPageFlows] Product B01I4AYXNW: it is a product page (its title is there); reading it
+2026-12-19 07:53:32.949 INFO  [ProductPageFlows] Product B01I4AYXNW: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:53:38.041 INFO  [ProductPageFlows] Product B01I4AYXNW: the offers panel lists 3 offer(s) from 2 seller(s)
+2026-12-19 07:53:38.041 INFO  [ProductPageFlows] Product B01I4AYXNW: buy box seller 'ANJANEYA MART', offers' sellers [ANJANEYA MART, BuyGlobal_Store]
+2026-12-19 07:53:40.051 INFO  [ProductPageFlows] Product 4 of 16: B0BPBKS6Q7 'Audio Technica Portable Wireless Speaker AT-SP65XBT, Black'
+2026-12-19 07:53:43.688 INFO  [ProductPageFlows] Product B0BPBKS6Q7: the page loaded (amazon.in/dp/B0BPBKS6Q7)
+2026-12-19 07:53:43.692 INFO  [ProductPageFlows] Product B0BPBKS6Q7: it is a product page (its title is there); reading it
+2026-12-19 07:53:43.707 INFO  [ProductPageFlows] Product B0BPBKS6Q7: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:53:48.907 INFO  [ProductPageFlows] Product B0BPBKS6Q7: the offers panel lists 3 offer(s) from 2 seller(s)
+2026-12-19 07:53:48.908 INFO  [ProductPageFlows] Product B0BPBKS6Q7: buy box seller 'Trendora Global', offers' sellers [Trendora Global, BuyGlobal_Store]
+2026-12-19 07:53:50.917 INFO  [ProductPageFlows] Product 5 of 16: B004VF61JY 'Boss Audio NX694 ONYX Speaker'
+2026-12-19 07:53:54.671 INFO  [ProductPageFlows] Product B004VF61JY: the page loaded (amazon.in/dp/B004VF61JY)
+2026-12-19 07:53:54.674 INFO  [ProductPageFlows] Product B004VF61JY: it is a product page (its title is there); reading it
+2026-12-19 07:53:54.689 INFO  [ProductPageFlows] Product B004VF61JY: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:53:59.824 INFO  [ProductPageFlows] Product B004VF61JY: the offers panel lists 9 offer(s) from 8 seller(s)
+2026-12-19 07:53:59.824 INFO  [ProductPageFlows] Product B004VF61JY: buy box seller 'Trendora Global', offers' sellers [Trendora Global, Round2Earth, Violet US store, BuyGlobal_Store, TheGlobalGenie, BUNCH OF GOODS, Cart2Globe, STS Shop]
+2026-12-19 07:54:01.838 INFO  [ProductPageFlows] Product 6 of 16: B009IUIV4A 'Micca MB42 Bookshelf Speakers with 4-Inch Carbon Fiber Woofer and Silk'
+2026-12-19 07:54:05.396 INFO  [ProductPageFlows] Product B009IUIV4A: the page loaded (amazon.in/dp/B009IUIV4A)
+2026-12-19 07:54:05.399 INFO  [ProductPageFlows] Product B009IUIV4A: it is a product page (its title is there); reading it
+2026-12-19 07:54:05.431 INFO  [ProductPageFlows] Product B009IUIV4A: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:54:10.594 INFO  [ProductPageFlows] Product B009IUIV4A: the offers panel lists 7 offer(s) from 6 seller(s)
+2026-12-19 07:54:10.594 INFO  [ProductPageFlows] Product B009IUIV4A: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, RETAIL IMPAX, STS Shop, Infinitikart, BuyGlobal_Store, Ergode India Pvt. Ltd.]
+2026-12-19 07:54:12.606 INFO  [ProductPageFlows] Product 7 of 16: B0B5LCGM46 'iKF Wirelessly BT Mini Speaker Bone Conduction Portable Wireless 3 Wat'
+2026-12-19 07:54:15.588 INFO  [ProductPageFlows] Product B0B5LCGM46: the page loaded (amazon.in/dp/B0B5LCGM46?th=1)
+2026-12-19 07:54:15.591 INFO  [ProductPageFlows] Product B0B5LCGM46: it is a product page (its title is there); reading it
+2026-12-19 07:54:15.606 INFO  [ProductPageFlows] Product B0B5LCGM46: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:54:23.240 INFO  [ProductPageFlows] Product B0B5LCGM46: the offers panel lists 18 offer(s) from 17 seller(s)
+2026-12-19 07:54:23.240 INFO  [ProductPageFlows] Product B0B5LCGM46: buy box seller 'Global Klamp', offers' sellers [Global Klamp, SKSB IMPORT, BUY CRAVINGS, USA Warehouse., Round2Earth, STS Shop, ABKAN TRADERS, TRUE VALUE CART, NEXUSMART IN, WISHMASTER, Tokyo Delhi Bazaar, Global2Local, Pacific Link Retail IN, Nexusmart Net, AR US store, BuyGlobal_Store, Ebony US Shop]
+2026-12-19 07:54:25.252 INFO  [ProductPageFlows] Product 8 of 16: B084TSLMC6 'Divoom® Ditoo-Pro Retro Pixel Art Game Bluetooth Speaker with 16X16 LE'
+2026-12-19 07:54:30.218 INFO  [ProductPageFlows] Product B084TSLMC6: the page loaded (amazon.in/dp/B084TSLMC6?th=1)
+2026-12-19 07:54:30.223 INFO  [ProductPageFlows] Product B084TSLMC6: it is a product page (its title is there); reading it
+2026-12-19 07:54:30.241 INFO  [ProductPageFlows] Product B084TSLMC6: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:54:35.594 INFO  [ProductPageFlows] Product B084TSLMC6: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 07:54:35.594 INFO  [ProductPageFlows] Product B084TSLMC6: buy box seller 'Rathand', offers' sellers [Rathand, TheGlobalGenie, BuyGlobal_Store]
+2026-12-19 07:54:37.607 INFO  [ProductPageFlows] Product 9 of 16: B07N1C2556 'MIATONE MIATONE Portable Bluetooth Wireless Speaker (Waterproof) - Pin'
+2026-12-19 07:54:41.371 INFO  [ProductPageFlows] Product B07N1C2556: the page loaded (amazon.in/dp/B07N1C2556)
+2026-12-19 07:54:41.375 INFO  [ProductPageFlows] Product B07N1C2556: it is a product page (its title is there); reading it
+2026-12-19 07:54:41.398 INFO  [ProductPageFlows] Product B07N1C2556: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:54:46.625 INFO  [ProductPageFlows] Product B07N1C2556: the offers panel lists 3 offer(s) from 2 seller(s)
+2026-12-19 07:54:46.625 INFO  [ProductPageFlows] Product B07N1C2556: buy box seller 'STS Shop', offers' sellers [STS Shop, BuyGlobal_Store]
+2026-12-19 07:54:48.641 INFO  [ProductPageFlows] Product 10 of 16: B0811XB8VB 'Divoom Ditoo 10 Watt Wireless Bluetooth Speaker'
+2026-12-19 07:54:52.418 INFO  [ProductPageFlows] Product B0811XB8VB: the page loaded (amazon.in/dp/B0811XB8VB?th=1)
+2026-12-19 07:54:52.433 INFO  [ProductPageFlows] Product B0811XB8VB: it is a product page (its title is there); reading it
+2026-12-19 07:54:52.478 INFO  [ProductPageFlows] Product B0811XB8VB: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:54:57.697 INFO  [ProductPageFlows] Product B0811XB8VB: the offers panel lists 10 offer(s) from 8 seller(s)
+2026-12-19 07:54:57.697 INFO  [ProductPageFlows] Product B0811XB8VB: buy box seller '# Global Hub', offers' sellers [# Global Hub, SKSB IMPORT, BUY CRAVINGS, Global Klamp, STS Shop, Expressbox, Round2Earth, BuyGlobal_Store]
+2026-12-19 07:54:59.721 INFO  [ProductPageFlows] Product 11 of 16: B00IGUUYTI 'SoundBot SB510 HD Water Proof Bluetooth 3.0 Speaker, Mini Water Resist'
+2026-12-19 07:55:03.533 INFO  [ProductPageFlows] Product B00IGUUYTI: the page loaded (amazon.in/dp/B00IGUUYTI)
+2026-12-19 07:55:03.538 INFO  [ProductPageFlows] Product B00IGUUYTI: it is a product page (its title is there); reading it
+2026-12-19 07:55:03.556 INFO  [ProductPageFlows] Product B00IGUUYTI: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:55:08.773 INFO  [ProductPageFlows] Product B00IGUUYTI: the offers panel lists 12 offer(s) from 10 seller(s)
+2026-12-19 07:55:08.773 INFO  [ProductPageFlows] Product B00IGUUYTI: buy box seller 'Global Klamp', offers' sellers [Global Klamp, JSSDN, BUY CRAVINGS, TheGlobalGenie, Rathand, STS Shop, Infinitikart, NEXUSMART IN, BuyGlobal_Store, Violet US store]
+2026-12-19 07:55:10.784 INFO  [ProductPageFlows] Product 12 of 16: B0D4Q6KTSQ 'Zealot Bluetooth Speaker, 80W Portable Speaker Loud with Booming Bass,'
+2026-12-19 07:55:14.383 INFO  [ProductPageFlows] Product B0D4Q6KTSQ: the page loaded (amazon.in/dp/B0D4Q6KTSQ)
+2026-12-19 07:55:14.386 INFO  [ProductPageFlows] Product B0D4Q6KTSQ: it is a product page (its title is there); reading it
+2026-12-19 07:55:14.403 INFO  [ProductPageFlows] Product B0D4Q6KTSQ: buy box seller 'BuyGlobal_Store', offers' sellers []
+2026-12-19 07:55:16.413 INFO  [ProductPageFlows] Product 13 of 16: B000J1FABY 'Boss Audio Systems Ch6530 Chaos Series 6.5-Inch 3-Way Speaker - Black,'
+2026-12-19 07:55:19.994 INFO  [ProductPageFlows] Product B000J1FABY: the page loaded (amazon.in/dp/B000J1FABY)
+2026-12-19 07:55:19.997 INFO  [ProductPageFlows] Product B000J1FABY: it is a product page (its title is there); reading it
+2026-12-19 07:55:20.011 INFO  [ProductPageFlows] Product B000J1FABY: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:55:25.224 INFO  [ProductPageFlows] Product B000J1FABY: the offers panel lists 11 offer(s) from 9 seller(s)
+2026-12-19 07:55:25.224 INFO  [ProductPageFlows] Product B000J1FABY: buy box seller 'SKSB IMPORT', offers' sellers [SKSB IMPORT, Trendora Global, Round2Earth, Global Klamp, TheGlobalGenie, BuyGlobal_Store, USA Warehouse., STS Shop, Infinitikart]
+2026-12-19 07:55:27.235 INFO  [ProductPageFlows] Product 14 of 16: B0BRQ3FZ2L 'MIATONE Bluetooth Speakers, Waterproof and Portable Outdoor Wireless S'
+2026-12-19 07:55:30.961 INFO  [ProductPageFlows] Product B0BRQ3FZ2L: the page loaded (amazon.in/dp/B0BRQ3FZ2L)
+2026-12-19 07:55:30.966 INFO  [ProductPageFlows] Product B0BRQ3FZ2L: it is a product page (its title is there); reading it
+2026-12-19 07:55:31.003 INFO  [ProductPageFlows] Product B0BRQ3FZ2L: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:55:36.190 INFO  [ProductPageFlows] Product B0BRQ3FZ2L: the offers panel lists 5 offer(s) from 4 seller(s)
+2026-12-19 07:55:36.190 INFO  [ProductPageFlows] Product B0BRQ3FZ2L: buy box seller 'STS Shop', offers' sellers [STS Shop, Trendora Global, JSSDN, BuyGlobal_Store]
+2026-12-19 07:55:38.202 INFO  [ProductPageFlows] Product 15 of 16: B00KSLX5QM 'Acoustic Audio AA321B Surround Speakers, Black, Set of 2'
+2026-12-19 07:55:41.977 INFO  [ProductPageFlows] Product B00KSLX5QM: the page loaded (amazon.in/dp/B00KSLX5QM)
+2026-12-19 07:55:41.980 INFO  [ProductPageFlows] Product B00KSLX5QM: it is a product page (its title is there); reading it
+2026-12-19 07:55:41.998 INFO  [ProductPageFlows] Product B00KSLX5QM: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:55:49.745 INFO  [ProductPageFlows] Product B00KSLX5QM: the offers panel lists 16 offer(s) from 14 seller(s)
+2026-12-19 07:55:49.745 INFO  [ProductPageFlows] Product B00KSLX5QM: buy box seller 'Trendora Global', offers' sellers [Trendora Global, SKSB IMPORT, BUY CRAVINGS, Global Klamp, USA Warehouse., TheGlobalGenie, shop_worldwide, Pappy Mart, BENIE STORE, RETAIL IMPAX, STS Shop, BuyGlobal_Store, Violet US store, Ergode India Pvt Ltd]
+2026-12-19 07:55:51.758 INFO  [ProductPageFlows] Product 16 of 16: B07B6FP8PW 'Kenwood KFC-6966S Speaker 3-Way Automotive Wired Speaker (Black)'
+2026-12-19 07:55:55.433 INFO  [ProductPageFlows] Product B07B6FP8PW: the page loaded (amazon.in/dp/B07B6FP8PW?th=1)
+2026-12-19 07:55:55.438 INFO  [ProductPageFlows] Product B07B6FP8PW: it is a product page (its title is there); reading it
+2026-12-19 07:55:55.455 INFO  [ProductPageFlows] Product B07B6FP8PW: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:56:00.615 INFO  [ProductPageFlows] Product B07B6FP8PW: the offers panel lists 5 offer(s) from 4 seller(s)
+2026-12-19 07:56:00.615 INFO  [ProductPageFlows] Product B07B6FP8PW: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, Trendora Global, BuyGlobal_Store, Violet US store]
+2026-12-19 07:56:02.636 INFO  [CardChecks] CHECK Speaker Seller 'BuyGlobal_Store': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 07:56:02.636 INFO  [CardChecks] CHECK Speaker Seller 'BuyGlobal_Store': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-19 07:56:02.637 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:56:02.637 INFO  [ProductPageFlows] Product 1 of 16: B0HQNKZ9D3 'Drumstone 𝙋𝙧𝙚𝙢𝙞𝙪𝙢 𝟱 𝗬𝗘𝗔𝗥𝗦 Warranty Portable Bluetooth Min'
+2026-12-19 07:56:06.452 INFO  [ProductPageFlows] Product B0HQNKZ9D3: the page loaded (amazon.in/dp/B0HQNKZ9D3)
+2026-12-19 07:56:06.456 INFO  [ProductPageFlows] Product B0HQNKZ9D3: it is a product page (its title is there); reading it
+2026-12-19 07:56:06.477 INFO  [ProductPageFlows] Product B0HQNKZ9D3: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:56:08.489 INFO  [ProductPageFlows] Product 2 of 16: B0HPBSZWC6 'Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲 1649AID1689'
+2026-12-19 07:56:11.987 INFO  [ProductPageFlows] Product B0HPBSZWC6: the page loaded (amazon.in/dp/B0HPBSZWC6)
+2026-12-19 07:56:11.990 INFO  [ProductPageFlows] Product B0HPBSZWC6: it is a product page (its title is there); reading it
+2026-12-19 07:56:12.005 INFO  [ProductPageFlows] Product B0HPBSZWC6: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:56:14.018 INFO  [ProductPageFlows] Product 3 of 16: B0HMXYM5Z8 '𝐃𝐫𝐮𝐦𝐬𝐭𝐨𝐧𝐞 𝟱 𝗬𝗘𝗔𝗥𝗦 𝗪𝗔𝗥𝗥𝗔𝗡𝗧𝗬 Portable Luxury Car '
+2026-12-19 07:56:17.740 INFO  [ProductPageFlows] Product B0HMXYM5Z8: the page loaded (amazon.in/dp/B0HMXYM5Z8)
+2026-12-19 07:56:17.745 INFO  [ProductPageFlows] Product B0HMXYM5Z8: it is a product page (its title is there); reading it
+2026-12-19 07:56:17.763 INFO  [ProductPageFlows] Product B0HMXYM5Z8: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:56:19.774 INFO  [ProductPageFlows] Product 4 of 16: B0HQX2L4PL 'Drumstone 𝙋𝙧𝙚𝙢𝙞𝙪𝙢 1𝟱 𝗬𝗘𝗔𝗥𝗦 Warranty World's Smallest Port'
+2026-12-19 07:56:23.442 INFO  [ProductPageFlows] Product B0HQX2L4PL: the page loaded (amazon.in/dp/B0HQX2L4PL)
+2026-12-19 07:56:23.447 INFO  [ProductPageFlows] Product B0HQX2L4PL: it is a product page (its title is there); reading it
+2026-12-19 07:56:23.463 INFO  [ProductPageFlows] Product B0HQX2L4PL: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:56:25.475 INFO  [ProductPageFlows] Product 5 of 16: B0HLTFJ35G 'Drumstone (10 Year Warranty Cyber Truck Solar Bluetooth 5.3 Speaker, P'
+2026-12-19 07:56:29.108 INFO  [ProductPageFlows] Product B0HLTFJ35G: the page loaded (amazon.in/dp/B0HLTFJ35G)
+2026-12-19 07:56:29.113 INFO  [ProductPageFlows] Product B0HLTFJ35G: it is a product page (its title is there); reading it
+2026-12-19 07:56:29.130 INFO  [ProductPageFlows] Product B0HLTFJ35G: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:56:31.145 INFO  [ProductPageFlows] Product 6 of 16: B0HSSKBZVK 'Drumstone Exclusive 15-Year Warranty Latest 12-Inch Double Magnet Woof'
+2026-12-19 07:56:34.748 INFO  [ProductPageFlows] Product B0HSSKBZVK: the page loaded (amazon.in/dp/B0HSSKBZVK)
+2026-12-19 07:56:34.752 INFO  [ProductPageFlows] Product B0HSSKBZVK: it is a product page (its title is there); reading it
+2026-12-19 07:56:34.769 INFO  [ProductPageFlows] Product B0HSSKBZVK: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:56:36.781 INFO  [ProductPageFlows] Product 7 of 16: B0HMLBZNKN 'Drumstoneᴬˢᴰ 𝟮𝟬𝟮𝟲 𝗣𝗿𝗲𝗺𝗶𝘂𝗺 𝗤𝘂𝗮𝗹𝗶𝘁𝘆 | 𝟓 𝗬𝗲𝗮𝗿 𝗪𝗮'
+2026-12-19 07:56:40.474 INFO  [ProductPageFlows] Product B0HMLBZNKN: the page loaded (amazon.in/dp/B0HMLBZNKN)
+2026-12-19 07:56:40.478 INFO  [ProductPageFlows] Product B0HMLBZNKN: it is a product page (its title is there); reading it
+2026-12-19 07:56:40.514 INFO  [ProductPageFlows] Product B0HMLBZNKN: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:56:42.539 INFO  [ProductPageFlows] Product 8 of 16: B0HRVPLBLH 'Drumstone (𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲 40W Wireles'
+2026-12-19 07:56:45.979 INFO  [ProductPageFlows] Product B0HRVPLBLH: the page loaded (amazon.in/dp/B0HRVPLBLH)
+2026-12-19 07:56:45.985 INFO  [ProductPageFlows] Product B0HRVPLBLH: it is a product page (its title is there); reading it
+2026-12-19 07:56:46.003 INFO  [ProductPageFlows] Product B0HRVPLBLH: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:56:48.014 INFO  [ProductPageFlows] Product 9 of 16: B0HL1WYZNZ 'Drumstone 𝟱 𝗬𝗘𝗔𝗥𝗦 𝗪𝗔𝗥𝗥𝗔𝗡𝗧𝗬 Retro Bluetooth Speaker with '
+2026-12-19 07:56:51.705 INFO  [ProductPageFlows] Product B0HL1WYZNZ: the page loaded (amazon.in/dp/B0HL1WYZNZ)
+2026-12-19 07:56:51.710 INFO  [ProductPageFlows] Product B0HL1WYZNZ: it is a product page (its title is there); reading it
+2026-12-19 07:56:51.729 INFO  [ProductPageFlows] Product B0HL1WYZNZ: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:56:53.744 INFO  [ProductPageFlows] Product 10 of 16: B0HMY7Q92T '𝐃𝐫𝐮𝐦𝐬𝐭𝐨𝐧𝐞 𝟱 𝗬𝗘𝗔𝗥𝗦 𝗪𝗔𝗥𝗥𝗔𝗡𝗧𝗬 Portable Car Bluetoo'
+2026-12-19 07:56:57.509 INFO  [ProductPageFlows] Product B0HMY7Q92T: the page loaded (amazon.in/dp/B0HMY7Q92T)
+2026-12-19 07:56:57.514 INFO  [ProductPageFlows] Product B0HMY7Q92T: it is a product page (its title is there); reading it
+2026-12-19 07:56:57.530 INFO  [ProductPageFlows] Product B0HMY7Q92T: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:56:59.542 INFO  [ProductPageFlows] Product 11 of 16: B0FR62VMHK '𝓓rumstone (𝟏𝟔 𝐘𝐄𝐀𝐑 𝐖𝐀𝐑𝐑𝐀𝐍𝐓𝐘) Sport Bike Shaped Bluetoot'
+2026-12-19 07:57:03.442 INFO  [ProductPageFlows] Product B0FR62VMHK: the page loaded (amazon.in/dp/B0FR62VMHK)
+2026-12-19 07:57:03.446 INFO  [ProductPageFlows] Product B0FR62VMHK: it is a product page (its title is there); reading it
+2026-12-19 07:57:03.461 INFO  [ProductPageFlows] Product B0FR62VMHK: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:57:08.668 INFO  [ProductPageFlows] Product B0FR62VMHK: the offers panel lists 5 offer(s) from 4 seller(s)
+2026-12-19 07:57:08.669 INFO  [ProductPageFlows] Product B0FR62VMHK: buy box seller 'Abhay Traders [Better Store At Better Price]', offers' sellers [Abhay Traders [Better Store At Better Price], Geeta Enterprises Store, JAIYAS ENTERPRISES, Romofy Traders]
+2026-12-19 07:57:10.679 INFO  [ProductPageFlows] Product 12 of 16: B0G2CNJMV9 'Drumstone 𝟏𝟓 𝐘𝐞𝐚𝐫𝐬 𝐆𝐮𝐚𝐫𝐚𝐧𝐭𝐞𝐞 Wireless Portable Bluetoo'
+2026-12-19 07:57:14.309 INFO  [ProductPageFlows] Product B0G2CNJMV9: the page loaded (amazon.in/dp/B0G2CNJMV9)
+2026-12-19 07:57:14.314 INFO  [ProductPageFlows] Product B0G2CNJMV9: it is a product page (its title is there); reading it
+2026-12-19 07:57:14.331 INFO  [ProductPageFlows] Product B0G2CNJMV9: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:57:16.345 INFO  [ProductPageFlows] Product 13 of 16: B0H55RTQ19 'Drumstone 𝟏𝟓 𝐘𝐞𝐚𝐫 𝐋𝐨𝐧𝐠 𝐋𝐢𝐟𝐞 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲 Bluetooth K'
+2026-12-19 07:57:20.004 INFO  [ProductPageFlows] Product B0H55RTQ19: the page loaded (amazon.in/dp/B0H55RTQ19)
+2026-12-19 07:57:20.016 INFO  [ProductPageFlows] Product B0H55RTQ19: it is a product page (its title is there); reading it
+2026-12-19 07:57:20.033 INFO  [ProductPageFlows] Product B0H55RTQ19: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:57:25.235 INFO  [ProductPageFlows] Product B0H55RTQ19: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 07:57:25.235 INFO  [ProductPageFlows] Product B0H55RTQ19: buy box seller 'JAIYAS ENTERPRISES', offers' sellers [JAIYAS ENTERPRISES, Abhay Traders [Better Store At Better Price], Geeta Enterprises Store]
+2026-12-19 07:57:27.261 INFO  [ProductPageFlows] Product 14 of 16: B0HR78RVPQ '𝐃𝐑𝐔𝐌𝐒𝐓𝐎𝐍𝐄 (𝟏𝟎 𝐘𝐞𝐚𝐫 𝐖𝐚𝐫𝐫𝐚𝐧𝐭𝐲) M69 Retro Bluetoot'
+2026-12-19 07:57:30.784 INFO  [ProductPageFlows] Product B0HR78RVPQ: the page loaded (amazon.in/dp/B0HR78RVPQ)
+2026-12-19 07:57:30.787 INFO  [ProductPageFlows] Product B0HR78RVPQ: it is a product page (its title is there); reading it
+2026-12-19 07:57:30.804 INFO  [ProductPageFlows] Product B0HR78RVPQ: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:57:32.816 INFO  [ProductPageFlows] Product 15 of 16: B0CT3Q8TFP 'Mabron Mini Metal Subwoofer Wireless Bluetooth Speaker Small Portable '
+2026-12-19 07:57:36.672 INFO  [ProductPageFlows] Product B0CT3Q8TFP: the page loaded (amazon.in/dp/B0CT3Q8TFP)
+2026-12-19 07:57:36.675 INFO  [ProductPageFlows] Product B0CT3Q8TFP: it is a product page (its title is there); reading it
+2026-12-19 07:57:36.688 INFO  [ProductPageFlows] Product B0CT3Q8TFP: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:57:41.818 INFO  [ProductPageFlows] Product B0CT3Q8TFP: the offers panel lists 10 offer(s) from 5 seller(s)
+2026-12-19 07:57:41.818 INFO  [ProductPageFlows] Product B0CT3Q8TFP: buy box seller 'DYNO Enterprises *[BRAND AUTHORIZED DEALER]*', offers' sellers [DYNO Enterprises *[BRAND AUTHORIZED DEALER]*, Geeta Enterprises Store, JAIYAS ENTERPRISES, Romofy Traders, Abhay Traders [Better Store At Better Price]]
+2026-12-19 07:57:43.831 INFO  [ProductPageFlows] Product 16 of 16: B0DQRBGQZ8 'Drumstone [ 5 Years Warranty WS 370 Bluetooth Speaker | Wireless Porta'
+2026-12-19 07:57:47.529 INFO  [ProductPageFlows] Product B0DQRBGQZ8: the page loaded (amazon.in/dp/B0DQRBGQZ8)
+2026-12-19 07:57:47.534 INFO  [ProductPageFlows] Product B0DQRBGQZ8: it is a product page (its title is there); reading it
+2026-12-19 07:57:47.550 INFO  [ProductPageFlows] Product B0DQRBGQZ8: buy box seller 'Geeta Enterprises Store', offers' sellers []
+2026-12-19 07:57:49.561 INFO  [CardChecks] CHECK Speaker Seller 'Geeta Enterprises Store': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 07:57:49.562 INFO  [CardChecks] CHECK Speaker Seller 'Geeta Enterprises Store': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-19 07:57:49.563 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:57:49.563 INFO  [ProductPageFlows] Product 1 of 16: B01MTB55WH 'Anker Soundcore 2 Portable Bluetooth Speaker With Better Bass, 24-Hour'
+2026-12-19 07:57:53.300 INFO  [ProductPageFlows] Product B01MTB55WH: the page loaded (amazon.in/dp/B01MTB55WH?th=1)
+2026-12-19 07:57:53.316 INFO  [ProductPageFlows] Product B01MTB55WH: it is a product page (its title is there); reading it
+2026-12-19 07:57:53.356 INFO  [ProductPageFlows] Product B01MTB55WH: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:57:58.568 INFO  [ProductPageFlows] Product B01MTB55WH: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-19 07:57:58.568 INFO  [ProductPageFlows] Product B01MTB55WH: buy box seller 'STS Shop', offers' sellers [STS Shop, JSSDN, Infinitikart, Tokyo Delhi Bazaar, Violet US store]
+2026-12-19 07:58:00.582 INFO  [ProductPageFlows] Product 2 of 16: B08F57GSJ7 'Creative Pebble V3 Minimalistic 2.0 Desktop Speakers With USB-C Audio,'
+2026-12-19 07:58:04.368 INFO  [ProductPageFlows] Product B08F57GSJ7: the page loaded (amazon.in/dp/B08F57GSJ7?th=1)
+2026-12-19 07:58:04.373 INFO  [ProductPageFlows] Product B08F57GSJ7: it is a product page (its title is there); reading it
+2026-12-19 07:58:04.392 INFO  [ProductPageFlows] Product B08F57GSJ7: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:58:09.619 INFO  [ProductPageFlows] Product B08F57GSJ7: the offers panel lists 12 offer(s) from 11 seller(s)
+2026-12-19 07:58:09.620 INFO  [ProductPageFlows] Product B08F57GSJ7: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, Trendora Global, DASH DREAM ONLINE, TheGlobalGenie, JSSDN, Global Delivered India, Global Klamp, STS Shop, Infinitikart, Nexusmart Net, Violet US store]
+2026-12-19 07:58:11.643 INFO  [ProductPageFlows] Product 3 of 16: B0C9TCDLLN 'USB Computer Speakers with Microphone, PC Laptop Speaker with Mic, 2 S'
+2026-12-19 07:58:15.577 INFO  [ProductPageFlows] Product B0C9TCDLLN: the page loaded (amazon.in/dp/B0C9TCDLLN)
+2026-12-19 07:58:15.583 INFO  [ProductPageFlows] Product B0C9TCDLLN: it is a product page (its title is there); reading it
+2026-12-19 07:58:15.599 INFO  [ProductPageFlows] Product B0C9TCDLLN: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:58:23.318 INFO  [ProductPageFlows] Product B0C9TCDLLN: the offers panel lists 22 offer(s) from 20 seller(s)
+2026-12-19 07:58:23.318 INFO  [ProductPageFlows] Product B0C9TCDLLN: buy box seller 'SKSB IMPORT', offers' sellers [SKSB IMPORT, GLOBAL MART⭐⭐⭐⭐⭐, Global Klamp, STS Shop, USA Warehouse., Infinitikart, NewMediaStores, SAAMS Stores, BDS Shop Hub, USA Collective, TheGlobalGenie, Cart2Globe, BUY CRAVINGS, RETAIL IMPAX, ANJANEYA MART, TRUE VALUE CART, WISHMASTER, SMART GLOBAL SERVICES, TAAG, Violet US store]
+2026-12-19 07:58:25.332 INFO  [ProductPageFlows] Product 4 of 16: B0CX4KQF17 'LG XG2T XBOOM Go Wireless Speaker with Powerful Sound and up to 10 HRS'
+2026-12-19 07:58:29.073 INFO  [ProductPageFlows] Product B0CX4KQF17: the page loaded (amazon.in/dp/B0CX4KQF17)
+2026-12-19 07:58:29.080 INFO  [ProductPageFlows] Product B0CX4KQF17: it is a product page (its title is there); reading it
+2026-12-19 07:58:29.098 INFO  [ProductPageFlows] Product B0CX4KQF17: buy box seller 'Violet US store', offers' sellers []
+2026-12-19 07:58:31.110 INFO  [ProductPageFlows] Product 5 of 16: B09F9GTKL8 'Creative Pebble V3 Minimalistic 2.0 USB-C Desktop Speakers with USB Au'
+2026-12-19 07:58:34.706 INFO  [ProductPageFlows] Product B09F9GTKL8: the page loaded (amazon.in/dp/B09F9GTKL8)
+2026-12-19 07:58:34.712 INFO  [ProductPageFlows] Product B09F9GTKL8: it is a product page (its title is there); reading it
+2026-12-19 07:58:34.733 INFO  [ProductPageFlows] Product B09F9GTKL8: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:58:39.954 INFO  [ProductPageFlows] Product B09F9GTKL8: the offers panel lists 10 offer(s) from 8 seller(s)
+2026-12-19 07:58:39.954 INFO  [ProductPageFlows] Product B09F9GTKL8: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, Global Delivered India, TheGlobalGenie, STS Shop, Infinitikart, Nexusmart Net, Violet US store, BuyGlobal_Store]
+2026-12-19 07:58:41.967 INFO  [ProductPageFlows] Product 6 of 16: B0C2YBNKPZ 'Waterproof Bluetooth Speaker IPX7, Shower Speaker with Dynamic Lights,'
+2026-12-19 07:58:45.916 INFO  [ProductPageFlows] Product B0C2YBNKPZ: the page loaded (amazon.in/dp/B0C2YBNKPZ?th=1)
+2026-12-19 07:58:45.920 INFO  [ProductPageFlows] Product B0C2YBNKPZ: it is a product page (its title is there); reading it
+2026-12-19 07:58:45.936 INFO  [ProductPageFlows] Product B0C2YBNKPZ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:58:51.098 INFO  [ProductPageFlows] Product B0C2YBNKPZ: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 07:58:51.098 INFO  [ProductPageFlows] Product B0C2YBNKPZ: buy box seller 'ALGARIA', offers' sellers [ALGARIA, BUY CRAVINGS, Trendora Global, RETAIL IMPAX, STS Shop, Infinitikart, Violet US store]
+2026-12-19 07:58:53.111 INFO  [ProductPageFlows] Product 7 of 16: B09K4YVQS1 'Silicone Cover Case For Sony Srs-Xb13 Extra Bass Wireless Portable Spe'
+2026-12-19 07:58:57.014 INFO  [ProductPageFlows] Product B09K4YVQS1: the page loaded (amazon.in/dp/B09K4YVQS1?th=1)
+2026-12-19 07:58:57.019 INFO  [ProductPageFlows] Product B09K4YVQS1: it is a product page (its title is there); reading it
+2026-12-19 07:58:57.074 INFO  [ProductPageFlows] Product B09K4YVQS1: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:59:02.270 INFO  [ProductPageFlows] Product B09K4YVQS1: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 07:59:02.270 INFO  [ProductPageFlows] Product B09K4YVQS1: buy box seller 'Infinitikart', offers' sellers [Infinitikart, JSSDN, Trendora Global, Pappy Mart, Global Delivered India, Ergode India Pvt. Ltd., Violet US store]
+2026-12-19 07:59:04.292 INFO  [ProductPageFlows] Product 8 of 16: B0CDG81TH2 'JY508 Wireless Neckband Speaker - 3D Stereo Sound, 12 Hrs Play Time, L'
+2026-12-19 07:59:08.031 INFO  [ProductPageFlows] Product B0CDG81TH2: the page loaded (amazon.in/dp/B0CDG81TH2)
+2026-12-19 07:59:08.036 INFO  [ProductPageFlows] Product B0CDG81TH2: it is a product page (its title is there); reading it
+2026-12-19 07:59:08.053 INFO  [ProductPageFlows] Product B0CDG81TH2: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:59:13.251 INFO  [ProductPageFlows] Product B0CDG81TH2: the offers panel lists 9 offer(s) from 8 seller(s)
+2026-12-19 07:59:13.251 INFO  [ProductPageFlows] Product B0CDG81TH2: buy box seller 'Trendora Global', offers' sellers [Trendora Global, Global Klamp, TheGlobalGenie, STS Shop, RETAIL IMPAX, Riddhi Siddhi Import, BENEDICTIONS IN, Violet US store]
+2026-12-19 07:59:15.264 INFO  [ProductPageFlows] Product 9 of 16: B071WYXY6B 'LENRUE Portable Wireless Bluetooth Speaker with Built-in-Mic'
+2026-12-19 07:59:19.072 INFO  [ProductPageFlows] Product B071WYXY6B: the page loaded (amazon.in/dp/B071WYXY6B)
+2026-12-19 07:59:19.075 INFO  [ProductPageFlows] Product B071WYXY6B: it is a product page (its title is there); reading it
+2026-12-19 07:59:19.093 INFO  [ProductPageFlows] Product B071WYXY6B: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:59:24.279 INFO  [ProductPageFlows] Product B071WYXY6B: the offers panel lists 9 offer(s) from 8 seller(s)
+2026-12-19 07:59:24.279 INFO  [ProductPageFlows] Product B071WYXY6B: buy box seller 'STS Shop', offers' sellers [STS Shop, SKSB IMPORT, TheGlobalGenie, USA Warehouse., NEXUSMART IN, RETAIL IMPAX, Nexusmart Net, Violet US store]
+2026-12-19 07:59:26.302 INFO  [ProductPageFlows] Product 10 of 16: B004VF61JY 'Boss Audio NX694 ONYX Speaker'
+2026-12-19 07:59:29.888 INFO  [ProductPageFlows] Product B004VF61JY: the page loaded (amazon.in/dp/B004VF61JY)
+2026-12-19 07:59:29.892 INFO  [ProductPageFlows] Product B004VF61JY: it is a product page (its title is there); reading it
+2026-12-19 07:59:29.908 INFO  [ProductPageFlows] Product B004VF61JY: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:59:35.074 INFO  [ProductPageFlows] Product B004VF61JY: the offers panel lists 9 offer(s) from 8 seller(s)
+2026-12-19 07:59:35.074 INFO  [ProductPageFlows] Product B004VF61JY: buy box seller 'Trendora Global', offers' sellers [Trendora Global, Round2Earth, Violet US store, BuyGlobal_Store, TheGlobalGenie, BUNCH OF GOODS, Cart2Globe, STS Shop]
+2026-12-19 07:59:37.095 INFO  [ProductPageFlows] Product 11 of 16: B0D7BWV74T 'Deeyaple Portable Bluetooth Speaker, IP67 Waterproof Mini Bluetooth Sp'
+2026-12-19 07:59:40.807 INFO  [ProductPageFlows] Product B0D7BWV74T: the page loaded (amazon.in/dp/B0D7BWV74T?th=1)
+2026-12-19 07:59:40.812 INFO  [ProductPageFlows] Product B0D7BWV74T: it is a product page (its title is there); reading it
+2026-12-19 07:59:40.830 INFO  [ProductPageFlows] Product B0D7BWV74T: buy box seller 'Violet US store', offers' sellers []
+2026-12-19 07:59:42.841 INFO  [ProductPageFlows] Product 12 of 16: B013TLAVG4 'Cambridge SoundWorks Oontz Angle 3 Waterproof Bluetooth Speakers (Red)'
+2026-12-19 07:59:46.731 INFO  [ProductPageFlows] Product B013TLAVG4: the page loaded (amazon.in/dp/B013TLAVG4)
+2026-12-19 07:59:46.738 INFO  [ProductPageFlows] Product B013TLAVG4: it is a product page (its title is there); reading it
+2026-12-19 07:59:46.753 INFO  [ProductPageFlows] Product B013TLAVG4: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:59:51.939 INFO  [ProductPageFlows] Product B013TLAVG4: the offers panel lists 12 offer(s) from 9 seller(s)
+2026-12-19 07:59:51.939 INFO  [ProductPageFlows] Product B013TLAVG4: buy box seller 'Global Klamp', offers' sellers [Global Klamp, JSSDN, Trendora Global, BUY CRAVINGS, STS Shop, BENIE STORE, Rathand, USA Warehouse., Violet US store]
+2026-12-19 07:59:53.960 INFO  [ProductPageFlows] Product 13 of 16: B07B9SHN89 'BOSS Audio Systems Tube Wireless Bluetooth Portable Speaker'
+2026-12-19 07:59:57.634 INFO  [ProductPageFlows] Product B07B9SHN89: the page loaded (amazon.in/dp/B07B9SHN89)
+2026-12-19 07:59:57.640 INFO  [ProductPageFlows] Product B07B9SHN89: it is a product page (its title is there); reading it
+2026-12-19 07:59:57.659 INFO  [ProductPageFlows] Product B07B9SHN89: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:00:05.467 INFO  [ProductPageFlows] Product B07B9SHN89: the offers panel lists 13 offer(s) from 11 seller(s)
+2026-12-19 08:00:05.467 INFO  [ProductPageFlows] Product B07B9SHN89: buy box seller 'Trendora Global', offers' sellers [Trendora Global, SKSB IMPORT, Global Klamp, TheGlobalGenie, Cart2Globe, Rathand, STS Shop, Infinitikart, USA Warehouse., Ergode India Pvt Ltd, Violet US store]
+2026-12-19 08:00:07.480 INFO  [ProductPageFlows] Product 14 of 16: B0BVYDVZHB 'Edifier QD35 Tabletop Bluetooth Speaker, Hi-Res Audio & Hi-Res Audio W'
+2026-12-19 08:00:11.453 INFO  [ProductPageFlows] Product B0BVYDVZHB: the page loaded (amazon.in/dp/B0BVYDVZHB?th=1)
+2026-12-19 08:00:11.457 INFO  [ProductPageFlows] Product B0BVYDVZHB: it is a product page (its title is there); reading it
+2026-12-19 08:00:11.478 INFO  [ProductPageFlows] Product B0BVYDVZHB: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:00:16.682 INFO  [ProductPageFlows] Product B0BVYDVZHB: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 08:00:16.683 INFO  [ProductPageFlows] Product B0BVYDVZHB: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, Atlantic Shoppe, Violet US store]
+2026-12-19 08:00:18.698 INFO  [ProductPageFlows] Product 15 of 16: B00IGUUYTI 'SoundBot SB510 HD Water Proof Bluetooth 3.0 Speaker, Mini Water Resist'
+2026-12-19 08:00:22.547 INFO  [ProductPageFlows] Product B00IGUUYTI: the page loaded (amazon.in/dp/B00IGUUYTI)
+2026-12-19 08:00:22.553 INFO  [ProductPageFlows] Product B00IGUUYTI: it is a product page (its title is there); reading it
+2026-12-19 08:00:22.573 INFO  [ProductPageFlows] Product B00IGUUYTI: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:00:27.815 INFO  [ProductPageFlows] Product B00IGUUYTI: the offers panel lists 12 offer(s) from 10 seller(s)
+2026-12-19 08:00:27.815 INFO  [ProductPageFlows] Product B00IGUUYTI: buy box seller 'Global Klamp', offers' sellers [Global Klamp, JSSDN, BUY CRAVINGS, TheGlobalGenie, Rathand, STS Shop, Infinitikart, NEXUSMART IN, BuyGlobal_Store, Violet US store]
+2026-12-19 08:00:29.827 INFO  [ProductPageFlows] Product 16 of 16: B00KSLX5QM 'Acoustic Audio AA321B Surround Speakers, Black, Set of 2'
+2026-12-19 08:00:33.463 INFO  [ProductPageFlows] Product B00KSLX5QM: the page loaded (amazon.in/dp/B00KSLX5QM)
+2026-12-19 08:00:33.468 INFO  [ProductPageFlows] Product B00KSLX5QM: it is a product page (its title is there); reading it
+2026-12-19 08:00:33.487 INFO  [ProductPageFlows] Product B00KSLX5QM: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:00:41.260 INFO  [ProductPageFlows] Product B00KSLX5QM: the offers panel lists 16 offer(s) from 14 seller(s)
+2026-12-19 08:00:41.260 INFO  [ProductPageFlows] Product B00KSLX5QM: buy box seller 'Trendora Global', offers' sellers [Trendora Global, SKSB IMPORT, BUY CRAVINGS, Global Klamp, USA Warehouse., TheGlobalGenie, shop_worldwide, Pappy Mart, BENIE STORE, RETAIL IMPAX, STS Shop, BuyGlobal_Store, Violet US store, Ergode India Pvt Ltd]
+2026-12-19 08:00:43.283 INFO  [CardChecks] CHECK Speaker Seller 'Violet US store': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 08:00:43.283 INFO  [CardChecks] CHECK Speaker Seller 'Violet US store': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-19 08:00:43.285 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 08:00:43.285 INFO  [ProductPageFlows] Product 1 of 16: B0791J2658 'Creative Pebble 2.0 USB-Powered Desktop Speakers with Far-Field Driver'
+2026-12-19 08:00:47.009 INFO  [ProductPageFlows] Product B0791J2658: the page loaded (amazon.in/dp/B0791J2658?th=1)
+2026-12-19 08:00:47.016 INFO  [ProductPageFlows] Product B0791J2658: it is a product page (its title is there); reading it
+2026-12-19 08:00:47.037 INFO  [ProductPageFlows] Product B0791J2658: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:00:52.247 INFO  [ProductPageFlows] Product B0791J2658: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-19 08:00:52.247 INFO  [ProductPageFlows] Product B0791J2658: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, TheGlobalGenie, USA Warehouse., STS Shop, Infinitikart]
+2026-12-19 08:00:54.261 INFO  [ProductPageFlows] Product 2 of 16: B01MTB55WH 'Anker Soundcore 2 Portable Bluetooth Speaker With Better Bass, 24-Hour'
+2026-12-19 08:00:57.986 INFO  [ProductPageFlows] Product B01MTB55WH: the page loaded (amazon.in/dp/B01MTB55WH?th=1)
+2026-12-19 08:00:57.991 INFO  [ProductPageFlows] Product B01MTB55WH: it is a product page (its title is there); reading it
+2026-12-19 08:00:58.008 INFO  [ProductPageFlows] Product B01MTB55WH: buy box seller 'STS Shop', offers' sellers []
+2026-12-19 08:01:00.022 INFO  [ProductPageFlows] Product 3 of 16: B08CC3D4NS 'COMISO Portable Bluetooth Speaker, Bluetooth Wireless Mini Pocket Spea'
+2026-12-19 08:01:03.726 INFO  [ProductPageFlows] Product B08CC3D4NS: the page loaded (amazon.in/dp/B08CC3D4NS?th=1)
+2026-12-19 08:01:03.732 INFO  [ProductPageFlows] Product B08CC3D4NS: it is a product page (its title is there); reading it
+2026-12-19 08:01:03.750 INFO  [ProductPageFlows] Product B08CC3D4NS: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:01:08.964 INFO  [ProductPageFlows] Product B08CC3D4NS: the offers panel lists 8 offer(s) from 6 seller(s)
+2026-12-19 08:01:08.964 INFO  [ProductPageFlows] Product B08CC3D4NS: buy box seller 'ALGARIA', offers' sellers [ALGARIA, BUY CRAVINGS, Blumaple, Trendora Global, RETAIL IMPAX, STS Shop]
+2026-12-19 08:01:10.976 INFO  [ProductPageFlows] Product 4 of 16: B0DXW25R3D 'Creative Pebble Pro (Black) Minimalist 2.0 USB-C Computer Speakers wit'
+2026-12-19 08:01:14.785 INFO  [ProductPageFlows] Product B0DXW25R3D: the page loaded (amazon.in/dp/B0DXW25R3D?th=1)
+2026-12-19 08:01:14.789 INFO  [ProductPageFlows] Product B0DXW25R3D: it is a product page (its title is there); reading it
+2026-12-19 08:01:14.808 INFO  [ProductPageFlows] Product B0DXW25R3D: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:01:20.030 INFO  [ProductPageFlows] Product B0DXW25R3D: the offers panel lists 7 offer(s) from 6 seller(s)
+2026-12-19 08:01:20.030 INFO  [ProductPageFlows] Product B0DXW25R3D: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, Global Delivered India, TheGlobalGenie, STS Shop, Infinitikart, Nexusmart Net]
+2026-12-19 08:01:22.048 INFO  [ProductPageFlows] Product 5 of 16: B0C9TCDLLN 'USB Computer Speakers with Microphone, PC Laptop Speaker with Mic, 2 S'
+2026-12-19 08:01:25.924 INFO  [ProductPageFlows] Product B0C9TCDLLN: the page loaded (amazon.in/dp/B0C9TCDLLN)
+2026-12-19 08:01:25.927 INFO  [ProductPageFlows] Product B0C9TCDLLN: it is a product page (its title is there); reading it
+2026-12-19 08:01:25.944 INFO  [ProductPageFlows] Product B0C9TCDLLN: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:01:33.667 INFO  [ProductPageFlows] Product B0C9TCDLLN: the offers panel lists 22 offer(s) from 20 seller(s)
+2026-12-19 08:01:33.667 INFO  [ProductPageFlows] Product B0C9TCDLLN: buy box seller 'SKSB IMPORT', offers' sellers [SKSB IMPORT, GLOBAL MART⭐⭐⭐⭐⭐, Global Klamp, STS Shop, USA Warehouse., Infinitikart, NewMediaStores, SAAMS Stores, BDS Shop Hub, USA Collective, TheGlobalGenie, Cart2Globe, BUY CRAVINGS, RETAIL IMPAX, ANJANEYA MART, TRUE VALUE CART, WISHMASTER, SMART GLOBAL SERVICES, TAAG, Violet US store]
+2026-12-19 08:01:35.678 INFO  [ProductPageFlows] Product 6 of 16: B0FY3YXCT1 'Google Audio Bluetooth Speaker - Wireless Music Streaming, Powerful So'
+2026-12-19 08:01:39.322 INFO  [ProductPageFlows] Product B0FY3YXCT1: the page loaded (amazon.in/dp/B0FY3YXCT1)
+2026-12-19 08:01:39.326 INFO  [ProductPageFlows] Product B0FY3YXCT1: it is a product page (its title is there); reading it
+2026-12-19 08:01:39.342 INFO  [ProductPageFlows] Product B0FY3YXCT1: buy box seller 'STS Shop', offers' sellers []
+2026-12-19 08:01:41.355 INFO  [ProductPageFlows] Product 7 of 16: B071WYXY6B 'LENRUE Portable Wireless Bluetooth Speaker with Built-in-Mic'
+2026-12-19 08:01:44.907 INFO  [ProductPageFlows] Product B071WYXY6B: the page loaded (amazon.in/dp/B071WYXY6B)
+2026-12-19 08:01:44.913 INFO  [ProductPageFlows] Product B071WYXY6B: it is a product page (its title is there); reading it
+2026-12-19 08:01:44.937 INFO  [ProductPageFlows] Product B071WYXY6B: buy box seller 'STS Shop', offers' sellers []
+2026-12-19 08:01:46.950 INFO  [ProductPageFlows] Product 8 of 16: B0DJT7DRHF 'ALTO TX408 350W 8" Powered PA Speaker with Bluetooth, 2-Channel Mixer,'
+2026-12-19 08:01:50.640 INFO  [ProductPageFlows] Product B0DJT7DRHF: the page loaded (amazon.in/dp/B0DJT7DRHF?th=1)
+2026-12-19 08:01:50.646 INFO  [ProductPageFlows] Product B0DJT7DRHF: it is a product page (its title is there); reading it
+2026-12-19 08:01:50.665 INFO  [ProductPageFlows] Product B0DJT7DRHF: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:01:55.880 INFO  [ProductPageFlows] Product B0DJT7DRHF: the offers panel lists 7 offer(s) from 6 seller(s)
+2026-12-19 08:01:55.880 INFO  [ProductPageFlows] Product B0DJT7DRHF: buy box seller 'AVES Stores', offers' sellers [AVES Stores, STS Shop, Infinitikart, ABKAN TRADERS, NewMediaStores, SAAMS Stores]
+2026-12-19 08:01:57.893 INFO  [ProductPageFlows] Product 9 of 16: B0BPNYY61M 'Mini Bluetooth Speaker, Small Portable Wireless Bluetooth 5.0 Speakers'
+2026-12-19 08:02:01.616 INFO  [ProductPageFlows] Product B0BPNYY61M: the page loaded (amazon.in/dp/B0BPNYY61M?th=1)
+2026-12-19 08:02:01.620 INFO  [ProductPageFlows] Product B0BPNYY61M: it is a product page (its title is there); reading it
+2026-12-19 08:02:01.649 INFO  [ProductPageFlows] Product B0BPNYY61M: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:02:06.862 INFO  [ProductPageFlows] Product B0BPNYY61M: the offers panel lists 11 offer(s) from 9 seller(s)
+2026-12-19 08:02:06.862 INFO  [ProductPageFlows] Product B0BPNYY61M: buy box seller 'Cart2Globe', offers' sellers [Cart2Globe, TheGlobalGenie, Trendora Global, BUY CRAVINGS, STS Shop, USA Warehouse., NEXUSMART IN, Nexusmart Net, AtoZ Bazzaar]
+2026-12-19 08:02:08.877 INFO  [ProductPageFlows] Product 10 of 16: B0CDG81TH2 'JY508 Wireless Neckband Speaker - 3D Stereo Sound, 12 Hrs Play Time, L'
+2026-12-19 08:02:12.354 INFO  [ProductPageFlows] Product B0CDG81TH2: the page loaded (amazon.in/dp/B0CDG81TH2)
+2026-12-19 08:02:12.358 INFO  [ProductPageFlows] Product B0CDG81TH2: it is a product page (its title is there); reading it
+2026-12-19 08:02:12.380 INFO  [ProductPageFlows] Product B0CDG81TH2: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:02:17.561 INFO  [ProductPageFlows] Product B0CDG81TH2: the offers panel lists 9 offer(s) from 8 seller(s)
+2026-12-19 08:02:17.561 INFO  [ProductPageFlows] Product B0CDG81TH2: buy box seller 'Trendora Global', offers' sellers [Trendora Global, Global Klamp, TheGlobalGenie, STS Shop, RETAIL IMPAX, Riddhi Siddhi Import, BENEDICTIONS IN, Violet US store]
+2026-12-19 08:02:19.588 INFO  [ProductPageFlows] Product 11 of 16: B00IGUUYTI 'SoundBot SB510 HD Water Proof Bluetooth 3.0 Speaker, Mini Water Resist'
+2026-12-19 08:02:23.109 INFO  [ProductPageFlows] Product B00IGUUYTI: the page loaded (amazon.in/dp/B00IGUUYTI)
+2026-12-19 08:02:23.113 INFO  [ProductPageFlows] Product B00IGUUYTI: it is a product page (its title is there); reading it
+2026-12-19 08:02:23.131 INFO  [ProductPageFlows] Product B00IGUUYTI: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:02:28.344 INFO  [ProductPageFlows] Product B00IGUUYTI: the offers panel lists 12 offer(s) from 10 seller(s)
+2026-12-19 08:02:28.344 INFO  [ProductPageFlows] Product B00IGUUYTI: buy box seller 'Global Klamp', offers' sellers [Global Klamp, JSSDN, BUY CRAVINGS, TheGlobalGenie, Rathand, STS Shop, Infinitikart, NEXUSMART IN, BuyGlobal_Store, Violet US store]
+2026-12-19 08:02:30.378 INFO  [ProductPageFlows] Product 12 of 16: B0GCF34ZV6 '5-in-1 Wireless Induction Speaker Bluetooth Speaker with Phone Stand, '
+2026-12-19 08:02:33.895 INFO  [ProductPageFlows] Product B0GCF34ZV6: the page loaded (amazon.in/dp/B0GCF34ZV6)
+2026-12-19 08:02:33.899 INFO  [ProductPageFlows] Product B0GCF34ZV6: it is a product page (its title is there); reading it
+2026-12-19 08:02:33.961 INFO  [ProductPageFlows] Product B0GCF34ZV6: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:02:39.106 INFO  [ProductPageFlows] Product B0GCF34ZV6: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 08:02:39.106 INFO  [ProductPageFlows] Product B0GCF34ZV6: buy box seller 'Arrexo Store', offers' sellers [Arrexo Store, BUY CRAVINGS, STS Shop, Infinitikart, ABKAN TRADERS, NewMediaStores, SAAMS Stores]
+2026-12-19 08:02:41.117 INFO  [ProductPageFlows] Product 13 of 16: B0FK9QSMFW 'INSMY Wearable Bluetooth Speakers IP67 Waterproof Clip On Small Speake'
+2026-12-19 08:02:44.736 INFO  [ProductPageFlows] Product B0FK9QSMFW: the page loaded (amazon.in/dp/B0FK9QSMFW?th=1)
+2026-12-19 08:02:44.740 INFO  [ProductPageFlows] Product B0FK9QSMFW: it is a product page (its title is there); reading it
+2026-12-19 08:02:44.756 INFO  [ProductPageFlows] Product B0FK9QSMFW: buy box seller 'STS Shop', offers' sellers []
+2026-12-19 08:02:46.766 INFO  [ProductPageFlows] Product 14 of 16: B0DB56Z8PQ 'Mini Wireless Bluetooth Speaker with Heavy Metal Electroplating | Roun'
+2026-12-19 08:02:50.732 INFO  [ProductPageFlows] Product B0DB56Z8PQ: the page loaded (amazon.in/dp/B0DB56Z8PQ?th=1)
+2026-12-19 08:02:50.738 INFO  [ProductPageFlows] Product B0DB56Z8PQ: it is a product page (its title is there); reading it
+2026-12-19 08:02:50.763 INFO  [ProductPageFlows] Product B0DB56Z8PQ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:02:58.547 INFO  [ProductPageFlows] Product B0DB56Z8PQ: the offers panel lists 15 offer(s) from 14 seller(s)
+2026-12-19 08:02:58.547 INFO  [ProductPageFlows] Product B0DB56Z8PQ: buy box seller 'SSEC creatives', offers' sellers [SSEC creatives, Global Klamp, Panchglories, ANJANEYA MART, Blumaple, TheGlobalGenie, Trendora Global, Rathand, GLOBAL MART⭐⭐⭐⭐⭐, Orbit Deals, STS Shop, SAAMS Stores, Pacific Link Retail IN, SMART GLOBAL SERVICES]
+2026-12-19 08:03:00.564 INFO  [ProductPageFlows] Product 15 of 16: B0CHHY5NB1 'EWA Travel Case Packed, A106 Pro Portable Bluetooth Speaker with Custo'
+2026-12-19 08:03:04.372 INFO  [ProductPageFlows] Product B0CHHY5NB1: the page loaded (amazon.in/dp/B0CHHY5NB1?th=1)
+2026-12-19 08:03:04.376 INFO  [ProductPageFlows] Product B0CHHY5NB1: it is a product page (its title is there); reading it
+2026-12-19 08:03:04.391 INFO  [ProductPageFlows] Product B0CHHY5NB1: buy box seller 'STS Shop', offers' sellers []
+2026-12-19 08:03:06.401 INFO  [ProductPageFlows] Product 16 of 16: B002YPS6T6 'Micca M-8C 100 Watt 7.0 Channel in-Ceiling, in-wall Wired Speaker (Whi'
+2026-12-19 08:03:10.313 INFO  [ProductPageFlows] Product B002YPS6T6: the page loaded (amazon.in/dp/B002YPS6T6)
+2026-12-19 08:03:10.318 INFO  [ProductPageFlows] Product B002YPS6T6: it is a product page (its title is there); reading it
+2026-12-19 08:03:10.335 INFO  [ProductPageFlows] Product B002YPS6T6: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:03:15.524 INFO  [ProductPageFlows] Product B002YPS6T6: the offers panel lists 5 offer(s) from 3 seller(s)
+2026-12-19 08:03:15.524 INFO  [ProductPageFlows] Product B002YPS6T6: buy box seller 'V3TC', offers' sellers [V3TC, STS Shop, Clicktech Retail Private Ltd]
+2026-12-19 08:03:17.537 INFO  [CardChecks] CHECK Speaker Seller 'STS Shop': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 08:03:17.538 INFO  [CardChecks] CHECK Speaker Seller 'STS Shop': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-19 08:03:17.539 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 08:03:17.539 INFO  [ProductPageFlows] Product 1 of 16: B08KY4R2M6 'Techsonic Compatible Laptop Internal Speaker for HP Pavilion 15-N260TX'
+2026-12-19 08:03:21.010 INFO  [ProductPageFlows] Product B08KY4R2M6: the page loaded (amazon.in/dp/B08KY4R2M6)
+2026-12-19 08:03:21.013 INFO  [ProductPageFlows] Product B08KY4R2M6: it is a product page (its title is there); reading it
+2026-12-19 08:03:21.031 INFO  [ProductPageFlows] Product B08KY4R2M6: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:03:23.042 INFO  [ProductPageFlows] Product 2 of 16: B08KY6TWRB 'Techsonic Compatible Laptop Speaker For Toshiba Satellite C850-16W Lap'
+2026-12-19 08:03:26.423 INFO  [ProductPageFlows] Product B08KY6TWRB: the page loaded (amazon.in/dp/B08KY6TWRB)
+2026-12-19 08:03:26.430 INFO  [ProductPageFlows] Product B08KY6TWRB: it is a product page (its title is there); reading it
+2026-12-19 08:03:26.486 INFO  [ProductPageFlows] Product B08KY6TWRB: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:03:28.500 INFO  [ProductPageFlows] Product 3 of 16: B08KY33SM4 'Techsonic Compatible Laptop Internal Speaker for HP Pavilion 15-N018TU'
+2026-12-19 08:03:32.021 INFO  [ProductPageFlows] Product B08KY33SM4: the page loaded (amazon.in/dp/B08KY33SM4)
+2026-12-19 08:03:32.025 INFO  [ProductPageFlows] Product B08KY33SM4: it is a product page (its title is there); reading it
+2026-12-19 08:03:32.040 INFO  [ProductPageFlows] Product B08KY33SM4: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:03:34.050 INFO  [ProductPageFlows] Product 4 of 16: B08KY5MH9N 'Techsonic Compatible Laptop Internal Speaker for HP Pavilion 15-N259TX'
+2026-12-19 08:03:37.554 INFO  [ProductPageFlows] Product B08KY5MH9N: the page loaded (amazon.in/dp/B08KY5MH9N)
+2026-12-19 08:03:37.562 INFO  [ProductPageFlows] Product B08KY5MH9N: it is a product page (its title is there); reading it
+2026-12-19 08:03:37.621 INFO  [ProductPageFlows] Product B08KY5MH9N: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:03:39.634 INFO  [ProductPageFlows] Product 5 of 16: B08KY879CX 'Techsonic Compatible Laptop Internal Speakers for DELL INSPIRON 1464 1'
+2026-12-19 08:03:42.985 INFO  [ProductPageFlows] Product B08KY879CX: the page loaded (amazon.in/dp/B08KY879CX)
+2026-12-19 08:03:42.989 INFO  [ProductPageFlows] Product B08KY879CX: it is a product page (its title is there); reading it
+2026-12-19 08:03:43.003 INFO  [ProductPageFlows] Product B08KY879CX: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:03:45.014 INFO  [ProductPageFlows] Product 6 of 16: B07V1PPY6S 'Laptop Internal Speaker Set for Lenovo G500 G505 G510 Left and Right P'
+2026-12-19 08:03:48.684 INFO  [ProductPageFlows] Product B07V1PPY6S: the page loaded (amazon.in/dp/B07V1PPY6S)
+2026-12-19 08:03:48.688 INFO  [ProductPageFlows] Product B07V1PPY6S: it is a product page (its title is there); reading it
+2026-12-19 08:03:48.703 INFO  [ProductPageFlows] Product B07V1PPY6S: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:03:53.936 INFO  [ProductPageFlows] Product B07V1PPY6S: the offers panel lists 3 offer(s) from 2 seller(s)
+2026-12-19 08:03:53.936 INFO  [ProductPageFlows] Product B07V1PPY6S: buy box seller 'Universal Laptop Solution', offers' sellers [Universal Laptop Solution, Nothing Solution]
+2026-12-19 08:03:55.946 INFO  [ProductPageFlows] Product 7 of 16: B08KY7244T 'Techsonic Compatible Laptop Internal Speakers for Dell N4050 M4040 VOS'
+2026-12-19 08:03:59.377 INFO  [ProductPageFlows] Product B08KY7244T: the page loaded (amazon.in/dp/B08KY7244T)
+2026-12-19 08:03:59.382 INFO  [ProductPageFlows] Product B08KY7244T: it is a product page (its title is there); reading it
+2026-12-19 08:03:59.397 INFO  [ProductPageFlows] Product B08KY7244T: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:04:01.408 INFO  [ProductPageFlows] Product 8 of 16: B08KY5SF4Z 'Techsonic Compatible Laptop Internal Speaker for HP Pavilion 15-N245TX'
+2026-12-19 08:04:04.849 INFO  [ProductPageFlows] Product B08KY5SF4Z: the page loaded (amazon.in/dp/B08KY5SF4Z)
+2026-12-19 08:04:04.853 INFO  [ProductPageFlows] Product B08KY5SF4Z: it is a product page (its title is there); reading it
+2026-12-19 08:04:04.878 INFO  [ProductPageFlows] Product B08KY5SF4Z: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:04:06.891 INFO  [ProductPageFlows] Product 9 of 16: B08KY6G19R 'Techsonic Compatible Laptop Internal Speaker for HP Pavilion 15-N204TX'
+2026-12-19 08:04:10.365 INFO  [ProductPageFlows] Product B08KY6G19R: the page loaded (amazon.in/dp/B08KY6G19R)
+2026-12-19 08:04:10.369 INFO  [ProductPageFlows] Product B08KY6G19R: it is a product page (its title is there); reading it
+2026-12-19 08:04:10.468 INFO  [ProductPageFlows] Product B08KY6G19R: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:04:12.482 INFO  [ProductPageFlows] Product 10 of 16: B08KY5737X 'Techsonic Compatible Laptop Internal Speaker for HP Pavilion 15-N068EL'
+2026-12-19 08:04:15.880 INFO  [ProductPageFlows] Product B08KY5737X: the page loaded (amazon.in/dp/B08KY5737X)
+2026-12-19 08:04:15.883 INFO  [ProductPageFlows] Product B08KY5737X: it is a product page (its title is there); reading it
+2026-12-19 08:04:15.906 INFO  [ProductPageFlows] Product B08KY5737X: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:04:17.921 INFO  [ProductPageFlows] Product 11 of 16: B08KY2YXM3 'Techsonic Compatible Laptop Internal Speaker for HP Pavilion 15-N031TU'
+2026-12-19 08:04:21.365 INFO  [ProductPageFlows] Product B08KY2YXM3: the page loaded (amazon.in/dp/B08KY2YXM3)
+2026-12-19 08:04:21.369 INFO  [ProductPageFlows] Product B08KY2YXM3: it is a product page (its title is there); reading it
+2026-12-19 08:04:21.399 INFO  [ProductPageFlows] Product B08KY2YXM3: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:04:23.411 INFO  [ProductPageFlows] Product 12 of 16: B08KY3KCHH 'Techsonic Compatible Laptop Internal Speaker for HP Pavilion 15-N038EA'
+2026-12-19 08:04:26.818 INFO  [ProductPageFlows] Product B08KY3KCHH: the page loaded (amazon.in/dp/B08KY3KCHH)
+2026-12-19 08:04:26.823 INFO  [ProductPageFlows] Product B08KY3KCHH: it is a product page (its title is there); reading it
+2026-12-19 08:04:26.847 INFO  [ProductPageFlows] Product B08KY3KCHH: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:04:28.861 INFO  [ProductPageFlows] Product 13 of 16: B08KY5D3ZC 'Techsonic Compatible Laptop Internal Speaker for HP Pavilion 15R Serie'
+2026-12-19 08:04:32.310 INFO  [ProductPageFlows] Product B08KY5D3ZC: the page loaded (amazon.in/dp/B08KY5D3ZC)
+2026-12-19 08:04:32.313 INFO  [ProductPageFlows] Product B08KY5D3ZC: it is a product page (its title is there); reading it
+2026-12-19 08:04:32.330 INFO  [ProductPageFlows] Product B08KY5D3ZC: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:04:34.341 INFO  [ProductPageFlows] Product 14 of 16: B08KY63R81 'Techsonic Compatible Laptop Internal Speaker for HP Pavilion 15-N020NR'
+2026-12-19 08:04:37.747 INFO  [ProductPageFlows] Product B08KY63R81: the page loaded (amazon.in/dp/B08KY63R81)
+2026-12-19 08:04:37.763 INFO  [ProductPageFlows] Product B08KY63R81: it is a product page (its title is there); reading it
+2026-12-19 08:04:37.779 INFO  [ProductPageFlows] Product B08KY63R81: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:04:39.793 INFO  [ProductPageFlows] Product 15 of 16: B08KY4MXFY 'Techsonic Compatible Laptop Internal Speaker for HP Pavilion 15-N214ES'
+2026-12-19 08:04:43.188 INFO  [ProductPageFlows] Product B08KY4MXFY: the page loaded (amazon.in/dp/B08KY4MXFY)
+2026-12-19 08:04:43.200 INFO  [ProductPageFlows] Product B08KY4MXFY: it is a product page (its title is there); reading it
+2026-12-19 08:04:43.217 INFO  [ProductPageFlows] Product B08KY4MXFY: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:04:45.232 INFO  [ProductPageFlows] Product 16 of 16: B09DT79BDD 'Techsonic Speaker for DELL XPS TF8VD Left and Right Set'
+2026-12-19 08:04:48.524 INFO  [ProductPageFlows] Product B09DT79BDD: the page loaded (amazon.in/dp/B09DT79BDD)
+2026-12-19 08:04:48.528 INFO  [ProductPageFlows] Product B09DT79BDD: it is a product page (its title is there); reading it
+2026-12-19 08:04:48.541 INFO  [ProductPageFlows] Product B09DT79BDD: buy box seller 'Nothing Solution', offers' sellers []
+2026-12-19 08:04:50.551 INFO  [CardChecks] CHECK Speaker Seller 'Nothing Solution': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 08:04:50.551 INFO  [CardChecks] CHECK Speaker Seller 'Nothing Solution': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-19 08:04:50.552 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 08:04:50.552 INFO  [ProductPageFlows] Product 1 of 16: B0FP2KTD7Q 'comiso Wearable Bluetooth Speaker, IPX7 Waterproof, Clip-On Wireless P'
+2026-12-19 08:04:54.285 INFO  [ProductPageFlows] Product B0FP2KTD7Q: the page loaded (amazon.in/dp/B0FP2KTD7Q)
+2026-12-19 08:04:54.288 INFO  [ProductPageFlows] Product B0FP2KTD7Q: it is a product page (its title is there); reading it
+2026-12-19 08:04:54.309 INFO  [ProductPageFlows] Product B0FP2KTD7Q: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:04:59.468 INFO  [ProductPageFlows] Product B0FP2KTD7Q: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 08:04:59.468 INFO  [ProductPageFlows] Product B0FP2KTD7Q: buy box seller 'ALGARIA', offers' sellers [ALGARIA, BUY CRAVINGS, Infinitikart]
+2026-12-19 08:05:01.481 INFO  [ProductPageFlows] Product 2 of 16: B08CC3D4NS 'COMISO Portable Bluetooth Speaker, Bluetooth Wireless Mini Pocket Spea'
+2026-12-19 08:05:05.214 INFO  [ProductPageFlows] Product B08CC3D4NS: the page loaded (amazon.in/dp/B08CC3D4NS?th=1)
+2026-12-19 08:05:05.222 INFO  [ProductPageFlows] Product B08CC3D4NS: it is a product page (its title is there); reading it
+2026-12-19 08:05:05.244 INFO  [ProductPageFlows] Product B08CC3D4NS: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:05:10.473 INFO  [ProductPageFlows] Product B08CC3D4NS: the offers panel lists 8 offer(s) from 6 seller(s)
+2026-12-19 08:05:10.474 INFO  [ProductPageFlows] Product B08CC3D4NS: buy box seller 'ALGARIA', offers' sellers [ALGARIA, BUY CRAVINGS, Blumaple, Trendora Global, RETAIL IMPAX, STS Shop]
+2026-12-19 08:05:12.487 INFO  [ProductPageFlows] Product 3 of 16: B0C9TH3H64 'Small Speaker, Bluetooth Speaker with 360°HD Stereo Sound and Robust B'
+2026-12-19 08:05:16.510 INFO  [ProductPageFlows] Product B0C9TH3H64: the page loaded (amazon.in/dp/B0C9TH3H64?th=1)
+2026-12-19 08:05:16.514 INFO  [ProductPageFlows] Product B0C9TH3H64: it is a product page (its title is there); reading it
+2026-12-19 08:05:16.538 INFO  [ProductPageFlows] Product B0C9TH3H64: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:05:21.781 INFO  [ProductPageFlows] Product B0C9TH3H64: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 08:05:21.782 INFO  [ProductPageFlows] Product B0C9TH3H64: buy box seller 'ALGARIA', offers' sellers [ALGARIA, BUY CRAVINGS, Infinitikart]
+2026-12-19 08:05:23.807 INFO  [ProductPageFlows] Product 4 of 16: B0GCF34ZV6 '5-in-1 Wireless Induction Speaker Bluetooth Speaker with Phone Stand, '
+2026-12-19 08:05:27.306 INFO  [ProductPageFlows] Product B0GCF34ZV6: the page loaded (amazon.in/dp/B0GCF34ZV6)
+2026-12-19 08:05:27.312 INFO  [ProductPageFlows] Product B0GCF34ZV6: it is a product page (its title is there); reading it
+2026-12-19 08:05:27.379 INFO  [ProductPageFlows] Product B0GCF34ZV6: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:05:32.548 INFO  [ProductPageFlows] Product B0GCF34ZV6: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 08:05:32.548 INFO  [ProductPageFlows] Product B0GCF34ZV6: buy box seller 'Arrexo Store', offers' sellers [Arrexo Store, BUY CRAVINGS, STS Shop, Infinitikart, ABKAN TRADERS, NewMediaStores, SAAMS Stores]
+2026-12-19 08:05:34.561 INFO  [ProductPageFlows] Product 5 of 16: B0C9TCDLLN 'USB Computer Speakers with Microphone, PC Laptop Speaker with Mic, 2 S'
+2026-12-19 08:05:38.572 INFO  [ProductPageFlows] Product B0C9TCDLLN: the page loaded (amazon.in/dp/B0C9TCDLLN)
+2026-12-19 08:05:38.576 INFO  [ProductPageFlows] Product B0C9TCDLLN: it is a product page (its title is there); reading it
+2026-12-19 08:05:38.594 INFO  [ProductPageFlows] Product B0C9TCDLLN: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:05:46.287 INFO  [ProductPageFlows] Product B0C9TCDLLN: the offers panel lists 22 offer(s) from 20 seller(s)
+2026-12-19 08:05:46.287 INFO  [ProductPageFlows] Product B0C9TCDLLN: buy box seller 'SKSB IMPORT', offers' sellers [SKSB IMPORT, GLOBAL MART⭐⭐⭐⭐⭐, Global Klamp, STS Shop, USA Warehouse., Infinitikart, NewMediaStores, SAAMS Stores, BDS Shop Hub, USA Collective, TheGlobalGenie, Cart2Globe, BUY CRAVINGS, RETAIL IMPAX, ANJANEYA MART, TRUE VALUE CART, WISHMASTER, SMART GLOBAL SERVICES, TAAG, Violet US store]
+2026-12-19 08:05:48.301 INFO  [ProductPageFlows] Product 6 of 16: B00078RX9G 'Kenwood Kfc-1666S 300 Watt Wired Speaker, Black'
+2026-12-19 08:05:52.035 INFO  [ProductPageFlows] Product B00078RX9G: the page loaded (amazon.in/dp/B00078RX9G)
+2026-12-19 08:05:52.039 INFO  [ProductPageFlows] Product B00078RX9G: it is a product page (its title is there); reading it
+2026-12-19 08:05:52.062 INFO  [ProductPageFlows] Product B00078RX9G: buy box seller 'BUY CRAVINGS', offers' sellers []
+2026-12-19 08:05:54.074 INFO  [ProductPageFlows] Product 7 of 16: B0B5L85SRP 'Wirelessly BT Mini Speaker Bone Conduction Portable Wireless Speaker S'
+2026-12-19 08:05:57.880 INFO  [ProductPageFlows] Product B0B5L85SRP: the page loaded (amazon.in/dp/B0B5L85SRP?th=1)
+2026-12-19 08:05:57.900 INFO  [ProductPageFlows] Product B0B5L85SRP: it is a product page (its title is there); reading it
+2026-12-19 08:05:57.960 INFO  [ProductPageFlows] Product B0B5L85SRP: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:06:03.188 INFO  [ProductPageFlows] Product B0B5L85SRP: the offers panel lists 12 offer(s) from 11 seller(s)
+2026-12-19 08:06:03.188 INFO  [ProductPageFlows] Product B0B5L85SRP: buy box seller 'Infinitikart', offers' sellers [Infinitikart, beautyglobe, Orbit Deals, NEXUSMART IN, BUY CRAVINGS, Cart World, Tokyo Delhi Bazaar, Pacific Link Retail IN, Ekam enterprises..., Nexusmart Net, AtoZ Bazzaar]
+2026-12-19 08:06:05.202 INFO  [ProductPageFlows] Product 8 of 16: B0B5L5XJHV 'Wirelessly Bt Mini Speaker Bone Conduction Portable Wireless Speaker S'
+2026-12-19 08:06:09.149 INFO  [ProductPageFlows] Product B0B5L5XJHV: the page loaded (amazon.in/dp/B0B5L5XJHV?th=1)
+2026-12-19 08:06:09.155 INFO  [ProductPageFlows] Product B0B5L5XJHV: it is a product page (its title is there); reading it
+2026-12-19 08:06:09.178 INFO  [ProductPageFlows] Product B0B5L5XJHV: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:06:16.991 INFO  [ProductPageFlows] Product B0B5L5XJHV: the offers panel lists 19 offer(s) from 17 seller(s)
+2026-12-19 08:06:16.991 INFO  [ProductPageFlows] Product B0B5L5XJHV: buy box seller 'Global Klamp', offers' sellers [Global Klamp, GLOBAL GUYS, Cart World, GLOBAL MART⭐⭐⭐⭐⭐, SKSB IMPORT, TheGlobalGenie, BUY CRAVINGS, Heavenly Finds, USA Warehouse., STS Shop, Infinitikart, Round2Earth, TRUE VALUE CART, NEXUSMART IN, BENEDICTIONS IN, Tokyo Delhi Bazaar, Pacific Link Retail IN]
+2026-12-19 08:06:19.006 INFO  [ProductPageFlows] Product 9 of 16: B0BPNYY61M 'Mini Bluetooth Speaker, Small Portable Wireless Bluetooth 5.0 Speakers'
+2026-12-19 08:06:22.681 INFO  [ProductPageFlows] Product B0BPNYY61M: the page loaded (amazon.in/dp/B0BPNYY61M?th=1)
+2026-12-19 08:06:22.687 INFO  [ProductPageFlows] Product B0BPNYY61M: it is a product page (its title is there); reading it
+2026-12-19 08:06:22.706 INFO  [ProductPageFlows] Product B0BPNYY61M: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:06:27.918 INFO  [ProductPageFlows] Product B0BPNYY61M: the offers panel lists 11 offer(s) from 9 seller(s)
+2026-12-19 08:06:27.918 INFO  [ProductPageFlows] Product B0BPNYY61M: buy box seller 'Cart2Globe', offers' sellers [Cart2Globe, TheGlobalGenie, Trendora Global, BUY CRAVINGS, STS Shop, USA Warehouse., NEXUSMART IN, Nexusmart Net, AtoZ Bazzaar]
+2026-12-19 08:06:29.931 INFO  [ProductPageFlows] Product 10 of 16: B00IGUUYTI 'SoundBot SB510 HD Water Proof Bluetooth 3.0 Speaker, Mini Water Resist'
+2026-12-19 08:06:33.732 INFO  [ProductPageFlows] Product B00IGUUYTI: the page loaded (amazon.in/dp/B00IGUUYTI)
+2026-12-19 08:06:33.737 INFO  [ProductPageFlows] Product B00IGUUYTI: it is a product page (its title is there); reading it
+2026-12-19 08:06:33.759 INFO  [ProductPageFlows] Product B00IGUUYTI: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:06:38.970 INFO  [ProductPageFlows] Product B00IGUUYTI: the offers panel lists 12 offer(s) from 10 seller(s)
+2026-12-19 08:06:38.970 INFO  [ProductPageFlows] Product B00IGUUYTI: buy box seller 'Global Klamp', offers' sellers [Global Klamp, JSSDN, BUY CRAVINGS, TheGlobalGenie, Rathand, STS Shop, Infinitikart, NEXUSMART IN, BuyGlobal_Store, Violet US store]
+2026-12-19 08:06:40.982 INFO  [ProductPageFlows] Product 11 of 16: B0B5LCGM46 'iKF Wirelessly BT Mini Speaker Bone Conduction Portable Wireless 3 Wat'
+2026-12-19 08:06:44.640 INFO  [ProductPageFlows] Product B0B5LCGM46: the page loaded (amazon.in/dp/B0B5LCGM46?th=1)
+2026-12-19 08:06:44.644 INFO  [ProductPageFlows] Product B0B5LCGM46: it is a product page (its title is there); reading it
+2026-12-19 08:06:44.662 INFO  [ProductPageFlows] Product B0B5LCGM46: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:06:52.394 INFO  [ProductPageFlows] Product B0B5LCGM46: the offers panel lists 18 offer(s) from 17 seller(s)
+2026-12-19 08:06:52.394 INFO  [ProductPageFlows] Product B0B5LCGM46: buy box seller 'Global Klamp', offers' sellers [Global Klamp, SKSB IMPORT, BUY CRAVINGS, USA Warehouse., Round2Earth, STS Shop, ABKAN TRADERS, TRUE VALUE CART, NEXUSMART IN, WISHMASTER, Tokyo Delhi Bazaar, Global2Local, Pacific Link Retail IN, Nexusmart Net, AR US store, BuyGlobal_Store, Ebony US Shop]
+2026-12-19 08:06:54.408 INFO  [ProductPageFlows] Product 12 of 16: B0FK9QSMFW 'INSMY Wearable Bluetooth Speakers IP67 Waterproof Clip On Small Speake'
+2026-12-19 08:06:58.050 INFO  [ProductPageFlows] Product B0FK9QSMFW: the page loaded (amazon.in/dp/B0FK9QSMFW?th=1)
+2026-12-19 08:06:58.054 INFO  [ProductPageFlows] Product B0FK9QSMFW: it is a product page (its title is there); reading it
+2026-12-19 08:06:58.071 INFO  [ProductPageFlows] Product B0FK9QSMFW: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:07:03.332 INFO  [ProductPageFlows] Product B0FK9QSMFW: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 08:07:03.332 INFO  [ProductPageFlows] Product B0FK9QSMFW: buy box seller 'STS Shop', offers' sellers [STS Shop, TheGlobalGenie, BUY CRAVINGS]
+2026-12-19 08:07:05.346 INFO  [ProductPageFlows] Product 13 of 16: B0F1CCLZGT '2 in 1 Magnetic Dual Splittable Bluetooth Speaker, IPX6 Waterproof Spl'
+2026-12-19 08:07:09.123 INFO  [ProductPageFlows] Product B0F1CCLZGT: the page loaded (amazon.in/dp/B0F1CCLZGT)
+2026-12-19 08:07:09.127 INFO  [ProductPageFlows] Product B0F1CCLZGT: it is a product page (its title is there); reading it
+2026-12-19 08:07:09.145 INFO  [ProductPageFlows] Product B0F1CCLZGT: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:07:16.879 INFO  [ProductPageFlows] Product B0F1CCLZGT: the offers panel lists 16 offer(s) from 14 seller(s)
+2026-12-19 08:07:16.879 INFO  [ProductPageFlows] Product B0F1CCLZGT: buy box seller 'BEST STORE INDIA', offers' sellers [BEST STORE INDIA, BUY CRAVINGS, GURUJI RETAILS, GLOBAL GUYS, GLOBAL MART⭐⭐⭐⭐⭐, Trendora Global, Heavenly Finds, TRUE VALUE CART, Rathand, STS Shop, Infinitikart, ABKAN TRADERS, beautyglobe, Tokyo Delhi Bazaar]
+2026-12-19 08:07:18.891 INFO  [ProductPageFlows] Product 14 of 16: B0DFWGD3GS 'USB Computer Speakers, PC Speaker with Microphone, 2 Sound Modes'
+2026-12-19 08:07:22.583 INFO  [ProductPageFlows] Product B0DFWGD3GS: the page loaded (amazon.in/dp/B0DFWGD3GS)
+2026-12-19 08:07:22.590 INFO  [ProductPageFlows] Product B0DFWGD3GS: it is a product page (its title is there); reading it
+2026-12-19 08:07:22.605 INFO  [ProductPageFlows] Product B0DFWGD3GS: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:07:30.319 INFO  [ProductPageFlows] Product B0DFWGD3GS: the offers panel lists 18 offer(s) from 16 seller(s)
+2026-12-19 08:07:30.319 INFO  [ProductPageFlows] Product B0DFWGD3GS: buy box seller 'Global Klamp', offers' sellers [Global Klamp, JSSDN, BUY CRAVINGS, GLOBAL MART⭐⭐⭐⭐⭐, USA Collective, BDS Shop Hub, Trendora Global, TheGlobalGenie, Cart2Globe, Round2Earth, REYANSHI ENTERPRISES, TRUE VALUE CART, SMART GLOBAL SERVICES, Infinitikart, ABKAN TRADERS, TAAG]
+2026-12-19 08:07:32.329 INFO  [ProductPageFlows] Product 15 of 16: B010OYASRG 'Cambridge Soundworks SoundWorks Oontz Angle 3 10 Watt Wireless Bluetoo'
+2026-12-19 08:07:36.124 INFO  [ProductPageFlows] Product B010OYASRG: the page loaded (amazon.in/dp/B010OYASRG)
+2026-12-19 08:07:36.128 INFO  [ProductPageFlows] Product B010OYASRG: it is a product page (its title is there); reading it
+2026-12-19 08:07:36.145 INFO  [ProductPageFlows] Product B010OYASRG: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:07:41.329 INFO  [ProductPageFlows] Product B010OYASRG: the offers panel lists 10 offer(s) from 9 seller(s)
+2026-12-19 08:07:41.329 INFO  [ProductPageFlows] Product B010OYASRG: buy box seller 'Trendora Global', offers' sellers [Trendora Global, SKSB IMPORT, BENIE STORE, Global Klamp, BUY CRAVINGS, TheGlobalGenie, USA Warehouse., BuyGlobal_Store, Violet US store]
+2026-12-19 08:07:43.342 INFO  [ProductPageFlows] Product 16 of 16: B0811XB8VB 'Divoom Ditoo 10 Watt Wireless Bluetooth Speaker'
+2026-12-19 08:07:47.251 INFO  [ProductPageFlows] Product B0811XB8VB: the page loaded (amazon.in/dp/B0811XB8VB?th=1)
+2026-12-19 08:07:47.255 INFO  [ProductPageFlows] Product B0811XB8VB: it is a product page (its title is there); reading it
+2026-12-19 08:07:47.275 INFO  [ProductPageFlows] Product B0811XB8VB: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:07:52.498 INFO  [ProductPageFlows] Product B0811XB8VB: the offers panel lists 10 offer(s) from 8 seller(s)
+2026-12-19 08:07:52.498 INFO  [ProductPageFlows] Product B0811XB8VB: buy box seller '# Global Hub', offers' sellers [# Global Hub, SKSB IMPORT, BUY CRAVINGS, Global Klamp, STS Shop, Expressbox, Round2Earth, BuyGlobal_Store]
+2026-12-19 08:07:54.510 INFO  [CardChecks] CHECK Speaker Seller 'BUY CRAVINGS': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 08:07:54.511 INFO  [CardChecks] CHECK Speaker Seller 'BUY CRAVINGS': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 08:07:54.513 INFO  [CardChecks] Saved what was read to collected/Speaker__Seller_pages.json
+2026-12-19 08:07:54.514 INFO  [Test] Finished 'Speaker: Seller filter, checked on the product pages': passed (expected passed) in 1036857 ms

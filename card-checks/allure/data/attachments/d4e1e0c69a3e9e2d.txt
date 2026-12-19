@@ -1,0 +1,24 @@
+[RunConfig] Filter options (standard run): limit all, 23 on the page, using 23
+Mobile Brands 'Samsung': 16 of 16 fit, 0 show no value
+Mobile Brands 'realme': 16 of 16 fit, 0 show no value
+Mobile Brands 'OnePlus': 15 of 16 fit, 0 show no value; do not fit: Test Exclusive_2020_1167 (Multi, 3GB RAM, 8GB Stor
+Mobile Brands 'Apple': 16 of 16 fit, 0 show no value
+Mobile Brands 'OPPO': 16 of 16 fit, 0 show no value
+Mobile Brands 'Xiaomi': 16 of 16 fit, 0 show no value
+Mobile Brands 'Motorola': 16 of 16 fit, 0 show no value
+Mobile Brands 'Nokia': 16 of 16 fit, 0 show no value
+Mobile Brands 'Tecno': 15 of 16 fit, 0 show no value; do not fit: Spark 50 5G (Mint Green, 4GB+128GB) | 6500mAh Batt
+Mobile Brands 'vivo': 16 of 16 fit, 0 show no value
+Mobile Brands 'Infinix': 16 of 16 fit, 0 show no value
+Mobile Brands 'Google': 16 of 16 fit, 0 show no value
+Mobile Brands 'Redmi': 15 of 16 fit, 0 show no value; do not fit: Radmi Note 14 Pro+ 5G (Spectre Blue, 8GB RAM+ 256G
+Mobile Brands 'POCO': 16 of 16 fit, 0 show no value
+Mobile Brands 'Micromax': 7 of 7 fit, 0 show no value
+Mobile Brands 'Nothing': 16 of 16 fit, 0 show no value
+Mobile Brands 'Lava': 16 of 16 fit, 0 show no value
+Mobile Brands 'IKALL': 16 of 16 fit, 0 show no value
+Mobile Brands 'KECHAODA': 16 of 16 fit, 0 show no value
+Mobile Brands 'Snexian': 15 of 16 fit, 0 show no value; do not fit: Ringme Latest Supreme 4G Dual Sim | Keypad Mobile 
+Mobile Brands 'Acer': 14 of 14 fit, 0 show no value
+Mobile Brands 'MAPLIN': 4 of 4 fit, 0 show no value
+Mobile Brands 'PHILIPS': 16 of 16 fit, 0 show no value

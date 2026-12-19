@@ -1,0 +1,13 @@
+[RunConfig] Filter options (standard run): limit all, 12 on the page, using 12
+Laptop Brands 'HP': 16 of 16 fit, 0 show no value
+Laptop Brands 'Dell': 16 of 16 fit, 0 show no value
+Laptop Brands 'Lenovo': 16 of 16 fit, 0 show no value
+Laptop Brands 'ASUS': 16 of 16 fit, 0 show no value
+Laptop Brands 'Apple': 16 of 16 fit, 0 show no value
+Laptop Brands 'Acer': 16 of 16 fit, 0 show no value
+Laptop Brands 'Samsung': 16 of 16 fit, 0 show no value
+Laptop Brands 'Microsoft': 16 of 16 fit, 0 show no value
+Laptop Brands 'MSI': 16 of 16 fit, 0 show no value
+Laptop Brands 'Alienware': 16 of 16 fit, 0 show no value
+Laptop Brands 'Razer': 16 of 16 fit, 0 show no value
+Laptop Brands 'ist computers': 0 of 16 fit, 0 show no value; do not fit: Lenovo Chromebook 15 Laptop, 15.6" FHD, Intel Cele | Lenovo ThinkPad E16, 16" FHD+ Laptop, Ultra 7 255H | Lenovo ThinkPad E14 Gen 7 Business Laptop (14" FHD | HP ProBook 4 G1a Laptop, 16" FHD+, AMD Ryzen 5 230 | Dell Precision 3580 Mobile Workstation Laptop (15. | HP 14" Ultra-Light Laptop, 14" Anti-Glare, Intel C | Lenovo Chromebook 15 Laptop, 15.6" FHD, Intel Cele | Dell Inspiron 15 Laptop, 15.6" Touchscreen, i5-133 | Lenovo ThinkPad P16v Gen 2 Mobile Workstation Lapt | HP Chromebook 14 Laptop (14 Inch Anti-Glare Intel  | Dell Precision 3580 Mobile Workstation Laptop (15. | 2025 Dell XPS 13 9345 Laptop, Copilot+ AI PC (13.4 | HP USB-C 100W G6 Dock 9X3V1UT, 9-in-1 Docking Stat | Dell Latitude 5550 5000 Business AI PC Laptop (15. | Dell Precision 3580 Mobile Workstation Laptop (15. | BG6 512GB NVMe SSD, M.2 2230 PCIe Gen4 x4, KBG60ZN

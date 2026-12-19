@@ -1,0 +1,78 @@
+2026-12-19 07:49:52.031 INFO  [Test] Started 'Tablet: rating on the card equals the rating on the product page' (project: chromium, worker 4)
+
+2026-12-19 07:49:52.073 INFO  [CardChecks] ============ RULE: Tablet rating: the rating on the card equals the rating on the product page (within 0.1); every judged product page must fit ============
+
+2026-12-19 07:49:52.073 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-19 07:49:52.073 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:49:54.134 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-19 07:49:58.593 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-19 07:50:03.784 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+
+2026-12-19 07:50:04.416 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:50:04.416 INFO  [ProductPageFlows] Product 1 of 16: B0H1R45PQ6 'DOMO Slate SL39 10.1-Inch Tablet PC, Octa Core CPU, GPS, Dual SIM Slot'
+2026-12-19 07:50:07.798 INFO  [ProductPageFlows] Product B0H1R45PQ6: the page loaded (amazon.in/dp/B0H1R45PQ6)
+2026-12-19 07:50:07.801 INFO  [ProductPageFlows] Product B0H1R45PQ6: it is a product page (its title is there); reading it
+2026-12-19 07:50:07.806 INFO  [ProductPageFlows] Product B0H1R45PQ6: rating '5.0 out of 5 stars'
+2026-12-19 07:50:09.815 INFO  [ProductPageFlows] Product 2 of 16: B0GWM9X76Q 'DOMO Slate SL39 10.1-Inch 4G Tablet PC, inbuilt Storage, 4GB RAM + 32G'
+2026-12-19 07:50:13.353 INFO  [ProductPageFlows] Product B0GWM9X76Q: the page loaded (amazon.in/dp/B0GWM9X76Q)
+2026-12-19 07:50:13.357 INFO  [ProductPageFlows] Product B0GWM9X76Q: it is a product page (its title is there); reading it
+2026-12-19 07:50:13.361 INFO  [ProductPageFlows] Product B0GWM9X76Q: rating '5.0 out of 5 stars'
+2026-12-19 07:50:15.371 INFO  [ProductPageFlows] Product 3 of 16: B0G1BS9S4Q 'Samsung Galaxy Tab A11+ [Smartchoice], 11-inch (27.82 CM), LCD Display'
+2026-12-19 07:50:19.017 INFO  [ProductPageFlows] Product B0G1BS9S4Q: the page loaded (amazon.in/dp/B0G1BS9S4Q?th=1)
+2026-12-19 07:50:19.021 INFO  [ProductPageFlows] Product B0G1BS9S4Q: it is a product page (its title is there); reading it
+2026-12-19 07:50:19.028 INFO  [ProductPageFlows] Product B0G1BS9S4Q: rating '4.5 out of 5 stars'
+2026-12-19 07:50:21.044 INFO  [ProductPageFlows] Product 4 of 16: B0FDWFRC48 'Lenovo Tab (Smartchoice) | 10.1 Inch Display| Wi-Fi Only| 4 GB RAM + 6'
+2026-12-19 07:50:24.875 INFO  [ProductPageFlows] Product B0FDWFRC48: the page loaded (amazon.in/dp/B0FDWFRC48?th=1)
+2026-12-19 07:50:24.886 INFO  [ProductPageFlows] Product B0FDWFRC48: it is a product page (its title is there); reading it
+2026-12-19 07:50:24.894 INFO  [ProductPageFlows] Product B0FDWFRC48: rating '4.4 out of 5 stars'
+2026-12-19 07:50:26.910 INFO  [ProductPageFlows] Product 5 of 16: B0HBBTV4J4 'Lenovo Idea Tab (Smartchoice) with Tab Pen | WiFi Only |11" 2.5K IPS D'
+2026-12-19 07:50:30.543 INFO  [ProductPageFlows] Product B0HBBTV4J4: the page loaded (amazon.in/dp/B0HBBTV4J4?th=1)
+2026-12-19 07:50:30.552 INFO  [ProductPageFlows] Product B0HBBTV4J4: it is a product page (its title is there); reading it
+2026-12-19 07:50:30.564 INFO  [ProductPageFlows] Product B0HBBTV4J4: rating '4.2 out of 5 stars'
+2026-12-19 07:50:32.578 INFO  [ProductPageFlows] Product 6 of 16: B0GD5J6HBJ 'Android 16 10 inch Tablets, 20GB RAM 128GB ROM 2TB Expandable, 2.0GHz '
+2026-12-19 07:50:36.880 INFO  [ProductPageFlows] Product B0GD5J6HBJ: the page loaded (amazon.in/dp/B0GD5J6HBJ?th=1)
+2026-12-19 07:50:36.886 INFO  [ProductPageFlows] Product B0GD5J6HBJ: it is a product page (its title is there); reading it
+2026-12-19 07:50:36.895 INFO  [ProductPageFlows] Product B0GD5J6HBJ: rating '3.5 out of 5 stars'
+2026-12-19 07:50:38.907 INFO  [ProductPageFlows] Product 7 of 16: B0FQJNCX67 'Samsung Galaxy Tab A11, 22.05 cm (8.7 inch) TFT LCD Display, 4 GB RAM,'
+2026-12-19 07:50:42.566 INFO  [ProductPageFlows] Product B0FQJNCX67: the page loaded (amazon.in/dp/B0FQJNCX67?th=1)
+2026-12-19 07:50:42.578 INFO  [ProductPageFlows] Product B0FQJNCX67: it is a product page (its title is there); reading it
+2026-12-19 07:50:42.603 INFO  [ProductPageFlows] Product B0FQJNCX67: rating '4.3 out of 5 stars'
+2026-12-19 07:50:44.627 INFO  [ProductPageFlows] Product 8 of 16: B0FBRV6W9B 'Redmi Pad 2, 11-inch (27.94 CM), LCD Display - 2.5K Sharp & Clear, 8GB'
+2026-12-19 07:50:48.335 INFO  [ProductPageFlows] Product B0FBRV6W9B: the page loaded (amazon.in/dp/B0FBRV6W9B?th=1)
+2026-12-19 07:50:48.375 INFO  [ProductPageFlows] Product B0FBRV6W9B: it is a product page (its title is there); reading it
+2026-12-19 07:50:48.388 INFO  [ProductPageFlows] Product B0FBRV6W9B: rating '4.4 out of 5 stars'
+2026-12-19 07:50:50.404 INFO  [ProductPageFlows] Product 9 of 16: B0HCTHQRVJ 'OnePlus,Pad Lite, 11-inch (27.94 CM), LCD, 6GB RAM, 128GB ROM, WiFi, Q'
+2026-12-19 07:50:54.090 INFO  [ProductPageFlows] Product B0HCTHQRVJ: the page loaded (amazon.in/dp/B0HCTHQRVJ?th=1)
+2026-12-19 07:50:54.093 INFO  [ProductPageFlows] Product B0HCTHQRVJ: it is a product page (its title is there); reading it
+2026-12-19 07:50:54.097 INFO  [ProductPageFlows] Product B0HCTHQRVJ: rating '4.6 out of 5 stars'
+2026-12-19 07:50:56.106 INFO  [ProductPageFlows] Product 10 of 16: B0DHPPZX7Y 'Redmi Pad SE 4G | Mediatek Helio G55| 8.7-Inc Display |Wi-Fi 6650mAH B'
+2026-12-19 07:50:59.704 INFO  [ProductPageFlows] Product B0DHPPZX7Y: the page loaded (amazon.in/dp/B0DHPPZX7Y?th=1)
+2026-12-19 07:50:59.713 INFO  [ProductPageFlows] Product B0DHPPZX7Y: it is a product page (its title is there); reading it
+2026-12-19 07:50:59.721 INFO  [ProductPageFlows] Product B0DHPPZX7Y: rating '4.2 out of 5 stars'
+2026-12-19 07:51:01.734 INFO  [ProductPageFlows] Product 11 of 16: B0H2FD3L97 'Lenovo Idea Tab (Smartchoice) with Folio Keyboard + Tab Pen | Wi-Fi + '
+2026-12-19 07:51:05.376 INFO  [ProductPageFlows] Product B0H2FD3L97: the page loaded (amazon.in/dp/B0H2FD3L97?th=1)
+2026-12-19 07:51:05.380 INFO  [ProductPageFlows] Product B0H2FD3L97: it is a product page (its title is there); reading it
+2026-12-19 07:51:05.387 INFO  [ProductPageFlows] Product B0H2FD3L97: rating '4.4 out of 5 stars'
+2026-12-19 07:51:07.401 INFO  [ProductPageFlows] Product 12 of 16: B0D6B9S22P '10.1 Inch Android Tablet, 14GB + 128GB, 4G Cellular with Keyboard Kit'
+2026-12-19 07:51:10.959 INFO  [ProductPageFlows] Product B0D6B9S22P: the page loaded (amazon.in/dp/B0D6B9S22P?th=1)
+2026-12-19 07:51:10.976 INFO  [ProductPageFlows] Product B0D6B9S22P: it is a product page (its title is there); reading it
+2026-12-19 07:51:11.036 INFO  [ProductPageFlows] Product B0D6B9S22P: rating '4.1 out of 5 stars'
+2026-12-19 07:51:13.055 INFO  [ProductPageFlows] Product 13 of 16: B0G2RXPMMG 'Lenovo Idea Tab Plus with Pen|Wifi + 5G|12.1 inches 2.5K Display,800ni'
+2026-12-19 07:51:16.651 INFO  [ProductPageFlows] Product B0G2RXPMMG: the page loaded (amazon.in/dp/B0G2RXPMMG?th=1)
+2026-12-19 07:51:16.656 INFO  [ProductPageFlows] Product B0G2RXPMMG: it is a product page (its title is there); reading it
+2026-12-19 07:51:16.662 INFO  [ProductPageFlows] Product B0G2RXPMMG: rating '4.3 out of 5 stars'
+2026-12-19 07:51:18.673 INFO  [ProductPageFlows] Product 14 of 16: B0H5C6STCH 'Lenovo Tab Plus Gen 2 {Smartchoice} with JBL 9-unit Speaker System, Wi'
+2026-12-19 07:51:22.392 INFO  [ProductPageFlows] Product B0H5C6STCH: the page loaded (amazon.in/dp/B0H5C6STCH?th=1)
+2026-12-19 07:51:22.409 INFO  [ProductPageFlows] Product B0H5C6STCH: it is a product page (its title is there); reading it
+2026-12-19 07:51:22.426 INFO  [ProductPageFlows] Product B0H5C6STCH: rating '4.5 out of 5 stars'
+2026-12-19 07:51:24.440 INFO  [ProductPageFlows] Product 15 of 16: B0FJG3CT42 'Lenovo Idea Tab Smartchoice |11-inch 2.5K Clear Display, 90Hz Refresh '
+2026-12-19 07:51:28.129 INFO  [ProductPageFlows] Product B0FJG3CT42: the page loaded (amazon.in/dp/B0FJG3CT42?th=1)
+2026-12-19 07:51:28.134 INFO  [ProductPageFlows] Product B0FJG3CT42: it is a product page (its title is there); reading it
+2026-12-19 07:51:28.142 INFO  [ProductPageFlows] Product B0FJG3CT42: rating '4.5 out of 5 stars'
+2026-12-19 07:51:30.152 INFO  [ProductPageFlows] Product 16 of 16: B0FNWRZSC5 'Samsung Galaxy Tab S10 Lite [Smartchoice], 10.9-inch (27.7 CM), LCD Di'
+2026-12-19 07:51:33.769 INFO  [ProductPageFlows] Product B0FNWRZSC5: the page loaded (amazon.in/dp/B0FNWRZSC5?th=1)
+2026-12-19 07:51:33.775 INFO  [ProductPageFlows] Product B0FNWRZSC5: it is a product page (its title is there); reading it
+2026-12-19 07:51:33.784 INFO  [ProductPageFlows] Product B0FNWRZSC5: rating '4.4 out of 5 stars'
+2026-12-19 07:51:35.799 INFO  [CardChecks] Saved what was read to collected/Tablet__Rating_pages.json
+2026-12-19 07:51:35.800 INFO  [CardChecks] CHECK Tablet card rating against product page: 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:51:35.801 INFO  [Test] Finished 'Tablet: rating on the card equals the rating on the product page': passed (expected passed) in 103771 ms

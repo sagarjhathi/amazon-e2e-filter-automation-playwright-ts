@@ -1,0 +1,70 @@
+2026-12-19 07:43:31.774 INFO  [Test] Started 'Laptop: rating on the card equals the rating on the product page' (project: chromium, worker 1)
+
+2026-12-19 07:43:32.981 INFO  [CardChecks] ============ RULE: Laptop rating: the rating on the card equals the rating on the product page (within 0.1); every judged product page must fit ============
+
+2026-12-19 07:43:32.982 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-19 07:43:32.982 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:43:35.209 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-19 07:43:39.743 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-19 07:43:44.956 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+
+2026-12-19 07:43:45.883 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 14 to open, of 14 card(s) given (the limit is none) ============
+2026-12-19 07:43:45.883 INFO  [ProductPageFlows] Product 1 of 14: B0HJ85P481 'Acer Aspire 3 (2026),AMD Ryzen 3 3200U, 8GB DDR4 RAM/256 SSD, 39.62 cm'
+2026-12-19 07:43:49.526 INFO  [ProductPageFlows] Product B0HJ85P481: the page loaded (amazon.in/dp/B0HJ85P481?th=1)
+2026-12-19 07:43:49.530 INFO  [ProductPageFlows] Product B0HJ85P481: it is a product page (its title is there); reading it
+2026-12-19 07:43:49.536 INFO  [ProductPageFlows] Product B0HJ85P481: rating '4.3 out of 5 stars'
+2026-12-19 07:43:51.548 INFO  [ProductPageFlows] Product 2 of 14: B0H8P1NCMN 'ASUS Vivobook 15 (2026),Intel Core 3 100U,(i3-14th Gen),Intel iGPU,8GB'
+2026-12-19 07:43:55.169 INFO  [ProductPageFlows] Product B0H8P1NCMN: the page loaded (amazon.in/dp/B0H8P1NCMN)
+2026-12-19 07:43:55.177 INFO  [ProductPageFlows] Product B0H8P1NCMN: it is a product page (its title is there); reading it
+2026-12-19 07:43:55.196 INFO  [ProductPageFlows] Product B0H8P1NCMN: rating '4.1 out of 5 stars'
+2026-12-19 07:43:57.223 INFO  [ProductPageFlows] Product 3 of 14: B0HLS25M5T 'HP 15 (2026), AMD Ryzen 3 Quad Core 7335U - (8 GB DDR5/512 GB SSD/AMD '
+2026-12-19 07:44:00.902 INFO  [ProductPageFlows] Product B0HLS25M5T: the page loaded (amazon.in/dp/B0HLS25M5T)
+2026-12-19 07:44:00.911 INFO  [ProductPageFlows] Product B0HLS25M5T: it is a product page (its title is there); reading it
+2026-12-19 07:44:00.923 INFO  [ProductPageFlows] Product B0HLS25M5T: rating '2.7 out of 5 stars'
+2026-12-19 07:44:02.935 INFO  [ProductPageFlows] Product 4 of 14: B0H93GYSMW 'Lenovo V14 Laptop, Intel Core i5-13420H 13th Gen Processor, 8GB RAM, 5'
+2026-12-19 07:44:06.766 INFO  [ProductPageFlows] Product B0H93GYSMW: the page loaded (amazon.in/dp/B0H93GYSMW)
+2026-12-19 07:44:06.774 INFO  [ProductPageFlows] Product B0H93GYSMW: it is a product page (its title is there); reading it
+2026-12-19 07:44:06.783 INFO  [ProductPageFlows] Product B0H93GYSMW: rating '4.0 out of 5 stars'
+2026-12-19 07:44:08.795 INFO  [ProductPageFlows] Product 5 of 14: B0D2Y31YX4 'Primebook WiFi (2026) | 4GB RAM, 64GB Storage (Expandable Upto 512GB) '
+2026-12-19 07:44:12.380 INFO  [ProductPageFlows] Product B0D2Y31YX4: the page loaded (amazon.in/dp/B0D2Y31YX4?th=1)
+2026-12-19 07:44:12.385 INFO  [ProductPageFlows] Product B0D2Y31YX4: it is a product page (its title is there); reading it
+2026-12-19 07:44:12.394 INFO  [ProductPageFlows] Product B0D2Y31YX4: rating '4.2 out of 5 stars'
+2026-12-19 07:44:14.406 INFO  [ProductPageFlows] Product 6 of 14: B0DB1SDB87 'Acer Aspire Lite, 13th Gen Intel Core i3-1305U, 8GB RAM, 512GB SSD, FH'
+2026-12-19 07:44:18.364 INFO  [ProductPageFlows] Product B0DB1SDB87: the page loaded (amazon.in/dp/B0DB1SDB87?th=1)
+2026-12-19 07:44:18.372 INFO  [ProductPageFlows] Product B0DB1SDB87: it is a product page (its title is there); reading it
+2026-12-19 07:44:18.382 INFO  [ProductPageFlows] Product B0DB1SDB87: rating '4.0 out of 5 stars'
+2026-12-19 07:44:20.398 INFO  [ProductPageFlows] Product 7 of 14: B0H93Z1916 'HP Professional 15 (2026), Intel Core i3 13th Gen 1315U - (16 GB/512 G'
+2026-12-19 07:44:24.050 INFO  [ProductPageFlows] Product B0H93Z1916: the page loaded (amazon.in/dp/B0H93Z1916)
+2026-12-19 07:44:24.055 INFO  [ProductPageFlows] Product B0H93Z1916: it is a product page (its title is there); reading it
+2026-12-19 07:44:24.063 INFO  [ProductPageFlows] Product B0H93Z1916: rating '5.0 out of 5 stars'
+2026-12-19 07:44:26.073 INFO  [ProductPageFlows] Product 8 of 14: B0HJ2P9R9S 'Acer Aspire 3 Laptop A325-45 | 15.6" (39.62 cm) HD Display | Intel Cel'
+2026-12-19 07:44:29.715 INFO  [ProductPageFlows] Product B0HJ2P9R9S: the page loaded (amazon.in/dp/B0HJ2P9R9S)
+2026-12-19 07:44:29.720 INFO  [ProductPageFlows] Product B0HJ2P9R9S: it is a product page (its title is there); reading it
+2026-12-19 07:44:29.732 INFO  [ProductPageFlows] Product B0HJ2P9R9S: rating '3.0 out of 5 stars'
+2026-12-19 07:44:31.749 INFO  [ProductPageFlows] Product 9 of 14: B0H2J8DDKH 'ASUS Chromebook CM1405 (2026), Smartchoice, MediaTek Kompanio 540 Proc'
+2026-12-19 07:44:35.439 INFO  [ProductPageFlows] Product B0H2J8DDKH: the page loaded (amazon.in/dp/B0H2J8DDKH?th=1)
+2026-12-19 07:44:35.445 INFO  [ProductPageFlows] Product B0H2J8DDKH: it is a product page (its title is there); reading it
+2026-12-19 07:44:35.452 INFO  [ProductPageFlows] Product B0H2J8DDKH: rating '3.8 out of 5 stars'
+2026-12-19 07:44:37.466 INFO  [ProductPageFlows] Product 10 of 14: B0FZKZTXSN 'Dell 15 (Previously Inspiron) Laptop, 14th Gen Intel Core i3/Core 3 10'
+2026-12-19 07:44:41.381 INFO  [ProductPageFlows] Product B0FZKZTXSN: the page loaded (amazon.in/dp/B0FZKZTXSN?th=1)
+2026-12-19 07:44:41.390 INFO  [ProductPageFlows] Product B0FZKZTXSN: it is a product page (its title is there); reading it
+2026-12-19 07:44:41.400 INFO  [ProductPageFlows] Product B0FZKZTXSN: rating '4.1 out of 5 stars'
+2026-12-19 07:44:43.418 INFO  [ProductPageFlows] Product 11 of 14: B0GHSYD43X 'HP Professional 15 (2026), Intel (i3 14th Gen) Core 3 100U - (8 GB DDR'
+2026-12-19 07:44:47.266 INFO  [ProductPageFlows] Product B0GHSYD43X: the page loaded (amazon.in/dp/B0GHSYD43X)
+2026-12-19 07:44:47.279 INFO  [ProductPageFlows] Product B0GHSYD43X: it is a product page (its title is there); reading it
+2026-12-19 07:44:47.294 INFO  [ProductPageFlows] Product B0GHSYD43X: rating '3.0 out of 5 stars'
+2026-12-19 07:44:49.307 INFO  [ProductPageFlows] Product 12 of 14: B0D2642MBF 'HP 15, (i3 14th Gen) Intel Core 3 100U (8GB DDR5, 512GB SSD), Win11, M'
+2026-12-19 07:44:53.020 INFO  [ProductPageFlows] Product B0D2642MBF: the page loaded (amazon.in/dp/B0D2642MBF)
+2026-12-19 07:44:53.028 INFO  [ProductPageFlows] Product B0D2642MBF: it is a product page (its title is there); reading it
+2026-12-19 07:44:53.035 INFO  [ProductPageFlows] Product B0D2642MBF: rating '3.6 out of 5 stars'
+2026-12-19 07:44:55.046 INFO  [ProductPageFlows] Product 13 of 14: B0GR6HZV9D 'Apple 2026 MacBook Neo 13" Laptop with A18 Pro chip: Built for AI and '
+2026-12-19 07:44:58.802 INFO  [ProductPageFlows] Product B0GR6HZV9D: the page loaded (amazon.in/dp/B0GR6HZV9D?th=1)
+2026-12-19 07:44:58.806 INFO  [ProductPageFlows] Product B0GR6HZV9D: it is a product page (its title is there); reading it
+2026-12-19 07:44:58.813 INFO  [ProductPageFlows] Product B0GR6HZV9D: rating '4.7 out of 5 stars'
+2026-12-19 07:45:00.828 INFO  [ProductPageFlows] Product 14 of 14: B0H41ZVWJD 'Acer One 14 Z14-55M Premium Slim Laptop AMD Ryzen 3 7320U Processor, 8'
+2026-12-19 07:45:04.596 INFO  [ProductPageFlows] Product B0H41ZVWJD: the page loaded (amazon.in/dp/B0H41ZVWJD?th=1)
+2026-12-19 07:45:04.603 INFO  [ProductPageFlows] Product B0H41ZVWJD: it is a product page (its title is there); reading it
+2026-12-19 07:45:04.609 INFO  [ProductPageFlows] Product B0H41ZVWJD: rating '3.5 out of 5 stars'
+2026-12-19 07:45:06.622 INFO  [CardChecks] Saved what was read to collected/Laptop__Rating_pages.json
+2026-12-19 07:45:06.622 INFO  [CardChecks] CHECK Laptop card rating against product page: 14 of 14 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:45:06.628 INFO  [Test] Finished 'Laptop: rating on the card equals the rating on the product page': passed (expected passed) in 93717 ms

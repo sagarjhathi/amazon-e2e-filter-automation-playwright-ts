@@ -1,0 +1,27 @@
+2026-12-19 07:58:12.682 INFO  [Test] Started 'Speaker: Customer Reviews filter, checked on the cards' (project: chromium, worker 5)
+
+2026-12-19 07:58:12.835 INFO  [CardChecks] ============ RULE: Speaker Customer Reviews: every option is applied; the card's rating is at least the option's stars; every judged card must fit ============
+
+2026-12-19 07:58:12.836 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2026-12-19 07:58:12.836 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:58:15.106 INFO  [CardFilterFlows] Searching for 'Speaker'
+2026-12-19 07:58:20.281 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Speaker)
+2026-12-19 07:58:20.630 INFO  [GenericUtility] In the left navigation: 'Customer Reviews'
+2026-12-19 07:58:21.242 INFO  [GenericUtility] 'Customer Reviews': the options settled at 1 option(s)
+2026-12-19 07:58:21.342 INFO  [CardFilterFlows] 'Customer Reviews' options on the page: [4 Stars & Up]
+2026-12-19 07:58:21.343 INFO  [RunConfig] Filter options (standard run): limit all, 1 on the page, using 1
+
+2026-12-19 07:58:21.343 INFO  [CardFilterFlows] ============ FILTER 'Customer Reviews': checking 1 of 1 option(s) ============
+
+2026-12-19 07:58:21.343 INFO  [CardFilterFlows] ============ OPTION '4 Stars & Up' (1 of 1) ============
+2026-12-19 07:58:21.343 INFO  [CardFilterFlows] Clicking '4 Stars & Up'
+2026-12-19 07:58:23.406 INFO  [CardFilterFlows] '4 Stars & Up' applied after 2063 ms: the "Clear" link of the filter shows
+2026-12-19 07:58:24.452 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:58:25.189 INFO  [CardFilterFlows] '4 Stars & Up': read 16 card(s): 15 with a price, 16 with a rating, 14 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-19 07:58:25.203 INFO  [CardFilterFlows] Clicking "Clear" to remove '4 Stars & Up'
+2026-12-19 07:58:26.970 INFO  [CardFilterFlows] '4 Stars & Up' cleared
+
+2026-12-19 07:58:26.971 INFO  [CardFilterFlows] ============ FILTER 'Customer Reviews' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-19 07:58:26.971 INFO  [CardChecks] Saved what was read to collected/Speaker__Customer_Reviews.json
+2026-12-19 07:58:26.976 INFO  [CardChecks] CHECK Speaker Customer Reviews '4 Stars & Up': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:58:26.983 INFO  [Test] Finished 'Speaker: Customer Reviews filter, checked on the cards': passed (expected passed) in 14213 ms

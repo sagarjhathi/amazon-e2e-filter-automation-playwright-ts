@@ -1,0 +1,180 @@
+2026-12-19 07:58:41.672 INFO  [Test] Started 'Speaker: Discount filter, checked on the cards' (project: chromium, worker 5)
+
+2026-12-19 07:58:41.718 INFO  [CardChecks] ============ RULE: Speaker Discount: every option is applied; the card text shows "NN% off" with NN at least the option's level (minus CARD_DISCOUNT_BUFFER points) anywhere in it; every judged card must fit ============
+
+2026-12-19 07:58:41.718 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2026-12-19 07:58:41.718 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:58:43.814 INFO  [CardFilterFlows] Searching for 'Speaker'
+2026-12-19 07:58:49.192 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Speaker)
+2026-12-19 07:58:49.746 INFO  [GenericUtility] In the left navigation: 'Discount'
+2026-12-19 07:58:50.429 INFO  [GenericUtility] 'Discount': the options settled at 6 option(s)
+2026-12-19 07:58:50.471 INFO  [CardFilterFlows] 'Discount' options on the page: [10% Off or more | 25% Off or more | 35% Off or more | 50% Off or more | 60% Off or more | 70% Off or more]
+2026-12-19 07:58:50.471 INFO  [RunConfig] Filter options (standard run): limit all, 6 on the page, using 6
+
+2026-12-19 07:58:50.471 INFO  [CardFilterFlows] ============ FILTER 'Discount': checking 6 of 6 option(s) ============
+
+2026-12-19 07:58:50.471 INFO  [CardFilterFlows] ============ OPTION '10% Off or more' (1 of 6) ============
+2026-12-19 07:58:50.471 INFO  [CardFilterFlows] Clicking '10% Off or more'
+2026-12-19 07:58:52.482 INFO  [CardFilterFlows] '10% Off or more' applied after 2011 ms: the "Clear" link of the filter shows
+2026-12-19 07:58:53.509 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:58:54.210 INFO  [CardFilterFlows] '10% Off or more': read 16 card(s): 15 with a price, 16 with a rating, 15 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-19 07:58:54.222 INFO  [CardFilterFlows] Clicking "Clear" to remove '10% Off or more'
+2026-12-19 07:58:55.914 INFO  [CardFilterFlows] '10% Off or more' cleared
+
+2026-12-19 07:58:55.914 INFO  [CardFilterFlows] ============ OPTION '25% Off or more' (2 of 6) ============
+2026-12-19 07:58:55.914 INFO  [CardFilterFlows] Clicking '25% Off or more'
+2026-12-19 07:58:57.759 INFO  [CardFilterFlows] '25% Off or more' applied after 1845 ms: the "Clear" link of the filter shows
+2026-12-19 07:58:58.787 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:58:59.554 INFO  [CardFilterFlows] '25% Off or more': read 16 card(s): 15 with a price, 16 with a rating, 15 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-19 07:58:59.575 INFO  [CardFilterFlows] Clicking "Clear" to remove '25% Off or more'
+2026-12-19 07:59:01.277 INFO  [CardFilterFlows] '25% Off or more' cleared
+
+2026-12-19 07:59:01.277 INFO  [CardFilterFlows] ============ OPTION '35% Off or more' (3 of 6) ============
+2026-12-19 07:59:01.277 INFO  [CardFilterFlows] Clicking '35% Off or more'
+2026-12-19 07:59:03.210 INFO  [CardFilterFlows] '35% Off or more' applied after 1933 ms: the "Clear" link of the filter shows
+2026-12-19 07:59:04.235 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:59:04.802 INFO  [CardFilterFlows] '35% Off or more': read 16 card(s): 15 with a price, 16 with a rating, 15 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-19 07:59:04.813 INFO  [CardFilterFlows] Clicking "Clear" to remove '35% Off or more'
+2026-12-19 07:59:06.477 INFO  [CardFilterFlows] '35% Off or more' cleared
+
+2026-12-19 07:59:06.477 INFO  [CardFilterFlows] ============ OPTION '50% Off or more' (4 of 6) ============
+2026-12-19 07:59:06.477 INFO  [CardFilterFlows] Clicking '50% Off or more'
+2026-12-19 07:59:08.358 INFO  [CardFilterFlows] '50% Off or more' applied after 1881 ms: the "Clear" link of the filter shows
+2026-12-19 07:59:09.381 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:59:09.993 INFO  [CardFilterFlows] '50% Off or more': read 16 card(s): 15 with a price, 16 with a rating, 15 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-19 07:59:10.004 INFO  [CardFilterFlows] Clicking "Clear" to remove '50% Off or more'
+2026-12-19 07:59:11.677 INFO  [CardFilterFlows] '50% Off or more' cleared
+
+2026-12-19 07:59:11.677 INFO  [CardFilterFlows] ============ OPTION '60% Off or more' (5 of 6) ============
+2026-12-19 07:59:11.677 INFO  [CardFilterFlows] Clicking '60% Off or more'
+2026-12-19 07:59:13.563 INFO  [CardFilterFlows] '60% Off or more' applied after 1886 ms: the "Clear" link of the filter shows
+2026-12-19 07:59:14.613 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:59:15.426 INFO  [CardFilterFlows] '60% Off or more': read 16 card(s): 15 with a price, 16 with a rating, 15 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-19 07:59:15.440 INFO  [CardFilterFlows] Clicking "Clear" to remove '60% Off or more'
+2026-12-19 07:59:17.171 INFO  [CardFilterFlows] '60% Off or more' cleared
+
+2026-12-19 07:59:17.171 INFO  [CardFilterFlows] ============ OPTION '70% Off or more' (6 of 6) ============
+2026-12-19 07:59:17.171 INFO  [CardFilterFlows] Clicking '70% Off or more'
+2026-12-19 07:59:19.076 INFO  [CardFilterFlows] '70% Off or more' applied after 1905 ms: the "Clear" link of the filter shows
+2026-12-19 07:59:20.100 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:59:20.833 INFO  [CardFilterFlows] '70% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:59:20.846 INFO  [CardFilterFlows] Clicking "Clear" to remove '70% Off or more'
+2026-12-19 07:59:22.504 INFO  [CardFilterFlows] '70% Off or more' cleared
+
+2026-12-19 07:59:22.504 INFO  [CardFilterFlows] ============ FILTER 'Discount' DONE: 6 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-19 07:59:22.505 INFO  [CardChecks] Saved what was read to collected/Speaker__Discount.json
+2026-12-19 07:59:22.507 INFO  [CardChecks] Discount '10% Off or more': B0GHHVS81T fits on ",599M.R.P: ₹1,599₹1,599 (81% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.507 INFO  [CardChecks] Discount '10% Off or more': B0FHHQQNZY fits on ",999M.R.P: ₹6,999₹6,999 (91% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.507 INFO  [CardChecks] Discount '10% Off or more': B07YNV41FT fits on ".P: ₹999M.R.P: ₹999₹999 (53% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.507 INFO  [CardChecks] Discount '10% Off or more': B0DJ3FFC8R fits on ",899M.R.P: ₹1,899₹1,899 (47% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.508 INFO  [CardChecks] Discount '10% Off or more': B095HBHKHB fits on ",499M.R.P: ₹2,499₹2,499 (63% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.508 INFO  [CardChecks] Discount '10% Off or more': B0GSF8FB2X "Zebronics 2026 Launch Portable Bluetooth Speaker, " prints no "NN% off"; the card shows: ₹699(1 new offer)
+2026-12-19 07:59:22.508 INFO  [CardChecks] Discount '10% Off or more': B0H367SSG2 fits on ",990M.R.P: ₹3,990₹3,990 (79% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.508 INFO  [CardChecks] Discount '10% Off or more': B0HNWFFJYF fits on ".P: ₹999M.R.P: ₹999₹999 (45% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.508 INFO  [CardChecks] Discount '10% Off or more': B0DH8C24SS fits on ",990M.R.P: ₹2,990₹2,990 (67% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.508 INFO  [CardChecks] Discount '10% Off or more': B09NCFVNK9 fits on ",999M.R.P: ₹2,999₹2,999 (40% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.508 INFO  [CardChecks] Discount '10% Off or more': B0DB29X1YX fits on ".P: ₹799M.R.P: ₹799₹799 (38% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.508 INFO  [CardChecks] Discount '10% Off or more': B0DRSMQB6V fits on ".P: ₹999M.R.P: ₹999₹999 (56% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.508 INFO  [CardChecks] Discount '10% Off or more': B0H1RD7GTK fits on ",999M.R.P: ₹6,999₹6,999 (39% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.508 INFO  [CardChecks] Discount '10% Off or more': B0DH8FHY3S fits on ",999M.R.P: ₹4,999₹4,999 (79% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.508 INFO  [CardChecks] Discount '10% Off or more': B0F8W13YTS fits on ",599M.R.P: ₹2,599₹2,599 (58% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.508 INFO  [CardChecks] Discount '10% Off or more': B0D771Y8WP fits on ",199M.R.P: ₹3,199₹3,199 (72% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.508 INFO  [CardChecks] CHECK Speaker Discount '10% Off or more': 15 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-19 07:59:22.508 WARN  [CardChecks] Speaker Discount '10% Off or more': do not fit: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)]
+2026-12-19 07:59:22.510 INFO  [CardChecks] Discount '25% Off or more': B0GHHVS81T fits on ",599M.R.P: ₹1,599₹1,599 (81% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B0FHHQQNZY fits on ",999M.R.P: ₹6,999₹6,999 (91% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B07YNV41FT fits on ".P: ₹999M.R.P: ₹999₹999 (53% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B0DJ3FFC8R fits on ",899M.R.P: ₹1,899₹1,899 (47% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B095HBHKHB fits on ",499M.R.P: ₹2,499₹2,499 (63% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B0GSF8FB2X "Zebronics 2026 Launch Portable Bluetooth Speaker, " prints no "NN% off"; the card shows: ₹699(1 new offer)
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B0H367SSG2 fits on ",990M.R.P: ₹3,990₹3,990 (79% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B0HNWFFJYF fits on ".P: ₹999M.R.P: ₹999₹999 (45% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B09NCFVNK9 fits on ",999M.R.P: ₹2,999₹2,999 (40% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B0DH8C24SS fits on ",990M.R.P: ₹2,990₹2,990 (67% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B0DB29X1YX fits on ".P: ₹799M.R.P: ₹799₹799 (38% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B0DRSMQB6V fits on ".P: ₹999M.R.P: ₹999₹999 (56% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B0H1RD7GTK fits on ",999M.R.P: ₹6,999₹6,999 (39% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B0DH8FHY3S fits on ",999M.R.P: ₹4,999₹4,999 (79% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B0D771Y8WP fits on ",199M.R.P: ₹3,199₹3,199 (72% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] Discount '25% Off or more': B0DY1BW5Q3 fits on ",999M.R.P: ₹6,999₹6,999 (39% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.511 INFO  [CardChecks] CHECK Speaker Discount '25% Off or more': 15 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-19 07:59:22.511 WARN  [CardChecks] Speaker Discount '25% Off or more': do not fit: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)]
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0GHHVS81T fits on ",599M.R.P: ₹1,599₹1,599 (81% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0FHHQQNZY fits on ",999M.R.P: ₹6,999₹6,999 (91% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0DJ3FFC8R fits on ",899M.R.P: ₹1,899₹1,899 (47% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B07YNV41FT fits on ".P: ₹999M.R.P: ₹999₹999 (53% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0H367SSG2 fits on ",990M.R.P: ₹3,990₹3,990 (79% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B095HBHKHB fits on ",499M.R.P: ₹2,499₹2,499 (63% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0GSF8FB2X "Zebronics 2026 Launch Portable Bluetooth Speaker, " prints no "NN% off"; the card shows: ₹699(1 new offer)
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0HNWFFJYF fits on ".P: ₹999M.R.P: ₹999₹999 (45% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0DH8C24SS fits on ",990M.R.P: ₹2,990₹2,990 (67% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B09NCFVNK9 fits on ",999M.R.P: ₹2,999₹2,999 (40% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0DRSMQB6V fits on ".P: ₹999M.R.P: ₹999₹999 (56% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0H1RD7GTK fits on ",999M.R.P: ₹6,999₹6,999 (39% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0DB29X1YX fits on ".P: ₹799M.R.P: ₹799₹799 (38% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0D771Y8WP fits on ",199M.R.P: ₹3,199₹3,199 (72% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0DH8FHY3S fits on ",999M.R.P: ₹4,999₹4,999 (79% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] Discount '35% Off or more': B0DY1BW5Q3 fits on ",999M.R.P: ₹6,999₹6,999 (39% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.512 INFO  [CardChecks] CHECK Speaker Discount '35% Off or more': 15 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-19 07:59:22.512 WARN  [CardChecks] Speaker Discount '35% Off or more': do not fit: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)]
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0GHHVS81T fits on ",599M.R.P: ₹1,599₹1,599 (81% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0FHHQQNZY fits on ",999M.R.P: ₹6,999₹6,999 (91% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B07YNV41FT fits on ".P: ₹999M.R.P: ₹999₹999 (53% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0H367SSG2 fits on ",990M.R.P: ₹3,990₹3,990 (79% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0GSF8FB2X "Zebronics 2026 Launch Portable Bluetooth Speaker, " prints no "NN% off"; the card shows: ₹699(1 new offer)
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B095HBHKHB fits on ",499M.R.P: ₹2,499₹2,499 (63% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0HP9KS58Y fits on ",899M.R.P: ₹1,899₹1,899 (63% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0DRSMQB6V fits on ".P: ₹999M.R.P: ₹999₹999 (56% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0DH8C24SS fits on ",990M.R.P: ₹2,990₹2,990 (67% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0D771Y8WP fits on ",199M.R.P: ₹3,199₹3,199 (72% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0DH8FHY3S fits on ",999M.R.P: ₹4,999₹4,999 (79% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0F8W13YTS fits on ",599M.R.P: ₹2,599₹2,599 (58% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0FLYDHYY4 fits on "90M.R.P: ₹14,990₹14,990 (68% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0H9QZ51VD fits on ",990M.R.P: ₹9,990₹9,990 (67% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0H45RGMM5 fits on ",999M.R.P: ₹1,999₹1,999 (60% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] Discount '50% Off or more': B0CVQDJCYL fits on ",999M.R.P: ₹9,999₹9,999 (77% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.513 INFO  [CardChecks] CHECK Speaker Discount '50% Off or more': 15 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-19 07:59:22.513 WARN  [CardChecks] Speaker Discount '50% Off or more': do not fit: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)]
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0GHHVS81T fits on ",599M.R.P: ₹1,599₹1,599 (81% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0H367SSG2 fits on ",990M.R.P: ₹3,990₹3,990 (79% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0FHHQQNZY fits on ",999M.R.P: ₹6,999₹6,999 (91% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0GSF8FB2X "Zebronics 2026 Launch Portable Bluetooth Speaker, " prints no "NN% off"; the card shows: ₹699(1 new offer)
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B095HBHKHB fits on ",499M.R.P: ₹2,499₹2,499 (63% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B09RPC4J7K fits on ",999M.R.P: ₹4,999₹4,999 (70% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0DH8FHY3S fits on ",999M.R.P: ₹4,999₹4,999 (79% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0H9QZ51VD fits on ",990M.R.P: ₹9,990₹9,990 (67% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0FLYDHYY4 fits on "90M.R.P: ₹14,990₹14,990 (68% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0CVQDJCYL fits on ",999M.R.P: ₹9,999₹9,999 (77% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0F5BC2161 fits on ",990M.R.P: ₹3,990₹3,990 (67% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0H45RGMM5 fits on ",999M.R.P: ₹1,999₹1,999 (60% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0D771Y8WP fits on ",199M.R.P: ₹3,199₹3,199 (72% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0H26HF7FW fits on "90M.R.P: ₹17,990₹17,990 (75% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B0FYNW4CJV fits on ",999M.R.P: ₹5,999₹5,999 (69% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.514 INFO  [CardChecks] Discount '60% Off or more': B09CTQJ6FR "Storio Rechargeable Wireless Mini Portable Bluetoo" best "% off" is 59 (",169M.R.P: ₹1,169₹1,169 (59% off)Up to 5% back with Amazo"); the card shows: ₹474₹474 M.R.P: ₹1,169M.R.P: ₹1,169₹1,169 (59% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 21 Dec on ₹499 of items shipped by AmazonOr fastest delivery Tomorrow 8 am
+2026-12-19 07:59:22.514 INFO  [CardChecks] CHECK Speaker Discount '60% Off or more': 14 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-19 07:59:22.514 WARN  [CardChecks] Speaker Discount '60% Off or more': do not fit: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)] | Storio Rechargeable Wireless Mini Portable Bluetoo
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B0H367SSG2 fits on ",990M.R.P: ₹3,990₹3,990 (79% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B0FHHQQNZY fits on ",999M.R.P: ₹6,999₹6,999 (91% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B0GHHVS81T fits on ",599M.R.P: ₹1,599₹1,599 (81% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B0CVQDJCYL fits on ",999M.R.P: ₹9,999₹9,999 (77% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B0DH8FHY3S fits on ",999M.R.P: ₹4,999₹4,999 (79% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B09RPC4J7K fits on ",999M.R.P: ₹4,999₹4,999 (70% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B0D771Y8WP fits on ",199M.R.P: ₹3,199₹3,199 (72% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B0H26HF7FW fits on "90M.R.P: ₹17,990₹17,990 (75% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B08398QPWX fits on ",999M.R.P: ₹2,999₹2,999 (87% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B0F5BDTR4K fits on "90M.R.P: ₹18,990₹18,990 (77% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B0HGGH42R2 fits on ",990M.R.P: ₹7,990₹7,990 (75% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B07R5DY9YP "E GATE Atom S21 Bluetooth Wireless Speaker with Ph" best "% off" is 60 (".P: ₹990M.R.P: ₹990₹990 (60% off)Up to 5% back with Amazo"); the card shows: ₹399₹399 M.R.P: ₹990M.R.P: ₹990₹990 (60% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 21 Dec on ₹499 of items shipped by AmazonOr fastest delivery Tomorrow 8 am - 12
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B0HGGK8VD9 fits on ",990M.R.P: ₹7,990₹7,990 (75% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.515 INFO  [CardChecks] Discount '70% Off or more': B0CSYX5RF6 fits on ",999M.R.P: ₹4,999₹4,999 (70% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.516 INFO  [CardChecks] Discount '70% Off or more': B0CHP6D4SC fits on ",499M.R.P: ₹4,499₹4,499 (84% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.516 INFO  [CardChecks] Discount '70% Off or more': B0FPG6YTHH fits on ",999M.R.P: ₹3,999₹3,999 (78% off)Up to 5% back with Amazo"
+2026-12-19 07:59:22.516 INFO  [CardChecks] CHECK Speaker Discount '70% Off or more': 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 07:59:22.516 WARN  [CardChecks] Speaker Discount '70% Off or more': do not fit: E GATE Atom S21 Bluetooth Wireless Speaker with Ph
+2026-12-19 07:59:22.578 INFO  [Test] Finished 'Speaker: Discount filter, checked on the cards': failed (expected passed) in 40845 ms
+2026-12-19 07:59:22.578 ERROR [Test] Failure: Error: Speaker Discount '10% Off or more': the share that fits must be at least 1. Not fitting: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)] |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-19 07:59:22.578 ERROR [Test] Failure: Error: Speaker Discount '25% Off or more': the share that fits must be at least 1. Not fitting: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)] |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-19 07:59:22.578 ERROR [Test] Failure: Error: Speaker Discount '35% Off or more': the share that fits must be at least 1. Not fitting: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)] |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-19 07:59:22.578 ERROR [Test] Failure: Error: Speaker Discount '50% Off or more': the share that fits must be at least 1. Not fitting: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)] |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-19 07:59:22.578 ERROR [Test] Failure: Error: Speaker Discount '60% Off or more': the share that fits must be at least 1. Not fitting: Zebronics 2026 Launch Portable Bluetooth Speaker,  [the card shows no discount ('NN% off' nowhere in its text)] | Storio Rechargeable Wireless Mini Portable Bluetoo |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-19 07:59:22.578 ERROR [Test] Failure: Error: Speaker Discount '70% Off or more': the share that fits must be at least 1. Not fitting: E GATE Atom S21 Bluetooth Wireless Speaker with Ph |  | expect(received).toBeGreaterThanOrEqual(expected)

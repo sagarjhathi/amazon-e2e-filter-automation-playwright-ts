@@ -1,0 +1,8 @@
+[RunConfig] Filter options (standard run): limit all, 7 on the page, using 7
+Tablet Brands 'Apple': 16 of 16 fit, 0 show no value
+Tablet Brands 'Lenovo': 16 of 16 fit, 0 show no value
+Tablet Brands 'Microsoft': 16 of 16 fit, 0 show no value
+Tablet Brands 'Motorola': 7 of 7 fit, 0 show no value
+Tablet Brands 'Google': 5 of 5 fit, 0 show no value
+Tablet Brands 'Lava': 1 of 1 fit, 0 show no value
+Tablet Brands 'IKALL': 16 of 16 fit, 0 show no value

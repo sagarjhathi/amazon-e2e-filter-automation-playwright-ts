@@ -1,0 +1,3 @@
+2026-12-19 07:44:15.633 INFO  [Test] Started 'Mobile: verifyingGetItByTomorrowFilterFunctionality ' (project: chromium, attempt 2 of 2, worker 2)
+2026-12-19 07:44:15.642 INFO  [Test] Finished 'Mobile: verifyingGetItByTomorrowFilterFunctionality ': failed (expected passed) in 12 ms
+2026-12-19 07:44:15.642 ERROR [Test] Failure: Error: Not retried: the first attempt failed on assertions only. First error: Error: 'Get It by Tomorrow': 1 of 16 judged card(s) do not show a date in [Today | 19 Dec | Tomorrow | 20 Dec]:

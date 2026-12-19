@@ -1,0 +1,8 @@
+2026-12-19 07:44:05.423 INFO  [Test] Started 'Mobile: verifyingGetItByTomorrowFilterFunctionality ' (project: chromium, attempt 1 of 2, worker 0)
+
+2026-12-19 07:44:11.630 INFO  [SharedFilterFlows] ============ FILTER 'Delivery Day': option 'Get It by Tomorrow'; a card fits when its text holds one of [Today | 19 Dec | Tomorrow | 20 Dec] (India date) ============
+2026-12-19 07:44:13.505 INFO  [SharedFilterFlows] 'Get It by Tomorrow' applied: its link now says "Remove the filter ..."
+2026-12-19 07:44:14.739 INFO  [SharedFilterFlows] CHECK 'Get It by Tomorrow': 15 of 16 judged card(s) fit, 0 have no delivery line (not judged)
+2026-12-19 07:44:14.914 INFO  [Test] Finished 'Mobile: verifyingGetItByTomorrowFilterFunctionality ': failed (expected passed) in 9426 ms
+2026-12-19 07:44:14.915 ERROR [Test] Failure: Error: 'Get It by Tomorrow': 1 of 16 judged card(s) do not show a date in [Today | 19 Dec | Tomorrow | 20 Dec]: | card 10: iQOO Z11x 5G (Eclipse Black, 8GB RAM, 256GB Storage) 4.24.2 out of 5 stars (1.3K) 200+ bought in past monthPrice, product page₹34,999₹34,999 M.R.P: ₹56,999M.R.P: ₹56,999₹56,999 (39% off)FREE delivery Wed, 23 DecAdd to cart |
+2026-12-19 07:44:14.915 INFO  [Test] Failed on assertions only: the retry will stop at once with 'Not retried'

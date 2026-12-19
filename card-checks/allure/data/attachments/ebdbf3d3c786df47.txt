@@ -1,0 +1,14 @@
+2026-12-19 07:50:24.720 INFO  [Test] Started 'Speaker: price, M.R.P. and printed discount of each card agree' (project: chromium, worker 5)
+
+2026-12-19 07:50:24.841 INFO  [CardChecks] ============ RULE: Speaker card self-check: (M.R.P. - price) / M.R.P. rounds to the printed discount; every judged card must fit ============
+
+2026-12-19 07:50:24.842 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2026-12-19 07:50:24.842 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:50:26.685 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-19 07:50:30.989 INFO  [CardFilterFlows] Searching for 'Speaker'
+2026-12-19 07:50:36.015 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Speaker)
+2026-12-19 07:50:36.947 INFO  [CardChecks] Saved what was read to collected/Speaker__Card_self-check.json
+2026-12-19 07:50:36.948 INFO  [CardChecks] CHECK Speaker card self-check: 15 of 16 judged fit (needs at least 1), 1 show no value (counted as not fitting)
+2026-12-19 07:50:36.949 WARN  [CardChecks] Speaker card self-check: do not fit: Amazon Echo Dot (5th Gen), smart speaker [the card does not show all of price, M.R.P. and printed discount]
+2026-12-19 07:50:37.004 INFO  [Test] Finished 'Speaker: price, M.R.P. and printed discount of each card agree': failed (expected passed) in 12164 ms
+2026-12-19 07:50:37.004 ERROR [Test] Failure: Error: Speaker card self-check: the share that fits must be at least 1. Not fitting: Amazon Echo Dot (5th Gen), smart speaker [the card does not show all of price, M.R.P. and printed discount] |  | expect(received).toBeGreaterThanOrEqual(expected)

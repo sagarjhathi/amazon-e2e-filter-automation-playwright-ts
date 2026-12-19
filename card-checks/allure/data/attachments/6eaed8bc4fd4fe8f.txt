@@ -1,0 +1,705 @@
+2026-12-19 07:44:47.625 INFO  [Test] Started 'Laptop: Seller filter, checked on the product pages' (project: chromium, worker 0)
+
+2026-12-19 07:44:47.671 INFO  [CardChecks] ============ RULE: Laptop Seller: each option is applied; the product must be sold by that seller in the buy box or in another offer; every judged product page must fit ============
+
+2026-12-19 07:44:47.672 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-19 07:44:47.672 INFO  [CardFilterFlows] Opening the landing page
+2026-12-19 07:44:50.138 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-19 07:44:55.252 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2026-12-19 07:44:55.365 INFO  [GenericUtility] In the left navigation: 'Seller'
+2026-12-19 07:44:55.905 INFO  [GenericUtility] 'Seller': the options settled at 2 option(s)
+2026-12-19 07:44:58.718 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:44:58.733 INFO  [CardFilterFlows] 'Seller' options on the page: [Clicktech Retail Private Ltd | RST Digital | ShopForBest | SellerNow | SUPREME-TRADES | ONETIMEOFFER | tech junction]
+2026-12-19 07:44:58.733 INFO  [RunConfig] Filter options (standard run): limit all, 7 on the page, using 7
+
+2026-12-19 07:44:58.733 INFO  [CardFilterFlows] ============ FILTER 'Seller': checking 7 of 7 option(s) ============
+
+2026-12-19 07:44:58.733 INFO  [CardFilterFlows] ============ OPTION 'Clicktech Retail Private Ltd' (1 of 7) ============
+2026-12-19 07:44:58.733 INFO  [CardFilterFlows] Clicking 'Clicktech Retail Private Ltd'
+2026-12-19 07:45:05.751 INFO  [CardFilterFlows] 'Seller': expanded the list (7 to 2 option(s))
+2026-12-19 07:45:07.462 INFO  [CardFilterFlows] 'Clicktech Retail Private Ltd' applied after 8729 ms: the "Clear" link of the filter shows
+2026-12-19 07:45:08.482 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:45:09.024 INFO  [CardFilterFlows] 'Clicktech Retail Private Ltd': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:45:09.031 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Clicktech Retail Private Ltd'
+2026-12-19 07:45:10.657 INFO  [CardFilterFlows] 'Clicktech Retail Private Ltd' cleared
+
+2026-12-19 07:45:10.657 INFO  [CardFilterFlows] ============ OPTION 'RST Digital' (2 of 7) ============
+2026-12-19 07:45:10.657 INFO  [CardFilterFlows] Clicking 'RST Digital'
+2026-12-19 07:45:13.400 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:45:15.100 INFO  [CardFilterFlows] 'RST Digital' applied after 4443 ms: the "Clear" link of the filter shows
+2026-12-19 07:45:16.115 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:45:16.676 INFO  [CardFilterFlows] 'RST Digital': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:45:16.684 INFO  [CardFilterFlows] Clicking "Clear" to remove 'RST Digital'
+2026-12-19 07:45:18.300 INFO  [CardFilterFlows] 'RST Digital' cleared
+
+2026-12-19 07:45:18.300 INFO  [CardFilterFlows] ============ OPTION 'ShopForBest' (3 of 7) ============
+2026-12-19 07:45:18.300 INFO  [CardFilterFlows] Clicking 'ShopForBest'
+2026-12-19 07:45:20.900 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:45:22.659 INFO  [CardFilterFlows] 'ShopForBest' applied after 4359 ms: the "Clear" link of the filter shows
+2026-12-19 07:45:23.675 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:45:24.200 INFO  [CardFilterFlows] 'ShopForBest': read 16 card(s): 16 with a price, 14 with a rating, 16 printing a discount, 4 with a delivery line, 0 with no main offer
+2026-12-19 07:45:24.207 INFO  [CardFilterFlows] Clicking "Clear" to remove 'ShopForBest'
+2026-12-19 07:45:25.813 INFO  [CardFilterFlows] 'ShopForBest' cleared
+
+2026-12-19 07:45:25.813 INFO  [CardFilterFlows] ============ OPTION 'SellerNow' (4 of 7) ============
+2026-12-19 07:45:25.813 INFO  [CardFilterFlows] Clicking 'SellerNow'
+2026-12-19 07:45:28.395 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:45:30.097 INFO  [CardFilterFlows] 'SellerNow' applied after 4284 ms: the "Clear" link of the filter shows
+2026-12-19 07:45:31.125 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:45:31.577 INFO  [CardFilterFlows] 'SellerNow': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:45:31.584 INFO  [CardFilterFlows] Clicking "Clear" to remove 'SellerNow'
+2026-12-19 07:45:33.202 INFO  [CardFilterFlows] 'SellerNow' cleared
+
+2026-12-19 07:45:33.203 INFO  [CardFilterFlows] ============ OPTION 'SUPREME-TRADES' (5 of 7) ============
+2026-12-19 07:45:33.203 INFO  [CardFilterFlows] Clicking 'SUPREME-TRADES'
+2026-12-19 07:45:36.002 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:45:37.754 INFO  [CardFilterFlows] 'SUPREME-TRADES' applied after 4551 ms: the "Clear" link of the filter shows
+2026-12-19 07:45:38.783 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:45:39.334 INFO  [CardFilterFlows] 'SUPREME-TRADES': read 16 card(s): 16 with a price, 13 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:45:39.340 INFO  [CardFilterFlows] Clicking "Clear" to remove 'SUPREME-TRADES'
+2026-12-19 07:45:40.966 INFO  [CardFilterFlows] 'SUPREME-TRADES' cleared
+
+2026-12-19 07:45:40.966 INFO  [CardFilterFlows] ============ OPTION 'ONETIMEOFFER' (6 of 7) ============
+2026-12-19 07:45:40.966 INFO  [CardFilterFlows] Clicking 'ONETIMEOFFER'
+2026-12-19 07:45:43.826 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:45:45.585 INFO  [CardFilterFlows] 'ONETIMEOFFER' applied after 4619 ms: the "Clear" link of the filter shows
+2026-12-19 07:45:46.601 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:45:47.109 INFO  [CardFilterFlows] 'ONETIMEOFFER': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:45:47.116 INFO  [CardFilterFlows] Clicking "Clear" to remove 'ONETIMEOFFER'
+2026-12-19 07:45:48.740 INFO  [CardFilterFlows] 'ONETIMEOFFER' cleared
+
+2026-12-19 07:45:48.740 INFO  [CardFilterFlows] ============ OPTION 'tech junction' (7 of 7) ============
+2026-12-19 07:45:48.740 INFO  [CardFilterFlows] Clicking 'tech junction'
+2026-12-19 07:45:51.457 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-19 07:45:53.165 INFO  [CardFilterFlows] 'tech junction' applied after 4425 ms: the "Clear" link of the filter shows
+2026-12-19 07:45:54.183 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-19 07:45:54.645 INFO  [CardFilterFlows] 'tech junction': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-19 07:45:54.651 INFO  [CardFilterFlows] Clicking "Clear" to remove 'tech junction'
+2026-12-19 07:45:56.262 INFO  [CardFilterFlows] 'tech junction' cleared
+
+2026-12-19 07:45:56.262 INFO  [CardFilterFlows] ============ FILTER 'Seller' DONE: 7 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-19 07:45:56.264 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:45:56.264 INFO  [ProductPageFlows] Product 1 of 16: B0H8S8QYXF 'Acer Smartchoice Aspire One, Intel Core Celeron N4500, 8GB LPDDR4 RAM/'
+2026-12-19 07:46:00.031 INFO  [ProductPageFlows] Product B0H8S8QYXF: the page loaded (amazon.in/dp/B0H8S8QYXF?th=1)
+2026-12-19 07:46:00.035 INFO  [ProductPageFlows] Product B0H8S8QYXF: it is a product page (its title is there); reading it
+2026-12-19 07:46:00.055 INFO  [ProductPageFlows] Product B0H8S8QYXF: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:46:02.067 INFO  [ProductPageFlows] Product 2 of 16: B0H8P1NCMN 'ASUS Vivobook 15 (2026),Intel Core 3 100U,(i3-14th Gen),Intel iGPU,8GB'
+2026-12-19 07:46:05.743 INFO  [ProductPageFlows] Product B0H8P1NCMN: the page loaded (amazon.in/dp/B0H8P1NCMN)
+2026-12-19 07:46:05.755 INFO  [ProductPageFlows] Product B0H8P1NCMN: it is a product page (its title is there); reading it
+2026-12-19 07:46:05.782 INFO  [ProductPageFlows] Product B0H8P1NCMN: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:46:07.795 INFO  [ProductPageFlows] Product 3 of 16: B0H2J8DDKH 'ASUS Chromebook CM1405 (2026), Smartchoice, MediaTek Kompanio 540 Proc'
+2026-12-19 07:46:11.592 INFO  [ProductPageFlows] Product B0H2J8DDKH: the page loaded (amazon.in/dp/B0H2J8DDKH?th=1)
+2026-12-19 07:46:11.598 INFO  [ProductPageFlows] Product B0H2J8DDKH: it is a product page (its title is there); reading it
+2026-12-19 07:46:11.619 INFO  [ProductPageFlows] Product B0H2J8DDKH: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:46:13.633 INFO  [ProductPageFlows] Product 4 of 16: B0G2MT8YVV 'Neopticon EBook 11.6" HD Laptop | Best Student & Office Work Laptop | '
+2026-12-19 07:46:17.535 INFO  [ProductPageFlows] Product B0G2MT8YVV: the page loaded (amazon.in/dp/B0G2MT8YVV)
+2026-12-19 07:46:17.542 INFO  [ProductPageFlows] Product B0G2MT8YVV: it is a product page (its title is there); reading it
+2026-12-19 07:46:17.567 INFO  [ProductPageFlows] Product B0G2MT8YVV: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:46:19.579 INFO  [ProductPageFlows] Product 5 of 16: B0GR6HZV9D 'Apple 2026 MacBook Neo 13" Laptop with A18 Pro chip: Built for AI and '
+2026-12-19 07:46:23.407 INFO  [ProductPageFlows] Product B0GR6HZV9D: the page loaded (amazon.in/dp/B0GR6HZV9D?th=1)
+2026-12-19 07:46:23.411 INFO  [ProductPageFlows] Product B0GR6HZV9D: it is a product page (its title is there); reading it
+2026-12-19 07:46:23.432 INFO  [ProductPageFlows] Product B0GR6HZV9D: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:46:25.450 INFO  [ProductPageFlows] Product 6 of 16: B0FZKZTXSN 'Dell 15 (Previously Inspiron) Laptop, 14th Gen Intel Core i3/Core 3 10'
+2026-12-19 07:46:29.167 INFO  [ProductPageFlows] Product B0FZKZTXSN: the page loaded (amazon.in/dp/B0FZKZTXSN?th=1)
+2026-12-19 07:46:29.171 INFO  [ProductPageFlows] Product B0FZKZTXSN: it is a product page (its title is there); reading it
+2026-12-19 07:46:29.192 INFO  [ProductPageFlows] Product B0FZKZTXSN: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:46:31.202 INFO  [ProductPageFlows] Product 7 of 16: B0H8P895HL 'ASUS Vivobook 15 (2026),Intel Core 5 120U,(i5-14th Gen),Fingerprint Se'
+2026-12-19 07:46:35.072 INFO  [ProductPageFlows] Product B0H8P895HL: the page loaded (amazon.in/dp/B0H8P895HL?th=1)
+2026-12-19 07:46:35.084 INFO  [ProductPageFlows] Product B0H8P895HL: it is a product page (its title is there); reading it
+2026-12-19 07:46:35.146 INFO  [ProductPageFlows] Product B0H8P895HL: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:46:37.178 INFO  [ProductPageFlows] Product 8 of 16: B0G48V56FV 'Dell 15 (Previously Inspiron), R5-7520U Processor, 8GB LPDDR5 RAM, 512'
+2026-12-19 07:46:40.988 INFO  [ProductPageFlows] Product B0G48V56FV: the page loaded (amazon.in/dp/B0G48V56FV?th=1)
+2026-12-19 07:46:40.992 INFO  [ProductPageFlows] Product B0G48V56FV: it is a product page (its title is there); reading it
+2026-12-19 07:46:41.012 INFO  [ProductPageFlows] Product B0G48V56FV: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:46:43.023 INFO  [ProductPageFlows] Product 9 of 16: B0H94K2RSC 'Lenovo IdeaPad Slim 3 Smartchoice 13th Gen Intel Core i7-13620H 15.3 i'
+2026-12-19 07:46:46.870 INFO  [ProductPageFlows] Product B0H94K2RSC: the page loaded (amazon.in/dp/B0H94K2RSC?th=1)
+2026-12-19 07:46:46.875 INFO  [ProductPageFlows] Product B0H94K2RSC: it is a product page (its title is there); reading it
+2026-12-19 07:46:46.896 INFO  [ProductPageFlows] Product B0H94K2RSC: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:46:48.906 INFO  [ProductPageFlows] Product 10 of 16: B0GV1L119H 'Dell 15 (Previously Inspiron) Laptop, 14th Gen Intel Core i3/Core 3 10'
+2026-12-19 07:46:53.061 INFO  [ProductPageFlows] Product B0GV1L119H: the page loaded (amazon.in/dp/B0GV1L119H?th=1)
+2026-12-19 07:46:53.065 INFO  [ProductPageFlows] Product B0GV1L119H: it is a product page (its title is there); reading it
+2026-12-19 07:46:53.085 INFO  [ProductPageFlows] Product B0GV1L119H: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:46:55.096 INFO  [ProductPageFlows] Product 11 of 16: B0H2DHYFQZ 'ASUS Chromebook CM32 Detachable (2026),Smartchoice,MediaTek Kompanio 5'
+2026-12-19 07:46:58.716 INFO  [ProductPageFlows] Product B0H2DHYFQZ: the page loaded (amazon.in/dp/B0H2DHYFQZ?th=1)
+2026-12-19 07:46:58.720 INFO  [ProductPageFlows] Product B0H2DHYFQZ: it is a product page (its title is there); reading it
+2026-12-19 07:46:58.769 INFO  [ProductPageFlows] Product B0H2DHYFQZ: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:47:00.779 INFO  [ProductPageFlows] Product 12 of 16: B0H6MGH59R 'Acer Chromebook, Intel Celeron- N4500 Processor, 4GB LPDDR4 RAM, 32GB '
+2026-12-19 07:47:04.263 INFO  [ProductPageFlows] Product B0H6MGH59R: the page loaded (amazon.in/dp/B0H6MGH59R)
+2026-12-19 07:47:04.267 INFO  [ProductPageFlows] Product B0H6MGH59R: it is a product page (its title is there); reading it
+2026-12-19 07:47:04.285 INFO  [ProductPageFlows] Product B0H6MGH59R: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:47:06.293 INFO  [ProductPageFlows] Product 13 of 16: B0DSFQZTVW 'Dell 15 SmartChoice (Previously Inspiron), Intel 13th Gen Core i5-1334'
+2026-12-19 07:47:09.990 INFO  [ProductPageFlows] Product B0DSFQZTVW: the page loaded (amazon.in/dp/B0DSFQZTVW?th=1)
+2026-12-19 07:47:09.995 INFO  [ProductPageFlows] Product B0DSFQZTVW: it is a product page (its title is there); reading it
+2026-12-19 07:47:10.014 INFO  [ProductPageFlows] Product B0DSFQZTVW: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:47:12.025 INFO  [ProductPageFlows] Product 14 of 16: B0GP5GXVQP 'ASUS Chromebook CM1405 (2026), Smartchoice, MediaTek Kompanio 540 Proc'
+2026-12-19 07:47:15.743 INFO  [ProductPageFlows] Product B0GP5GXVQP: the page loaded (amazon.in/dp/B0GP5GXVQP?th=1)
+2026-12-19 07:47:15.748 INFO  [ProductPageFlows] Product B0GP5GXVQP: it is a product page (its title is there); reading it
+2026-12-19 07:47:15.772 INFO  [ProductPageFlows] Product B0GP5GXVQP: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:47:17.784 INFO  [ProductPageFlows] Product 15 of 16: B0GRHYHG9L 'Lenovo Smartchoice ThinkBook 16, AMD Ryzen 5 220 (Coequal R5 8540U), 1'
+2026-12-19 07:47:21.199 INFO  [ProductPageFlows] Product B0GRHYHG9L: the page loaded (amazon.in/dp/B0GRHYHG9L)
+2026-12-19 07:47:21.203 INFO  [ProductPageFlows] Product B0GRHYHG9L: it is a product page (its title is there); reading it
+2026-12-19 07:47:21.222 INFO  [ProductPageFlows] Product B0GRHYHG9L: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:47:23.233 INFO  [ProductPageFlows] Product 16 of 16: B0H39C1BR4 'Acer Chromebook, MediaTek Kompanio 540 Octa-Core Processor, 4GB RAM, 6'
+2026-12-19 07:47:26.809 INFO  [ProductPageFlows] Product B0H39C1BR4: the page loaded (amazon.in/dp/B0H39C1BR4)
+2026-12-19 07:47:26.814 INFO  [ProductPageFlows] Product B0H39C1BR4: it is a product page (its title is there); reading it
+2026-12-19 07:47:26.832 INFO  [ProductPageFlows] Product B0H39C1BR4: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-19 07:47:28.843 INFO  [CardChecks] CHECK Laptop Seller 'Clicktech Retail Private Ltd': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 07:47:28.843 INFO  [CardChecks] CHECK Laptop Seller 'Clicktech Retail Private Ltd': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-19 07:47:28.844 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:47:28.844 INFO  [ProductPageFlows] Product 1 of 16: B0H93GYSMW 'Lenovo V14 Laptop, Intel Core i5-13420H 13th Gen Processor, 8GB RAM, 5'
+2026-12-19 07:47:32.552 INFO  [ProductPageFlows] Product B0H93GYSMW: the page loaded (amazon.in/dp/B0H93GYSMW)
+2026-12-19 07:47:32.562 INFO  [ProductPageFlows] Product B0H93GYSMW: it is a product page (its title is there); reading it
+2026-12-19 07:47:32.603 INFO  [ProductPageFlows] Product B0H93GYSMW: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:47:37.852 INFO  [ProductPageFlows] Product B0H93GYSMW: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-19 07:47:37.852 INFO  [ProductPageFlows] Product B0H93GYSMW: buy box seller 'ByteWave Systems', offers' sellers [ByteWave Systems, SUPREME-TRADES, PC LAPTOP WORLD, RST Digital, SellerNow]
+2026-12-19 07:47:39.863 INFO  [ProductPageFlows] Product 2 of 16: B0CL7CMTXS 'Lenovo V15 G4 AMD Athlon Silver 7120U Laptop 8GB DDR5 Ram, 512 GB SSD '
+2026-12-19 07:47:43.602 INFO  [ProductPageFlows] Product B0CL7CMTXS: the page loaded (amazon.in/dp/B0CL7CMTXS)
+2026-12-19 07:47:43.607 INFO  [ProductPageFlows] Product B0CL7CMTXS: it is a product page (its title is there); reading it
+2026-12-19 07:47:43.631 INFO  [ProductPageFlows] Product B0CL7CMTXS: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:47:48.855 INFO  [ProductPageFlows] Product B0CL7CMTXS: the offers panel lists 3 offer(s) from 2 seller(s)
+2026-12-19 07:47:48.855 INFO  [ProductPageFlows] Product B0CL7CMTXS: buy box seller 'SellerNow', offers' sellers [SellerNow, RST Digital]
+2026-12-19 07:47:50.865 INFO  [ProductPageFlows] Product 3 of 16: B0F29HNJL1 'Lenovo V15 G4 AMD Ryzen 5 7520U 15.6 inch FHD Laptop'
+2026-12-19 07:47:54.724 INFO  [ProductPageFlows] Product B0F29HNJL1: the page loaded (amazon.in/dp/B0F29HNJL1?th=1)
+2026-12-19 07:47:54.729 INFO  [ProductPageFlows] Product B0F29HNJL1: it is a product page (its title is there); reading it
+2026-12-19 07:47:54.760 INFO  [ProductPageFlows] Product B0F29HNJL1: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:48:00.135 INFO  [ProductPageFlows] Product B0F29HNJL1: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 07:48:00.135 INFO  [ProductPageFlows] Product B0F29HNJL1: buy box seller 'SellerNow', offers' sellers [SellerNow, GLOBAL WORLD DEALS, SUPREME-TRADES, PC LAPTOP WORLD, ONETIMEOFFER, RST Digital, ShopForBest]
+2026-12-19 07:48:02.149 INFO  [ProductPageFlows] Product 4 of 16: B0H9X8PJW3 'Lenovo IdeaPad Slim 3, Ryzen 3 30, 8GB RAM, 512GB SSD, FHD Thin and Li'
+2026-12-19 07:48:06.275 INFO  [ProductPageFlows] Product B0H9X8PJW3: the page loaded (amazon.in/dp/B0H9X8PJW3?th=1)
+2026-12-19 07:48:06.279 INFO  [ProductPageFlows] Product B0H9X8PJW3: it is a product page (its title is there); reading it
+2026-12-19 07:48:06.301 INFO  [ProductPageFlows] Product B0H9X8PJW3: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:48:11.570 INFO  [ProductPageFlows] Product B0H9X8PJW3: the offers panel lists 7 offer(s) from 5 seller(s)
+2026-12-19 07:48:11.571 INFO  [ProductPageFlows] Product B0H9X8PJW3: buy box seller 'CyberFusion Systems', offers' sellers [CyberFusion Systems, LOWEST PRICE SHOP, AI-VERSE RETAIL, RST Digital, GES India Pvt Ltd]
+2026-12-19 07:48:13.583 INFO  [ProductPageFlows] Product 5 of 16: B0G48V56FV 'Dell 15 (Previously Inspiron), R5-7520U Processor, 8GB LPDDR5 RAM, 512'
+2026-12-19 07:48:17.119 INFO  [ProductPageFlows] Product B0G48V56FV: the page loaded (amazon.in/dp/B0G48V56FV?th=1)
+2026-12-19 07:48:17.123 INFO  [ProductPageFlows] Product B0G48V56FV: it is a product page (its title is there); reading it
+2026-12-19 07:48:17.143 INFO  [ProductPageFlows] Product B0G48V56FV: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:48:22.356 INFO  [ProductPageFlows] Product B0G48V56FV: the offers panel lists 9 offer(s) from 8 seller(s)
+2026-12-19 07:48:22.356 INFO  [ProductPageFlows] Product B0G48V56FV: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, GLOBAL WORLD INFOS, CORE CONNECT IT, ByteWave Systems, AI-VERSE RETAIL, FuturetechSolutions, GLOBAL WORLD DEALS, RST Digital]
+2026-12-19 07:48:24.368 INFO  [ProductPageFlows] Product 6 of 16: B0HL3QKN1K 'Lenovo 14 (2026) Intel Core i5 13th Gen 13420H - (8 GB DDR5/512 GB SSD'
+2026-12-19 07:48:28.068 INFO  [ProductPageFlows] Product B0HL3QKN1K: the page loaded (amazon.in/dp/B0HL3QKN1K)
+2026-12-19 07:48:28.072 INFO  [ProductPageFlows] Product B0HL3QKN1K: it is a product page (its title is there); reading it
+2026-12-19 07:48:28.092 INFO  [ProductPageFlows] Product B0HL3QKN1K: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:48:33.285 INFO  [ProductPageFlows] Product B0HL3QKN1K: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-19 07:48:33.285 INFO  [ProductPageFlows] Product B0HL3QKN1K: buy box seller 'SUPREME-TRADES', offers' sellers [SUPREME-TRADES, ByteWave Systems, INDIA DEAL EXPRESS, RST Digital, SellerNow]
+2026-12-19 07:48:35.294 INFO  [ProductPageFlows] Product 7 of 16: B0HKTZLJHT 'DELL PRO 14 (2026), Intel (i3 14th Gen) Core 3 100U - (8 GB DDR5/512 G'
+2026-12-19 07:48:38.952 INFO  [ProductPageFlows] Product B0HKTZLJHT: the page loaded (amazon.in/dp/B0HKTZLJHT)
+2026-12-19 07:48:38.956 INFO  [ProductPageFlows] Product B0HKTZLJHT: it is a product page (its title is there); reading it
+2026-12-19 07:48:38.974 INFO  [ProductPageFlows] Product B0HKTZLJHT: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:48:44.165 INFO  [ProductPageFlows] Product B0HKTZLJHT: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 07:48:44.165 INFO  [ProductPageFlows] Product B0HKTZLJHT: buy box seller 'Electronics Deals India', offers' sellers [Electronics Deals India, ByteWave Systems, RST Digital]
+2026-12-19 07:48:46.174 INFO  [ProductPageFlows] Product 8 of 16: B0GVYVWWZB 'Lenovo V15 G6 AMD Ryzen 7 170 (Coequal 7735HS) 15.6" FHD Thin- Light L'
+2026-12-19 07:48:49.828 INFO  [ProductPageFlows] Product B0GVYVWWZB: the page loaded (amazon.in/dp/B0GVYVWWZB?th=1)
+2026-12-19 07:48:49.832 INFO  [ProductPageFlows] Product B0GVYVWWZB: it is a product page (its title is there); reading it
+2026-12-19 07:48:49.852 INFO  [ProductPageFlows] Product B0GVYVWWZB: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:48:55.086 INFO  [ProductPageFlows] Product B0GVYVWWZB: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 07:48:55.086 INFO  [ProductPageFlows] Product B0GVYVWWZB: buy box seller 'SellerNow', offers' sellers [SellerNow, SUPREME-TRADES, RST Digital]
+2026-12-19 07:48:57.097 INFO  [ProductPageFlows] Product 9 of 16: B0FVJ812DF 'DELL 15 (2025) Intel Core i3 13th Gen 1315U - (8 GB/512 GB SSD/Intel U'
+2026-12-19 07:49:00.796 INFO  [ProductPageFlows] Product B0FVJ812DF: the page loaded (amazon.in/dp/B0FVJ812DF)
+2026-12-19 07:49:00.800 INFO  [ProductPageFlows] Product B0FVJ812DF: it is a product page (its title is there); reading it
+2026-12-19 07:49:00.817 INFO  [ProductPageFlows] Product B0FVJ812DF: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:49:05.981 INFO  [ProductPageFlows] Product B0FVJ812DF: the offers panel lists 6 offer(s) from 4 seller(s)
+2026-12-19 07:49:05.981 INFO  [ProductPageFlows] Product B0FVJ812DF: buy box seller 'ByteWave Systems', offers' sellers [ByteWave Systems, GLOBAL WORLD INFOS, INDIA DEAL EXPRESS, RST Digital]
+2026-12-19 07:49:07.996 INFO  [ProductPageFlows] Product 10 of 16: B0GSVP6MWV 'Lenovo IdeaPad Slim 3 Smartchoice 13th Gen, Core i7-13620H, 16GB RAM, '
+2026-12-19 07:49:11.959 INFO  [ProductPageFlows] Product B0GSVP6MWV: the page loaded (amazon.in/dp/B0GSVP6MWV?th=1)
+2026-12-19 07:49:11.963 INFO  [ProductPageFlows] Product B0GSVP6MWV: it is a product page (its title is there); reading it
+2026-12-19 07:49:11.983 INFO  [ProductPageFlows] Product B0GSVP6MWV: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:49:17.207 INFO  [ProductPageFlows] Product B0GSVP6MWV: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 07:49:17.207 INFO  [ProductPageFlows] Product B0GSVP6MWV: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, CloudNine India, PC LAPTOP WORLD, SUPREME-TRADES, Laptop Market, tech junction, RST Digital]
+2026-12-19 07:49:19.233 INFO  [ProductPageFlows] Product 11 of 16: B0DHFSN5M7 'Lenovo V15 G4 (2024), AMD Ryzen 3 7320U Quad Core - (8GB/512GB SSD/AMD'
+2026-12-19 07:49:23.086 INFO  [ProductPageFlows] Product B0DHFSN5M7: the page loaded (amazon.in/dp/B0DHFSN5M7)
+2026-12-19 07:49:23.091 INFO  [ProductPageFlows] Product B0DHFSN5M7: it is a product page (its title is there); reading it
+2026-12-19 07:49:23.112 INFO  [ProductPageFlows] Product B0DHFSN5M7: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:49:28.385 INFO  [ProductPageFlows] Product B0DHFSN5M7: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 07:49:28.386 INFO  [ProductPageFlows] Product B0DHFSN5M7: buy box seller 'SellerNow', offers' sellers [SellerNow, CyberFusion Systems, RST Digital]
+2026-12-19 07:49:30.396 INFO  [ProductPageFlows] Product 12 of 16: B0GHQ3F9MM 'Lenovo Intel Core i3 13th Gen 1315U | 8 GB DDR5 | 512 GB SSD | Windows'
+2026-12-19 07:49:34.171 INFO  [ProductPageFlows] Product B0GHQ3F9MM: the page loaded (amazon.in/dp/B0GHQ3F9MM)
+2026-12-19 07:49:34.175 INFO  [ProductPageFlows] Product B0GHQ3F9MM: it is a product page (its title is there); reading it
+2026-12-19 07:49:34.194 INFO  [ProductPageFlows] Product B0GHQ3F9MM: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:49:39.380 INFO  [ProductPageFlows] Product B0GHQ3F9MM: the offers panel lists 7 offer(s) from 5 seller(s)
+2026-12-19 07:49:39.380 INFO  [ProductPageFlows] Product B0GHQ3F9MM: buy box seller 'SUPREME-TRADES', offers' sellers [SUPREME-TRADES, GLOBAL WORLD DEALS, SellerNow, RST Digital, INDIA DEAL EXPRESS]
+2026-12-19 07:49:41.404 INFO  [ProductPageFlows] Product 13 of 16: B0H93N32MW 'Lenovo V14 Slim Laptop 35.56 cm Powerful 13th Gen Intel Core i5-13420H'
+2026-12-19 07:49:45.270 INFO  [ProductPageFlows] Product B0H93N32MW: the page loaded (amazon.in/dp/B0H93N32MW)
+2026-12-19 07:49:45.276 INFO  [ProductPageFlows] Product B0H93N32MW: it is a product page (its title is there); reading it
+2026-12-19 07:49:45.296 INFO  [ProductPageFlows] Product B0H93N32MW: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:49:50.499 INFO  [ProductPageFlows] Product B0H93N32MW: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 07:49:50.500 INFO  [ProductPageFlows] Product B0H93N32MW: buy box seller 'SUPREME-TRADES', offers' sellers [SUPREME-TRADES, tech junction, ByteWave Systems, INDIA DEAL EXPRESS, PC LAPTOP WORLD, RST Digital, SellerNow]
+2026-12-19 07:49:52.511 INFO  [ProductPageFlows] Product 14 of 16: B0H268Z1CC 'Lenovo LOQ Essential AMD Ryzen 5 7535HS | NVIDIA RTX 3050 6GB (16GB RA'
+2026-12-19 07:49:56.103 INFO  [ProductPageFlows] Product B0H268Z1CC: the page loaded (amazon.in/dp/B0H268Z1CC?th=1)
+2026-12-19 07:49:56.107 INFO  [ProductPageFlows] Product B0H268Z1CC: it is a product page (its title is there); reading it
+2026-12-19 07:50:06.125 INFO  [ProductPageFlows] Product B0H268Z1CC: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:50:11.314 INFO  [ProductPageFlows] Product B0H268Z1CC: the offers panel lists 7 offer(s) from 7 seller(s)
+2026-12-19 07:50:11.314 INFO  [ProductPageFlows] Product B0H268Z1CC: buy box seller 'none', offers' sellers [PC LAPTOP WORLD, SUPREME-TRADES, GLOBAL WORLD DEALS, tech junction, ONETIMEOFFER, RST Digital, ShopForBest]
+2026-12-19 07:50:13.328 INFO  [ProductPageFlows] Product 15 of 16: B0D83G8R99 'Dell Inspiron 15 3535, Windows 11 Home AMD Ryzen 5 7520U, 8GB RAM, 512'
+2026-12-19 07:50:17.053 INFO  [ProductPageFlows] Product B0D83G8R99: the page loaded (amazon.in/dp/B0D83G8R99?th=1)
+2026-12-19 07:50:17.057 INFO  [ProductPageFlows] Product B0D83G8R99: it is a product page (its title is there); reading it
+2026-12-19 07:50:17.082 INFO  [ProductPageFlows] Product B0D83G8R99: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:50:22.323 INFO  [ProductPageFlows] Product B0D83G8R99: the offers panel lists 10 offer(s) from 9 seller(s)
+2026-12-19 07:50:22.324 INFO  [ProductPageFlows] Product B0D83G8R99: buy box seller 'Electronics Deals India', offers' sellers [Electronics Deals India, GLOBAL WORLD INFOS, AI-VERSE RETAIL, Laptop Hub.., NEWDIGITALSTORE, RST Digital, INDIA DEAL EXPRESS, tech junction, ByteWave Systems]
+2026-12-19 07:50:24.344 INFO  [ProductPageFlows] Product 16 of 16: B0DZJ262NX 'Lenovo ThinkBook 16, AMD Ryzen 5 7535HS, 16GB RAM, 512GB SSD, WUXGA IP'
+2026-12-19 07:50:28.430 INFO  [ProductPageFlows] Product B0DZJ262NX: the page loaded (amazon.in/dp/B0DZJ262NX?th=1)
+2026-12-19 07:50:28.437 INFO  [ProductPageFlows] Product B0DZJ262NX: it is a product page (its title is there); reading it
+2026-12-19 07:50:28.464 INFO  [ProductPageFlows] Product B0DZJ262NX: buy box seller 'RST Digital', offers' sellers []
+2026-12-19 07:50:30.475 INFO  [CardChecks] CHECK Laptop Seller 'RST Digital': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 07:50:30.475 INFO  [CardChecks] CHECK Laptop Seller 'RST Digital': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-19 07:50:30.476 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:50:30.477 INFO  [ProductPageFlows] Product 1 of 16: B0F29HNJL1 'Lenovo V15 G4 AMD Ryzen 5 7520U 15.6 inch FHD Laptop'
+2026-12-19 07:50:34.118 INFO  [ProductPageFlows] Product B0F29HNJL1: the page loaded (amazon.in/dp/B0F29HNJL1?th=1)
+2026-12-19 07:50:34.123 INFO  [ProductPageFlows] Product B0F29HNJL1: it is a product page (its title is there); reading it
+2026-12-19 07:50:34.142 INFO  [ProductPageFlows] Product B0F29HNJL1: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:50:39.346 INFO  [ProductPageFlows] Product B0F29HNJL1: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 07:50:39.346 INFO  [ProductPageFlows] Product B0F29HNJL1: buy box seller 'SellerNow', offers' sellers [SellerNow, GLOBAL WORLD DEALS, SUPREME-TRADES, PC LAPTOP WORLD, ONETIMEOFFER, RST Digital, ShopForBest]
+2026-12-19 07:50:41.359 INFO  [ProductPageFlows] Product 2 of 16: B0H268Z1CC 'Lenovo LOQ Essential AMD Ryzen 5 7535HS | NVIDIA RTX 3050 6GB (16GB RA'
+2026-12-19 07:50:44.976 INFO  [ProductPageFlows] Product B0H268Z1CC: the page loaded (amazon.in/dp/B0H268Z1CC?th=1)
+2026-12-19 07:50:44.989 INFO  [ProductPageFlows] Product B0H268Z1CC: it is a product page (its title is there); reading it
+2026-12-19 07:50:55.008 INFO  [ProductPageFlows] Product B0H268Z1CC: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:51:00.255 INFO  [ProductPageFlows] Product B0H268Z1CC: the offers panel lists 7 offer(s) from 7 seller(s)
+2026-12-19 07:51:00.255 INFO  [ProductPageFlows] Product B0H268Z1CC: buy box seller 'none', offers' sellers [PC LAPTOP WORLD, SUPREME-TRADES, GLOBAL WORLD DEALS, tech junction, ONETIMEOFFER, RST Digital, ShopForBest]
+2026-12-19 07:51:02.290 INFO  [ProductPageFlows] Product 3 of 16: B0DZJ1ZJG2 'Lenovo ThinkBook 16 AMD Ryzen 5 7535HS (8GB RAM/512GB SSD/Win 11 Home/'
+2026-12-19 07:51:05.900 INFO  [ProductPageFlows] Product B0DZJ1ZJG2: the page loaded (amazon.in/dp/B0DZJ1ZJG2?th=1)
+2026-12-19 07:51:05.905 INFO  [ProductPageFlows] Product B0DZJ1ZJG2: it is a product page (its title is there); reading it
+2026-12-19 07:51:05.924 INFO  [ProductPageFlows] Product B0DZJ1ZJG2: buy box seller 'ShopForBest', offers' sellers []
+2026-12-19 07:51:07.934 INFO  [ProductPageFlows] Product 4 of 16: B0FLDRQKVQ 'Lenovo LOQ, Intel Core i7 13th Gen 13700HX, NVIDIA RTX 5060 8GB, 16GB '
+2026-12-19 07:51:11.663 INFO  [ProductPageFlows] Product B0FLDRQKVQ: the page loaded (amazon.in/dp/B0FLDRQKVQ?th=1)
+2026-12-19 07:51:11.686 INFO  [ProductPageFlows] Product B0FLDRQKVQ: it is a product page (its title is there); reading it
+2026-12-19 07:51:11.717 INFO  [ProductPageFlows] Product B0FLDRQKVQ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:51:16.930 INFO  [ProductPageFlows] Product B0FLDRQKVQ: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 07:51:16.930 INFO  [ProductPageFlows] Product B0FLDRQKVQ: buy box seller 'GLOBAL WORLD DEALS', offers' sellers [GLOBAL WORLD DEALS, CyberFusion Systems, tech junction, AI-VERSE RETAIL, ShopForBest, RST Digital, PC LAPTOP WORLD]
+2026-12-19 07:51:18.946 INFO  [ProductPageFlows] Product 5 of 16: B0DGLDHHY9 'Dell Inspiron 7440 2in1 Laptop,14 inch Touch FHD+ 250nits(35.56cm)Disp'
+2026-12-19 07:51:22.410 INFO  [ProductPageFlows] Product B0DGLDHHY9: the page loaded (amazon.in/dp/B0DGLDHHY9)
+2026-12-19 07:51:22.415 INFO  [ProductPageFlows] Product B0DGLDHHY9: it is a product page (its title is there); reading it
+2026-12-19 07:51:22.436 INFO  [ProductPageFlows] Product B0DGLDHHY9: buy box seller 'ShopForBest', offers' sellers []
+2026-12-19 07:51:24.448 INFO  [ProductPageFlows] Product 6 of 16: B0F9FCGT8V 'Alienware 16 Area-51 Gaming Laptop(2025), NVIDIA RTX 5080 16GB GDDR7, '
+2026-12-19 07:51:27.923 INFO  [ProductPageFlows] Product B0F9FCGT8V: the page loaded (amazon.in/dp/B0F9FCGT8V?th=1)
+2026-12-19 07:51:27.927 INFO  [ProductPageFlows] Product B0F9FCGT8V: it is a product page (its title is there); reading it
+2026-12-19 07:51:27.964 INFO  [ProductPageFlows] Product B0F9FCGT8V: buy box seller 'ShopForBest', offers' sellers []
+2026-12-19 07:51:29.984 INFO  [ProductPageFlows] Product 7 of 16: B0B4KBCRJ3 'Lenovo IdeaPad Slim 3 12th Gen Intel Core i5-1235U 15.6" (39.62cm) FHD'
+2026-12-19 07:51:33.628 INFO  [ProductPageFlows] Product B0B4KBCRJ3: the page loaded (amazon.in/dp/B0B4KBCRJ3?th=1)
+2026-12-19 07:51:33.633 INFO  [ProductPageFlows] Product B0B4KBCRJ3: it is a product page (its title is there); reading it
+2026-12-19 07:51:33.652 INFO  [ProductPageFlows] Product B0B4KBCRJ3: buy box seller 'ShopForBest', offers' sellers []
+2026-12-19 07:51:35.661 INFO  [ProductPageFlows] Product 8 of 16: B0G3B47HZF 'Lenovo LOQ 13th Gen Intel Core i7-13650HX 15.6" (39.6cm) 144Hz 300Nits'
+2026-12-19 07:51:39.514 INFO  [ProductPageFlows] Product B0G3B47HZF: the page loaded (amazon.in/dp/B0G3B47HZF?th=1)
+2026-12-19 07:51:39.519 INFO  [ProductPageFlows] Product B0G3B47HZF: it is a product page (its title is there); reading it
+2026-12-19 07:51:39.537 INFO  [ProductPageFlows] Product B0G3B47HZF: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:51:44.747 INFO  [ProductPageFlows] Product B0G3B47HZF: the offers panel lists 7 offer(s) from 5 seller(s)
+2026-12-19 07:51:44.747 INFO  [ProductPageFlows] Product B0G3B47HZF: buy box seller 'PC LAPTOP WORLD', offers' sellers [PC LAPTOP WORLD, tech junction, GLOBAL WORLD DEALS, ONETIMEOFFER, ShopForBest]
+2026-12-19 07:51:46.757 INFO  [ProductPageFlows] Product 9 of 16: B0FY6BFDL4 'Dell DB16250 16" (40.64 cm) AI Laptop, Intel® Core™ Ultra 7 256V Proce'
+2026-12-19 07:51:50.182 INFO  [ProductPageFlows] Product B0FY6BFDL4: the page loaded (amazon.in/dp/B0FY6BFDL4)
+2026-12-19 07:51:50.187 INFO  [ProductPageFlows] Product B0FY6BFDL4: it is a product page (its title is there); reading it
+2026-12-19 07:51:50.207 INFO  [ProductPageFlows] Product B0FY6BFDL4: buy box seller 'ShopForBest', offers' sellers []
+2026-12-19 07:51:52.219 INFO  [ProductPageFlows] Product 10 of 16: B0GS2VW9MN 'Dell Renewed Inspiron 15 DC15250 Laptop (Intel Core 3-100U, 8GB DDR5 R'
+2026-12-19 07:51:56.021 INFO  [ProductPageFlows] Product B0GS2VW9MN: the page loaded (amazon.in/dp/B0GS2VW9MN)
+2026-12-19 07:51:56.025 INFO  [ProductPageFlows] Product B0GS2VW9MN: it is a product page (its title is there); reading it
+2026-12-19 07:51:56.045 INFO  [ProductPageFlows] Product B0GS2VW9MN: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:52:01.278 INFO  [ProductPageFlows] Product B0GS2VW9MN: the offers panel lists 12 offer(s) from 10 seller(s)
+2026-12-19 07:52:01.278 INFO  [ProductPageFlows] Product B0GS2VW9MN: buy box seller 'GLOBAL WORLD INFOS', offers' sellers [GLOBAL WORLD INFOS, seller_hub, ByteWave Systems, NEWDIGITALSTORE, Laptop Market, tech junction, ShopForBest, INDIA DEAL EXPRESS, RST Digital, TradeZoneIndia©]
+2026-12-19 07:52:03.294 INFO  [ProductPageFlows] Product 11 of 16: B0GRHZDJBJ 'Lenovo ThinkBook 16, Intel Core Ultra 9 185H, 16GB RAM, 512GB SSD, WUX'
+2026-12-19 07:52:07.016 INFO  [ProductPageFlows] Product B0GRHZDJBJ: the page loaded (amazon.in/dp/B0GRHZDJBJ)
+2026-12-19 07:52:07.021 INFO  [ProductPageFlows] Product B0GRHZDJBJ: it is a product page (its title is there); reading it
+2026-12-19 07:52:07.046 INFO  [ProductPageFlows] Product B0GRHZDJBJ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:52:12.313 INFO  [ProductPageFlows] Product B0GRHZDJBJ: the offers panel lists 3 offer(s) from 2 seller(s)
+2026-12-19 07:52:12.314 INFO  [ProductPageFlows] Product B0GRHZDJBJ: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, ShopForBest]
+2026-12-19 07:52:14.346 INFO  [ProductPageFlows] Product 12 of 16: B0FDWH5WTL 'Dell 15 (Previously Inspiron), Intel 14th Gen Core i3 / Core 3 100U, 4'
+2026-12-19 07:52:16.076 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/dp/B0FDWH5WTL; attempt 1 of 2
+2026-12-19 07:52:20.679 INFO  [ProductPageFlows] Product B0FDWH5WTL: the page loaded (amazon.in/)
+2026-12-19 07:52:30.681 WARN  [ProductPageFlows] Product B0FDWH5WTL: the page is not a product page (no title within 10s)
+2026-12-19 07:52:32.821 INFO  [ProductPageFlows] Product 13 of 16: B0GHZBHV9L 'Dell Pro 15, Intel Core i5 1334U, 8GB DDR5 RAM, 512GB New Gen SSD,15.6'
+2026-12-19 07:52:35.498 INFO  [ProductPageFlows] Product B0GHZBHV9L: the page loaded (amazon.in/dp/B0GHZBHV9L)
+2026-12-19 07:52:35.508 INFO  [ProductPageFlows] Product B0GHZBHV9L: it is a product page (its title is there); reading it
+2026-12-19 07:52:35.535 INFO  [ProductPageFlows] Product B0GHZBHV9L: buy box seller 'ShopForBest', offers' sellers []
+2026-12-19 07:52:37.543 INFO  [ProductPageFlows] Product 14 of 16: B0G495PMV8 'Lenovo IdeaPad Slim 3 13th Gen Intel Core i7-13620H 15.3" (38.8cm) WUX'
+2026-12-19 07:52:39.273 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0G495PMV8 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-19 07:52:45.715 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-19 07:52:45.715 INFO  [ProductPageFlows] Product B0G495PMV8: the page loaded (amazon.in/dp/B0G495PMV8?th=1)
+2026-12-19 07:52:45.720 INFO  [ProductPageFlows] Product B0G495PMV8: it is a product page (its title is there); reading it
+2026-12-19 07:52:45.746 INFO  [ProductPageFlows] Product B0G495PMV8: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:52:51.012 INFO  [ProductPageFlows] Product B0G495PMV8: the offers panel lists 11 offer(s) from 10 seller(s)
+2026-12-19 07:52:51.012 INFO  [ProductPageFlows] Product B0G495PMV8: buy box seller 'PC LAPTOP WORLD', offers' sellers [PC LAPTOP WORLD, seller_hub, ONETIMEOFFER, TradeZoneIndia©, SUPREME-TRADES, Laptop Market, GLOBAL WORLD DEALS, RST Digital, TheBestDealzz, ShopForBest]
+2026-12-19 07:52:53.025 INFO  [ProductPageFlows] Product 15 of 16: B0FCY7BTCX 'Lenovo IdeaPad Slim 3, 13th Gen Intel Core i5 13420H, 24GB RAM, 1TB SS'
+2026-12-19 07:52:54.749 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0FCY7BTCX (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-19 07:53:00.784 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-19 07:53:00.784 INFO  [ProductPageFlows] Product B0FCY7BTCX: the page loaded (amazon.in/dp/B0FCY7BTCX?th=1)
+2026-12-19 07:53:00.788 INFO  [ProductPageFlows] Product B0FCY7BTCX: it is a product page (its title is there); reading it
+2026-12-19 07:53:00.811 INFO  [ProductPageFlows] Product B0FCY7BTCX: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:53:06.036 INFO  [ProductPageFlows] Product B0FCY7BTCX: the offers panel lists 6 offer(s) from 4 seller(s)
+2026-12-19 07:53:06.037 INFO  [ProductPageFlows] Product B0FCY7BTCX: buy box seller 'TechZOne', offers' sellers [TechZOne, AI-VERSE RETAIL, SUPREME-TRADES, ShopForBest]
+2026-12-19 07:53:08.058 INFO  [ProductPageFlows] Product 16 of 16: B0GCCPZ4TH 'Lenovo LOQ AMD Ryzen 5 7235HS | NVIDIA RTX 3050A 4GB (16GB RAM/512GB S'
+2026-12-19 07:53:09.784 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0GCCPZ4TH (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-19 07:53:15.770 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-19 07:53:15.770 INFO  [ProductPageFlows] Product B0GCCPZ4TH: the page loaded (amazon.in/dp/B0GCCPZ4TH?th=1)
+2026-12-19 07:53:15.777 INFO  [ProductPageFlows] Product B0GCCPZ4TH: it is a product page (its title is there); reading it
+2026-12-19 07:53:15.798 INFO  [ProductPageFlows] Product B0GCCPZ4TH: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:53:21.026 INFO  [ProductPageFlows] Product B0GCCPZ4TH: the offers panel lists 3 offer(s) from 2 seller(s)
+2026-12-19 07:53:21.026 INFO  [ProductPageFlows] Product B0GCCPZ4TH: buy box seller 'CyberFusion Systems', offers' sellers [CyberFusion Systems, ShopForBest]
+2026-12-19 07:53:23.038 INFO  [CardChecks] CHECK Laptop Seller 'ShopForBest': 15 of 16 product(s) sold by that seller, 0 sold by another, 1 unread or with no seller
+2026-12-19 07:53:23.038 INFO  [CardChecks] CHECK Laptop Seller 'ShopForBest': 15 of 15 judged fit (needs at least 1), 1 show no value
+2026-12-19 07:53:23.038 INFO  [CardChecks] Laptop Seller 'ShopForBest': not judged (no value): B0FDWH5WTL (ShopForBest, buy box '', offers [])
+
+2026-12-19 07:53:23.040 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:53:23.040 INFO  [ProductPageFlows] Product 1 of 16: B0HJ2P9R9S 'Acer Aspire 3 Laptop A325-45 | 15.6" (39.62 cm) HD Display | Intel Cel'
+2026-12-19 07:53:24.765 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0HJ2P9R9S (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-19 07:53:30.680 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-19 07:53:30.680 INFO  [ProductPageFlows] Product B0HJ2P9R9S: the page loaded (amazon.in/dp/B0HJ2P9R9S)
+2026-12-19 07:53:30.684 INFO  [ProductPageFlows] Product B0HJ2P9R9S: it is a product page (its title is there); reading it
+2026-12-19 07:53:30.701 INFO  [ProductPageFlows] Product B0HJ2P9R9S: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:53:35.871 INFO  [ProductPageFlows] Product B0HJ2P9R9S: the offers panel lists 8 offer(s) from 6 seller(s)
+2026-12-19 07:53:35.871 INFO  [ProductPageFlows] Product B0HJ2P9R9S: buy box seller 'Unbeatable_Deal', offers' sellers [Unbeatable_Deal, PC LAPTOP WORLD, Amazeo My Pride, SALEFESTIVAL, SellerNow, TradeZoneIndia©]
+2026-12-19 07:53:37.884 INFO  [ProductPageFlows] Product 2 of 16: B0F29HNJL1 'Lenovo V15 G4 AMD Ryzen 5 7520U 15.6 inch FHD Laptop'
+2026-12-19 07:53:41.600 INFO  [ProductPageFlows] Product B0F29HNJL1: the page loaded (amazon.in/dp/B0F29HNJL1?th=1)
+2026-12-19 07:53:41.620 INFO  [ProductPageFlows] Product B0F29HNJL1: it is a product page (its title is there); reading it
+2026-12-19 07:53:41.644 INFO  [ProductPageFlows] Product B0F29HNJL1: buy box seller 'SellerNow', offers' sellers []
+2026-12-19 07:53:43.655 INFO  [ProductPageFlows] Product 3 of 16: B0G8YPTR6F 'acer Aspire 3, Intel Core Celeron N4500, 12GB LPDDR4X RAM, 256GB SSD, '
+2026-12-19 07:53:47.705 INFO  [ProductPageFlows] Product B0G8YPTR6F: the page loaded (amazon.in/dp/B0G8YPTR6F?th=1)
+2026-12-19 07:53:47.710 INFO  [ProductPageFlows] Product B0G8YPTR6F: it is a product page (its title is there); reading it
+2026-12-19 07:53:47.730 INFO  [ProductPageFlows] Product B0G8YPTR6F: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:53:52.959 INFO  [ProductPageFlows] Product B0G8YPTR6F: the offers panel lists 11 offer(s) from 10 seller(s)
+2026-12-19 07:53:52.959 INFO  [ProductPageFlows] Product B0G8YPTR6F: buy box seller 'GIFDHAMAKA', offers' sellers [GIFDHAMAKA, Amazeo My Pride, GreatIndianFestival, PC LAPTOP WORLD, SUPREME-TRADES, SellerNow, SALEFESTIVAL, AI-VERSE RETAIL, TradeZoneIndia©, Laptop Market]
+2026-12-19 07:53:54.971 INFO  [ProductPageFlows] Product 4 of 16: B0HL4LPP3P 'Acer TravelLite TL04-41M 14"/35.56 cm Premium Thin Laptop, AMD Ryzen 3'
+2026-12-19 07:53:56.702 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0HL4LPP3P (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-19 07:54:02.649 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-19 07:54:02.649 INFO  [ProductPageFlows] Product B0HL4LPP3P: the page loaded (amazon.in/dp/B0HL4LPP3P)
+2026-12-19 07:54:02.652 INFO  [ProductPageFlows] Product B0HL4LPP3P: it is a product page (its title is there); reading it
+2026-12-19 07:54:02.670 INFO  [ProductPageFlows] Product B0HL4LPP3P: buy box seller 'SellerNow', offers' sellers []
+2026-12-19 07:54:04.678 INFO  [ProductPageFlows] Product 5 of 16: B0H4MMW5JZ 'Acer One 15 Smart Laptop AO15-41M-G2 (39.62 cm) AMD Ryzen 3 7320U AMD '
+2026-12-19 07:54:08.659 INFO  [ProductPageFlows] Product B0H4MMW5JZ: the page loaded (amazon.in/dp/B0H4MMW5JZ?th=1)
+2026-12-19 07:54:08.664 INFO  [ProductPageFlows] Product B0H4MMW5JZ: it is a product page (its title is there); reading it
+2026-12-19 07:54:08.682 INFO  [ProductPageFlows] Product B0H4MMW5JZ: buy box seller 'SellerNow', offers' sellers []
+2026-12-19 07:54:10.692 INFO  [ProductPageFlows] Product 6 of 16: B0CL7CMTXS 'Lenovo V15 G4 AMD Athlon Silver 7120U Laptop 8GB DDR5 Ram, 512 GB SSD '
+2026-12-19 07:54:14.388 INFO  [ProductPageFlows] Product B0CL7CMTXS: the page loaded (amazon.in/dp/B0CL7CMTXS)
+2026-12-19 07:54:14.392 INFO  [ProductPageFlows] Product B0CL7CMTXS: it is a product page (its title is there); reading it
+2026-12-19 07:54:14.412 INFO  [ProductPageFlows] Product B0CL7CMTXS: buy box seller 'SellerNow', offers' sellers []
+2026-12-19 07:54:16.420 INFO  [ProductPageFlows] Product 7 of 16: B0HKZK4352 'Acer TravelLite TL04-41M 15.6"/39.62 cm Premium Thin & Light Laptop, A'
+2026-12-19 07:54:19.906 INFO  [ProductPageFlows] Product B0HKZK4352: the page loaded (amazon.in/dp/B0HKZK4352?th=1)
+2026-12-19 07:54:19.912 INFO  [ProductPageFlows] Product B0HKZK4352: it is a product page (its title is there); reading it
+2026-12-19 07:54:19.945 INFO  [ProductPageFlows] Product B0HKZK4352: buy box seller 'SellerNow', offers' sellers []
+2026-12-19 07:54:21.963 INFO  [ProductPageFlows] Product 8 of 16: B0H41ZVWJD 'Acer One 14 Z14-55M Premium Slim Laptop AMD Ryzen 3 7320U Processor, 8'
+2026-12-19 07:54:25.738 INFO  [ProductPageFlows] Product B0H41ZVWJD: the page loaded (amazon.in/dp/B0H41ZVWJD?th=1)
+2026-12-19 07:54:25.752 INFO  [ProductPageFlows] Product B0H41ZVWJD: it is a product page (its title is there); reading it
+2026-12-19 07:54:25.792 INFO  [ProductPageFlows] Product B0H41ZVWJD: buy box seller 'SellerNow', offers' sellers []
+2026-12-19 07:54:27.804 INFO  [ProductPageFlows] Product 9 of 16: B0GVYVWWZB 'Lenovo V15 G6 AMD Ryzen 7 170 (Coequal 7735HS) 15.6" FHD Thin- Light L'
+2026-12-19 07:54:31.476 INFO  [ProductPageFlows] Product B0GVYVWWZB: the page loaded (amazon.in/dp/B0GVYVWWZB?th=1)
+2026-12-19 07:54:31.480 INFO  [ProductPageFlows] Product B0GVYVWWZB: it is a product page (its title is there); reading it
+2026-12-19 07:54:31.500 INFO  [ProductPageFlows] Product B0GVYVWWZB: buy box seller 'SellerNow', offers' sellers []
+2026-12-19 07:54:33.509 INFO  [ProductPageFlows] Product 10 of 16: B0HLT2S8FN 'Lenovo 15 (2026) Intel Core i5 13th Gen 13420H - (8 GB DDR5/512 GB SSD'
+2026-12-19 07:54:37.056 INFO  [ProductPageFlows] Product B0HLT2S8FN: the page loaded (amazon.in/dp/B0HLT2S8FN)
+2026-12-19 07:54:37.060 INFO  [ProductPageFlows] Product B0HLT2S8FN: it is a product page (its title is there); reading it
+2026-12-19 07:54:37.077 INFO  [ProductPageFlows] Product B0HLT2S8FN: buy box seller 'SellerNow', offers' sellers []
+2026-12-19 07:54:39.085 INFO  [ProductPageFlows] Product 11 of 16: B0HGMD8FCQ 'Acer Aspire One A114-45 14-inch Lightweight Laptop (35.56 cm) Intel Ce'
+2026-12-19 07:54:42.734 INFO  [ProductPageFlows] Product B0HGMD8FCQ: the page loaded (amazon.in/dp/B0HGMD8FCQ?th=1)
+2026-12-19 07:54:42.738 INFO  [ProductPageFlows] Product B0HGMD8FCQ: it is a product page (its title is there); reading it
+2026-12-19 07:54:42.756 INFO  [ProductPageFlows] Product B0HGMD8FCQ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:54:47.950 INFO  [ProductPageFlows] Product B0HGMD8FCQ: the offers panel lists 3 offer(s) from 2 seller(s)
+2026-12-19 07:54:47.951 INFO  [ProductPageFlows] Product B0HGMD8FCQ: buy box seller 'PC LAPTOP WORLD', offers' sellers [PC LAPTOP WORLD, SellerNow]
+2026-12-19 07:54:49.960 INFO  [ProductPageFlows] Product 12 of 16: B0H6XWSDYH 'Lenovo V14, Intel Core i3-1315U, 8GB RAM, 512GB SSD, FHD 14” (35.56cm)'
+2026-12-19 07:54:53.724 INFO  [ProductPageFlows] Product B0H6XWSDYH: the page loaded (amazon.in/dp/B0H6XWSDYH)
+2026-12-19 07:54:53.727 INFO  [ProductPageFlows] Product B0H6XWSDYH: it is a product page (its title is there); reading it
+2026-12-19 07:54:53.744 INFO  [ProductPageFlows] Product B0H6XWSDYH: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:54:58.884 INFO  [ProductPageFlows] Product B0H6XWSDYH: the offers panel lists 7 offer(s) from 6 seller(s)
+2026-12-19 07:54:58.884 INFO  [ProductPageFlows] Product B0H6XWSDYH: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, seller_hub, tech junction, Topsellerdeals, SellerNow, SUPREME-TRADES]
+2026-12-19 07:55:00.893 INFO  [ProductPageFlows] Product 13 of 16: B0H93GYSMW 'Lenovo V14 Laptop, Intel Core i5-13420H 13th Gen Processor, 8GB RAM, 5'
+2026-12-19 07:55:04.511 INFO  [ProductPageFlows] Product B0H93GYSMW: the page loaded (amazon.in/dp/B0H93GYSMW)
+2026-12-19 07:55:04.515 INFO  [ProductPageFlows] Product B0H93GYSMW: it is a product page (its title is there); reading it
+2026-12-19 07:55:04.535 INFO  [ProductPageFlows] Product B0H93GYSMW: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:55:09.736 INFO  [ProductPageFlows] Product B0H93GYSMW: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-19 07:55:09.736 INFO  [ProductPageFlows] Product B0H93GYSMW: buy box seller 'ByteWave Systems', offers' sellers [ByteWave Systems, SUPREME-TRADES, PC LAPTOP WORLD, RST Digital, SellerNow]
+2026-12-19 07:55:11.746 INFO  [ProductPageFlows] Product 14 of 16: B0HJRVCDGZ 'Lenovo 15 (2026), Intel Core i7 13th Gen 13620H - (32 GB DDR5/512 GB S'
+2026-12-19 07:55:15.362 INFO  [ProductPageFlows] Product B0HJRVCDGZ: the page loaded (amazon.in/dp/B0HJRVCDGZ)
+2026-12-19 07:55:15.366 INFO  [ProductPageFlows] Product B0HJRVCDGZ: it is a product page (its title is there); reading it
+2026-12-19 07:55:15.384 INFO  [ProductPageFlows] Product B0HJRVCDGZ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:55:20.537 INFO  [ProductPageFlows] Product B0HJRVCDGZ: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 07:55:20.538 INFO  [ProductPageFlows] Product B0HJRVCDGZ: buy box seller 'TechZOne', offers' sellers [TechZOne, tech junction, SellerNow]
+2026-12-19 07:55:22.549 INFO  [ProductPageFlows] Product 15 of 16: B0H936S1XV 'Lenovo 15 (2026), AMD Ryzen 5 Quad Core 7520U - (16 GB LPDDR5/512 GB S'
+2026-12-19 07:55:26.327 INFO  [ProductPageFlows] Product B0H936S1XV: the page loaded (amazon.in/dp/B0H936S1XV)
+2026-12-19 07:55:26.333 INFO  [ProductPageFlows] Product B0H936S1XV: it is a product page (its title is there); reading it
+2026-12-19 07:55:26.355 INFO  [ProductPageFlows] Product B0H936S1XV: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:55:31.617 INFO  [ProductPageFlows] Product B0H936S1XV: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 07:55:31.617 INFO  [ProductPageFlows] Product B0H936S1XV: buy box seller 'SUPREME-TRADES', offers' sellers [SUPREME-TRADES, SellerNow, RST Digital]
+2026-12-19 07:55:33.629 INFO  [ProductPageFlows] Product 16 of 16: B0HL4Y47MB 'Lenovo 15 (2026) Intel Core i3 13th Gen 1315U - (8 GB DDR5/512 GB SSD/'
+2026-12-19 07:55:37.441 INFO  [ProductPageFlows] Product B0HL4Y47MB: the page loaded (amazon.in/dp/B0HL4Y47MB)
+2026-12-19 07:55:37.444 INFO  [ProductPageFlows] Product B0HL4Y47MB: it is a product page (its title is there); reading it
+2026-12-19 07:55:37.462 INFO  [ProductPageFlows] Product B0HL4Y47MB: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:55:42.665 INFO  [ProductPageFlows] Product B0HL4Y47MB: the offers panel lists 5 offer(s) from 4 seller(s)
+2026-12-19 07:55:42.665 INFO  [ProductPageFlows] Product B0HL4Y47MB: buy box seller 'INDIA DEAL EXPRESS', offers' sellers [INDIA DEAL EXPRESS, PC LAPTOP WORLD, SUPREME-TRADES, SellerNow]
+2026-12-19 07:55:44.679 INFO  [CardChecks] CHECK Laptop Seller 'SellerNow': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 07:55:44.680 INFO  [CardChecks] CHECK Laptop Seller 'SellerNow': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-19 07:55:44.681 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:55:44.681 INFO  [ProductPageFlows] Product 1 of 16: B0HM5BXKBC 'HP 16 (2026), AMD Athlon Dual Core Silver 10 - (8 GB DDR5/512 GB SSD/A'
+2026-12-19 07:55:48.270 INFO  [ProductPageFlows] Product B0HM5BXKBC: the page loaded (amazon.in/dp/B0HM5BXKBC)
+2026-12-19 07:55:48.274 INFO  [ProductPageFlows] Product B0HM5BXKBC: it is a product page (its title is there); reading it
+2026-12-19 07:55:48.293 INFO  [ProductPageFlows] Product B0HM5BXKBC: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:55:53.451 INFO  [ProductPageFlows] Product B0HM5BXKBC: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-19 07:55:53.451 INFO  [ProductPageFlows] Product B0HM5BXKBC: buy box seller 'Big_Boss', offers' sellers [Big_Boss, SUPREME-TRADES, AI-VERSE RETAIL, ByteWave Systems, Electronics Deals India]
+2026-12-19 07:55:55.462 INFO  [ProductPageFlows] Product 2 of 16: B0H75VW13K 'Acer Aspire 3, AMD Ryzen 3-5300U, 8GB RAM/256GB SSD, 15.6"/39.62 cm, F'
+2026-12-19 07:55:59.186 INFO  [ProductPageFlows] Product B0H75VW13K: the page loaded (amazon.in/dp/B0H75VW13K?th=1)
+2026-12-19 07:55:59.190 INFO  [ProductPageFlows] Product B0H75VW13K: it is a product page (its title is there); reading it
+2026-12-19 07:55:59.209 INFO  [ProductPageFlows] Product B0H75VW13K: buy box seller 'SUPREME-TRADES', offers' sellers []
+2026-12-19 07:56:01.219 INFO  [ProductPageFlows] Product 3 of 16: B0DCSYTVDD 'HP 255 G10 Laptop for Home or Work, 16GB RAM DDR5, 512GB SSD, 15.6" Fu'
+2026-12-19 07:56:05.092 INFO  [ProductPageFlows] Product B0DCSYTVDD: the page loaded (amazon.in/dp/B0DCSYTVDD?th=1)
+2026-12-19 07:56:05.099 INFO  [ProductPageFlows] Product B0DCSYTVDD: it is a product page (its title is there); reading it
+2026-12-19 07:56:05.121 INFO  [ProductPageFlows] Product B0DCSYTVDD: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:56:10.384 INFO  [ProductPageFlows] Product B0DCSYTVDD: the offers panel lists 7 offer(s) from 5 seller(s)
+2026-12-19 07:56:10.384 INFO  [ProductPageFlows] Product B0DCSYTVDD: buy box seller 'AI-VERSE RETAIL', offers' sellers [AI-VERSE RETAIL, ByteWave Systems, FESTIVE BAWAAL, SUPREME-TRADES, INDIA DEAL EXPRESS]
+2026-12-19 07:56:12.395 INFO  [ProductPageFlows] Product 4 of 16: B0HM5638S9 'HP 14 (2026), AMD Athlon Dual Core Silver 10 - (8 GB DDR5/512 GB SSD/A'
+2026-12-19 07:56:16.051 INFO  [ProductPageFlows] Product B0HM5638S9: the page loaded (amazon.in/dp/B0HM5638S9)
+2026-12-19 07:56:16.055 INFO  [ProductPageFlows] Product B0HM5638S9: it is a product page (its title is there); reading it
+2026-12-19 07:56:16.073 INFO  [ProductPageFlows] Product B0HM5638S9: buy box seller 'SUPREME-TRADES', offers' sellers []
+2026-12-19 07:56:18.082 INFO  [ProductPageFlows] Product 5 of 16: B0H93GYSMW 'Lenovo V14 Laptop, Intel Core i5-13420H 13th Gen Processor, 8GB RAM, 5'
+2026-12-19 07:56:21.635 INFO  [ProductPageFlows] Product B0H93GYSMW: the page loaded (amazon.in/dp/B0H93GYSMW)
+2026-12-19 07:56:21.655 INFO  [ProductPageFlows] Product B0H93GYSMW: it is a product page (its title is there); reading it
+2026-12-19 07:56:21.693 INFO  [ProductPageFlows] Product B0H93GYSMW: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:56:26.920 INFO  [ProductPageFlows] Product B0H93GYSMW: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-19 07:56:26.920 INFO  [ProductPageFlows] Product B0H93GYSMW: buy box seller 'ByteWave Systems', offers' sellers [ByteWave Systems, SUPREME-TRADES, PC LAPTOP WORLD, RST Digital, SellerNow]
+2026-12-19 07:56:28.931 INFO  [ProductPageFlows] Product 6 of 16: B0H93Z1916 'HP Professional 15 (2026), Intel Core i3 13th Gen 1315U - (16 GB/512 G'
+2026-12-19 07:56:32.576 INFO  [ProductPageFlows] Product B0H93Z1916: the page loaded (amazon.in/dp/B0H93Z1916)
+2026-12-19 07:56:32.580 INFO  [ProductPageFlows] Product B0H93Z1916: it is a product page (its title is there); reading it
+2026-12-19 07:56:32.597 INFO  [ProductPageFlows] Product B0H93Z1916: buy box seller 'SUPREME-TRADES', offers' sellers []
+2026-12-19 07:56:34.605 INFO  [ProductPageFlows] Product 7 of 16: B0HLSYTPR9 'HP 15 (2026), AMD Ryzen 5 Hexa Core 7535U - (8 GB DDR5/512 GB SSD/Rade'
+2026-12-19 07:56:38.438 INFO  [ProductPageFlows] Product B0HLSYTPR9: the page loaded (amazon.in/dp/B0HLSYTPR9)
+2026-12-19 07:56:38.442 INFO  [ProductPageFlows] Product B0HLSYTPR9: it is a product page (its title is there); reading it
+2026-12-19 07:56:38.462 INFO  [ProductPageFlows] Product B0HLSYTPR9: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:56:43.653 INFO  [ProductPageFlows] Product B0HLSYTPR9: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-19 07:56:43.653 INFO  [ProductPageFlows] Product B0HLSYTPR9: buy box seller 'AI-VERSE RETAIL', offers' sellers [AI-VERSE RETAIL, ByteWave Systems, INDIA DEAL EXPRESS, SUPREME-TRADES, ONETIMEOFFER]
+2026-12-19 07:56:45.672 INFO  [ProductPageFlows] Product 8 of 16: B0HLS25C4T 'HP 15 (2026), AMD Ryzen 3 Quad Core 7335U - (8 GB DDR5/512 GB SSD/AMD '
+2026-12-19 07:56:49.226 INFO  [ProductPageFlows] Product B0HLS25C4T: the page loaded (amazon.in/dp/B0HLS25C4T)
+2026-12-19 07:56:49.230 INFO  [ProductPageFlows] Product B0HLS25C4T: it is a product page (its title is there); reading it
+2026-12-19 07:56:49.247 INFO  [ProductPageFlows] Product B0HLS25C4T: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:56:54.397 INFO  [ProductPageFlows] Product B0HLS25C4T: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 07:56:54.397 INFO  [ProductPageFlows] Product B0HLS25C4T: buy box seller 'ByteWave Systems', offers' sellers [ByteWave Systems, AI-VERSE RETAIL, SUPREME-TRADES]
+2026-12-19 07:56:56.406 INFO  [ProductPageFlows] Product 9 of 16: B0HL4T3QXJ 'Lenovo 14 (2026) Intel Core i5 13th Gen 13420H - (16 GB DDR5/512 GB SS'
+2026-12-19 07:57:00.040 INFO  [ProductPageFlows] Product B0HL4T3QXJ: the page loaded (amazon.in/dp/B0HL4T3QXJ)
+2026-12-19 07:57:00.044 INFO  [ProductPageFlows] Product B0HL4T3QXJ: it is a product page (its title is there); reading it
+2026-12-19 07:57:00.061 INFO  [ProductPageFlows] Product B0HL4T3QXJ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:57:05.213 INFO  [ProductPageFlows] Product B0HL4T3QXJ: the offers panel lists 5 offer(s) from 4 seller(s)
+2026-12-19 07:57:05.213 INFO  [ProductPageFlows] Product B0HL4T3QXJ: buy box seller 'ByteWave Systems', offers' sellers [ByteWave Systems, SUPREME-TRADES, INDIA DEAL EXPRESS, SellerNow]
+2026-12-19 07:57:07.223 INFO  [ProductPageFlows] Product 10 of 16: B0DB1SDB87 'Acer Aspire Lite, 13th Gen Intel Core i3-1305U, 8GB RAM, 512GB SSD, FH'
+2026-12-19 07:57:10.956 INFO  [ProductPageFlows] Product B0DB1SDB87: the page loaded (amazon.in/dp/B0DB1SDB87?th=1)
+2026-12-19 07:57:10.961 INFO  [ProductPageFlows] Product B0DB1SDB87: it is a product page (its title is there); reading it
+2026-12-19 07:57:10.983 INFO  [ProductPageFlows] Product B0DB1SDB87: buy box seller 'SUPREME-TRADES', offers' sellers []
+2026-12-19 07:57:12.994 INFO  [ProductPageFlows] Product 11 of 16: B0F29HNJL1 'Lenovo V15 G4 AMD Ryzen 5 7520U 15.6 inch FHD Laptop'
+2026-12-19 07:57:16.638 INFO  [ProductPageFlows] Product B0F29HNJL1: the page loaded (amazon.in/dp/B0F29HNJL1?th=1)
+2026-12-19 07:57:16.642 INFO  [ProductPageFlows] Product B0F29HNJL1: it is a product page (its title is there); reading it
+2026-12-19 07:57:16.662 INFO  [ProductPageFlows] Product B0F29HNJL1: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:57:21.881 INFO  [ProductPageFlows] Product B0F29HNJL1: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 07:57:21.882 INFO  [ProductPageFlows] Product B0F29HNJL1: buy box seller 'SellerNow', offers' sellers [SellerNow, GLOBAL WORLD DEALS, SUPREME-TRADES, PC LAPTOP WORLD, ONETIMEOFFER, RST Digital, ShopForBest]
+2026-12-19 07:57:23.894 INFO  [ProductPageFlows] Product 12 of 16: B0HM4SHBH3 'HP 14 (2026), AMD Athlon Dual Core Silver 10 - (8 GB DDR5/512 GB SSD/A'
+2026-12-19 07:57:27.703 INFO  [ProductPageFlows] Product B0HM4SHBH3: the page loaded (amazon.in/dp/B0HM4SHBH3)
+2026-12-19 07:57:27.708 INFO  [ProductPageFlows] Product B0HM4SHBH3: it is a product page (its title is there); reading it
+2026-12-19 07:57:27.726 INFO  [ProductPageFlows] Product B0HM4SHBH3: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:57:32.911 INFO  [ProductPageFlows] Product B0HM4SHBH3: the offers panel lists 7 offer(s) from 5 seller(s)
+2026-12-19 07:57:32.911 INFO  [ProductPageFlows] Product B0HM4SHBH3: buy box seller 'AI-VERSE RETAIL', offers' sellers [AI-VERSE RETAIL, SUPREME-TRADES, ByteWave Systems, Electronics Deals India, TechZOne]
+2026-12-19 07:57:34.931 INFO  [ProductPageFlows] Product 13 of 16: B0G8YPTR6F 'acer Aspire 3, Intel Core Celeron N4500, 12GB LPDDR4X RAM, 256GB SSD, '
+2026-12-19 07:57:38.488 INFO  [ProductPageFlows] Product B0G8YPTR6F: the page loaded (amazon.in/dp/B0G8YPTR6F?th=1)
+2026-12-19 07:57:38.492 INFO  [ProductPageFlows] Product B0G8YPTR6F: it is a product page (its title is there); reading it
+2026-12-19 07:57:38.514 INFO  [ProductPageFlows] Product B0G8YPTR6F: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:57:43.730 INFO  [ProductPageFlows] Product B0G8YPTR6F: the offers panel lists 11 offer(s) from 10 seller(s)
+2026-12-19 07:57:43.730 INFO  [ProductPageFlows] Product B0G8YPTR6F: buy box seller 'GIFDHAMAKA', offers' sellers [GIFDHAMAKA, Amazeo My Pride, GreatIndianFestival, PC LAPTOP WORLD, SUPREME-TRADES, SellerNow, SALEFESTIVAL, AI-VERSE RETAIL, TradeZoneIndia©, Laptop Market]
+2026-12-19 07:57:45.742 INFO  [ProductPageFlows] Product 14 of 16: B0GHSYD43X 'HP Professional 15 (2026), Intel (i3 14th Gen) Core 3 100U - (8 GB DDR'
+2026-12-19 07:57:49.494 INFO  [ProductPageFlows] Product B0GHSYD43X: the page loaded (amazon.in/dp/B0GHSYD43X)
+2026-12-19 07:57:49.510 INFO  [ProductPageFlows] Product B0GHSYD43X: it is a product page (its title is there); reading it
+2026-12-19 07:57:49.566 INFO  [ProductPageFlows] Product B0GHSYD43X: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:57:54.815 INFO  [ProductPageFlows] Product B0GHSYD43X: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-19 07:57:54.815 INFO  [ProductPageFlows] Product B0GHSYD43X: buy box seller 'ByteWave Systems', offers' sellers [ByteWave Systems, SUPREME-TRADES, HI TECH COMPUSYSTEMS, FESTIVE BAWAAL, INDIA DEAL EXPRESS]
+2026-12-19 07:57:56.828 INFO  [ProductPageFlows] Product 15 of 16: B0HDCGBMFQ 'Acer Aspire 3 Laptop A325-42 | 15.6" (39.6 cm) FHD IPS Display | AMD R'
+2026-12-19 07:58:00.483 INFO  [ProductPageFlows] Product B0HDCGBMFQ: the page loaded (amazon.in/dp/B0HDCGBMFQ)
+2026-12-19 07:58:00.487 INFO  [ProductPageFlows] Product B0HDCGBMFQ: it is a product page (its title is there); reading it
+2026-12-19 07:58:00.506 INFO  [ProductPageFlows] Product B0HDCGBMFQ: buy box seller 'SUPREME-TRADES', offers' sellers []
+2026-12-19 07:58:02.515 INFO  [ProductPageFlows] Product 16 of 16: B0HJWM7BHK 'Acer Aspire One (2026), AMD Ryzen 5-3500U, 8GB DDR4 RAM/ 512GB SSD, 39'
+2026-12-19 07:58:06.450 INFO  [ProductPageFlows] Product B0HJWM7BHK: the page loaded (amazon.in/dp/B0HJWM7BHK?th=1)
+2026-12-19 07:58:06.455 INFO  [ProductPageFlows] Product B0HJWM7BHK: it is a product page (its title is there); reading it
+2026-12-19 07:58:06.477 INFO  [ProductPageFlows] Product B0HJWM7BHK: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:58:11.699 INFO  [ProductPageFlows] Product B0HJWM7BHK: the offers panel lists 7 offer(s) from 5 seller(s)
+2026-12-19 07:58:11.699 INFO  [ProductPageFlows] Product B0HJWM7BHK: buy box seller '365 IT HUB', offers' sellers [365 IT HUB, GreatIndianFestival, SALEFESTIVAL, SUPREME-TRADES, AI-VERSE RETAIL]
+2026-12-19 07:58:13.712 INFO  [CardChecks] CHECK Laptop Seller 'SUPREME-TRADES': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 07:58:13.713 INFO  [CardChecks] CHECK Laptop Seller 'SUPREME-TRADES': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-19 07:58:13.714 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 07:58:13.714 INFO  [ProductPageFlows] Product 1 of 16: B0G7YY5JV5 'HP 15 255R G10, AMD Ryzen 5 7535U Hexa Core (6 Core, 12 Threads, 2.9 t'
+2026-12-19 07:58:17.391 INFO  [ProductPageFlows] Product B0G7YY5JV5: the page loaded (amazon.in/dp/B0G7YY5JV5)
+2026-12-19 07:58:17.396 INFO  [ProductPageFlows] Product B0G7YY5JV5: it is a product page (its title is there); reading it
+2026-12-19 07:58:17.415 INFO  [ProductPageFlows] Product B0G7YY5JV5: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:58:22.615 INFO  [ProductPageFlows] Product B0G7YY5JV5: the offers panel lists 7 offer(s) from 6 seller(s)
+2026-12-19 07:58:22.615 INFO  [ProductPageFlows] Product B0G7YY5JV5: buy box seller 'ByteWave Systems', offers' sellers [ByteWave Systems, ONETIMEOFFER, FESTIVE BAWAAL, SUPREME-TRADES, INDIA DEAL EXPRESS, TechZOne]
+2026-12-19 07:58:24.634 INFO  [ProductPageFlows] Product 2 of 16: B0D3HG5CMG 'HP 15, AMD Ryzen 3 7320U, 8GB LPDDR4, 512GB SSD, 15.6" FHD Display, Wi'
+2026-12-19 07:58:28.433 INFO  [ProductPageFlows] Product B0D3HG5CMG: the page loaded (amazon.in/dp/B0D3HG5CMG?th=1)
+2026-12-19 07:58:28.437 INFO  [ProductPageFlows] Product B0D3HG5CMG: it is a product page (its title is there); reading it
+2026-12-19 07:58:28.456 INFO  [ProductPageFlows] Product B0D3HG5CMG: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:58:33.676 INFO  [ProductPageFlows] Product B0D3HG5CMG: the offers panel lists 6 offer(s) from 4 seller(s)
+2026-12-19 07:58:33.676 INFO  [ProductPageFlows] Product B0D3HG5CMG: buy box seller 'TechZOne', offers' sellers [TechZOne, LOWEST PRICE SHOP, ONETIMEOFFER, CloudNine India]
+2026-12-19 07:58:35.687 INFO  [ProductPageFlows] Product 3 of 16: B0HLSYTPR9 'HP 15 (2026), AMD Ryzen 5 Hexa Core 7535U - (8 GB DDR5/512 GB SSD/Rade'
+2026-12-19 07:58:39.215 INFO  [ProductPageFlows] Product B0HLSYTPR9: the page loaded (amazon.in/dp/B0HLSYTPR9)
+2026-12-19 07:58:39.219 INFO  [ProductPageFlows] Product B0HLSYTPR9: it is a product page (its title is there); reading it
+2026-12-19 07:58:39.238 INFO  [ProductPageFlows] Product B0HLSYTPR9: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:58:44.481 INFO  [ProductPageFlows] Product B0HLSYTPR9: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-19 07:58:44.481 INFO  [ProductPageFlows] Product B0HLSYTPR9: buy box seller 'AI-VERSE RETAIL', offers' sellers [AI-VERSE RETAIL, ByteWave Systems, INDIA DEAL EXPRESS, SUPREME-TRADES, ONETIMEOFFER]
+2026-12-19 07:58:46.494 INFO  [ProductPageFlows] Product 4 of 16: B0FPGC76SD 'HP Victus, AMD Ryzen 7 7445HS, 6GB RTX 3050, 16GB DDR5(Upgradeable) 51'
+2026-12-19 07:58:50.284 INFO  [ProductPageFlows] Product B0FPGC76SD: the page loaded (amazon.in/dp/B0FPGC76SD)
+2026-12-19 07:58:50.288 INFO  [ProductPageFlows] Product B0FPGC76SD: it is a product page (its title is there); reading it
+2026-12-19 07:58:50.305 INFO  [ProductPageFlows] Product B0FPGC76SD: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:58:55.492 INFO  [ProductPageFlows] Product B0FPGC76SD: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 07:58:55.492 INFO  [ProductPageFlows] Product B0FPGC76SD: buy box seller 'CloudNine India', offers' sellers [CloudNine India, SALEFESTIVAL, ONETIMEOFFER, -MGearGlide, Jotishree, GLOBAL WORLD DEALS, TradeZoneIndia©]
+2026-12-19 07:58:57.505 INFO  [ProductPageFlows] Product 5 of 16: B0D2642MBF 'HP 15, (i3 14th Gen) Intel Core 3 100U (8GB DDR5, 512GB SSD), Win11, M'
+2026-12-19 07:59:01.287 INFO  [ProductPageFlows] Product B0D2642MBF: the page loaded (amazon.in/dp/B0D2642MBF)
+2026-12-19 07:59:01.292 INFO  [ProductPageFlows] Product B0D2642MBF: it is a product page (its title is there); reading it
+2026-12-19 07:59:01.310 INFO  [ProductPageFlows] Product B0D2642MBF: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:59:06.512 INFO  [ProductPageFlows] Product B0D2642MBF: the offers panel lists 9 offer(s) from 7 seller(s)
+2026-12-19 07:59:06.512 INFO  [ProductPageFlows] Product B0D2642MBF: buy box seller 'TechZOne', offers' sellers [TechZOne, CyberFusion Systems, LOWEST PRICE SHOP, THE NEO OVERCLOCKER, ARSU & CO, ONETIMEOFFER, Display world]
+2026-12-19 07:59:08.523 INFO  [ProductPageFlows] Product 6 of 16: B0F29HNJL1 'Lenovo V15 G4 AMD Ryzen 5 7520U 15.6 inch FHD Laptop'
+2026-12-19 07:59:12.309 INFO  [ProductPageFlows] Product B0F29HNJL1: the page loaded (amazon.in/dp/B0F29HNJL1)
+2026-12-19 07:59:12.313 INFO  [ProductPageFlows] Product B0F29HNJL1: it is a product page (its title is there); reading it
+2026-12-19 07:59:12.332 INFO  [ProductPageFlows] Product B0F29HNJL1: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:59:17.586 INFO  [ProductPageFlows] Product B0F29HNJL1: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 07:59:17.586 INFO  [ProductPageFlows] Product B0F29HNJL1: buy box seller 'SellerNow', offers' sellers [SellerNow, GLOBAL WORLD DEALS, SUPREME-TRADES, PC LAPTOP WORLD, ONETIMEOFFER, RST Digital, ShopForBest]
+2026-12-19 07:59:19.598 INFO  [ProductPageFlows] Product 7 of 16: B0F79G1XW6 'HP Victus, 13th Gen Intel Core i5-13420H, RTX 4050-6GB, 16GB DDR4, 512'
+2026-12-19 07:59:23.396 INFO  [ProductPageFlows] Product B0F79G1XW6: the page loaded (amazon.in/dp/B0F79G1XW6?th=1)
+2026-12-19 07:59:23.401 INFO  [ProductPageFlows] Product B0F79G1XW6: it is a product page (its title is there); reading it
+2026-12-19 07:59:23.420 INFO  [ProductPageFlows] Product B0F79G1XW6: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:59:28.628 INFO  [ProductPageFlows] Product B0F79G1XW6: the offers panel lists 5 offer(s) from 4 seller(s)
+2026-12-19 07:59:28.628 INFO  [ProductPageFlows] Product B0F79G1XW6: buy box seller 'GLOBAL WORLD INFOS', offers' sellers [GLOBAL WORLD INFOS, AI-VERSE RETAIL, GLOBAL WORLD DEALS, ONETIMEOFFER]
+2026-12-19 07:59:30.639 INFO  [ProductPageFlows] Product 8 of 16: B0H6QFH4CS 'HP OmniBook 3 14 inch Laptop PC, FHD Display, 300 NIts, AMD Ryzen 3 30'
+2026-12-19 07:59:34.384 INFO  [ProductPageFlows] Product B0H6QFH4CS: the page loaded (amazon.in/dp/B0H6QFH4CS)
+2026-12-19 07:59:34.389 INFO  [ProductPageFlows] Product B0H6QFH4CS: it is a product page (its title is there); reading it
+2026-12-19 07:59:34.410 INFO  [ProductPageFlows] Product B0H6QFH4CS: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:59:39.592 INFO  [ProductPageFlows] Product B0H6QFH4CS: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 07:59:39.592 INFO  [ProductPageFlows] Product B0H6QFH4CS: buy box seller 'LOWEST PRICE SHOP', offers' sellers [LOWEST PRICE SHOP, NEXT AI_TECH©, ONETIMEOFFER]
+2026-12-19 07:59:41.603 INFO  [ProductPageFlows] Product 9 of 16: B0FDQKWW14 'Lenovo IdeaPad Slim 3 Ryzen 3 15.6" (39.6cm) FHD Thin and Light Laptop'
+2026-12-19 07:59:45.526 INFO  [ProductPageFlows] Product B0FDQKWW14: the page loaded (amazon.in/dp/B0FDQKWW14?th=1)
+2026-12-19 07:59:45.537 INFO  [ProductPageFlows] Product B0FDQKWW14: it is a product page (its title is there); reading it
+2026-12-19 07:59:45.561 INFO  [ProductPageFlows] Product B0FDQKWW14: buy box seller 'ONETIMEOFFER', offers' sellers []
+2026-12-19 07:59:47.573 INFO  [ProductPageFlows] Product 10 of 16: B0H8NXNGWS 'ASUS Vivobook 15 (2026),Intel Core 5 120U,(i5-14th Gen),FingerPrint Se'
+2026-12-19 07:59:51.438 INFO  [ProductPageFlows] Product B0H8NXNGWS: the page loaded (amazon.in/dp/B0H8NXNGWS)
+2026-12-19 07:59:51.452 INFO  [ProductPageFlows] Product B0H8NXNGWS: it is a product page (its title is there); reading it
+2026-12-19 07:59:51.496 INFO  [ProductPageFlows] Product B0H8NXNGWS: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 07:59:56.742 INFO  [ProductPageFlows] Product B0H8NXNGWS: the offers panel lists 10 offer(s) from 8 seller(s)
+2026-12-19 07:59:56.742 INFO  [ProductPageFlows] Product B0H8NXNGWS: buy box seller 'GIFDHAMAKA', offers' sellers [GIFDHAMAKA, ONETIMEOFFER, FuturetechSolutions, Amazeo My Pride, S S RETAIL SOLUTION, Computer Niche INC, MI LAPTOP STORE, SALEFESTIVAL]
+2026-12-19 07:59:58.753 INFO  [ProductPageFlows] Product 11 of 16: B0HGS2BS9C 'HP 15 (2026), AMD Ryzen 5 Hexa Core 7535U - (8 GB DDR5/512 GB SSD/Rade'
+2026-12-19 08:00:02.436 INFO  [ProductPageFlows] Product B0HGS2BS9C: the page loaded (amazon.in/dp/B0HGS2BS9C)
+2026-12-19 08:00:02.440 INFO  [ProductPageFlows] Product B0HGS2BS9C: it is a product page (its title is there); reading it
+2026-12-19 08:00:02.460 INFO  [ProductPageFlows] Product B0HGS2BS9C: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:00:07.720 INFO  [ProductPageFlows] Product B0HGS2BS9C: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-19 08:00:07.720 INFO  [ProductPageFlows] Product B0HGS2BS9C: buy box seller 'ByteWave Systems', offers' sellers [ByteWave Systems, AI-VERSE RETAIL, SUPREME-TRADES, INDIA DEAL EXPRESS, ONETIMEOFFER]
+2026-12-19 08:00:09.740 INFO  [ProductPageFlows] Product 12 of 16: B09BB8DQKN 'ASUS Vivobook 15 (2026),Intel Core 3 100U (i3-14th Gen), Intel iGPU, 8'
+2026-12-19 08:00:13.718 INFO  [ProductPageFlows] Product B09BB8DQKN: the page loaded (amazon.in/dp/B09BB8DQKN?th=1)
+2026-12-19 08:00:13.724 INFO  [ProductPageFlows] Product B09BB8DQKN: it is a product page (its title is there); reading it
+2026-12-19 08:00:13.745 INFO  [ProductPageFlows] Product B09BB8DQKN: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:00:21.559 INFO  [ProductPageFlows] Product B09BB8DQKN: the offers panel lists 16 offer(s) from 15 seller(s)
+2026-12-19 08:00:21.560 INFO  [ProductPageFlows] Product B09BB8DQKN: buy box seller 'GLOBAL WORLD INFOS', offers' sellers [GLOBAL WORLD INFOS, seller_hub, Amazeo My Pride, Display world, AI-VERSE RETAIL, TMDISTRIBUTION, GIFDHAMAKA, New_Tech_Solution, S S RETAIL SOLUTION, SALEFESTIVAL, CLICK.INDIA, MI LAPTOP STORE, ONETIMEOFFER, Gamingicons, ASTROLEAP ENTERPRISE (OPC) PRIVATE LIMITED]
+2026-12-19 08:00:23.578 INFO  [ProductPageFlows] Product 13 of 16: B0FTF8B2SR 'HP Victus, 14th Gen Intel Core i5-14450HX, 6GB RTX 3050, 24GB DDR5, 51'
+2026-12-19 08:00:27.437 INFO  [ProductPageFlows] Product B0FTF8B2SR: the page loaded (amazon.in/dp/B0FTF8B2SR)
+2026-12-19 08:00:27.443 INFO  [ProductPageFlows] Product B0FTF8B2SR: it is a product page (its title is there); reading it
+2026-12-19 08:00:27.463 INFO  [ProductPageFlows] Product B0FTF8B2SR: buy box seller 'ONETIMEOFFER', offers' sellers []
+2026-12-19 08:00:29.473 INFO  [ProductPageFlows] Product 14 of 16: B0HHS5T6F6 'HP 15, Intel Core Ultra 5 125H (24GB DDR5, 1TB SSD) FHD, IPS, 15.6''/3'
+2026-12-19 08:00:33.287 INFO  [ProductPageFlows] Product B0HHS5T6F6: the page loaded (amazon.in/dp/B0HHS5T6F6?th=1)
+2026-12-19 08:00:33.293 INFO  [ProductPageFlows] Product B0HHS5T6F6: it is a product page (its title is there); reading it
+2026-12-19 08:00:33.313 INFO  [ProductPageFlows] Product B0HHS5T6F6: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:00:38.543 INFO  [ProductPageFlows] Product B0HHS5T6F6: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 08:00:38.543 INFO  [ProductPageFlows] Product B0HHS5T6F6: buy box seller 'LOWEST PRICE SHOP', offers' sellers [LOWEST PRICE SHOP, ONETIMEOFFER, AI-VERSE RETAIL]
+2026-12-19 08:00:40.555 INFO  [ProductPageFlows] Product 15 of 16: B0CJBL2QWY 'HP 15s, 12th Gen Intel Core i3-1215U (8GB DDR4, 512GB SSD) Anti-Glare,'
+2026-12-19 08:00:44.508 INFO  [ProductPageFlows] Product B0CJBL2QWY: the page loaded (amazon.in/dp/B0CJBL2QWY?th=1)
+2026-12-19 08:00:44.518 INFO  [ProductPageFlows] Product B0CJBL2QWY: it is a product page (its title is there); reading it
+2026-12-19 08:00:44.543 INFO  [ProductPageFlows] Product B0CJBL2QWY: buy box seller 'ONETIMEOFFER', offers' sellers []
+2026-12-19 08:00:46.561 INFO  [ProductPageFlows] Product 16 of 16: B0F3P3QM3V 'HP Victus, 13th Gen Intel Core i5-13420H, RTX 4050-6GB, 16GB DDR4, 512'
+2026-12-19 08:00:50.188 INFO  [ProductPageFlows] Product B0F3P3QM3V: the page loaded (amazon.in/dp/B0F3P3QM3V)
+2026-12-19 08:00:50.192 INFO  [ProductPageFlows] Product B0F3P3QM3V: it is a product page (its title is there); reading it
+2026-12-19 08:00:50.209 INFO  [ProductPageFlows] Product B0F3P3QM3V: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:00:55.373 INFO  [ProductPageFlows] Product B0F3P3QM3V: the offers panel lists 6 offer(s) from 4 seller(s)
+2026-12-19 08:00:55.373 INFO  [ProductPageFlows] Product B0F3P3QM3V: buy box seller 'seller_hub', offers' sellers [seller_hub, ONETIMEOFFER, AI-VERSE RETAIL, GLOBAL WORLD DEALS]
+2026-12-19 08:00:57.386 INFO  [CardChecks] CHECK Laptop Seller 'ONETIMEOFFER': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 08:00:57.386 INFO  [CardChecks] CHECK Laptop Seller 'ONETIMEOFFER': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-19 08:00:57.387 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-19 08:00:57.387 INFO  [ProductPageFlows] Product 1 of 16: B0H6XWSDYH 'Lenovo V14, Intel Core i3-1315U, 8GB RAM, 512GB SSD, FHD 14” (35.56cm)'
+2026-12-19 08:01:01.026 INFO  [ProductPageFlows] Product B0H6XWSDYH: the page loaded (amazon.in/dp/B0H6XWSDYH)
+2026-12-19 08:01:01.030 INFO  [ProductPageFlows] Product B0H6XWSDYH: it is a product page (its title is there); reading it
+2026-12-19 08:01:01.049 INFO  [ProductPageFlows] Product B0H6XWSDYH: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:01:06.226 INFO  [ProductPageFlows] Product B0H6XWSDYH: the offers panel lists 7 offer(s) from 6 seller(s)
+2026-12-19 08:01:06.227 INFO  [ProductPageFlows] Product B0H6XWSDYH: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, tech junction, seller_hub, Topsellerdeals, SellerNow, SUPREME-TRADES]
+2026-12-19 08:01:08.246 INFO  [ProductPageFlows] Product 2 of 16: B0H93N32MW 'Lenovo V14 Slim Laptop 35.56 cm Powerful 13th Gen Intel Core i5-13420H'
+2026-12-19 08:01:11.846 INFO  [ProductPageFlows] Product B0H93N32MW: the page loaded (amazon.in/dp/B0H93N32MW)
+2026-12-19 08:01:11.850 INFO  [ProductPageFlows] Product B0H93N32MW: it is a product page (its title is there); reading it
+2026-12-19 08:01:11.870 INFO  [ProductPageFlows] Product B0H93N32MW: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:01:17.073 INFO  [ProductPageFlows] Product B0H93N32MW: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 08:01:17.073 INFO  [ProductPageFlows] Product B0H93N32MW: buy box seller 'SUPREME-TRADES', offers' sellers [SUPREME-TRADES, tech junction, ByteWave Systems, INDIA DEAL EXPRESS, PC LAPTOP WORLD, RST Digital, SellerNow]
+2026-12-19 08:01:19.083 INFO  [ProductPageFlows] Product 3 of 16: B0H7HSNRK9 'Lenovo IdeaPad Slim 3 Ryzen 3 30 15.6" (39.6cm) FHD Thin and Light Lap'
+2026-12-19 08:01:22.820 INFO  [ProductPageFlows] Product B0H7HSNRK9: the page loaded (amazon.in/dp/B0H7HSNRK9)
+2026-12-19 08:01:22.824 INFO  [ProductPageFlows] Product B0H7HSNRK9: it is a product page (its title is there); reading it
+2026-12-19 08:01:22.841 INFO  [ProductPageFlows] Product B0H7HSNRK9: buy box seller 'tech junction', offers' sellers []
+2026-12-19 08:01:24.850 INFO  [ProductPageFlows] Product 4 of 16: B0CD4BQ4SF 'Lenovo Ideapad Slim 3, AMD Ryzen 5 7520U, 16GB, 512GB SSD, FHD Thin an'
+2026-12-19 08:01:28.638 INFO  [ProductPageFlows] Product B0CD4BQ4SF: the page loaded (amazon.in/dp/B0CD4BQ4SF?th=1)
+2026-12-19 08:01:28.643 INFO  [ProductPageFlows] Product B0CD4BQ4SF: it is a product page (its title is there); reading it
+2026-12-19 08:01:28.663 INFO  [ProductPageFlows] Product B0CD4BQ4SF: buy box seller 'tech junction', offers' sellers []
+2026-12-19 08:01:30.674 INFO  [ProductPageFlows] Product 5 of 16: B0HJRVCDGZ 'Lenovo 15 (2026), Intel Core i7 13th Gen 13620H - (32 GB DDR5/512 GB S'
+2026-12-19 08:01:34.223 INFO  [ProductPageFlows] Product B0HJRVCDGZ: the page loaded (amazon.in/dp/B0HJRVCDGZ)
+2026-12-19 08:01:34.227 INFO  [ProductPageFlows] Product B0HJRVCDGZ: it is a product page (its title is there); reading it
+2026-12-19 08:01:34.244 INFO  [ProductPageFlows] Product B0HJRVCDGZ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:01:39.369 INFO  [ProductPageFlows] Product B0HJRVCDGZ: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 08:01:39.369 INFO  [ProductPageFlows] Product B0HJRVCDGZ: buy box seller 'TechZOne', offers' sellers [TechZOne, tech junction, SellerNow]
+2026-12-19 08:01:41.379 INFO  [ProductPageFlows] Product 6 of 16: B0G48KV4YP 'Lenovo IdeaPad Slim 3 13th Gen Core i7-13620H 15.3" (38.8cm) WUXGA IPS'
+2026-12-19 08:01:45.188 INFO  [ProductPageFlows] Product B0G48KV4YP: the page loaded (amazon.in/dp/B0G48KV4YP)
+2026-12-19 08:01:45.193 INFO  [ProductPageFlows] Product B0G48KV4YP: it is a product page (its title is there); reading it
+2026-12-19 08:01:45.218 INFO  [ProductPageFlows] Product B0G48KV4YP: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:01:50.421 INFO  [ProductPageFlows] Product B0G48KV4YP: the offers panel lists 6 offer(s) from 5 seller(s)
+2026-12-19 08:01:50.421 INFO  [ProductPageFlows] Product B0G48KV4YP: buy box seller 'TechZOne', offers' sellers [TechZOne, SUPREME-TRADES, CyberFusion Systems, tech junction, PC LAPTOP WORLD]
+2026-12-19 08:01:52.432 INFO  [ProductPageFlows] Product 7 of 16: B0FKNPGFN8 'Dell 15 (Previously Inspiron) Laptop, 14th Gen Intel Core i3/Core 3 10'
+2026-12-19 08:01:56.205 INFO  [ProductPageFlows] Product B0FKNPGFN8: the page loaded (amazon.in/dp/B0FKNPGFN8)
+2026-12-19 08:01:56.212 INFO  [ProductPageFlows] Product B0FKNPGFN8: it is a product page (its title is there); reading it
+2026-12-19 08:01:56.239 INFO  [ProductPageFlows] Product B0FKNPGFN8: buy box seller 'tech junction', offers' sellers []
+2026-12-19 08:01:58.252 INFO  [ProductPageFlows] Product 8 of 16: B0H7HHBFTJ 'Lenovo IdeaPad Slim 3 13th Gen Intel Core i5-13420H 15.3 inch (38.8cm)'
+2026-12-19 08:02:02.308 INFO  [ProductPageFlows] Product B0H7HHBFTJ: the page loaded (amazon.in/dp/B0H7HHBFTJ)
+2026-12-19 08:02:02.313 INFO  [ProductPageFlows] Product B0H7HHBFTJ: it is a product page (its title is there); reading it
+2026-12-19 08:02:02.331 INFO  [ProductPageFlows] Product B0H7HHBFTJ: buy box seller 'tech junction', offers' sellers []
+2026-12-19 08:02:04.340 INFO  [ProductPageFlows] Product 9 of 16: B0GSVP6MWV 'Lenovo IdeaPad Slim 3 Smartchoice 13th Gen, Core i7-13620H, 16GB RAM, '
+2026-12-19 08:02:08.234 INFO  [ProductPageFlows] Product B0GSVP6MWV: the page loaded (amazon.in/dp/B0GSVP6MWV?th=1)
+2026-12-19 08:02:08.240 INFO  [ProductPageFlows] Product B0GSVP6MWV: it is a product page (its title is there); reading it
+2026-12-19 08:02:08.263 INFO  [ProductPageFlows] Product B0GSVP6MWV: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:02:13.618 INFO  [ProductPageFlows] Product B0GSVP6MWV: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 08:02:13.618 INFO  [ProductPageFlows] Product B0GSVP6MWV: buy box seller 'Clicktech Retail Private Ltd', offers' sellers [Clicktech Retail Private Ltd, CloudNine India, PC LAPTOP WORLD, SUPREME-TRADES, Laptop Market, tech junction, RST Digital]
+2026-12-19 08:02:15.630 INFO  [ProductPageFlows] Product 10 of 16: B0C69Z4TKW 'Lenovo V15 AMD Ryzen 3 7320U 15.6" (39.62cm) FHD 250 Nits Antiglare Th'
+2026-12-19 08:02:19.573 INFO  [ProductPageFlows] Product B0C69Z4TKW: the page loaded (amazon.in/dp/B0C69Z4TKW)
+2026-12-19 08:02:19.577 INFO  [ProductPageFlows] Product B0C69Z4TKW: it is a product page (its title is there); reading it
+2026-12-19 08:02:19.598 INFO  [ProductPageFlows] Product B0C69Z4TKW: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:02:24.822 INFO  [ProductPageFlows] Product B0C69Z4TKW: the offers panel lists 5 offer(s) from 4 seller(s)
+2026-12-19 08:02:24.822 INFO  [ProductPageFlows] Product B0C69Z4TKW: buy box seller 'SellerNow', offers' sellers [SellerNow, PC LAPTOP WORLD, INDIA DEAL EXPRESS, tech junction]
+2026-12-19 08:02:26.833 INFO  [ProductPageFlows] Product 11 of 16: B0CP2KRYLM 'Lenovo IdeaPad Slim 1, AMD Ryzen 5 5500U, 16GB RAM, 512GB SSD, HD, 15.'
+2026-12-19 08:02:30.953 INFO  [ProductPageFlows] Product B0CP2KRYLM: the page loaded (amazon.in/dp/B0CP2KRYLM?th=1)
+2026-12-19 08:02:30.961 INFO  [ProductPageFlows] Product B0CP2KRYLM: it is a product page (its title is there); reading it
+2026-12-19 08:02:30.985 INFO  [ProductPageFlows] Product B0CP2KRYLM: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:02:36.204 INFO  [ProductPageFlows] Product B0CP2KRYLM: the offers panel lists 5 offer(s) from 4 seller(s)
+2026-12-19 08:02:36.204 INFO  [ProductPageFlows] Product B0CP2KRYLM: buy box seller 'SUPREME-TRADES', offers' sellers [SUPREME-TRADES, tech junction, GLOBAL WORLD DEALS, RST Digital]
+2026-12-19 08:02:38.216 INFO  [ProductPageFlows] Product 12 of 16: B0FLDRQKVQ 'Lenovo LOQ, Intel Core i7 13th Gen 13700HX, NVIDIA RTX 5060 8GB, 16GB '
+2026-12-19 08:02:41.864 INFO  [ProductPageFlows] Product B0FLDRQKVQ: the page loaded (amazon.in/dp/B0FLDRQKVQ?th=1)
+2026-12-19 08:02:41.869 INFO  [ProductPageFlows] Product B0FLDRQKVQ: it is a product page (its title is there); reading it
+2026-12-19 08:02:41.889 INFO  [ProductPageFlows] Product B0FLDRQKVQ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:02:47.152 INFO  [ProductPageFlows] Product B0FLDRQKVQ: the offers panel lists 8 offer(s) from 7 seller(s)
+2026-12-19 08:02:47.152 INFO  [ProductPageFlows] Product B0FLDRQKVQ: buy box seller 'GLOBAL WORLD DEALS', offers' sellers [GLOBAL WORLD DEALS, CyberFusion Systems, tech junction, AI-VERSE RETAIL, ShopForBest, RST Digital, PC LAPTOP WORLD]
+2026-12-19 08:02:49.163 INFO  [ProductPageFlows] Product 13 of 16: B0DZJ262NX 'Lenovo ThinkBook 16, AMD Ryzen 5 7535HS, 16GB RAM, 512GB SSD, WUXGA IP'
+2026-12-19 08:02:53.069 INFO  [ProductPageFlows] Product B0DZJ262NX: the page loaded (amazon.in/dp/B0DZJ262NX?th=1)
+2026-12-19 08:02:53.075 INFO  [ProductPageFlows] Product B0DZJ262NX: it is a product page (its title is there); reading it
+2026-12-19 08:02:53.101 INFO  [ProductPageFlows] Product B0DZJ262NX: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:02:58.368 INFO  [ProductPageFlows] Product B0DZJ262NX: the offers panel lists 4 offer(s) from 3 seller(s)
+2026-12-19 08:02:58.368 INFO  [ProductPageFlows] Product B0DZJ262NX: buy box seller 'CyberFusion Systems', offers' sellers [RST Digital, CyberFusion Systems, tech junction]
+2026-12-19 08:03:00.378 INFO  [ProductPageFlows] Product 14 of 16: B0D83G8R99 'Dell Inspiron 15 3535, Windows 11 Home AMD Ryzen 5 7520U, 8GB RAM, 512'
+2026-12-19 08:03:03.895 INFO  [ProductPageFlows] Product B0D83G8R99: the page loaded (amazon.in/dp/B0D83G8R99?th=1)
+2026-12-19 08:03:03.901 INFO  [ProductPageFlows] Product B0D83G8R99: it is a product page (its title is there); reading it
+2026-12-19 08:03:03.922 INFO  [ProductPageFlows] Product B0D83G8R99: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:03:09.133 INFO  [ProductPageFlows] Product B0D83G8R99: the offers panel lists 10 offer(s) from 9 seller(s)
+2026-12-19 08:03:09.133 INFO  [ProductPageFlows] Product B0D83G8R99: buy box seller 'Electronics Deals India', offers' sellers [Electronics Deals India, GLOBAL WORLD INFOS, AI-VERSE RETAIL, Laptop Hub.., NEWDIGITALSTORE, RST Digital, INDIA DEAL EXPRESS, tech junction, ByteWave Systems]
+2026-12-19 08:03:11.147 INFO  [ProductPageFlows] Product 15 of 16: B0G3B47HZF 'Lenovo LOQ 13th Gen Intel Core i7-13650HX 15.6" (39.6cm) 144Hz 300Nits'
+2026-12-19 08:03:14.855 INFO  [ProductPageFlows] Product B0G3B47HZF: the page loaded (amazon.in/dp/B0G3B47HZF?th=1)
+2026-12-19 08:03:14.860 INFO  [ProductPageFlows] Product B0G3B47HZF: it is a product page (its title is there); reading it
+2026-12-19 08:03:14.884 INFO  [ProductPageFlows] Product B0G3B47HZF: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:03:20.085 INFO  [ProductPageFlows] Product B0G3B47HZF: the offers panel lists 7 offer(s) from 5 seller(s)
+2026-12-19 08:03:20.085 INFO  [ProductPageFlows] Product B0G3B47HZF: buy box seller 'PC LAPTOP WORLD', offers' sellers [PC LAPTOP WORLD, tech junction, GLOBAL WORLD DEALS, ONETIMEOFFER, ShopForBest]
+2026-12-19 08:03:22.097 INFO  [ProductPageFlows] Product 16 of 16: B0FC2TJX5N 'Dell 15 Laptop DC15250-15.6-inch FHD 120Hz Display, 13th Gen Intel Cor'
+2026-12-19 08:03:25.974 INFO  [ProductPageFlows] Product B0FC2TJX5N: the page loaded (amazon.in/dp/B0FC2TJX5N?th=1)
+2026-12-19 08:03:25.979 INFO  [ProductPageFlows] Product B0FC2TJX5N: it is a product page (its title is there); reading it
+2026-12-19 08:03:26.002 INFO  [ProductPageFlows] Product B0FC2TJX5N: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-19 08:03:31.221 INFO  [ProductPageFlows] Product B0FC2TJX5N: the offers panel lists 11 offer(s) from 9 seller(s)
+2026-12-19 08:03:31.221 INFO  [ProductPageFlows] Product B0FC2TJX5N: buy box seller 'TechZOne', offers' sellers [TechZOne, Laptop Market, GLOBAL WORLD DEALS, tech junction, TradeZoneIndia©, NEXT AI_TECH©, ShopForBest, RST Digital, AI-VERSE RETAIL]
+2026-12-19 08:03:33.235 INFO  [CardChecks] CHECK Laptop Seller 'tech junction': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-19 08:03:33.236 INFO  [CardChecks] CHECK Laptop Seller 'tech junction': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-19 08:03:33.238 INFO  [CardChecks] Saved what was read to collected/Laptop__Seller_pages.json
+2026-12-19 08:03:33.240 INFO  [Test] Finished 'Laptop: Seller filter, checked on the product pages': passed (expected passed) in 1125613 ms
