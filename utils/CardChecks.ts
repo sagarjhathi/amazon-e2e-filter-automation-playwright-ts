@@ -10,22 +10,30 @@ const log = Logger.for("CardChecks");
 // What tests/CardFilterChecks.spec.ts compares and reports. Nothing here opens a page: the flows read, this judges.
 //
 // The checks are strict by default: every judged item must fit. The share is a setting, not a number in the code. <KEY> is one of
-// BRANDS, CUSTOMER_REVIEWS, FREE_DELIVERY, DISCOUNT, PRICE, SELF_CHECK, CARD_RATING, PAY_ON_DELIVERY, TOP_BRAND.
+// BRANDS, CUSTOMER_REVIEWS, FREE_DELIVERY, DISCOUNT, PRICE, SELF_CHECK, CARD_RATING, PAY_ON_DELIVERY, TOP_BRAND, SELLER.
 //   CARD_THRESHOLD_<KEY>      share of the judged items that must fit, 0 to 1 (default 1: all of them)
 //   CARD_NO_VALUE_FAILS_<KEY> true: an item that shows nothing to judge counts as "does not fit", with the reason in its text.
 //                             Default true for PRICE, DISCOUNT and SELF_CHECK, false for the others
 //   CARD_NOTHING_JUDGED       "fail" (default) or "inconclusive": what a check does when not one item could be judged
 //   CARD_DISCOUNT_BUFFER      points a card's "NN% off" may be below the Discount option's level (default 0)
-// Also read here: PRODUCTS, BADGE_PRODUCTS, RATING_PRODUCTS (how many pages to open, see below).
+// Also read here: PRODUCTS, BADGE_PRODUCTS, RATING_PRODUCTS (how many pages to open: every card by default, or a number).
 
 
 // ---- Run settings (environment variables) ----
 
-export const SELLER_PRODUCTS: number = process.env.PRODUCTS ? Number(process.env.PRODUCTS) : 5; // product pages opened per Seller option
-export const BADGE_PRODUCTS: number = process.env.BADGE_PRODUCTS && process.env.BADGE_PRODUCTS !== "all" ? Number(process.env.BADGE_PRODUCTS) : Number.POSITIVE_INFINITY; // per Top Brands / Pay on Delivery
-export const RATING_PRODUCTS: number = process.env.RATING_PRODUCTS ? Number(process.env.RATING_PRODUCTS) : 8; // for the rating check
+// How many product pages a check opens. Default: every card on the listing (D46). A whole number from 1 up caps it (a small local run);
+// "all", an empty value or anything else means every card.
+export function pageLimit(value: string | undefined): number {
+	const text: string = (value ?? "").trim().toLowerCase();
+	const number: number = Number(text);
+	return text !== "" && Number.isInteger(number) && number >= 1 ? number : Number.POSITIVE_INFINITY;
+}
 
-export type CheckKey = "BRANDS" | "CUSTOMER_REVIEWS" | "FREE_DELIVERY" | "DISCOUNT" | "PRICE" | "SELF_CHECK" | "CARD_RATING" | "PAY_ON_DELIVERY" | "TOP_BRAND";
+export const SELLER_PRODUCTS: number = pageLimit(process.env.PRODUCTS); // product pages opened per Seller option
+export const BADGE_PRODUCTS: number = pageLimit(process.env.BADGE_PRODUCTS); // per Top Brands / Pay on Delivery
+export const RATING_PRODUCTS: number = pageLimit(process.env.RATING_PRODUCTS); // for the rating check
+
+export type CheckKey = "BRANDS" | "CUSTOMER_REVIEWS" | "FREE_DELIVERY" | "DISCOUNT" | "PRICE" | "SELF_CHECK" | "CARD_RATING" | "PAY_ON_DELIVERY" | "TOP_BRAND" | "SELLER";
 
 // A number from an environment variable; the default when it is not set or is not a number.
 const envNumber = (name: string, fallback: number): number => {
@@ -132,6 +140,10 @@ function highestOff(text: string): { percent: number; phrase: string } | null {
 	return best;
 }
 
+// The name an item carries in a check's message. For Customer Reviews it holds the card's rating, so a failure shows why (D46, B-43).
+export const cardItemName = (heading: string, card: Card): string =>
+	heading === "Customer Reviews" ? `${card.title.slice(0, 50)} (${card.rating || "no rating"})` : card.title.slice(0, 50);
+
 export const cardRules: { heading: string; description: string; key: CheckKey; rule: (option: string, card: Card) => Verdict }[] = [
 	{
 		// The brand (or an alias of it) is a whole word of the title.
@@ -207,7 +219,7 @@ export function badgeVerdict(product: BadgeFacts, option: string): Judged {
 export function sellerVerdict(product: SellerFacts, option: string): Judged {
 	const sold: boolean = (product.seller !== "" && sameSeller(product.seller, option)) || product.offerSellers.some((seller) => sameSeller(seller, option));
 	const noSeller: boolean = product.seller === "" && product.offerSellers.length === 0;
-	return { what: `${product.asin} (${option}, page shows '${product.seller}')`, verdict: product.problem !== "" || noSeller ? "no value" : sold ? "fits" : "does not fit" };
+	return { what: `${product.asin} (${option}, buy box '${product.seller}', offers [${product.offerSellers.join(", ")}])`, verdict: product.problem !== "" || noSeller ? "no value" : sold ? "fits" : "does not fit" };
 }
 
 // The rating on the card and on the product page: both print "N out of 5 stars", and a difference of one tenth is rounding.
@@ -316,10 +328,10 @@ export function saveCollected(searchTerm: string, name: string, data: unknown): 
 	log.info(`Saved what was read to ${file}`);
 }
 
-// The Seller test does not fail, so its result goes to the log: per option how many products are sold by that seller, and which are not.
+// The result of the Seller test goes to the log too: per option how many products are sold by that seller, and which are not.
 export function logSellerResult(label: string, option: string, judged: Judged[]): void {
 	const count = (verdict: Verdict): number => judged.filter((item) => item.verdict === verdict).length;
-	log.info(`CHECK ${label} '${option}': ${count("fits")} of ${judged.length} product(s) sold by that seller, ${count("does not fit")} sold by another, ${count("no value")} unread or with no seller (reported, not failed)`);
+	log.info(`CHECK ${label} '${option}': ${count("fits")} of ${judged.length} product(s) sold by that seller, ${count("does not fit")} sold by another, ${count("no value")} unread or with no seller`);
 	const different: string[] = judged.filter((item) => item.verdict === "does not fit").map((item) => item.what);
 	if (different.length > 0) log.warn(`${label} '${option}': seller mismatch: ${different.join(" | ")}`);
 }

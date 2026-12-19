@@ -25,11 +25,13 @@ const runType: 'cron' | 'standard' =
 //   These are what a run uses when nothing overrides them in step 3.
 //
 //                        filter options   products per filter option   discount cards per option
-//     standard run       all              3                            30
-//     cron run           all              all                          30
+//     standard run       all              all                          all
+//     cron run           all              all                          all
+//   Since D46 both kinds of run cover everything the page shows; the kind of run is only a label in the log now.
+//   A small local run is still possible with FILTER_OPTIONS, PRODUCTS and DISCOUNT_CARDS (step 3).
 const DEFAULT_LIMITS: Record<'cron' | 'standard', { filterOptions: Limit; products: Limit; discountCards: Limit }> = {
-  standard: { filterOptions: 'all', products: 3, discountCards: 30 },
-  cron: { filterOptions: 'all', products: 'all', discountCards: 30 },
+  standard: { filterOptions: 'all', products: 'all', discountCards: 'all' },
+  cron: { filterOptions: 'all', products: 'all', discountCards: 'all' },
 };
 
 

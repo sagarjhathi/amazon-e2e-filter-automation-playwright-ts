@@ -3,7 +3,7 @@
 import { test, expect } from "@playwright/test";
 import { mrpOfMainOffer, type Card, type PriceBlock } from "../pages/ProductListingPage";
 import {
-	applyNoValuePolicy, cardRules, checkShare, deliveryAllowedParts, deliveryVerdict, indiaDay, priceVerdict, selfCheckVerdict, type Judged,
+	applyNoValuePolicy, cardItemName, cardRules, checkShare, deliveryAllowedParts, deliveryVerdict, indiaDay, pageLimit, priceVerdict, selfCheckVerdict, sellerVerdict, type Judged,
 } from "../utils/CardChecks";
 
 const card = (over: Partial<Card>): Card =>
@@ -249,5 +249,79 @@ test.describe("mrpOfMainOffer", () => {
 	test("a card with one offer and no blocks", () => {
 		expect(mrpOfMainOffer([normal("₹499"), struck("₹999")])).toBe("₹999");
 		expect(mrpOfMainOffer([])).toBe("");
+	});
+});
+
+// D46 (T1): every page limit defaults to every card; a number in the variable still caps it.
+test.describe("page limits", () => {
+	test("empty, \"all\" and junk mean every card", () => {
+		for (const value of [undefined, "", " ", "all", "ALL", "abc", "0", "-3", "2.5"]) {
+			expect(pageLimit(value), `value ${JSON.stringify(value)}`).toBe(Number.POSITIVE_INFINITY);
+		}
+	});
+
+	test("a whole number from 1 up caps the pages", () => {
+		expect(pageLimit("3")).toBe(3);
+		expect(pageLimit(" 10 ")).toBe(10);
+	});
+
+	// The main suite's limits are read when RunConfig is loaded, so it is loaded fresh with the variable set.
+	test("RunConfig: no variable uses every product, PRODUCTS=3 wins", () => {
+		const load = (products: string | undefined) => {
+			const before = process.env.PRODUCTS;
+			if (products === undefined) delete process.env.PRODUCTS; else process.env.PRODUCTS = products;
+			try {
+				delete require.cache[require.resolve("../utils/RunConfig")];
+				// eslint-disable-next-line @typescript-eslint/no-require-imports -- a fresh load is the point of this test
+				return (require("../utils/RunConfig") as { default: { productLimit: (n: number) => number; discountCardLimit: (n: number) => number } }).default;
+			} finally {
+				if (before === undefined) delete process.env.PRODUCTS; else process.env.PRODUCTS = before;
+			}
+		};
+		expect(load(undefined).productLimit(16)).toBe(16);
+		expect(load(undefined).discountCardLimit(40)).toBe(40);
+		expect(load("3").productLimit(16)).toBe(3);
+	});
+});
+
+// D46 (T4, B-43): the Customer Reviews message names the card's rating.
+test.describe("Customer Reviews message", () => {
+	test("a 3.9 card under 4 Stars & Up does not fit and its name shows 3.9", () => {
+		const low = card({ title: "Some Phone 128 GB", rating: "3.9 out of 5 stars" });
+		expect(rule("Customer Reviews")("4 Stars & Up", low)).toBe("does not fit");
+		expect(cardItemName("Customer Reviews", low)).toContain("3.9");
+	});
+
+	test("a 4.1 card fits, other filters keep the plain title", () => {
+		expect(rule("Customer Reviews")("4 Stars & Up", card({ rating: "4.1 out of 5 stars" }))).toBe("fits");
+		expect(cardItemName("Brands", card({ title: "Some Phone", rating: "4.1 out of 5 stars" }))).toBe("Some Phone");
+	});
+});
+
+// D46 (T3, B-10): one Seller product page that was read and shows another seller fails the option.
+test.describe("Seller strictness", () => {
+	const page = (seller: string, offerSellers: string[] = []) => ({ asin: "B0SELLER01", title: "t", problem: "", seller, offerSellers });
+
+	test("buy box or an offer names the seller: fits; a name with a different word: does not fit", () => {
+		expect(sellerVerdict(page("Dawntech Etel"), "Dawntech Etel").verdict).toBe("fits");
+		expect(sellerVerdict(page("Other Shop", ["Dawntech Etel"]), "Dawntech Etel").verdict).toBe("fits");
+		const wrong = sellerVerdict(page("Other Shop", ["Third Shop"]), "Dawntech Etel");
+		expect(wrong.verdict).toBe("does not fit");
+		expect(wrong.what).toContain("Other Shop");
+		expect(wrong.what).toContain("Third Shop");
+	});
+
+	test("a page that could not be read is not judged", () => {
+		expect(sellerVerdict({ ...page(""), problem: "page not read" }, "Dawntech Etel").verdict).toBe("no value");
+	});
+
+	// Must fail: one mismatch among readable pages (test.fail passes only if checkShare fails).
+	test("one mismatch fails the option", () => {
+		test.fail();
+		checkShare("unit seller one mismatch", [fit, fit, misfit], "SELLER");
+	});
+
+	test("all readable pages fit, an unreadable one is left out: passes", () => {
+		checkShare("unit seller all fit", [fit, fit, unknown], "SELLER");
 	});
 });
