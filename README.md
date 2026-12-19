@@ -296,7 +296,7 @@ Open the [landing page](https://sagarjhathi.github.io/amazon-e2e-filter-automati
 
 ## Code quality
 
-- **ESLint** (`typescript-eslint`) and **TypeScript** run in the first job of both workflows and locally with `npm run lint` and `npm run typecheck`. Folders that are not part of the project (`spike/`, `docs/`, the report folders) are ignored by the linter.
+- **ESLint** (`typescript-eslint`) and **TypeScript** run in the first job of both workflows and locally with `npm run lint` and `npm run typecheck`. Folders that are not part of the project (`docs/`, the report folders) are ignored by the linter.
 - `.gitattributes` keeps line endings consistent across Windows and Linux.
 - **TypeScript 7 note.** typescript-eslint cannot use TypeScript 7 yet, so `package.json` follows Microsoft's side-by-side setup: `typescript` is an alias for the TypeScript 6 compatibility package (used by ESLint), and `@typescript/native` provides TypeScript 7, which is what `tsc` runs.
 

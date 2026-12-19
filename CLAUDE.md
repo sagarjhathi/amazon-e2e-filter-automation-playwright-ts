@@ -129,7 +129,7 @@ Optional env vars: `SLOWMO` (ms pause per action), `PW_WORKERS`, `BROWSERS`, `IS
 | Verdict | `fits`, `does not fit` or `no value` for one item; `no value` is listed, not judged |
 | Threshold | share of judged items that must fit for a check to pass (`cardRules`) |
 | Alias | another name a brand carries in titles (iPhone for Apple), in `brandAliases` |
-| Shard | one of 4 parallel CI jobs (`--shard=N/4`) |
+| Shard | one of 4 parallel CI jobs; each runs the tests tagged `@shardN` (`--grep`), grouped by estimated run time in `utils/ShardGroups.ts` |
 | Blocked by Amazon | skip reason when a 503 or "Continue shopping" page stays after the reloads |
 | Collected | JSON written by `saveCollected` to `collected/` before any check |
 | CHECK line | a log line stating a result in numbers |
@@ -140,7 +140,7 @@ Optional env vars: `SLOWMO` (ms pause per action), `PW_WORKERS`, `BROWSERS`, `IS
 
 ## 9. Pointers
 
-- `docs/HANDOFF.md` (live state, short), `docs/STATUS.md` (counts, issues, backlog), `docs/LESSONS.md`, `docs/DECISIONS.md`, `docs/HISTORY.md` (archive, not read at start), `docs/README.md` (read order), `docs/archive/` (older notes).
+- `docs/HANDOFF.md` (live state, short), `docs/STATUS.md` (counts, issues, backlog), `docs/LESSONS.md`, `docs/DECISIONS.md`, `docs/HISTORY.md` (archive, not read at start), `docs/README.md` (read order).
 - Skills (`.claude/skills/`): `session-start`, `handoff`, `assess-ci-run`, `merge-readiness`, `port-to-java-prompt`.
 - Agents (`.claude/agents/`): `code-reviewer` (read-only), `test-runner` (safe checks; one named live test when approved).
 - Settings: `.claude/settings.json`.
