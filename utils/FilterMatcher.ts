@@ -70,12 +70,17 @@ function hasWord(text: string, filter: string): boolean {
 
 // One source only: the "Display Type" row of the spec table. The filter must be a whole word in it, with one exception (D44): IPS and LED
 // are kinds of LCD panel, and the row often says only "LCD", so the filter "ips" or "led" also matches a row that holds the word "lcd".
+// D49 adds the other sound direction: AMOLED is a kind of OLED, so the filter "oled" also matches a row that holds the word "amoled".
+// The reverse is not done: a row that says only "OLED" does not prove an active-matrix panel, so the filter "amoled" still needs its own word.
 // The title does not override the row, and the text is not searched as a fallback. A product with no such row is not judged ("unknown").
 const LCD_KINDS = ["ips", "led"];
 export function displayTypeMatch(filter: string, product: Product): MatchResult {
   const rowValue = findRowValue(product, ["display type"]);
   if (rowValue === "") return { status: "unknown", rowValue: "", source: "none" };
-  const fits = hasWord(rowValue, filter) || (LCD_KINDS.includes(filter.trim().toLowerCase()) && hasWord(rowValue, "lcd"));
+  const wanted = filter.trim().toLowerCase();
+  const fits = hasWord(rowValue, filter)
+    || (LCD_KINDS.includes(wanted) && hasWord(rowValue, "lcd"))
+    || (wanted === "oled" && hasWord(rowValue, "amoled"));
   return { status: fits ? "match" : "mismatch", rowValue, source: "row" };
 }
 

@@ -15,6 +15,21 @@ test.describe("displayTypeMatch", () => {
 		expect(displayTypeMatch("led", product({ techDetails: "Display Type LED" })).status).toBe("match");
 	});
 
+	// D49: AMOLED is a kind of OLED, so the filter "oled" fits a row that says AMOLED. The reverse is not proven by the page: a row that
+	// says only "OLED" could be a passive-matrix panel, so the filter "amoled" still needs the word "amoled" in the row.
+	test("the filter OLED fits an AMOLED row, the filter AMOLED does not fit an OLED row (D49)", () => {
+		expect(displayTypeMatch("oled", product({ techDetails: "Display Type AMOLED" })).status).toBe("match");
+		expect(displayTypeMatch("oled", product({ techDetails: "Display Type Super AMOLED" })).status).toBe("match");
+		expect(displayTypeMatch("amoled", product({ techDetails: "Display Type OLED" })).status).toBe("mismatch");
+	});
+
+	// D49 is narrow: AMOLED does not make a row fit lcd, led, ips or tft.
+	test("an AMOLED row does not fit the LCD kinds", () => {
+		expect(displayTypeMatch("lcd", product({ techDetails: "Display Type AMOLED" })).status).toBe("mismatch");
+		expect(displayTypeMatch("led", product({ techDetails: "Display Type AMOLED" })).status).toBe("mismatch");
+		expect(displayTypeMatch("ips", product({ techDetails: "Display Type AMOLED" })).status).toBe("mismatch");
+	});
+
 	// D44 is narrow: only IPS and LED, only against "lcd". Every other filter still needs its own word in the row.
 	test("other filters do not fit a row that says LCD", () => {
 		expect(displayTypeMatch("oled", product({ techDetails: "Display Type LCD" })).status).toBe("mismatch");
@@ -35,9 +50,10 @@ test.describe("displayTypeMatch", () => {
 		expect(result).toEqual({ status: "unknown", rowValue: "", source: "none" });
 	});
 
-	// Pins the whole-word rule: "oled" must not be found inside "amoled" and "led" not inside "controlled".
+	// Pins the whole-word rule: "oled" must not be found inside "pmoled" and "led" not inside "controlled". ("amoled" is the one
+	// deliberate exception for the filter "oled", D49, tested above.)
 	test("the filter is a whole word of the row", () => {
-		expect(displayTypeMatch("oled", product({ techDetails: "Display Type AMOLED" })).status).toBe("mismatch");
+		expect(displayTypeMatch("oled", product({ techDetails: "Display Type PMOLED" })).status).toBe("mismatch");
 		expect(displayTypeMatch("led", product({ techDetails: "Display Type temperature controlled" })).status).toBe("mismatch");
 		expect(displayTypeMatch("amoled", product({ techDetails: "Display Type Super AMOLED, 120Hz" })).status).toBe("match");
 	});
