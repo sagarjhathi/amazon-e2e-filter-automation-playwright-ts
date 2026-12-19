@@ -492,7 +492,9 @@ class ProductListingPage {
     // The heading of the filter group that has this option. For options whose heading changes with the search,
     // such as "Top Brands", which sits under "Cell Phone Brands" for a mobile search.
     public getHeadingOfOption(option: string): Locator {
-        return this.page.locator(`//div[@id='s-refinements']//span[contains(@class,'puis-bold-weight-text')][parent::div/following-sibling::ul[1]//*[normalize-space(text())='${option}']]`).first();
+        // By role, like the other filters: the innermost group that holds a link to the option, and the heading inside it. (The old way found
+        // the heading by a CSS class, which Amazon can rename.)
+        return this.page.getByRole("group").filter({ has: this.page.getByRole("link", { name: option }) }).last().getByRole("heading").first();
     }
 
     // The "See more" button under a filter heading, for example "See more, Seller" (found by codegen as a button, not a link).
