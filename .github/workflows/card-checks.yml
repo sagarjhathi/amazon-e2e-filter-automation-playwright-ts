@@ -55,7 +55,8 @@ jobs:
       - name: Type check
         run: npm run typecheck
 
-  # One job per shard. Playwright splits the tests between shards by itself.
+  # One job per shard. Every test carries a tag @shardN and a shard runs the tests with its number, so the shards take about equal time
+  # (utils/ShardGroups.ts, estimates in testdata/shardEstimates.json; tests-unit/ShardGroups.spec.ts fails if a test is in no shard).
   test:
     name: test (shard ${{ matrix.shard }}/${{ strategy.job-total }})
     needs: typecheck
@@ -105,7 +106,10 @@ jobs:
           ONLY: ${{ inputs.only }}
         run: |
           set -o pipefail
-          npx playwright test -c playwright.card-checks.config.ts --shard=${{ matrix.shard }}/${{ strategy.job-total }} ${ONLY:+-g "$ONLY"} 2>&1 | tee checks-run.log
+          # The shard's tag, and with a manual "only" text the test name must match that too (one regular expression, two look-aheads).
+          PATTERN="@shard${{ matrix.shard }}"
+          if [ -n "$ONLY" ]; then PATTERN="(?=.*${PATTERN})(?=.*${ONLY})"; fi
+          npx playwright test -c playwright.card-checks.config.ts --grep "$PATTERN" --pass-with-no-tests 2>&1 | tee checks-run.log
 
       # Artifact names must be unique per shard or the uploads overwrite each other.
       - name: Upload blob report

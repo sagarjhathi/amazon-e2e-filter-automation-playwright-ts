@@ -1,4 +1,5 @@
-import { Locator, test, expect, TestInfo } from "@playwright/test";
+import { Locator, test, expect, TestInfo, type PlaywrightTestArgs, type PlaywrightTestOptions, type PlaywrightWorkerArgs, type PlaywrightWorkerOptions } from "@playwright/test";
+import { shardTag } from "../utils/ShardGroups";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -69,7 +70,7 @@ test.afterEach(async ({}, testInfo) => {
 });
 
 // A test only runs if it is switched on in testdata/enabledTests.json ("main") and the search term is listed
-// for its filter in testdata/filterCoverage.json (see docs/archive/filter-test-data-mapping.md).
+// for its filter in testdata/filterCoverage.json.
 const appliesTo = (filter: string, searchTerm: string): boolean =>
   (enabledTests.main as Record<string, boolean>)[filter] !== false &&
   ((filterCoverage as Record<string, string[]>)[filter]?.includes(searchTerm) ?? false);
@@ -87,9 +88,15 @@ const deliveryDayTests: { option: string; name: string }[] = [
 ];
 
 // Every test below runs once for each search term in testdata/searchTerms.json (add or remove terms there).
+// Registers a test with its shard tag (utils/ShardGroups.ts): a CI shard runs the tests tagged with its number. It is defined here, not in
+// utils, so the reports show this file as the place of each test.
+const sharded = (title: string, body: (args: PlaywrightTestArgs & PlaywrightTestOptions & PlaywrightWorkerArgs & PlaywrightWorkerOptions, testInfo: TestInfo) => Promise<void> | void): void => {
+	test(title, { tag: shardTag("main", title) }, body);
+};
+
 for (const searchTerm of testData.searchTerms) {
 
-if (appliesTo("brands", searchTerm)) test(`${searchTerm}: Verifying brands filter application`, async ({ page }, testInfo) => {
+if (appliesTo("brands", searchTerm)) sharded(`${searchTerm}: Verifying brands filter application`, async ({ page }, testInfo) => {
 
 
 
@@ -146,7 +153,7 @@ if (appliesTo("brands", searchTerm)) test(`${searchTerm}: Verifying brands filte
 
 
 
-if (appliesTo("Storage Capacity", searchTerm)) test(`${searchTerm}: verifyingStorageCapacityFilterFunctionality `, async ({ page }, testInfo) =>{
+if (appliesTo("Storage Capacity", searchTerm)) sharded(`${searchTerm}: verifyingStorageCapacityFilterFunctionality `, async ({ page }, testInfo) =>{
 		
   const landingPage = new AmazonLandingPage(page);
   const productPage = new ProductListingPage(page);
@@ -229,7 +236,7 @@ const batteryFilters = [
   { heading: "Battery Charge Time", key: "batterychargetime", rows: ["battery charge time"], options: (p: ProductListingPage): Locator => p.listBatteryChargeTimeOptionsBy },
 ];
 
-if (appliesTo("Battery", searchTerm)) test(`${searchTerm}: verifyingBatteryFiltersFunctionality `, async ({ page }, testInfo) => {
+if (appliesTo("Battery", searchTerm)) sharded(`${searchTerm}: verifyingBatteryFiltersFunctionality `, async ({ page }, testInfo) => {
 
 	const landingPage = new AmazonLandingPage(page);
 	const productPage = new ProductListingPage(page);
@@ -302,7 +309,7 @@ if (appliesTo("Battery", searchTerm)) test(`${searchTerm}: verifyingBatteryFilte
 
 
 
-if (appliesTo("Discount", searchTerm)) test(`${searchTerm}: verifyingDiscountFilterFunctionality `,async ({page},testInfo)=> {
+if (appliesTo("Discount", searchTerm)) sharded(`${searchTerm}: verifyingDiscountFilterFunctionality `,async ({page},testInfo)=> {
 		
 				
 		
@@ -373,7 +380,7 @@ if (appliesTo("Discount", searchTerm)) test(`${searchTerm}: verifyingDiscountFil
 
 
 
-if (appliesTo("Screen Size", searchTerm)) test(`${searchTerm}: verifyingDisplaySizeFilterFunctionality `,async ({page},testInfo)=> {
+if (appliesTo("Screen Size", searchTerm)) sharded(`${searchTerm}: verifyingDisplaySizeFilterFunctionality `,async ({page},testInfo)=> {
 		
 				
 		
@@ -448,7 +455,7 @@ if (appliesTo("Screen Size", searchTerm)) test(`${searchTerm}: verifyingDisplayS
 
 
 for (const { option, name } of deliveryDayTests) {
-if (appliesTo(option, searchTerm)) test(`${searchTerm}: ${name} `, async ({ page }, testInfo) => {
+if (appliesTo(option, searchTerm)) sharded(`${searchTerm}: ${name} `, async ({ page }, testInfo) => {
 	const landingPage = new AmazonLandingPage(page);
 	const genericUtility = new GenericUtility(page, testInfo);
 	const sharedFilterFlows = new SharedFilterFlows(page, testInfo);
@@ -471,7 +478,7 @@ if (appliesTo(option, searchTerm)) test(`${searchTerm}: ${name} `, async ({ page
 });
 }
 
-if (appliesTo("Display Type", searchTerm)) test(`${searchTerm}: verifyingDisplayTypeFilterFunctionality `,async ({page},testInfo)=> {
+if (appliesTo("Display Type", searchTerm)) sharded(`${searchTerm}: verifyingDisplayTypeFilterFunctionality `,async ({page},testInfo)=> {
 		
 				
 		
@@ -547,7 +554,7 @@ if (appliesTo("Display Type", searchTerm)) test(`${searchTerm}: verifyingDisplay
 
 
 
-if (appliesTo("Rear Camera Photo Sensor Resolution", searchTerm)) test(`${searchTerm}: verifyingRearCameraPhotoSensorResolutionFilterFunctionality `,async ({page},testInfo)=> {
+if (appliesTo("Rear Camera Photo Sensor Resolution", searchTerm)) sharded(`${searchTerm}: verifyingRearCameraPhotoSensorResolutionFilterFunctionality `,async ({page},testInfo)=> {
 		
 				
 		
@@ -619,7 +626,7 @@ if (appliesTo("Rear Camera Photo Sensor Resolution", searchTerm)) test(`${search
 	});
 
 
-if (appliesTo("Processor Speed", searchTerm)) test(`${searchTerm}: verifyingProcessorSpeedFilterFunctionality `,async ({page},testInfo)=> {
+if (appliesTo("Processor Speed", searchTerm)) sharded(`${searchTerm}: verifyingProcessorSpeedFilterFunctionality `,async ({page},testInfo)=> {
 		
 				
 		

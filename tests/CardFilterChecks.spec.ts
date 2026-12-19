@@ -9,9 +9,10 @@
 //
 // It has its own config, playwright.card-checks.config.ts (built on the main one).
 // Run:  npx playwright test -c playwright.card-checks.config.ts -g "Mobile: Discount" --headed      (or: npm run test:card-checks -- -g "Mobile: Discount")
-//       SLOWMO=10000 pause in ms at every action (default 700),  PW_WORKERS=1 browsers at a time,  PRODUCTS=5 pages per Seller option,
-//       BADGE_PRODUCTS=all|N pages per label filter,  RATING_PRODUCTS=8 pages for the rating check
-import { test, expect } from "@playwright/test";
+//       SLOWMO=10000 pause in ms at every action (default 700),  PW_WORKERS=1 browsers at a time,  PRODUCTS=N pages per Seller option (default: every card),
+//       BADGE_PRODUCTS=N pages per label filter,  RATING_PRODUCTS=N pages for the rating check (all three default to every card)
+import { test, expect, type PlaywrightTestArgs, type PlaywrightTestOptions, type PlaywrightWorkerArgs, type PlaywrightWorkerOptions, type TestInfo } from "@playwright/test";
+import { shardTag } from "../utils/ShardGroups";
 import ProductListingPage, { Card, hasNoMainOffer, isUnavailable } from "../pages/ProductListingPage";
 import GenericUtility from "../utils/GenericUtility";
 import CardFilterFlows from "../flows/CardFilterFlows";
@@ -20,7 +21,7 @@ import testData from "../testdata/searchTerms.json";
 import enabledTests from "../testdata/enabledTests.json";
 import {
 	BADGE_PRODUCTS, RATING_PRODUCTS, SELLER_PRODUCTS, Judged,
-	badgeVerdict, cardRules, checkShare, firstNumber, logRule, logSellerResult, priceVerdict, ratingVerdict, sameSeller, saveCollected, selfCheckVerdict, sellerVerdict, shareRule,
+	badgeVerdict, cardItemName, cardRules, checkShare, firstNumber, logRule, logSellerResult, priceVerdict, ratingVerdict, sameSeller, saveCollected, selfCheckVerdict, sellerVerdict, shareRule,
 } from "../utils/CardChecks";
 import { useTestLog } from "../utils/TestHooks";
 import Logger from "../utils/Logger";
@@ -33,12 +34,18 @@ useTestLog();
 // A check only runs if it is switched on in testdata/enabledTests.json ("cards"). A missing name counts as on.
 const enabled = (name: string): boolean => (enabledTests.cards as Record<string, boolean>)[name] !== false;
 
+// Registers a test with its shard tag (utils/ShardGroups.ts): a CI shard runs the tests tagged with its number. It is defined here, not in
+// utils, so the reports show this file as the place of each test.
+const sharded = (title: string, body: (args: PlaywrightTestArgs & PlaywrightTestOptions & PlaywrightWorkerArgs & PlaywrightWorkerOptions, testInfo: TestInfo) => Promise<void> | void): void => {
+	test(title, { tag: shardTag("card", title) }, body);
+};
+
 for (const searchTerm of testData.searchTerms) {
 
 	// ---- Filters checked on the cards ----
 
 	for (const { heading, description, key, rule } of cardRules.filter((rule) => enabled(rule.heading))) {
-		test(`${searchTerm}: ${heading} filter, checked on the cards`, async ({ page }, testInfo) => {
+		sharded(`${searchTerm}: ${heading} filter, checked on the cards`, async ({ page }, testInfo) => {
 			logRule(`${searchTerm} ${heading}: every option is applied; ${description}; ${shareRule(key)}`);
 			const productPage = new ProductListingPage(page);
 			const genericUtility = new GenericUtility(page, testInfo);
@@ -52,13 +59,13 @@ for (const searchTerm of testData.searchTerms) {
 
 			expect.soft(cardFilterFlows.notAppliedOptions, "Options not applied").toEqual([]);
 			for (const { option, cards } of results) {
-				checkShare(`${searchTerm} ${heading} '${option}'`, cards.map((card) => ({ what: card.title.slice(0, 50), verdict: rule(option, card) })), key);
+				checkShare(`${searchTerm} ${heading} '${option}'`, cards.map((card) => ({ what: cardItemName(heading, card), verdict: rule(option, card) })), key);
 			}
 			expect(results.flatMap((result) => result.cards).length, "At least one card was read").toBeGreaterThan(0);
 		});
 	}
 
-	if (enabled("Price range")) test(`${searchTerm}: Price range filter, checked on the cards`, async ({ page }, testInfo) => {
+	if (enabled("Price range")) sharded(`${searchTerm}: Price range filter, checked on the cards`, async ({ page }, testInfo) => {
 		logRule(`${searchTerm} Price: every range is applied; the URL and both sliders show the range, and every card price is inside it; ${shareRule("PRICE")}`);
 		const cardFilterFlows = new CardFilterFlows(page, testInfo);
 
@@ -83,7 +90,7 @@ for (const searchTerm of testData.searchTerms) {
 		}
 	});
 
-	if (enabled("Price, M.R.P. and discount agree")) test(`${searchTerm}: price, M.R.P. and printed discount of each card agree`, async ({ page }, testInfo) => {
+	if (enabled("Price, M.R.P. and discount agree")) sharded(`${searchTerm}: price, M.R.P. and printed discount of each card agree`, async ({ page }, testInfo) => {
 		logRule(`${searchTerm} card self-check: (M.R.P. - price) / M.R.P. rounds to the printed discount; ${shareRule("SELF_CHECK")}`);
 		const productPage = new ProductListingPage(page);
 		const cardFilterFlows = new CardFilterFlows(page, testInfo);
@@ -99,7 +106,7 @@ for (const searchTerm of testData.searchTerms) {
 
 	// ---- Filters and facts checked on the product pages ----
 
-	if (enabled("Pay On Delivery")) test(`${searchTerm}: Pay On Delivery filter, checked on the product pages`, async ({ page }, testInfo) => {
+	if (enabled("Pay On Delivery")) sharded(`${searchTerm}: Pay On Delivery filter, checked on the product pages`, async ({ page }, testInfo) => {
 		logRule(`${searchTerm} Pay On Delivery: the filter is applied; each product page read must show the Pay on Delivery card (a product that cannot be shipped to the location is not judged); ${shareRule("PAY_ON_DELIVERY", "product pages")}`);
 		const productPage = new ProductListingPage(page);
 		const genericUtility = new GenericUtility(page, testInfo);
@@ -125,7 +132,7 @@ for (const searchTerm of testData.searchTerms) {
 		checkShare(`${searchTerm} Pay on Delivery card on the product pages`, judged, "PAY_ON_DELIVERY");
 	});
 
-	if (enabled("Top Brands")) test(`${searchTerm}: Top Brands filter, checked on the product pages`, async ({ page }, testInfo) => {
+	if (enabled("Top Brands")) sharded(`${searchTerm}: Top Brands filter, checked on the product pages`, async ({ page }, testInfo) => {
 		logRule(`${searchTerm} Top Brands: the filter is applied; each product page read must show the Top Brand card; ${shareRule("TOP_BRAND", "product pages")}`);
 		const productPage = new ProductListingPage(page);
 		const genericUtility = new GenericUtility(page, testInfo);
@@ -157,8 +164,8 @@ for (const searchTerm of testData.searchTerms) {
 		checkShare(`${searchTerm} Top Brand card on the product pages`, judged, "TOP_BRAND");
 	});
 
-	if (enabled("Seller")) test(`${searchTerm}: Seller filter, checked on the product pages`, async ({ page }, testInfo) => {
-		logRule(`${searchTerm} Seller: each option is applied; the product must be sold by that seller in the buy box or in another offer (reported, not failed)`);
+	if (enabled("Seller")) sharded(`${searchTerm}: Seller filter, checked on the product pages`, async ({ page }, testInfo) => {
+		logRule(`${searchTerm} Seller: each option is applied; the product must be sold by that seller in the buy box or in another offer; ${shareRule("SELLER", "product pages")}`);
 		test.setTimeout(60 * 60_000);
 		const productPage = new ProductListingPage(page);
 		const genericUtility = new GenericUtility(page, testInfo);
@@ -179,17 +186,20 @@ for (const searchTerm of testData.searchTerms) {
 			saved.push({ option, products });
 			const verdicts: Judged[] = products.map((product) => sellerVerdict(product, option));
 			logSellerResult(`${searchTerm} Seller`, option, verdicts);
+			// One page that was read and shows no matching seller fails the option (D46). Pages that could not be read are not judged; an option
+			// where none could be read is left to the overall check below.
+			if (verdicts.some((item) => item.verdict !== "no value")) checkShare(`${searchTerm} Seller '${option}'`, verdicts, "SELLER");
 			judged.push(...verdicts);
 		}
 		saveCollected(searchTerm, "Seller pages", saved);
 
-		// How reliable the Seller filter is has not been settled yet, so a seller that does not match is reported, not failed.
+		// The mismatches are also listed as annotations, so the report shows them without opening the log.
 		const different: string[] = judged.filter((item) => item.verdict === "does not fit").map((item) => item.what);
 		different.forEach((what) => testInfo.annotations.push({ type: "seller-mismatch", description: what }));
 		expect(judged.length, "At least one product page was read").toBeGreaterThan(0);
 	});
 
-	if (enabled("Rating card vs product page")) test(`${searchTerm}: rating on the card equals the rating on the product page`, async ({ page }, testInfo) => {
+	if (enabled("Rating card vs product page")) sharded(`${searchTerm}: rating on the card equals the rating on the product page`, async ({ page }, testInfo) => {
 		logRule(`${searchTerm} rating: the rating on the card equals the rating on the product page (within 0.1); ${shareRule("CARD_RATING", "product pages")}`);
 		test.setTimeout(30 * 60_000);
 		const productPage = new ProductListingPage(page);

@@ -53,7 +53,8 @@ jobs:
       - name: Type check
         run: npm run typecheck
 
-  # One job per shard. Playwright splits the tests between shards by itself (see docs/archive/ci-and-sharding.md).
+  # One job per shard. Every test carries a tag @shardN and a shard runs the tests with its number, so the shards take about equal time
+  # (utils/ShardGroups.ts, estimates in testdata/shardEstimates.json; tests-unit/ShardGroups.spec.ts fails if a test is in no shard).
   test:
     name: test (shard ${{ matrix.shard }}/${{ strategy.job-total }})
     needs: typecheck
@@ -98,7 +99,7 @@ jobs:
         run: npx playwright install --with-deps chromium
 
       - name: Run tests (shard ${{ matrix.shard }}/${{ strategy.job-total }})
-        run: npx playwright test --shard=${{ matrix.shard }}/${{ strategy.job-total }}
+        run: npx playwright test --grep "@shard${{ matrix.shard }}" --pass-with-no-tests
 
       # Artifact names must be unique per shard or the uploads overwrite each other.
       - name: Upload blob report
