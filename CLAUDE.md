@@ -41,15 +41,15 @@ flows/      multi-step journeys across pages and tabs; return plain results
 pages/      locators and single-page actions (AmazonLandingPage, ProductListingPage)
 tests/      AmazonAll.spec.ts (main suite), CardFilterChecks.spec.ts (card suite)
 tests-unit/ unit tests of the rule code and the test data (no browser, no Amazon)
-testdata/   searchTerms.json, filterCoverage.json, filterHeadings.json, enabledTests.json (on/off per kind of test)
-utils/      CardChecks (card rules, verdicts, aliases), FilterMatcher, GenericUtility, CaptchaHandler, RunConfig, Logger, TestHooks
+testdata/   searchTerms.json, filterCoverage.json, filterHeadings.json, enabledTests.json (on/off per kind of test), shardEstimates.json (seconds per test, used to group the CI shards)
+utils/      CardChecks (card rules, verdicts, aliases), ShardGroups (which CI shard runs which test), FilterMatcher, GenericUtility, CaptchaHandler, RunConfig, Logger, TestHooks
 playwright.config.ts               main config (ignores the card spec)
 playwright.card-checks.config.ts   card config, built on the main one
 playwright.unit.config.ts          unit test config (no browser); script `npm run test:unit`
 eslint.config.mjs, tsconfig.json, package.json
 ```
 
-Local-only and git-ignored: `docs/` (notes; old notes in `docs/archive/`), `.claude/` (skills, agents, settings), `spike/` (old probe scripts), `collected/` (JSON the card tests read), report folders, `node_modules/`.
+Local-only and git-ignored: `docs/` (notes), `.claude/` (skills, agents, settings), `collected/` (JSON the card tests read), report folders, `node_modules/`.
 
 ## 4. Commands (status as last checked; dates in `docs/STATUS.md`)
 

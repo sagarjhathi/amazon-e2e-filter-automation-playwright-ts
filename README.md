@@ -81,7 +81,7 @@ The test first waits up to 10 seconds for the left navigation to appear, so a sl
 | Card self-check | cards | (M.R.P. - price) / M.R.P. rounds to the printed discount | every judged card (`SELF_CHECK`) |
 | Pay On Delivery | product pages | the page read shows the Pay on Delivery card (a product that cannot be shipped to the location is not judged) | every judged page (`PAY_ON_DELIVERY`) |
 | Top Brands | product pages | the page read shows the Top Brand card | every judged page (`TOP_BRAND`) |
-| Seller | product pages | the product is sold by the option's seller, in the buy box or in another offer | reported, not failed |
+| Seller | product pages | the product is sold by the option's seller, in the buy box or in another offer | every page that was read must fit (a page that could not be read is not judged) |
 | Rating | cards and product pages | the rating on the card equals the one on the product page (within 0.1) | every judged page (`CARD_RATING`) |
 
 Each item is judged `fits`, `does not fit` or `no value` (the page does not show what the rule needs). Items with no value are listed, not judged, except for Price, Discount and the card self-check: there a card that shows nothing to judge counts as "does not fit" and its message says what is missing (for example "the card shows no price"). The checks are strict by default: every judged item must fit, and the share is a setting, not a number in the code. When not one item could be judged (or the list is empty), the check fails. The rules and the settings are in `utils/CardChecks.ts`; its header lists them:
@@ -183,9 +183,9 @@ Settings for one run, as environment variables (all optional):
 | `RETRIES_CAPTCHA` | both | tries to get past the "Continue shopping" page (default 2) |
 
 These counts are tries inside one test; Playwright's own test retry is `retries` in `playwright.config.ts`. A value that is not a whole number (or is below the minimum, 1, or 0 for the 503 reloads) is ignored and the default is used. The page is never reloaded after the last failed try.
-| `PRODUCTS` | card checks | product pages opened per Seller option (default 5) |
-| `BADGE_PRODUCTS` | card checks | product pages per Pay On Delivery / Top Brands option (`all` or a number) |
-| `RATING_PRODUCTS` | card checks | product pages for the rating check (default 8) |
+| `PRODUCTS` | card checks | product pages opened per Seller option (default: every card on the listing) |
+| `BADGE_PRODUCTS` | card checks | product pages per Pay On Delivery / Top Brands option (default: every card on the listing) |
+| `RATING_PRODUCTS` | card checks | product pages for the rating check (default: every card on the listing) |
 | `COLLECT_DIR` | card checks | folder for the collected JSON (default `collected`) |
 
 ### Browsers
@@ -209,10 +209,10 @@ For the main suite, `utils/RunConfig.ts` decides how many filter options and pro
 
 | Mode | When | Filter options | Products each |
 |---|---|---|---|
-| standard | push, pull request, manual run, any local run | all that the page shows | first 3 |
+| standard | push, pull request, manual run, any local run | all that the page shows | all that the page lists |
 | cron | the daily scheduled run, a manual run with "full run" ticked, or `IS_CRON=true` | all that the page shows | all that the page lists |
 
-"All" means however many the page lists in that run (filter options, or products under a filter option), so the number can differ between runs. Opening every product under every filter option takes a long time, so a cron run takes much longer than a standard run. Use `FILTER_OPTIONS` or `PRODUCTS` (below) to shrink a run.
+"All" means however many the page lists in that run (filter options, or products under a filter option), so the number can differ between runs. Since D46 the two modes use the same limits (everything the page shows); the mode is only the label in the log. Opening every product under every filter option takes a long time. Use `FILTER_OPTIONS` or `PRODUCTS` (below) to shrink a run.
 
 To change either setting for one run, set an environment variable to a number or to `all`:
 
@@ -220,7 +220,7 @@ To change either setting for one run, set an environment variable to a number or
 |---|---|---|
 | `FILTER_OPTIONS` | `FILTER_OPTIONS=all` or `FILTER_OPTIONS=2` | How many filter options to try. |
 | `PRODUCTS` | `PRODUCTS=all` or `PRODUCTS=1` | How many products to open under each filter option. |
-| `DISCOUNT_CARDS` | `DISCOUNT_CARDS=10` | How many product cards to read under each Discount option. Cards are read from the results page without opening them, so the default is higher (30) than for products. |
+| `DISCOUNT_CARDS` | `DISCOUNT_CARDS=10` | How many product cards to read under each Discount option. Cards are read from the results page without opening them, default: every card on the listing. |
 
 Anything that is not `all` or a number is ignored, and the default for the mode is used. A number larger than what the page shows just means "all of them". Each time a limit is applied, the log says which kind of run it is, what the limit is, how many are on the page and how many will be used, for example `Filter options (cron run): limit all, 12 on the page, using 12`.
 
@@ -249,7 +249,7 @@ A newer push or pull-request run cancels the older one on the same branch. The s
 2. **test** runs the tests as 4 parallel shards, each on its own runner, with 2 workers, in Chromium. Each shard uploads a Playwright blob report and its Allure results as short-lived artifacts. The main suite retries a failed test once. When the first attempt failed on assertions only, the second attempt stops at once with "Not retried" and the test is reported as failed. The card checks do not retry, because a retry would read the same pages again, and they pause 1.5 seconds on every action.
 3. **merge reports** combines the 4 shards into one Playwright HTML report and one Allure report, publishes them to GitHub Pages, and sends the Discord result message.
 
-**How tests are split across shards.** Playwright decides this. Each shard lists the tests in the order they appear in the spec, cuts the list into equal chunks, and runs its chunk (`--shard=N/4`). This works because `fullyParallel: true` is set in `playwright.config.ts`, which makes each test, not each file, a unit that can be assigned. The split is by test count, not duration, so a shard that holds the long Seller tests can take much longer than the others, and adding or reordering tests changes which shard runs what. Check any shard with `npx playwright test --shard=2/4 --list`.
+**How tests are split across shards.** By estimated run time, not by count (D46). Every test carries a tag `@shard1` to `@shard4` (set in the `sharded` helper at the top of each spec, worked out in `utils/ShardGroups.ts`): the longest test first, each into the group with the least time so far, from the seconds in `testdata/shardEstimates.json`. A shard runs `npx playwright test --grep "@shardN"`. A test with no estimate counts as 60 seconds, so it still lands in a group; `tests-unit/ShardGroups.spec.ts` fails unless every test has exactly one shard tag and the groups are about equal. The main suite has only 3 long tests (Display Type), so one shard holds the many short Delivery Day tests. **When to regroup:** after a run, compare the four shard times; when one is more than 25 percent over the mean, update the seconds in `shardEstimates.json` from the published report (`assess-ci-run`) and run `npm run test:unit`. A manual card run with the `only` text still works: the shard's tag and the text must both match. Check one shard with `npx playwright test --list --grep "@shard2"`.
 
 **Workers and shards.** Workers are parallel test processes inside one machine. Shards are separate machines. Sharding cuts the total time, at the cost of repeating checkout, install and browser setup in every shard.
 
@@ -305,9 +305,9 @@ Open the [landing page](https://sagarjhathi.github.io/amazon-e2e-filter-automati
 - **The target is not always available to automation.** Amazon sometimes returns a "rush hour" page or a "Continue shopping" page, especially after many quick requests or from datacenter addresses such as CI runners. When that happens the filters are not on the page, so the tests are skipped with the reason "Blocked by Amazon". A CI report can therefore show many tests as skipped; that reflects what the site served, not a defect in a filter. The brand, specification and card checks can still fail for real, or because Amazon served different results to CI. Running the suite locally from a normal connection gives real results.
 - **Green is not the same as tested.** A skipped test is neither a pass nor a failure, so a run in which Amazon blocked most pages can still end green (for example a card-checks run with 47 of 50 tests skipped). Always read the skipped count and the skip reasons. There is no automatic flag for this yet.
 - **The card checks are strict on purpose.** Every judged card must fit, so a real mismatch is not hidden by a share. Expect red runs at first; a share is loosened per check with a setting and a written reason (B-46). Amazon's own basis for the Discount filter is not on the page, so the Discount check only looks for "NN% off" in the card text. Some Amazon data is simply wrong (one card prints a price of 2374 with an M.R.P. of 237400), which fails the card self-check.
-- **Seller results are reported, not failed,** until there is enough data to say how reliable that filter is.
+- **A Seller mismatch fails the option** (D46): one product page that was read and shows no matching seller is enough. A page that could not be read is not judged.
 - **Locators depend on Amazon's markup,** which can change at any time.
-- **Results depend on live data,** so the filter options and products seen differ from run to run. A standard run opens only the first 3 products under each filter option.
+- **Results depend on live data,** so the filter options and products seen differ from run to run. Every run, standard or cron, opens every product the page lists under each filter option (D46); use `PRODUCTS=3` for a small local run. Opening that many pages is heavy on the site and slow: the README asks for sparing use, so run it on CI, not in a loop.
 - **Terms of use.** The tests access a live commercial site automatically. Amazon's terms, including the Conditions of Use linked in the amazon.in footer, may restrict automated access and data collection. Read them before running this, run it sparingly, and do not run it in a loop or to collect data.
 
 ## License
