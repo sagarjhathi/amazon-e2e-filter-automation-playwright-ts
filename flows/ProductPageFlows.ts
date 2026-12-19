@@ -226,6 +226,14 @@ class ProductPageFlows {
 				if (expected !== null && before >= expected) {
 					break;
 				}
+				// The panel loads the next ten offers when its own scroll box (#all-offers-display-scroller) reaches the bottom. The box is moved
+				// there directly, and the last seller is scrolled into view as well (the way that read up to 32 offers on CI).
+				await tab.evaluate(() => {
+					const box = document.querySelector("#all-offers-display-scroller") || document.querySelector("#aod-container");
+					if (box) box.scrollTop = box.scrollHeight;
+					const offers = document.querySelectorAll("#aod-offer");
+					if (offers.length > 0) offers[offers.length - 1].scrollIntoView(true);
+				}).catch(() => {});
 				await detailPage.offerSellersIndividualPage.last().scrollIntoViewIfNeeded({ timeout: 3_000 }).catch(() => {});
 				await tab.waitForTimeout(1_000);
 				quietRounds = (await detailPage.offerSellersIndividualPage.count()) === before ? quietRounds + 1 : 0;
