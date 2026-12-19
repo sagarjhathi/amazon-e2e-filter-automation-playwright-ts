@@ -7,11 +7,20 @@ const product = (over: { title?: string; techDetails?: string; about?: string; k
 	({ title: "", keyFeatures: "", about: "", techDetails: "", ...over });
 
 test.describe("displayTypeMatch", () => {
-	// Pins D40: LED and LCD are different panels. They used to be treated as the same ("SAME_PANEL"), which hid real mismatches.
-	test("LED is not LCD, in both directions", () => {
-		expect(displayTypeMatch("lcd", product({ techDetails: "Display Type LED" })).status).toBe("mismatch");
-		expect(displayTypeMatch("led", product({ techDetails: "Display Type LCD" })).status).toBe("mismatch");
+	// D40 said LED is not LCD. D44 changed one direction: the filter "led" or "ips" fits a row that says "LCD" (both are LCD panels and the
+	// row often gives only the family). The other direction stays as D40 had it: the filter "lcd" does not fit a row that says only "LED".
+	test("the filters IPS and LED fit a row that says LCD (D44)", () => {
+		expect(displayTypeMatch("ips", product({ techDetails: "Display Type LCD" })).status).toBe("match");
+		expect(displayTypeMatch("led", product({ techDetails: "Display Type LCD" })).status).toBe("match");
 		expect(displayTypeMatch("led", product({ techDetails: "Display Type LED" })).status).toBe("match");
+	});
+
+	// D44 is narrow: only IPS and LED, only against "lcd". Every other filter still needs its own word in the row.
+	test("other filters do not fit a row that says LCD", () => {
+		expect(displayTypeMatch("oled", product({ techDetails: "Display Type LCD" })).status).toBe("mismatch");
+		expect(displayTypeMatch("amoled", product({ techDetails: "Display Type LCD" })).status).toBe("mismatch");
+		expect(displayTypeMatch("ips", product({ techDetails: "Display Type OLED" })).status).toBe("mismatch");
+		expect(displayTypeMatch("lcd", product({ techDetails: "Display Type LED" })).status).toBe("mismatch");
 	});
 
 	// Pins D40: a title that names the filter must not override the spec row (the "title" source is gone).
