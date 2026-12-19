@@ -232,7 +232,10 @@ export function panelOffersNeeded(text: string): PanelNeed | null {
 export function sellerVerdict(product: SellerFacts, option: string): Judged {
 	const sold: boolean = (product.seller !== "" && sameSeller(product.seller, option)) || product.offerSellers.some((seller) => sameSeller(seller, option));
 	const noSeller: boolean = product.seller === "" && product.offerSellers.length === 0;
-	return { what: `${product.asin} (${option}, buy box '${product.seller}', offers [${product.offerSellers.join(", ")}])`, verdict: product.problem !== "" || noSeller ? "no value" : sold ? "fits" : !product.offersComplete ? "no value" : "does not fit" };
+	const verdict: Verdict = product.problem !== "" || noSeller ? "no value" : sold ? "fits" : !product.offersComplete ? "no value" : "does not fit";
+	// A page not judged because its offers list was incomplete says why in its text, so the log needs no search.
+	const why: string = verdict === "no value" && product.problem === "" && product.offersNote !== "" ? `, ${product.offersNote}` : "";
+	return { what: `${product.asin} (${option}, buy box '${product.seller}', offers [${product.offerSellers.join(", ")}]${why})`, verdict };
 }
 
 // The rating on the card and on the product page: both print "N out of 5 stars", and a difference of one tenth is rounding.
@@ -347,6 +350,18 @@ export function logSellerResult(label: string, option: string, judged: Judged[])
 	log.info(`CHECK ${label} '${option}': ${count("fits")} of ${judged.length} product(s) sold by that seller, ${count("does not fit")} sold by another, ${count("no value")} unread or with no seller`);
 	const different: string[] = judged.filter((item) => item.verdict === "does not fit").map((item) => item.what);
 	if (different.length > 0) log.warn(`${label} '${option}': seller mismatch: ${different.join(" | ")}`);
+}
+
+// One line per Seller test: how many pages were opened, for how many the sellers of all offers were read, and why the others were not judged.
+// The reasons are told apart so that one grep shows whether the reader (cut short, panel not read) or Amazon (no seller shown) is behind them.
+// Every page falls into at most one "not judged" reason.
+export function sellerSummary(label: string, products: SellerFacts[]): string {
+	const read: number = products.filter((product) => product.offerSellers.length > 0).length;
+	const pageNotRead: number = products.filter((product) => product.problem !== "").length;
+	const cutShort: number = products.filter((product) => product.problem === "" && product.offersNote.startsWith("offers cut short")).length;
+	const panelNotRead: number = products.filter((product) => product.problem === "" && product.offersNote === "offers panel not read").length;
+	const noSeller: number = products.filter((product) => product.problem === "" && product.offersNote === "" && product.seller === "" && product.offerSellers.length === 0).length;
+	return `SELLER SUMMARY ${label}: ${products.length} page(s) opened; sellers of all offers read for ${read}; not judged: ${cutShort} offers cut short, ${panelNotRead} offers panel not read, ${pageNotRead} page not read, ${noSeller} no seller shown`;
 }
 
 // Says in the test's log which rule the test applies, so the rest of the log can be read against it.

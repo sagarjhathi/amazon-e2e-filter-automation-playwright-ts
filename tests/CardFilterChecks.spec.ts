@@ -21,7 +21,7 @@ import testData from "../testdata/searchTerms.json";
 import enabledTests from "../testdata/enabledTests.json";
 import {
 	BADGE_PRODUCTS, RATING_PRODUCTS, SELLER_PRODUCTS, Judged,
-	badgeVerdict, cardItemName, cardRules, checkShare, firstNumber, logRule, logSellerResult, priceVerdict, ratingVerdict, sameSeller, saveCollected, selfCheckVerdict, sellerVerdict, shareRule,
+	badgeVerdict, cardItemName, cardRules, checkShare, firstNumber, logRule, logSellerResult, priceVerdict, ratingVerdict, sameSeller, saveCollected, selfCheckVerdict, sellerSummary, sellerVerdict, shareRule,
 } from "../utils/CardChecks";
 import { useTestLog } from "../utils/TestHooks";
 import Logger from "../utils/Logger";
@@ -191,6 +191,7 @@ for (const searchTerm of testData.searchTerms) {
 			if (verdicts.some((item) => item.verdict !== "no value")) checkShare(`${searchTerm} Seller '${option}'`, verdicts, "SELLER");
 			judged.push(...verdicts);
 		}
+		log.info(sellerSummary(`${searchTerm} Seller`, saved.flatMap((entry) => entry.products)));
 		saveCollected(searchTerm, "Seller pages", saved);
 
 		// The mismatches are also listed as annotations, so the report shows them without opening the log.

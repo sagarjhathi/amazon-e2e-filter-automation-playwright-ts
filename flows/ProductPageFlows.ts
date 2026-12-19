@@ -14,6 +14,7 @@ export type SellerFacts = Visit & {
 	seller: string; // the seller of the main offer, "" when the buy box shows none
 	offerSellers: string[]; // the sellers of all the offers, read only when the main offer is not the expected seller
 	offersComplete: boolean; // false when the offers panel was cut short or could not be read (the list may miss the seller)
+	offersNote: string; // why the list is not complete: "offers cut short: 12 of 25 elements" or "offers panel not read"; "" when it is complete
 };
 export type BadgeFacts = Visit & {
 	badge: string; // the text of the card (Top Brand, Pay on Delivery), "" when the page has none
@@ -42,16 +43,16 @@ class ProductPageFlows {
 
 	// The seller of each product. Fallback: when the main offer is missing or is not the expected seller, the sellers of all the offers are read.
 	async readSellers(cards: Card[], limit: number, isExpectedSeller: (seller: string) => boolean): Promise<SellerFacts[]> {
-		return this.visitProducts(cards, limit, { seller: "", offerSellers: [] as string[], offersComplete: true }, async (tab, detailPage, asin) => {
+		return this.visitProducts(cards, limit, { seller: "", offerSellers: [] as string[], offersComplete: true, offersNote: "" }, async (tab, detailPage, asin) => {
 			await detailPage.sellerNameIndividualPage.first().waitFor({ state: "attached", timeout: 10_000 }).catch(() => {}); // the buy box loads after the page
 			const seller: string = await detailPage.textOf(detailPage.sellerNameIndividualPage);
-			const offers = seller !== "" && isExpectedSeller(seller) ? { names: [] as string[], complete: true } : await this.readSellersOfAllOffers(tab, detailPage, asin);
+			const offers = seller !== "" && isExpectedSeller(seller) ? { names: [] as string[], complete: true, note: "" } : await this.readSellersOfAllOffers(tab, detailPage, asin);
 			const offerSellers: string[] = offers.names;
 			log.info(`Product ${asin}: buy box seller '${seller || "none"}', offers' sellers [${offerSellers.join(", ")}]`);
 			if (!(seller !== "" && isExpectedSeller(seller)) && !offerSellers.some(isExpectedSeller)) {
 				await this.captureProduct(tab, "expected seller not found", asin);
 			}
-			return { seller, offerSellers, offersComplete: offers.complete };
+			return { seller, offerSellers, offersComplete: offers.complete, offersNote: offers.note };
 		});
 	}
 
@@ -203,7 +204,7 @@ class ProductPageFlows {
 	// or 15 rounds. The list is complete when the elements read reach the count's lower threshold, or when the panel shows no count. (Card #59:
 	// stopping at N + 1 lost the 13th element, and the seller looked absent.) A panel that cannot be read returns no names and "not complete":
 	// the page is then not judged (sellerVerdict).
-	private async readSellersOfAllOffers(tab: Page, detailPage: ProductListingPage, asin: string): Promise<{ names: string[]; complete: boolean }> {
+	private async readSellersOfAllOffers(tab: Page, detailPage: ProductListingPage, asin: string): Promise<{ names: string[]; complete: boolean; note: string }> {
 		log.info(`Product ${asin}: the main offer is not from the expected seller, so the sellers of all the offers are read`);
 		try {
 			const openOffers = detailPage.seeAllBuyingOptionsIndividualPage.or(detailPage.otherOffersLinkIndividualPage).first();
@@ -248,10 +249,10 @@ class ProductPageFlows {
 			const complete: boolean = need === null || total >= need.completeAt;
 			const names: string[] = (await detailPage.offerSellersIndividualPage.allInnerTexts()).map((name) => name.replace(/\s+/g, " ").trim()).filter((name) => name !== "");
 			log.info(`Product ${asin}: the link to the offers says '${linkText}', the panel says '${countText}', ${total} seller elements in the page, ${need?.stopAt ?? "no count"} needed; ${scrolls} scroll(s), ${Date.now() - startedAt} ms; ${names.length} offer(s) from ${new Set(names).size} seller(s) read: ${complete ? "complete" : "CUT SHORT"}`);
-			return { names: [...new Set(names)], complete };
+			return { names: [...new Set(names)], complete, note: complete ? "" : `offers cut short: ${total} of ${need?.completeAt ?? 0} elements` };
 		} catch (error) {
 			log.warn(`Product ${asin}: could not read the sellers of all offers (the page is not judged): ${error instanceof Error ? error.message.split("\n")[0] : error}`);
-			return { names: [], complete: false };
+			return { names: [], complete: false, note: "offers panel not read" };
 		}
 	}
 }

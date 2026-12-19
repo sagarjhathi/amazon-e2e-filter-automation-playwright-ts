@@ -3,7 +3,7 @@
 import { test, expect } from "@playwright/test";
 import { mrpOfMainOffer, type Card, type PriceBlock } from "../pages/ProductListingPage";
 import {
-	applyNoValuePolicy, cardItemName, cardRules, checkShare, deliveryAllowedParts, deliveryVerdict, indiaDay, pageLimit, panelOffersNeeded, priceVerdict, selfCheckVerdict, sellerVerdict, type Judged,
+	applyNoValuePolicy, cardItemName, cardRules, checkShare, deliveryAllowedParts, deliveryVerdict, indiaDay, pageLimit, panelOffersNeeded, priceVerdict, selfCheckVerdict, sellerSummary, sellerVerdict, type Judged,
 } from "../utils/CardChecks";
 
 const card = (over: Partial<Card>): Card =>
@@ -300,7 +300,7 @@ test.describe("Customer Reviews message", () => {
 
 // D46 (T3, B-10): one Seller product page that was read and shows another seller fails the option.
 test.describe("Seller strictness", () => {
-	const page = (seller: string, offerSellers: string[] = [], offersComplete: boolean = true) => ({ asin: "B0SELLER01", title: "t", problem: "", seller, offerSellers, offersComplete });
+	const page = (seller: string, offerSellers: string[] = [], offersComplete: boolean = true, offersNote: string = "") => ({ asin: "B0SELLER01", title: "t", problem: "", seller, offerSellers, offersComplete, offersNote });
 
 	test("buy box or an offer names the seller: fits; a name with a different word: does not fit", () => {
 		expect(sellerVerdict(page("Dawntech Etel"), "Dawntech Etel").verdict).toBe("fits");
@@ -338,6 +338,36 @@ test.describe("Seller strictness", () => {
 	test("the panel's own count: 'N options' needs N, no count means complete (null)", () => {
 		expect(panelOffersNeeded("3 options")).toEqual({ stopAt: 3, completeAt: 3 });
 		expect(panelOffersNeeded("")).toBeNull();
+	});
+
+	// The reason a page is not judged is in its text, and no verdict changes because of it.
+	test("a page not judged names why: cut short or panel not read", () => {
+		const cut = sellerVerdict(page("Other Shop", ["A", "B"], false, "offers cut short: 12 of 13 elements"), "Dawntech Etel");
+		expect(cut.verdict).toBe("no value");
+		expect(cut.what).toContain("offers cut short: 12 of 13 elements");
+		const unread = sellerVerdict(page("Other Shop", [], false, "offers panel not read"), "Dawntech Etel");
+		expect(unread.verdict).toBe("no value");
+		expect(unread.what).toContain("offers panel not read");
+	});
+	test("a judged page does not carry the note, a seller found in a cut-short list still fits", () => {
+		expect(sellerVerdict(page("Other Shop", ["A"], true), "Dawntech Etel").what).not.toContain("cut short");
+		const found = sellerVerdict(page("Other Shop", ["A", "Dawntech Etel"], false, "offers cut short: 12 of 13 elements"), "Dawntech Etel");
+		expect(found.verdict).toBe("fits");
+		expect(found.what).not.toContain("cut short");
+	});
+
+	test("the summary line counts each not-judged reason once", () => {
+		const facts = [
+			page("Dawntech Etel"),                                                           // buy box is the seller: panel not opened
+			page("Other Shop", ["A", "B", "Dawntech Etel"]),                                 // panel read
+			page("Other Shop", ["A", "B"], false, "offers cut short: 12 of 13 elements"),    // cut short
+			page("Other Shop", [], false, "offers panel not read"),                          // panel not read
+			page("", [], false, "offers panel not read"),                                    // no seller and panel not read: counted once, as not read
+			page(""),                                                                        // no seller shown
+			{ ...page(""), problem: "page not read" },                                       // page not read
+		];
+		expect(sellerSummary("Laptop Seller", facts)).toBe(
+			"SELLER SUMMARY Laptop Seller: 7 page(s) opened; sellers of all offers read for 2; not judged: 1 offers cut short, 2 offers panel not read, 1 page not read, 1 no seller shown");
 	});
 
 	// Must fail: one mismatch among readable pages (test.fail passes only if checkShare fails).
