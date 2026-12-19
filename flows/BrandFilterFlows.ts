@@ -47,7 +47,6 @@ class BrandFilterFlows{
 	};
 
 	// The name found in the title as a whole word: the brand itself, or one of its aliases; "" when none is found.
-	// Details: docs/archive/code-walkthrough/brand-filter-flows.md
 	private findBrandInTitle(title: string, brand: string): string {
 		// Lowercase words joined by single spaces, punctuation dropped: "Mi Redmi (6GB)" becomes "mi redmi 6gb".
 		const plainText = (value: string): string => value.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean).join(" ");

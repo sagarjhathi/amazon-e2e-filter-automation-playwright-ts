@@ -185,7 +185,6 @@ class CardFilterFlows {
 
 			if (problem === "" && !(await this.waitUntil(() => this.clearLinkIsShown(this.productPage.priceClearLinkBy), 10_000))) {
 				problem = "the option did not show as selected within 10s";
-				await this.logPriceDiagnostics();
 			}
 			if (problem !== "") {
 				this.genericUtility.markRetryableFailure(`Price range '${option}' was not applied: ${problem}`);
@@ -399,16 +398,6 @@ class CardFilterFlows {
 			log.warn(`'${option}': clicking it again failed (${error instanceof Error ? error.message.split("\n")[0] : error})`);
 			return false;
 		}
-	}
-
-	// TEMP-B30: says what the page looks like after a price range click that never showed "Clear". Remove once B-30 is understood.
-	private async logPriceDiagnostics(): Promise<void> {
-		const text = async (locator: Locator, html: boolean): Promise<string> =>
-			((html ? await locator.innerHTML({ timeout: 3_000 }) : await locator.innerText({ timeout: 3_000 })).replace(/\s+/g, " ").slice(0, html ? 1500 : 400));
-		log.warn(`TEMP-B30 url now: ${decodeURIComponent(this.page.url()).slice(0, 200)} (listing url: ${decodeURIComponent(this.listingUrl).slice(0, 120)})`);
-		log.warn(`TEMP-B30 "Clear" links in the price group: ${await this.productPage.priceClearLinkBy.count().catch(() => -1)}; on the whole page: ${await this.page.getByRole("link", { name: /^clear$/i }).count().catch(() => -1)}; price group on page: ${await this.page.locator("#priceRefinements").count().catch(() => -1)}`);
-		log.warn(`TEMP-B30 price group text: ${await text(this.page.locator("#priceRefinements"), false).catch(() => "n/a")}`);
-		log.warn(`TEMP-B30 price group html: ${await text(this.page.locator("#priceRefinements"), true).catch(() => "n/a")}`);
 	}
 
 	// Goes back to the unfiltered listing, so the next option starts clean.
