@@ -3,7 +3,7 @@ import ProductListingPage, { Card } from "../pages/ProductListingPage";
 import GenericUtility from "../utils/GenericUtility";
 import Logger from "../utils/Logger";
 import RunConfig from "../utils/RunConfig";
-import { panelOfferCount } from "../utils/CardChecks";
+import { panelOffersNeeded } from "../utils/CardChecks";
 
 const log = Logger.for("ProductPageFlows");
 
@@ -198,10 +198,11 @@ class ProductPageFlows {
 	// Opens the panel with all the offers of a product page and returns the seller of each offer (each name once), and whether the list is complete.
 	// The panel is opened with "See All Buying Options" (no buy box seller) or the "New (n) from" link (a buy box seller).
 	// When the page has neither, the same product is loaded with ?aod=1, which opens the panel by itself.
-	// The panel lists about 10 offers and loads the rest as it is scrolled, so it is scrolled until two scrolls in a row bring nothing new, or 15
-	// rounds. The panel's own count ("14 other options") is only a lower bound, never a stop signal: card #59 showed panels that print "11 other
-	// options" and list 13 sellers, so stopping at the count lost the last offer and made a seller look absent. The list is complete when at least
-	// that many offers were read, or when the panel shows no count. A panel that cannot be read returns no names and "not complete": the page is then not judged (sellerVerdict).
+	// The panel lists 12 offers first and loads ten more each time its scroll box reaches the bottom, so it is scrolled until the elements read
+	// reach what its own count promises ("11 other options" means 13 elements, see panelOffersNeeded), or two scrolls in a row bring nothing new,
+	// or 15 rounds. The list is complete when the elements read reach the count's lower threshold, or when the panel shows no count. (Card #59:
+	// stopping at N + 1 lost the 13th element, and the seller looked absent.) A panel that cannot be read returns no names and "not complete":
+	// the page is then not judged (sellerVerdict).
 	private async readSellersOfAllOffers(tab: Page, detailPage: ProductListingPage, asin: string): Promise<{ names: string[]; complete: boolean }> {
 		log.info(`Product ${asin}: the main offer is not from the expected seller, so the sellers of all the offers are read`);
 		try {
@@ -220,10 +221,16 @@ class ProductPageFlows {
 			await tab.waitForTimeout(1_000);
 
 			const countText: string = ((await detailPage.offerCountTextIndividualPage.first().textContent({ timeout: 2_000 }).catch(() => "")) ?? "").replace(/\s+/g, " ").trim();
-			const expected: number | null = panelOfferCount(countText);
+			const need = panelOffersNeeded(countText);
+			const startedAt: number = Date.now();
+			let scrolls: number = 0;
 			let quietRounds: number = 0;
 			for (let round = 0; round < 15 && quietRounds < 2; round++) {
 				const before: number = await detailPage.offerSellersIndividualPage.count();
+				if (need !== null && before >= need.stopAt) {
+					break;
+				}
+				scrolls++;
 				// The panel loads the next ten offers when its own scroll box (#all-offers-display-scroller) reaches the bottom. The box is moved
 				// there directly, and the last seller is scrolled into view as well (the way that read up to 32 offers on CI).
 				await tab.evaluate(() => {
@@ -238,9 +245,9 @@ class ProductPageFlows {
 			}
 
 			const total: number = await detailPage.offerSellersIndividualPage.count();
-			const complete: boolean = expected === null || total >= expected;
+			const complete: boolean = need === null || total >= need.completeAt;
 			const names: string[] = (await detailPage.offerSellersIndividualPage.allInnerTexts()).map((name) => name.replace(/\s+/g, " ").trim()).filter((name) => name !== "");
-			log.info(`Product ${asin}: the link to the offers says '${linkText}', the panel says '${countText}' (${expected ?? "no count"} expected), ${names.length} offer(s) from ${new Set(names).size} seller(s) read: ${complete ? "complete" : "CUT SHORT"}`);
+			log.info(`Product ${asin}: the link to the offers says '${linkText}', the panel says '${countText}', ${total} seller elements in the page, ${need?.stopAt ?? "no count"} needed; ${scrolls} scroll(s), ${Date.now() - startedAt} ms; ${names.length} offer(s) from ${new Set(names).size} seller(s) read: ${complete ? "complete" : "CUT SHORT"}`);
 			return { names: [...new Set(names)], complete };
 		} catch (error) {
 			log.warn(`Product ${asin}: could not read the sellers of all offers (the page is not judged): ${error instanceof Error ? error.message.split("\n")[0] : error}`);

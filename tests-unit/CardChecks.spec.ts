@@ -3,7 +3,7 @@
 import { test, expect } from "@playwright/test";
 import { mrpOfMainOffer, type Card, type PriceBlock } from "../pages/ProductListingPage";
 import {
-	applyNoValuePolicy, cardItemName, cardRules, checkShare, deliveryAllowedParts, deliveryVerdict, indiaDay, pageLimit, panelOfferCount, priceVerdict, selfCheckVerdict, sellerVerdict, type Judged,
+	applyNoValuePolicy, cardItemName, cardRules, checkShare, deliveryAllowedParts, deliveryVerdict, indiaDay, pageLimit, panelOffersNeeded, priceVerdict, selfCheckVerdict, sellerVerdict, type Judged,
 } from "../utils/CardChecks";
 
 const card = (over: Partial<Card>): Card =>
@@ -328,11 +328,16 @@ test.describe("Seller strictness", () => {
 	test("seller not in a complete list: does not fit", () => {
 		expect(sellerVerdict(page("Other Shop", ["A", "B"], true), "Dawntech Etel").verdict).toBe("does not fit");
 	});
-	test("the panel's own count: other options count the pinned offer too", () => {
-		expect(panelOfferCount("14 other options")).toBe(15);
-		expect(panelOfferCount("1 other option")).toBe(2);
-		expect(panelOfferCount("3 options")).toBe(3);
-		expect(panelOfferCount("")).toBeNull();
+	// Java CI logs of 2026-12-19: "N other options" holds N + 2 elements when fully loaded. Stop at N + 2, complete from N + 1.
+	test("the panel's own count: 'N other options' needs N + 2 elements to stop and N + 1 to be complete", () => {
+		expect(panelOffersNeeded("11 other options")).toEqual({ stopAt: 13, completeAt: 12 });
+		expect(panelOffersNeeded("14 other options")).toEqual({ stopAt: 16, completeAt: 15 });
+		expect(panelOffersNeeded("1 other option")).toEqual({ stopAt: 3, completeAt: 2 });
+		expect(panelOffersNeeded("Currently, there are no other sellers matching your location")).toBeNull();
+	});
+	test("the panel's own count: 'N options' needs N, no count means complete (null)", () => {
+		expect(panelOffersNeeded("3 options")).toEqual({ stopAt: 3, completeAt: 3 });
+		expect(panelOffersNeeded("")).toBeNull();
 	});
 
 	// Must fail: one mismatch among readable pages (test.fail passes only if checkShare fails).

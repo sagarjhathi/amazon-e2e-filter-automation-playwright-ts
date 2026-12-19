@@ -215,11 +215,16 @@ export function badgeVerdict(product: BadgeFacts, option: string): Judged {
 	return { what, verdict: product.badge !== "" ? "fits" : "does not fit" };
 }
 
-// The offers panel prints its own count: "14 other options" (the main offer is pinned above them, so it is one more) or "3 options".
-// Returns how many offers the panel should list, or null when the text holds no count.
-export function panelOfferCount(text: string): number | null {
+// The offers panel prints its own count: "11 other options" or "3 options". Java CI logs of 2026-12-19: a panel that says "N other options" holds
+// N + 2 seller elements when fully loaded (the other offers, the pinned offer, and one more); it shows 12 first and loads ten at a time as its
+// scroll box is moved to the bottom. So the scroll stops when N + 2 elements are read (N when the text says only "N options"), and the list is
+// complete from N + 1 (N). Returns null when the text holds no count.
+export type PanelNeed = { stopAt: number; completeAt: number };
+export function panelOffersNeeded(text: string): PanelNeed | null {
 	const match: RegExpExecArray | null = /(\d+)\s+(other\s+)?options?\b/i.exec(text);
-	return match ? Number(match[1]) + (match[2] ? 1 : 0) : null;
+	if (!match) return null;
+	const count: number = Number(match[1]);
+	return match[2] ? { stopAt: count + 2, completeAt: count + 1 } : { stopAt: count, completeAt: count };
 }
 
 // The product is sold by the option's seller, in the buy box or in another offer. A seller that is not in the offers read is a mismatch only
