@@ -7,6 +7,7 @@ import ProductListingPage from '../pages/ProductListingPage';
 import AmazonLandingPage from "../pages/AmazonLandingPage";
 import GenericUtility from "../utils/GenericUtility"
 import { displayTypeMatch, rangeMatch } from "../utils/FilterMatcher";
+import { ignoredFor } from "../utils/IgnoreList";
 import BrandFilterFlows from "../flows/BrandFilterFlows"
 import SharedFilterFlows from "../flows/SharedFilterFlows";
 import testData from '../testdata/searchTerms.json';
@@ -499,7 +500,11 @@ if (appliesTo("Display Type", searchTerm)) sharded(`${searchTerm}: verifyingDisp
 
 
 
-		let results:Map<string,string | number |boolean |null |string[]>[] =await sharedFilterFlows.applyFilterAndValidateProductsWithResult(productPage.listDisplayTypeOptionsBy,"displaytype");
+		// Options on the ignore list (testdata/ignoredOptions.json, "Display Type") are not applied and not judged; the log and the report say which.
+		const ignoredDisplayTypes: string[] = ignoredFor("Display Type", searchTerm, testInfo).map((entry) => entry.option);
+		let results:Map<string,string | number |boolean |null |string[]>[] =await sharedFilterFlows.applyFilterAndValidateProductsWithResult(productPage.listDisplayTypeOptionsBy,"displaytype", { skipOptions: ignoredDisplayTypes });
+		// An option Amazon removed from the list while the test ran is not a failure; the report says so.
+		sharedFilterFlows.droppedOptions.forEach((option) => testInfo.annotations.push({ type: "dropped-option", description: `Display Type '${option}' was no longer in the list when its turn came` }));
 
 		// 1. Filter applied: every option should have been clicked and shown as applied.
 		expect.soft(sharedFilterFlows.notAppliedOptions.length, `Every filter option was applied (not applied: ${sharedFilterFlows.notAppliedOptions.join(', ') || 'none'})`).toBe(0);

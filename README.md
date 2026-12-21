@@ -81,14 +81,15 @@ The test first waits up to 10 seconds for the left navigation to appear, so a sl
 | Card self-check | cards | (M.R.P. - price) / M.R.P. rounds to the printed discount | every judged card (`SELF_CHECK`) |
 | Pay On Delivery | product pages | the page read shows the Pay on Delivery card (a product that cannot be shipped to the location is not judged) | every judged page (`PAY_ON_DELIVERY`) |
 | Top Brands | product pages | the page read shows the Top Brand card | every judged page (`TOP_BRAND`) |
-| Seller | product pages | the product is sold by the option's seller, in the buy box or in another offer | every page that was read must fit (a page that could not be read, or whose offers list was cut short or unread, is not judged) |
+| Seller | product pages | the product is sold by the option's seller, in the buy box or in another offer | every page that was read must fit (a page that could not be read, or whose offers list was cut short or unread, is not judged); an option where no page could be judged fails too (B-76) |
 | Rating | cards and product pages | the rating on the card equals the one on the product page (within 0.1) | every judged page (`CARD_RATING`) |
 
 Each item is judged `fits`, `does not fit` or `no value` (the page does not show what the rule needs). Items with no value are listed, not judged, except for Price, Discount and the card self-check: there a card that shows nothing to judge counts as "does not fit" and its message says what is missing (for example "the card shows no price"). The checks are strict by default: every judged item must fit, and the share is a setting, not a number in the code. When not one item could be judged (or the list is empty), the check fails. The rules and the settings are in `utils/CardChecks.ts`; its header lists them:
 
 - `CARD_THRESHOLD_<KEY>`: share of the judged items that must fit, 0 to 1 (default 1).
 - `CARD_NO_VALUE_FAILS_<KEY>`: `true` or `false`; whether an item with no value counts as "does not fit" (default `true` for `PRICE`, `DISCOUNT`, `SELF_CHECK`, `false` for the rest).
-- `CARD_NOTHING_JUDGED`: `fail` (default) or `inconclusive`.
+- `CARD_NOTHING_JUDGED`: `fail` (default) or `inconclusive`. Applies to a Seller option too: one where no page was opened or none could be judged.
+- `IGNORE_LIST`: `off` runs every filter option, ignoring `testdata/ignoredOptions.json`.
 - `CARD_DISCOUNT_BUFFER`: points a card's "NN% off" may be below the Discount option's level (default 0).
 - `<KEY>` is `BRANDS`, `CUSTOMER_REVIEWS`, `FREE_DELIVERY`, `DISCOUNT`, `PRICE`, `SELF_CHECK`, `CARD_RATING`, `PAY_ON_DELIVERY` or `TOP_BRAND`.
 
@@ -130,6 +131,7 @@ testdata/searchTerms.json               the search terms the tests run for
 testdata/filterCoverage.json            which search terms each main-suite filter test runs for
 testdata/filterHeadings.json            filter headings that differ per search term
 testdata/enabledTests.json              on/off switch for each kind of test, both suites
+testdata/ignoredOptions.json            filter options a check does not judge (Brands, Seller, Display Type, other card filters), each with its reason; read by utils/IgnoreList.ts
 utils/                                  CardChecks.ts (rules, verdicts, aliases), FilterMatcher.ts, GenericUtility.ts,
                                         CaptchaHandler.ts, RunConfig.ts, Logger.ts, TestHooks.ts
 playwright.config.ts                    runner settings and reporters of the main suite
@@ -305,6 +307,7 @@ Open the [landing page](https://sagarjhathi.github.io/amazon-e2e-filter-automati
 - **The target is not always available to automation.** Amazon sometimes returns a "rush hour" page or a "Continue shopping" page, especially after many quick requests or from datacenter addresses such as CI runners. When that happens the filters are not on the page, so the tests are skipped with the reason "Blocked by Amazon". A CI report can therefore show many tests as skipped; that reflects what the site served, not a defect in a filter. The brand, specification and card checks can still fail for real, or because Amazon served different results to CI. Running the suite locally from a normal connection gives real results.
 - **Green is not the same as tested.** A skipped test is neither a pass nor a failure, so a run in which Amazon blocked most pages can still end green (for example a card-checks run with 47 of 50 tests skipped). Always read the skipped count and the skip reasons. There is no automatic flag for this yet.
 - **The card checks are strict on purpose.** Every judged card must fit, so a real mismatch is not hidden by a share. Expect red runs at first; a share is loosened per check with a setting and a written reason (B-46). Amazon's own basis for the Discount filter is not on the page, so the Discount check only looks for "NN% off" in the card text. Some Amazon data is simply wrong (one card prints a price of 2374 with an M.R.P. of 237400), which fails the card self-check.
+- **The ignore list** (`testdata/ignoredOptions.json`): an option listed under a check name (a card filter heading, `Seller`, or `Display Type` in the main suite) is not applied and not read; the test log and the report (annotation `ignored-option`) say which and why. Add an entry only with evidence (run number, what the page showed). `IGNORE_LIST=off` ignores the list.
 - **A Seller mismatch fails the option** (D46): one product page that was read and shows no matching seller is enough. A page that could not be read is not judged, and neither is one whose offers panel was cut short or could not be read and does not name the seller (the panel is scrolled to its own count, "14 other options").
 - **Locators depend on Amazon's markup,** which can change at any time.
 - **Results depend on live data,** so the filter options and products seen differ from run to run. Every run, standard or cron, opens every product the page lists under each filter option (D46); use `PRODUCTS=3` for a small local run. Opening that many pages is heavy on the site and slow: the README asks for sparing use, so run it on CI, not in a loop.

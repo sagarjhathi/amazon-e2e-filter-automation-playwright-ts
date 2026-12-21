@@ -41,8 +41,8 @@ flows/      multi-step journeys across pages and tabs; return plain results
 pages/      locators and single-page actions (AmazonLandingPage, ProductListingPage)
 tests/      AmazonAll.spec.ts (main suite), CardFilterChecks.spec.ts (card suite)
 tests-unit/ unit tests of the rule code and the test data (no browser, no Amazon)
-testdata/   searchTerms.json, filterCoverage.json, filterHeadings.json, enabledTests.json (on/off per kind of test), shardEstimates.json (seconds per test, used to group the CI shards)
-utils/      CardChecks (card rules, verdicts, aliases), ShardGroups (which CI shard runs which test), FilterMatcher, GenericUtility, CaptchaHandler, RunConfig, Logger, TestHooks
+testdata/   searchTerms.json, filterCoverage.json, filterHeadings.json, enabledTests.json (on/off per kind of test), ignoredOptions.json (filter options a check does not judge, each with its reason), shardEstimates.json (seconds per test, used to group the CI shards)
+utils/      CardChecks (card rules, verdicts, aliases), ShardGroups (which CI shard runs which test), IgnoreList (reads ignoredOptions.json), FilterMatcher, GenericUtility, CaptchaHandler, RunConfig, Logger, TestHooks
 playwright.config.ts               main config (ignores the card spec)
 playwright.card-checks.config.ts   card config, built on the main one
 playwright.unit.config.ts          unit test config (no browser); script `npm run test:unit`
@@ -129,6 +129,7 @@ Optional env vars: `SLOWMO` (ms pause per action), `PW_WORKERS`, `BROWSERS`, `IS
 | Verdict | `fits`, `does not fit` or `no value` for one item; `no value` is listed, not judged |
 | Threshold | share of judged items that must fit for a check to pass (`cardRules`) |
 | Alias | another name a brand carries in titles (iPhone for Apple), in `brandAliases` |
+| Ignore list | `testdata/ignoredOptions.json`: options a check does not apply or judge (Brands, Seller, Display Type, other card filters); each has a reason and shows in the test log and as an `ignored-option` annotation; `IGNORE_LIST=off` ignores it |
 | Shard | one of 4 parallel CI jobs; each runs the tests tagged `@shardN` (`--grep`), grouped by estimated run time in `utils/ShardGroups.ts` |
 | Blocked by Amazon | skip reason when a 503 or "Continue shopping" page stays after the reloads |
 | Collected | JSON written by `saveCollected` to `collected/` before any check |

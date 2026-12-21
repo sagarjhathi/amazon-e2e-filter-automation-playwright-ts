@@ -21,9 +21,10 @@ import testData from "../testdata/searchTerms.json";
 import enabledTests from "../testdata/enabledTests.json";
 import {
 	BADGE_PRODUCTS, RATING_PRODUCTS, SELLER_PRODUCTS, Judged,
-	badgeVerdict, cardItemName, cardRules, checkShare, firstNumber, logRule, logSellerResult, priceVerdict, ratingVerdict, sameSeller, saveCollected, selfCheckVerdict, sellerSummary, sellerVerdict, shareRule,
+	badgeVerdict, cardItemName, cardRules, checkShare, optionsSummary, type ShareResult, firstNumber, logRule, logSellerResult, priceVerdict, ratingVerdict, sameSeller, saveCollected, selfCheckVerdict, sellerSummary, sellerVerdict, shareRule,
 } from "../utils/CardChecks";
 import { useTestLog } from "../utils/TestHooks";
+import { ignoredFor } from "../utils/IgnoreList";
 import Logger from "../utils/Logger";
 
 const log = Logger.for("CardFilterChecks");
@@ -54,13 +55,17 @@ for (const searchTerm of testData.searchTerms) {
 			await cardFilterFlows.openSearchResults(searchTerm);
 			await genericUtility.requireFilter(heading);
 
-			const results = await cardFilterFlows.applyFilterAndReadCards(productPage.getFilterLinksByHeading(heading), heading);
+			// Options on the ignore list (testdata/ignoredOptions.json) are not applied and not judged; the log and the report say which.
+			const ignored = ignoredFor(heading, searchTerm, testInfo).map((entry) => entry.option);
+			const results = await cardFilterFlows.applyFilterAndReadCards(productPage.getFilterLinksByHeading(heading), heading, { skipOptions: ignored });
 			saveCollected(searchTerm, heading, results);
 
 			expect.soft(cardFilterFlows.notAppliedOptions, "Options not applied").toEqual([]);
+			const rows: { option: string; result: ShareResult }[] = [];
 			for (const { option, cards } of results) {
-				checkShare(`${searchTerm} ${heading} '${option}'`, cards.map((card) => ({ what: cardItemName(heading, card), verdict: rule(option, card) })), key);
+				rows.push({ option, result: checkShare(`${searchTerm} ${heading} '${option}'`, cards.map((card) => ({ what: cardItemName(heading, card), verdict: rule(option, card) })), key) });
 			}
+			log.info(optionsSummary(`${searchTerm} ${heading}`, rows, ignored, cardFilterFlows.notAppliedOptions, cardFilterFlows.droppedOptions));
 			expect(results.flatMap((result) => result.cards).length, "At least one card was read").toBeGreaterThan(0);
 		});
 	}
@@ -175,23 +180,30 @@ for (const searchTerm of testData.searchTerms) {
 		await cardFilterFlows.openSearchResults(searchTerm);
 		await genericUtility.requireFilter("Seller");
 
-		const results = await cardFilterFlows.applyFilterAndReadCards(productPage.getFilterLinksByHeading("Seller"), "Seller");
+		const ignored = ignoredFor("Seller", searchTerm, testInfo).map((entry) => entry.option);
+		const results = await cardFilterFlows.applyFilterAndReadCards(productPage.getFilterLinksByHeading("Seller"), "Seller", { skipOptions: ignored });
 		expect.soft(cardFilterFlows.notAppliedOptions, "Options not applied").toEqual([]);
 
 		// The product is sold by the option's seller in the buy box or in another offer. An unavailable product has no offer to read, so it is not opened.
 		const judged: Judged[] = [];
 		const saved = [];
+		const sellerRows: { option: string; result: ShareResult }[] = [];
 		for (const { option, cards } of results) {
 			const products = await productPageFlows.readSellers(cards.filter((card) => !isUnavailable(card)), SELLER_PRODUCTS, (seller) => sameSeller(seller, option));
 			saved.push({ option, products });
 			const verdicts: Judged[] = products.map((product) => sellerVerdict(product, option));
 			logSellerResult(`${searchTerm} Seller`, option, verdicts);
-			// One page that was read and shows no matching seller fails the option (D46). Pages that could not be read are not judged; an option
-			// where none could be read is left to the overall check below.
-			if (verdicts.some((item) => item.verdict !== "no value")) checkShare(`${searchTerm} Seller '${option}'`, verdicts, "SELLER");
+			if (products.length === 0) log.warn(`${searchTerm} Seller '${option}': no product page was opened (${cards.length} card(s) read, ${cards.filter((card) => isUnavailable(card)).length} unavailable or without a main offer)`);
+			// One page that was read and shows no matching seller fails the option (D46). An option where nothing could be judged fails too (B-76): before,
+			// it was skipped here and only the overall check below looked, so an option with no page opened (every card without a main offer) passed unseen.
+			// CARD_NOTHING_JUDGED=inconclusive turns that into an annotation. The ignore list is the place for an option known to show nothing.
+			sellerRows.push({ option, result: checkShare(`${searchTerm} Seller '${option}'`, verdicts, "SELLER") });
+			// OLD (B-76), kept until the new rule has run on CI:
+			// if (verdicts.some((item) => item.verdict !== "no value")) checkShare(`${searchTerm} Seller '${option}'`, verdicts, "SELLER");
 			judged.push(...verdicts);
 		}
 		log.info(sellerSummary(`${searchTerm} Seller`, saved.flatMap((entry) => entry.products)));
+		log.info(optionsSummary(`${searchTerm} Seller`, sellerRows, ignored, cardFilterFlows.notAppliedOptions, cardFilterFlows.droppedOptions));
 		saveCollected(searchTerm, "Seller pages", saved);
 
 		// The mismatches are also listed as annotations, so the report shows them without opening the log.
