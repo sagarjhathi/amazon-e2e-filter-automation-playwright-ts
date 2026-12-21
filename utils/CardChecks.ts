@@ -120,6 +120,8 @@ const brandAliases: Record<string, string[]> = {
 	// Seen in card run #50 (2026-12-16): titles say "BlackZone", and "Leaf Bass" / "Leaf Buds" for the brand listed as Leaf Studios.
 	"black zone": ["blackzone"],
 	"leaf studios": ["leaf"],
+	// Seen in card #64 (2026-12-21): Tecno's phones are titled "Spark 50 5G ..." with no brand name.
+	tecno: ["spark"],
 };
 
 // The brand, or one of its aliases, is a whole word of the title.
@@ -304,7 +306,9 @@ export function applyNoValuePolicy(key: CheckKey, items: Judged[]): Judged[] {
 // Counts the judged items and fails (softly, so every check of the test is reported) when the share that fits is under the threshold of the check.
 // When nothing could be judged (an empty list, or every item shows no value) the check fails too, unless CARD_NOTHING_JUDGED=inconclusive:
 // then it is marked "inconclusive" on the test and does not fail.
-export function checkShare(label: string, allItems: Judged[], key: CheckKey): void {
+// Returns what it counted, so a test can write one summary line over all its options (optionsSummary).
+export type ShareResult = { fits: number; judged: number; noValue: number; passed: boolean };
+export function checkShare(label: string, allItems: Judged[], key: CheckKey): ShareResult {
 	const threshold: number = thresholdOf(key);
 	const items: Judged[] = applyNoValuePolicy(key, allItems);
 	const fits: number = items.filter((item) => item.verdict === "fits").length;
@@ -330,9 +334,18 @@ export function checkShare(label: string, allItems: Judged[], key: CheckKey): vo
 			log.warn(`${message}, so the check fails`);
 			expect.soft(false, message).toBe(true);
 		}
-		return;
+		return { fits, judged, noValue, passed: false };
 	}
 	expect.soft(fits / judged, `${label}: the share that fits must be at least ${threshold}. Not fitting: ${misfits.join(" | ")}`).toBeGreaterThanOrEqual(threshold);
+	return { fits, judged, noValue, passed: fits / judged >= threshold };
+}
+
+// One line at the end of a test that reads its options: how many were judged, which failed (with their share), and what was left out and why.
+// One grep for OPTIONS SUMMARY in a test log shows whether the test worked, which option needs a look, and whether the ignore list or Amazon removed any.
+export function optionsSummary(label: string, rows: { option: string; result: ShareResult }[], ignored: string[], notApplied: string[], dropped: string[]): string {
+	const failed: string[] = rows.filter((row) => !row.result.passed).map((row) => `${row.option} (${row.result.fits} of ${row.result.judged})`);
+	const list = (names: string[]): string => names.length === 0 ? "none" : names.join(" | ");
+	return `OPTIONS SUMMARY ${label}: ${rows.length} option(s) judged, ${rows.length - failed.length} passed, ${failed.length} failed${failed.length > 0 ? ` [${failed.join(" | ")}]` : ""}; ignored by the list: ${list(ignored)}; not applied: ${list(notApplied)}; dropped (no longer listed): ${list(dropped)}`;
 }
 
 // Saves what was read as collected/<search term>__<name>.json, before any check, so it is kept even when a check fails.
