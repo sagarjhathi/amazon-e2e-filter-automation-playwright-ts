@@ -5,6 +5,7 @@ import GenericUtility from "../utils/GenericUtility";
 import RunConfig from "../utils/RunConfig";
 import Logger from "../utils/Logger";
 import { selfCheckVerdict } from "../utils/CardChecks";
+import { sameName } from "../utils/IgnoreList";
 
 const log = Logger.for("CardFilterFlows");
 
@@ -83,8 +84,8 @@ class CardFilterFlows {
 	// ---- Flow 1: apply each option of a filter and read the cards ----
 
 	// filterName is the heading in the left navigation, for example "Brands". Returns the cards read under each option.
-	// Optional: onlyOptions limits it to the options with these names.
-	async applyFilterAndReadCards(filterOptionsBy: Locator, filterName: string, settings: { onlyOptions?: string[] } = {}): Promise<OptionCards[]> {
+	// Optional: onlyOptions limits it to the options with these names; skipOptions leaves out the options with these names (the ignore list, utils/IgnoreList.ts).
+	async applyFilterAndReadCards(filterOptionsBy: Locator, filterName: string, settings: { onlyOptions?: string[]; skipOptions?: string[] } = {}): Promise<OptionCards[]> {
 		this.listingUrl = this.page.url();
 
 		// 1. The names of the options, read once from the expanded list. From here on an option is found by its name, not its position.
@@ -97,7 +98,13 @@ class CardFilterFlows {
 		log.info(`'${filterName}' options on the page: [${listed.join(" | ")}]`);
 
 		const wanted: string[] = settings.onlyOptions ?? [];
-		const chosen: string[] = wanted.length === 0 ? listed : listed.filter((name) => wanted.some((want) => want.toLowerCase() === name.toLowerCase()));
+		const skipped: string[] = settings.skipOptions ?? [];
+		const asked: string[] = wanted.length === 0 ? listed : listed.filter((name) => wanted.some((want) => want.toLowerCase() === name.toLowerCase()));
+		const chosen: string[] = asked.filter((name) => !skipped.some((skip) => sameName(skip, name)));
+		const leftOut: string[] = asked.filter((name) => !chosen.includes(name));
+		if (leftOut.length > 0) log.info(`'${filterName}': ${leftOut.length} option(s) left out by the ignore list: [${leftOut.join(" | ")}]`);
+		for (const skip of skipped.filter((name) => !listed.some((seen) => sameName(name, seen)))) log.info(`'${filterName}': the ignore list names '${skip}', which is not among this page's options`);
+		if (chosen.length === 0 && skipped.length > 0) log.warn(`'${filterName}': every option is on the ignore list or was not asked for, so nothing will be read and the test will fail on "nothing read"`);
 		const options: string[] = chosen.slice(0, RunConfig.filterOptionLimit(chosen.length));
 		log.section(`FILTER '${filterName}': checking ${options.length} of ${listed.length} option(s)${wanted.length > 0 ? `, only [${wanted.join(" | ")}] was asked for` : ""}`);
 

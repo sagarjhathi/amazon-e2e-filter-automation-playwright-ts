@@ -1,5 +1,6 @@
 import { errors, Locator, Page, TestInfo } from "@playwright/test";
 import ProductListingPage from "../pages/ProductListingPage";
+import { sameName } from "../utils/IgnoreList";
 import GenericUtility from "../utils/GenericUtility";
 import RunConfig from "../utils/RunConfig";
 import { deliveryAllowedParts, deliveryVerdict } from "../utils/CardChecks";
@@ -40,6 +41,8 @@ class SharedFilterFlows {
 
 	// Filter options that could not be clicked or did not show as applied; the test reports them.
 	notAppliedOptions: string[] = [];
+	// Options that were in the list when it was read but were gone when their turn came (Amazon re-renders the list). Not a failure, as in the card flow.
+	droppedOptions: string[] = [];
 
 	// The listing before any option is applied. A reload keeps the applied option (it is in the address), so going back
 	// here is how the page is reset to the unfiltered list when the Clear control cannot be clicked.
@@ -57,7 +60,8 @@ class SharedFilterFlows {
 
 	// For each option of the filter: apply it, open the first products one by one and read their details, then clear it.
 	// Returns one map per product read. The test compares each map with the filter option it was read under.
-	async applyFilterAndValidateProductsWithResult(filterOptionsBy: Locator, filterName: string): Promise<ProductResult[]> {
+	// Optional: skipOptions leaves out the options with these names (the ignore list, utils/IgnoreList.ts); they are not applied and not read.
+	async applyFilterAndValidateProductsWithResult(filterOptionsBy: Locator, filterName: string, settings: { skipOptions?: string[] } = {}): Promise<ProductResult[]> {
 		const flowStartedAt: number = Date.now();
 		this.listingUrl = this.page.url();
 
@@ -68,20 +72,39 @@ class SharedFilterFlows {
 			return [];
 		}
 
-		const optionsToCheck: number = RunConfig.filterOptionLimit(optionCount);
-		log.section(`FILTER '${filterName}': ${optionCount} option(s) on the page, checking ${optionsToCheck} (${await this.where()})`);
+		// The names are read once, here, and each option is then found by its NAME (the locators of applyOption and clearAppliedOption use the name),
+		// never by its position: the list re-renders after every apply and clear, so a position can point at another option. The ignore list
+		// (utils/IgnoreList.ts) is applied to the names first, and the limit (FILTER_OPTIONS) to what is left.
+		await this.genericUtility.clearBlockers();
+		const listed: string[] = [...new Set((await filterOptionsBy.allInnerTexts()).map((text) => text.trim()).filter((text) => text !== ""))];
+		if (listed.length === 0) log.warn(`'${filterName}': the list counted ${optionCount} option(s) but no option name could be read (the list changed between the count and the read); nothing will be checked`);
+		const skipped: string[] = settings.skipOptions ?? [];
+		const asked: string[] = listed.filter((name) => !skipped.some((skip) => sameName(skip, name)));
+		const leftOut: string[] = listed.filter((name) => !asked.includes(name));
+		if (leftOut.length > 0) log.info(`'${filterName}': ${leftOut.length} option(s) left out by the ignore list: [${leftOut.join(" | ")}]`);
+		for (const skip of skipped.filter((name) => !listed.some((seen) => sameName(name, seen)))) log.info(`'${filterName}': the ignore list names '${skip}', which is not among the options on this page`);
+		const names: string[] = asked.slice(0, RunConfig.filterOptionLimit(asked.length));
+		log.section(`FILTER '${filterName}': ${listed.length} option(s) on the page [${listed.join(" | ")}], checking ${names.length} (${await this.where()})`);
 
 		const results: ProductResult[] = [];
 
-		for (let position = 0; position < optionsToCheck; position++) {
+		for (let index = 0; index < names.length; index++) {
 
-			// 1. Which option is next (read live, the list changes after every apply and clear).
-			const filterValue: string | null = await this.readOptionName(filterOptionsBy, filterName, position);
-			if (filterValue === null) {
-				break;
-			}
+			// 1. Which option is next: by name.
+			const filterValue: string = names[index];
 			const optionStartedAt: number = Date.now();
-			log.section(`OPTION ${position + 1} of ${optionsToCheck}: '${filterValue}'`);
+			log.section(`OPTION ${index + 1} of ${names.length}: '${filterValue}'`);
+
+			// 1b. The list re-renders after every apply and clear, so the option may be gone: look once, wait 3s, look once more. Still not listed: it is
+			// dropped (logged, not a failure) and the next option follows. No click is tried, so no 15s timeout and no retry of the test.
+			if (!(await this.optionIsListed(filterOptionsBy, filterValue))) {
+				await this.page.waitForTimeout(3_000);
+				if (!(await this.optionIsListed(filterOptionsBy, filterValue))) {
+					this.droppedOptions.push(filterValue);
+					log.warn(`'${filterValue}' is no longer in the '${filterName}' list (Amazon changed it since it was read), so it is dropped, not failed`);
+					continue;
+				}
+			}
 
 			// 2. Apply it. If it cannot be applied, it is recorded in notAppliedOptions and we move on.
 			if (!(await this.applyOption(filterName, filterValue, optionStartedAt))) {
@@ -190,7 +213,7 @@ class SharedFilterFlows {
 	// The closing banner of a filter: the totals, then the options that could not be applied (if any).
 	private logFilterDone(filterName: string, totals: string, flowStartedAt: number): void {
 		const notApplied: string = this.notAppliedOptions.length === 0 ? "none" : this.notAppliedOptions.join(" | ");
-		log.section(`FILTER '${filterName}' DONE in ${this.secondsSince(flowStartedAt)}s: ${totals}; options not applied: ${notApplied}`);
+		log.section(`FILTER '${filterName}' DONE in ${this.secondsSince(flowStartedAt)}s: ${totals}; options not applied: ${notApplied}; dropped (no longer listed): ${this.droppedOptions.join(" | ") || "none"}`);
 	}
 
 
@@ -275,6 +298,15 @@ class SharedFilterFlows {
 			// The list changed between the count and the read. End the loop instead of failing the whole test.
 			log.warn(`Option ${position + 1} could not be read (the list changed); stopping the '${filterName}' filter early`);
 			return null;
+		}
+	}
+
+	// True when the option is in the live list. When the list cannot be read it counts as listed, so the normal apply path deals with it.
+	private async optionIsListed(filterOptionsBy: Locator, filterValue: string): Promise<boolean> {
+		try {
+			return (await filterOptionsBy.allInnerTexts()).some((text) => sameName(text, filterValue));
+		} catch {
+			return true;
 		}
 	}
 
