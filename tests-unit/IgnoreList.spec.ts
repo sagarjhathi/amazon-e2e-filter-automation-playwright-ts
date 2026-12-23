@@ -114,4 +114,13 @@ test.describe("brand alias tecno", () => {
 		expect(brandRule("Ultimate Ears", card("Logitech UE WONDERBOOM Portable Speaker"))).toBe("fits");
 		expect(brandRule("Ultimate Ears", card("Blue Portable Speaker"))).toBe("does not fit");
 	});
+	test("XBOOM fits LG, Speak 410 fits Jabra and PX7S3 fits Bowers & Wilkins; look-alike titles do not", () => {
+		expect(brandRule("LG", card("XBOOM Go Portable Bluetooth Speaker"))).toBe("fits");
+		expect(brandRule("LG", card("Xboomer Portable Speaker"))).toBe("does not fit");
+		expect(brandRule("Jabra", card("Speak 410 for PC, Office Speakerphone"))).toBe("fits");
+		expect(brandRule("Jabra", card("Office Speaker 410 Speakerphone"))).toBe("does not fit");
+		expect(brandRule("Bowers & Wilkins", card("PX7S3/CW Over Ear Noise Cancelling Headphones"))).toBe("fits");
+		expect(brandRule("Bowers & Wilkins", card("PX7 S3 Over Ear Headphones"))).toBe("fits");
+		expect(brandRule("Bowers & Wilkins", card("PX8 Over Ear Headphones"))).toBe("does not fit");
+	});
 });

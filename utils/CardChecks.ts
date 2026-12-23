@@ -115,7 +115,7 @@ const brandAliases: Record<string, string[]> = {
 	// Amazon's titles write the name without the hyphen.
 	"audio-technica": ["audio technica"],
 	// Its speaker line is sold as "Zeppelin ..." with no brand name in the title.
-	"bowers & wilkins": ["zeppelin"],
+	"bowers & wilkins": ["zeppelin", "px7s3", "px7 s3"],
 	// Itel's phones and power banks are sold under the Zeno line.
 	itel: ["zeno"],
 	// Seen in card run #50 (2026-12-16): titles say "BlackZone", and "Leaf Bass" / "Leaf Buds" for the brand listed as Leaf Studios.
@@ -129,6 +129,9 @@ const brandAliases: Record<string, string[]> = {
 	"ant esports": ["ant"],
 	// Seen in card #67 (2026-12-23): titles carry the product line or short name ("Sound BlasterX G6", "Logitech UE WONDERBOOM").
 	"ultimate ears": ["ue"],
+	// Seen in card #68 (2026-12-23): titles carry only the product line ("XBOOM Go", "Speak 410"; "PX7S3" is with Bowers & Wilkins above).
+	lg: ["xboom"],
+	jabra: ["speak 410"],
 };
 
 // The brand, or one of its aliases, is a whole word of the title.
