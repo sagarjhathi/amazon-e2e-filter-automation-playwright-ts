@@ -13,7 +13,8 @@ const log = Logger.for("CardChecks");
 // BRANDS, CUSTOMER_REVIEWS, FREE_DELIVERY, DISCOUNT, PRICE, SELF_CHECK, CARD_RATING, PAY_ON_DELIVERY, TOP_BRAND, SELLER.
 //   CARD_THRESHOLD_<KEY>      share of the judged items that must fit, 0 to 1 (default 1: all of them)
 //   CARD_NO_VALUE_FAILS_<KEY> true: an item that shows nothing to judge counts as "does not fit", with the reason in its text.
-//                             Default true for PRICE, DISCOUNT and SELF_CHECK, false for the others
+//                             Default true for PRICE and DISCOUNT, false for the others (SELF_CHECK was true until 2026-12-21: a card
+//                             that prints no M.R.P. has nothing to compare, so it is listed, not failed)
 //   CARD_NOTHING_JUDGED       "fail" (default) or "inconclusive": what a check does when not one item could be judged
 //   CARD_DISCOUNT_BUFFER      points a card's "NN% off" may be below the Discount option's level (default 0)
 // Also read here: PRODUCTS, BADGE_PRODUCTS, RATING_PRODUCTS (how many pages to open: every card by default, or a number).
@@ -51,7 +52,7 @@ const envBoolean = (name: string, fallback: boolean): boolean => {
 export const thresholdOf = (key: CheckKey): number => envNumber(`CARD_THRESHOLD_${key}`, 1);
 
 // Whether an item that shows nothing to judge counts as "does not fit". On by default where the card itself is what is checked.
-const NO_VALUE_FAILS_BY_DEFAULT: CheckKey[] = ["PRICE", "DISCOUNT", "SELF_CHECK"];
+const NO_VALUE_FAILS_BY_DEFAULT: CheckKey[] = ["PRICE", "DISCOUNT"];
 const noValueFails = (key: CheckKey): boolean => envBoolean(`CARD_NO_VALUE_FAILS_${key}`, NO_VALUE_FAILS_BY_DEFAULT.includes(key));
 
 const nothingJudgedIsInconclusive = (): boolean => (process.env.CARD_NOTHING_JUDGED ?? "").trim().toLowerCase() === "inconclusive";
@@ -97,7 +98,7 @@ const hasWholeWord = (text: string, word: string): boolean =>
 const brandAliases: Record<string, string[]> = {
 	apple: ["iphone", "ipad", "macbook", "airpods", "imac"],
 	motorola: ["moto"],
-	creative: ["sound blaster"],
+	creative: ["sound blaster", "sound blasterx"],
 	plantronics: ["poly", "rig"],
 	jio: ["jiobharat", "jiophone"],
 	"polk audio": ["polk"],
@@ -122,6 +123,12 @@ const brandAliases: Record<string, string[]> = {
 	"leaf studios": ["leaf"],
 	// Seen in card #64 (2026-12-21): Tecno's phones are titled "Spark 50 5G ..." with no brand name.
 	tecno: ["spark"],
+	// Seen in card #65 (2026-12-21): the same brand spelled another way in titles ("XP-Pen" / "Xp-Pen", "Steel Series", "ANT Glory").
+	xppen: ["xp-pen", "xp pen"],
+	steelseries: ["steel series"],
+	"ant esports": ["ant"],
+	// Seen in card #67 (2026-12-23): titles carry the product line or short name ("Sound BlasterX G6", "Logitech UE WONDERBOOM").
+	"ultimate ears": ["ue"],
 };
 
 // The brand, or one of its aliases, is a whole word of the title.

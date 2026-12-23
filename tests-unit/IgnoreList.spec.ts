@@ -98,4 +98,20 @@ test.describe("brand alias tecno", () => {
 		expect(fits).toBe("fits");
 		expect(brandRule("Tecno", card("Samsung Galaxy M35 5G"))).toBe("does not fit");
 	});
+	// Card #65: the option is written one way, the titles another. Each alias is the same brand; another brand's title still does not fit.
+	test("XP-Pen, Steel Series and ANT spellings fit their brand; look-alike titles do not", () => {
+		expect(brandRule("XPPen", card("XP-Pen Artist 12 2nd Gen Display Tablet 11.9-inch"))).toBe("fits");
+		expect(brandRule("XPPen", card("Xp-Pen Deco Pro Medium Graphics Drawing Tablet"))).toBe("fits");
+		expect(brandRule("XPPen", card("Wacom One Drawing Tablet"))).toBe("does not fit");
+		expect(brandRule("SteelSeries", card("Steel Series Arctis GameBuds for PlayStation"))).toBe("fits");
+		expect(brandRule("SteelSeries", card("Logitech G Pro X Gaming Headset"))).toBe("does not fit");
+		expect(brandRule("Ant Esports", card("ANT Glory 10 Wired USB Headset, On Ear Headphones"))).toBe("fits");
+		expect(brandRule("Ant Esports", card("Giant Bass Wireless Headphones"))).toBe("does not fit");
+	});
+	test("Sound BlasterX fits Creative and UE fits Ultimate Ears; look-alike titles do not", () => {
+		expect(brandRule("Creative", card("Sound BlasterX G6, Hi-Res Gaming USB C DAC"))).toBe("fits");
+		expect(brandRule("Creative", card("FiiO K3 USB DAC, a sound card alternative"))).toBe("does not fit");
+		expect(brandRule("Ultimate Ears", card("Logitech UE WONDERBOOM Portable Speaker"))).toBe("fits");
+		expect(brandRule("Ultimate Ears", card("Blue Portable Speaker"))).toBe("does not fit");
+	});
 });

@@ -1,19 +1,8 @@
 {
-	"_about": "Filter options that a check does not judge, because the page cannot tell the truth for them. One list; the key is the check name. Read today by: the card suite (Brands, Discount, Customer Reviews, Eligible for Free Delivery: any card filter heading, and Seller) and the main suite (Display Type only; the switched-off main brands test does not read it). An option here is not applied and not read; the test log and the report list it with its reason (annotation ignored-option). terms limits an entry to those search terms (leave it out for all). Add an entry only with evidence in why (run number, what the page showed); remove it when Amazon data is fixed. IGNORE_LIST=off runs without the list.",
+	"_about": "Filter options that a check does not judge, because the page cannot tell the truth for them. One list; the key is the check name. Read today by: the card suite (Brands, Discount, Customer Reviews, Eligible for Free Delivery: any card filter heading, and Seller) and the main suite (Display Type only; the switched-off main brands test does not read it). An option here is not applied and not read; the test log and the report list it with its reason (annotation ignored-option). terms limits an entry to those search terms (leave it out for all). Add an entry only when no option card could ever be judged truthfully, never for one stray card or to make a test pass (D50), and only with evidence in why (run number, what the page showed); remove it when Amazon data is fixed. IGNORE_LIST=off runs without the list.",
 	"Brands": [
-		{ "option": "ist computers", "terms": ["Laptop"], "why": "reseller label: the cards under it are HP, Lenovo and Dell, 0 of 16 carry the name (card #64, B-13)" },
-		{ "option": "AKG", "terms": ["Headphones"], "why": "one card whose title carries no brand (K182 Studio Headphones), 15 of 16 fit (card #64)" },
-		{ "option": "Plantronics", "terms": ["Headphones"], "why": "one card whose title carries no brand (a mobile headset), 15 of 16 fit (card #64)" },
-		{ "option": "Shure", "terms": ["Headphones"], "why": "one card whose title carries no brand (a diversity headset system), 15 of 16 fit (card #64)" },
-		{ "option": "beyerdynamic", "terms": ["Headphones"], "why": "one card whose title spells it 'beyerdymanic' (a replacement headband), 15 of 16 fit (card #64)" },
-		{ "option": "KEF", "terms": ["Speaker"], "why": "one card whose title carries no brand ('P1 Desk Pad Black'), 15 of 16 fit (cards #56 and #64)" },
-		{ "option": "Redmi", "terms": ["Mobile"], "why": "one card whose title spells it 'Radmi', 15 of 16 fit (card #64)" },
-		{ "option": "YQSAVIOR", "terms": ["Tablet"], "why": "one of three titles carries no brand name (Android 15 Tablet, 10 Inch Tablets ...), 2 of 3 fit (card #64); thin evidence, only 3 cards" }
+		{ "option": "ist computers", "terms": ["Laptop"], "why": "reseller label: the cards under it are HP, Lenovo and Dell, 0 of 16 carry the name (card #64, B-13)" }
 	],
 	"Seller": [],
-	"Display Type": [
-		{ "option": "oled", "terms": ["Laptop", "Tablet"], "why": "Amazon lists products under oled whose Display Type row says lcd: Laptop Acer Swift Lite 14 (title says oled, its page also has a display technology oled line, B-77) and Tablet Domo Slate, Lenovo Tab, Samsung Tab A11+ (main #73); Laptop also in #72 (B-74), Tablet also in #68 (B-71)" },
-		{ "option": "amoled", "terms": ["Laptop", "Mobile"], "why": "Amazon lists products under amoled whose row says lcd or led: Mobile Samsung Galaxy F06 5G (main #73, #72 B-74, #67 B-68), Laptop ASUS Zenbook and MacBook rows led (main #67, B-68)" },
-		{ "option": "tft", "terms": ["Mobile"], "why": "one record: Mobile tft option on a product whose row says amoled, OnePlus Nord CE6 (main #68, B-71); not seen in #73" }
-	]
+	"Display Type": []
 }

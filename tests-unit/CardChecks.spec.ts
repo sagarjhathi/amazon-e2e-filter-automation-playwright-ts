@@ -133,11 +133,12 @@ test.describe("Brands rule", () => {
 });
 
 test.describe("no value policy and share check", () => {
-	// Pins D38: for Price, Discount and the self-check a card that shows nothing counts as not fitting; for the others it is only listed.
+	// D38, changed 2026-12-21: for Price and Discount a card that shows nothing counts as not fitting; the self-check and the others only list it.
 	test("the policy turns no value into does not fit where it is on", () => {
 		expect(applyNoValuePolicy("PRICE", [unknown])[0].verdict).toBe("does not fit");
 		expect(applyNoValuePolicy("DISCOUNT", [unknown])[0].verdict).toBe("does not fit");
-		expect(applyNoValuePolicy("SELF_CHECK", [unknown])[0].verdict).toBe("does not fit");
+		expect(applyNoValuePolicy("SELF_CHECK", [unknown])[0].verdict).toBe("no value");
+		withEnv({ CARD_NO_VALUE_FAILS_SELF_CHECK: "true" }, () => expect(applyNoValuePolicy("SELF_CHECK", [unknown])[0].verdict).toBe("does not fit"));
 		expect(applyNoValuePolicy("BRANDS", [unknown])[0].verdict).toBe("no value");
 		withEnv({ CARD_NO_VALUE_FAILS_BRANDS: "true" }, () => expect(applyNoValuePolicy("BRANDS", [unknown])[0].verdict).toBe("does not fit"));
 		withEnv({ CARD_NO_VALUE_FAILS_PRICE: "false" }, () => expect(applyNoValuePolicy("PRICE", [unknown])[0].verdict).toBe("no value"));
