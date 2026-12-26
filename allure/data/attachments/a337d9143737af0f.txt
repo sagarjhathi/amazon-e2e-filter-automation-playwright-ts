@@ -1,0 +1,21 @@
+Failed to fetch 'techDetails' for filter value -> LED and index -> 15
+Failed to fetch 'techDetails' for filter value -> OLED and index -> 0
+Failed to fetch 'techDetails' for filter value -> OLED and index -> 1
+Failed to fetch 'techDetails' for filter value -> OLED and index -> 2
+Failed to fetch 'techDetails' for filter value -> OLED and index -> 5
+Failed to fetch 'techDetails' for filter value -> OLED and index -> 6
+Failed to fetch 'techDetails' for filter value -> OLED and index -> 7
+Failed to fetch 'techDetails' for filter value -> OLED and index -> 8
+Failed to fetch 'techDetails' for filter value -> OLED and index -> 11
+Failed to fetch 'techDetails' for filter value -> OLED and index -> 15
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'hp professional 15 (2026), intel (i3 14th gen) core 3 100u - (16 gb/512 gb ssd/intel uhd graphics/windows 11 home) thin & light business laptop/15.6" display/turbo silver/copilot key/1.5kg/ms office'; not counting it as a mismatch
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'hp smartchoice omnibook 5 oled (previously pavilion), snapdragon x processor 45 tops (16gb lpddr5x,1tb ssd) 2k,16''/40.6cm, win11, office24, silver, 1.59kg, fb0001qu, multi-day battery ai laptop'; not counting it as a mismatch
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'hp omnibook 5 oled (previously pavilion), snapdragon x processor 45 tops (16gb lpddr5x, 512gb ssd), 2k 14''/35.6cm, win11, office24, silver, 1.29kg, he0014qu, multi-day battery, ai laptop'; not counting it as a mismatch
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'hp omnibook 5 ● intel core 5 series 3 processor 320 ● 8gb lpddr5 ● 512gb ssd ● 2k oled● gorilla glass 3 ● 14''/35.6cm● win11● office24● blue ●1.16kg ● mh0067tu● gan charger ● 42hrs battery ● ai laptop'; not counting it as a mismatch
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'hp omnibook 3 smartchoice● intel core ultra 5 225u● 12 tops● 16gb ddr5(upgradeable) ● 512gb ssd● 2k oled●14''/35.6cm● 300nits● win11● office24● silver● 1.4kg● ht0051tu● mini gan charger● ai laptop'; not counting it as a mismatch
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'lenovo yoga pro 7 aura edition intel evo core ultra 9 285h (32gb ram/1tb ssd/14.5" (36.8cm)/3k oled touchscreen/ai pc/copilot+ pc/windows 11/office home 2024 ai now/grey/1.5kg), 83kf004cin'; not counting it as a mismatch
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'asus zenbook 14 (2026),smartchoice,intel core ultra 9 285h,intel arc igpu,16gb ram,512gb ssd,oled,touch screen,14"(35.5 cm),win 11,m365 basic(1y),office 24,silver,1.28 kg,ux3405ca-ql1692ws,ai laptop'; not counting it as a mismatch
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'lenovo yoga slim 7 intel core ultra 7 155h 14"(35.5cm) wuxga-oled 400nits laptop (32gb ram/1tb ssd/ai pc/2wx4 speakers/windows 11/office home 2024/1yr adp free/grey/1.39kg), 83cv00d3in'; not counting it as a mismatch
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'lenovo legion 5 2025 intel core ultra 9 275hx | nvidia rtx 5070 8gb (16gb ram/512gb ssd/wqxga oled/165hz/15.1" (38.3cm)/windows 11/office 2024+ai now/black/1.9kg), 83f000bsin ai powered gaming laptop'; not counting it as a mismatch
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'lenovo ideapad slim 5 13th gen intel core i5 13420h 14"(35.5cm) wuxga oled laptop (16gb/1tb ssd/win 11/mso home 24/backlit kb/fhd camera/luna grey/1.46kg), 83hr000win'; not counting it as a mismatch
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'lenovo legion pro 5 2025 intel core ultra 7 251hx | nvidia rtx 5060 8gb (24gb ram/512gb ssd/wqxga oled/240hz/16(40.64cm)/windows 11/office 2024/black/2.4kg), 83f300d7in ai powered gaming laptop'; not counting it as a mismatch

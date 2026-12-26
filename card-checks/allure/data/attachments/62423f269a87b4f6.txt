@@ -1,0 +1,691 @@
+2026-12-26 01:10:57.234 INFO  [Test] Started 'Tablet: Seller filter, checked on the product pages' (project: chromium, worker 4)
+
+2026-12-26 01:10:57.371 INFO  [CardChecks] ============ RULE: Tablet Seller: each option is applied; the product must be sold by that seller in the buy box or in another offer; every judged product page must fit ============
+
+2026-12-26 01:10:57.373 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-26 01:10:57.373 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:10:59.262 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-26 01:11:04.176 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-26 01:11:09.946 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-26 01:11:10.631 INFO  [GenericUtility] In the left navigation: 'Seller'
+2026-12-26 01:11:11.311 INFO  [GenericUtility] 'Seller': the options settled at 2 option(s)
+2026-12-26 01:11:14.221 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-26 01:11:14.248 INFO  [CardFilterFlows] 'Seller' options on the page: [Clicktech Retail Private Ltd | ACCESSORIESMASTERS | Indo Nippon Deals | beautyglobe | STS Shop | Infinitikart | GLOBAL GUYS]
+2026-12-26 01:11:14.248 INFO  [RunConfig] Filter options (cron run): limit all, 7 on the page, using 7
+
+2026-12-26 01:11:14.248 INFO  [CardFilterFlows] ============ FILTER 'Seller': checking 7 of 7 option(s) ============
+
+2026-12-26 01:11:14.248 INFO  [CardFilterFlows] ============ OPTION 'Clicktech Retail Private Ltd' (1 of 7) ============
+2026-12-26 01:11:14.249 INFO  [CardFilterFlows] Clicking 'Clicktech Retail Private Ltd'
+2026-12-26 01:11:22.438 INFO  [CardFilterFlows] 'Seller': expanded the list (7 to 2 option(s))
+2026-12-26 01:11:24.262 INFO  [CardFilterFlows] 'Clicktech Retail Private Ltd' applied after 10013 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:25.299 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:11:26.156 INFO  [CardFilterFlows] 'Clicktech Retail Private Ltd': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:11:26.166 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Clicktech Retail Private Ltd'
+2026-12-26 01:11:27.890 INFO  [CardFilterFlows] 'Clicktech Retail Private Ltd' cleared
+
+2026-12-26 01:11:27.890 INFO  [CardFilterFlows] ============ OPTION 'ACCESSORIESMASTERS' (2 of 7) ============
+2026-12-26 01:11:27.890 INFO  [CardFilterFlows] Clicking 'ACCESSORIESMASTERS'
+2026-12-26 01:11:31.072 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-26 01:11:32.895 INFO  [CardFilterFlows] 'ACCESSORIESMASTERS' applied after 5004 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:33.920 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:11:34.808 INFO  [CardFilterFlows] 'ACCESSORIESMASTERS': read 16 card(s): 16 with a price, 7 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:11:34.815 INFO  [CardFilterFlows] Clicking "Clear" to remove 'ACCESSORIESMASTERS'
+2026-12-26 01:11:36.477 INFO  [CardFilterFlows] 'ACCESSORIESMASTERS' cleared
+
+2026-12-26 01:11:36.477 INFO  [CardFilterFlows] ============ OPTION 'Indo Nippon Deals' (3 of 7) ============
+2026-12-26 01:11:36.477 INFO  [CardFilterFlows] Clicking 'Indo Nippon Deals'
+2026-12-26 01:11:39.629 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-26 01:11:41.413 INFO  [CardFilterFlows] 'Indo Nippon Deals' applied after 4936 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:42.437 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:11:43.229 INFO  [CardFilterFlows] 'Indo Nippon Deals': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:11:43.240 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Indo Nippon Deals'
+2026-12-26 01:11:44.906 INFO  [CardFilterFlows] 'Indo Nippon Deals' cleared
+
+2026-12-26 01:11:44.906 INFO  [CardFilterFlows] ============ OPTION 'beautyglobe' (4 of 7) ============
+2026-12-26 01:11:44.906 INFO  [CardFilterFlows] Clicking 'beautyglobe'
+2026-12-26 01:11:48.071 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-26 01:11:49.867 INFO  [CardFilterFlows] 'beautyglobe' applied after 4961 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:50.890 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:11:51.906 INFO  [CardFilterFlows] 'beautyglobe': read 16 card(s): 16 with a price, 16 with a rating, 0 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:11:51.916 INFO  [CardFilterFlows] Clicking "Clear" to remove 'beautyglobe'
+2026-12-26 01:11:53.610 INFO  [CardFilterFlows] 'beautyglobe' cleared
+
+2026-12-26 01:11:53.610 INFO  [CardFilterFlows] ============ OPTION 'STS Shop' (5 of 7) ============
+2026-12-26 01:11:53.610 INFO  [CardFilterFlows] Clicking 'STS Shop'
+2026-12-26 01:11:57.076 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-26 01:11:58.862 INFO  [CardFilterFlows] 'STS Shop' applied after 5252 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:59.887 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:12:01.192 INFO  [CardFilterFlows] 'STS Shop': read 16 card(s): 16 with a price, 16 with a rating, 0 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:12:01.214 INFO  [CardFilterFlows] Clicking "Clear" to remove 'STS Shop'
+2026-12-26 01:12:02.961 INFO  [CardFilterFlows] 'STS Shop' cleared
+
+2026-12-26 01:12:02.961 INFO  [CardFilterFlows] ============ OPTION 'Infinitikart' (6 of 7) ============
+2026-12-26 01:12:02.961 INFO  [CardFilterFlows] Clicking 'Infinitikart'
+2026-12-26 01:12:06.395 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-26 01:12:08.245 INFO  [CardFilterFlows] 'Infinitikart' applied after 5283 ms: the "Clear" link of the filter shows
+2026-12-26 01:12:09.293 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:12:10.246 INFO  [CardFilterFlows] 'Infinitikart': read 16 card(s): 16 with a price, 16 with a rating, 0 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:12:10.256 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Infinitikart'
+2026-12-26 01:12:11.960 INFO  [CardFilterFlows] 'Infinitikart' cleared
+
+2026-12-26 01:12:11.960 INFO  [CardFilterFlows] ============ OPTION 'GLOBAL GUYS' (7 of 7) ============
+2026-12-26 01:12:11.960 INFO  [CardFilterFlows] Clicking 'GLOBAL GUYS'
+2026-12-26 01:12:15.162 INFO  [CardFilterFlows] 'Seller': expanded the list (2 to 7 option(s))
+2026-12-26 01:12:16.991 INFO  [CardFilterFlows] 'GLOBAL GUYS' applied after 5031 ms: the "Clear" link of the filter shows
+2026-12-26 01:12:18.017 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:12:18.753 INFO  [CardFilterFlows] 'GLOBAL GUYS': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:12:18.762 INFO  [CardFilterFlows] Clicking "Clear" to remove 'GLOBAL GUYS'
+2026-12-26 01:12:20.626 INFO  [CardFilterFlows] 'GLOBAL GUYS' cleared
+
+2026-12-26 01:12:20.626 INFO  [CardFilterFlows] ============ FILTER 'Seller' DONE: 7 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-26 01:12:20.633 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-26 01:12:20.634 INFO  [ProductPageFlows] Product 1 of 16: B0G1BS9S4Q 'Samsung Galaxy Tab A11+ [Smartchoice], 11-inch (27.82 CM), LCD Display'
+2026-12-26 01:12:24.920 INFO  [ProductPageFlows] Product B0G1BS9S4Q: the page loaded (amazon.in/dp/B0G1BS9S4Q?th=1)
+2026-12-26 01:12:24.931 INFO  [ProductPageFlows] Product B0G1BS9S4Q: it is a product page (its title is there); reading it
+2026-12-26 01:12:24.968 INFO  [ProductPageFlows] Product B0G1BS9S4Q: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:12:26.988 INFO  [ProductPageFlows] Product 2 of 16: B0FHWR3TBX 'OnePlus,Pad Lite, 11-inch (27.94 CM), LCD, 8GB RAM, 128GB ROM, WiFi + '
+2026-12-26 01:12:30.972 INFO  [ProductPageFlows] Product B0FHWR3TBX: the page loaded (amazon.in/dp/B0FHWR3TBX?th=1)
+2026-12-26 01:12:30.984 INFO  [ProductPageFlows] Product B0FHWR3TBX: it is a product page (its title is there); reading it
+2026-12-26 01:12:31.014 INFO  [ProductPageFlows] Product B0FHWR3TBX: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:12:33.031 INFO  [ProductPageFlows] Product 3 of 16: B0FBRS76BR 'Redmi Pad 2, 11-inch (27.94 CM CM), LCD Display - 2.5K Sharp & Clear, '
+2026-12-26 01:12:37.115 INFO  [ProductPageFlows] Product B0FBRS76BR: the page loaded (amazon.in/dp/B0FBRS76BR?th=1)
+2026-12-26 01:12:37.134 INFO  [ProductPageFlows] Product B0FBRS76BR: it is a product page (its title is there); reading it
+2026-12-26 01:12:37.163 INFO  [ProductPageFlows] Product B0FBRS76BR: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:12:39.181 INFO  [ProductPageFlows] Product 4 of 16: B0FNWNZZ1B 'Samsung Galaxy Tab S10 Lite [Smartchoice], 10.9-inch (27.7 CM), LCD Di'
+2026-12-26 01:12:43.403 INFO  [ProductPageFlows] Product B0FNWNZZ1B: the page loaded (amazon.in/dp/B0FNWNZZ1B?th=1)
+2026-12-26 01:12:43.414 INFO  [ProductPageFlows] Product B0FNWNZZ1B: it is a product page (its title is there); reading it
+2026-12-26 01:12:43.479 INFO  [ProductPageFlows] Product B0FNWNZZ1B: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:12:45.500 INFO  [ProductPageFlows] Product 5 of 16: B0DHH97DM5 'Samsung Galaxy Tab S10 Plus [Smartchoice], S Pen in-Box, 31.5 cm (12.4'
+2026-12-26 01:12:49.637 INFO  [ProductPageFlows] Product B0DHH97DM5: the page loaded (amazon.in/dp/B0DHH97DM5?th=1)
+2026-12-26 01:12:49.648 INFO  [ProductPageFlows] Product B0DHH97DM5: it is a product page (its title is there); reading it
+2026-12-26 01:12:49.680 INFO  [ProductPageFlows] Product B0DHH97DM5: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:12:51.700 INFO  [ProductPageFlows] Product 6 of 16: B0GP6YWSY2 'Lenovo {Smartchoice} Idea Tab Pro with Pen Plus & Keyboard|12.7" 3K Di'
+2026-12-26 01:12:55.572 INFO  [ProductPageFlows] Product B0GP6YWSY2: the page loaded (amazon.in/dp/B0GP6YWSY2?th=1)
+2026-12-26 01:12:55.585 INFO  [ProductPageFlows] Product B0GP6YWSY2: it is a product page (its title is there); reading it
+2026-12-26 01:12:55.619 INFO  [ProductPageFlows] Product B0GP6YWSY2: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:12:57.637 INFO  [ProductPageFlows] Product 7 of 16: B0GPVVYKTQ 'Xiaomi Pad 8, 11.2 -inch (28.44 CM), LCD 3.2K, 12GB RAM, 256GB ROM, Wi'
+2026-12-26 01:13:01.923 INFO  [ProductPageFlows] Product B0GPVVYKTQ: the page loaded (amazon.in/dp/B0GPVVYKTQ?th=1)
+2026-12-26 01:13:01.938 INFO  [ProductPageFlows] Product B0GPVVYKTQ: it is a product page (its title is there); reading it
+2026-12-26 01:13:01.988 INFO  [ProductPageFlows] Product B0GPVVYKTQ: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:13:04.011 INFO  [ProductPageFlows] Product 8 of 16: B0HBBGSJ2G 'Lenovo Idea Tab (Smartchoice) | WiFi + 5G |11" 2.5K IPS Display |6GB R'
+2026-12-26 01:13:08.290 INFO  [ProductPageFlows] Product B0HBBGSJ2G: the page loaded (amazon.in/dp/B0HBBGSJ2G?th=1)
+2026-12-26 01:13:08.302 INFO  [ProductPageFlows] Product B0HBBGSJ2G: it is a product page (its title is there); reading it
+2026-12-26 01:13:08.382 INFO  [ProductPageFlows] Product B0HBBGSJ2G: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:13:10.399 INFO  [ProductPageFlows] Product 9 of 16: B0G2RXPMMG 'Lenovo Idea Tab Plus with Pen|Wifi + 5G|12.1 inches 2.5K Display,800ni'
+2026-12-26 01:13:14.426 INFO  [ProductPageFlows] Product B0G2RXPMMG: the page loaded (amazon.in/dp/B0G2RXPMMG?th=1)
+2026-12-26 01:13:14.433 INFO  [ProductPageFlows] Product B0G2RXPMMG: it is a product page (its title is there); reading it
+2026-12-26 01:13:14.465 INFO  [ProductPageFlows] Product B0G2RXPMMG: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:13:16.482 INFO  [ProductPageFlows] Product 10 of 16: B0GPVQPMKY 'Xiaomi Pad 8, 11.2 -inch (28.44 CM), LCD 3.2K, 8GB RAM, 128GB ROM, Wi-'
+2026-12-26 01:13:20.614 INFO  [ProductPageFlows] Product B0GPVQPMKY: the page loaded (amazon.in/dp/B0GPVQPMKY?th=1)
+2026-12-26 01:13:20.629 INFO  [ProductPageFlows] Product B0GPVQPMKY: it is a product page (its title is there); reading it
+2026-12-26 01:13:20.686 INFO  [ProductPageFlows] Product B0GPVQPMKY: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:13:22.721 INFO  [ProductPageFlows] Product 11 of 16: B0GDPWLJMM 'Redmi Pad 2 Pro, 12.1-inch (30.73 CM), LCD Display - 2.5K Sharp & Clea'
+2026-12-26 01:13:25.857 INFO  [ProductPageFlows] Product B0GDPWLJMM: the page loaded (amazon.in/dp/B0GDPWLJMM?th=1)
+2026-12-26 01:13:25.863 INFO  [ProductPageFlows] Product B0GDPWLJMM: it is a product page (its title is there); reading it
+2026-12-26 01:13:25.919 INFO  [ProductPageFlows] Product B0GDPWLJMM: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:13:27.942 INFO  [ProductPageFlows] Product 12 of 16: B0H9KQSHKK 'Acer Iconia Tab11 | 11.45" | 2.2K IPS Display, 450 Nit | Quad Speakers'
+2026-12-26 01:13:32.171 INFO  [ProductPageFlows] Product B0H9KQSHKK: the page loaded (amazon.in/dp/B0H9KQSHKK?th=1)
+2026-12-26 01:13:32.179 INFO  [ProductPageFlows] Product B0H9KQSHKK: it is a product page (its title is there); reading it
+2026-12-26 01:13:32.213 INFO  [ProductPageFlows] Product B0H9KQSHKK: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:13:34.232 INFO  [ProductPageFlows] Product 13 of 16: B0HH92WJ7M 'Acer Iconia Tab10 | 10.36" | 2K IPS Display, 480 Nit | Quad Speakers |'
+2026-12-26 01:13:37.272 INFO  [ProductPageFlows] Product B0HH92WJ7M: the page loaded (amazon.in/dp/B0HH92WJ7M?th=1)
+2026-12-26 01:13:37.278 INFO  [ProductPageFlows] Product B0HH92WJ7M: it is a product page (its title is there); reading it
+2026-12-26 01:13:37.310 INFO  [ProductPageFlows] Product B0HH92WJ7M: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:13:39.327 INFO  [ProductPageFlows] Product 14 of 16: B0FJ87YTMY 'Lenovo Tab (Smartchoice)| 10.1" Display| 4G (LTE) + Wi-Fi (Calling)| 4'
+2026-12-26 01:13:42.447 INFO  [ProductPageFlows] Product B0FJ87YTMY: the page loaded (amazon.in/dp/B0FJ87YTMY?th=1)
+2026-12-26 01:13:42.455 INFO  [ProductPageFlows] Product B0FJ87YTMY: it is a product page (its title is there); reading it
+2026-12-26 01:13:42.503 INFO  [ProductPageFlows] Product B0FJ87YTMY: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:13:44.522 INFO  [ProductPageFlows] Product 15 of 16: B0H5C6STCH 'Lenovo Tab Plus Gen 2 {Smartchoice} with JBL 9-unit Speaker System, Wi'
+2026-12-26 01:13:48.915 INFO  [ProductPageFlows] Product B0H5C6STCH: the page loaded (amazon.in/dp/B0H5C6STCH?th=1)
+2026-12-26 01:13:48.937 INFO  [ProductPageFlows] Product B0H5C6STCH: it is a product page (its title is there); reading it
+2026-12-26 01:13:48.992 INFO  [ProductPageFlows] Product B0H5C6STCH: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:13:51.032 INFO  [ProductPageFlows] Product 16 of 16: B0HK7FFLMS 'Acer Iconia Tab 12 5G with Stylus Pen and Keyboard|12.2",2.4K 90Hz IPS'
+2026-12-26 01:13:55.073 INFO  [ProductPageFlows] Product B0HK7FFLMS: the page loaded (amazon.in/dp/B0HK7FFLMS?th=1)
+2026-12-26 01:13:55.081 INFO  [ProductPageFlows] Product B0HK7FFLMS: it is a product page (its title is there); reading it
+2026-12-26 01:13:55.134 INFO  [ProductPageFlows] Product B0HK7FFLMS: buy box seller 'Clicktech Retail Private Ltd', offers' sellers []
+2026-12-26 01:13:57.151 INFO  [CardChecks] CHECK Tablet Seller 'Clicktech Retail Private Ltd': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-26 01:13:57.151 INFO  [CardChecks] CHECK Tablet Seller 'Clicktech Retail Private Ltd': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-26 01:13:57.168 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-26 01:13:57.168 INFO  [ProductPageFlows] Product 1 of 16: B01M0ZLG2Q 'ACM Tempered Glass Screenguard for Asus Zenpad 7.0 Z370cg Tablet'
+2026-12-26 01:13:59.836 INFO  [ProductPageFlows] Product B01M0ZLG2Q: the page loaded (amazon.in/dp/B01M0ZLG2Q)
+2026-12-26 01:13:59.848 INFO  [ProductPageFlows] Product B01M0ZLG2Q: it is a product page (its title is there); reading it
+2026-12-26 01:13:59.882 INFO  [ProductPageFlows] Product B01M0ZLG2Q: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:01.910 INFO  [ProductPageFlows] Product 2 of 16: B01M1K3YFE 'ACM Tempered Glass Screenguard for Huawei Mediapad 7 Youth 2 Tablet'
+2026-12-26 01:14:04.585 INFO  [ProductPageFlows] Product B01M1K3YFE: the page loaded (amazon.in/dp/B01M1K3YFE)
+2026-12-26 01:14:04.602 INFO  [ProductPageFlows] Product B01M1K3YFE: it is a product page (its title is there); reading it
+2026-12-26 01:14:04.652 INFO  [ProductPageFlows] Product B01M1K3YFE: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:06.674 INFO  [ProductPageFlows] Product 3 of 16: B01LX01Z7O 'ACM Tempered Glass Screenguard compatible with Lenovo Yoga Tab 3 8.0 T'
+2026-12-26 01:14:09.446 INFO  [ProductPageFlows] Product B01LX01Z7O: the page loaded (amazon.in/dp/B01LX01Z7O)
+2026-12-26 01:14:09.453 INFO  [ProductPageFlows] Product B01LX01Z7O: it is a product page (its title is there); reading it
+2026-12-26 01:14:09.485 INFO  [ProductPageFlows] Product B01LX01Z7O: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:11.501 INFO  [ProductPageFlows] Product 4 of 16: B01KZEJBSC 'ACM Tempered Glass Screenguard compatible with Lenovo Yoga Tab 2 8.0 T'
+2026-12-26 01:14:14.392 INFO  [ProductPageFlows] Product B01KZEJBSC: the page loaded (amazon.in/dp/B01KZEJBSC)
+2026-12-26 01:14:14.400 INFO  [ProductPageFlows] Product B01KZEJBSC: it is a product page (its title is there); reading it
+2026-12-26 01:14:14.448 INFO  [ProductPageFlows] Product B01KZEJBSC: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:16.469 INFO  [ProductPageFlows] Product 5 of 16: B01LX01Y35 'ACM Tempered Glass Screenguard for Huawei Mediapad T1 8.0 Tablet'
+2026-12-26 01:14:19.252 INFO  [ProductPageFlows] Product B01LX01Y35: the page loaded (amazon.in/dp/B01LX01Y35)
+2026-12-26 01:14:19.257 INFO  [ProductPageFlows] Product B01LX01Y35: it is a product page (its title is there); reading it
+2026-12-26 01:14:19.280 INFO  [ProductPageFlows] Product B01LX01Y35: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:21.294 INFO  [ProductPageFlows] Product 6 of 16: B01LXNIILQ 'ACM Tempered Glass Screenguard compatible with Lenovo Yoga Tab 2 8.0 T'
+2026-12-26 01:14:24.000 INFO  [ProductPageFlows] Product B01LXNIILQ: the page loaded (amazon.in/dp/B01LXNIILQ)
+2026-12-26 01:14:24.007 INFO  [ProductPageFlows] Product B01LXNIILQ: it is a product page (its title is there); reading it
+2026-12-26 01:14:24.066 INFO  [ProductPageFlows] Product B01LXNIILQ: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:26.082 INFO  [ProductPageFlows] Product 7 of 16: B01LYMPRHK 'ACM Tempered Glass Screenguard compatible with Lenovo Yoga Tablet 10 B'
+2026-12-26 01:14:28.765 INFO  [ProductPageFlows] Product B01LYMPRHK: the page loaded (amazon.in/dp/B01LYMPRHK)
+2026-12-26 01:14:28.772 INFO  [ProductPageFlows] Product B01LYMPRHK: it is a product page (its title is there); reading it
+2026-12-26 01:14:28.802 INFO  [ProductPageFlows] Product B01LYMPRHK: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:30.816 INFO  [ProductPageFlows] Product 8 of 16: B01KXWAX3S 'ACM Tempered Glass Screenguard for Huawei Mediapad 7 Youth 2 Tablet'
+2026-12-26 01:14:33.890 INFO  [ProductPageFlows] Product B01KXWAX3S: the page loaded (amazon.in/dp/B01KXWAX3S)
+2026-12-26 01:14:33.895 INFO  [ProductPageFlows] Product B01KXWAX3S: it is a product page (its title is there); reading it
+2026-12-26 01:14:33.921 INFO  [ProductPageFlows] Product B01KXWAX3S: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:35.935 INFO  [ProductPageFlows] Product 9 of 16: B07MG9YKV6 'ACM Tempered Glass Screenguard for Samsung Galaxy Tab A 10.5 Tablet'
+2026-12-26 01:14:38.665 INFO  [ProductPageFlows] Product B07MG9YKV6: the page loaded (amazon.in/dp/B07MG9YKV6)
+2026-12-26 01:14:38.670 INFO  [ProductPageFlows] Product B07MG9YKV6: it is a product page (its title is there); reading it
+2026-12-26 01:14:38.694 INFO  [ProductPageFlows] Product B07MG9YKV6: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:40.708 INFO  [ProductPageFlows] Product 10 of 16: B01KXWAY1E 'ACM Tempered Glass Screenguard for Huawei Mediapad T1 8.0 Tablet'
+2026-12-26 01:14:43.419 INFO  [ProductPageFlows] Product B01KXWAY1E: the page loaded (amazon.in/dp/B01KXWAY1E)
+2026-12-26 01:14:43.424 INFO  [ProductPageFlows] Product B01KXWAY1E: it is a product page (its title is there); reading it
+2026-12-26 01:14:43.448 INFO  [ProductPageFlows] Product B01KXWAY1E: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:45.461 INFO  [ProductPageFlows] Product 11 of 16: B01698GY8I 'ACM Tempered Glass Screenguard for Samsung Tab 3 7.0 P3200 Tablet'
+2026-12-26 01:14:48.163 INFO  [ProductPageFlows] Product B01698GY8I: the page loaded (amazon.in/dp/B01698GY8I)
+2026-12-26 01:14:48.168 INFO  [ProductPageFlows] Product B01698GY8I: it is a product page (its title is there); reading it
+2026-12-26 01:14:48.192 INFO  [ProductPageFlows] Product B01698GY8I: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:50.207 INFO  [ProductPageFlows] Product 12 of 16: B01B2K80H6 'ACM Case Compatible with Any 7" Tablet'
+2026-12-26 01:14:52.804 INFO  [ProductPageFlows] Product B01B2K80H6: the page loaded (amazon.in/dp/B01B2K80H6)
+2026-12-26 01:14:52.810 INFO  [ProductPageFlows] Product B01B2K80H6: it is a product page (its title is there); reading it
+2026-12-26 01:14:52.834 INFO  [ProductPageFlows] Product B01B2K80H6: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:54.846 INFO  [ProductPageFlows] Product 13 of 16: B07V4L639P 'ACM Tempered Glass Screenguard for Samsung Tab A 10.5 Sm-T595nzba Tabl'
+2026-12-26 01:14:57.676 INFO  [ProductPageFlows] Product B07V4L639P: the page loaded (amazon.in/dp/B07V4L639P)
+2026-12-26 01:14:57.681 INFO  [ProductPageFlows] Product B07V4L639P: it is a product page (its title is there); reading it
+2026-12-26 01:14:57.706 INFO  [ProductPageFlows] Product B07V4L639P: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:14:59.721 INFO  [ProductPageFlows] Product 14 of 16: B01KZEJ9SE 'ACM Tempered Glass Screenguard compatible with Huawei Honor T1 8.0 Tab'
+2026-12-26 01:15:02.559 INFO  [ProductPageFlows] Product B01KZEJ9SE: the page loaded (amazon.in/dp/B01KZEJ9SE)
+2026-12-26 01:15:02.565 INFO  [ProductPageFlows] Product B01KZEJ9SE: it is a product page (its title is there); reading it
+2026-12-26 01:15:02.589 INFO  [ProductPageFlows] Product B01KZEJ9SE: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:15:04.605 INFO  [ProductPageFlows] Product 15 of 16: B01M0WQPPM 'ACM Tempered Glass Screenguard for Samsung Tab 3 Neo T111 Tablet'
+2026-12-26 01:15:07.347 INFO  [ProductPageFlows] Product B01M0WQPPM: the page loaded (amazon.in/dp/B01M0WQPPM)
+2026-12-26 01:15:07.352 INFO  [ProductPageFlows] Product B01M0WQPPM: it is a product page (its title is there); reading it
+2026-12-26 01:15:07.375 INFO  [ProductPageFlows] Product B01M0WQPPM: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:15:09.389 INFO  [ProductPageFlows] Product 16 of 16: B01698H19O 'ACM Tempered Glass Screenguard for Samsung Tab 3 Neo T111 Tablet'
+2026-12-26 01:15:12.200 INFO  [ProductPageFlows] Product B01698H19O: the page loaded (amazon.in/dp/B01698H19O)
+2026-12-26 01:15:12.204 INFO  [ProductPageFlows] Product B01698H19O: it is a product page (its title is there); reading it
+2026-12-26 01:15:12.227 INFO  [ProductPageFlows] Product B01698H19O: buy box seller 'ACCESSORIESMASTERS', offers' sellers []
+2026-12-26 01:15:14.241 INFO  [CardChecks] CHECK Tablet Seller 'ACCESSORIESMASTERS': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-26 01:15:14.241 INFO  [CardChecks] CHECK Tablet Seller 'ACCESSORIESMASTERS': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-26 01:15:14.243 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-26 01:15:14.243 INFO  [ProductPageFlows] Product 1 of 16: B0F1D41YQL 'Android 14 7" Tablet with Case, 8GB RAM, 32GB ROM, 1TB Expansion, Quad'
+2026-12-26 01:15:17.537 INFO  [ProductPageFlows] Product B0F1D41YQL: the page loaded (amazon.in/dp/B0F1D41YQL?th=1)
+2026-12-26 01:15:17.542 INFO  [ProductPageFlows] Product B0F1D41YQL: it is a product page (its title is there); reading it
+2026-12-26 01:15:17.566 INFO  [ProductPageFlows] Product B0F1D41YQL: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:15:20.219 INFO  [ProductPageFlows] Product B0F1D41YQL: the link to the offers says 'New (3) from ₹8,832.00₹8,832.00 FREE Delivery.', the panel says '2 other options', 4 seller elements in the page, 4 needed; 0 scroll(s), 23 ms; 4 offer(s) from 3 seller(s) read: complete
+2026-12-26 01:15:20.219 INFO  [ProductPageFlows] Product B0F1D41YQL: buy box seller 'ABKAN TRADERS', offers' sellers [ABKAN TRADERS, TheGlobalGenie, Indo Nippon Deals]
+2026-12-26 01:15:22.237 INFO  [ProductPageFlows] Product 2 of 16: B0CDLBNZQH '15 Android Tablet, 10 18GB RAM + 128GB ROM/2TB Expandable Tablet, 2.0G'
+2026-12-26 01:15:25.470 INFO  [ProductPageFlows] Product B0CDLBNZQH: the page loaded (amazon.in/dp/B0CDLBNZQH)
+2026-12-26 01:15:25.476 INFO  [ProductPageFlows] Product B0CDLBNZQH: it is a product page (its title is there); reading it
+2026-12-26 01:15:25.500 INFO  [ProductPageFlows] Product B0CDLBNZQH: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:15:30.741 INFO  [ProductPageFlows] Product B0CDLBNZQH: the link to the offers says 'New (17) from ₹12,128.00₹12,128.00 FREE Delivery.', the panel says '16 other options', 18 seller elements in the page, 18 needed; 1 scroll(s), 2611 ms; 18 offer(s) from 17 seller(s) read: complete
+2026-12-26 01:15:30.742 INFO  [ProductPageFlows] Product B0CDLBNZQH: buy box seller 'Pappy Mart', offers' sellers [Pappy Mart, JSSDN, REYANSHI ENTERPRISES, BDS Shop Hub, Cart World, Global Klamp, BRIGHT DEALS, TheGlobalGenie, Orbit Deals, Round2Earth, GURUJI RETAILS, BEST STORE INDIA, Infinitikart, USA Collective, Indo Nippon Deals, Cart2Globe, SMART GLOBAL SERVICES]
+2026-12-26 01:15:32.759 INFO  [ProductPageFlows] Product 3 of 16: B0CHRDX936 'Android 13 Tablet with Keyboard, 10 Inch, 2-in-1 Blue 8GB RAM+128GB RO'
+2026-12-26 01:15:35.890 INFO  [ProductPageFlows] Product B0CHRDX936: the page loaded (amazon.in/dp/B0CHRDX936?th=1)
+2026-12-26 01:15:35.896 INFO  [ProductPageFlows] Product B0CHRDX936: it is a product page (its title is there); reading it
+2026-12-26 01:15:35.919 INFO  [ProductPageFlows] Product B0CHRDX936: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:15:41.175 INFO  [ProductPageFlows] Product B0CHRDX936: the link to the offers says 'New (18) from ₹11,273.00₹11,273.00 FREE Delivery.', the panel says '17 other options', 19 seller elements in the page, 19 needed; 1 scroll(s), 2629 ms; 19 offer(s) from 17 seller(s) read: complete
+2026-12-26 01:15:41.175 INFO  [ProductPageFlows] Product B0CHRDX936: buy box seller 'JSSDN', offers' sellers [JSSDN, Pappy Mart, BDS Shop Hub, GURUJI RETAILS, REYANSHI ENTERPRISES, BRIGHT DEALS, TheGlobalGenie, Global Klamp, BEST STORE INDIA, Orbit Deals, Apna America, Infinitikart, ABKAN TRADERS, NewMediaStores, SAAMS Stores, Indo Nippon Deals, SMART GLOBAL SERVICES]
+2026-12-26 01:15:43.192 INFO  [ProductPageFlows] Product 4 of 16: B0CGWTH8YH 'CUPEISI Android 13 Tablet 10 inch 12GB RAM+128GB ROM/1TB Expandable Ta'
+2026-12-26 01:15:46.444 INFO  [ProductPageFlows] Product B0CGWTH8YH: the page loaded (amazon.in/dp/B0CGWTH8YH?th=1)
+2026-12-26 01:15:46.450 INFO  [ProductPageFlows] Product B0CGWTH8YH: it is a product page (its title is there); reading it
+2026-12-26 01:15:46.474 INFO  [ProductPageFlows] Product B0CGWTH8YH: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:15:50.432 INFO  [ProductPageFlows] Product B0CGWTH8YH: the link to the offers says 'New (11) from ₹11,758.84₹11,758.84 & FREE Delivery', the panel says '10 other options', 12 seller elements in the page, 12 needed; 0 scroll(s), 22 ms; 12 offer(s) from 11 seller(s) read: complete
+2026-12-26 01:15:50.433 INFO  [ProductPageFlows] Product B0CGWTH8YH: buy box seller 'JSSDN', offers' sellers [JSSDN, GLOBAL MART⭐⭐⭐⭐⭐, BDS Shop Hub, Cart2Globe, GLOBAL GUYS, ABKAN TRADERS, SAAMS Stores, Rawanya Shoppe, YUKRON TRADERS, BRIGHT DEALS, Indo Nippon Deals]
+2026-12-26 01:15:52.444 INFO  [ProductPageFlows] Product 5 of 16: B0C7ZZYRKL 'BYANDBY Tablet 7 inch, Android 15.0 Tablets, with Shockproof Case'
+2026-12-26 01:15:55.694 INFO  [ProductPageFlows] Product B0C7ZZYRKL: the page loaded (amazon.in/dp/B0C7ZZYRKL?th=1)
+2026-12-26 01:15:55.699 INFO  [ProductPageFlows] Product B0C7ZZYRKL: it is a product page (its title is there); reading it
+2026-12-26 01:15:55.724 INFO  [ProductPageFlows] Product B0C7ZZYRKL: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:15:58.373 INFO  [ProductPageFlows] Product B0C7ZZYRKL: the link to the offers says 'New (10) from ₹6,736.00₹6,736.00 FREE Delivery.', the panel says '9 other options', 11 seller elements in the page, 11 needed; 0 scroll(s), 26 ms; 11 offer(s) from 9 seller(s) read: complete
+2026-12-26 01:15:58.373 INFO  [ProductPageFlows] Product B0C7ZZYRKL: buy box seller 'Rawanya Shoppe', offers' sellers [Rawanya Shoppe, GLOBAL GUYS, YUKRON TRADERS, Orbit Deals, Round2Earth, Cart2Globe, ABKAN TRADERS, SMART GLOBAL SERVICES, Indo Nippon Deals]
+2026-12-26 01:16:00.390 INFO  [ProductPageFlows] Product 6 of 16: B0DX6QPLKJ '10" Android 15 Tablet with Case, 12GB RAM + 64GB ROM (Expansion to 1TB'
+2026-12-26 01:16:03.562 INFO  [ProductPageFlows] Product B0DX6QPLKJ: the page loaded (amazon.in/dp/B0DX6QPLKJ?th=1)
+2026-12-26 01:16:03.568 INFO  [ProductPageFlows] Product B0DX6QPLKJ: it is a product page (its title is there); reading it
+2026-12-26 01:16:03.592 INFO  [ProductPageFlows] Product B0DX6QPLKJ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:16:06.251 INFO  [ProductPageFlows] Product B0DX6QPLKJ: the link to the offers says 'New (9) from ₹11,232.75₹11,232.75 & FREE Delivery', the panel says '8 other options', 10 seller elements in the page, 10 needed; 0 scroll(s), 26 ms; 10 offer(s) from 9 seller(s) read: complete
+2026-12-26 01:16:06.251 INFO  [ProductPageFlows] Product B0DX6QPLKJ: buy box seller 'Trendora Global', offers' sellers [Trendora Global, ANJANEYA MART, REYANSHI ENTERPRISES, Global Klamp, Orbit Deals, beautyglobe, STS Shop, Infinitikart, Indo Nippon Deals]
+2026-12-26 01:16:08.269 INFO  [ProductPageFlows] Product 7 of 16: B0CWGNYG8L 'ZZB 10 in Android 15 Tablet PC, Android Tablets 10.1 in RAM DDR4 8GB R'
+2026-12-26 01:16:10.994 INFO  [ProductPageFlows] Product B0CWGNYG8L: the page loaded (amazon.in/dp/B0CWGNYG8L)
+2026-12-26 01:16:10.999 INFO  [ProductPageFlows] Product B0CWGNYG8L: it is a product page (its title is there); reading it
+2026-12-26 01:16:11.026 INFO  [ProductPageFlows] Product B0CWGNYG8L: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:16:13.723 INFO  [ProductPageFlows] Product B0CWGNYG8L: the link to the offers says 'New (5) from ₹10,493.00₹10,493.00 & FREE Delivery', the panel says '4 other options', 6 seller elements in the page, 6 needed; 0 scroll(s), 24 ms; 6 offer(s) from 5 seller(s) read: complete
+2026-12-26 01:16:13.723 INFO  [ProductPageFlows] Product B0CWGNYG8L: buy box seller 'Trendora Global', offers' sellers [Trendora Global, GLOBAL GUYS, ABKAN TRADERS, Indo Nippon Deals, SMART GLOBAL SERVICES]
+2026-12-26 01:16:15.737 INFO  [ProductPageFlows] Product 8 of 16: B0F4X32NYP '2 in 1 Android Table 10 Inch with Tablet Case and Stylus Pen Android 1'
+2026-12-26 01:16:18.582 INFO  [ProductPageFlows] Product B0F4X32NYP: the page loaded (amazon.in/dp/B0F4X32NYP?th=1)
+2026-12-26 01:16:18.587 INFO  [ProductPageFlows] Product B0F4X32NYP: it is a product page (its title is there); reading it
+2026-12-26 01:16:18.610 INFO  [ProductPageFlows] Product B0F4X32NYP: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:16:21.281 INFO  [ProductPageFlows] Product B0F4X32NYP: the link to the offers says 'New (8) from ₹9,672.00₹9,672.00 FREE Delivery.', the panel says '7 other options', 9 seller elements in the page, 9 needed; 0 scroll(s), 22 ms; 9 offer(s) from 8 seller(s) read: complete
+2026-12-26 01:16:21.281 INFO  [ProductPageFlows] Product B0F4X32NYP: buy box seller 'GLOBAL GUYS', offers' sellers [GLOBAL GUYS, REYANSHI ENTERPRISES, GLOBAL MART⭐⭐⭐⭐⭐, beautyglobe, Indo Nippon Deals, STS Shop, Infinitikart, ABKAN TRADERS]
+2026-12-26 01:16:23.300 INFO  [ProductPageFlows] Product 9 of 16: B0BFWFC7TX 'CUPEISI Android 14 Tablet, 7" Tablet, 8GB RAM + 32GB ROM/1TB Expandabl'
+2026-12-26 01:16:26.531 INFO  [ProductPageFlows] Product B0BFWFC7TX: the page loaded (amazon.in/dp/B0BFWFC7TX)
+2026-12-26 01:16:26.536 INFO  [ProductPageFlows] Product B0BFWFC7TX: it is a product page (its title is there); reading it
+2026-12-26 01:16:26.559 INFO  [ProductPageFlows] Product B0BFWFC7TX: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:16:31.810 INFO  [ProductPageFlows] Product B0BFWFC7TX: the link to the offers says 'New (12) from ₹7,178.00₹7,178.00 FREE Delivery.', the panel says '11 other options', 13 seller elements in the page, 13 needed; 1 scroll(s), 2603 ms; 13 offer(s) from 12 seller(s) read: complete
+2026-12-26 01:16:31.810 INFO  [ProductPageFlows] Product B0BFWFC7TX: buy box seller 'GLOBAL GUYS', offers' sellers [GLOBAL GUYS, BDS Shop Hub, REYANSHI ENTERPRISES, Global Klamp, Orbit Deals, Cart2Globe, STS Shop, Infinitikart, NewMediaStores, SAAMS Stores, Nexusmart Net, Indo Nippon Deals]
+2026-12-26 01:16:33.822 INFO  [ProductPageFlows] Product 10 of 16: B0DY3PP1XR 'aiprotablet Tablet 10 Inch Android 14 Tablets, 6GB RAM 64GB ROM 1TB Ex'
+2026-12-26 01:16:36.750 INFO  [ProductPageFlows] Product B0DY3PP1XR: the page loaded (amazon.in/dp/B0DY3PP1XR)
+2026-12-26 01:16:36.757 INFO  [ProductPageFlows] Product B0DY3PP1XR: it is a product page (its title is there); reading it
+2026-12-26 01:16:36.824 INFO  [ProductPageFlows] Product B0DY3PP1XR: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:16:39.490 INFO  [ProductPageFlows] Product B0DY3PP1XR: the link to the offers says 'New (5) from ₹11,769.00₹11,769.00 & FREE Delivery', the panel says '4 other options', 6 seller elements in the page, 6 needed; 0 scroll(s), 28 ms; 6 offer(s) from 5 seller(s) read: complete
+2026-12-26 01:16:39.490 INFO  [ProductPageFlows] Product B0DY3PP1XR: buy box seller 'Cart World', offers' sellers [Cart World, Trendora Global, Rathand, Indo Nippon Deals, SMART GLOBAL SERVICES]
+2026-12-26 01:16:41.506 INFO  [ProductPageFlows] Product 11 of 16: B0CGWXRBYF 'CUPEISI YQ10S MAX Android 13 10 Inch Tablet, 12GB RAM + 128GB ROM / 1T'
+2026-12-26 01:16:44.442 INFO  [ProductPageFlows] Product B0CGWXRBYF: the page loaded (amazon.in/dp/B0CGWXRBYF)
+2026-12-26 01:16:44.450 INFO  [ProductPageFlows] Product B0CGWXRBYF: it is a product page (its title is there); reading it
+2026-12-26 01:16:44.476 INFO  [ProductPageFlows] Product B0CGWXRBYF: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:16:47.137 INFO  [ProductPageFlows] Product B0CGWXRBYF: the link to the offers says 'New (10) from ₹12,490.00₹12,490.00 FREE Delivery.', the panel says '9 other options', 11 seller elements in the page, 11 needed; 0 scroll(s), 23 ms; 11 offer(s) from 9 seller(s) read: complete
+2026-12-26 01:16:47.138 INFO  [ProductPageFlows] Product B0CGWXRBYF: buy box seller 'SINGLA Collection', offers' sellers [SINGLA Collection, JSSDN, BEST STORE INDIA, BRIGHT DEALS, GLOBAL MART⭐⭐⭐⭐⭐, Global Klamp, Rathand, Indo Nippon Deals, SMART GLOBAL SERVICES]
+2026-12-26 01:16:49.152 INFO  [ProductPageFlows] Product 12 of 16: B0F1FHS8Z8 '11 inch Tablet 2 in 1 Tablets, 20GB RAM 128GB ROM, Android 16 Tablet w'
+2026-12-26 01:16:52.212 INFO  [ProductPageFlows] Product B0F1FHS8Z8: the page loaded (amazon.in/dp/B0F1FHS8Z8?th=1)
+2026-12-26 01:16:52.217 INFO  [ProductPageFlows] Product B0F1FHS8Z8: it is a product page (its title is there); reading it
+2026-12-26 01:16:52.242 INFO  [ProductPageFlows] Product B0F1FHS8Z8: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:16:54.898 INFO  [ProductPageFlows] Product B0F1FHS8Z8: the link to the offers says 'New (7) from ₹16,000.00₹16,000.00 & FREE Delivery', the panel says '6 other options', 8 seller elements in the page, 8 needed; 0 scroll(s), 24 ms; 8 offer(s) from 6 seller(s) read: complete
+2026-12-26 01:16:54.899 INFO  [ProductPageFlows] Product B0F1FHS8Z8: buy box seller 'BRIGHT DEALS', offers' sellers [BRIGHT DEALS, BEST STORE INDIA, PEAK TRADERS, NewMediaStores, Indo Nippon Deals, SMART GLOBAL SERVICES]
+2026-12-26 01:16:56.915 INFO  [ProductPageFlows] Product 13 of 16: B0D9W9V4WY 'CUPEISI 2025 Android 14 7 Inch Tablet, 4GB RAM+32GB ROM/1TB Expandable'
+2026-12-26 01:17:00.139 INFO  [ProductPageFlows] Product B0D9W9V4WY: the page loaded (amazon.in/dp/B0D9W9V4WY?th=1)
+2026-12-26 01:17:00.144 INFO  [ProductPageFlows] Product B0D9W9V4WY: it is a product page (its title is there); reading it
+2026-12-26 01:17:00.167 INFO  [ProductPageFlows] Product B0D9W9V4WY: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:17:02.846 INFO  [ProductPageFlows] Product B0D9W9V4WY: the link to the offers says 'New (7) from ₹6,450.00₹6,450.00 FREE Delivery.', the panel says '6 other options', 8 seller elements in the page, 8 needed; 0 scroll(s), 54 ms; 8 offer(s) from 7 seller(s) read: complete
+2026-12-26 01:17:02.846 INFO  [ProductPageFlows] Product B0D9W9V4WY: buy box seller 'JSSDN', offers' sellers [JSSDN, GLOBAL GUYS, Tnity, ABKAN TRADERS, Overseas_shop, USA Collective, Indo Nippon Deals]
+2026-12-26 01:17:04.868 INFO  [ProductPageFlows] Product 14 of 16: B0CG89T15H 'ECOPAD Android 13 Tablet 2023 - 10 Inch With 6GB RAM, 64GB ROM, 1TB Ex'
+2026-12-26 01:17:08.120 INFO  [ProductPageFlows] Product B0CG89T15H: the page loaded (amazon.in/dp/B0CG89T15H?th=1)
+2026-12-26 01:17:08.125 INFO  [ProductPageFlows] Product B0CG89T15H: it is a product page (its title is there); reading it
+2026-12-26 01:17:08.151 INFO  [ProductPageFlows] Product B0CG89T15H: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:17:10.821 INFO  [ProductPageFlows] Product B0CG89T15H: the link to the offers says 'New (8) from ₹12,006.79₹12,006.79 FREE Delivery.', the panel says '7 other options', 9 seller elements in the page, 9 needed; 0 scroll(s), 27 ms; 9 offer(s) from 8 seller(s) read: complete
+2026-12-26 01:17:10.821 INFO  [ProductPageFlows] Product B0CG89T15H: buy box seller 'SKSB IMPORT', offers' sellers [SKSB IMPORT, GLOBAL MART⭐⭐⭐⭐⭐, Global Klamp, Cart World, TheGlobalGenie, RETAIL IMPAX, USA Collective, Indo Nippon Deals]
+2026-12-26 01:17:12.839 INFO  [ProductPageFlows] Product 15 of 16: B0DXV5L9LV '10" Android 15 Tablet, 12(4+8Expand) GB RAM+64GB ROM, 2+8MP Dual Camer'
+2026-12-26 01:17:16.052 INFO  [ProductPageFlows] Product B0DXV5L9LV: the page loaded (amazon.in/dp/B0DXV5L9LV?th=1)
+2026-12-26 01:17:16.058 INFO  [ProductPageFlows] Product B0DXV5L9LV: it is a product page (its title is there); reading it
+2026-12-26 01:17:16.084 INFO  [ProductPageFlows] Product B0DXV5L9LV: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:17:18.755 INFO  [ProductPageFlows] Product B0DXV5L9LV: the link to the offers says 'New (5) from ₹11,095.00₹11,095.00 & FREE Delivery', the panel says '4 other options', 6 seller elements in the page, 6 needed; 0 scroll(s), 27 ms; 6 offer(s) from 5 seller(s) read: complete
+2026-12-26 01:17:18.755 INFO  [ProductPageFlows] Product B0DXV5L9LV: buy box seller 'Cart World', offers' sellers [Cart World, GLOBAL GUYS, DUTY BAZAAR, BDS Shop Hub, Indo Nippon Deals]
+2026-12-26 01:17:20.771 INFO  [ProductPageFlows] Product 16 of 16: B0CG5Y6L7H 'ECOPAD Android 15 Tablet, 10 Inch Tablets with Keyboard and Mouse, 12G'
+2026-12-26 01:17:23.920 INFO  [ProductPageFlows] Product B0CG5Y6L7H: the page loaded (amazon.in/dp/B0CG5Y6L7H?th=1)
+2026-12-26 01:17:23.925 INFO  [ProductPageFlows] Product B0CG5Y6L7H: it is a product page (its title is there); reading it
+2026-12-26 01:17:23.949 INFO  [ProductPageFlows] Product B0CG5Y6L7H: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:17:26.645 INFO  [ProductPageFlows] Product B0CG5Y6L7H: the link to the offers says 'New (7) from ₹12,849.96₹12,849.96 FREE Delivery.', the panel says '6 other options', 8 seller elements in the page, 8 needed; 0 scroll(s), 21 ms; 8 offer(s) from 7 seller(s) read: complete
+2026-12-26 01:17:26.645 INFO  [ProductPageFlows] Product B0CG5Y6L7H: buy box seller 'beautyglobe', offers' sellers [beautyglobe, SKSB IMPORT, Trendora Global, TheGlobalGenie, STS Shop, Infinitikart, Indo Nippon Deals]
+2026-12-26 01:17:28.664 INFO  [CardChecks] CHECK Tablet Seller 'Indo Nippon Deals': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-26 01:17:28.665 INFO  [CardChecks] CHECK Tablet Seller 'Indo Nippon Deals': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-26 01:17:28.667 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-26 01:17:28.667 INFO  [ProductPageFlows] Product 1 of 16: B0DXJVPF2S '10" Android Tablet, 32GB + 1TB Expandable, HD IPS Screen'
+2026-12-26 01:17:31.627 INFO  [ProductPageFlows] Product B0DXJVPF2S: the page loaded (amazon.in/dp/B0DXJVPF2S)
+2026-12-26 01:17:31.633 INFO  [ProductPageFlows] Product B0DXJVPF2S: it is a product page (its title is there); reading it
+2026-12-26 01:17:31.659 INFO  [ProductPageFlows] Product B0DXJVPF2S: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:17:34.319 INFO  [ProductPageFlows] Product B0DXJVPF2S: the link to the offers says 'New (5) from ₹9,622.00₹9,622.00 FREE Delivery.', the panel says '4 other options', 6 seller elements in the page, 6 needed; 0 scroll(s), 28 ms; 6 offer(s) from 5 seller(s) read: complete
+2026-12-26 01:17:34.319 INFO  [ProductPageFlows] Product B0DXJVPF2S: buy box seller 'GLOBAL GUYS', offers' sellers [GLOBAL GUYS, BRIGHT DEALS, beautyglobe, STS Shop, ABKAN TRADERS]
+2026-12-26 01:17:36.343 INFO  [ProductPageFlows] Product 2 of 16: B0D4TDSXL8 '7 inch Tablet, Android 11 Tablet with, 2GB+32GB+1TB (Expand), Quad-Cor'
+2026-12-26 01:17:39.019 INFO  [ProductPageFlows] Product B0D4TDSXL8: the page loaded (amazon.in/dp/B0D4TDSXL8)
+2026-12-26 01:17:39.024 INFO  [ProductPageFlows] Product B0D4TDSXL8: it is a product page (its title is there); reading it
+2026-12-26 01:17:39.051 INFO  [ProductPageFlows] Product B0D4TDSXL8: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:17:41.736 INFO  [ProductPageFlows] Product B0D4TDSXL8: the link to the offers says 'New (5) from ₹6,910.00₹6,910.00 & FREE Delivery', the panel says '4 other options', 6 seller elements in the page, 6 needed; 0 scroll(s), 25 ms; 6 offer(s) from 5 seller(s) read: complete
+2026-12-26 01:17:41.736 INFO  [ProductPageFlows] Product B0D4TDSXL8: buy box seller 'EMINA INTERNATIONAL', offers' sellers [EMINA INTERNATIONAL, Cart World, Round2Earth, TheGlobalGenie, beautyglobe]
+2026-12-26 01:17:43.753 INFO  [ProductPageFlows] Product 3 of 16: B0DX6QPLKJ '10" Android 15 Tablet with Case, 12GB RAM + 64GB ROM (Expansion to 1TB'
+2026-12-26 01:17:46.999 INFO  [ProductPageFlows] Product B0DX6QPLKJ: the page loaded (amazon.in/dp/B0DX6QPLKJ?th=1)
+2026-12-26 01:17:47.006 INFO  [ProductPageFlows] Product B0DX6QPLKJ: it is a product page (its title is there); reading it
+2026-12-26 01:17:47.032 INFO  [ProductPageFlows] Product B0DX6QPLKJ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:17:49.727 INFO  [ProductPageFlows] Product B0DX6QPLKJ: the link to the offers says 'New (9) from ₹11,232.75₹11,232.75 & FREE Delivery', the panel says '8 other options', 10 seller elements in the page, 10 needed; 0 scroll(s), 22 ms; 10 offer(s) from 9 seller(s) read: complete
+2026-12-26 01:17:49.727 INFO  [ProductPageFlows] Product B0DX6QPLKJ: buy box seller 'Trendora Global', offers' sellers [Trendora Global, ANJANEYA MART, REYANSHI ENTERPRISES, Global Klamp, Orbit Deals, beautyglobe, STS Shop, Infinitikart, Indo Nippon Deals]
+2026-12-26 01:17:51.747 INFO  [ProductPageFlows] Product 4 of 16: B0F4PWRC5W 'Android 15 Tablet for Adults, 10 Inch Tablet, GMS Certified Google Tab'
+2026-12-26 01:17:54.839 INFO  [ProductPageFlows] Product B0F4PWRC5W: the page loaded (amazon.in/dp/B0F4PWRC5W)
+2026-12-26 01:17:54.845 INFO  [ProductPageFlows] Product B0F4PWRC5W: it is a product page (its title is there); reading it
+2026-12-26 01:17:54.872 INFO  [ProductPageFlows] Product B0F4PWRC5W: buy box seller 'beautyglobe', offers' sellers []
+2026-12-26 01:17:56.887 INFO  [ProductPageFlows] Product 5 of 16: B0F4X32NYP '2 in 1 Android Table 10 Inch with Tablet Case and Stylus Pen Android 1'
+2026-12-26 01:17:59.746 INFO  [ProductPageFlows] Product B0F4X32NYP: the page loaded (amazon.in/dp/B0F4X32NYP?th=1)
+2026-12-26 01:17:59.753 INFO  [ProductPageFlows] Product B0F4X32NYP: it is a product page (its title is there); reading it
+2026-12-26 01:17:59.785 INFO  [ProductPageFlows] Product B0F4X32NYP: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:18:02.466 INFO  [ProductPageFlows] Product B0F4X32NYP: the link to the offers says 'New (8) from ₹9,672.00₹9,672.00 FREE Delivery.', the panel says '7 other options', 9 seller elements in the page, 9 needed; 0 scroll(s), 25 ms; 9 offer(s) from 8 seller(s) read: complete
+2026-12-26 01:18:02.466 INFO  [ProductPageFlows] Product B0F4X32NYP: buy box seller 'GLOBAL GUYS', offers' sellers [GLOBAL GUYS, REYANSHI ENTERPRISES, GLOBAL MART⭐⭐⭐⭐⭐, beautyglobe, Indo Nippon Deals, STS Shop, Infinitikart, ABKAN TRADERS]
+2026-12-26 01:18:04.484 INFO  [ProductPageFlows] Product 6 of 16: B0CFKQGMJS 'BYANDBY Tablet with Keyboard | 10 in Tablet | Android 16 | Tablet 2'
+2026-12-26 01:18:07.539 INFO  [ProductPageFlows] Product B0CFKQGMJS: the page loaded (amazon.in/dp/B0CFKQGMJS)
+2026-12-26 01:18:07.545 INFO  [ProductPageFlows] Product B0CFKQGMJS: it is a product page (its title is there); reading it
+2026-12-26 01:18:07.570 INFO  [ProductPageFlows] Product B0CFKQGMJS: buy box seller 'beautyglobe', offers' sellers []
+2026-12-26 01:18:09.585 INFO  [ProductPageFlows] Product 7 of 16: B0B6FYT8R6 '8" Android 11 Tablet, 16GB Storage, 128GB TF Expansion Tablets, A7 800'
+2026-12-26 01:18:12.411 INFO  [ProductPageFlows] Product B0B6FYT8R6: the page loaded (amazon.in/dp/B0B6FYT8R6)
+2026-12-26 01:18:12.430 INFO  [ProductPageFlows] Product B0B6FYT8R6: it is a product page (its title is there); reading it
+2026-12-26 01:18:12.461 INFO  [ProductPageFlows] Product B0B6FYT8R6: buy box seller 'beautyglobe', offers' sellers []
+2026-12-26 01:18:14.475 INFO  [ProductPageFlows] Product 8 of 16: B0CPLZVM54 'Kids Tablet, 7 Inch Android 15 Tablet for Kids, 8GB+32GB 1TB Expanding'
+2026-12-26 01:18:17.815 INFO  [ProductPageFlows] Product B0CPLZVM54: the page loaded (amazon.in/dp/B0CPLZVM54?th=1)
+2026-12-26 01:18:17.820 INFO  [ProductPageFlows] Product B0CPLZVM54: it is a product page (its title is there); reading it
+2026-12-26 01:18:17.845 INFO  [ProductPageFlows] Product B0CPLZVM54: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:18:20.505 INFO  [ProductPageFlows] Product B0CPLZVM54: the link to the offers says 'New (11) from ₹5,743.00₹5,743.00 & FREE Delivery', the panel says '10 other options', 12 seller elements in the page, 12 needed; 0 scroll(s), 30 ms; 12 offer(s) from 11 seller(s) read: complete
+2026-12-26 01:18:20.505 INFO  [ProductPageFlows] Product B0CPLZVM54: buy box seller 'GLOBAL GUYS', offers' sellers [GLOBAL GUYS, Cart World, BRIGHT DEALS, PEAK TRADERS, BEST STORE INDIA, beautyglobe, REYANSHI ENTERPRISES, TRUE VALUE CART, Rathand, STS Shop, SMART GLOBAL SERVICES]
+2026-12-26 01:18:22.524 INFO  [ProductPageFlows] Product 9 of 16: B0GGYXG6CJ '10.1" Android Tablet, Android 14 Tablets with 128GB+8 (4+4 Expand) GB,'
+2026-12-26 01:18:25.358 INFO  [ProductPageFlows] Product B0GGYXG6CJ: the page loaded (amazon.in/dp/B0GGYXG6CJ)
+2026-12-26 01:18:25.364 INFO  [ProductPageFlows] Product B0GGYXG6CJ: it is a product page (its title is there); reading it
+2026-12-26 01:18:25.390 INFO  [ProductPageFlows] Product B0GGYXG6CJ: buy box seller 'beautyglobe', offers' sellers []
+2026-12-26 01:18:27.404 INFO  [ProductPageFlows] Product 10 of 16: B0DL5PMJ3N 'HOTWAV R9 Pro Rugged Tablet 11 Inch Android 14 20080mAh Tablet'
+2026-12-26 01:18:30.599 INFO  [ProductPageFlows] Product B0DL5PMJ3N: the page loaded (amazon.in/dp/B0DL5PMJ3N?th=1)
+2026-12-26 01:18:30.606 INFO  [ProductPageFlows] Product B0DL5PMJ3N: it is a product page (its title is there); reading it
+2026-12-26 01:18:30.630 INFO  [ProductPageFlows] Product B0DL5PMJ3N: buy box seller 'beautyglobe', offers' sellers []
+2026-12-26 01:18:32.647 INFO  [ProductPageFlows] Product 11 of 16: B0CG5Y6L7H 'ECOPAD Android 15 Tablet, 10 Inch Tablets with Keyboard and Mouse, 12G'
+2026-12-26 01:18:35.358 INFO  [ProductPageFlows] Product B0CG5Y6L7H: the page loaded (amazon.in/dp/B0CG5Y6L7H?th=1)
+2026-12-26 01:18:35.364 INFO  [ProductPageFlows] Product B0CG5Y6L7H: it is a product page (its title is there); reading it
+2026-12-26 01:18:35.395 INFO  [ProductPageFlows] Product B0CG5Y6L7H: buy box seller 'beautyglobe', offers' sellers []
+2026-12-26 01:18:37.411 INFO  [ProductPageFlows] Product 12 of 16: B0FHPXPG5K 'Android Tablet 15.10" 18GB + 128GB 1TB Expansion Widevine L1 Octa-Core'
+2026-12-26 01:18:40.294 INFO  [ProductPageFlows] Product B0FHPXPG5K: the page loaded (amazon.in/dp/B0FHPXPG5K)
+2026-12-26 01:18:40.316 INFO  [ProductPageFlows] Product B0FHPXPG5K: it is a product page (its title is there); reading it
+2026-12-26 01:18:40.347 INFO  [ProductPageFlows] Product B0FHPXPG5K: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:18:42.986 INFO  [ProductPageFlows] Product B0FHPXPG5K: the link to the offers says 'New (3) from ₹12,400.00₹12,400.00 FREE Delivery.', the panel says '2 other options', 4 seller elements in the page, 4 needed; 0 scroll(s), 22 ms; 4 offer(s) from 3 seller(s) read: complete
+2026-12-26 01:18:42.986 INFO  [ProductPageFlows] Product B0FHPXPG5K: buy box seller 'LUMORA TECHNOLOGIES', offers' sellers [LUMORA TECHNOLOGIES, beautyglobe, Heavenly Finds]
+2026-12-26 01:18:45.002 INFO  [ProductPageFlows] Product 13 of 16: B0FLPNH1TB 'Tablet 13.4 Inch Android 15 with Keyboard, T60Pro 120Hz FHD Display, 2'
+2026-12-26 01:18:47.841 INFO  [ProductPageFlows] Product B0FLPNH1TB: the page loaded (amazon.in/dp/B0FLPNH1TB)
+2026-12-26 01:18:47.858 INFO  [ProductPageFlows] Product B0FLPNH1TB: it is a product page (its title is there); reading it
+2026-12-26 01:18:47.882 INFO  [ProductPageFlows] Product B0FLPNH1TB: buy box seller 'beautyglobe', offers' sellers []
+2026-12-26 01:18:49.898 INFO  [ProductPageFlows] Product 14 of 16: B0F2T3SRNZ 'Android 15 Tablet, 10 Inch 2 in 1 Tablets with Keyboard Case Stylus Pe'
+2026-12-26 01:18:52.713 INFO  [ProductPageFlows] Product B0F2T3SRNZ: the page loaded (amazon.in/dp/B0F2T3SRNZ)
+2026-12-26 01:18:52.719 INFO  [ProductPageFlows] Product B0F2T3SRNZ: it is a product page (its title is there); reading it
+2026-12-26 01:18:52.746 INFO  [ProductPageFlows] Product B0F2T3SRNZ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:18:55.394 INFO  [ProductPageFlows] Product B0F2T3SRNZ: the link to the offers says 'New (3) from ₹18,359.00₹18,359.00 & FREE Delivery', the panel says '2 other options', 4 seller elements in the page, 4 needed; 0 scroll(s), 20 ms; 4 offer(s) from 3 seller(s) read: complete
+2026-12-26 01:18:55.394 INFO  [ProductPageFlows] Product B0F2T3SRNZ: buy box seller 'Infinitikart', offers' sellers [Infinitikart, Cart World, beautyglobe]
+2026-12-26 01:18:57.409 INFO  [ProductPageFlows] Product 15 of 16: B0FB8P279M '10" Android 16 Tablet, 12 (3+9) GB RAM + 64GB ROM, 2-in-1 Tablets with'
+2026-12-26 01:19:00.451 INFO  [ProductPageFlows] Product B0FB8P279M: the page loaded (amazon.in/dp/B0FB8P279M)
+2026-12-26 01:19:00.458 INFO  [ProductPageFlows] Product B0FB8P279M: it is a product page (its title is there); reading it
+2026-12-26 01:19:00.484 INFO  [ProductPageFlows] Product B0FB8P279M: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:19:03.145 INFO  [ProductPageFlows] Product B0FB8P279M: the link to the offers says 'New (7) from ₹12,745.00₹12,745.00 FREE Delivery.', the panel says '6 other options', 8 seller elements in the page, 8 needed; 0 scroll(s), 24 ms; 8 offer(s) from 7 seller(s) read: complete
+2026-12-26 01:19:03.145 INFO  [ProductPageFlows] Product B0FB8P279M: buy box seller 'STS Shop', offers' sellers [STS Shop, REYANSHI ENTERPRISES, Infinitikart, ABKAN TRADERS, GLOBAL MART⭐⭐⭐⭐⭐, Orbit Deals, beautyglobe]
+2026-12-26 01:19:05.163 INFO  [ProductPageFlows] Product 16 of 16: B0DT464XW3 'PEICHENG Android Tablet 12 7 Inch, 4 Gb Ram 32 Rom, Quad-Core Processo'
+2026-12-26 01:19:08.176 INFO  [ProductPageFlows] Product B0DT464XW3: the page loaded (amazon.in/dp/B0DT464XW3)
+2026-12-26 01:19:08.182 INFO  [ProductPageFlows] Product B0DT464XW3: it is a product page (its title is there); reading it
+2026-12-26 01:19:08.210 INFO  [ProductPageFlows] Product B0DT464XW3: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:19:10.866 INFO  [ProductPageFlows] Product B0DT464XW3: the link to the offers says 'New (6) from ₹8,455.00₹8,455.00 & FREE Delivery', the panel says '5 other options', 7 seller elements in the page, 7 needed; 0 scroll(s), 25 ms; 7 offer(s) from 6 seller(s) read: complete
+2026-12-26 01:19:10.866 INFO  [ProductPageFlows] Product B0DT464XW3: buy box seller 'ABKAN TRADERS', offers' sellers [ABKAN TRADERS, GLOBAL MART⭐⭐⭐⭐⭐, GLOBAL GUYS, TRUE VALUE CART, beautyglobe, Indo Nippon Deals]
+2026-12-26 01:19:12.883 INFO  [CardChecks] CHECK Tablet Seller 'beautyglobe': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-26 01:19:12.883 INFO  [CardChecks] CHECK Tablet Seller 'beautyglobe': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-26 01:19:12.885 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-26 01:19:12.885 INFO  [ProductPageFlows] Product 1 of 16: B0CTH1JX6P 'Android 15 Tablet, 10 inch 12GB RAM+64GB ROM+1TB Expandable, 1.8Ghz Qu'
+2026-12-26 01:19:16.322 INFO  [ProductPageFlows] Product B0CTH1JX6P: the page loaded (amazon.in/dp/B0CTH1JX6P?th=1)
+2026-12-26 01:19:16.328 INFO  [ProductPageFlows] Product B0CTH1JX6P: it is a product page (its title is there); reading it
+2026-12-26 01:19:16.358 INFO  [ProductPageFlows] Product B0CTH1JX6P: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:19:21.613 INFO  [ProductPageFlows] Product B0CTH1JX6P: the link to the offers says 'New (21) from ₹10,236.66₹10,236.66 FREE Delivery.', the panel says '20 other options', 22 seller elements in the page, 22 needed; 1 scroll(s), 2614 ms; 22 offer(s) from 19 seller(s) read: complete
+2026-12-26 01:19:21.613 INFO  [ProductPageFlows] Product B0CTH1JX6P: buy box seller 'JSSDN', offers' sellers [JSSDN, BDS Shop Hub, Pappy Mart, GLOBAL GUYS, GLOBAL MART⭐⭐⭐⭐⭐, Cart World, Global Klamp, Rawanya Shoppe, REYANSHI ENTERPRISES, YUKRON TRADERS, Orbit Deals, Cart2Globe, RETAIL IMPAX, STS Shop, Infinitikart, ABKAN TRADERS, NewMediaStores, SAAMS Stores, SMART GLOBAL SERVICES]
+2026-12-26 01:19:23.632 INFO  [ProductPageFlows] Product 2 of 16: B0C45D5C8Q 'CUPEISI Android 15 Tablet 10 Inch Bluetooth Black/White 12GB RAM+64GB '
+2026-12-26 01:19:26.744 INFO  [ProductPageFlows] Product B0C45D5C8Q: the page loaded (amazon.in/dp/B0C45D5C8Q?th=1)
+2026-12-26 01:19:26.752 INFO  [ProductPageFlows] Product B0C45D5C8Q: it is a product page (its title is there); reading it
+2026-12-26 01:19:26.779 INFO  [ProductPageFlows] Product B0C45D5C8Q: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:19:32.031 INFO  [ProductPageFlows] Product B0C45D5C8Q: the link to the offers says 'New (16) from ₹10,510.00₹10,510.00 FREE Delivery.', the panel says '15 other options', 17 seller elements in the page, 17 needed; 1 scroll(s), 2610 ms; 17 offer(s) from 14 seller(s) read: complete
+2026-12-26 01:19:32.032 INFO  [ProductPageFlows] Product B0C45D5C8Q: buy box seller 'Pappy Mart', offers' sellers [Pappy Mart, BDS Shop Hub, GLOBAL MART⭐⭐⭐⭐⭐, Global Klamp, TRUE VALUE CART, STS Shop, Infinitikart, ABKAN TRADERS, BEST STORE INDIA, GURUJI RETAILS, PEAK TRADERS, BRIGHT DEALS, SINGLA Collection, SMART GLOBAL SERVICES]
+2026-12-26 01:19:34.046 INFO  [ProductPageFlows] Product 3 of 16: B0GD5FR4DJ 'Android 16 10 inch Tablets, 20GB RAM 128GB ROM 2TB Expandable, 2.0GHz '
+2026-12-26 01:19:37.517 INFO  [ProductPageFlows] Product B0GD5FR4DJ: the page loaded (amazon.in/dp/B0GD5FR4DJ?th=1)
+2026-12-26 01:19:37.522 INFO  [ProductPageFlows] Product B0GD5FR4DJ: it is a product page (its title is there); reading it
+2026-12-26 01:19:37.548 INFO  [ProductPageFlows] Product B0GD5FR4DJ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:19:45.419 INFO  [ProductPageFlows] Product B0GD5FR4DJ: the link to the offers says 'New (28) from ₹11,650.00₹11,650.00 & FREE Delivery', the panel says '27 other options', 29 seller elements in the page, 29 needed; 2 scroll(s), 5186 ms; 29 offer(s) from 16 seller(s) read: complete
+2026-12-26 01:19:45.419 INFO  [ProductPageFlows] Product B0GD5FR4DJ: buy box seller 'BEST STORE INDIA', offers' sellers [BEST STORE INDIA, BDS Shop Hub, UNIQUE CREATIONS ®, URBANBAZAAR CO, LUMORA TECHNOLOGIES, GLOBAL MART⭐⭐⭐⭐⭐, GLOBAL GUYS, GURUJI RETAILS, SINGLA Collection, Global Klamp, Panchglories, ShopFlix123, STS Shop, Infinitikart, ABKAN TRADERS, Nexusmart Net]
+2026-12-26 01:19:47.433 INFO  [ProductPageFlows] Product 4 of 16: B0BFWFC7TX 'CUPEISI Android 14 Tablet, 7" Tablet, 8GB RAM + 32GB ROM/1TB Expandabl'
+2026-12-26 01:19:50.312 INFO  [ProductPageFlows] Product B0BFWFC7TX: the page loaded (amazon.in/dp/B0BFWFC7TX)
+2026-12-26 01:19:50.320 INFO  [ProductPageFlows] Product B0BFWFC7TX: it is a product page (its title is there); reading it
+2026-12-26 01:19:50.347 INFO  [ProductPageFlows] Product B0BFWFC7TX: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:19:55.611 INFO  [ProductPageFlows] Product B0BFWFC7TX: the link to the offers says 'New (12) from ₹7,178.00₹7,178.00 FREE Delivery.', the panel says '11 other options', 13 seller elements in the page, 13 needed; 1 scroll(s), 2613 ms; 13 offer(s) from 12 seller(s) read: complete
+2026-12-26 01:19:55.611 INFO  [ProductPageFlows] Product B0BFWFC7TX: buy box seller 'GLOBAL GUYS', offers' sellers [GLOBAL GUYS, BDS Shop Hub, REYANSHI ENTERPRISES, Global Klamp, Orbit Deals, Cart2Globe, STS Shop, Infinitikart, NewMediaStores, SAAMS Stores, Nexusmart Net, Indo Nippon Deals]
+2026-12-26 01:19:57.635 INFO  [ProductPageFlows] Product 5 of 16: B0FF27GMY8 'Android 15, 10", 20 GB RAM, 128 GB, ROM, 2 TB, 2.0 GHz, quad-core proc'
+2026-12-26 01:20:01.010 INFO  [ProductPageFlows] Product B0FF27GMY8: the page loaded (amazon.in/dp/B0FF27GMY8)
+2026-12-26 01:20:01.017 INFO  [ProductPageFlows] Product B0FF27GMY8: it is a product page (its title is there); reading it
+2026-12-26 01:20:01.046 INFO  [ProductPageFlows] Product B0FF27GMY8: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:20:08.864 INFO  [ProductPageFlows] Product B0FF27GMY8: the link to the offers says 'New (25) from ₹11,789.00₹11,789.00 & FREE Delivery', the panel says '24 other options', 26 seller elements in the page, 26 needed; 2 scroll(s), 5178 ms; 26 offer(s) from 18 seller(s) read: complete
+2026-12-26 01:20:08.864 INFO  [ProductPageFlows] Product B0FF27GMY8: buy box seller 'Global street', offers' sellers [Global street, URBANBAZAAR CO, BEST STORE INDIA, BRIGHT DEALS, GURUJI RETAILS, LUMORA TECHNOLOGIES, BDS Shop Hub, DAMAYANTI AND SONS, GLOBAL GUYS, Global Klamp, SINGLA Collection, STS Shop, Infinitikart, ABKAN TRADERS, NewMediaStores, SAAMS Stores, UNIQUE CREATIONS ®, Panchglories]
+2026-12-26 01:20:10.880 INFO  [ProductPageFlows] Product 6 of 16: B0DXJVPF2S '10" Android Tablet, 32GB + 1TB Expandable, HD IPS Screen'
+2026-12-26 01:20:13.654 INFO  [ProductPageFlows] Product B0DXJVPF2S: the page loaded (amazon.in/dp/B0DXJVPF2S)
+2026-12-26 01:20:13.659 INFO  [ProductPageFlows] Product B0DXJVPF2S: it is a product page (its title is there); reading it
+2026-12-26 01:20:13.684 INFO  [ProductPageFlows] Product B0DXJVPF2S: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:20:16.350 INFO  [ProductPageFlows] Product B0DXJVPF2S: the link to the offers says 'New (5) from ₹9,622.00₹9,622.00 FREE Delivery.', the panel says '4 other options', 6 seller elements in the page, 6 needed; 0 scroll(s), 26 ms; 6 offer(s) from 5 seller(s) read: complete
+2026-12-26 01:20:16.350 INFO  [ProductPageFlows] Product B0DXJVPF2S: buy box seller 'GLOBAL GUYS', offers' sellers [GLOBAL GUYS, BRIGHT DEALS, beautyglobe, STS Shop, ABKAN TRADERS]
+2026-12-26 01:20:18.367 INFO  [ProductPageFlows] Product 7 of 16: B0DJ2LQ14L 'CUPEISI 10" Android 15 Tablet, 20GB RAM+128GB ROM/2TB Expandable for T'
+2026-12-26 01:20:21.907 INFO  [ProductPageFlows] Product B0DJ2LQ14L: the page loaded (amazon.in/dp/B0DJ2LQ14L)
+2026-12-26 01:20:21.913 INFO  [ProductPageFlows] Product B0DJ2LQ14L: it is a product page (its title is there); reading it
+2026-12-26 01:20:21.937 INFO  [ProductPageFlows] Product B0DJ2LQ14L: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:20:27.189 INFO  [ProductPageFlows] Product B0DJ2LQ14L: the link to the offers says 'New (17) from ₹12,811.80₹12,811.80 & FREE Delivery', the panel says '16 other options', 18 seller elements in the page, 18 needed; 1 scroll(s), 2623 ms; 18 offer(s) from 15 seller(s) read: complete
+2026-12-26 01:20:27.189 INFO  [ProductPageFlows] Product B0DJ2LQ14L: buy box seller 'BDS Shop Hub', offers' sellers [BDS Shop Hub, JSSDN, GLOBAL MART⭐⭐⭐⭐⭐, BRIGHT DEALS, BEST STORE INDIA, GURUJI RETAILS, Global Klamp, GLOBAL GUYS, UNIQUE CREATIONS ®, Orbit Deals, STS Shop, Infinitikart, NewMediaStores, SAAMS Stores, SMART GLOBAL SERVICES]
+2026-12-26 01:20:29.208 INFO  [ProductPageFlows] Product 8 of 16: B0F4QYW3GK 'Tablet 7 Inch Android 14.0 with Protective Case, 8GB (4+4GB Expand) RA'
+2026-12-26 01:20:32.748 INFO  [ProductPageFlows] Product B0F4QYW3GK: the page loaded (amazon.in/dp/B0F4QYW3GK?th=1)
+2026-12-26 01:20:32.754 INFO  [ProductPageFlows] Product B0F4QYW3GK: it is a product page (its title is there); reading it
+2026-12-26 01:20:32.781 INFO  [ProductPageFlows] Product B0F4QYW3GK: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:20:38.040 INFO  [ProductPageFlows] Product B0F4QYW3GK: the link to the offers says 'New (12) from ₹7,674.00₹7,674.00 & FREE Delivery', the panel says '11 other options', 13 seller elements in the page, 13 needed; 1 scroll(s), 2611 ms; 13 offer(s) from 11 seller(s) read: complete
+2026-12-26 01:20:38.040 INFO  [ProductPageFlows] Product B0F4QYW3GK: buy box seller 'GLOBAL GUYS', offers' sellers [GLOBAL GUYS, Panchglories, shop_worldwide, REYANSHI ENTERPRISES, Round2Earth, STS Shop, ABKAN TRADERS, TRUE VALUE CART, Indo Nippon Deals, NEXUSMART IN, Nexusmart Net]
+2026-12-26 01:20:40.065 INFO  [ProductPageFlows] Product 9 of 16: B0DX6QPLKJ '10" Android 15 Tablet with Case, 12GB RAM + 64GB ROM (Expansion to 1TB'
+2026-12-26 01:20:42.887 INFO  [ProductPageFlows] Product B0DX6QPLKJ: the page loaded (amazon.in/dp/B0DX6QPLKJ?th=1)
+2026-12-26 01:20:42.892 INFO  [ProductPageFlows] Product B0DX6QPLKJ: it is a product page (its title is there); reading it
+2026-12-26 01:20:42.918 INFO  [ProductPageFlows] Product B0DX6QPLKJ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:20:45.574 INFO  [ProductPageFlows] Product B0DX6QPLKJ: the link to the offers says 'New (9) from ₹11,232.75₹11,232.75 & FREE Delivery', the panel says '8 other options', 10 seller elements in the page, 10 needed; 0 scroll(s), 21 ms; 10 offer(s) from 9 seller(s) read: complete
+2026-12-26 01:20:45.574 INFO  [ProductPageFlows] Product B0DX6QPLKJ: buy box seller 'Trendora Global', offers' sellers [Trendora Global, ANJANEYA MART, REYANSHI ENTERPRISES, Global Klamp, Orbit Deals, beautyglobe, STS Shop, Infinitikart, Indo Nippon Deals]
+2026-12-26 01:20:47.590 INFO  [ProductPageFlows] Product 10 of 16: B0D9WBRZ21 'CUPEISI Q2S Android 14 Tablet with Case, 7" Tablet, 8GB RAM + 32GB ROM'
+2026-12-26 01:20:50.987 INFO  [ProductPageFlows] Product B0D9WBRZ21: the page loaded (amazon.in/dp/B0D9WBRZ21?th=1)
+2026-12-26 01:20:50.993 INFO  [ProductPageFlows] Product B0D9WBRZ21: it is a product page (its title is there); reading it
+2026-12-26 01:20:51.019 INFO  [ProductPageFlows] Product B0D9WBRZ21: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:20:53.690 INFO  [ProductPageFlows] Product B0D9WBRZ21: the link to the offers says 'New (11) from ₹8,273.43₹8,273.43 & FREE Delivery', the panel says '10 other options', 12 seller elements in the page, 12 needed; 0 scroll(s), 27 ms; 12 offer(s) from 11 seller(s) read: complete
+2026-12-26 01:20:53.690 INFO  [ProductPageFlows] Product B0D9WBRZ21: buy box seller 'REYANSHI ENTERPRISES', offers' sellers [REYANSHI ENTERPRISES, DASH DREAM ONLINE, Zedi Online, Orbit Deals, GLOBAL MART⭐⭐⭐⭐⭐, STS Shop, Infinitikart, Indo Nippon Deals, SMART GLOBAL SERVICES, BRIGHT DEALS, BEST STORE INDIA]
+2026-12-26 01:20:55.708 INFO  [ProductPageFlows] Product 11 of 16: B0F4X32NYP '2 in 1 Android Table 10 Inch with Tablet Case and Stylus Pen Android 1'
+2026-12-26 01:20:58.600 INFO  [ProductPageFlows] Product B0F4X32NYP: the page loaded (amazon.in/dp/B0F4X32NYP?th=1)
+2026-12-26 01:20:58.605 INFO  [ProductPageFlows] Product B0F4X32NYP: it is a product page (its title is there); reading it
+2026-12-26 01:20:58.629 INFO  [ProductPageFlows] Product B0F4X32NYP: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:21:01.273 INFO  [ProductPageFlows] Product B0F4X32NYP: the link to the offers says 'New (8) from ₹9,672.00₹9,672.00 FREE Delivery.', the panel says '7 other options', 9 seller elements in the page, 9 needed; 0 scroll(s), 22 ms; 9 offer(s) from 8 seller(s) read: complete
+2026-12-26 01:21:01.273 INFO  [ProductPageFlows] Product B0F4X32NYP: buy box seller 'GLOBAL GUYS', offers' sellers [GLOBAL GUYS, REYANSHI ENTERPRISES, GLOBAL MART⭐⭐⭐⭐⭐, beautyglobe, Indo Nippon Deals, STS Shop, Infinitikart, ABKAN TRADERS]
+2026-12-26 01:21:03.291 INFO  [ProductPageFlows] Product 12 of 16: B0G58PLNML 'Bigme B751C S Ebook Reader, 4GB+64GB Color Android 14 OS ePaper Tablet'
+2026-12-26 01:21:06.147 INFO  [ProductPageFlows] Product B0G58PLNML: the page loaded (amazon.in/dp/B0G58PLNML)
+2026-12-26 01:21:06.154 INFO  [ProductPageFlows] Product B0G58PLNML: it is a product page (its title is there); reading it
+2026-12-26 01:21:06.178 INFO  [ProductPageFlows] Product B0G58PLNML: buy box seller 'STS Shop', offers' sellers []
+2026-12-26 01:21:08.194 INFO  [ProductPageFlows] Product 13 of 16: B0CDLKJ924 'Android 13 Tablet with Keyboard, 10", 2-in-1 8GB RAM + 128GB ROM/1TB E'
+2026-12-26 01:21:11.360 INFO  [ProductPageFlows] Product B0CDLKJ924: the page loaded (amazon.in/dp/B0CDLKJ924?th=1)
+2026-12-26 01:21:11.366 INFO  [ProductPageFlows] Product B0CDLKJ924: it is a product page (its title is there); reading it
+2026-12-26 01:21:11.394 INFO  [ProductPageFlows] Product B0CDLKJ924: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:21:16.657 INFO  [ProductPageFlows] Product B0CDLKJ924: the link to the offers says 'New (13) from ₹11,441.00₹11,441.00 FREE Delivery.', the panel says '12 other options', 14 seller elements in the page, 14 needed; 1 scroll(s), 2620 ms; 14 offer(s) from 12 seller(s) read: complete
+2026-12-26 01:21:16.657 INFO  [ProductPageFlows] Product B0CDLKJ924: buy box seller '# Global Hub', offers' sellers [# Global Hub, JSSDN, BDS Shop Hub, PEAK TRADERS, BEST STORE INDIA, BRIGHT DEALS, TheGlobalGenie, GLOBAL GUYS, Orbit Deals, STS Shop, Indo Nippon Deals, SMART GLOBAL SERVICES]
+2026-12-26 01:21:18.680 INFO  [ProductPageFlows] Product 14 of 16: B0FLSZKXP7 'Tablet, 10.1" Android Tablets, 8GB RAM, 64GB ROM, 1TB Expansion, 1280x'
+2026-12-26 01:21:21.541 INFO  [ProductPageFlows] Product B0FLSZKXP7: the page loaded (amazon.in/dp/B0FLSZKXP7)
+2026-12-26 01:21:21.547 INFO  [ProductPageFlows] Product B0FLSZKXP7: it is a product page (its title is there); reading it
+2026-12-26 01:21:21.573 INFO  [ProductPageFlows] Product B0FLSZKXP7: buy box seller 'STS Shop', offers' sellers []
+2026-12-26 01:21:23.587 INFO  [ProductPageFlows] Product 15 of 16: B0FG2XKM32 '8.7 Inch Android 15 Tablet, 20GB+64GB Expandable up to 2TB, GPS,Widevi'
+2026-12-26 01:21:27.366 INFO  [ProductPageFlows] Product B0FG2XKM32: the page loaded (amazon.in/dp/B0FG2XKM32)
+2026-12-26 01:21:27.381 INFO  [ProductPageFlows] Product B0FG2XKM32: it is a product page (its title is there); reading it
+2026-12-26 01:21:27.412 INFO  [ProductPageFlows] Product B0FG2XKM32: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:21:30.127 INFO  [ProductPageFlows] Product B0FG2XKM32: the link to the offers says 'New (2) from ₹15,176.00₹15,176.00 & FREE Delivery', the panel says '1 other option', 3 seller elements in the page, 3 needed; 0 scroll(s), 34 ms; 3 offer(s) from 2 seller(s) read: complete
+2026-12-26 01:21:30.127 INFO  [ProductPageFlows] Product B0FG2XKM32: buy box seller 'Cart2Globe', offers' sellers [Cart2Globe, STS Shop]
+2026-12-26 01:21:32.148 INFO  [ProductPageFlows] Product 16 of 16: B0FMJVDQ62 'Tablet Case for Android 14 7 Inch Tablet, 8GB RAM (5GB Expandable), 32'
+2026-12-26 01:21:35.986 INFO  [ProductPageFlows] Product B0FMJVDQ62: the page loaded (amazon.in/dp/B0FMJVDQ62?th=1)
+2026-12-26 01:21:35.992 INFO  [ProductPageFlows] Product B0FMJVDQ62: it is a product page (its title is there); reading it
+2026-12-26 01:21:36.018 INFO  [ProductPageFlows] Product B0FMJVDQ62: buy box seller 'STS Shop', offers' sellers []
+2026-12-26 01:21:38.036 INFO  [CardChecks] CHECK Tablet Seller 'STS Shop': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-26 01:21:38.037 INFO  [CardChecks] CHECK Tablet Seller 'STS Shop': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-26 01:21:38.039 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-26 01:21:38.039 INFO  [ProductPageFlows] Product 1 of 16: B0GD5J6HBJ 'Android 16 10 inch Tablets, 20GB RAM 128GB ROM 2TB Expandable, 2.0GHz '
+2026-12-26 01:21:42.344 INFO  [ProductPageFlows] Product B0GD5J6HBJ: the page loaded (amazon.in/dp/B0GD5J6HBJ?th=1)
+2026-12-26 01:21:42.374 INFO  [ProductPageFlows] Product B0GD5J6HBJ: it is a product page (its title is there); reading it
+2026-12-26 01:21:42.406 INFO  [ProductPageFlows] Product B0GD5J6HBJ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:21:50.430 INFO  [ProductPageFlows] Product B0GD5J6HBJ: the link to the offers says 'New (23) from ₹11,469.00₹11,469.00 & FREE Delivery', the panel says '22 other options', 24 seller elements in the page, 24 needed; 2 scroll(s), 5206 ms; 24 offer(s) from 17 seller(s) read: complete
+2026-12-26 01:21:50.430 INFO  [ProductPageFlows] Product B0GD5J6HBJ: buy box seller 'Global street', offers' sellers [Global street, Trendora Global, UNIQUE CREATIONS ®, URBANBAZAAR CO, #PRIME GLOBE, GURUJI RETAILS, SINGLA Collection, DASH DREAM ONLINE, GLOBAL MART⭐⭐⭐⭐⭐, SHARNAM RETAIL, BEST STORE INDIA, BDS Shop Hub, EMPORIUM_STORE, GLOBAL GUYS, Global Klamp, Infinitikart, ABKAN TRADERS]
+2026-12-26 01:21:52.447 INFO  [ProductPageFlows] Product 2 of 16: B0CTH1JX6P 'Android 15 Tablet, 10 inch 12GB RAM+64GB ROM+1TB Expandable, 1.8Ghz Qu'
+2026-12-26 01:21:56.730 INFO  [ProductPageFlows] Product B0CTH1JX6P: the page loaded (amazon.in/dp/B0CTH1JX6P?th=1)
+2026-12-26 01:21:56.740 INFO  [ProductPageFlows] Product B0CTH1JX6P: it is a product page (its title is there); reading it
+2026-12-26 01:21:56.771 INFO  [ProductPageFlows] Product B0CTH1JX6P: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:22:02.224 INFO  [ProductPageFlows] Product B0CTH1JX6P: the link to the offers says 'New (21) from ₹10,236.66₹10,236.66 FREE Delivery.', the panel says '20 other options', 22 seller elements in the page, 22 needed; 1 scroll(s), 2645 ms; 22 offer(s) from 19 seller(s) read: complete
+2026-12-26 01:22:02.225 INFO  [ProductPageFlows] Product B0CTH1JX6P: buy box seller 'JSSDN', offers' sellers [JSSDN, BDS Shop Hub, Pappy Mart, GLOBAL GUYS, GLOBAL MART⭐⭐⭐⭐⭐, Cart World, Global Klamp, Rawanya Shoppe, REYANSHI ENTERPRISES, YUKRON TRADERS, Orbit Deals, Cart2Globe, RETAIL IMPAX, STS Shop, Infinitikart, ABKAN TRADERS, NewMediaStores, SAAMS Stores, SMART GLOBAL SERVICES]
+2026-12-26 01:22:04.241 INFO  [ProductPageFlows] Product 3 of 16: B0C45D5C8Q 'CUPEISI Android 15 Tablet 10 Inch Bluetooth Black/White 12GB RAM+64GB '
+2026-12-26 01:22:08.240 INFO  [ProductPageFlows] Product B0C45D5C8Q: the page loaded (amazon.in/dp/B0C45D5C8Q?th=1)
+2026-12-26 01:22:08.248 INFO  [ProductPageFlows] Product B0C45D5C8Q: it is a product page (its title is there); reading it
+2026-12-26 01:22:08.281 INFO  [ProductPageFlows] Product B0C45D5C8Q: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:22:13.773 INFO  [ProductPageFlows] Product B0C45D5C8Q: the link to the offers says 'New (16) from ₹10,510.00₹10,510.00 FREE Delivery.', the panel says '15 other options', 17 seller elements in the page, 17 needed; 1 scroll(s), 2626 ms; 17 offer(s) from 14 seller(s) read: complete
+2026-12-26 01:22:13.773 INFO  [ProductPageFlows] Product B0C45D5C8Q: buy box seller 'Pappy Mart', offers' sellers [Pappy Mart, BDS Shop Hub, GLOBAL MART⭐⭐⭐⭐⭐, Global Klamp, TRUE VALUE CART, STS Shop, Infinitikart, ABKAN TRADERS, BEST STORE INDIA, GURUJI RETAILS, PEAK TRADERS, BRIGHT DEALS, SINGLA Collection, SMART GLOBAL SERVICES]
+2026-12-26 01:22:15.792 INFO  [ProductPageFlows] Product 4 of 16: B0GD5FR4DJ 'Android 16 10 inch Tablets, 20GB RAM 128GB ROM 2TB Expandable, 2.0GHz '
+2026-12-26 01:22:19.865 INFO  [ProductPageFlows] Product B0GD5FR4DJ: the page loaded (amazon.in/dp/B0GD5FR4DJ?th=1)
+2026-12-26 01:22:19.875 INFO  [ProductPageFlows] Product B0GD5FR4DJ: it is a product page (its title is there); reading it
+2026-12-26 01:22:19.904 INFO  [ProductPageFlows] Product B0GD5FR4DJ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:22:27.844 INFO  [ProductPageFlows] Product B0GD5FR4DJ: the link to the offers says 'New (28) from ₹11,650.00₹11,650.00 & FREE Delivery', the panel says '27 other options', 29 seller elements in the page, 29 needed; 2 scroll(s), 5197 ms; 29 offer(s) from 16 seller(s) read: complete
+2026-12-26 01:22:27.844 INFO  [ProductPageFlows] Product B0GD5FR4DJ: buy box seller 'BEST STORE INDIA', offers' sellers [BEST STORE INDIA, BDS Shop Hub, UNIQUE CREATIONS ®, URBANBAZAAR CO, LUMORA TECHNOLOGIES, GLOBAL MART⭐⭐⭐⭐⭐, GLOBAL GUYS, GURUJI RETAILS, SINGLA Collection, Global Klamp, Panchglories, ShopFlix123, STS Shop, Infinitikart, ABKAN TRADERS, Nexusmart Net]
+2026-12-26 01:22:29.859 INFO  [ProductPageFlows] Product 5 of 16: B0F6JQHVSR '11 inch Tablet, Android 14 Tablet, Android Tablets with Case, 2.4K HD '
+2026-12-26 01:22:33.644 INFO  [ProductPageFlows] Product B0F6JQHVSR: the page loaded (amazon.in/dp/B0F6JQHVSR)
+2026-12-26 01:22:33.650 INFO  [ProductPageFlows] Product B0F6JQHVSR: it is a product page (its title is there); reading it
+2026-12-26 01:22:33.680 INFO  [ProductPageFlows] Product B0F6JQHVSR: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:22:36.407 INFO  [ProductPageFlows] Product B0F6JQHVSR: the link to the offers says 'New (2) from ₹16,545.00₹16,545.00 & FREE Delivery', the panel says '1 other option', 3 seller elements in the page, 3 needed; 0 scroll(s), 37 ms; 3 offer(s) from 2 seller(s) read: complete
+2026-12-26 01:22:36.407 INFO  [ProductPageFlows] Product B0F6JQHVSR: buy box seller 'D-PARADISE', offers' sellers [D-PARADISE, Infinitikart]
+2026-12-26 01:22:38.423 INFO  [ProductPageFlows] Product 6 of 16: B0BFWFC7TX 'CUPEISI Android 14 Tablet, 7" Tablet, 8GB RAM + 32GB ROM/1TB Expandabl'
+2026-12-26 01:22:42.345 INFO  [ProductPageFlows] Product B0BFWFC7TX: the page loaded (amazon.in/dp/B0BFWFC7TX)
+2026-12-26 01:22:42.352 INFO  [ProductPageFlows] Product B0BFWFC7TX: it is a product page (its title is there); reading it
+2026-12-26 01:22:42.379 INFO  [ProductPageFlows] Product B0BFWFC7TX: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:22:47.711 INFO  [ProductPageFlows] Product B0BFWFC7TX: the link to the offers says 'New (12) from ₹7,178.00₹7,178.00 FREE Delivery.', the panel says '11 other options', 13 seller elements in the page, 13 needed; 1 scroll(s), 2607 ms; 13 offer(s) from 12 seller(s) read: complete
+2026-12-26 01:22:47.711 INFO  [ProductPageFlows] Product B0BFWFC7TX: buy box seller 'GLOBAL GUYS', offers' sellers [GLOBAL GUYS, BDS Shop Hub, REYANSHI ENTERPRISES, Global Klamp, Orbit Deals, Cart2Globe, STS Shop, Infinitikart, NewMediaStores, SAAMS Stores, Nexusmart Net, Indo Nippon Deals]
+2026-12-26 01:22:49.728 INFO  [ProductPageFlows] Product 7 of 16: B0F32NFBSJ 'Samsung Galaxy Tab S10 FE+ Plus 13 inch Trackpad Keyboard Case'
+2026-12-26 01:22:53.555 INFO  [ProductPageFlows] Product B0F32NFBSJ: the page loaded (amazon.in/dp/B0F32NFBSJ)
+2026-12-26 01:22:53.561 INFO  [ProductPageFlows] Product B0F32NFBSJ: it is a product page (its title is there); reading it
+2026-12-26 01:22:53.588 INFO  [ProductPageFlows] Product B0F32NFBSJ: buy box seller 'Infinitikart', offers' sellers []
+2026-12-26 01:22:55.602 INFO  [ProductPageFlows] Product 8 of 16: B0FF27GMY8 'Android 15, 10", 20 GB RAM, 128 GB, ROM, 2 TB, 2.0 GHz, quad-core proc'
+2026-12-26 01:22:59.831 INFO  [ProductPageFlows] Product B0FF27GMY8: the page loaded (amazon.in/dp/B0FF27GMY8?th=1)
+2026-12-26 01:22:59.838 INFO  [ProductPageFlows] Product B0FF27GMY8: it is a product page (its title is there); reading it
+2026-12-26 01:22:59.872 INFO  [ProductPageFlows] Product B0FF27GMY8: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:23:07.870 INFO  [ProductPageFlows] Product B0FF27GMY8: the link to the offers says 'New (25) from ₹11,789.00₹11,789.00 & FREE Delivery', the panel says '24 other options', 26 seller elements in the page, 26 needed; 2 scroll(s), 5241 ms; 26 offer(s) from 18 seller(s) read: complete
+2026-12-26 01:23:07.870 INFO  [ProductPageFlows] Product B0FF27GMY8: buy box seller 'Global street', offers' sellers [Global street, URBANBAZAAR CO, BEST STORE INDIA, BRIGHT DEALS, GURUJI RETAILS, LUMORA TECHNOLOGIES, BDS Shop Hub, DAMAYANTI AND SONS, GLOBAL GUYS, Global Klamp, SINGLA Collection, STS Shop, Infinitikart, ABKAN TRADERS, NewMediaStores, SAAMS Stores, UNIQUE CREATIONS ®, Panchglories]
+2026-12-26 01:23:09.895 INFO  [ProductPageFlows] Product 9 of 16: B0CDLBNZQH '15 Android Tablet, 10 18GB RAM + 128GB ROM/2TB Expandable Tablet, 2.0G'
+2026-12-26 01:23:13.997 INFO  [ProductPageFlows] Product B0CDLBNZQH: the page loaded (amazon.in/dp/B0CDLBNZQH?th=1)
+2026-12-26 01:23:14.006 INFO  [ProductPageFlows] Product B0CDLBNZQH: it is a product page (its title is there); reading it
+2026-12-26 01:23:14.039 INFO  [ProductPageFlows] Product B0CDLBNZQH: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:23:19.404 INFO  [ProductPageFlows] Product B0CDLBNZQH: the link to the offers says 'New (17) from ₹12,128.00₹12,128.00 FREE Delivery.', the panel says '16 other options', 18 seller elements in the page, 18 needed; 1 scroll(s), 2629 ms; 18 offer(s) from 17 seller(s) read: complete
+2026-12-26 01:23:19.405 INFO  [ProductPageFlows] Product B0CDLBNZQH: buy box seller 'Pappy Mart', offers' sellers [Pappy Mart, JSSDN, REYANSHI ENTERPRISES, BDS Shop Hub, Cart World, Global Klamp, BRIGHT DEALS, TheGlobalGenie, Orbit Deals, Round2Earth, GURUJI RETAILS, BEST STORE INDIA, Infinitikart, USA Collective, Indo Nippon Deals, Cart2Globe, SMART GLOBAL SERVICES]
+2026-12-26 01:23:21.448 INFO  [ProductPageFlows] Product 10 of 16: B0DJ2LQ14L 'CUPEISI 10" Android 15 Tablet, 20GB RAM+128GB ROM/2TB Expandable for T'
+2026-12-26 01:23:25.341 INFO  [ProductPageFlows] Product B0DJ2LQ14L: the page loaded (amazon.in/dp/B0DJ2LQ14L)
+2026-12-26 01:23:25.350 INFO  [ProductPageFlows] Product B0DJ2LQ14L: it is a product page (its title is there); reading it
+2026-12-26 01:23:25.377 INFO  [ProductPageFlows] Product B0DJ2LQ14L: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:23:30.700 INFO  [ProductPageFlows] Product B0DJ2LQ14L: the link to the offers says 'New (17) from ₹12,811.80₹12,811.80 & FREE Delivery', the panel says '16 other options', 18 seller elements in the page, 18 needed; 1 scroll(s), 2619 ms; 18 offer(s) from 15 seller(s) read: complete
+2026-12-26 01:23:30.700 INFO  [ProductPageFlows] Product B0DJ2LQ14L: buy box seller 'BDS Shop Hub', offers' sellers [BDS Shop Hub, JSSDN, GLOBAL MART⭐⭐⭐⭐⭐, BRIGHT DEALS, BEST STORE INDIA, GURUJI RETAILS, Global Klamp, GLOBAL GUYS, UNIQUE CREATIONS ®, Orbit Deals, STS Shop, Infinitikart, NewMediaStores, SAAMS Stores, SMART GLOBAL SERVICES]
+2026-12-26 01:23:32.712 INFO  [ProductPageFlows] Product 11 of 16: B0CHRDX936 'Android 13 Tablet with Keyboard, 10 Inch, 2-in-1 Blue 8GB RAM+128GB RO'
+2026-12-26 01:23:36.793 INFO  [ProductPageFlows] Product B0CHRDX936: the page loaded (amazon.in/dp/B0CHRDX936?th=1)
+2026-12-26 01:23:36.803 INFO  [ProductPageFlows] Product B0CHRDX936: it is a product page (its title is there); reading it
+2026-12-26 01:23:36.839 INFO  [ProductPageFlows] Product B0CHRDX936: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:23:42.237 INFO  [ProductPageFlows] Product B0CHRDX936: the link to the offers says 'New (18) from ₹11,273.00₹11,273.00 FREE Delivery.', the panel says '17 other options', 19 seller elements in the page, 19 needed; 1 scroll(s), 2622 ms; 19 offer(s) from 17 seller(s) read: complete
+2026-12-26 01:23:42.237 INFO  [ProductPageFlows] Product B0CHRDX936: buy box seller 'JSSDN', offers' sellers [JSSDN, Pappy Mart, BDS Shop Hub, GURUJI RETAILS, REYANSHI ENTERPRISES, BRIGHT DEALS, TheGlobalGenie, Global Klamp, BEST STORE INDIA, Orbit Deals, Apna America, Infinitikart, ABKAN TRADERS, NewMediaStores, SAAMS Stores, Indo Nippon Deals, SMART GLOBAL SERVICES]
+2026-12-26 01:23:44.255 INFO  [ProductPageFlows] Product 12 of 16: B0F4PWRC5W 'Android 15 Tablet for Adults, 10 Inch Tablet, GMS Certified Google Tab'
+2026-12-26 01:23:48.068 INFO  [ProductPageFlows] Product B0F4PWRC5W: the page loaded (amazon.in/dp/B0F4PWRC5W?th=1)
+2026-12-26 01:23:48.075 INFO  [ProductPageFlows] Product B0F4PWRC5W: it is a product page (its title is there); reading it
+2026-12-26 01:23:48.102 INFO  [ProductPageFlows] Product B0F4PWRC5W: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:23:50.882 INFO  [ProductPageFlows] Product B0F4PWRC5W: the link to the offers says 'New (3) from ₹13,237.00₹13,237.00 & FREE Delivery', the panel says '2 other options', 4 seller elements in the page, 4 needed; 0 scroll(s), 31 ms; 4 offer(s) from 3 seller(s) read: complete
+2026-12-26 01:23:50.882 INFO  [ProductPageFlows] Product B0F4PWRC5W: buy box seller 'beautyglobe', offers' sellers [beautyglobe, Infinitikart, LUMORA TECHNOLOGIES]
+2026-12-26 01:23:52.902 INFO  [ProductPageFlows] Product 13 of 16: B0DX6QPLKJ '10" Android 15 Tablet with Case, 12GB RAM + 64GB ROM (Expansion to 1TB'
+2026-12-26 01:23:56.746 INFO  [ProductPageFlows] Product B0DX6QPLKJ: the page loaded (amazon.in/dp/B0DX6QPLKJ?th=1)
+2026-12-26 01:23:56.758 INFO  [ProductPageFlows] Product B0DX6QPLKJ: it is a product page (its title is there); reading it
+2026-12-26 01:23:56.788 INFO  [ProductPageFlows] Product B0DX6QPLKJ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:23:59.546 INFO  [ProductPageFlows] Product B0DX6QPLKJ: the link to the offers says 'New (9) from ₹11,232.75₹11,232.75 & FREE Delivery', the panel says '8 other options', 10 seller elements in the page, 10 needed; 0 scroll(s), 49 ms; 10 offer(s) from 9 seller(s) read: complete
+2026-12-26 01:23:59.546 INFO  [ProductPageFlows] Product B0DX6QPLKJ: buy box seller 'Trendora Global', offers' sellers [Trendora Global, ANJANEYA MART, REYANSHI ENTERPRISES, Global Klamp, Orbit Deals, beautyglobe, STS Shop, Infinitikart, Indo Nippon Deals]
+2026-12-26 01:24:01.566 INFO  [ProductPageFlows] Product 14 of 16: B0D9WBRZ21 'CUPEISI Q2S Android 14 Tablet with Case, 7" Tablet, 8GB RAM + 32GB ROM'
+2026-12-26 01:24:05.487 INFO  [ProductPageFlows] Product B0D9WBRZ21: the page loaded (amazon.in/dp/B0D9WBRZ21?th=1)
+2026-12-26 01:24:05.496 INFO  [ProductPageFlows] Product B0D9WBRZ21: it is a product page (its title is there); reading it
+2026-12-26 01:24:05.532 INFO  [ProductPageFlows] Product B0D9WBRZ21: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:24:08.286 INFO  [ProductPageFlows] Product B0D9WBRZ21: the link to the offers says 'New (11) from ₹8,273.43₹8,273.43 & FREE Delivery', the panel says '10 other options', 12 seller elements in the page, 12 needed; 0 scroll(s), 35 ms; 12 offer(s) from 11 seller(s) read: complete
+2026-12-26 01:24:08.286 INFO  [ProductPageFlows] Product B0D9WBRZ21: buy box seller 'REYANSHI ENTERPRISES', offers' sellers [REYANSHI ENTERPRISES, Zedi Online, DASH DREAM ONLINE, Orbit Deals, GLOBAL MART⭐⭐⭐⭐⭐, STS Shop, Infinitikart, Indo Nippon Deals, SMART GLOBAL SERVICES, BRIGHT DEALS, BEST STORE INDIA]
+2026-12-26 01:24:10.303 INFO  [ProductPageFlows] Product 15 of 16: B0F4X32NYP '2 in 1 Android Table 10 Inch with Tablet Case and Stylus Pen Android 1'
+2026-12-26 01:24:14.216 INFO  [ProductPageFlows] Product B0F4X32NYP: the page loaded (amazon.in/dp/B0F4X32NYP?th=1)
+2026-12-26 01:24:14.230 INFO  [ProductPageFlows] Product B0F4X32NYP: it is a product page (its title is there); reading it
+2026-12-26 01:24:14.304 INFO  [ProductPageFlows] Product B0F4X32NYP: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:24:17.078 INFO  [ProductPageFlows] Product B0F4X32NYP: the link to the offers says 'New (8) from ₹9,672.00₹9,672.00 FREE Delivery.', the panel says '7 other options', 9 seller elements in the page, 9 needed; 0 scroll(s), 30 ms; 9 offer(s) from 8 seller(s) read: complete
+2026-12-26 01:24:17.079 INFO  [ProductPageFlows] Product B0F4X32NYP: buy box seller 'GLOBAL GUYS', offers' sellers [GLOBAL GUYS, REYANSHI ENTERPRISES, GLOBAL MART⭐⭐⭐⭐⭐, beautyglobe, Indo Nippon Deals, STS Shop, Infinitikart, ABKAN TRADERS]
+2026-12-26 01:24:19.095 INFO  [ProductPageFlows] Product 16 of 16: B0DL5PMJ3N 'HOTWAV R9 Pro Rugged Tablet 11 Inch Android 14 20080mAh Tablet'
+2026-12-26 01:24:23.112 INFO  [ProductPageFlows] Product B0DL5PMJ3N: the page loaded (amazon.in/dp/B0DL5PMJ3N?th=1)
+2026-12-26 01:24:23.118 INFO  [ProductPageFlows] Product B0DL5PMJ3N: it is a product page (its title is there); reading it
+2026-12-26 01:24:23.144 INFO  [ProductPageFlows] Product B0DL5PMJ3N: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:24:25.941 INFO  [ProductPageFlows] Product B0DL5PMJ3N: the link to the offers says 'New (5) from ₹53,923.98₹53,923.98 & FREE Delivery', the panel says '4 other options', 6 seller elements in the page, 6 needed; 0 scroll(s), 30 ms; 6 offer(s) from 5 seller(s) read: complete
+2026-12-26 01:24:25.941 INFO  [ProductPageFlows] Product B0DL5PMJ3N: buy box seller 'beautyglobe', offers' sellers [beautyglobe, GLOBAL MART⭐⭐⭐⭐⭐, Hidden Gems Store, STS Shop, Infinitikart]
+2026-12-26 01:24:27.960 INFO  [CardChecks] CHECK Tablet Seller 'Infinitikart': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-26 01:24:27.961 INFO  [CardChecks] CHECK Tablet Seller 'Infinitikart': 16 of 16 judged fit (needs at least 1), 0 show no value
+
+2026-12-26 01:24:27.963 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-26 01:24:27.963 INFO  [ProductPageFlows] Product 1 of 16: B0GD5J6HBJ 'Android 16 10 inch Tablets, 20GB RAM 128GB ROM 2TB Expandable, 2.0GHz '
+2026-12-26 01:24:31.822 INFO  [ProductPageFlows] Product B0GD5J6HBJ: the page loaded (amazon.in/dp/B0GD5J6HBJ?th=1)
+2026-12-26 01:24:31.832 INFO  [ProductPageFlows] Product B0GD5J6HBJ: it is a product page (its title is there); reading it
+2026-12-26 01:24:31.865 INFO  [ProductPageFlows] Product B0GD5J6HBJ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:24:39.865 INFO  [ProductPageFlows] Product B0GD5J6HBJ: the link to the offers says 'New (23) from ₹11,469.00₹11,469.00 & FREE Delivery', the panel says '22 other options', 24 seller elements in the page, 24 needed; 2 scroll(s), 5212 ms; 24 offer(s) from 17 seller(s) read: complete
+2026-12-26 01:24:39.865 INFO  [ProductPageFlows] Product B0GD5J6HBJ: buy box seller 'Global street', offers' sellers [Global street, Trendora Global, UNIQUE CREATIONS ®, URBANBAZAAR CO, #PRIME GLOBE, GURUJI RETAILS, SINGLA Collection, DASH DREAM ONLINE, GLOBAL MART⭐⭐⭐⭐⭐, SHARNAM RETAIL, BEST STORE INDIA, BDS Shop Hub, EMPORIUM_STORE, GLOBAL GUYS, Global Klamp, Infinitikart, ABKAN TRADERS]
+2026-12-26 01:24:41.881 INFO  [ProductPageFlows] Product 2 of 16: B0CTH1JX6P 'Android 15 Tablet, 10 inch 12GB RAM+64GB ROM+1TB Expandable, 1.8Ghz Qu'
+2026-12-26 01:24:45.755 INFO  [ProductPageFlows] Product B0CTH1JX6P: the page loaded (amazon.in/dp/B0CTH1JX6P?th=1)
+2026-12-26 01:24:45.765 INFO  [ProductPageFlows] Product B0CTH1JX6P: it is a product page (its title is there); reading it
+2026-12-26 01:24:45.798 INFO  [ProductPageFlows] Product B0CTH1JX6P: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:24:51.202 INFO  [ProductPageFlows] Product B0CTH1JX6P: the link to the offers says 'New (21) from ₹10,236.66₹10,236.66 FREE Delivery.', the panel says '20 other options', 22 seller elements in the page, 22 needed; 1 scroll(s), 2629 ms; 22 offer(s) from 19 seller(s) read: complete
+2026-12-26 01:24:51.202 INFO  [ProductPageFlows] Product B0CTH1JX6P: buy box seller 'JSSDN', offers' sellers [JSSDN, BDS Shop Hub, Pappy Mart, GLOBAL GUYS, GLOBAL MART⭐⭐⭐⭐⭐, Cart World, Global Klamp, Rawanya Shoppe, REYANSHI ENTERPRISES, YUKRON TRADERS, Orbit Deals, Cart2Globe, RETAIL IMPAX, STS Shop, Infinitikart, ABKAN TRADERS, NewMediaStores, SAAMS Stores, SMART GLOBAL SERVICES]
+2026-12-26 01:24:53.222 INFO  [ProductPageFlows] Product 3 of 16: B0GD5FR4DJ 'Android 16 10 inch Tablets, 20GB RAM 128GB ROM 2TB Expandable, 2.0GHz '
+2026-12-26 01:24:57.432 INFO  [ProductPageFlows] Product B0GD5FR4DJ: the page loaded (amazon.in/dp/B0GD5FR4DJ?th=1)
+2026-12-26 01:24:57.439 INFO  [ProductPageFlows] Product B0GD5FR4DJ: it is a product page (its title is there); reading it
+2026-12-26 01:24:57.468 INFO  [ProductPageFlows] Product B0GD5FR4DJ: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:25:05.435 INFO  [ProductPageFlows] Product B0GD5FR4DJ: the link to the offers says 'New (28) from ₹11,650.00₹11,650.00 & FREE Delivery', the panel says '27 other options', 29 seller elements in the page, 29 needed; 2 scroll(s), 5201 ms; 29 offer(s) from 16 seller(s) read: complete
+2026-12-26 01:25:05.435 INFO  [ProductPageFlows] Product B0GD5FR4DJ: buy box seller 'BEST STORE INDIA', offers' sellers [BEST STORE INDIA, BDS Shop Hub, UNIQUE CREATIONS ®, URBANBAZAAR CO, LUMORA TECHNOLOGIES, GLOBAL MART⭐⭐⭐⭐⭐, GLOBAL GUYS, GURUJI RETAILS, SINGLA Collection, Global Klamp, Panchglories, ShopFlix123, STS Shop, Infinitikart, ABKAN TRADERS, Nexusmart Net]
+2026-12-26 01:25:07.450 INFO  [ProductPageFlows] Product 4 of 16: B0BFWFC7TX 'CUPEISI Android 14 Tablet, 7" Tablet, 8GB RAM + 32GB ROM/1TB Expandabl'
+2026-12-26 01:25:11.260 INFO  [ProductPageFlows] Product B0BFWFC7TX: the page loaded (amazon.in/dp/B0BFWFC7TX)
+2026-12-26 01:25:11.267 INFO  [ProductPageFlows] Product B0BFWFC7TX: it is a product page (its title is there); reading it
+2026-12-26 01:25:11.297 INFO  [ProductPageFlows] Product B0BFWFC7TX: buy box seller 'GLOBAL GUYS', offers' sellers []
+2026-12-26 01:25:13.325 INFO  [ProductPageFlows] Product 5 of 16: B0FF27GMY8 'Android 15, 10", 20 GB RAM, 128 GB, ROM, 2 TB, 2.0 GHz, quad-core proc'
+2026-12-26 01:25:17.057 INFO  [ProductPageFlows] Product B0FF27GMY8: the page loaded (amazon.in/dp/B0FF27GMY8?th=1)
+2026-12-26 01:25:17.064 INFO  [ProductPageFlows] Product B0FF27GMY8: it is a product page (its title is there); reading it
+2026-12-26 01:25:17.091 INFO  [ProductPageFlows] Product B0FF27GMY8: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:25:24.996 INFO  [ProductPageFlows] Product B0FF27GMY8: the link to the offers says 'New (25) from ₹11,789.00₹11,789.00 & FREE Delivery', the panel says '24 other options', 26 seller elements in the page, 26 needed; 2 scroll(s), 5205 ms; 26 offer(s) from 18 seller(s) read: complete
+2026-12-26 01:25:24.996 INFO  [ProductPageFlows] Product B0FF27GMY8: buy box seller 'Global street', offers' sellers [Global street, URBANBAZAAR CO, BEST STORE INDIA, BRIGHT DEALS, GURUJI RETAILS, LUMORA TECHNOLOGIES, BDS Shop Hub, DAMAYANTI AND SONS, GLOBAL GUYS, Global Klamp, SINGLA Collection, STS Shop, Infinitikart, ABKAN TRADERS, NewMediaStores, SAAMS Stores, UNIQUE CREATIONS ®, Panchglories]
+2026-12-26 01:25:27.012 INFO  [ProductPageFlows] Product 6 of 16: B0BZZ482F8 'Android 15 Tablet, 10 Inch 12GB RAM + 64GB ROM / 1TB Expansion, 1.8Ghz'
+2026-12-26 01:25:31.262 INFO  [ProductPageFlows] Product B0BZZ482F8: the page loaded (amazon.in/dp/B0BZZ482F8?th=1)
+2026-12-26 01:25:31.270 INFO  [ProductPageFlows] Product B0BZZ482F8: it is a product page (its title is there); reading it
+2026-12-26 01:25:31.305 INFO  [ProductPageFlows] Product B0BZZ482F8: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:25:34.099 INFO  [ProductPageFlows] Product B0BZZ482F8: the link to the offers says 'New (6) from ₹11,737.23₹11,737.23 FREE Delivery.', the panel says '5 other options', 7 seller elements in the page, 7 needed; 0 scroll(s), 35 ms; 7 offer(s) from 6 seller(s) read: complete
+2026-12-26 01:25:34.099 INFO  [ProductPageFlows] Product B0BZZ482F8: buy box seller 'JSSDN', offers' sellers [JSSDN, # Global Hub, BDS Shop Hub, D-PARADISE, GLOBAL GUYS, Nexusmart Net]
+2026-12-26 01:25:36.119 INFO  [ProductPageFlows] Product 7 of 16: B0DJ2LQ14L 'CUPEISI 10" Android 15 Tablet, 20GB RAM+128GB ROM/2TB Expandable for T'
+2026-12-26 01:25:39.915 INFO  [ProductPageFlows] Product B0DJ2LQ14L: the page loaded (amazon.in/dp/B0DJ2LQ14L)
+2026-12-26 01:25:39.923 INFO  [ProductPageFlows] Product B0DJ2LQ14L: it is a product page (its title is there); reading it
+2026-12-26 01:25:39.953 INFO  [ProductPageFlows] Product B0DJ2LQ14L: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:25:45.265 INFO  [ProductPageFlows] Product B0DJ2LQ14L: the link to the offers says 'New (17) from ₹12,811.80₹12,811.80 & FREE Delivery', the panel says '16 other options', 18 seller elements in the page, 18 needed; 1 scroll(s), 2611 ms; 18 offer(s) from 15 seller(s) read: complete
+2026-12-26 01:25:45.265 INFO  [ProductPageFlows] Product B0DJ2LQ14L: buy box seller 'BDS Shop Hub', offers' sellers [BDS Shop Hub, JSSDN, GLOBAL MART⭐⭐⭐⭐⭐, BRIGHT DEALS, BEST STORE INDIA, GURUJI RETAILS, Global Klamp, GLOBAL GUYS, UNIQUE CREATIONS ®, Orbit Deals, STS Shop, Infinitikart, NewMediaStores, SAAMS Stores, SMART GLOBAL SERVICES]
+2026-12-26 01:25:47.279 INFO  [ProductPageFlows] Product 8 of 16: B0F4X32NYP '2 in 1 Android Table 10 Inch with Tablet Case and Stylus Pen Android 1'
+2026-12-26 01:25:50.963 INFO  [ProductPageFlows] Product B0F4X32NYP: the page loaded (amazon.in/dp/B0F4X32NYP?th=1)
+2026-12-26 01:25:50.970 INFO  [ProductPageFlows] Product B0F4X32NYP: it is a product page (its title is there); reading it
+2026-12-26 01:25:50.998 INFO  [ProductPageFlows] Product B0F4X32NYP: buy box seller 'GLOBAL GUYS', offers' sellers []
+2026-12-26 01:25:53.015 INFO  [ProductPageFlows] Product 9 of 16: B0CCRTB5ST 'Android 14 Tablet with Case 7" 8GB RAM + 32GB ROM/1TB Expandable Compu'
+2026-12-26 01:25:56.787 INFO  [ProductPageFlows] Product B0CCRTB5ST: the page loaded (amazon.in/dp/B0CCRTB5ST?th=1)
+2026-12-26 01:25:56.793 INFO  [ProductPageFlows] Product B0CCRTB5ST: it is a product page (its title is there); reading it
+2026-12-26 01:25:56.821 INFO  [ProductPageFlows] Product B0CCRTB5ST: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:25:59.553 INFO  [ProductPageFlows] Product B0CCRTB5ST: the link to the offers says 'New (5) from ₹7,324.00₹7,324.00 FREE Delivery.', the panel says '4 other options', 6 seller elements in the page, 6 needed; 0 scroll(s), 32 ms; 6 offer(s) from 5 seller(s) read: complete
+2026-12-26 01:25:59.553 INFO  [ProductPageFlows] Product B0CCRTB5ST: buy box seller 'Indicartz', offers' sellers [Indicartz, JSSDN, GLOBAL GUYS, BDS Shop Hub, SMART GLOBAL SERVICES]
+2026-12-26 01:26:01.573 INFO  [ProductPageFlows] Product 10 of 16: B0F4QYW3GK 'Tablet 7 Inch Android 14.0 with Protective Case, 8GB (4+4GB Expand) RA'
+2026-12-26 01:26:05.718 INFO  [ProductPageFlows] Product B0F4QYW3GK: the page loaded (amazon.in/dp/B0F4QYW3GK?th=1)
+2026-12-26 01:26:05.726 INFO  [ProductPageFlows] Product B0F4QYW3GK: it is a product page (its title is there); reading it
+2026-12-26 01:26:05.756 INFO  [ProductPageFlows] Product B0F4QYW3GK: buy box seller 'GLOBAL GUYS', offers' sellers []
+2026-12-26 01:26:07.772 INFO  [ProductPageFlows] Product 11 of 16: B0CGWTH8YH 'CUPEISI Android 13 Tablet 10 inch 12GB RAM+128GB ROM/1TB Expandable Ta'
+2026-12-26 01:26:11.579 INFO  [ProductPageFlows] Product B0CGWTH8YH: the page loaded (amazon.in/dp/B0CGWTH8YH?th=1)
+2026-12-26 01:26:11.587 INFO  [ProductPageFlows] Product B0CGWTH8YH: it is a product page (its title is there); reading it
+2026-12-26 01:26:11.620 INFO  [ProductPageFlows] Product B0CGWTH8YH: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:26:14.430 INFO  [ProductPageFlows] Product B0CGWTH8YH: the link to the offers says 'New (11) from ₹11,758.84₹11,758.84 & FREE Delivery', the panel says '10 other options', 12 seller elements in the page, 12 needed; 0 scroll(s), 43 ms; 12 offer(s) from 11 seller(s) read: complete
+2026-12-26 01:26:14.430 INFO  [ProductPageFlows] Product B0CGWTH8YH: buy box seller 'JSSDN', offers' sellers [JSSDN, GLOBAL MART⭐⭐⭐⭐⭐, BDS Shop Hub, Cart2Globe, GLOBAL GUYS, ABKAN TRADERS, SAAMS Stores, Rawanya Shoppe, YUKRON TRADERS, BRIGHT DEALS, Indo Nippon Deals]
+2026-12-26 01:26:16.449 INFO  [ProductPageFlows] Product 12 of 16: B0DXJVPF2S '10" Android Tablet, 32GB + 1TB Expandable, HD IPS Screen'
+2026-12-26 01:26:20.362 INFO  [ProductPageFlows] Product B0DXJVPF2S: the page loaded (amazon.in/dp/B0DXJVPF2S)
+2026-12-26 01:26:20.371 INFO  [ProductPageFlows] Product B0DXJVPF2S: it is a product page (its title is there); reading it
+2026-12-26 01:26:20.401 INFO  [ProductPageFlows] Product B0DXJVPF2S: buy box seller 'GLOBAL GUYS', offers' sellers []
+2026-12-26 01:26:22.416 INFO  [ProductPageFlows] Product 13 of 16: B0CDLKJ924 'Android 13 Tablet with Keyboard, 10", 2-in-1 8GB RAM + 128GB ROM/1TB E'
+2026-12-26 01:26:26.425 INFO  [ProductPageFlows] Product B0CDLKJ924: the page loaded (amazon.in/dp/B0CDLKJ924?th=1)
+2026-12-26 01:26:26.432 INFO  [ProductPageFlows] Product B0CDLKJ924: it is a product page (its title is there); reading it
+2026-12-26 01:26:26.459 INFO  [ProductPageFlows] Product B0CDLKJ924: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:26:31.789 INFO  [ProductPageFlows] Product B0CDLKJ924: the link to the offers says 'New (13) from ₹11,441.00₹11,441.00 FREE Delivery.', the panel says '12 other options', 14 seller elements in the page, 14 needed; 1 scroll(s), 2609 ms; 14 offer(s) from 12 seller(s) read: complete
+2026-12-26 01:26:31.789 INFO  [ProductPageFlows] Product B0CDLKJ924: buy box seller '# Global Hub', offers' sellers [# Global Hub, JSSDN, BDS Shop Hub, PEAK TRADERS, BEST STORE INDIA, BRIGHT DEALS, TheGlobalGenie, GLOBAL GUYS, Orbit Deals, STS Shop, Indo Nippon Deals, SMART GLOBAL SERVICES]
+2026-12-26 01:26:33.805 INFO  [ProductPageFlows] Product 14 of 16: B0D9W9V4WY 'CUPEISI 2025 Android 14 7 Inch Tablet, 4GB RAM+32GB ROM/1TB Expandable'
+2026-12-26 01:26:37.544 INFO  [ProductPageFlows] Product B0D9W9V4WY: the page loaded (amazon.in/dp/B0D9W9V4WY?th=1)
+2026-12-26 01:26:37.552 INFO  [ProductPageFlows] Product B0D9W9V4WY: it is a product page (its title is there); reading it
+2026-12-26 01:26:37.581 INFO  [ProductPageFlows] Product B0D9W9V4WY: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:26:40.347 INFO  [ProductPageFlows] Product B0D9W9V4WY: the link to the offers says 'New (7) from ₹6,450.00₹6,450.00 FREE Delivery.', the panel says '6 other options', 8 seller elements in the page, 8 needed; 0 scroll(s), 32 ms; 8 offer(s) from 7 seller(s) read: complete
+2026-12-26 01:26:40.348 INFO  [ProductPageFlows] Product B0D9W9V4WY: buy box seller 'JSSDN', offers' sellers [JSSDN, GLOBAL GUYS, Tnity, ABKAN TRADERS, Overseas_shop, USA Collective, Indo Nippon Deals]
+2026-12-26 01:26:42.368 INFO  [ProductPageFlows] Product 15 of 16: B0DG88SPZ5 'Android 16 Tablet 10.1 Inch 2 in 1 Tablets with Keyboard/ Mouse/ Case/'
+2026-12-26 01:26:46.398 INFO  [ProductPageFlows] Product B0DG88SPZ5: the page loaded (amazon.in/dp/B0DG88SPZ5)
+2026-12-26 01:26:46.408 INFO  [ProductPageFlows] Product B0DG88SPZ5: it is a product page (its title is there); reading it
+2026-12-26 01:26:46.494 INFO  [ProductPageFlows] Product B0DG88SPZ5: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:26:51.889 INFO  [ProductPageFlows] Product B0DG88SPZ5: the link to the offers says 'New (12) from ₹10,460.00₹10,460.00 & FREE Delivery', the panel says '11 other options', 13 seller elements in the page, 13 needed; 1 scroll(s), 2621 ms; 13 offer(s) from 11 seller(s) read: complete
+2026-12-26 01:26:51.889 INFO  [ProductPageFlows] Product B0DG88SPZ5: buy box seller 'Trendora Global', offers' sellers [Trendora Global, GLOBAL MART⭐⭐⭐⭐⭐, Zyngo Kart, ShopFlix123, GLOBAL GUYS, BRIGHT DEALS, REYANSHI ENTERPRISES, GURUJI RETAILS, BEST STORE INDIA, ABKAN TRADERS, SMART GLOBAL SERVICES]
+2026-12-26 01:26:53.907 INFO  [ProductPageFlows] Product 16 of 16: B0CWGNYG8L 'ZZB 10 in Android 15 Tablet PC, Android Tablets 10.1 in RAM DDR4 8GB R'
+2026-12-26 01:26:57.583 INFO  [ProductPageFlows] Product B0CWGNYG8L: the page loaded (amazon.in/dp/B0CWGNYG8L)
+2026-12-26 01:26:57.589 INFO  [ProductPageFlows] Product B0CWGNYG8L: it is a product page (its title is there); reading it
+2026-12-26 01:26:57.616 INFO  [ProductPageFlows] Product B0CWGNYG8L: the main offer is not from the expected seller, so the sellers of all the offers are read
+2026-12-26 01:27:00.334 INFO  [ProductPageFlows] Product B0CWGNYG8L: the link to the offers says 'New (5) from ₹10,493.00₹10,493.00 & FREE Delivery', the panel says '4 other options', 6 seller elements in the page, 6 needed; 0 scroll(s), 37 ms; 6 offer(s) from 5 seller(s) read: complete
+2026-12-26 01:27:00.334 INFO  [ProductPageFlows] Product B0CWGNYG8L: buy box seller 'Trendora Global', offers' sellers [Trendora Global, GLOBAL GUYS, ABKAN TRADERS, Indo Nippon Deals, SMART GLOBAL SERVICES]
+2026-12-26 01:27:02.354 INFO  [CardChecks] CHECK Tablet Seller 'GLOBAL GUYS': 16 of 16 product(s) sold by that seller, 0 sold by another, 0 unread or with no seller
+2026-12-26 01:27:02.354 INFO  [CardChecks] CHECK Tablet Seller 'GLOBAL GUYS': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:27:02.357 INFO  [CardFilterChecks] SELLER SUMMARY Tablet Seller: 112 page(s) opened; sellers of all offers read for 65; not judged: 0 offers cut short, 0 offers panel not read, 0 page not read, 0 no seller shown
+2026-12-26 01:27:02.357 INFO  [CardFilterChecks] OPTIONS SUMMARY Tablet Seller: 7 option(s) judged, 7 passed, 0 failed; ignored by the list: none; not applied: none; dropped (no longer listed): none
+2026-12-26 01:27:02.358 INFO  [CardChecks] Saved what was read to collected/Tablet__Seller_pages.json
+2026-12-26 01:27:02.360 INFO  [Test] Finished 'Tablet: Seller filter, checked on the product pages': passed (expected passed) in 965052 ms

@@ -1,0 +1,60 @@
+2026-12-26 01:06:40.424 INFO  [Test] Started 'Mobile: Price range filter, checked on the cards' (project: chromium, worker 2)
+
+2026-12-26 01:06:40.522 INFO  [CardChecks] ============ RULE: Mobile Price: every range is applied; the URL and both sliders show the range, and every card price is inside it; every judged card must fit ============
+
+2026-12-26 01:06:40.522 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-26 01:06:40.523 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:06:43.156 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-26 01:06:48.417 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-26 01:06:48.959 INFO  [GenericUtility] 'Price': the options settled at 5 option(s)
+2026-12-26 01:06:48.967 INFO  [RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+
+2026-12-26 01:06:48.967 INFO  [CardFilterFlows] ============ FILTER 'Price': checking up to 5 range(s) ============
+
+2026-12-26 01:06:48.981 INFO  [CardFilterFlows] ============ PRICE RANGE 'Up to ₹14,000' (position 1 of 5) ============
+2026-12-26 01:06:48.981 INFO  [CardFilterFlows] 'Up to ₹14,000': its link says no minimum to 1400000 paise; clicking it
+2026-12-26 01:06:51.970 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:52.499 INFO  [CardFilterFlows] 'Up to ₹14,000': the URL shows '-1400000' (expected '-1400000'), the sliders read '₹96' to '₹14,000'; read 16 card(s): 15 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 1 with no main offer
+2026-12-26 01:06:52.503 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Up to ₹14,000'
+2026-12-26 01:06:54.194 INFO  [CardFilterFlows] 'Up to ₹14,000' cleared
+
+2026-12-26 01:06:54.206 INFO  [CardFilterFlows] ============ PRICE RANGE '₹14,000 - ₹23,500' (position 2 of 5) ============
+2026-12-26 01:06:54.206 INFO  [CardFilterFlows] '₹14,000 - ₹23,500': its link says from 1400000 paise to 2350000 paise; clicking it
+2026-12-26 01:06:57.038 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:57.515 INFO  [CardFilterFlows] '₹14,000 - ₹23,500': the URL shows '1400000-2350000' (expected '1400000-2350000'), the sliders read '₹14,000' to '₹23,500'; read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:57.517 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹14,000 - ₹23,500'
+2026-12-26 01:06:59.160 INFO  [CardFilterFlows] '₹14,000 - ₹23,500' cleared
+
+2026-12-26 01:06:59.170 INFO  [CardFilterFlows] ============ PRICE RANGE '₹23,500 - ₹29,000' (position 3 of 5) ============
+2026-12-26 01:06:59.170 INFO  [CardFilterFlows] '₹23,500 - ₹29,000': its link says from 2350000 paise to 2900000 paise; clicking it
+2026-12-26 01:07:01.974 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:02.497 INFO  [CardFilterFlows] '₹23,500 - ₹29,000': the URL shows '2350000-2900000' (expected '2350000-2900000'), the sliders read '₹23,500' to '₹29,000'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:02.500 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹23,500 - ₹29,000'
+2026-12-26 01:07:04.118 INFO  [CardFilterFlows] '₹23,500 - ₹29,000' cleared
+
+2026-12-26 01:07:04.129 INFO  [CardFilterFlows] ============ PRICE RANGE '₹29,000 - ₹40,000' (position 4 of 5) ============
+2026-12-26 01:07:04.129 INFO  [CardFilterFlows] '₹29,000 - ₹40,000': its link says from 2900000 paise to 4000000 paise; clicking it
+2026-12-26 01:07:06.961 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:07.450 INFO  [CardFilterFlows] '₹29,000 - ₹40,000': the URL shows '2900000-4000000' (expected '2900000-4000000'), the sliders read '₹29,000' to '₹40,000'; read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:07.453 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹29,000 - ₹40,000'
+2026-12-26 01:07:09.109 INFO  [CardFilterFlows] '₹29,000 - ₹40,000' cleared
+
+2026-12-26 01:07:09.119 INFO  [CardFilterFlows] ============ PRICE RANGE 'Over ₹40,000' (position 5 of 5) ============
+2026-12-26 01:07:09.119 INFO  [CardFilterFlows] 'Over ₹40,000': its link says from 4000000 paise to no maximum; clicking it
+2026-12-26 01:07:11.948 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:12.461 INFO  [CardFilterFlows] 'Over ₹40,000': the URL shows '4000000-' (expected '4000000-'), the sliders read '₹40,000' to '₹114,300+'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:12.468 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Over ₹40,000'
+2026-12-26 01:07:14.192 INFO  [CardFilterFlows] 'Over ₹40,000' cleared
+
+2026-12-26 01:07:14.192 INFO  [CardFilterFlows] ============ FILTER 'Price' DONE: 5 range(s) read, not applied: none ============
+2026-12-26 01:07:14.193 INFO  [CardChecks] Saved what was read to collected/Mobile__Price.json
+2026-12-26 01:07:14.199 INFO  [CardFilterChecks] Price 'Up to ₹14,000': 1 card(s) with no main offer are not judged: realme narzo 100 Lite 5G (Frost Silver,4
+2026-12-26 01:07:14.199 INFO  [CardChecks] CHECK Mobile Price 'Up to ₹14,000': 15 of 15 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:14.203 INFO  [CardChecks] CHECK Mobile Price '₹14,000 - ₹23,500': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:14.205 INFO  [CardChecks] CHECK Mobile Price '₹23,500 - ₹29,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:14.206 INFO  [CardChecks] Price: B0H416MQ6S "Motorola g67 Power 5G (Pantone Cilantro, 256 GB) (" price ₹28,739 is outside 29000 to 40000; the card shows: ₹28,739₹28,739 M.R.P: ₹30,999M.R.P: ₹30,999₹30,999 (7% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery 31 Dec, 2026 - 2 Jan, 2027Add to cartGet it faster Price, product page₹
+2026-12-26 01:07:14.206 INFO  [CardChecks] CHECK Mobile Price '₹29,000 - ₹40,000': 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:14.206 WARN  [CardChecks] Mobile Price '₹29,000 - ₹40,000': do not fit: Motorola g67 Power 5G (Pantone Cilantro, ₹28,739
+2026-12-26 01:07:14.207 INFO  [CardChecks] CHECK Mobile Price 'Over ₹40,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:14.273 INFO  [Test] Finished 'Mobile: Price range filter, checked on the cards': failed (expected passed) in 33733 ms
+2026-12-26 01:07:14.274 ERROR [Test] Failure: Error: Mobile Price '₹29,000 - ₹40,000': the share that fits must be at least 1. Not fitting: Motorola g67 Power 5G (Pantone Cilantro, ₹28,739 |  | expect(received).toBeGreaterThanOrEqual(expected)

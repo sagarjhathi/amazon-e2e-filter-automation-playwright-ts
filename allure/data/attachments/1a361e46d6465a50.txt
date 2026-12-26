@@ -1,0 +1,18 @@
+Failed to fetch 'techDetails' for filter value -> OLED and index -> 15
+Failed to fetch 'techDetails' for filter value -> TFT and index -> 0
+Failed to fetch 'techDetails' for filter value -> TFT and index -> 2
+Failed to fetch 'techDetails' for filter value -> TFT and index -> 3
+Failed to fetch 'techDetails' for filter value -> TFT and index -> 4
+Failed to fetch 'techDetails' for filter value -> TFT and index -> 5
+Failed to fetch 'techDetails' for filter value -> TFT and index -> 8
+Failed to fetch 'techDetails' for filter value -> TFT and index -> 9
+Failed to fetch 'techDetails' for filter value -> TFT and index -> 11
+[Mobile: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'ai+ nova 2 5g (64 gb) (4 gb ram) (purple)'; not counting it as a mismatch
+[Mobile: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'nokia all-new 105 dual sim keypad mobile phone with built-in phonepe upi payments, long-lasting battery, wireless fm radio | 1 year replacement guarantee | cyan'; not counting it as a mismatch
+[Mobile: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'nokia 123 shield 2g keypad phone, water resistant & resistant, strong signal, scan & pay upi payment with phonepe app, long lasting battery, strong torch, 1‑year replacement guarantee, type-c | green'; not counting it as a mismatch
+[Mobile: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'nokia 110 power keypad phone |dual sim, camera, long lasting battery, durable design, phone talker, wireless fm radio, mp3 player, microsd, 1-year replacement guarantee | grey'; not counting it as a mismatch
+[Mobile: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'itel super guru 4g max | dual 4g | max 3" display | smart ai voice assistant | 2000 mah battery | type-c charger | cloud app support | bluetooth | champagne gold'; not counting it as a mismatch
+[Mobile: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'nokia 300 charge 2g keypad mobile phone|3700 mah battery | reverse charging|4-in-1 charging cable|strong torch|phonepe upi |1‑year replacement guarantee|type-c charging | green'; not counting it as a mismatch
+[Mobile: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'nokia 123 shield 2g keypad phone, water resistant & resistant, strong signal, scan & pay upi payment with phonepe app, long lasting battery, strong torch, 1‑year replacement guarantee, type-c | purple'; not counting it as a mismatch
+[Mobile: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'easyfone udaan2 1.8" display with 20+ senior citizen friendly features like loud sound, photo speed dial, simple menu, sos, incoming call restriction, auto-call recording, dual sim, white'; not counting it as a mismatch
+[Mobile: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'hmd 101 4g | dual sim keypad mobile phone with cloud phone apps supports youtube, youtube shorts, facebook & much more | type c fast charging | 1-year replacement guarantee | blue'; not counting it as a mismatch

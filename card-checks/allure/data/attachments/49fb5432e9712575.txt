@@ -1,0 +1,12 @@
+2026-12-26 01:20:59.446 INFO  [Test] Started 'Tablet: price, M.R.P. and printed discount of each card agree' (project: chromium, worker 0)
+
+2026-12-26 01:20:59.488 INFO  [CardChecks] ============ RULE: Tablet card self-check: (M.R.P. - price) / M.R.P. rounds to the printed discount; every judged card must fit ============
+
+2026-12-26 01:20:59.488 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-26 01:20:59.488 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:21:01.315 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-26 01:21:06.009 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-26 01:21:11.197 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-26 01:21:12.268 INFO  [CardChecks] Saved what was read to collected/Tablet__Card_self-check.json
+2026-12-26 01:21:12.268 INFO  [CardChecks] CHECK Tablet card self-check: 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:21:12.269 INFO  [Test] Finished 'Tablet: price, M.R.P. and printed discount of each card agree': passed (expected passed) in 12822 ms

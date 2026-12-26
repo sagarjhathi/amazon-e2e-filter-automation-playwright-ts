@@ -1,0 +1,3459 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: CardFilterChecks.spec.ts >> Tablet: Discount filter, checked on the cards
+- Location: tests/CardFilterChecks.spec.ts:41:6
+
+# Error details
+
+```
+Error: Tablet Discount '25% Off or more': the share that fits must be at least 1. Not fitting: Lenovo {Smartchoice} Idea Tab Pro with Pen Plus & 
+
+expect(received).toBeGreaterThanOrEqual(expected)
+
+Expected: >= 1
+Received:    0.9375
+```
+
+```
+Error: Tablet Discount '35% Off or more': the share that fits must be at least 1. Not fitting: 15 Android Tablet, 10 18GB RAM + 128GB ROM/2TB Exp
+
+expect(received).toBeGreaterThanOrEqual(expected)
+
+Expected: >= 1
+Received:    0.9375
+```
+
+```
+Error: Tablet Discount '50% Off or more': the share that fits must be at least 1. Not fitting: Acer Iconia Tab11 | 11.45" | 2.2K IPS Display, 450 | Google Pixel Slate 12.3-Inch 2 in 1 Tablet Intel C | Android 13 Tablet with Keyboard - 12GB+128GB, 1TB 
+
+expect(received).toBeGreaterThanOrEqual(expected)
+
+Expected: >= 1
+Received:    0.8125
+```
+
+```
+Error: Tablet Discount '60% Off or more': the share that fits must be at least 1. Not fitting: Google Pixel Slate 12.3-Inch 2 in 1 Tablet Intel C | Android 13 Tablet with Keyboard - 12GB+128GB, 1TB  | ASUS ZenScreen MB16FC Portable Monitor – 16-inch 1
+
+expect(received).toBeGreaterThanOrEqual(expected)
+
+Expected: >= 1
+Received:    0.8125
+```
+
+```
+Error: Tablet Discount '70% Off or more': the share that fits must be at least 1. Not fitting: Google Pixel Slate 12.3-Inch 2 in 1 Tablet Intel C | ASUS ZenScreen MB16FC Portable Monitor – 16-inch 1 | WeCool T1 Mobile Stand for Desk with 360°Rotation 
+
+expect(received).toBeGreaterThanOrEqual(expected)
+
+Expected: >= 1
+Received:    0.8125
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e2]:
+    - navigation "Shortcuts menu" [ref=f6e3]:
+      - heading "Skip to" [level=2] [ref=f6e4]
+      - list "Skip to" [ref=f6e5]:
+        - listitem [ref=f6e6]:
+          - link "main content" [ref=f6e7] [cursor=pointer]:
+            - /url: "#skippedLink"
+            - text: Main content
+        - listitem [ref=f6e8]:
+          - link "Results" [ref=f6e9] [cursor=pointer]:
+            - /url: .s-asin a:has(h2)
+      - separator [aria-hidden] [ref=f6e10]
+      - heading "Keyboard shortcuts" [level=2] [ref=f6e11]
+      - list "Keyboard shortcuts" [ref=f6e12]:
+        - listitem [ref=f6e13]:
+          - link "Search, alt, forward slash" [ref=f6e14] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f6e15]:
+              - generic [ref=f6e16]: Search
+              - generic [ref=f6e17]:
+                - generic [ref=f6e18]: alt
+                - generic [ref=f6e19]: +
+                - generic [ref=f6e20]: /
+        - listitem [ref=f6e21]:
+          - link "Cart, shift, alt, c" [ref=f6e22] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f6e23]:
+              - generic [ref=f6e24]: Cart
+              - generic [ref=f6e25]:
+                - generic [ref=f6e26]: shift
+                - generic [ref=f6e27]: +
+                - generic [ref=f6e28]: alt
+                - generic [ref=f6e29]: +
+                - generic [ref=f6e30]: C
+        - listitem [ref=f6e31]:
+          - link "Home, shift, alt, h" [ref=f6e32] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f6e33]:
+              - generic [ref=f6e34]: Home
+              - generic [ref=f6e35]:
+                - generic [ref=f6e36]: shift
+                - generic [ref=f6e37]: +
+                - generic [ref=f6e38]: alt
+                - generic [ref=f6e39]: +
+                - generic [ref=f6e40]: H
+        - listitem [ref=f6e41]:
+          - link "Your orders, shift, alt, o" [ref=f6e42] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - generic [aria-hidden] [ref=f6e43]:
+              - generic [ref=f6e44]: Orders
+              - generic [ref=f6e45]:
+                - generic [ref=f6e46]: shift
+                - generic [ref=f6e47]: +
+                - generic [ref=f6e48]: alt
+                - generic [ref=f6e49]: +
+                - generic [ref=f6e50]: O
+        - listitem [ref=f6e51]:
+          - button "Show/hide shortcuts, shift, alt, z" [ref=f6e52] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f6e53]:
+              - generic [ref=f6e54]: Show/Hide shortcuts
+              - generic [ref=f6e55]:
+                - generic [ref=f6e56]: shift
+                - generic [ref=f6e57]: +
+                - generic [ref=f6e58]: alt
+                - generic [ref=f6e59]: +
+                - generic [ref=f6e60]: Z
+      - generic [ref=f6e61]: To move between items, use your keyboard's up or down arrows.
+    - banner [ref=f6e67]:
+      - navigation "Primary" [ref=f6e68]:
+        - generic [ref=f6e69]:
+          - generic [ref=f6e70]:
+            - link "Amazon.in" [ref=f6e72] [cursor=pointer]:
+              - /url: /ref=nav_logo
+              - generic: .in
+            - button "Delivering to Mumbai 400001 Update location" [ref=f6e75] [cursor=pointer]:
+              - generic [ref=f6e77]:
+                - generic [ref=f6e78]: Delivering to Mumbai 400001
+                - generic [ref=f6e79]: Update location
+          - search [ref=f6e82]:
+            - generic [ref=f6e85]:
+              - generic [ref=f6e86]: All
+              - combobox "Select the department you want to search in" [ref=f6e89] [cursor=pointer]:
+                - option "All Categories" [selected]
+                - option "Alexa Skills"
+                - option "Amazon Devices"
+                - option "Amazon Fashion"
+                - option "Amazon Fresh Meat"
+                - option "Amazon Pharmacy"
+                - option "Appliances"
+                - option "Apps & Games"
+                - option "Audible Audiobooks"
+                - option "Baby"
+                - option "Beauty"
+                - option "Books"
+                - option "Car & Motorbike"
+                - option "Clothing & Accessories"
+                - option "Collectibles"
+                - option "Computers & Accessories"
+                - option "Deals"
+                - option "Electronics"
+                - option "Furniture"
+                - option "Garden & Outdoors"
+                - option "Gift Cards"
+                - option "Grocery & Gourmet Foods"
+                - option "Health & Personal Care"
+                - option "Home & Kitchen"
+                - option "Industrial & Scientific"
+                - option "Jewellery"
+                - option "Kindle Store"
+                - option "Luggage & Bags"
+                - option "Luxury Beauty"
+                - option "Movies & TV Shows"
+                - option "MP3 Music"
+                - option "Music"
+                - option "Musical Instruments"
+                - option "Office Products"
+                - option "Pet Supplies"
+                - option "Prime Video"
+                - option "Shoes & Handbags"
+                - option "Software"
+                - option "Sports, Fitness & Outdoors"
+                - option "Subscribe & Save"
+                - option "Tools & Home Improvement"
+                - option "Toys & Games"
+                - option "Under ₹500"
+                - option "Video Games"
+                - option "Watches"
+            - searchbox "Search Amazon.in" [ref=f6e92]: Tablet
+            - generic "Go" [ref=f6e95] [cursor=pointer]:
+              - button "Go" [ref=f6e96]
+          - generic [ref=f6e98]:
+            - generic [ref=f6e99]:
+              - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=f6e100] [cursor=pointer]:
+                - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+                - generic [ref=f6e103]:
+                  - img "India" [ref=f6e104]
+                  - generic [ref=f6e105]: EN
+              - button "Expand to Change Language or Country" [ref=f6e106] [cursor=pointer]
+            - generic [ref=f6e107]:
+              - link "Hello, sign in Account & Lists" [ref=f6e108] [cursor=pointer]:
+                - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%3Fk%3DTablet%26crid%3D28JHPOMI3Y72E%26sprefix%3Dtablet%252Caps%252C251%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+                - generic [ref=f6e109]: Hello, sign in
+                - generic [ref=f6e111]: Account & Lists
+              - button "Expand Account and Lists" [ref=f6e112] [cursor=pointer]
+            - link "Returns & Orders" [ref=f6e113] [cursor=pointer]:
+              - /url: /gp/css/order-history?ref_=nav_orders_first
+              - generic [ref=f6e114]: Returns
+              - generic [ref=f6e115]: "& Orders"
+            - link "0 items in cart" [ref=f6e116] [cursor=pointer]:
+              - /url: /gp/cart/view.html?ref_=nav_cart
+              - generic [aria-hidden] [ref=f6e118]: "0"
+              - generic [aria-hidden] [ref=f6e121]: Cart
+        - generic [ref=f6e122]:
+          - button "Open All Categories Menu" [ref=f6e124] [cursor=pointer]:
+            - generic [ref=f6e126]: All
+          - list [ref=f6e130]:
+            - listitem [ref=f6e131]:
+              - link "Amazon Pay" [ref=f6e133] [cursor=pointer]:
+                - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+            - listitem [ref=f6e134]:
+              - link "Mobiles" [ref=f6e136] [cursor=pointer]:
+                - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+            - listitem [ref=f6e137]:
+              - link "Today's Deals" [ref=f6e139] [cursor=pointer]:
+                - /url: /deals?ref_=nav_cs_gb
+            - listitem [ref=f6e140]:
+              - link "Coupons" [ref=f6e142] [cursor=pointer]:
+                - /url: /coupons?ref_=nav_cs_coupons
+            - listitem [ref=f6e143]:
+              - link "Flights" [ref=f6e145] [cursor=pointer]:
+                - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+            - listitem [ref=f6e146]:
+              - link "Customer Service" [ref=f6e148] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+            - listitem [ref=f6e149]:
+              - link "Bestsellers" [ref=f6e151] [cursor=pointer]:
+                - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+            - listitem [ref=f6e152]:
+              - link "Kindle eBooks" [ref=f6e154] [cursor=pointer]:
+                - /url: /Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+            - listitem [ref=f6e155]:
+              - link "New Releases" [ref=f6e157] [cursor=pointer]:
+                - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+            - listitem [ref=f6e158]:
+              - link "Fashion" [ref=f6e160] [cursor=pointer]:
+                - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+            - listitem [ref=f6e161]:
+              - link "Electronics" [ref=f6e163] [cursor=pointer]:
+                - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+            - listitem [ref=f6e164]:
+              - link "Audible" [ref=f6e166] [cursor=pointer]:
+                - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+            - listitem [ref=f6e167]:
+              - link "Gift Cards" [ref=f6e169] [cursor=pointer]:
+                - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+            - listitem [ref=f6e170]:
+              - link "Baby" [ref=f6e172] [cursor=pointer]:
+                - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+            - listitem [ref=f6e173]:
+              - link "Computers" [ref=f6e175] [cursor=pointer]:
+                - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+            - listitem [ref=f6e176]:
+              - link "Video Games" [ref=f6e178] [cursor=pointer]:
+                - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+            - listitem [ref=f6e179]:
+              - link "Fresh Meat" [ref=f6e181] [cursor=pointer]:
+                - /url: /freshmeat?ref_=nav_cs_fm
+            - listitem [ref=f6e182]:
+              - link "Grocery & Gourmet Foods" [ref=f6e184] [cursor=pointer]:
+                - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+            - listitem [ref=f6e185]:
+              - link "Home & Kitchen" [ref=f6e187] [cursor=pointer]:
+                - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+            - listitem [ref=f6e188]:
+              - link "Sports, Fitness & Outdoors" [ref=f6e190] [cursor=pointer]:
+                - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+            - listitem [ref=f6e191]:
+              - link "Car & Motorbike" [ref=f6e193] [cursor=pointer]:
+                - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+            - listitem [ref=f6e194]:
+              - link "Toys & Games" [ref=f6e196] [cursor=pointer]:
+                - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+            - listitem [ref=f6e197]:
+              - link "Pet Supplies" [ref=f6e199] [cursor=pointer]:
+                - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+            - listitem [ref=f6e200]:
+              - link "Custom Products" [ref=f6e202] [cursor=pointer]:
+                - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+            - listitem [ref=f6e203]:
+              - link "Books" [ref=f6e205] [cursor=pointer]:
+                - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+            - listitem [ref=f6e206]:
+              - link "Subscribe & Save" [ref=f6e208] [cursor=pointer]:
+                - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+            - listitem [ref=f6e209]:
+              - link "Home Improvement" [ref=f6e211] [cursor=pointer]:
+                - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+            - listitem [ref=f6e212]:
+              - link "Beauty & Personal Care" [ref=f6e214] [cursor=pointer]:
+                - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+            - listitem [ref=f6e215]:
+              - generic [ref=f6e216]:
+                - link "Prime" [ref=f6e217] [cursor=pointer]:
+                  - /url: /prime?ref_=nav_cs_primelink_nonmember
+                - button "Prime Details" [ref=f6e218] [cursor=pointer]
+            - listitem [ref=f6e219]:
+              - link "Health, Household & Personal Care" [ref=f6e221] [cursor=pointer]:
+                - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+        - dialog [ref=f6e224]
+    - generic [ref=f6e226]:
+      - heading [level=1] [ref=f6e229]:
+        - generic [ref=f6e230]:
+          - heading "1-16 of over 40,000 results for \"Tablet\"" [level=2] [ref=f6e235]
+          - generic [ref=f6e240]:
+            - generic [aria-hidden] [ref=f6e241]: "Sort by:"
+            - combobox "Sort by:" [ref=f6e242]:
+              - option "Featured" [selected]
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low"'
+              - option "Avg. Customer Review"
+              - option "Newest Arrivals"
+              - option "Best Sellers"
+            - generic [aria-hidden] [ref=f6e245] [cursor=pointer]: Sort by:Featured
+      - generic [ref=f6e247]:
+        - generic [ref=f6e249]:
+          - generic [ref=f6e251]:
+            - generic [ref=f6e255]:
+              - link "Sponsored ad from Lenovo Tablets. \"The Ultimate Entertainment Tablet.\" Shop Lenovo Tablets." [ref=f6e256] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kM1u00AQx9VWQAkgqhxalBs55FCxyfojjlNkVbu2kyax7MROUpSLtbY3sVXXdr3bLw65I8GRd-AKXJHgNXgA3gOlRUgc-J9-o5nRjH6VcPf7p28_H1afIVGYDt3ZzJZH_Xl9SzjcX9IsufFvxmYQOMFMMgO5FSLpaP_UFN70opTlXaM56S30IhyjxcR9IspKU1aaotyEi20PB7vInJ6Y7sCrHlQeRZSd8byoPp3Zrqk7fXuwMI3ah63K7qbjE76sPibn5G2eNZOs9oIF4DJLlgmNAKOkDGNQkBUFQv0BzfyBfSiyAPCYntMIhHma0pAneQb-HAEhKSMGCpJknJYgzDNOMy6-xC6yDV93LMvUpwPH9nxvjNyRZfqG6Y2mzrh-XNmCez9-ffz89YtROyCXPAesIOVZSkHMCOCUlwmrP5cghG1FFSCUZVVSxJ2B7R7t6GP90Km-NjDSi94AdNAaX9xnhdZ4ciWwgqF_s8arNZ6sMbqDVW1PX5k3_eFViBK9fRXLmvh-u_JuO-a8YEet1vX1dfOvpBbjeUlZayOmhSXVVDtYBZ1uVwSyAUWg9gQFiJ2eLOKu0muL6vHdgl_SpeZhH0FZEtpQEOajgYUXQkeyPAQQlBQFtlWpPx12HXfheWO4aBSRX0Z-kcZRqfFGzIgfln4SabCRFj5hScY0DE8wthXrxH11h9O5PJTvsW8puriZvLik5a02JUFK-aZmac61_0huJBopWINsvu13lvntqTqcD38DGtXW8Q&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB38E87B8-7992-4D02-8F16-27F42B96F528%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A03660583GTJ9ORZSSP0Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBN6LHR%2CB0HBBTV4J4%2CB0HBBGL6C2%26lp_query%3DTablet%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_bkgd&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+              - generic [ref=f6e257]:
+                - generic [ref=f6e259]:
+                  - link "Lenovo Tablets" [ref=f6e261] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kM1u00AQx9VWQAkgqhxalBs55FCxyfojjlNkVbu2kyax7MROUpSLtbY3sVXXdr3bLw65I8GRd-AKXJHgNXgA3gOlRUgc-J9-o5nRjH6VcPf7p28_H1afIVGYDt3ZzJZH_Xl9SzjcX9IsufFvxmYQOMFMMgO5FSLpaP_UFN70opTlXaM56S30IhyjxcR9IspKU1aaotyEi20PB7vInJ6Y7sCrHlQeRZSd8byoPp3Zrqk7fXuwMI3ah63K7qbjE76sPibn5G2eNZOs9oIF4DJLlgmNAKOkDGNQkBUFQv0BzfyBfSiyAPCYntMIhHma0pAneQb-HAEhKSMGCpJknJYgzDNOMy6-xC6yDV93LMvUpwPH9nxvjNyRZfqG6Y2mzrh-XNmCez9-ffz89YtROyCXPAesIOVZSkHMCOCUlwmrP5cghG1FFSCUZVVSxJ2B7R7t6GP90Km-NjDSi94AdNAaX9xnhdZ4ciWwgqF_s8arNZ6sMbqDVW1PX5k3_eFViBK9fRXLmvh-u_JuO-a8YEet1vX1dfOvpBbjeUlZayOmhSXVVDtYBZ1uVwSyAUWg9gQFiJ2eLOKu0muL6vHdgl_SpeZhH0FZEtpQEOajgYUXQkeyPAQQlBQFtlWpPx12HXfheWO4aBSRX0Z-kcZRqfFGzIgfln4SabCRFj5hScY0DE8wthXrxH11h9O5PJTvsW8puriZvLik5a02JUFK-aZmac61_0huJBopWINsvu13lvntqTqcD38DGtXW8Q&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB38E87B8-7992-4D02-8F16-27F42B96F528%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A03660583GTJ9ORZSSP0Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBN6LHR%2CB0HBBTV4J4%2CB0HBBGL6C2%26lp_query%3DTablet%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_logo&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                    - img "Lenovo Tablets" [ref=f6e263]
+                  - generic [ref=f6e265]:
+                    - link "The Ultimate Entertainment Tablet" [ref=f6e266] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kM1u00AQx9VWQAkgqhxalBs55FCxyfojjlNkVbu2kyax7MROUpSLtbY3sVXXdr3bLw65I8GRd-AKXJHgNXgA3gOlRUgc-J9-o5nRjH6VcPf7p28_H1afIVGYDt3ZzJZH_Xl9SzjcX9IsufFvxmYQOMFMMgO5FSLpaP_UFN70opTlXaM56S30IhyjxcR9IspKU1aaotyEi20PB7vInJ6Y7sCrHlQeRZSd8byoPp3Zrqk7fXuwMI3ah63K7qbjE76sPibn5G2eNZOs9oIF4DJLlgmNAKOkDGNQkBUFQv0BzfyBfSiyAPCYntMIhHma0pAneQb-HAEhKSMGCpJknJYgzDNOMy6-xC6yDV93LMvUpwPH9nxvjNyRZfqG6Y2mzrh-XNmCez9-ffz89YtROyCXPAesIOVZSkHMCOCUlwmrP5cghG1FFSCUZVVSxJ2B7R7t6GP90Km-NjDSi94AdNAaX9xnhdZ4ciWwgqF_s8arNZ6sMbqDVW1PX5k3_eFViBK9fRXLmvh-u_JuO-a8YEet1vX1dfOvpBbjeUlZayOmhSXVVDtYBZ1uVwSyAUWg9gQFiJ2eLOKu0muL6vHdgl_SpeZhH0FZEtpQEOajgYUXQkeyPAQQlBQFtlWpPx12HXfheWO4aBSRX0Z-kcZRqfFGzIgfln4SabCRFj5hScY0DE8wthXrxH11h9O5PJTvsW8puriZvLik5a02JUFK-aZmac61_0huJBopWINsvu13lvntqTqcD38DGtXW8Q&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB38E87B8-7992-4D02-8F16-27F42B96F528%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A03660583GTJ9ORZSSP0Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBN6LHR%2CB0HBBTV4J4%2CB0HBBGL6C2%26lp_query%3DTablet%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_hl&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                      - generic [ref=f6e267]:
+                        - generic [ref=f6e268]: The Ultimate Entertainment Tablet
+                        - generic [aria-hidden] [ref=f6e269]: The Ultimate Entertainment Tablet
+                    - generic [ref=f6e270]:
+                      - button "Leave feedback on Sponsored ad" [ref=f6e274] [cursor=pointer]: Sponsored
+                      - generic [ref=f6e276]: "|"
+                      - generic [ref=f6e277]: Top 10 best-selling brand in tablets
+                      - generic [ref=f6e278]: "|"
+                      - link "Shop Lenovo Tablets" [ref=f6e280] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAF1kM1u00AQx9VWQAkgqhxalBs55FCxyfojjlNkVbu2kyax7MROUpSLtbY3sVXXdr3bLw65I8GRd-AKXJHgNXgA3gOlRUgc-J9-o5nRjH6VcPf7p28_H1afIVGYDt3ZzJZH_Xl9SzjcX9IsufFvxmYQOMFMMgO5FSLpaP_UFN70opTlXaM56S30IhyjxcR9IspKU1aaotyEi20PB7vInJ6Y7sCrHlQeRZSd8byoPp3Zrqk7fXuwMI3ah63K7qbjE76sPibn5G2eNZOs9oIF4DJLlgmNAKOkDGNQkBUFQv0BzfyBfSiyAPCYntMIhHma0pAneQb-HAEhKSMGCpJknJYgzDNOMy6-xC6yDV93LMvUpwPH9nxvjNyRZfqG6Y2mzrh-XNmCez9-ffz89YtROyCXPAesIOVZSkHMCOCUlwmrP5cghG1FFSCUZVVSxJ2B7R7t6GP90Km-NjDSi94AdNAaX9xnhdZ4ciWwgqF_s8arNZ6sMbqDVW1PX5k3_eFViBK9fRXLmvh-u_JuO-a8YEet1vX1dfOvpBbjeUlZayOmhSXVVDtYBZ1uVwSyAUWg9gQFiJ2eLOKu0muL6vHdgl_SpeZhH0FZEtpQEOajgYUXQkeyPAQQlBQFtlWpPx12HXfheWO4aBSRX0Z-kcZRqfFGzIgfln4SabCRFj5hScY0DE8wthXrxH11h9O5PJTvsW8puriZvLik5a02JUFK-aZmac61_0huJBopWINsvu13lvntqTqcD38DGtXW8Q&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB38E87B8-7992-4D02-8F16-27F42B96F528%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A03660583GTJ9ORZSSP0Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBN6LHR%2CB0HBBTV4J4%2CB0HBBGL6C2%26lp_query%3DTablet%26lp_slot%3Dauto-sparkle-hsa-tetris%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_cta&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                        - generic [ref=f6e283]:
+                          - text: Shop Lenovo
+                          - generic [ref=f6e284]: Tablets
+                - group [ref=f6e287]:
+                  - generic [ref=f6e289]:
+                    - group [ref=f6e291]:
+                      - list [ref=f6e292]:
+                        - listitem [ref=f6e293]:
+                          - generic [ref=f6e295]:
+                            - link [aria-hidden] [ref=f6e296] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AARRUqIA0gqixalB1ZZBFpbI8zcR7IqmzHzVN24iQtysYaz4xjq6nteqZJYJE_YIXgG9gCWyT4DT6A_0A8hMRZXeksrnRKpPj1w5fvD8pPDBUuRt5y6aBx_7JagPXTkCXx3t9P7SBwg2XDDpBMjEb39MqGLy_ohqednjS7WFkZmRqrmfdIRZqENElFkrK6NzeDomEvBrY3nJfPSg8p49cizcqPl45nW27fGa7sXuVNoVT8ZXwswvIxvsGv00SKk8ozHoC7JA5jRgFnOCcRyPCaAVi9zxJ_6NRVHgARsRtGAUk3G0ZEnCbg7wkgOKccZDhOBMsBSRPBEqE-Nz3D6fmWO5nY1mLoOnN_PjW88cT2e_Z8vHCn1fNSQTn59uPdx8-fepUzfCdSwDOcX28YiDgGgok85tWnDUVRmlobKgpC7YamHg0dr3tkTa26W37RMw0ruxiClnEwb_-wNg7mbAt5xo3_OZjrgzk7mMbvsa6cWGt73x9tiRFbzW2EdPV9ofS2EAmR8a4s73Y76V8keZ3JeCdT2VQGpulok4F3nlE_p362iWiui1rEsU9yP6a6UruNqQ5bnbaKWqjdqvFchwCCDoIsYM0OoGozAKhDFRCoEAGoEtIMNI10lLAW6zjjNZyzUO-3wvTVVXt0OfoJT-mwvQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBN6LHR%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_0_bkgd&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                            - link [ref=f6e298] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AARRUqIA0gqixalB1ZZBFpbI8zcR7IqmzHzVN24iQtysYaz4xjq6nteqZJYJE_YIXgG9gCWyT4DT6A_0A8hMRZXeksrnRKpPj1w5fvD8pPDBUuRt5y6aBx_7JagPXTkCXx3t9P7SBwg2XDDpBMjEb39MqGLy_ohqednjS7WFkZmRqrmfdIRZqENElFkrK6NzeDomEvBrY3nJfPSg8p49cizcqPl45nW27fGa7sXuVNoVT8ZXwswvIxvsGv00SKk8ozHoC7JA5jRgFnOCcRyPCaAVi9zxJ_6NRVHgARsRtGAUk3G0ZEnCbg7wkgOKccZDhOBMsBSRPBEqE-Nz3D6fmWO5nY1mLoOnN_PjW88cT2e_Z8vHCn1fNSQTn59uPdx8-fepUzfCdSwDOcX28YiDgGgok85tWnDUVRmlobKgpC7YamHg0dr3tkTa26W37RMw0ruxiClnEwb_-wNg7mbAt5xo3_OZjrgzk7mMbvsa6cWGt73x9tiRFbzW2EdPV9ofS2EAmR8a4s73Y76V8keZ3JeCdT2VQGpulok4F3nlE_p362iWiui1rEsU9yP6a6UruNqQ5bnbaKWqjdqvFchwCCDoIsYM0OoGozAKhDFRCoEAGoEtIMNI10lLAW6zjjNZyzUO-3wvTVVXt0OfoJT-mwvQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBN6LHR%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_0_img&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                              - img "Lenovo Idea Tab (Smartchoice) | WiFi Only |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey" [ref=f6e301]
+                            - generic [ref=f6e303]:
+                              - link [aria-hidden] [ref=f6e304] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AARRUqIA0gqixalB1ZZBFpbI8zcR7IqmzHzVN24iQtysYaz4xjq6nteqZJYJE_YIXgG9gCWyT4DT6A_0A8hMRZXeksrnRKpPj1w5fvD8pPDBUuRt5y6aBx_7JagPXTkCXx3t9P7SBwg2XDDpBMjEb39MqGLy_ohqednjS7WFkZmRqrmfdIRZqENElFkrK6NzeDomEvBrY3nJfPSg8p49cizcqPl45nW27fGa7sXuVNoVT8ZXwswvIxvsGv00SKk8ozHoC7JA5jRgFnOCcRyPCaAVi9zxJ_6NRVHgARsRtGAUk3G0ZEnCbg7wkgOKccZDhOBMsBSRPBEqE-Nz3D6fmWO5nY1mLoOnN_PjW88cT2e_Z8vHCn1fNSQTn59uPdx8-fepUzfCdSwDOcX28YiDgGgok85tWnDUVRmlobKgpC7YamHg0dr3tkTa26W37RMw0ruxiClnEwb_-wNg7mbAt5xo3_OZjrgzk7mMbvsa6cWGt73x9tiRFbzW2EdPV9ofS2EAmR8a4s73Y76V8keZ3JeCdT2VQGpulok4F3nlE_p362iWiui1rEsU9yP6a6UruNqQ5bnbaKWqjdqvFchwCCDoIsYM0OoGozAKhDFRCoEAGoEtIMNI10lLAW6zjjNZyzUO-3wvTVVXt0OfoJT-mwvQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBN6LHR%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_0_bkgd&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                              - link "Lenovo Idea Tab (Smartchoice) | WiFi Only |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey" [ref=f6e307] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AARRUqIA0gqixalB1ZZBFpbI8zcR7IqmzHzVN24iQtysYaz4xjq6nteqZJYJE_YIXgG9gCWyT4DT6A_0A8hMRZXeksrnRKpPj1w5fvD8pPDBUuRt5y6aBx_7JagPXTkCXx3t9P7SBwg2XDDpBMjEb39MqGLy_ohqednjS7WFkZmRqrmfdIRZqENElFkrK6NzeDomEvBrY3nJfPSg8p49cizcqPl45nW27fGa7sXuVNoVT8ZXwswvIxvsGv00SKk8ozHoC7JA5jRgFnOCcRyPCaAVi9zxJ_6NRVHgARsRtGAUk3G0ZEnCbg7wkgOKccZDhOBMsBSRPBEqE-Nz3D6fmWO5nY1mLoOnN_PjW88cT2e_Z8vHCn1fNSQTn59uPdx8-fepUzfCdSwDOcX28YiDgGgok85tWnDUVRmlobKgpC7YamHg0dr3tkTa26W37RMw0ruxiClnEwb_-wNg7mbAt5xo3_OZjrgzk7mMbvsa6cWGt73x9tiRFbzW2EdPV9ofS2EAmR8a4s73Y76V8keZ3JeCdT2VQGpulok4F3nlE_p362iWiui1rEsU9yP6a6UruNqQ5bnbaKWqjdqvFchwCCDoIsYM0OoGozAKhDFRCoEAGoEtIMNI10lLAW6zjjNZyzUO-3wvTVVXt0OfoJT-mwvQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBN6LHR%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_0_title&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                                - generic [ref=f6e308]:
+                                  - generic [ref=f6e309]: Lenovo Idea Tab (Smartchoice) | WiFi Only |11" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey
+                                  - generic [aria-hidden] [ref=f6e310]: Lenovo Idea Tab (Smartchoice) | WiFi Only |11" 2.5K IPS Displ…
+                              - link "Rated 4 out of 5 stars by 70 reviews. Go to review section." [ref=f6e311] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AARRUqIA0gqixalB1ZZBFpbI8zcR7IqmzHzVN24iQtysYaz4xjq6nteqZJYJE_YIXgG9gCWyT4DT6A_0A8hMRZXeksrnRKpPj1w5fvD8pPDBUuRt5y6aBx_7JagPXTkCXx3t9P7SBwg2XDDpBMjEb39MqGLy_ohqednjS7WFkZmRqrmfdIRZqENElFkrK6NzeDomEvBrY3nJfPSg8p49cizcqPl45nW27fGa7sXuVNoVT8ZXwswvIxvsGv00SKk8ozHoC7JA5jRgFnOCcRyPCaAVi9zxJ_6NRVHgARsRtGAUk3G0ZEnCbg7wkgOKccZDhOBMsBSRPBEqE-Nz3D6fmWO5nY1mLoOnN_PjW88cT2e_Z8vHCn1fNSQTn59uPdx8-fepUzfCdSwDOcX28YiDgGgok85tWnDUVRmlobKgpC7YamHg0dr3tkTa26W37RMw0ruxiClnEwb_-wNg7mbAt5xo3_OZjrgzk7mMbvsa6cWGt73x9tiRFbzW2EdPV9ofS2EAmR8a4s73Y76V8keZ3JeCdT2VQGpulok4F3nlE_p362iWiui1rEsU9yP6a6UruNqQ5bnbaKWqjdqvFchwCCDoIsYM0OoGozAKhDFRCoEAGoEtIMNI10lLAW6zjjNZyzUO-3wvTVVXt0OfoJT-mwvQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBN6LHR%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_0_rating&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d#customerReviews
+                                - generic [ref=f6e312]:
+                                  - generic [ref=f6e313]: "4"
+                                  - generic [ref=f6e314]: 4 out of 5 stars.
+                                  - generic [ref=f6e316]: (70)
+                              - link "₹22,999.00" [ref=f6e318] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AARRUqIA0gqixalB1ZZBFpbI8zcR7IqmzHzVN24iQtysYaz4xjq6nteqZJYJE_YIXgG9gCWyT4DT6A_0A8hMRZXeksrnRKpPj1w5fvD8pPDBUuRt5y6aBx_7JagPXTkCXx3t9P7SBwg2XDDpBMjEb39MqGLy_ohqednjS7WFkZmRqrmfdIRZqENElFkrK6NzeDomEvBrY3nJfPSg8p49cizcqPl45nW27fGa7sXuVNoVT8ZXwswvIxvsGv00SKk8ozHoC7JA5jRgFnOCcRyPCaAVi9zxJ_6NRVHgARsRtGAUk3G0ZEnCbg7wkgOKccZDhOBMsBSRPBEqE-Nz3D6fmWO5nY1mLoOnN_PjW88cT2e_Z8vHCn1fNSQTn59uPdx8-fepUzfCdSwDOcX28YiDgGgok85tWnDUVRmlobKgpC7YamHg0dr3tkTa26W37RMw0ruxiClnEwb_-wNg7mbAt5xo3_OZjrgzk7mMbvsa6cWGt73x9tiRFbzW2EdPV9ofS2EAmR8a4s73Y76V8keZ3JeCdT2VQGpulok4F3nlE_p362iWiui1rEsU9yP6a6UruNqQ5bnbaKWqjdqvFchwCCDoIsYM0OoGozAKhDFRCoEAGoEtIMNI10lLAW6zjjNZyzUO-3wvTVVXt0OfoJT-mwvQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBN6LHR%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-1-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_0_price&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                                - generic [ref=f6e320]:
+                                  - generic [ref=f6e321]: ₹22,999.00
+                                  - generic [aria-hidden] [ref=f6e322]:
+                                    - text: ₹
+                                    - generic [ref=f6e323]:
+                                      - text: 22,999
+                                      - generic [ref=f6e324]: .
+                                    - text: "00"
+                              - generic [ref=f6e325]: "M.R.P: ₹45,000.00"
+                        - listitem [ref=f6e328]:
+                          - generic [ref=f6e330]:
+                            - link [aria-hidden] [ref=f6e331] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AARRUqoA0gqixalB1ZZBFp_Mrk4SCr8iupk8hOnEdRNtZ4ZmJbTW3XM00Ci_wBKwTfwBbYIsFv8AH8B-IhJM7qSmdxpVPGx18_fPn-oPJEV-T50F8sXDgaLGsluXG2pmmyD_YTOwy9cNG0Qyhivdk7u7Lll32yYZlqCdP-yszxRF9N_UcKbAuwLShQkFb3ZkZ4rNvzS9t3ZpXz8kNC2TXP8srjhevbpjdwnZVtVd-Uyse_TID4unKCbtDrLBWStPqMheAuTdYJJYBRVOAY5CiiQK7dp2nguA2FhYDH9IYSgLPNhmKeZCn4ewIwKggDOUpSTguAs5TTlCvPDV93rcD0xmPbnDueOwtmE90fje3AsmejuTepXZRL0um3H-8-fv5kVc_RHc8Ay1FxvaEgZghwyouE1Z42JUlqtbuyJEHYbbaVI8f1e0fmxGx4lReWoZt53wEd_WDc_iHSD8Z0K7Oc6f9zMKKDMT0Y-u8RVU_NyN4PhlusJ2ZrG0NNeV8qvy3FnOesJ4q73U74F0mMchHtRCIa0qVhzJdwCC9yEhQkyDcxKTRejxkKcBEkRJPqtwnR5I7aVWAHdjt1VmgyUIAKZRrSlgqI0goBVIkEQkWGQFYwboXtNlaldT3RUM7qqKBrbdBZZ6-uusPl8CdKh7Cw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBTV4J4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_1_bkgd&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                            - link [ref=f6e333] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AARRUqoA0gqixalB1ZZBFp_Mrk4SCr8iupk8hOnEdRNtZ4ZmJbTW3XM00Ci_wBKwTfwBbYIsFv8AH8B-IhJM7qSmdxpVPGx18_fPn-oPJEV-T50F8sXDgaLGsluXG2pmmyD_YTOwy9cNG0Qyhivdk7u7Lll32yYZlqCdP-yszxRF9N_UcKbAuwLShQkFb3ZkZ4rNvzS9t3ZpXz8kNC2TXP8srjhevbpjdwnZVtVd-Uyse_TID4unKCbtDrLBWStPqMheAuTdYJJYBRVOAY5CiiQK7dp2nguA2FhYDH9IYSgLPNhmKeZCn4ewIwKggDOUpSTguAs5TTlCvPDV93rcD0xmPbnDueOwtmE90fje3AsmejuTepXZRL0um3H-8-fv5kVc_RHc8Ay1FxvaEgZghwyouE1Z42JUlqtbuyJEHYbbaVI8f1e0fmxGx4lReWoZt53wEd_WDc_iHSD8Z0K7Oc6f9zMKKDMT0Y-u8RVU_NyN4PhlusJ2ZrG0NNeV8qvy3FnOesJ4q73U74F0mMchHtRCIa0qVhzJdwCC9yEhQkyDcxKTRejxkKcBEkRJPqtwnR5I7aVWAHdjt1VmgyUIAKZRrSlgqI0goBVIkEQkWGQFYwboXtNlaldT3RUM7qqKBrbdBZZ6-uusPl8CdKh7Cw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBTV4J4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_1_img&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                              - img "Lenovo Idea Tab (Smartchoice) with Tab Pen | WiFi Only |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey" [ref=f6e336]
+                            - generic [ref=f6e338]:
+                              - link [aria-hidden] [ref=f6e339] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AARRUqoA0gqixalB1ZZBFp_Mrk4SCr8iupk8hOnEdRNtZ4ZmJbTW3XM00Ci_wBKwTfwBbYIsFv8AH8B-IhJM7qSmdxpVPGx18_fPn-oPJEV-T50F8sXDgaLGsluXG2pmmyD_YTOwy9cNG0Qyhivdk7u7Lll32yYZlqCdP-yszxRF9N_UcKbAuwLShQkFb3ZkZ4rNvzS9t3ZpXz8kNC2TXP8srjhevbpjdwnZVtVd-Uyse_TID4unKCbtDrLBWStPqMheAuTdYJJYBRVOAY5CiiQK7dp2nguA2FhYDH9IYSgLPNhmKeZCn4ewIwKggDOUpSTguAs5TTlCvPDV93rcD0xmPbnDueOwtmE90fje3AsmejuTepXZRL0um3H-8-fv5kVc_RHc8Ay1FxvaEgZghwyouE1Z42JUlqtbuyJEHYbbaVI8f1e0fmxGx4lReWoZt53wEd_WDc_iHSD8Z0K7Oc6f9zMKKDMT0Y-u8RVU_NyN4PhlusJ2ZrG0NNeV8qvy3FnOesJ4q73U74F0mMchHtRCIa0qVhzJdwCC9yEhQkyDcxKTRejxkKcBEkRJPqtwnR5I7aVWAHdjt1VmgyUIAKZRrSlgqI0goBVIkEQkWGQFYwboXtNlaldT3RUM7qqKBrbdBZZ6-uusPl8CdKh7Cw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBTV4J4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_1_bkgd&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                              - link "Lenovo Idea Tab (Smartchoice) with Tab Pen | WiFi Only |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey" [ref=f6e342] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AARRUqoA0gqixalB1ZZBFp_Mrk4SCr8iupk8hOnEdRNtZ4ZmJbTW3XM00Ci_wBKwTfwBbYIsFv8AH8B-IhJM7qSmdxpVPGx18_fPn-oPJEV-T50F8sXDgaLGsluXG2pmmyD_YTOwy9cNG0Qyhivdk7u7Lll32yYZlqCdP-yszxRF9N_UcKbAuwLShQkFb3ZkZ4rNvzS9t3ZpXz8kNC2TXP8srjhevbpjdwnZVtVd-Uyse_TID4unKCbtDrLBWStPqMheAuTdYJJYBRVOAY5CiiQK7dp2nguA2FhYDH9IYSgLPNhmKeZCn4ewIwKggDOUpSTguAs5TTlCvPDV93rcD0xmPbnDueOwtmE90fje3AsmejuTepXZRL0um3H-8-fv5kVc_RHc8Ay1FxvaEgZghwyouE1Z42JUlqtbuyJEHYbbaVI8f1e0fmxGx4lReWoZt53wEd_WDc_iHSD8Z0K7Oc6f9zMKKDMT0Y-u8RVU_NyN4PhlusJ2ZrG0NNeV8qvy3FnOesJ4q73U74F0mMchHtRCIa0qVhzJdwCC9yEhQkyDcxKTRejxkKcBEkRJPqtwnR5I7aVWAHdjt1VmgyUIAKZRrSlgqI0goBVIkEQkWGQFYwboXtNlaldT3RUM7qqKBrbdBZZ6-uusPl8CdKh7Cw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBTV4J4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_1_title&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                                - generic [ref=f6e343]:
+                                  - generic [ref=f6e344]: Lenovo Idea Tab (Smartchoice) with Tab Pen | WiFi Only |11" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey
+                                  - generic [aria-hidden] [ref=f6e345]: Lenovo Idea Tab (Smartchoice) with Tab Pen | WiFi Only |11"…
+                              - link "Rated 4.1 out of 5 stars by 205 reviews. Go to review section." [ref=f6e346] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AARRUqoA0gqixalB1ZZBFp_Mrk4SCr8iupk8hOnEdRNtZ4ZmJbTW3XM00Ci_wBKwTfwBbYIsFv8AH8B-IhJM7qSmdxpVPGx18_fPn-oPJEV-T50F8sXDgaLGsluXG2pmmyD_YTOwy9cNG0Qyhivdk7u7Lll32yYZlqCdP-yszxRF9N_UcKbAuwLShQkFb3ZkZ4rNvzS9t3ZpXz8kNC2TXP8srjhevbpjdwnZVtVd-Uyse_TID4unKCbtDrLBWStPqMheAuTdYJJYBRVOAY5CiiQK7dp2nguA2FhYDH9IYSgLPNhmKeZCn4ewIwKggDOUpSTguAs5TTlCvPDV93rcD0xmPbnDueOwtmE90fje3AsmejuTepXZRL0um3H-8-fv5kVc_RHc8Ay1FxvaEgZghwyouE1Z42JUlqtbuyJEHYbbaVI8f1e0fmxGx4lReWoZt53wEd_WDc_iHSD8Z0K7Oc6f9zMKKDMT0Y-u8RVU_NyN4PhlusJ2ZrG0NNeV8qvy3FnOesJ4q73U74F0mMchHtRCIa0qVhzJdwCC9yEhQkyDcxKTRejxkKcBEkRJPqtwnR5I7aVWAHdjt1VmgyUIAKZRrSlgqI0goBVIkEQkWGQFYwboXtNlaldT3RUM7qqKBrbdBZZ6-uusPl8CdKh7Cw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBTV4J4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_1_rating&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d#customerReviews
+                                - generic [ref=f6e347]:
+                                  - generic [ref=f6e348]: "4.1"
+                                  - generic [ref=f6e349]: 4.1 out of 5 stars.
+                                  - generic [ref=f6e351]: (205)
+                              - link "₹24,998.00" [ref=f6e353] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkMtu00AARRUqoA0gqixalB1ZZBFp_Mrk4SCr8iupk8hOnEdRNtZ4ZmJbTW3XM00Ci_wBKwTfwBbYIsFv8AH8B-IhJM7qSmdxpVPGx18_fPn-oPJEV-T50F8sXDgaLGsluXG2pmmyD_YTOwy9cNG0Qyhivdk7u7Lll32yYZlqCdP-yszxRF9N_UcKbAuwLShQkFb3ZkZ4rNvzS9t3ZpXz8kNC2TXP8srjhevbpjdwnZVtVd-Uyse_TID4unKCbtDrLBWStPqMheAuTdYJJYBRVOAY5CiiQK7dp2nguA2FhYDH9IYSgLPNhmKeZCn4ewIwKggDOUpSTguAs5TTlCvPDV93rcD0xmPbnDueOwtmE90fje3AsmejuTepXZRL0um3H-8-fv5kVc_RHc8Ay1FxvaEgZghwyouE1Z42JUlqtbuyJEHYbbaVI8f1e0fmxGx4lReWoZt53wEd_WDc_iHSD8Z0K7Oc6f9zMKKDMT0Y-u8RVU_NyN4PhlusJ2ZrG0NNeV8qvy3FnOesJ4q73U74F0mMchHtRCIa0qVhzJdwCC9yEhQkyDcxKTRejxkKcBEkRJPqtwnR5I7aVWAHdjt1VmgyUIAKZRrSlgqI0goBVIkEQkWGQFYwboXtNlaldT3RUM7qqKBrbdBZZ6-uusPl8CdKh7Cw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBTV4J4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-2-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_1_price&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                                - generic [ref=f6e355]:
+                                  - generic [ref=f6e356]: ₹24,998.00
+                                  - generic [aria-hidden] [ref=f6e357]:
+                                    - text: ₹
+                                    - generic [ref=f6e358]:
+                                      - text: 24,998
+                                      - generic [ref=f6e359]: .
+                                    - text: "00"
+                              - generic [ref=f6e360]: "M.R.P: ₹48,000.00"
+                        - listitem [aria-hidden] [ref=f6e363]:
+                          - generic [ref=f6e365]:
+                            - link [aria-hidden] [ref=f6e366] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMblUWNGw67hpscOJAMbYehUEyz6RcsHylQYNdwaaYzU9os23Y7s4Ae-AeejP4Gr-rVRP-GP8D_YfyIic_pTZ7DmzwlUvz64cv3B-UnBlQWQ2-5dNGof1ktKPXTkCXx3t9PnSCYBMumEyCJGM3u6ZWjvOzRDU81uzHrrayMTI3VzHsEkdpAagOihry6NzeDouEsLhxvMC-flR5Sxq9FmpUfL13PsSZ9d7By7MqbQqn4y_hYhOVjfINfp0kjTirPeADukjiMGQWc4ZxEIMNrBpTqfZb4A7cOeQBExG4YBSTdbBgRcZqAvyeA4JxykOE4ESwHJE0ESwR8bnqGa_vWZDx2rMVg4s79-dTwRmPHt535aDGZVs9LBfnk2493Hz9_sitn-E6kgGc4v94wEHEMBBN5zKtPm7Ist9SOIssIdZoqPBq4XvfImlr1SfmFbRpW1huAtnEwb_-wNg7mbKvwjBv_czDXB3N2MI3fY105sdbOvj_cEiO2WtsI6fB9ofS2EAmR8a4k7Xa7xr9I0jqT8E6ikilfmGZ_rFrwPKN-Tv1sE9FcF7WIY5_kfkx1uXYbU11pax2I2qjTrvFcV0ATaEhhAWtpgMJWAJBGZRBABQEFEtIKVJVocliLdZzxGs5ZqPfbYfrqqjO8HP4EPcawkw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBGL6C2%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_2_bkgd&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                            - link [ref=f6e368] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMblUWNGw67hpscOJAMbYehUEyz6RcsHylQYNdwaaYzU9os23Y7s4Ae-AeejP4Gr-rVRP-GP8D_YfyIic_pTZ7DmzwlUvz64cv3B-UnBlQWQ2-5dNGof1ktKPXTkCXx3t9PnSCYBMumEyCJGM3u6ZWjvOzRDU81uzHrrayMTI3VzHsEkdpAagOihry6NzeDouEsLhxvMC-flR5Sxq9FmpUfL13PsSZ9d7By7MqbQqn4y_hYhOVjfINfp0kjTirPeADukjiMGQWc4ZxEIMNrBpTqfZb4A7cOeQBExG4YBSTdbBgRcZqAvyeA4JxykOE4ESwHJE0ESwR8bnqGa_vWZDx2rMVg4s79-dTwRmPHt535aDGZVs9LBfnk2493Hz9_sitn-E6kgGc4v94wEHEMBBN5zKtPm7Ist9SOIssIdZoqPBq4XvfImlr1SfmFbRpW1huAtnEwb_-wNg7mbKvwjBv_czDXB3N2MI3fY105sdbOvj_cEiO2WtsI6fB9ofS2EAmR8a4k7Xa7xr9I0jqT8E6ikilfmGZ_rFrwPKN-Tv1sE9FcF7WIY5_kfkx1uXYbU11pax2I2qjTrvFcV0ATaEhhAWtpgMJWAJBGZRBABQEFEtIKVJVocliLdZzxGs5ZqPfbYfrqqjO8HP4EPcawkw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBGL6C2%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_2_img&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                            - generic [ref=f6e373]:
+                              - link [aria-hidden] [ref=f6e374] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMblUWNGw67hpscOJAMbYehUEyz6RcsHylQYNdwaaYzU9os23Y7s4Ae-AeejP4Gr-rVRP-GP8D_YfyIic_pTZ7DmzwlUvz64cv3B-UnBlQWQ2-5dNGof1ktKPXTkCXx3t9PnSCYBMumEyCJGM3u6ZWjvOzRDU81uzHrrayMTI3VzHsEkdpAagOihry6NzeDouEsLhxvMC-flR5Sxq9FmpUfL13PsSZ9d7By7MqbQqn4y_hYhOVjfINfp0kjTirPeADukjiMGQWc4ZxEIMNrBpTqfZb4A7cOeQBExG4YBSTdbBgRcZqAvyeA4JxykOE4ESwHJE0ESwR8bnqGa_vWZDx2rMVg4s79-dTwRmPHt535aDGZVs9LBfnk2493Hz9_sitn-E6kgGc4v94wEHEMBBN5zKtPm7Ist9SOIssIdZoqPBq4XvfImlr1SfmFbRpW1huAtnEwb_-wNg7mbKvwjBv_czDXB3N2MI3fY105sdbOvj_cEiO2WtsI6fB9ofS2EAmR8a4k7Xa7xr9I0jqT8E6ikilfmGZ_rFrwPKN-Tv1sE9FcF7WIY5_kfkx1uXYbU11pax2I2qjTrvFcV0ATaEhhAWtpgMJWAJBGZRBABQEFEtIKVJVocliLdZzxGs5ZqPfbYfrqqjO8HP4EPcawkw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBGL6C2%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_2_bkgd&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                              - link [ref=f6e377] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMblUWNGw67hpscOJAMbYehUEyz6RcsHylQYNdwaaYzU9os23Y7s4Ae-AeejP4Gr-rVRP-GP8D_YfyIic_pTZ7DmzwlUvz64cv3B-UnBlQWQ2-5dNGof1ktKPXTkCXx3t9PnSCYBMumEyCJGM3u6ZWjvOzRDU81uzHrrayMTI3VzHsEkdpAagOihry6NzeDouEsLhxvMC-flR5Sxq9FmpUfL13PsSZ9d7By7MqbQqn4y_hYhOVjfINfp0kjTirPeADukjiMGQWc4ZxEIMNrBpTqfZb4A7cOeQBExG4YBSTdbBgRcZqAvyeA4JxykOE4ESwHJE0ESwR8bnqGa_vWZDx2rMVg4s79-dTwRmPHt535aDGZVs9LBfnk2493Hz9_sitn-E6kgGc4v94wEHEMBBN5zKtPm7Ist9SOIssIdZoqPBq4XvfImlr1SfmFbRpW1huAtnEwb_-wNg7mbKvwjBv_czDXB3N2MI3fY105sdbOvj_cEiO2WtsI6fB9ofS2EAmR8a4k7Xa7xr9I0jqT8E6ikilfmGZ_rFrwPKN-Tv1sE9FcF7WIY5_kfkx1uXYbU11pax2I2qjTrvFcV0ATaEhhAWtpgMJWAJBGZRBABQEFEtIKVJVocliLdZzxGs5ZqPfbYfrqqjO8HP4EPcawkw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBGL6C2%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_2_title&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                                - generic [ref=f6e378]:
+                                  - generic [ref=f6e379]: Lenovo Idea Tab ( Smartchoice) with Tab Pen | WiFi+5G |11" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey
+                                  - generic [aria-hidden] [ref=f6e380]: Lenovo Idea Tab ( Smartchoice) with Tab Pen |…
+                              - link [ref=f6e381] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMblUWNGw67hpscOJAMbYehUEyz6RcsHylQYNdwaaYzU9os23Y7s4Ae-AeejP4Gr-rVRP-GP8D_YfyIic_pTZ7DmzwlUvz64cv3B-UnBlQWQ2-5dNGof1ktKPXTkCXx3t9PnSCYBMumEyCJGM3u6ZWjvOzRDU81uzHrrayMTI3VzHsEkdpAagOihry6NzeDouEsLhxvMC-flR5Sxq9FmpUfL13PsSZ9d7By7MqbQqn4y_hYhOVjfINfp0kjTirPeADukjiMGQWc4ZxEIMNrBpTqfZb4A7cOeQBExG4YBSTdbBgRcZqAvyeA4JxykOE4ESwHJE0ESwR8bnqGa_vWZDx2rMVg4s79-dTwRmPHt535aDGZVs9LBfnk2493Hz9_sitn-E6kgGc4v94wEHEMBBN5zKtPm7Ist9SOIssIdZoqPBq4XvfImlr1SfmFbRpW1huAtnEwb_-wNg7mbKvwjBv_czDXB3N2MI3fY105sdbOvj_cEiO2WtsI6fB9ofS2EAmR8a4k7Xa7xr9I0jqT8E6ikilfmGZ_rFrwPKN-Tv1sE9FcF7WIY5_kfkx1uXYbU11pax2I2qjTrvFcV0ATaEhhAWtpgMJWAJBGZRBABQEFEtIKVJVocliLdZzxGs5ZqPfbYfrqqjO8HP4EPcawkw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBGL6C2%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_2_rating&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d#customerReviews
+                                - generic [ref=f6e382]:
+                                  - generic [ref=f6e383]: "4.1"
+                                  - generic [ref=f6e384]: 4.1 out of 5 stars.
+                                  - generic [ref=f6e386]: (159)
+                              - link [ref=f6e388] [cursor=pointer]:
+                                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkE2P0kAAhoMblUWNGw67hpscOJAMbYehUEyz6RcsHylQYNdwaaYzU9os23Y7s4Ae-AeejP4Gr-rVRP-GP8D_YfyIic_pTZ7DmzwlUvz64cv3B-UnBlQWQ2-5dNGof1ktKPXTkCXx3t9PnSCYBMumEyCJGM3u6ZWjvOzRDU81uzHrrayMTI3VzHsEkdpAagOihry6NzeDouEsLhxvMC-flR5Sxq9FmpUfL13PsSZ9d7By7MqbQqn4y_hYhOVjfINfp0kjTirPeADukjiMGQWc4ZxEIMNrBpTqfZb4A7cOeQBExG4YBSTdbBgRcZqAvyeA4JxykOE4ESwHJE0ESwR8bnqGa_vWZDx2rMVg4s79-dTwRmPHt535aDGZVs9LBfnk2493Hz9_sitn-E6kgGc4v94wEHEMBBN5zKtPm7Ist9SOIssIdZoqPBq4XvfImlr1SfmFbRpW1huAtnEwb_-wNg7mbKvwjBv_czDXB3N2MI3fY105sdbOvj_cEiO2WtsI6fB9ofS2EAmR8a4k7Xa7xr9I0jqT8E6ikilfmGZ_rFrwPKN-Tv1sE9FcF7WIY5_kfkx1uXYbU11pax2I2qjTrvFcV0ATaEhhAWtpgMJWAJBGZRBABQEFEtIKVJVocliLdZzxGs5ZqPfbYfrqqjO8HP4EPcawkw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBGL6C2%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-3-941ebe59-d25b-49d0-b214-12cc5b66c90f%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_s_sparkle_sbtcd_asin_2_price&pd_rd_w=q31ki&content-id=amzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1%3Aamzn1.sym.7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_p=7b6188a8-103f-4f88-b43a-19aba06e30c1&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=LF55E&pd_rd_r=34f5b188-e6f7-4da9-bf29-0d8fa02ff55d
+                                - generic [ref=f6e390]:
+                                  - generic [ref=f6e391]: ₹27,999.00
+                                  - generic [aria-hidden] [ref=f6e392]:
+                                    - text: ₹
+                                    - generic [ref=f6e393]:
+                                      - text: 27,999
+                                      - generic [ref=f6e394]: .
+                                    - text: "00"
+                              - generic [ref=f6e395]: "M.R.P: ₹53,000.00"
+                    - button "Next page" [ref=f6e399] [cursor=pointer]
+            - generic [ref=f6e406]:
+              - text: Showing products near you, with fast delivery
+              - link "See all products, across price ranges." [ref=f6e407] [cursor=pointer]:
+                - /url: /s?k=Tablet&dc&crid=28JHPOMI3Y72E&nsdOptOutParam=true&qid=1798247483&sprefix=tablet%2Caps%2C251&ref=sr_ex_p_n_pct-off-with-tax_0
+            - generic [ref=f6e409]:
+              - generic [ref=f6e412]:
+                - heading "Results" [level=2] [ref=f6e413]
+                - generic [ref=f6e414]: Check each product page for other buying options.
+              - generic:
+                - list:
+                  - listitem [ref=f6e415]:
+                    - generic [ref=f6e421]:
+                      - link [aria-hidden] [ref=f6e427] [cursor=pointer]:
+                        - /url: /DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0GWM9X76Q/ref=sr_1_1?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-1
+                      - generic [ref=f6e432]:
+                        - link [ref=f6e434] [cursor=pointer]:
+                          - /url: /DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0GWM9X76Q/ref=sr_1_1?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-1
+                          - heading "DOMO Slate SL39 10.1-Inch 4G Tablet PC, inbuilt Storage, 4GB RAM + 32GB,1TB Expandable, Dual SIM Slot, Octa Core CPU, GPS, Bluetooth (Green)" [level=2] [ref=f6e435]
+                        - generic [ref=f6e436]:
+                          - generic [ref=f6e437]:
+                            - text: "4.6"
+                            - button "4.6 out of 5 stars, rating details" [ref=f6e439] [cursor=pointer]:
+                              - generic [ref=f6e441]: 4.6 out of 5 stars
+                            - link "3 ratings" [ref=f6e443] [cursor=pointer]:
+                              - /url: /DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0GWM9X76Q/ref=sr_1_1?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-1#customerReviews
+                              - text: (3)
+                          - generic [ref=f6e444]: 200+ bought in past month
+                        - generic [ref=f6e447]:
+                          - generic [ref=f6e448]:
+                            - link "Limited time deal" [ref=f6e450] [cursor=pointer]:
+                              - /url: /deals
+                            - generic [ref=f6e456]:
+                              - generic [ref=f6e457]: Price, product page
+                              - 'link "₹7,549 M.R.P: ₹24,990 M.R.P: ₹24,990" [ref=f6e458] [cursor=pointer]':
+                                - /url: /DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0GWM9X76Q/ref=sr_1_1?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-1
+                                - generic [ref=f6e459]:
+                                  - generic [ref=f6e460]: ₹7,549
+                                  - generic [aria-hidden] [ref=f6e461]: ₹7,549
+                                - generic [ref=f6e462]: "M.R.P: ₹24,990"
+                                - generic [ref=f6e463]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e464]:
+                                    - generic [ref=f6e465]: ₹24,990
+                                    - text: ₹24,990
+                              - text: (70% off)
+                            - generic [ref=f6e468]:
+                              - generic [ref=f6e469]: You pay ₹7,398.02
+                              - text: with coupon
+                          - generic [ref=f6e472]:
+                            - generic [ref=f6e473]: FREE delivery Mon, 28 Dec
+                            - generic [ref=f6e475]: Or fastest delivery Tomorrow, 27 Dec
+                          - generic [ref=f6e490] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e491]
+                            - generic [aria-hidden] [ref=f6e492]: Add to cart
+                  - listitem [ref=f6e495]:
+                    - generic [ref=f6e501]:
+                      - generic [ref=f6e503]:
+                        - generic "Amazon's Choice" [ref=f6e506]:
+                          - group "Amazon's Choice for \"Tablet\"" [ref=f6e509]:
+                            - generic [ref=f6e511]: Amazon's Choice
+                        - link [aria-hidden] [ref=f6e515] [cursor=pointer]:
+                          - /url: /Samsung-Smartchoice-Display-Storage-Speakers/dp/B0G1BS9S4Q/ref=sr_1_2?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-2
+                      - generic [ref=f6e520]:
+                        - link [ref=f6e522] [cursor=pointer]:
+                          - /url: /Samsung-Smartchoice-Display-Storage-Speakers/dp/B0G1BS9S4Q/ref=sr_1_2?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-2
+                          - heading "Samsung Galaxy Tab A11+ [Smartchoice], 11-inch (27.82 CM), LCD Display, 6GB RAM, 128GB ROM, Wi-Fi, Quad Speakers, Dolby Atmos, Silver, AI Enabled" [level=2] [ref=f6e523]
+                        - generic [ref=f6e524]:
+                          - generic [ref=f6e525]:
+                            - text: "4.5"
+                            - button "4.5 out of 5 stars, rating details" [ref=f6e527] [cursor=pointer]:
+                              - generic [ref=f6e529]: 4.5 out of 5 stars
+                            - link "492 ratings" [ref=f6e531] [cursor=pointer]:
+                              - /url: /Samsung-Smartchoice-Display-Storage-Speakers/dp/B0G1BS9S4Q/ref=sr_1_2?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-2#customerReviews
+                              - text: (492)
+                          - generic [ref=f6e532]: 500+ bought in past month
+                        - generic [ref=f6e535]:
+                          - generic [ref=f6e536]:
+                            - generic [ref=f6e538]:
+                              - generic [ref=f6e539]: Price, product page
+                              - 'link "₹22,999 M.R.P: ₹27,999 M.R.P: ₹27,999" [ref=f6e540] [cursor=pointer]':
+                                - /url: /Samsung-Smartchoice-Display-Storage-Speakers/dp/B0G1BS9S4Q/ref=sr_1_2?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-2
+                                - generic [ref=f6e541]:
+                                  - generic [ref=f6e542]: ₹22,999
+                                  - generic [aria-hidden] [ref=f6e543]: ₹22,999
+                                - generic [ref=f6e544]: "M.R.P: ₹27,999"
+                                - generic [ref=f6e545]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e546]:
+                                    - generic [ref=f6e547]: ₹27,999
+                                    - text: ₹27,999
+                              - text: (18% off)
+                            - generic [ref=f6e551]:
+                              - generic [ref=f6e552]: Save extra with No Cost EMI
+                              - generic [aria-hidden] [ref=f6e553]: Save extra with No Cost EMI
+                          - generic [ref=f6e556]:
+                            - generic [ref=f6e557]: FREE delivery Mon, 28 Dec
+                            - generic [ref=f6e559]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=f6e574] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e575]
+                            - generic [aria-hidden] [ref=f6e576]: Add to cart
+                          - group "colours available" [ref=f6e578]:
+                            - list [ref=f6e579]:
+                              - listitem [ref=f6e580]:
+                                - listitem:
+                                  - link "Silver":
+                                    - /url: /Samsung-Smartchoice-Display-Storage-Speakers/dp/B0G1BS9S4Q/ref=cs_sr_dp_1?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-2
+                                    - generic [ref=f6e581] [cursor=pointer]
+                              - listitem [ref=f6e583]:
+                                - listitem:
+                                  - link "Gray":
+                                    - /url: /Samsung-Smartchoice-Display-Storage-Speakers/dp/B0G1C5DM4T/ref=cs_sr_dp_2?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-2
+                                    - generic [ref=f6e584] [cursor=pointer]
+                  - listitem [ref=f6e588]:
+                    - generic [ref=f6e594]:
+                      - link [aria-hidden] [ref=f6e600] [cursor=pointer]:
+                        - /url: /OnePlus-Biggest-Battery-Brightness-Playback/dp/B0FHWR3TBX/ref=sr_1_3?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-3
+                      - generic [ref=f6e605]:
+                        - link [ref=f6e607] [cursor=pointer]:
+                          - /url: /OnePlus-Biggest-Battery-Brightness-Playback/dp/B0FHWR3TBX/ref=sr_1_3?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-3
+                          - heading "OnePlus,Pad Lite, 11-inch (27.94 CM), LCD, 8GB RAM, 128GB ROM, WiFi + LTE, Quad Speakers, 9340mAh Battery, Aero Blue, Not AI Enabled" [level=2] [ref=f6e608]
+                        - generic [ref=f6e609]:
+                          - generic [ref=f6e610]:
+                            - text: "4.5"
+                            - button "4.5 out of 5 stars, rating details" [ref=f6e612] [cursor=pointer]:
+                              - generic [ref=f6e614]: 4.5 out of 5 stars
+                            - link "1,041 ratings" [ref=f6e616] [cursor=pointer]:
+                              - /url: /OnePlus-Biggest-Battery-Brightness-Playback/dp/B0FHWR3TBX/ref=sr_1_3?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-3#customerReviews
+                              - text: (1K)
+                          - generic [ref=f6e617]: 500+ bought in past month
+                        - generic [ref=f6e620]:
+                          - generic [ref=f6e621]:
+                            - generic [ref=f6e623]:
+                              - generic [ref=f6e624]: Price, product page
+                              - 'link "₹22,999 M.R.P: ₹24,999 M.R.P: ₹24,999" [ref=f6e625] [cursor=pointer]':
+                                - /url: /OnePlus-Biggest-Battery-Brightness-Playback/dp/B0FHWR3TBX/ref=sr_1_3?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-3
+                                - generic [ref=f6e626]:
+                                  - generic [ref=f6e627]: ₹22,999
+                                  - generic [aria-hidden] [ref=f6e628]: ₹22,999
+                                - generic [ref=f6e629]: "M.R.P: ₹24,999"
+                                - generic [ref=f6e630]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e631]:
+                                    - generic [ref=f6e632]: ₹24,999
+                                    - text: ₹24,999
+                              - text: (8% off)
+                            - generic [ref=f6e636]:
+                              - generic [ref=f6e637]: Save extra with No Cost EMI
+                              - generic [aria-hidden] [ref=f6e638]: Save extra with No Cost EMI
+                          - generic [ref=f6e639]: FREE delivery Tue, 29 Dec
+                          - generic [ref=f6e657] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e658]
+                            - generic [aria-hidden] [ref=f6e659]: Add to cart
+            - generic [ref=f6e664]:
+              - link "Sponsored ad from Lenovo Tablets. \"Tablets by Lenovo.\" Shop Lenovo Tablets." [ref=f6e665] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkctu00AUhtVWQAm3KosihV0QWVSdZMZ2nKTIQp6xEzuxnNZOUshm5NiTxMK1XY-btF1E4mlAYscSIbFlj4TEG_AYKE1B6ll9R-fyn0vB3_3-6dvv-8UnqoAGXWc4tKVeZ1TeQgf7UxaHl7TBrhqaVL8WbfGM8PnyaF-s1vVOJzWn193YRZ57YWr9eOk8EiS5KslVQarC8baLJ7uqPjB0x3SLzwsPAsbf50lafDy0HZ30O7Y51rXSl63Cy9sI5czL_DlNWeYnkZczGsZRGDM6yafFh96Zd53E1TAuveAT4Ece56EPNiVgkwhSVL7HYmraB3U-AfmcnbEA-EkUMT8PkxgsBHCrBXwvCzhIvTDOWQb8JM5ZnAuvsKPaGiV9y9LJwOzbLjVty7R1apkjnWq62xv0j8tyYQvu_fn89eOHH1rp6b-WmyHKz0QIYV1uIgglqSnKwo5pO0c75Jgc9IuvNayStG2ChrrC5xubqSt8skA85epdW-HZCp-ssHoDs9IememXne7CV0NSX8wlRfi1Xfi5Pc_zlB_Vasvlsvr_SjWeJxnjtdSbsRqRiaCJpAkkqGMgNUkLqERXAUEt0hRlsaXr2pubApqxqeJiqkJJRHWI0KhnWniMGqLlqkCFgighJDtWzzYHKnzbHmqVNKBZQNNoHmRKXplzj_oZDQMFVqKUejyMuYKhgfFgJHWlwxvsWDIR1ii0NdFqNQ4x7Jwa705OG2s0MLZly3DWaDhY1k46a6wT2R0Q4xDDNnGaxnjUXgucX7DsShl4k4jla59HSa7c_UiFByn1AjrLkotUESFEImo1WwJCLVGqhIqX8oq33jvyM23kScNU-wsUFPZz&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC6C2D3C8-40EB-48C9-ACEA-C19C83639EED%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A0234116RLKNITA0XFUD%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBTV4J4%2CB0HBBGL6C2%2CB0H2FD3L97%2CB0GWHYQW77%2CB0HBBN6LHR%2CB0HHRB6DQG%2CB0H5C6STCH%2CB0FCR8HZVF%26lp_query%3DTablet%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300131989211934%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+              - generic [ref=f6e666]:
+                - generic [ref=f6e668]:
+                  - link "Lenovo Tablets" [ref=f6e670] [cursor=pointer]:
+                    - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkctu00AUhtVWQAm3KosihV0QWVSdZMZ2nKTIQp6xEzuxnNZOUshm5NiTxMK1XY-btF1E4mlAYscSIbFlj4TEG_AYKE1B6ll9R-fyn0vB3_3-6dvv-8UnqoAGXWc4tKVeZ1TeQgf7UxaHl7TBrhqaVL8WbfGM8PnyaF-s1vVOJzWn193YRZ57YWr9eOk8EiS5KslVQarC8baLJ7uqPjB0x3SLzwsPAsbf50lafDy0HZ30O7Y51rXSl63Cy9sI5czL_DlNWeYnkZczGsZRGDM6yafFh96Zd53E1TAuveAT4Ece56EPNiVgkwhSVL7HYmraB3U-AfmcnbEA-EkUMT8PkxgsBHCrBXwvCzhIvTDOWQb8JM5ZnAuvsKPaGiV9y9LJwOzbLjVty7R1apkjnWq62xv0j8tyYQvu_fn89eOHH1rp6b-WmyHKz0QIYV1uIgglqSnKwo5pO0c75Jgc9IuvNayStG2ChrrC5xubqSt8skA85epdW-HZCp-ssHoDs9IememXne7CV0NSX8wlRfi1Xfi5Pc_zlB_Vasvlsvr_SjWeJxnjtdSbsRqRiaCJpAkkqGMgNUkLqERXAUEt0hRlsaXr2pubApqxqeJiqkJJRHWI0KhnWniMGqLlqkCFgighJDtWzzYHKnzbHmqVNKBZQNNoHmRKXplzj_oZDQMFVqKUejyMuYKhgfFgJHWlwxvsWDIR1ii0NdFqNQ4x7Jwa705OG2s0MLZly3DWaDhY1k46a6wT2R0Q4xDDNnGaxnjUXgucX7DsShl4k4jla59HSa7c_UiFByn1AjrLkotUESFEImo1WwJCLVGqhIqX8oq33jvyM23kScNU-wsUFPZz&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC6C2D3C8-40EB-48C9-ACEA-C19C83639EED%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A0234116RLKNITA0XFUD%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBTV4J4%2CB0HBBGL6C2%2CB0H2FD3L97%2CB0GWHYQW77%2CB0HBBN6LHR%2CB0HHRB6DQG%2CB0H5C6STCH%2CB0FCR8HZVF%26lp_query%3DTablet%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300131989211934%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_logo&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                    - img "Lenovo Tablets" [ref=f6e672]
+                  - generic [ref=f6e674]:
+                    - link "Tablets by Lenovo" [ref=f6e675] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkctu00AUhtVWQAm3KosihV0QWVSdZMZ2nKTIQp6xEzuxnNZOUshm5NiTxMK1XY-btF1E4mlAYscSIbFlj4TEG_AYKE1B6ll9R-fyn0vB3_3-6dvv-8UnqoAGXWc4tKVeZ1TeQgf7UxaHl7TBrhqaVL8WbfGM8PnyaF-s1vVOJzWn193YRZ57YWr9eOk8EiS5KslVQarC8baLJ7uqPjB0x3SLzwsPAsbf50lafDy0HZ30O7Y51rXSl63Cy9sI5czL_DlNWeYnkZczGsZRGDM6yafFh96Zd53E1TAuveAT4Ece56EPNiVgkwhSVL7HYmraB3U-AfmcnbEA-EkUMT8PkxgsBHCrBXwvCzhIvTDOWQb8JM5ZnAuvsKPaGiV9y9LJwOzbLjVty7R1apkjnWq62xv0j8tyYQvu_fn89eOHH1rp6b-WmyHKz0QIYV1uIgglqSnKwo5pO0c75Jgc9IuvNayStG2ChrrC5xubqSt8skA85epdW-HZCp-ssHoDs9IememXne7CV0NSX8wlRfi1Xfi5Pc_zlB_Vasvlsvr_SjWeJxnjtdSbsRqRiaCJpAkkqGMgNUkLqERXAUEt0hRlsaXr2pubApqxqeJiqkJJRHWI0KhnWniMGqLlqkCFgighJDtWzzYHKnzbHmqVNKBZQNNoHmRKXplzj_oZDQMFVqKUejyMuYKhgfFgJHWlwxvsWDIR1ii0NdFqNQ4x7Jwa705OG2s0MLZly3DWaDhY1k46a6wT2R0Q4xDDNnGaxnjUXgucX7DsShl4k4jla59HSa7c_UiFByn1AjrLkotUESFEImo1WwJCLVGqhIqX8oq33jvyM23kScNU-wsUFPZz&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC6C2D3C8-40EB-48C9-ACEA-C19C83639EED%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A0234116RLKNITA0XFUD%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBTV4J4%2CB0HBBGL6C2%2CB0H2FD3L97%2CB0GWHYQW77%2CB0HBBN6LHR%2CB0HHRB6DQG%2CB0H5C6STCH%2CB0FCR8HZVF%26lp_query%3DTablet%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300131989211934%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_hl&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                      - generic [ref=f6e676]:
+                        - generic [ref=f6e677]: Tablets by Lenovo
+                        - generic [aria-hidden] [ref=f6e678]: Tablets by Lenovo
+                    - generic [ref=f6e679]:
+                      - button "Leave feedback on Sponsored ad" [ref=f6e683] [cursor=pointer]: Sponsored
+                      - generic [ref=f6e685]: "|"
+                      - generic [ref=f6e686]: Top 10 best-selling brand in tablets
+                      - generic [ref=f6e687]: "|"
+                      - link "Shop Lenovo Tablets" [ref=f6e689] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVkctu00AUhtVWQAm3KosihV0QWVSdZMZ2nKTIQp6xEzuxnNZOUshm5NiTxMK1XY-btF1E4mlAYscSIbFlj4TEG_AYKE1B6ll9R-fyn0vB3_3-6dvv-8UnqoAGXWc4tKVeZ1TeQgf7UxaHl7TBrhqaVL8WbfGM8PnyaF-s1vVOJzWn193YRZ57YWr9eOk8EiS5KslVQarC8baLJ7uqPjB0x3SLzwsPAsbf50lafDy0HZ30O7Y51rXSl63Cy9sI5czL_DlNWeYnkZczGsZRGDM6yafFh96Zd53E1TAuveAT4Ece56EPNiVgkwhSVL7HYmraB3U-AfmcnbEA-EkUMT8PkxgsBHCrBXwvCzhIvTDOWQb8JM5ZnAuvsKPaGiV9y9LJwOzbLjVty7R1apkjnWq62xv0j8tyYQvu_fn89eOHH1rp6b-WmyHKz0QIYV1uIgglqSnKwo5pO0c75Jgc9IuvNayStG2ChrrC5xubqSt8skA85epdW-HZCp-ssHoDs9IememXne7CV0NSX8wlRfi1Xfi5Pc_zlB_Vasvlsvr_SjWeJxnjtdSbsRqRiaCJpAkkqGMgNUkLqERXAUEt0hRlsaXr2pubApqxqeJiqkJJRHWI0KhnWniMGqLlqkCFgighJDtWzzYHKnzbHmqVNKBZQNNoHmRKXplzj_oZDQMFVqKUejyMuYKhgfFgJHWlwxvsWDIR1ii0NdFqNQ4x7Jwa705OG2s0MLZly3DWaDhY1k46a6wT2R0Q4xDDNnGaxnjUXgucX7DsShl4k4jla59HSa7c_UiFByn1AjrLkotUESFEImo1WwJCLVGqhIqX8oq33jvyM23kScNU-wsUFPZz&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FC6C2D3C8-40EB-48C9-ACEA-C19C83639EED%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A0234116RLKNITA0XFUD%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBTV4J4%2CB0HBBGL6C2%2CB0H2FD3L97%2CB0GWHYQW77%2CB0HBBN6LHR%2CB0HHRB6DQG%2CB0H5C6STCH%2CB0FCR8HZVF%26lp_query%3DTablet%26lp_slot%3Ddesktop-inline%26sdp_ad_group%3D300131989211934%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_cta&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                        - generic [ref=f6e692]:
+                          - text: Shop Lenovo
+                          - generic [ref=f6e693]: Tablets
+                - group [ref=f6e697]:
+                  - group [ref=f6e701]:
+                    - list [ref=f6e702]:
+                      - listitem [ref=f6e703]:
+                        - generic [ref=f6e705]:
+                          - link [aria-hidden] [ref=f6e706] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuBk6by2nSVoLkZiedks4kbRezOZycc9IE0_RMTmzGLgo-g-ArKLhzKYJbX8E38DEEOwp-qw--y__z1cnh90_fft5pPDQVeTYO5nMfno0WrZp8chyzPL1GOnurO7C3VX11ZYukGh6rnZ47GnEv3o7zUMbhG8-Z5lVwX4FaB2odBXaky1uhFR2a7uzUDbyw8aR-lzLxulzzxoO5H7j2dOR7l67T_FKrP7tRkGC4IAnirCDrDJcMpXmW5gxFZdy4h1d4u847ad58KiJAMixESsA-AvZGwOXWbZYjzz_piQiUCVsxCsg6yxgp03UONgq4uQUILqgAHKd5yQpA1nnJ8lJ5bgWm7yB7Opm49syb-iHy_Innu2jiLVzkuOHZbHre0uo16ejX568f3_1wmo_-Vu6faD1WJUnqaX1ZkiDsq5py4PnB8MA-t0-mjReOZdr8lQd0c2dd7bE0d9bFRhZcmP9jZy131sXOMv-QZfPIXrrXo_GGmKnd2yTQUD7U6u9rSVlyMex2q6rq_Fupu-RdXHVp15JOLWu2gGP4klNUUMSzhBZG2U4ERqRAKTWk9lVKDVkf9BWow77eFoUhAxkMYgqZRjQgxaoCoCxHYIAjAmhMBzqlEsGUtlMDc9HGBYuNjBTOAsM5d34Dehm9qA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBTV4J4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_0_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                          - link [ref=f6e708] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuBk6by2nSVoLkZiedks4kbRezOZycc9IE0_RMTmzGLgo-g-ArKLhzKYJbX8E38DEEOwp-qw--y__z1cnh90_fft5pPDQVeTYO5nMfno0WrZp8chyzPL1GOnurO7C3VX11ZYukGh6rnZ47GnEv3o7zUMbhG8-Z5lVwX4FaB2odBXaky1uhFR2a7uzUDbyw8aR-lzLxulzzxoO5H7j2dOR7l67T_FKrP7tRkGC4IAnirCDrDJcMpXmW5gxFZdy4h1d4u847ad58KiJAMixESsA-AvZGwOXWbZYjzz_piQiUCVsxCsg6yxgp03UONgq4uQUILqgAHKd5yQpA1nnJ8lJ5bgWm7yB7Opm49syb-iHy_Innu2jiLVzkuOHZbHre0uo16ejX568f3_1wmo_-Vu6faD1WJUnqaX1ZkiDsq5py4PnB8MA-t0-mjReOZdr8lQd0c2dd7bE0d9bFRhZcmP9jZy131sXOMv-QZfPIXrrXo_GGmKnd2yTQUD7U6u9rSVlyMex2q6rq_Fupu-RdXHVp15JOLWu2gGP4klNUUMSzhBZG2U4ERqRAKTWk9lVKDVkf9BWow77eFoUhAxkMYgqZRjQgxaoCoCxHYIAjAmhMBzqlEsGUtlMDc9HGBYuNjBTOAsM5d34Dehm9qA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBTV4J4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_0_img&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - img "Lenovo Idea Tab (Smartchoice) with Tab Pen | WiFi Only |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey" [ref=f6e711]
+                          - generic [ref=f6e712]:
+                            - link [aria-hidden] [ref=f6e713] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuBk6by2nSVoLkZiedks4kbRezOZycc9IE0_RMTmzGLgo-g-ArKLhzKYJbX8E38DEEOwp-qw--y__z1cnh90_fft5pPDQVeTYO5nMfno0WrZp8chyzPL1GOnurO7C3VX11ZYukGh6rnZ47GnEv3o7zUMbhG8-Z5lVwX4FaB2odBXaky1uhFR2a7uzUDbyw8aR-lzLxulzzxoO5H7j2dOR7l67T_FKrP7tRkGC4IAnirCDrDJcMpXmW5gxFZdy4h1d4u847ad58KiJAMixESsA-AvZGwOXWbZYjzz_piQiUCVsxCsg6yxgp03UONgq4uQUILqgAHKd5yQpA1nnJ8lJ5bgWm7yB7Opm49syb-iHy_Innu2jiLVzkuOHZbHre0uo16ejX568f3_1wmo_-Vu6faD1WJUnqaX1ZkiDsq5py4PnB8MA-t0-mjReOZdr8lQd0c2dd7bE0d9bFRhZcmP9jZy131sXOMv-QZfPIXrrXo_GGmKnd2yTQUD7U6u9rSVlyMex2q6rq_Fupu-RdXHVp15JOLWu2gGP4klNUUMSzhBZG2U4ERqRAKTWk9lVKDVkf9BWow77eFoUhAxkMYgqZRjQgxaoCoCxHYIAjAmhMBzqlEsGUtlMDc9HGBYuNjBTOAsM5d34Dehm9qA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBTV4J4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_0_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - link "Lenovo Idea Tab (Smartchoice) with Tab Pen | WiFi Only |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey" [ref=f6e715] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuBk6by2nSVoLkZiedks4kbRezOZycc9IE0_RMTmzGLgo-g-ArKLhzKYJbX8E38DEEOwp-qw--y__z1cnh90_fft5pPDQVeTYO5nMfno0WrZp8chyzPL1GOnurO7C3VX11ZYukGh6rnZ47GnEv3o7zUMbhG8-Z5lVwX4FaB2odBXaky1uhFR2a7uzUDbyw8aR-lzLxulzzxoO5H7j2dOR7l67T_FKrP7tRkGC4IAnirCDrDJcMpXmW5gxFZdy4h1d4u847ad58KiJAMixESsA-AvZGwOXWbZYjzz_piQiUCVsxCsg6yxgp03UONgq4uQUILqgAHKd5yQpA1nnJ8lJ5bgWm7yB7Opm49syb-iHy_Innu2jiLVzkuOHZbHre0uo16ejX568f3_1wmo_-Vu6faD1WJUnqaX1ZkiDsq5py4PnB8MA-t0-mjReOZdr8lQd0c2dd7bE0d9bFRhZcmP9jZy131sXOMv-QZfPIXrrXo_GGmKnd2yTQUD7U6u9rSVlyMex2q6rq_Fupu-RdXHVp15JOLWu2gGP4klNUUMSzhBZG2U4ERqRAKTWk9lVKDVkf9BWow77eFoUhAxkMYgqZRjQgxaoCoCxHYIAjAmhMBzqlEsGUtlMDc9HGBYuNjBTOAsM5d34Dehm9qA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBTV4J4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_0_title&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e716]:
+                                - generic [ref=f6e717]: Lenovo Idea Tab (Smartchoice) with Tab Pen | WiFi Only |11" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey
+                                - generic [aria-hidden] [ref=f6e718]: Lenovo Idea Tab (Smartchoice) with Tab Pen | WiFi Only |11" 2.5K IPS Display |6GB RAM + 128GB ROM (Ex…
+                            - link "Rated 4.1 out of 5 stars by 205 reviews. Go to review section." [ref=f6e719] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuBk6by2nSVoLkZiedks4kbRezOZycc9IE0_RMTmzGLgo-g-ArKLhzKYJbX8E38DEEOwp-qw--y__z1cnh90_fft5pPDQVeTYO5nMfno0WrZp8chyzPL1GOnurO7C3VX11ZYukGh6rnZ47GnEv3o7zUMbhG8-Z5lVwX4FaB2odBXaky1uhFR2a7uzUDbyw8aR-lzLxulzzxoO5H7j2dOR7l67T_FKrP7tRkGC4IAnirCDrDJcMpXmW5gxFZdy4h1d4u847ad58KiJAMixESsA-AvZGwOXWbZYjzz_piQiUCVsxCsg6yxgp03UONgq4uQUILqgAHKd5yQpA1nnJ8lJ5bgWm7yB7Opm49syb-iHy_Innu2jiLVzkuOHZbHre0uo16ejX568f3_1wmo_-Vu6faD1WJUnqaX1ZkiDsq5py4PnB8MA-t0-mjReOZdr8lQd0c2dd7bE0d9bFRhZcmP9jZy131sXOMv-QZfPIXrrXo_GGmKnd2yTQUD7U6u9rSVlyMex2q6rq_Fupu-RdXHVp15JOLWu2gGP4klNUUMSzhBZG2U4ERqRAKTWk9lVKDVkf9BWow77eFoUhAxkMYgqZRjQgxaoCoCxHYIAjAmhMBzqlEsGUtlMDc9HGBYuNjBTOAsM5d34Dehm9qA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBTV4J4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_0_rating&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc#customerReviews
+                              - generic [ref=f6e720]:
+                                - generic [ref=f6e721]: "4.1"
+                                - generic [ref=f6e722]: 4.1 out of 5 stars.
+                                - generic [ref=f6e724]: "205"
+                            - link "₹24,998.00" [ref=f6e726] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuBk6by2nSVoLkZiedks4kbRezOZycc9IE0_RMTmzGLgo-g-ArKLhzKYJbX8E38DEEOwp-qw--y__z1cnh90_fft5pPDQVeTYO5nMfno0WrZp8chyzPL1GOnurO7C3VX11ZYukGh6rnZ47GnEv3o7zUMbhG8-Z5lVwX4FaB2odBXaky1uhFR2a7uzUDbyw8aR-lzLxulzzxoO5H7j2dOR7l67T_FKrP7tRkGC4IAnirCDrDJcMpXmW5gxFZdy4h1d4u847ad58KiJAMixESsA-AvZGwOXWbZYjzz_piQiUCVsxCsg6yxgp03UONgq4uQUILqgAHKd5yQpA1nnJ8lJ5bgWm7yB7Opm49syb-iHy_Innu2jiLVzkuOHZbHre0uo16ejX568f3_1wmo_-Vu6faD1WJUnqaX1ZkiDsq5py4PnB8MA-t0-mjReOZdr8lQd0c2dd7bE0d9bFRhZcmP9jZy131sXOMv-QZfPIXrrXo_GGmKnd2yTQUD7U6u9rSVlyMex2q6rq_Fupu-RdXHVp15JOLWu2gGP4klNUUMSzhBZG2U4ERqRAKTWk9lVKDVkf9BWow77eFoUhAxkMYgqZRjQgxaoCoCxHYIAjAmhMBzqlEsGUtlMDc9HGBYuNjBTOAsM5d34Dehm9qA&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBTV4J4%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-1-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_0_price&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e728]:
+                                - generic [ref=f6e729]: ₹24,998.00
+                                - generic [aria-hidden] [ref=f6e730]:
+                                  - text: ₹
+                                  - generic [ref=f6e731]:
+                                    - text: 24,998
+                                    - generic [ref=f6e732]: .
+                                  - text: "00"
+                            - generic [ref=f6e733]: "M.R.P: ₹48,000.00"
+                      - listitem [ref=f6e736]:
+                        - generic [ref=f6e738]:
+                          - link [aria-hidden] [ref=f6e739] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCidN0tOkrQTJzUw6JZ3pZRazOZycc9IE0-RMTmzGLgo-g-ArKLhzKYJbX8E38DEEOwp-qw--y__z1cnh90_fft5pPDRVZTGeLZcBPPUuWjWlcxyxLLlGOnurO7C_7QW9tS3ianTck_qu53E_2o6zuYLnb3xnmlWz-yrUJKhJKpTky1tzKzw03cWJO_PnjSf1u5SJ12XOGw-Wwcy1p17gX7pO80ut_uxGQYLhgsSIs4LkKS4ZSrI0yRgKy6hxD6_xNs-kJGs-FSEgKRYiIWAfAXsj4ErrNsuQH3T6IgRlzNaMApKnKSNlkmdgo4KbW4DgggrAcZKVrAAkz0qWlepza2YGDrKnk4lrL_xpMEd-MPEDF038Cxc57vx0MT1rafWafPTr89eP7344zUd_K_dPtB73ZFnuawNFliEc9DT1wA9mowP7zO5MGy8cy7T5Kx_o5s662mNl7qzzjSK4MP_HzlrtrPOdZf4hq-aRvXKvvfGGmInd38TQUD_U6u9rcVlyMep2q6qS_q3UXfEurrq0a8knluVNNFt9ySkqKOJpTAujbMcCI1KghBpy-yqhhqIPByrU4UBvi8JQgAqGEYVMIxqQo54KoKKEYIhDAmhEhzqlMsGUthMDc9HGBYuMlBTOBYZL7vwGbVi9iw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBGL6C2%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_1_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                          - link [ref=f6e741] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCidN0tOkrQTJzUw6JZ3pZRazOZycc9IE0-RMTmzGLgo-g-ArKLhzKYJbX8E38DEEOwp-qw--y__z1cnh90_fft5pPDRVZTGeLZcBPPUuWjWlcxyxLLlGOnurO7C_7QW9tS3ianTck_qu53E_2o6zuYLnb3xnmlWz-yrUJKhJKpTky1tzKzw03cWJO_PnjSf1u5SJ12XOGw-Wwcy1p17gX7pO80ut_uxGQYLhgsSIs4LkKS4ZSrI0yRgKy6hxD6_xNs-kJGs-FSEgKRYiIWAfAXsj4ErrNsuQH3T6IgRlzNaMApKnKSNlkmdgo4KbW4DgggrAcZKVrAAkz0qWlepza2YGDrKnk4lrL_xpMEd-MPEDF038Cxc57vx0MT1rafWafPTr89eP7344zUd_K_dPtB73ZFnuawNFliEc9DT1wA9mowP7zO5MGy8cy7T5Kx_o5s662mNl7qzzjSK4MP_HzlrtrPOdZf4hq-aRvXKvvfGGmInd38TQUD_U6u9rcVlyMep2q6qS_q3UXfEurrq0a8knluVNNFt9ySkqKOJpTAujbMcCI1KghBpy-yqhhqIPByrU4UBvi8JQgAqGEYVMIxqQo54KoKKEYIhDAmhEhzqlMsGUthMDc9HGBYuMlBTOBYZL7vwGbVi9iw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBGL6C2%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_1_img&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - img "Lenovo Idea Tab ( Smartchoice) with Tab Pen | WiFi+5G |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey" [ref=f6e744]
+                          - generic [ref=f6e745]:
+                            - link [aria-hidden] [ref=f6e746] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCidN0tOkrQTJzUw6JZ3pZRazOZycc9IE0-RMTmzGLgo-g-ArKLhzKYJbX8E38DEEOwp-qw--y__z1cnh90_fft5pPDRVZTGeLZcBPPUuWjWlcxyxLLlGOnurO7C_7QW9tS3ianTck_qu53E_2o6zuYLnb3xnmlWz-yrUJKhJKpTky1tzKzw03cWJO_PnjSf1u5SJ12XOGw-Wwcy1p17gX7pO80ut_uxGQYLhgsSIs4LkKS4ZSrI0yRgKy6hxD6_xNs-kJGs-FSEgKRYiIWAfAXsj4ErrNsuQH3T6IgRlzNaMApKnKSNlkmdgo4KbW4DgggrAcZKVrAAkz0qWlepza2YGDrKnk4lrL_xpMEd-MPEDF038Cxc57vx0MT1rafWafPTr89eP7344zUd_K_dPtB73ZFnuawNFliEc9DT1wA9mowP7zO5MGy8cy7T5Kx_o5s662mNl7qzzjSK4MP_HzlrtrPOdZf4hq-aRvXKvvfGGmInd38TQUD_U6u9rcVlyMep2q6qS_q3UXfEurrq0a8knluVNNFt9ySkqKOJpTAujbMcCI1KghBpy-yqhhqIPByrU4UBvi8JQgAqGEYVMIxqQo54KoKKEYIhDAmhEhzqlMsGUthMDc9HGBYuMlBTOBYZL7vwGbVi9iw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBGL6C2%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_1_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - link "Lenovo Idea Tab ( Smartchoice) with Tab Pen | WiFi+5G |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey" [ref=f6e748] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCidN0tOkrQTJzUw6JZ3pZRazOZycc9IE0-RMTmzGLgo-g-ArKLhzKYJbX8E38DEEOwp-qw--y__z1cnh90_fft5pPDRVZTGeLZcBPPUuWjWlcxyxLLlGOnurO7C_7QW9tS3ianTck_qu53E_2o6zuYLnb3xnmlWz-yrUJKhJKpTky1tzKzw03cWJO_PnjSf1u5SJ12XOGw-Wwcy1p17gX7pO80ut_uxGQYLhgsSIs4LkKS4ZSrI0yRgKy6hxD6_xNs-kJGs-FSEgKRYiIWAfAXsj4ErrNsuQH3T6IgRlzNaMApKnKSNlkmdgo4KbW4DgggrAcZKVrAAkz0qWlepza2YGDrKnk4lrL_xpMEd-MPEDF038Cxc57vx0MT1rafWafPTr89eP7344zUd_K_dPtB73ZFnuawNFliEc9DT1wA9mowP7zO5MGy8cy7T5Kx_o5s662mNl7qzzjSK4MP_HzlrtrPOdZf4hq-aRvXKvvfGGmInd38TQUD_U6u9rcVlyMep2q6qS_q3UXfEurrq0a8knluVNNFt9ySkqKOJpTAujbMcCI1KghBpy-yqhhqIPByrU4UBvi8JQgAqGEYVMIxqQo54KoKKEYIhDAmhEhzqlMsGUthMDc9HGBYuMlBTOBYZL7vwGbVi9iw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBGL6C2%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_1_title&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e749]:
+                                - generic [ref=f6e750]: Lenovo Idea Tab ( Smartchoice) with Tab Pen | WiFi+5G |11" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey
+                                - generic [aria-hidden] [ref=f6e751]: Lenovo Idea Tab ( Smartchoice) with Tab Pen | WiFi+5G |11" 2.5K IPS Display |6GB RAM + 128GB ROM (Ex…
+                            - link "Rated 4.1 out of 5 stars by 159 reviews. Go to review section." [ref=f6e752] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCidN0tOkrQTJzUw6JZ3pZRazOZycc9IE0-RMTmzGLgo-g-ArKLhzKYJbX8E38DEEOwp-qw--y__z1cnh90_fft5pPDRVZTGeLZcBPPUuWjWlcxyxLLlGOnurO7C_7QW9tS3ianTck_qu53E_2o6zuYLnb3xnmlWz-yrUJKhJKpTky1tzKzw03cWJO_PnjSf1u5SJ12XOGw-Wwcy1p17gX7pO80ut_uxGQYLhgsSIs4LkKS4ZSrI0yRgKy6hxD6_xNs-kJGs-FSEgKRYiIWAfAXsj4ErrNsuQH3T6IgRlzNaMApKnKSNlkmdgo4KbW4DgggrAcZKVrAAkz0qWlepza2YGDrKnk4lrL_xpMEd-MPEDF038Cxc57vx0MT1rafWafPTr89eP7344zUd_K_dPtB73ZFnuawNFliEc9DT1wA9mowP7zO5MGy8cy7T5Kx_o5s662mNl7qzzjSK4MP_HzlrtrPOdZf4hq-aRvXKvvfGGmInd38TQUD_U6u9rcVlyMep2q6qS_q3UXfEurrq0a8knluVNNFt9ySkqKOJpTAujbMcCI1KghBpy-yqhhqIPByrU4UBvi8JQgAqGEYVMIxqQo54KoKKEYIhDAmhEhzqlMsGUthMDc9HGBYuMlBTOBYZL7vwGbVi9iw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBGL6C2%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_1_rating&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc#customerReviews
+                              - generic [ref=f6e753]:
+                                - generic [ref=f6e754]: "4.1"
+                                - generic [ref=f6e755]: 4.1 out of 5 stars.
+                                - generic [ref=f6e757]: "159"
+                            - link "₹27,999.00" [ref=f6e759] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCidN0tOkrQTJzUw6JZ3pZRazOZycc9IE0-RMTmzGLgo-g-ArKLhzKYJbX8E38DEEOwp-qw--y__z1cnh90_fft5pPDRVZTGeLZcBPPUuWjWlcxyxLLlGOnurO7C_7QW9tS3ianTck_qu53E_2o6zuYLnb3xnmlWz-yrUJKhJKpTky1tzKzw03cWJO_PnjSf1u5SJ12XOGw-Wwcy1p17gX7pO80ut_uxGQYLhgsSIs4LkKS4ZSrI0yRgKy6hxD6_xNs-kJGs-FSEgKRYiIWAfAXsj4ErrNsuQH3T6IgRlzNaMApKnKSNlkmdgo4KbW4DgggrAcZKVrAAkz0qWlepza2YGDrKnk4lrL_xpMEd-MPEDF038Cxc57vx0MT1rafWafPTr89eP7344zUd_K_dPtB73ZFnuawNFliEc9DT1wA9mowP7zO5MGy8cy7T5Kx_o5s662mNl7qzzjSK4MP_HzlrtrPOdZf4hq-aRvXKvvfGGmInd38TQUD_U6u9rcVlyMep2q6qS_q3UXfEurrq0a8knluVNNFt9ySkqKOJpTAujbMcCI1KghBpy-yqhhqIPByrU4UBvi8JQgAqGEYVMIxqQo54KoKKEYIhDAmhEhzqlMsGUthMDc9HGBYuMlBTOBYZL7vwGbVi9iw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBGL6C2%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-2-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_1_price&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e761]:
+                                - generic [ref=f6e762]: ₹27,999.00
+                                - generic [aria-hidden] [ref=f6e763]:
+                                  - text: ₹
+                                  - generic [ref=f6e764]:
+                                    - text: 27,999
+                                    - generic [ref=f6e765]: .
+                                  - text: "00"
+                            - generic [ref=f6e766]: "M.R.P: ₹53,000.00"
+                      - listitem [ref=f6e769]:
+                        - generic [ref=f6e771]:
+                          - link [aria-hidden] [ref=f6e772] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qTL0NXYxQdxW7KJw2l9OkrQTJbTrplGSmt8VsDifnnDTBND2TE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL4_dO3n_dqj0xFno0m87kPz4eLRkVunUQsS26Qzt7qDuxuVV9d2SIuBydqu-sOh9yLtqNsKuPpG88JsnLyQIFaG2ptBbalqztTKzw03dmZO_GmtafV-5SJ18Wa1x7O_YlrB0Pfu3Kd-pdK9fmtggTDOYkRZzlZp7hgKMnSJGMoLKLaEV7h7TprJ1n9mQgBSbEQCQH7CNgbAZcbd1mGPL_VFSEoYrZiFJB1mjJSJOsMbBRwewsQnFMBOE6yguWArLOCZYXywpqYvoPsYDx27ZkX-FPk-WPPd9HYW7jIcafns-CioVUr0vGvz18_vvvh1B__rdw_0XiiSpLU1XqyJEHYUzXlwPMngwP7wm4FtZeOZdr81AO6ubOu91iaO-tyIwsuzP-xs5Y763JnmX_Isn5sL92b4WhDzMTubmJoKB8q1feVuCi4GHQ6ZVm2_63UWfIOLju0Y0lnyqmjjvv6K05RThFPY5obRTMWGJEcJdSQmtcJNWS931OgDnt6U-SGDFTQjyhkGtGAFKkKgLIcgj4OCaAR7euUSgRT2kwMzEUT5ywyUpI7Cwzn3PkNY1-9dQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H2FD3L97%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_2_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                          - link [ref=f6e774] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qTL0NXYxQdxW7KJw2l9OkrQTJbTrplGSmt8VsDifnnDTBND2TE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL4_dO3n_dqj0xFno0m87kPz4eLRkVunUQsS26Qzt7qDuxuVV9d2SIuBydqu-sOh9yLtqNsKuPpG88JsnLyQIFaG2ptBbalqztTKzw03dmZO_GmtafV-5SJ18Wa1x7O_YlrB0Pfu3Kd-pdK9fmtggTDOYkRZzlZp7hgKMnSJGMoLKLaEV7h7TprJ1n9mQgBSbEQCQH7CNgbAZcbd1mGPL_VFSEoYrZiFJB1mjJSJOsMbBRwewsQnFMBOE6yguWArLOCZYXywpqYvoPsYDx27ZkX-FPk-WPPd9HYW7jIcafns-CioVUr0vGvz18_vvvh1B__rdw_0XiiSpLU1XqyJEHYUzXlwPMngwP7wm4FtZeOZdr81AO6ubOu91iaO-tyIwsuzP-xs5Y763JnmX_Isn5sL92b4WhDzMTubmJoKB8q1feVuCi4GHQ6ZVm2_63UWfIOLju0Y0lnyqmjjvv6K05RThFPY5obRTMWGJEcJdSQmtcJNWS931OgDnt6U-SGDFTQjyhkGtGAFKkKgLIcgj4OCaAR7euUSgRT2kwMzEUT5ywyUpI7Cwzn3PkNY1-9dQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H2FD3L97%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_2_img&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - img "Lenovo Idea Tab (Smartchoice) with Folio Keyboard + Tab Pen | Wi-Fi + 5G |11\" Display, 2.5K Resolution, 90Hz Refresh|8GB RAM, 256GB ROM| MediaTek Dimensity 6300| 7040mAh|4 Speakers| USB-C| Luna Grey" [ref=f6e777]
+                          - generic [ref=f6e778]:
+                            - link [aria-hidden] [ref=f6e779] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qTL0NXYxQdxW7KJw2l9OkrQTJbTrplGSmt8VsDifnnDTBND2TE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL4_dO3n_dqj0xFno0m87kPz4eLRkVunUQsS26Qzt7qDuxuVV9d2SIuBydqu-sOh9yLtqNsKuPpG88JsnLyQIFaG2ptBbalqztTKzw03dmZO_GmtafV-5SJ18Wa1x7O_YlrB0Pfu3Kd-pdK9fmtggTDOYkRZzlZp7hgKMnSJGMoLKLaEV7h7TprJ1n9mQgBSbEQCQH7CNgbAZcbd1mGPL_VFSEoYrZiFJB1mjJSJOsMbBRwewsQnFMBOE6yguWArLOCZYXywpqYvoPsYDx27ZkX-FPk-WPPd9HYW7jIcafns-CioVUr0vGvz18_vvvh1B__rdw_0XiiSpLU1XqyJEHYUzXlwPMngwP7wm4FtZeOZdr81AO6ubOu91iaO-tyIwsuzP-xs5Y763JnmX_Isn5sL92b4WhDzMTubmJoKB8q1feVuCi4GHQ6ZVm2_63UWfIOLju0Y0lnyqmjjvv6K05RThFPY5obRTMWGJEcJdSQmtcJNWS931OgDnt6U-SGDFTQjyhkGtGAFKkKgLIcgj4OCaAR7euUSgRT2kwMzEUT5ywyUpI7Cwzn3PkNY1-9dQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H2FD3L97%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_2_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - link "Lenovo Idea Tab (Smartchoice) with Folio Keyboard + Tab Pen | Wi-Fi + 5G |11\" Display, 2.5K Resolution, 90Hz Refresh|8GB RAM, 256GB ROM| MediaTek Dimensity 6300| 7040mAh|4 Speakers| USB-C| Luna Grey" [ref=f6e781] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qTL0NXYxQdxW7KJw2l9OkrQTJbTrplGSmt8VsDifnnDTBND2TE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL4_dO3n_dqj0xFno0m87kPz4eLRkVunUQsS26Qzt7qDuxuVV9d2SIuBydqu-sOh9yLtqNsKuPpG88JsnLyQIFaG2ptBbalqztTKzw03dmZO_GmtafV-5SJ18Wa1x7O_YlrB0Pfu3Kd-pdK9fmtggTDOYkRZzlZp7hgKMnSJGMoLKLaEV7h7TprJ1n9mQgBSbEQCQH7CNgbAZcbd1mGPL_VFSEoYrZiFJB1mjJSJOsMbBRwewsQnFMBOE6yguWArLOCZYXywpqYvoPsYDx27ZkX-FPk-WPPd9HYW7jIcafns-CioVUr0vGvz18_vvvh1B__rdw_0XiiSpLU1XqyJEHYUzXlwPMngwP7wm4FtZeOZdr81AO6ubOu91iaO-tyIwsuzP-xs5Y763JnmX_Isn5sL92b4WhDzMTubmJoKB8q1feVuCi4GHQ6ZVm2_63UWfIOLju0Y0lnyqmjjvv6K05RThFPY5obRTMWGJEcJdSQmtcJNWS931OgDnt6U-SGDFTQjyhkGtGAFKkKgLIcgj4OCaAR7euUSgRT2kwMzEUT5ywyUpI7Cwzn3PkNY1-9dQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H2FD3L97%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_2_title&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e782]:
+                                - generic [ref=f6e783]: Lenovo Idea Tab (Smartchoice) with Folio Keyboard + Tab Pen | Wi-Fi + 5G |11" Display, 2.5K Resolution, 90Hz Refresh|8GB RAM, 256GB ROM| MediaTek Dimensity 6300| 7040mAh|4 Speakers| USB-C| Luna Grey
+                                - generic [aria-hidden] [ref=f6e784]: Lenovo Idea Tab (Smartchoice) with Folio Keyboard + Tab Pen | Wi-Fi + 5G |11" Display, 2.5K Resolu…
+                            - link "Rated 4.4 out of 5 stars by 216 reviews. Go to review section." [ref=f6e785] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qTL0NXYxQdxW7KJw2l9OkrQTJbTrplGSmt8VsDifnnDTBND2TE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL4_dO3n_dqj0xFno0m87kPz4eLRkVunUQsS26Qzt7qDuxuVV9d2SIuBydqu-sOh9yLtqNsKuPpG88JsnLyQIFaG2ptBbalqztTKzw03dmZO_GmtafV-5SJ18Wa1x7O_YlrB0Pfu3Kd-pdK9fmtggTDOYkRZzlZp7hgKMnSJGMoLKLaEV7h7TprJ1n9mQgBSbEQCQH7CNgbAZcbd1mGPL_VFSEoYrZiFJB1mjJSJOsMbBRwewsQnFMBOE6yguWArLOCZYXywpqYvoPsYDx27ZkX-FPk-WPPd9HYW7jIcafns-CioVUr0vGvz18_vvvh1B__rdw_0XiiSpLU1XqyJEHYUzXlwPMngwP7wm4FtZeOZdr81AO6ubOu91iaO-tyIwsuzP-xs5Y763JnmX_Isn5sL92b4WhDzMTubmJoKB8q1feVuCi4GHQ6ZVm2_63UWfIOLju0Y0lnyqmjjvv6K05RThFPY5obRTMWGJEcJdSQmtcJNWS931OgDnt6U-SGDFTQjyhkGtGAFKkKgLIcgj4OCaAR7euUSgRT2kwMzEUT5ywyUpI7Cwzn3PkNY1-9dQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H2FD3L97%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_2_rating&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc#customerReviews
+                              - generic [ref=f6e786]:
+                                - generic [ref=f6e787]: "4.4"
+                                - generic [ref=f6e788]: 4.4 out of 5 stars.
+                                - generic [ref=f6e790]: "216"
+                            - link "₹38,999.00" [ref=f6e792] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qTL0NXYxQdxW7KJw2l9OkrQTJbTrplGSmt8VsDifnnDTBND2TE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL4_dO3n_dqj0xFno0m87kPz4eLRkVunUQsS26Qzt7qDuxuVV9d2SIuBydqu-sOh9yLtqNsKuPpG88JsnLyQIFaG2ptBbalqztTKzw03dmZO_GmtafV-5SJ18Wa1x7O_YlrB0Pfu3Kd-pdK9fmtggTDOYkRZzlZp7hgKMnSJGMoLKLaEV7h7TprJ1n9mQgBSbEQCQH7CNgbAZcbd1mGPL_VFSEoYrZiFJB1mjJSJOsMbBRwewsQnFMBOE6yguWArLOCZYXywpqYvoPsYDx27ZkX-FPk-WPPd9HYW7jIcafns-CioVUr0vGvz18_vvvh1B__rdw_0XiiSpLU1XqyJEHYUzXlwPMngwP7wm4FtZeOZdr81AO6ubOu91iaO-tyIwsuzP-xs5Y763JnmX_Isn5sL92b4WhDzMTubmJoKB8q1feVuCi4GHQ6ZVm2_63UWfIOLju0Y0lnyqmjjvv6K05RThFPY5obRTMWGJEcJdSQmtcJNWS931OgDnt6U-SGDFTQjyhkGtGAFKkKgLIcgj4OCaAR7euUSgRT2kwMzEUT5ywyUpI7Cwzn3PkNY1-9dQ&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H2FD3L97%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-3-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_2_price&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e794]:
+                                - generic [ref=f6e795]: ₹38,999.00
+                                - generic [aria-hidden] [ref=f6e796]:
+                                  - text: ₹
+                                  - generic [ref=f6e797]:
+                                    - text: 38,999
+                                    - generic [ref=f6e798]: .
+                                  - text: "00"
+                            - generic [ref=f6e799]: "M.R.P: ₹52,000.00"
+                      - listitem [ref=f6e802]:
+                        - generic [ref=f6e804]:
+                          - link [aria-hidden] [ref=f6e805] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUNuK00AYpi7qWk9LL1aodxV7UZg0h2nSVoLkZDfdkm6Py-7NMJ2ZNME0mc3Edu1FwWcQfAUF77wUwVtfwTfwMQS7Cn5XH3yH_-crk8Pvn779vFN5aKnKtD-ezQJ42pvXSkrjOGRpfI0M9tZwYWurBdrKEdGme6xJLa_X43647acTBU_e-O4w3Yzvq1CXoC6pUJIvb03sxaHlTU-8sT-pPCnfpUy8LjJeeTALxp4z7AX-pedWv5TKz24UJBjOSYQ4y0mW4IKhOE3ilKFFEVbu4RXeZqkUp9WnYgFIgoWICdhHwN4IuFK7zVLkB42WWIAiYitGAcmShJEizlKwVsHNLUBwTgXgOE4LlgOSpQVLC_W5PbYCFznDwcBzpv4wmCA_GPiBhwb-3EOuNzmdDs9qerkkH_36_PXjux9u9dHfyv0TtceaLMstva3IMoRtTVcP_GDcPXDOnMaw8sK1LYe_8oFh7eyrPZbWzh6tFcGF9T929nJnj3a29Ycsq0fO0rvu9dfEip3WOoKm-qFUfl-KioKLbrO52Wykfys1l7yJN03atOXe-cnF6NwwXnKKcop4EtHcLOqRwIjkKKamXL-KqakYnbYKDdg26iI3FQBBJ6SQ6UQHcqipACrKAnTwggAa0o5BqUwwpfXYxFzUcc5CMyG5O8dwxt3fjpa92A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GWHYQW77%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-4-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_3_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                          - link [ref=f6e807] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUNuK00AYpi7qWk9LL1aodxV7UZg0h2nSVoLkZDfdkm6Py-7NMJ2ZNME0mc3Edu1FwWcQfAUF77wUwVtfwTfwMQS7Cn5XH3yH_-crk8Pvn779vFN5aKnKtD-ezQJ42pvXSkrjOGRpfI0M9tZwYWurBdrKEdGme6xJLa_X43647acTBU_e-O4w3Yzvq1CXoC6pUJIvb03sxaHlTU-8sT-pPCnfpUy8LjJeeTALxp4z7AX-pedWv5TKz24UJBjOSYQ4y0mW4IKhOE3ilKFFEVbu4RXeZqkUp9WnYgFIgoWICdhHwN4IuFK7zVLkB42WWIAiYitGAcmShJEizlKwVsHNLUBwTgXgOE4LlgOSpQVLC_W5PbYCFznDwcBzpv4wmCA_GPiBhwb-3EOuNzmdDs9qerkkH_36_PXjux9u9dHfyv0TtceaLMstva3IMoRtTVcP_GDcPXDOnMaw8sK1LYe_8oFh7eyrPZbWzh6tFcGF9T929nJnj3a29Ycsq0fO0rvu9dfEip3WOoKm-qFUfl-KioKLbrO52Wykfys1l7yJN03atOXe-cnF6NwwXnKKcop4EtHcLOqRwIjkKKamXL-KqakYnbYKDdg26iI3FQBBJ6SQ6UQHcqipACrKAnTwggAa0o5BqUwwpfXYxFzUcc5CMyG5O8dwxt3fjpa92A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GWHYQW77%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-4-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_3_img&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - 'img "Lenovo Idea Tab Pro Gen 2 with Pen Plus {Smartchoice} 13\" Display, 3.5K Resolution, 144Hz Refresh | 8GB, 256GB | Snapdragon 8s Gen 4 | 10200mAh, 4 JBL Speakers, USB 3.0 with DP-Out, Wi-Fi 7, Luna Grey" [ref=f6e810]'
+                          - generic [ref=f6e811]:
+                            - link [aria-hidden] [ref=f6e812] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUNuK00AYpi7qWk9LL1aodxV7UZg0h2nSVoLkZDfdkm6Py-7NMJ2ZNME0mc3Edu1FwWcQfAUF77wUwVtfwTfwMQS7Cn5XH3yH_-crk8Pvn779vFN5aKnKtD-ezQJ42pvXSkrjOGRpfI0M9tZwYWurBdrKEdGme6xJLa_X43647acTBU_e-O4w3Yzvq1CXoC6pUJIvb03sxaHlTU-8sT-pPCnfpUy8LjJeeTALxp4z7AX-pedWv5TKz24UJBjOSYQ4y0mW4IKhOE3ilKFFEVbu4RXeZqkUp9WnYgFIgoWICdhHwN4IuFK7zVLkB42WWIAiYitGAcmShJEizlKwVsHNLUBwTgXgOE4LlgOSpQVLC_W5PbYCFznDwcBzpv4wmCA_GPiBhwb-3EOuNzmdDs9qerkkH_36_PXjux9u9dHfyv0TtceaLMstva3IMoRtTVcP_GDcPXDOnMaw8sK1LYe_8oFh7eyrPZbWzh6tFcGF9T929nJnj3a29Ycsq0fO0rvu9dfEip3WOoKm-qFUfl-KioKLbrO52Wykfys1l7yJN03atOXe-cnF6NwwXnKKcop4EtHcLOqRwIjkKKamXL-KqakYnbYKDdg26iI3FQBBJ6SQ6UQHcqipACrKAnTwggAa0o5BqUwwpfXYxFzUcc5CMyG5O8dwxt3fjpa92A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GWHYQW77%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-4-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_3_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - 'link "Lenovo Idea Tab Pro Gen 2 with Pen Plus {Smartchoice} 13\" Display, 3.5K Resolution, 144Hz Refresh | 8GB, 256GB | Snapdragon 8s Gen 4 | 10200mAh, 4 JBL Speakers, USB 3.0 with DP-Out, Wi-Fi 7, Luna Grey" [ref=f6e814] [cursor=pointer]':
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUNuK00AYpi7qWk9LL1aodxV7UZg0h2nSVoLkZDfdkm6Py-7NMJ2ZNME0mc3Edu1FwWcQfAUF77wUwVtfwTfwMQS7Cn5XH3yH_-crk8Pvn779vFN5aKnKtD-ezQJ42pvXSkrjOGRpfI0M9tZwYWurBdrKEdGme6xJLa_X43647acTBU_e-O4w3Yzvq1CXoC6pUJIvb03sxaHlTU-8sT-pPCnfpUy8LjJeeTALxp4z7AX-pedWv5TKz24UJBjOSYQ4y0mW4IKhOE3ilKFFEVbu4RXeZqkUp9WnYgFIgoWICdhHwN4IuFK7zVLkB42WWIAiYitGAcmShJEizlKwVsHNLUBwTgXgOE4LlgOSpQVLC_W5PbYCFznDwcBzpv4wmCA_GPiBhwb-3EOuNzmdDs9qerkkH_36_PXjux9u9dHfyv0TtceaLMstva3IMoRtTVcP_GDcPXDOnMaw8sK1LYe_8oFh7eyrPZbWzh6tFcGF9T929nJnj3a29Ycsq0fO0rvu9dfEip3WOoKm-qFUfl-KioKLbrO52Wykfys1l7yJN03atOXe-cnF6NwwXnKKcop4EtHcLOqRwIjkKKamXL-KqakYnbYKDdg26iI3FQBBJ6SQ6UQHcqipACrKAnTwggAa0o5BqUwwpfXYxFzUcc5CMyG5O8dwxt3fjpa92A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GWHYQW77%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-4-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_3_title&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e815]:
+                                - generic [ref=f6e816]: "Lenovo Idea Tab Pro Gen 2 with Pen Plus {Smartchoice} 13\" Display, 3.5K Resolution, 144Hz Refresh | 8GB, 256GB | Snapdragon 8s Gen 4 | 10200mAh, 4 JBL Speakers, USB 3.0 with DP-Out, Wi-Fi 7, Luna Grey"
+                                - generic [aria-hidden] [ref=f6e817]: "Lenovo Idea Tab Pro Gen 2 with Pen Plus {Smartchoice} 13\" Display, 3.5K Resolution, 144Hz Refresh | 8GB, 256GB…"
+                            - link "Rated 4.3 out of 5 stars by 346 reviews. Go to review section." [ref=f6e818] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUNuK00AYpi7qWk9LL1aodxV7UZg0h2nSVoLkZDfdkm6Py-7NMJ2ZNME0mc3Edu1FwWcQfAUF77wUwVtfwTfwMQS7Cn5XH3yH_-crk8Pvn779vFN5aKnKtD-ezQJ42pvXSkrjOGRpfI0M9tZwYWurBdrKEdGme6xJLa_X43647acTBU_e-O4w3Yzvq1CXoC6pUJIvb03sxaHlTU-8sT-pPCnfpUy8LjJeeTALxp4z7AX-pedWv5TKz24UJBjOSYQ4y0mW4IKhOE3ilKFFEVbu4RXeZqkUp9WnYgFIgoWICdhHwN4IuFK7zVLkB42WWIAiYitGAcmShJEizlKwVsHNLUBwTgXgOE4LlgOSpQVLC_W5PbYCFznDwcBzpv4wmCA_GPiBhwb-3EOuNzmdDs9qerkkH_36_PXjux9u9dHfyv0TtceaLMstva3IMoRtTVcP_GDcPXDOnMaw8sK1LYe_8oFh7eyrPZbWzh6tFcGF9T929nJnj3a29Ycsq0fO0rvu9dfEip3WOoKm-qFUfl-KioKLbrO52Wykfys1l7yJN03atOXe-cnF6NwwXnKKcop4EtHcLOqRwIjkKKamXL-KqakYnbYKDdg26iI3FQBBJ6SQ6UQHcqipACrKAnTwggAa0o5BqUwwpfXYxFzUcc5CMyG5O8dwxt3fjpa92A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GWHYQW77%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-4-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_3_rating&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc#customerReviews
+                              - generic [ref=f6e819]:
+                                - generic [ref=f6e820]: "4.3"
+                                - generic [ref=f6e821]: 4.3 out of 5 stars.
+                                - generic [ref=f6e823]: "346"
+                            - link "₹49,999.00" [ref=f6e825] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUNuK00AYpi7qWk9LL1aodxV7UZg0h2nSVoLkZDfdkm6Py-7NMJ2ZNME0mc3Edu1FwWcQfAUF77wUwVtfwTfwMQS7Cn5XH3yH_-crk8Pvn779vFN5aKnKtD-ezQJ42pvXSkrjOGRpfI0M9tZwYWurBdrKEdGme6xJLa_X43647acTBU_e-O4w3Yzvq1CXoC6pUJIvb03sxaHlTU-8sT-pPCnfpUy8LjJeeTALxp4z7AX-pedWv5TKz24UJBjOSYQ4y0mW4IKhOE3ilKFFEVbu4RXeZqkUp9WnYgFIgoWICdhHwN4IuFK7zVLkB42WWIAiYitGAcmShJEizlKwVsHNLUBwTgXgOE4LlgOSpQVLC_W5PbYCFznDwcBzpv4wmCA_GPiBhwb-3EOuNzmdDs9qerkkH_36_PXjux9u9dHfyv0TtceaLMstva3IMoRtTVcP_GDcPXDOnMaw8sK1LYe_8oFh7eyrPZbWzh6tFcGF9T929nJnj3a29Ycsq0fO0rvu9dfEip3WOoKm-qFUfl-KioKLbrO52Wykfys1l7yJN03atOXe-cnF6NwwXnKKcop4EtHcLOqRwIjkKKamXL-KqakYnbYKDdg26iI3FQBBJ6SQ6UQHcqipACrKAnTwggAa0o5BqUwwpfXYxFzUcc5CMyG5O8dwxt3fjpa92A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0GWHYQW77%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-4-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_3_price&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e827]:
+                                - generic [ref=f6e828]: ₹49,999.00
+                                - generic [aria-hidden] [ref=f6e829]:
+                                  - text: ₹
+                                  - generic [ref=f6e830]:
+                                    - text: 49,999
+                                    - generic [ref=f6e831]: .
+                                  - text: "00"
+                            - generic [ref=f6e832]: "M.R.P: ₹70,000.00"
+                      - listitem [ref=f6e835]:
+                        - generic [ref=f6e837]:
+                          - link [aria-hidden] [ref=f6e838] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCidN0tOkrQTJzTadks6kl8VsDqfnnDTBNDmTE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL8_dO3n3dqD01VmY-DxcKHZ8Nlo6K0TkOWxtdIZ291B3Z3Hb-zsUVUDk47UtcdDrkX7sbpTMGzN54zTcvgvgo1CWqSCiX58tbMWh2b7nzkBt6s9qR6lzLxush47cHCD1x7OvS9S9epf6lUn90oSDCckwhxlpMswQVDcZrEKUOrIqzdwxu8y1IpTutPxQqQBAsRE3CIgIMRcKVxm6XI81tdsQJFxDaMApIlCSNFnKVgq4KbW4DgnArAcZwWLAckSwuWFupzKzB9B9nTycS1597UnyHPn3i-iybe0kWOOzubT88bWrUin_z6_PXjux9O_dHfysMTjccdWZa7Wk-RZQh7HU098vxgcGSf261p7YVjmTZ_5QHd3FtXB6zNvXWxVQQX5v_YW-u9dbG3zD9kXT-x1-71cLwlZmx3txE01A-V6vtKVBRcDNrtsiylfyu117yNyzZtW_LIsnxtMgpecopyingS0dwompHAiOQopobcvIqpoej9ngp12NObIjcU0AX9kEKmEQ3IYUcFUFFWoI9XBNCQ9nVKZYIpbcYG5qKJcxYaCcmdJYYL7vwGgKe9ug&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBN6LHR%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-5-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_4_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                          - link [ref=f6e840] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCidN0tOkrQTJzTadks6kl8VsDqfnnDTBNDmTE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL8_dO3n3dqD01VmY-DxcKHZ8Nlo6K0TkOWxtdIZ291B3Z3Hb-zsUVUDk47UtcdDrkX7sbpTMGzN54zTcvgvgo1CWqSCiX58tbMWh2b7nzkBt6s9qR6lzLxush47cHCD1x7OvS9S9epf6lUn90oSDCckwhxlpMswQVDcZrEKUOrIqzdwxu8y1IpTutPxQqQBAsRE3CIgIMRcKVxm6XI81tdsQJFxDaMApIlCSNFnKVgq4KbW4DgnArAcZwWLAckSwuWFupzKzB9B9nTycS1597UnyHPn3i-iybe0kWOOzubT88bWrUin_z6_PXjux9O_dHfysMTjccdWZa7Wk-RZQh7HU098vxgcGSf261p7YVjmTZ_5QHd3FtXB6zNvXWxVQQX5v_YW-u9dbG3zD9kXT-x1-71cLwlZmx3txE01A-V6vtKVBRcDNrtsiylfyu117yNyzZtW_LIsnxtMgpecopyingS0dwompHAiOQopobcvIqpoej9ngp12NObIjcU0AX9kEKmEQ3IYUcFUFFWoI9XBNCQ9nVKZYIpbcYG5qKJcxYaCcmdJYYL7vwGgKe9ug&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBN6LHR%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-5-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_4_img&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - img "Lenovo Idea Tab (Smartchoice) | WiFi Only |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey" [ref=f6e843]
+                          - generic [ref=f6e844]:
+                            - link [aria-hidden] [ref=f6e845] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCidN0tOkrQTJzTadks6kl8VsDqfnnDTBNDmTE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL8_dO3n3dqD01VmY-DxcKHZ8Nlo6K0TkOWxtdIZ291B3Z3Hb-zsUVUDk47UtcdDrkX7sbpTMGzN54zTcvgvgo1CWqSCiX58tbMWh2b7nzkBt6s9qR6lzLxush47cHCD1x7OvS9S9epf6lUn90oSDCckwhxlpMswQVDcZrEKUOrIqzdwxu8y1IpTutPxQqQBAsRE3CIgIMRcKVxm6XI81tdsQJFxDaMApIlCSNFnKVgq4KbW4DgnArAcZwWLAckSwuWFupzKzB9B9nTycS1597UnyHPn3i-iybe0kWOOzubT88bWrUin_z6_PXjux9O_dHfysMTjccdWZa7Wk-RZQh7HU098vxgcGSf261p7YVjmTZ_5QHd3FtXB6zNvXWxVQQX5v_YW-u9dbG3zD9kXT-x1-71cLwlZmx3txE01A-V6vtKVBRcDNrtsiylfyu117yNyzZtW_LIsnxtMgpecopyingS0dwompHAiOQopobcvIqpoej9ngp12NObIjcU0AX9kEKmEQ3IYUcFUFFWoI9XBNCQ9nVKZYIpbcYG5qKJcxYaCcmdJYYL7vwGgKe9ug&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBN6LHR%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-5-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_4_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - link "Lenovo Idea Tab (Smartchoice) | WiFi Only |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey" [ref=f6e847] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCidN0tOkrQTJzTadks6kl8VsDqfnnDTBNDmTE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL8_dO3n3dqD01VmY-DxcKHZ8Nlo6K0TkOWxtdIZ291B3Z3Hb-zsUVUDk47UtcdDrkX7sbpTMGzN54zTcvgvgo1CWqSCiX58tbMWh2b7nzkBt6s9qR6lzLxush47cHCD1x7OvS9S9epf6lUn90oSDCckwhxlpMswQVDcZrEKUOrIqzdwxu8y1IpTutPxQqQBAsRE3CIgIMRcKVxm6XI81tdsQJFxDaMApIlCSNFnKVgq4KbW4DgnArAcZwWLAckSwuWFupzKzB9B9nTycS1597UnyHPn3i-iybe0kWOOzubT88bWrUin_z6_PXjux9O_dHfysMTjccdWZa7Wk-RZQh7HU098vxgcGSf261p7YVjmTZ_5QHd3FtXB6zNvXWxVQQX5v_YW-u9dbG3zD9kXT-x1-71cLwlZmx3txE01A-V6vtKVBRcDNrtsiylfyu117yNyzZtW_LIsnxtMgpecopyingS0dwompHAiOQopobcvIqpoej9ngp12NObIjcU0AX9kEKmEQ3IYUcFUFFWoI9XBNCQ9nVKZYIpbcYG5qKJcxYaCcmdJYYL7vwGgKe9ug&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBN6LHR%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-5-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_4_title&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e848]:
+                                - generic [ref=f6e849]: Lenovo Idea Tab (Smartchoice) | WiFi Only |11" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey
+                                - generic [aria-hidden] [ref=f6e850]: Lenovo Idea Tab (Smartchoice) | WiFi Only |11" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Up…
+                            - link "Rated 4 out of 5 stars by 70 reviews. Go to review section." [ref=f6e851] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCidN0tOkrQTJzTadks6kl8VsDqfnnDTBNDmTE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL8_dO3n3dqD01VmY-DxcKHZ8Nlo6K0TkOWxtdIZ291B3Z3Hb-zsUVUDk47UtcdDrkX7sbpTMGzN54zTcvgvgo1CWqSCiX58tbMWh2b7nzkBt6s9qR6lzLxush47cHCD1x7OvS9S9epf6lUn90oSDCckwhxlpMswQVDcZrEKUOrIqzdwxu8y1IpTutPxQqQBAsRE3CIgIMRcKVxm6XI81tdsQJFxDaMApIlCSNFnKVgq4KbW4DgnArAcZwWLAckSwuWFupzKzB9B9nTycS1597UnyHPn3i-iybe0kWOOzubT88bWrUin_z6_PXjux9O_dHfysMTjccdWZa7Wk-RZQh7HU098vxgcGSf261p7YVjmTZ_5QHd3FtXB6zNvXWxVQQX5v_YW-u9dbG3zD9kXT-x1-71cLwlZmx3txE01A-V6vtKVBRcDNrtsiylfyu117yNyzZtW_LIsnxtMgpecopyingS0dwompHAiOQopobcvIqpoej9ngp12NObIjcU0AX9kEKmEQ3IYUcFUFFWoI9XBNCQ9nVKZYIpbcYG5qKJcxYaCcmdJYYL7vwGgKe9ug&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBN6LHR%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-5-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_4_rating&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc#customerReviews
+                              - generic [ref=f6e852]:
+                                - generic [ref=f6e853]: "4"
+                                - generic [ref=f6e854]: 4 out of 5 stars.
+                                - generic [ref=f6e856]: "70"
+                            - link "₹22,999.00" [ref=f6e858] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCidN0tOkrQTJzTadks6kl8VsDqfnnDTBNDmTE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL8_dO3n3dqD01VmY-DxcKHZ8Nlo6K0TkOWxtdIZ291B3Z3Hb-zsUVUDk47UtcdDrkX7sbpTMGzN54zTcvgvgo1CWqSCiX58tbMWh2b7nzkBt6s9qR6lzLxush47cHCD1x7OvS9S9epf6lUn90oSDCckwhxlpMswQVDcZrEKUOrIqzdwxu8y1IpTutPxQqQBAsRE3CIgIMRcKVxm6XI81tdsQJFxDaMApIlCSNFnKVgq4KbW4DgnArAcZwWLAckSwuWFupzKzB9B9nTycS1597UnyHPn3i-iybe0kWOOzubT88bWrUin_z6_PXjux9O_dHfysMTjccdWZa7Wk-RZQh7HU098vxgcGSf261p7YVjmTZ_5QHd3FtXB6zNvXWxVQQX5v_YW-u9dbG3zD9kXT-x1-71cLwlZmx3txE01A-V6vtKVBRcDNrtsiylfyu117yNyzZtW_LIsnxtMgpecopyingS0dwompHAiOQopobcvIqpoej9ngp12NObIjcU0AX9kEKmEQ3IYUcFUFFWoI9XBNCQ9nVKZYIpbcYG5qKJcxYaCcmdJYYL7vwGgKe9ug&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HBBN6LHR%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-5-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_4_price&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e860]:
+                                - generic [ref=f6e861]: ₹22,999.00
+                                - generic [aria-hidden] [ref=f6e862]:
+                                  - text: ₹
+                                  - generic [ref=f6e863]:
+                                    - text: 22,999
+                                    - generic [ref=f6e864]: .
+                                  - text: "00"
+                            - generic [ref=f6e865]: "M.R.P: ₹45,000.00"
+                      - listitem [ref=f6e868]:
+                        - generic [ref=f6e870]:
+                          - link [aria-hidden] [ref=f6e871] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCifN5TRpK0Fys02npNO0ncVsDqfnnDTBND2TE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL8_dO3n3dqDy1VmY_CxSKAZ4OLRkVpnUYsS66Rwd4aLuzstEBbOyIu-6ea1PEGA-5Hu1E2U_Dsje9OsjK8r0JdgrqkQkm-vDWzl8eWNx96oT-rPanepUy8Lja89mARhJ4zGQT-pefWv1Sqz24UJBjOSYw4y8kmxQVDSZYmGUPLIqrdw2u822RSktWfiiUgKRYiIeAQAQcj4ErjNsuQH7Q6YgmKmK0ZBWSTpowUySYDWxXc3AIE51QAjpOsYDkgm6xgWaE-t0MrcJEzGY89Z-5Pghnyg7EfeGjsX3jI9WZn88l5Q69W5JNfn79-fPfDrT_6W3l4ovFYk2W5o3cVWYawq-nqkR-E_SPn3GlNai9c23L4Kx8Y1t6-OmBl7e3pVhFcWP9jb6_29nRvW3_Iqn7irLzrwWhLrMTpbGNoqh8q1feVuCi46LfbZVlK_1Zqr3gbl23atuXhMLR1dzp4ySnKKeJpTHOzaMYCI5KjhJpy8yqhpmL0uio0YNdoitxUgA56EYVMJzqQI00FUFGWoIeXBNCI9gxKZYIpbSYm5qKJcxaZKcndCwwX3P0NgSC9uw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HHRB6DQG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-6-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_5_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                          - link [ref=f6e873] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCifN5TRpK0Fys02npNO0ncVsDqfnnDTBND2TE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL8_dO3n3dqDy1VmY_CxSKAZ4OLRkVpnUYsS66Rwd4aLuzstEBbOyIu-6ea1PEGA-5Hu1E2U_Dsje9OsjK8r0JdgrqkQkm-vDWzl8eWNx96oT-rPanepUy8Lja89mARhJ4zGQT-pefWv1Sqz24UJBjOSYw4y8kmxQVDSZYmGUPLIqrdw2u822RSktWfiiUgKRYiIeAQAQcj4ErjNsuQH7Q6YgmKmK0ZBWSTpowUySYDWxXc3AIE51QAjpOsYDkgm6xgWaE-t0MrcJEzGY89Z-5Pghnyg7EfeGjsX3jI9WZn88l5Q69W5JNfn79-fPfDrT_6W3l4ovFYk2W5o3cVWYawq-nqkR-E_SPn3GlNai9c23L4Kx8Y1t6-OmBl7e3pVhFcWP9jb6_29nRvW3_Iqn7irLzrwWhLrMTpbGNoqh8q1feVuCi46LfbZVlK_1Zqr3gbl23atuXhMLR1dzp4ySnKKeJpTHOzaMYCI5KjhJpy8yqhpmL0uio0YNdoitxUgA56EYVMJzqQI00FUFGWoIeXBNCI9gxKZYIpbSYm5qKJcxaZKcndCwwX3P0NgSC9uw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HHRB6DQG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-6-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_5_img&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - img "Lenovo Idea Tab Pro Gen 2 (Smartchoice) with Pen Plus & Keyboard | 13\" Display, 3.5K Resolution, 144 Hz Refresh |8GB, 256GB| Snapdragon 8s Gen 4, 10200mAh, 4 JBL Speakers |USB 3.0 with DP-Out| WiFi 7" [ref=f6e876]
+                          - generic [ref=f6e877]:
+                            - link [aria-hidden] [ref=f6e878] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCifN5TRpK0Fys02npNO0ncVsDqfnnDTBND2TE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL8_dO3n3dqDy1VmY_CxSKAZ4OLRkVpnUYsS66Rwd4aLuzstEBbOyIu-6ea1PEGA-5Hu1E2U_Dsje9OsjK8r0JdgrqkQkm-vDWzl8eWNx96oT-rPanepUy8Lja89mARhJ4zGQT-pefWv1Sqz24UJBjOSYw4y8kmxQVDSZYmGUPLIqrdw2u822RSktWfiiUgKRYiIeAQAQcj4ErjNsuQH7Q6YgmKmK0ZBWSTpowUySYDWxXc3AIE51QAjpOsYDkgm6xgWaE-t0MrcJEzGY89Z-5Pghnyg7EfeGjsX3jI9WZn88l5Q69W5JNfn79-fPfDrT_6W3l4ovFYk2W5o3cVWYawq-nqkR-E_SPn3GlNai9c23L4Kx8Y1t6-OmBl7e3pVhFcWP9jb6_29nRvW3_Iqn7irLzrwWhLrMTpbGNoqh8q1feVuCi46LfbZVlK_1Zqr3gbl23atuXhMLR1dzp4ySnKKeJpTHOzaMYCI5KjhJpy8yqhpmL0uio0YNdoitxUgA56EYVMJzqQI00FUFGWoIeXBNCI9gxKZYIpbSYm5qKJcxaZKcndCwwX3P0NgSC9uw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HHRB6DQG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-6-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_5_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - link "Lenovo Idea Tab Pro Gen 2 (Smartchoice) with Pen Plus & Keyboard | 13\" Display, 3.5K Resolution, 144 Hz Refresh |8GB, 256GB| Snapdragon 8s Gen 4, 10200mAh, 4 JBL Speakers |USB 3.0 with DP-Out| WiFi 7" [ref=f6e880] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCifN5TRpK0Fys02npNO0ncVsDqfnnDTBND2TE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL8_dO3n3dqDy1VmY_CxSKAZ4OLRkVpnUYsS66Rwd4aLuzstEBbOyIu-6ea1PEGA-5Hu1E2U_Dsje9OsjK8r0JdgrqkQkm-vDWzl8eWNx96oT-rPanepUy8Lja89mARhJ4zGQT-pefWv1Sqz24UJBjOSYw4y8kmxQVDSZYmGUPLIqrdw2u822RSktWfiiUgKRYiIeAQAQcj4ErjNsuQH7Q6YgmKmK0ZBWSTpowUySYDWxXc3AIE51QAjpOsYDkgm6xgWaE-t0MrcJEzGY89Z-5Pghnyg7EfeGjsX3jI9WZn88l5Q69W5JNfn79-fPfDrT_6W3l4ovFYk2W5o3cVWYawq-nqkR-E_SPn3GlNai9c23L4Kx8Y1t6-OmBl7e3pVhFcWP9jb6_29nRvW3_Iqn7irLzrwWhLrMTpbGNoqh8q1feVuCi46LfbZVlK_1Zqr3gbl23atuXhMLR1dzp4ySnKKeJpTHOzaMYCI5KjhJpy8yqhpmL0uio0YNdoitxUgA56EYVMJzqQI00FUFGWoIeXBNCI9gxKZYIpbSYm5qKJcxaZKcndCwwX3P0NgSC9uw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HHRB6DQG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-6-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_5_title&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e881]:
+                                - generic [ref=f6e882]: Lenovo Idea Tab Pro Gen 2 (Smartchoice) with Pen Plus & Keyboard | 13" Display, 3.5K Resolution, 144 Hz Refresh |8GB, 256GB| Snapdragon 8s Gen 4, 10200mAh, 4 JBL Speakers |USB 3.0 with DP-Out| WiFi 7
+                                - generic [aria-hidden] [ref=f6e883]: Lenovo Idea Tab Pro Gen 2 (Smartchoice) with Pen Plus & Keyboard | 13" Display, 3.5K Resolution, 144 Hz Refresh |…
+                            - link "Rated 4.1 out of 5 stars by 16 reviews. Go to review section." [ref=f6e884] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCifN5TRpK0Fys02npNO0ncVsDqfnnDTBND2TE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL8_dO3n3dqDy1VmY_CxSKAZ4OLRkVpnUYsS66Rwd4aLuzstEBbOyIu-6ea1PEGA-5Hu1E2U_Dsje9OsjK8r0JdgrqkQkm-vDWzl8eWNx96oT-rPanepUy8Lja89mARhJ4zGQT-pefWv1Sqz24UJBjOSYw4y8kmxQVDSZYmGUPLIqrdw2u822RSktWfiiUgKRYiIeAQAQcj4ErjNsuQH7Q6YgmKmK0ZBWSTpowUySYDWxXc3AIE51QAjpOsYDkgm6xgWaE-t0MrcJEzGY89Z-5Pghnyg7EfeGjsX3jI9WZn88l5Q69W5JNfn79-fPfDrT_6W3l4ovFYk2W5o3cVWYawq-nqkR-E_SPn3GlNai9c23L4Kx8Y1t6-OmBl7e3pVhFcWP9jb6_29nRvW3_Iqn7irLzrwWhLrMTpbGNoqh8q1feVuCi46LfbZVlK_1Zqr3gbl23atuXhMLR1dzp4ySnKKeJpTHOzaMYCI5KjhJpy8yqhpmL0uio0YNdoitxUgA56EYVMJzqQI00FUFGWoIeXBNCI9gxKZYIpbSYm5qKJcxaZKcndCwwX3P0NgSC9uw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HHRB6DQG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-6-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_5_rating&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc#customerReviews
+                              - generic [ref=f6e885]:
+                                - generic [ref=f6e886]: "4.1"
+                                - generic [ref=f6e887]: 4.1 out of 5 stars.
+                                - generic [ref=f6e889]: "16"
+                            - link "₹54,999.00" [ref=f6e891] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qWG9DFyPUXcUuCifN5TRpK0Fys02npNO0ncVsDqfnnDTBND2TE5uxi4LPIPgKCu5ciuDWV_ANfAzBjoLf6oPv8v98VXL8_dO3n3dqDy1VmY_CxSKAZ4OLRkVpnUYsS66Rwd4aLuzstEBbOyIu-6ea1PEGA-5Hu1E2U_Dsje9OsjK8r0JdgrqkQkm-vDWzl8eWNx96oT-rPanepUy8Lja89mARhJ4zGQT-pefWv1Sqz24UJBjOSYw4y8kmxQVDSZYmGUPLIqrdw2u822RSktWfiiUgKRYiIeAQAQcj4ErjNsuQH7Q6YgmKmK0ZBWSTpowUySYDWxXc3AIE51QAjpOsYDkgm6xgWaE-t0MrcJEzGY89Z-5Pghnyg7EfeGjsX3jI9WZn88l5Q69W5JNfn79-fPfDrT_6W3l4ovFYk2W5o3cVWYawq-nqkR-E_SPn3GlNai9c23L4Kx8Y1t6-OmBl7e3pVhFcWP9jb6_29nRvW3_Iqn7irLzrwWhLrMTpbGNoqh8q1feVuCi46LfbZVlK_1Zqr3gbl23atuXhMLR1dzp4ySnKKeJpTHOzaMYCI5KjhJpy8yqhpmL0uio0YNdoitxUgA56EYVMJzqQI00FUFGWoIeXBNCI9gxKZYIpbSYm5qKJcxaZKcndCwwX3P0NgSC9uw&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0HHRB6DQG%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-6-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_5_price&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e893]:
+                                - generic [ref=f6e894]: ₹54,999.00
+                                - generic [aria-hidden] [ref=f6e895]:
+                                  - text: ₹
+                                  - generic [ref=f6e896]:
+                                    - text: 54,999
+                                    - generic [ref=f6e897]: .
+                                  - text: "00"
+                            - generic [ref=f6e898]: "M.R.P: ₹90,000.00"
+                      - listitem [ref=f6e901]:
+                        - generic [ref=f6e903]:
+                          - link [aria-hidden] [ref=f6e904] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLkaou4pdFG6apLdJWwmSP9t0SjrTtF3M5nJ7700TTJM7ubEZuyj4DIKvoODOpQhufQXfwMcQ7Ch4VgfOz_dxquT4-6dvP-_UHpqqMh_PFgsfng2XjYrSOg1ZGl8jnb3VHdjddfzOxhZROTjtSF13OOReuBungYKDN54zTcvZfRVqEtQkFUry5a3AWh2b7nzkzryg9qR6lzLxush47cHCn7n2dOh7l65T_1KpPrtRkGA4JxHiLCdZgguG4jSJU4ZWRVi7hzd4l6VSnNafihUgCRYiJuAQAQcj4ErjNkuR57e6YgWKiG0YBSRLEkaKOEvBVgU3twDBORWA4zgtWA5IlhYsLdTn1sz0HWRPJxPXnntTP0CeP_F8F028pYscNzibT88bWrUin_z6_PXjux9O_dHfysMTjccdWZa7Wk-RZQh7HU098vzZ4Mg-t1vT2gvHMm3-ygO6ubeuDlibe-tiqwguzP-xt9Z762JvmX_Iun5ir93r4XhLzNjubiNoqB8q1feVqCi4GLTbZVlK_1Zqr3kbl23atuRR19aCuT16ySnKKeJJRHOjaEYCI5KjmBpy8yqmhqL3eyrUYU9vitxQgA76IYVMIxqQw44KoKKsQB-vCKAh7euUygRT2owNzEUT5yw0EpI7SwwX3PkNevC9rg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5C6STCH%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-7-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_6_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                          - link [ref=f6e906] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLkaou4pdFG6apLdJWwmSP9t0SjrTtF3M5nJ7700TTJM7ubEZuyj4DIKvoODOpQhufQXfwMcQ7Ch4VgfOz_dxquT4-6dvP-_UHpqqMh_PFgsfng2XjYrSOg1ZGl8jnb3VHdjddfzOxhZROTjtSF13OOReuBungYKDN54zTcvZfRVqEtQkFUry5a3AWh2b7nzkzryg9qR6lzLxush47cHCn7n2dOh7l65T_1KpPrtRkGA4JxHiLCdZgguG4jSJU4ZWRVi7hzd4l6VSnNafihUgCRYiJuAQAQcj4ErjNkuR57e6YgWKiG0YBSRLEkaKOEvBVgU3twDBORWA4zgtWA5IlhYsLdTn1sz0HWRPJxPXnntTP0CeP_F8F028pYscNzibT88bWrUin_z6_PXjux9O_dHfysMTjccdWZa7Wk-RZQh7HU098vzZ4Mg-t1vT2gvHMm3-ygO6ubeuDlibe-tiqwguzP-xt9Z762JvmX_Iun5ir93r4XhLzNjubiNoqB8q1feVqCi4GLTbZVlK_1Zqr3kbl23atuRR19aCuT16ySnKKeJJRHOjaEYCI5KjmBpy8yqmhqL3eyrUYU9vitxQgA76IYVMIxqQw44KoKKsQB-vCKAh7euUygRT2owNzEUT5yw0EpI7SwwX3PkNevC9rg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5C6STCH%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-7-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_6_img&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - 'img "Lenovo Tab Plus Gen 2 {Smartchoice} with JBL 9-unit Speaker System, Wifi only, 12.1\" 2.5K Display, 800nits Peak Brightness |8GB RAM + 256GB ROM (Expandable upto 2TB), MediaTek Dimensity 7400| 10200mAh" [ref=f6e909]'
+                          - generic [ref=f6e910]:
+                            - link [aria-hidden] [ref=f6e911] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLkaou4pdFG6apLdJWwmSP9t0SjrTtF3M5nJ7700TTJM7ubEZuyj4DIKvoODOpQhufQXfwMcQ7Ch4VgfOz_dxquT4-6dvP-_UHpqqMh_PFgsfng2XjYrSOg1ZGl8jnb3VHdjddfzOxhZROTjtSF13OOReuBungYKDN54zTcvZfRVqEtQkFUry5a3AWh2b7nzkzryg9qR6lzLxush47cHCn7n2dOh7l65T_1KpPrtRkGA4JxHiLCdZgguG4jSJU4ZWRVi7hzd4l6VSnNafihUgCRYiJuAQAQcj4ErjNkuR57e6YgWKiG0YBSRLEkaKOEvBVgU3twDBORWA4zgtWA5IlhYsLdTn1sz0HWRPJxPXnntTP0CeP_F8F028pYscNzibT88bWrUin_z6_PXjux9O_dHfysMTjccdWZa7Wk-RZQh7HU098vzZ4Mg-t1vT2gvHMm3-ygO6ubeuDlibe-tiqwguzP-xt9Z762JvmX_Iun5ir93r4XhLzNjubiNoqB8q1feVqCi4GLTbZVlK_1Zqr3kbl23atuRR19aCuT16ySnKKeJJRHOjaEYCI5KjmBpy8yqmhqL3eyrUYU9vitxQgA76IYVMIxqQw44KoKKsQB-vCKAh7euUygRT2owNzEUT5yw0EpI7SwwX3PkNevC9rg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5C6STCH%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-7-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_6_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - 'link "Lenovo Tab Plus Gen 2 {Smartchoice} with JBL 9-unit Speaker System, Wifi only, 12.1\" 2.5K Display, 800nits Peak Brightness |8GB RAM + 256GB ROM (Expandable upto 2TB), MediaTek Dimensity 7400| 10200mAh" [ref=f6e913] [cursor=pointer]':
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLkaou4pdFG6apLdJWwmSP9t0SjrTtF3M5nJ7700TTJM7ubEZuyj4DIKvoODOpQhufQXfwMcQ7Ch4VgfOz_dxquT4-6dvP-_UHpqqMh_PFgsfng2XjYrSOg1ZGl8jnb3VHdjddfzOxhZROTjtSF13OOReuBungYKDN54zTcvZfRVqEtQkFUry5a3AWh2b7nzkzryg9qR6lzLxush47cHCn7n2dOh7l65T_1KpPrtRkGA4JxHiLCdZgguG4jSJU4ZWRVi7hzd4l6VSnNafihUgCRYiJuAQAQcj4ErjNkuR57e6YgWKiG0YBSRLEkaKOEvBVgU3twDBORWA4zgtWA5IlhYsLdTn1sz0HWRPJxPXnntTP0CeP_F8F028pYscNzibT88bWrUin_z6_PXjux9O_dHfysMTjccdWZa7Wk-RZQh7HU098vzZ4Mg-t1vT2gvHMm3-ygO6ubeuDlibe-tiqwguzP-xt9Z762JvmX_Iun5ir93r4XhLzNjubiNoqB8q1feVqCi4GLTbZVlK_1Zqr3kbl23atuRR19aCuT16ySnKKeJJRHOjaEYCI5KjmBpy8yqmhqL3eyrUYU9vitxQgA76IYVMIxqQw44KoKKsQB-vCKAh7euUygRT2owNzEUT5yw0EpI7SwwX3PkNevC9rg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5C6STCH%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-7-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_6_title&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e914]:
+                                - generic [ref=f6e915]: "Lenovo Tab Plus Gen 2 {Smartchoice} with JBL 9-unit Speaker System, Wifi only, 12.1\" 2.5K Display, 800nits Peak Brightness |8GB RAM + 256GB ROM (Expandable upto 2TB), MediaTek Dimensity 7400| 10200mAh"
+                                - generic [aria-hidden] [ref=f6e916]: "Lenovo Tab Plus Gen 2 {Smartchoice} with JBL 9-unit Speaker System, Wifi only, 12.1\" 2.5K Display, 800nits P…"
+                            - link "Rated 4.5 out of 5 stars by 46 reviews. Go to review section." [ref=f6e917] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLkaou4pdFG6apLdJWwmSP9t0SjrTtF3M5nJ7700TTJM7ubEZuyj4DIKvoODOpQhufQXfwMcQ7Ch4VgfOz_dxquT4-6dvP-_UHpqqMh_PFgsfng2XjYrSOg1ZGl8jnb3VHdjddfzOxhZROTjtSF13OOReuBungYKDN54zTcvZfRVqEtQkFUry5a3AWh2b7nzkzryg9qR6lzLxush47cHCn7n2dOh7l65T_1KpPrtRkGA4JxHiLCdZgguG4jSJU4ZWRVi7hzd4l6VSnNafihUgCRYiJuAQAQcj4ErjNkuR57e6YgWKiG0YBSRLEkaKOEvBVgU3twDBORWA4zgtWA5IlhYsLdTn1sz0HWRPJxPXnntTP0CeP_F8F028pYscNzibT88bWrUin_z6_PXjux9O_dHfysMTjccdWZa7Wk-RZQh7HU098vzZ4Mg-t1vT2gvHMm3-ygO6ubeuDlibe-tiqwguzP-xt9Z762JvmX_Iun5ir93r4XhLzNjubiNoqB8q1feVqCi4GLTbZVlK_1Zqr3kbl23atuRR19aCuT16ySnKKeJJRHOjaEYCI5KjmBpy8yqmhqL3eyrUYU9vitxQgA76IYVMIxqQw44KoKKsQB-vCKAh7euUygRT2owNzEUT5yw0EpI7SwwX3PkNevC9rg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5C6STCH%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-7-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_6_rating&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc#customerReviews
+                              - generic [ref=f6e918]:
+                                - generic [ref=f6e919]: "4.5"
+                                - generic [ref=f6e920]: 4.5 out of 5 stars.
+                                - generic [ref=f6e922]: "46"
+                            - link "₹32,999.00" [ref=f6e924] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUM2K01AYpQ7qWP-GLkaou4pdFG6apLdJWwmSP9t0SjrTtF3M5nJ7700TTJM7ubEZuyj4DIKvoODOpQhufQXfwMcQ7Ch4VgfOz_dxquT4-6dvP-_UHpqqMh_PFgsfng2XjYrSOg1ZGl8jnb3VHdjddfzOxhZROTjtSF13OOReuBungYKDN54zTcvZfRVqEtQkFUry5a3AWh2b7nzkzryg9qR6lzLxush47cHCn7n2dOh7l65T_1KpPrtRkGA4JxHiLCdZgguG4jSJU4ZWRVi7hzd4l6VSnNafihUgCRYiJuAQAQcj4ErjNkuR57e6YgWKiG0YBSRLEkaKOEvBVgU3twDBORWA4zgtWA5IlhYsLdTn1sz0HWRPJxPXnntTP0CeP_F8F028pYscNzibT88bWrUin_z6_PXjux9O_dHfysMTjccdWZa7Wk-RZQh7HU098vzZ4Mg-t1vT2gvHMm3-ygO6ubeuDlibe-tiqwguzP-xt9Z762JvmX_Iun5ir93r4XhLzNjubiNoqB8q1feVqCi4GLTbZVlK_1Zqr3kbl23atuRR19aCuT16ySnKKeJJRHOjaEYCI5KjmBpy8yqmhqL3eyrUYU9vitxQgA76IYVMIxqQw44KoKKsQB-vCKAh7euUygRT2owNzEUT5yw0EpI7SwwX3PkNevC9rg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0H5C6STCH%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-7-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_6_price&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e926]:
+                                - generic [ref=f6e927]: ₹32,999.00
+                                - generic [aria-hidden] [ref=f6e928]:
+                                  - text: ₹
+                                  - generic [ref=f6e929]:
+                                    - text: 32,999
+                                    - generic [ref=f6e930]: .
+                                  - text: "00"
+                            - generic [ref=f6e931]: "M.R.P: ₹63,000.00"
+                      - listitem [ref=f6e934]:
+                        - generic [ref=f6e936]:
+                          - link [aria-hidden] [ref=f6e937] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qTL0NXYxQdxW7KJw2SU-TthIkt3bSKelMell0czg956QJpsmZnNiMXRR8BsFXUHDnUgS3voJv4GMIdhT8Vh98l__nK5Pj75--_bxXeWQo8mzkz-cevBguaiW5cRawJLpBGnur2bCza3vtjSXCon_Wbnac4ZC7wW6UTGU8fePak6TwHyhQbUK1qcCmtLwzNVfHhjM7d3x3Wnlavk-ZeJ2nvPJw7vmONRl67tKxq19K5ee3ChIMZyREnGUkjXHOUJTEUcLQKg8qJ3iDd2nSjJLqM7ECJMZCRAQcIuBgBFyu3WUJcr1GR6xAHrINo4CkccxIHqUJ2Crg9hYgOKMCcBwlOcsASZOcJbnywvQNz0bWZDx2rJk78abI9cau56Cxu3CQ7UwvZpPLmlouSae_Pn_9-O6HXX38t_LwRO1JW5KkjtqVJQnCbltVjlzP7x9Zl1ZjUnlpm4bFBy7QjL15fcDa2JtXW1lwYfyPvbnem1d70_hD1tVTa-3cDEdbYkRWZxtCXflQKr8vhXnORb_VKoqi-W-l1pq3cNGiLVMaWH73fLkYvOIUZRTxOKSZntdDgRHJUER1qX4dUV3Wel0FarCr1UWmy6ALegGFTCUqkIK2AqAsr0APrwigAe1plEoEU1qPdMxFHWcs0GOS2QsM59z-DY0Pvdg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0FCR8HZVF%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-8-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_7_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                          - link [ref=f6e939] [cursor=pointer]:
+                            - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qTL0NXYxQdxW7KJw2SU-TthIkt3bSKelMell0czg956QJpsmZnNiMXRR8BsFXUHDnUgS3voJv4GMIdhT8Vh98l__nK5Pj75--_bxXeWQo8mzkz-cevBguaiW5cRawJLpBGnur2bCza3vtjSXCon_Wbnac4ZC7wW6UTGU8fePak6TwHyhQbUK1qcCmtLwzNVfHhjM7d3x3Wnlavk-ZeJ2nvPJw7vmONRl67tKxq19K5ee3ChIMZyREnGUkjXHOUJTEUcLQKg8qJ3iDd2nSjJLqM7ECJMZCRAQcIuBgBFyu3WUJcr1GR6xAHrINo4CkccxIHqUJ2Crg9hYgOKMCcBwlOcsASZOcJbnywvQNz0bWZDx2rJk78abI9cau56Cxu3CQ7UwvZpPLmlouSae_Pn_9-O6HXX38t_LwRO1JW5KkjtqVJQnCbltVjlzP7x9Zl1ZjUnlpm4bFBy7QjL15fcDa2JtXW1lwYfyPvbnem1d70_hD1tVTa-3cDEdbYkRWZxtCXflQKr8vhXnORb_VKoqi-W-l1pq3cNGiLVMaWH73fLkYvOIUZRTxOKSZntdDgRHJUER1qX4dUV3Wel0FarCr1UWmy6ALegGFTCUqkIK2AqAsr0APrwigAe1plEoEU1qPdMxFHWcs0GOS2QsM59z-DY0Pvdg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0FCR8HZVF%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-8-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_7_img&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - img "Lenovo Yoga Tab Plus Smartchoice AI Tablet with Pen+Keyboard |12.7\" Display, 3K Resolution, 144 Hz|16GB RAM, 256GB ROM| Snapdragon 8 Gen 3|10200 mAh|6 Speakers| USB 3.0 with DP-Out|1Year ADP Free|Teal" [ref=f6e942]
+                          - generic [ref=f6e943]:
+                            - link [aria-hidden] [ref=f6e944] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qTL0NXYxQdxW7KJw2SU-TthIkt3bSKelMell0czg956QJpsmZnNiMXRR8BsFXUHDnUgS3voJv4GMIdhT8Vh98l__nK5Pj75--_bxXeWQo8mzkz-cevBguaiW5cRawJLpBGnur2bCza3vtjSXCon_Wbnac4ZC7wW6UTGU8fePak6TwHyhQbUK1qcCmtLwzNVfHhjM7d3x3Wnlavk-ZeJ2nvPJw7vmONRl67tKxq19K5ee3ChIMZyREnGUkjXHOUJTEUcLQKg8qJ3iDd2nSjJLqM7ECJMZCRAQcIuBgBFyu3WUJcr1GR6xAHrINo4CkccxIHqUJ2Crg9hYgOKMCcBwlOcsASZOcJbnywvQNz0bWZDx2rJk78abI9cau56Cxu3CQ7UwvZpPLmlouSae_Pn_9-O6HXX38t_LwRO1JW5KkjtqVJQnCbltVjlzP7x9Zl1ZjUnlpm4bFBy7QjL15fcDa2JtXW1lwYfyPvbnem1d70_hD1tVTa-3cDEdbYkRWZxtCXflQKr8vhXnORb_VKoqi-W-l1pq3cNGiLVMaWH73fLkYvOIUZRTxOKSZntdDgRHJUER1qX4dUV3Wel0FarCr1UWmy6ALegGFTCUqkIK2AqAsr0APrwigAe1plEoEU1qPdMxFHWcs0GOS2QsM59z-DY0Pvdg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0FCR8HZVF%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-8-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_7_bkgd&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                            - link "Lenovo Yoga Tab Plus Smartchoice AI Tablet with Pen+Keyboard |12.7\" Display, 3K Resolution, 144 Hz|16GB RAM, 256GB ROM| Snapdragon 8 Gen 3|10200 mAh|6 Speakers| USB 3.0 with DP-Out|1Year ADP Free|Teal" [ref=f6e946] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qTL0NXYxQdxW7KJw2SU-TthIkt3bSKelMell0czg956QJpsmZnNiMXRR8BsFXUHDnUgS3voJv4GMIdhT8Vh98l__nK5Pj75--_bxXeWQo8mzkz-cevBguaiW5cRawJLpBGnur2bCza3vtjSXCon_Wbnac4ZC7wW6UTGU8fePak6TwHyhQbUK1qcCmtLwzNVfHhjM7d3x3Wnlavk-ZeJ2nvPJw7vmONRl67tKxq19K5ee3ChIMZyREnGUkjXHOUJTEUcLQKg8qJ3iDd2nSjJLqM7ECJMZCRAQcIuBgBFyu3WUJcr1GR6xAHrINo4CkccxIHqUJ2Crg9hYgOKMCcBwlOcsASZOcJbnywvQNz0bWZDx2rJk78abI9cau56Cxu3CQ7UwvZpPLmlouSae_Pn_9-O6HXX38t_LwRO1JW5KkjtqVJQnCbltVjlzP7x9Zl1ZjUnlpm4bFBy7QjL15fcDa2JtXW1lwYfyPvbnem1d70_hD1tVTa-3cDEdbYkRWZxtCXflQKr8vhXnORb_VKoqi-W-l1pq3cNGiLVMaWH73fLkYvOIUZRTxOKSZntdDgRHJUER1qX4dUV3Wel0FarCr1UWmy6ALegGFTCUqkIK2AqAsr0APrwigAe1plEoEU1qPdMxFHWcs0GOS2QsM59z-DY0Pvdg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0FCR8HZVF%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-8-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_7_title&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e947]:
+                                - generic [ref=f6e948]: Lenovo Yoga Tab Plus Smartchoice AI Tablet with Pen+Keyboard |12.7" Display, 3K Resolution, 144 Hz|16GB RAM, 256GB ROM| Snapdragon 8 Gen 3|10200 mAh|6 Speakers| USB 3.0 with DP-Out|1Year ADP Free|Teal
+                                - generic [aria-hidden] [ref=f6e949]: Lenovo Yoga Tab Plus Smartchoice AI Tablet with Pen+Keyboard |12.7" Display, 3K Resolution, 144 Hz|16GB…
+                            - link "Rated 4.4 out of 5 stars by 97 reviews. Go to review section." [ref=f6e950] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qTL0NXYxQdxW7KJw2SU-TthIkt3bSKelMell0czg956QJpsmZnNiMXRR8BsFXUHDnUgS3voJv4GMIdhT8Vh98l__nK5Pj75--_bxXeWQo8mzkz-cevBguaiW5cRawJLpBGnur2bCza3vtjSXCon_Wbnac4ZC7wW6UTGU8fePak6TwHyhQbUK1qcCmtLwzNVfHhjM7d3x3Wnlavk-ZeJ2nvPJw7vmONRl67tKxq19K5ee3ChIMZyREnGUkjXHOUJTEUcLQKg8qJ3iDd2nSjJLqM7ECJMZCRAQcIuBgBFyu3WUJcr1GR6xAHrINo4CkccxIHqUJ2Crg9hYgOKMCcBwlOcsASZOcJbnywvQNz0bWZDx2rJk78abI9cau56Cxu3CQ7UwvZpPLmlouSae_Pn_9-O6HXX38t_LwRO1JW5KkjtqVJQnCbltVjlzP7x9Zl1ZjUnlpm4bFBy7QjL15fcDa2JtXW1lwYfyPvbnem1d70_hD1tVTa-3cDEdbYkRWZxtCXflQKr8vhXnORb_VKoqi-W-l1pq3cNGiLVMaWH73fLkYvOIUZRTxOKSZntdDgRHJUER1qX4dUV3Wel0FarCr1UWmy6ALegGFTCUqkIK2AqAsr0APrwigAe1plEoEU1qPdMxFHWcs0GOS2QsM59z-DY0Pvdg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0FCR8HZVF%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-8-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_7_rating&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc#customerReviews
+                              - generic [ref=f6e951]:
+                                - generic [ref=f6e952]: "4.4"
+                                - generic [ref=f6e953]: 4.4 out of 5 stars.
+                                - generic [ref=f6e955]: "97"
+                            - link "₹63,055.00" [ref=f6e957] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFVUMuK01AYpg7qTL0NXYxQdxW7KJw2SU-TthIkt3bSKelMell0czg956QJpsmZnNiMXRR8BsFXUHDnUgS3voJv4GMIdhT8Vh98l__nK5Pj75--_bxXeWQo8mzkz-cevBguaiW5cRawJLpBGnur2bCza3vtjSXCon_Wbnac4ZC7wW6UTGU8fePak6TwHyhQbUK1qcCmtLwzNVfHhjM7d3x3Wnlavk-ZeJ2nvPJw7vmONRl67tKxq19K5ee3ChIMZyREnGUkjXHOUJTEUcLQKg8qJ3iDd2nSjJLqM7ECJMZCRAQcIuBgBFyu3WUJcr1GR6xAHrINo4CkccxIHqUJ2Crg9hYgOKMCcBwlOcsASZOcJbnywvQNz0bWZDx2rJk78abI9cau56Cxu3CQ7UwvZpPLmlouSae_Pn_9-O6HXX38t_LwRO1JW5KkjtqVJQnCbltVjlzP7x9Zl1ZjUnlpm4bFBy7QjL15fcDa2JtXW1lwYfyPvbnem1d70_hD1tVTa-3cDEdbYkRWZxtCXflQKr8vhXnORb_VKoqi-W-l1pq3cNGiLVMaWH73fLkYvOIUZRTxOKSZntdDgRHJUER1qX4dUV3Wel0FarCr1UWmy6ALegGFTCUqkIK2AqAsr0APrwigAe1plEoEU1qPdMxFHWcs0GOS2QsM59z-DY0Pvdg&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fgp%2Faw%2Fd%2FB0FCR8HZVF%3Fpd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26qid%3D1798247487%26sr%3D1-8-9fd4e6c6-0f32-411b-9abc-dfd97dd0cadd%26i%3Daps%26aref%3DlcrDVa4UpD&ref_=sbx__sbtcd2_asin_7_price&pd_rd_w=90Uwz&content-id=amzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d%3Aamzn1.sym.1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_p=1183c3aa-8812-4b69-b5a0-47d783e4595d&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=YHVIY&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+                              - generic [ref=f6e959]:
+                                - generic [ref=f6e960]: ₹63,055.00
+                                - generic [aria-hidden] [ref=f6e961]:
+                                  - text: ₹
+                                  - generic [ref=f6e962]:
+                                    - text: 63,055
+                                    - generic [ref=f6e963]: .
+                                  - text: "00"
+                            - generic [ref=f6e964]: "M.R.P: ₹79,000.00"
+            - generic [ref=f6e968]:
+              - heading "More results" [level=2] [ref=f6e972]
+              - generic:
+                - list:
+                  - listitem [ref=f6e973]:
+                    - generic [ref=f6e979]:
+                      - link [aria-hidden] [ref=f6e985] [cursor=pointer]:
+                        - /url: /Redmi-Pad-Support-AI-Enabled-Graphite/dp/B0FBRS76BR/ref=sr_1_4?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-4
+                      - generic [ref=f6e990]:
+                        - link [ref=f6e992] [cursor=pointer]:
+                          - /url: /Redmi-Pad-Support-AI-Enabled-Graphite/dp/B0FBRS76BR/ref=sr_1_4?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-4
+                          - heading "Redmi Pad 2, 11-inch (27.94 CM CM), LCD Display - 2.5K Sharp & Clear, 4GB RAM, 128GB ROM, Wi-Fi, Quad Speakers, Dolby Atmos, Graphite Grey, AI Enabled" [level=2] [ref=f6e993]
+                        - generic [ref=f6e994]:
+                          - generic [ref=f6e995]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=f6e997] [cursor=pointer]:
+                              - generic [ref=f6e999]: 4.2 out of 5 stars
+                            - link "592 ratings" [ref=f6e1001] [cursor=pointer]:
+                              - /url: /Redmi-Pad-Support-AI-Enabled-Graphite/dp/B0FBRS76BR/ref=sr_1_4?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-4#customerReviews
+                              - text: (592)
+                          - generic [ref=f6e1002]: 200+ bought in past month
+                        - generic [ref=f6e1005]:
+                          - generic [ref=f6e1008]:
+                            - generic [ref=f6e1009]: Price, product page
+                            - 'link "₹19,999 M.R.P: ₹27,999 M.R.P: ₹27,999" [ref=f6e1010] [cursor=pointer]':
+                              - /url: /Redmi-Pad-Support-AI-Enabled-Graphite/dp/B0FBRS76BR/ref=sr_1_4?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-4
+                              - generic [ref=f6e1011]:
+                                - generic [ref=f6e1012]: ₹19,999
+                                - generic [aria-hidden] [ref=f6e1013]: ₹19,999
+                              - generic [ref=f6e1014]: "M.R.P: ₹27,999"
+                              - generic [ref=f6e1015]:
+                                - text: "M.R.P:"
+                                - generic [ref=f6e1016]:
+                                  - generic [ref=f6e1017]: ₹27,999
+                                  - text: ₹27,999
+                            - text: (29% off)
+                          - generic [ref=f6e1020]:
+                            - generic [ref=f6e1021]: FREE delivery Tue, 29 Dec
+                            - generic [ref=f6e1023]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=f6e1038] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e1039]
+                            - generic [aria-hidden] [ref=f6e1040]: Add to cart
+                          - group "colours available" [ref=f6e1042]:
+                            - list [ref=f6e1043]:
+                              - listitem [ref=f6e1044]:
+                                - listitem:
+                                  - link "Graphite Grey":
+                                    - /url: /Redmi-Pad-Support-AI-Enabled-Graphite/dp/B0FBRS76BR/ref=cs_sr_dp_1?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-4
+                                    - generic [ref=f6e1045] [cursor=pointer]
+                              - listitem [ref=f6e1047]:
+                                - listitem:
+                                  - link "Sky Blue":
+                                    - /url: /Redmi-Pad-Support-AI-Enabled-Graphite/dp/B0FBRVY484/ref=cs_sr_dp_2?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-4
+                                    - generic [ref=f6e1048] [cursor=pointer]
+                              - listitem [ref=f6e1050]:
+                                - listitem:
+                                  - link "With Pen Graphite Grey":
+                                    - /url: /Redmi-Pad-Support-AI-Enabled-Graphite/dp/B0HD6BNRS4/ref=cs_sr_dp_3?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-4
+                                    - generic [ref=f6e1051] [cursor=pointer]
+                  - listitem [ref=f6e1055]:
+                    - generic [ref=f6e1061]:
+                      - link [aria-hidden] [ref=f6e1067] [cursor=pointer]:
+                        - /url: /Lenovo-Display-Expandable-Speakers-Android/dp/B0FDWFRC48/ref=sr_1_5?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-5
+                      - generic [ref=f6e1072]:
+                        - link [ref=f6e1074] [cursor=pointer]:
+                          - /url: /Lenovo-Display-Expandable-Speakers-Android/dp/B0FDWFRC48/ref=sr_1_5?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-5
+                          - 'heading "Lenovo Tab (Smartchoice) | 10.1 Inch Display| Wi-Fi Only| 4 GB RAM + 64 GB ROM (Expandable up to 1 TB)| Metal Body| Dual Speakers with Dolby Atmos| Android 14| Color: Polar Blue" [level=2] [ref=f6e1075]'
+                        - generic [ref=f6e1076]:
+                          - generic [ref=f6e1077]:
+                            - text: "4.4"
+                            - button "4.4 out of 5 stars, rating details" [ref=f6e1079] [cursor=pointer]:
+                              - generic [ref=f6e1081]: 4.4 out of 5 stars
+                            - link "348 ratings" [ref=f6e1083] [cursor=pointer]:
+                              - /url: /Lenovo-Display-Expandable-Speakers-Android/dp/B0FDWFRC48/ref=sr_1_5?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-5#customerReviews
+                              - text: (348)
+                          - generic [ref=f6e1084]: 500+ bought in past month
+                        - generic [ref=f6e1087]:
+                          - generic [ref=f6e1088]:
+                            - generic [ref=f6e1090]:
+                              - generic [ref=f6e1091]: Price, product page
+                              - 'link "₹15,999 M.R.P: ₹18,000 M.R.P: ₹18,000" [ref=f6e1092] [cursor=pointer]':
+                                - /url: /Lenovo-Display-Expandable-Speakers-Android/dp/B0FDWFRC48/ref=sr_1_5?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-5
+                                - generic [ref=f6e1093]:
+                                  - generic [ref=f6e1094]: ₹15,999
+                                  - generic [aria-hidden] [ref=f6e1095]: ₹15,999
+                                - generic [ref=f6e1096]: "M.R.P: ₹18,000"
+                                - generic [ref=f6e1097]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e1098]:
+                                    - generic [ref=f6e1099]: ₹18,000
+                                    - text: ₹18,000
+                              - text: (11% off)
+                            - generic [ref=f6e1102]:
+                              - generic [ref=f6e1103]: You pay ₹14,999
+                              - text: with coupon
+                          - generic [ref=f6e1104]: FREE delivery Tue, 29 Dec
+                          - generic [ref=f6e1122] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e1123]
+                            - generic [aria-hidden] [ref=f6e1124]: Add to cart
+                  - listitem [ref=f6e1127]:
+                    - generic [ref=f6e1133]:
+                      - link [aria-hidden] [ref=f6e1139] [cursor=pointer]:
+                        - /url: /Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_6_mod_primary_new?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=8-6
+                      - generic [ref=f6e1144]:
+                        - link [ref=f6e1146] [cursor=pointer]:
+                          - /url: /Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_6_mod_primary_new?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=8-6
+                          - heading "Android 16 10 inch Tablets, 20GB RAM 128GB ROM 2TB Expandable, 2.0GHz Quad-core Processor, 2 in 1 Tablet with Stylus Mouse Keyboard Case, 5G WiFi6, BT 5.0, 6000mAh, Widevine L1" [level=2] [ref=f6e1147]
+                        - generic [ref=f6e1148]:
+                          - generic [ref=f6e1149]:
+                            - text: "3.5"
+                            - button "3.5 out of 5 stars, rating details" [ref=f6e1151] [cursor=pointer]:
+                              - generic [ref=f6e1153]: 3.5 out of 5 stars
+                            - link "195 ratings" [ref=f6e1155] [cursor=pointer]:
+                              - /url: /Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_6_mod_primary_new?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=8-6#customerReviews
+                              - text: (195)
+                          - generic [ref=f6e1156]: 100+ bought in past month
+                        - generic [ref=f6e1159]:
+                          - generic [ref=f6e1160]:
+                            - link "One-time purchase" [ref=f6e1162] [cursor=pointer]:
+                              - /url: /Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_6_mod_primary_new?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=8-6
+                            - generic [ref=f6e1164]:
+                              - generic [ref=f6e1165]: Price, product page
+                              - 'link "₹11,469 M.R.P: ₹22,999 M.R.P: ₹22,999" [ref=f6e1166] [cursor=pointer]':
+                                - /url: /Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_6_mod_primary_new?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=8-6
+                                - generic [ref=f6e1167]:
+                                  - generic [ref=f6e1168]: ₹11,469
+                                  - generic [aria-hidden] [ref=f6e1169]: ₹11,469
+                                - generic [ref=f6e1170]: "M.R.P: ₹22,999"
+                                - generic [ref=f6e1171]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e1172]:
+                                    - generic [ref=f6e1173]: ₹22,999
+                                    - text: ₹22,999
+                              - text: (50% off)
+                            - generic [ref=f6e1177]:
+                              - generic [ref=f6e1178]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f6e1179]: Up to 5% back with Amazon Pay ICI...
+                          - generic [ref=f6e1180]: FREE delivery 7 - 9 Jan
+                          - generic [ref=f6e1200] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e1201]
+                            - generic [aria-hidden] [ref=f6e1202]: Add to cart
+                          - generic [ref=f6e1204]:
+                            - separator [aria-hidden] [ref=f6e1205]
+                            - link "Get it faster" [ref=f6e1206] [cursor=pointer]:
+                              - /url: /Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_6_mod_new?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=8-6
+                            - link:
+                              - /url: /Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_6_mod_new?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=8-6
+                            - generic [ref=f6e1207]:
+                              - link:
+                                - /url: /Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_6_mod_new?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=8-6
+                              - generic [ref=f6e1208]:
+                                - link "Price, product page":
+                                  - /url: /Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_6_mod_new?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=8-6
+                                - 'link "₹11,590 M.R.P: ₹43,232.60 M.R.P: ₹43,232.60" [ref=f6e1210] [cursor=pointer]':
+                                  - /url: /Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=sr_1_6_mod_new?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=8-6
+                                  - generic [ref=f6e1211]:
+                                    - generic [ref=f6e1212]: ₹11,590
+                                    - generic [aria-hidden] [ref=f6e1213]: ₹11,590
+                                  - generic [ref=f6e1214]: "M.R.P: ₹43,232.60"
+                                  - generic [ref=f6e1215]:
+                                    - text: "M.R.P:"
+                                    - generic [ref=f6e1216]:
+                                      - generic [ref=f6e1217]: ₹43,232.60
+                                      - text: ₹43,232.60
+                                - text: (73% off)
+                            - generic [ref=f6e1221]:
+                              - generic [ref=f6e1222]: Up to 5% back with Amazon Pay ICICI card
+                              - generic [aria-hidden] [ref=f6e1223]: Up to 5% back with Amazon Pay ICI...
+                            - generic [ref=f6e1224]: FREE delivery 5 - 7 Jan
+                          - group "colours available" [ref=f6e1231]:
+                            - list [ref=f6e1232]:
+                              - listitem [ref=f6e1233]:
+                                - listitem:
+                                  - link "Black":
+                                    - /url: /Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5J6HBJ/ref=cs_sr_dp_1?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=8-6
+                                    - generic [ref=f6e1234] [cursor=pointer]
+                              - listitem [ref=f6e1236]:
+                                - listitem:
+                                  - link "Pink":
+                                    - /url: /Expandable-Octa-core-Processor-Keyboard-Widevine/dp/B0GD5FR4DJ/ref=cs_sr_dp_2?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=8-6
+                                    - generic [ref=f6e1237] [cursor=pointer]
+                  - listitem [ref=f6e1241]:
+                    - generic [ref=f6e1247]:
+                      - link [aria-hidden] [ref=f6e1253] [cursor=pointer]:
+                        - /url: /DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0HS835PT8/ref=sr_1_7?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-7
+                      - generic [ref=f6e1258]:
+                        - link [ref=f6e1260] [cursor=pointer]:
+                          - /url: /DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0HS835PT8/ref=sr_1_7?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-7
+                          - heading "DOMO Slate SL39 4G Tablet PC,10.1-Inch 4GB RAM + 32GB inbuilt Storage, Dual SIM Slot,1TB Expandable, Octa Core, CPU, GPS, Bluetooth (Grey)" [level=2] [ref=f6e1261]
+                        - generic [ref=f6e1263]:
+                          - text: "5.0"
+                          - button "5.0 out of 5 stars, rating details" [ref=f6e1265] [cursor=pointer]:
+                            - generic [ref=f6e1267]: 5.0 out of 5 stars
+                          - link "1 ratings" [ref=f6e1269] [cursor=pointer]:
+                            - /url: /DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0HS835PT8/ref=sr_1_7?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-7#customerReviews
+                            - text: (1)
+                        - generic [ref=f6e1272]:
+                          - generic [ref=f6e1273]:
+                            - link "Limited time deal" [ref=f6e1275] [cursor=pointer]:
+                              - /url: /deals
+                            - generic [ref=f6e1281]:
+                              - generic [ref=f6e1282]: Price, product page
+                              - 'link "₹7,549 M.R.P: ₹24,990 M.R.P: ₹24,990" [ref=f6e1283] [cursor=pointer]':
+                                - /url: /DOMO-SL39-10-1-Inch-Expandable-Bluetooth/dp/B0HS835PT8/ref=sr_1_7?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-7
+                                - generic [ref=f6e1284]:
+                                  - generic [ref=f6e1285]: ₹7,549
+                                  - generic [aria-hidden] [ref=f6e1286]: ₹7,549
+                                - generic [ref=f6e1287]: "M.R.P: ₹24,990"
+                                - generic [ref=f6e1288]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e1289]:
+                                    - generic [ref=f6e1290]: ₹24,990
+                                    - text: ₹24,990
+                              - text: (70% off)
+                          - generic [ref=f6e1293]:
+                            - generic [ref=f6e1294]: FREE delivery Mon, 28 Dec
+                            - generic [ref=f6e1296]: Or fastest delivery Tomorrow, 27 Dec
+                          - generic [ref=f6e1311] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e1312]
+                            - generic [aria-hidden] [ref=f6e1313]: Add to cart
+                  - listitem [ref=f6e1316]:
+                    - generic [ref=f6e1322]:
+                      - link [aria-hidden] [ref=f6e1328] [cursor=pointer]:
+                        - /url: /Samsung-Galaxy-Display-Storage-Tablet/dp/B0FQJNCX67/ref=sr_1_8?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-8
+                      - generic [ref=f6e1333]:
+                        - link [ref=f6e1335] [cursor=pointer]:
+                          - /url: /Samsung-Galaxy-Display-Storage-Tablet/dp/B0FQJNCX67/ref=sr_1_8?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-8
+                          - heading "Samsung Galaxy Tab A11, 22.05 cm (8.7 inch) TFT LCD Display, 4 GB RAM, 64 GB Storage, Wi-Fi + LTE Tablet, Gray" [level=2] [ref=f6e1336]
+                        - generic [ref=f6e1337]:
+                          - generic [ref=f6e1338]:
+                            - text: "4.3"
+                            - button "4.3 out of 5 stars, rating details" [ref=f6e1340] [cursor=pointer]:
+                              - generic [ref=f6e1342]: 4.3 out of 5 stars
+                            - link "122 ratings" [ref=f6e1344] [cursor=pointer]:
+                              - /url: /Samsung-Galaxy-Display-Storage-Tablet/dp/B0FQJNCX67/ref=sr_1_8?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-8#customerReviews
+                              - text: (122)
+                          - generic [ref=f6e1345]: 300+ bought in past month
+                        - generic [ref=f6e1348]:
+                          - generic [ref=f6e1351]:
+                            - generic [ref=f6e1352]: Price, product page
+                            - 'link "₹18,353 M.R.P: ₹34,999 M.R.P: ₹34,999" [ref=f6e1353] [cursor=pointer]':
+                              - /url: /Samsung-Galaxy-Display-Storage-Tablet/dp/B0FQJNCX67/ref=sr_1_8?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-8
+                              - generic [ref=f6e1354]:
+                                - generic [ref=f6e1355]: ₹18,353
+                                - generic [aria-hidden] [ref=f6e1356]: ₹18,353
+                              - generic [ref=f6e1357]: "M.R.P: ₹34,999"
+                              - generic [ref=f6e1358]:
+                                - text: "M.R.P:"
+                                - generic [ref=f6e1359]:
+                                  - generic [ref=f6e1360]: ₹34,999
+                                  - text: ₹34,999
+                            - text: (48% off)
+                          - generic [ref=f6e1363]:
+                            - generic [ref=f6e1364]: FREE delivery Mon, 28 Dec
+                            - generic [ref=f6e1366]: Or fastest delivery Tomorrow, 27 Dec
+                          - generic [ref=f6e1381] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e1382]
+                            - generic [aria-hidden] [ref=f6e1383]: Add to cart
+                          - group "colours available" [ref=f6e1385]:
+                            - list [ref=f6e1386]:
+                              - listitem [ref=f6e1387]:
+                                - listitem:
+                                  - link "Gray":
+                                    - /url: /Samsung-Galaxy-Display-Storage-Tablet/dp/B0FQJNCX67/ref=cs_sr_dp_1?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-8
+                                    - generic [ref=f6e1388] [cursor=pointer]
+                              - listitem [ref=f6e1390]:
+                                - listitem:
+                                  - link "Silver":
+                                    - /url: /Samsung-Galaxy-Display-Storage-Tablet/dp/B0FQJNY5W1/ref=cs_sr_dp_2?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-8
+                                    - generic [ref=f6e1391] [cursor=pointer]
+                  - listitem [ref=f6e1395]:
+                    - generic [ref=f6e1401]:
+                      - link [aria-hidden] [ref=f6e1407] [cursor=pointer]:
+                        - /url: /Redmi-MediaTek-8-7-inc-Display-Speakers/dp/B0DHPPZX7Y/ref=sr_1_9?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-9
+                      - generic [ref=f6e1412]:
+                        - link [ref=f6e1414] [cursor=pointer]:
+                          - /url: /Redmi-MediaTek-8-7-inc-Display-Speakers/dp/B0DHPPZX7Y/ref=sr_1_9?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-9
+                          - heading "Redmi Pad SE 4G | Mediatek Helio G55| 8.7-Inc Display |Wi-Fi 6650mAH Battery | 90Hz Smooth Refresh Rate| 4GB, 128GB | 1340 X 800 Display | 1 Billion Colours | Dolby Atmos | Dual Speakers | Ocean Blue" [level=2] [ref=f6e1415]
+                        - generic [ref=f6e1416]:
+                          - generic [ref=f6e1417]:
+                            - text: "4.2"
+                            - button "4.2 out of 5 stars, rating details" [ref=f6e1419] [cursor=pointer]:
+                              - generic [ref=f6e1421]: 4.2 out of 5 stars
+                            - link "461 ratings" [ref=f6e1423] [cursor=pointer]:
+                              - /url: /Redmi-MediaTek-8-7-inc-Display-Speakers/dp/B0DHPPZX7Y/ref=sr_1_9?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-9#customerReviews
+                              - text: (461)
+                          - generic [ref=f6e1424]: 50+ bought in past month
+                        - generic [ref=f6e1427]:
+                          - generic [ref=f6e1430]:
+                            - generic [ref=f6e1431]: Price, product page
+                            - 'link "₹16,590 M.R.P: ₹16,999 M.R.P: ₹16,999" [ref=f6e1432] [cursor=pointer]':
+                              - /url: /Redmi-MediaTek-8-7-inc-Display-Speakers/dp/B0DHPPZX7Y/ref=sr_1_9?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-9
+                              - generic [ref=f6e1433]:
+                                - generic [ref=f6e1434]: ₹16,590
+                                - generic [aria-hidden] [ref=f6e1435]: ₹16,590
+                              - generic [ref=f6e1436]: "M.R.P: ₹16,999"
+                              - generic [ref=f6e1437]:
+                                - text: "M.R.P:"
+                                - generic [ref=f6e1438]:
+                                  - generic [ref=f6e1439]: ₹16,999
+                                  - text: ₹16,999
+                            - text: (2% off)
+                          - generic [ref=f6e1442]:
+                            - generic [ref=f6e1443]: FREE delivery Mon, 28 Dec
+                            - generic [ref=f6e1445]: Or fastest delivery Today
+                          - generic [ref=f6e1460] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e1461]
+                            - generic [aria-hidden] [ref=f6e1462]: Add to cart
+                          - group "colours available" [ref=f6e1464]:
+                            - list [ref=f6e1465]:
+                              - listitem [ref=f6e1466]:
+                                - listitem:
+                                  - link "Ocean Blue":
+                                    - /url: /Redmi-MediaTek-8-7-inc-Display-Speakers/dp/B0DHPPZX7Y/ref=cs_sr_dp_1?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-9
+                                    - generic [ref=f6e1467] [cursor=pointer]
+                              - listitem [ref=f6e1469]:
+                                - listitem:
+                                  - link "Forest Green":
+                                    - /url: /Redmi-MediaTek-8-7-inc-Display-Speakers/dp/B0DHPQQCK8/ref=cs_sr_dp_2?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-9
+                                    - generic [ref=f6e1470] [cursor=pointer]
+                              - listitem [ref=f6e1472]:
+                                - listitem:
+                                  - link "Urban Grey":
+                                    - /url: /Redmi-MediaTek-8-7-inc-Display-Speakers/dp/B0DHPM9GWB/ref=cs_sr_dp_3?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-9
+                                    - generic [ref=f6e1473] [cursor=pointer]
+                  - listitem [ref=f6e1477]:
+                    - generic [ref=f6e1483]:
+                      - generic [ref=f6e1485]:
+                        - group "Best sellerin Tablets" [ref=f6e1491]:
+                          - generic "Best seller" [ref=f6e1493]
+                        - link [aria-hidden] [ref=f6e1497] [cursor=pointer]:
+                          - /url: /Lenovo-Smartchoice-Expandable-MediaTek-Dimensity/dp/B0HBBGSJ2G/ref=sr_1_10?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-10
+                      - generic [ref=f6e1502]:
+                        - link [ref=f6e1504] [cursor=pointer]:
+                          - /url: /Lenovo-Smartchoice-Expandable-MediaTek-Dimensity/dp/B0HBBGSJ2G/ref=sr_1_10?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-10
+                          - heading "Lenovo Idea Tab (Smartchoice) | WiFi + 5G |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey" [level=2] [ref=f6e1505]
+                        - generic [ref=f6e1506]:
+                          - generic [ref=f6e1507]:
+                            - text: "3.9"
+                            - button "3.9 out of 5 stars, rating details" [ref=f6e1509] [cursor=pointer]:
+                              - generic [ref=f6e1511]: 3.9 out of 5 stars
+                            - link "49 ratings" [ref=f6e1513] [cursor=pointer]:
+                              - /url: /Lenovo-Smartchoice-Expandable-MediaTek-Dimensity/dp/B0HBBGSJ2G/ref=sr_1_10?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-10#customerReviews
+                              - text: (49)
+                          - generic [ref=f6e1514]: 300+ bought in past month
+                        - generic [ref=f6e1517]:
+                          - generic [ref=f6e1518]:
+                            - generic [ref=f6e1520]:
+                              - generic [ref=f6e1521]: Price, product page
+                              - 'link "₹25,999 M.R.P: ₹49,000 M.R.P: ₹49,000" [ref=f6e1522] [cursor=pointer]':
+                                - /url: /Lenovo-Smartchoice-Expandable-MediaTek-Dimensity/dp/B0HBBGSJ2G/ref=sr_1_10?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-10
+                                - generic [ref=f6e1523]:
+                                  - generic [ref=f6e1524]: ₹25,999
+                                  - generic [aria-hidden] [ref=f6e1525]: ₹25,999
+                                - generic [ref=f6e1526]: "M.R.P: ₹49,000"
+                                - generic [ref=f6e1527]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e1528]:
+                                    - generic [ref=f6e1529]: ₹49,000
+                                    - text: ₹49,000
+                              - text: (47% off)
+                            - generic [ref=f6e1533]:
+                              - generic [ref=f6e1534]: Flat INR 500 Off on ALL Banks Cards
+                              - generic [aria-hidden] [ref=f6e1535]: Flat INR 500 Off on ALL Banks Cards
+                          - generic [ref=f6e1538]:
+                            - generic [ref=f6e1539]: FREE delivery Tue, 29 Dec
+                            - generic [ref=f6e1541]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=f6e1556] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e1557]
+                            - generic [aria-hidden] [ref=f6e1558]: Add to cart
+                  - listitem [ref=f6e1561]:
+                    - generic [ref=f6e1567]:
+                      - link [aria-hidden] [ref=f6e1573] [cursor=pointer]:
+                        - /url: /Samsung-Galaxy-Display-Refresh-Storage/dp/B0FNWNZZ1B/ref=sr_1_11?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-11
+                      - generic [ref=f6e1578]:
+                        - link [ref=f6e1580] [cursor=pointer]:
+                          - /url: /Samsung-Galaxy-Display-Refresh-Storage/dp/B0FNWNZZ1B/ref=sr_1_11?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-11
+                          - heading "Samsung Galaxy Tab S10 Lite [Smartchoice], 10.9-inch (27.7 CM), LCD Display, 6GB RAM, 128GB ROM, Wi-Fi, Dual Speakers, S Pen, Gray, AI Enabled" [level=2] [ref=f6e1581]
+                        - generic [ref=f6e1582]:
+                          - generic [ref=f6e1583]:
+                            - text: "4.6"
+                            - button "4.6 out of 5 stars, rating details" [ref=f6e1585] [cursor=pointer]:
+                              - generic [ref=f6e1587]: 4.6 out of 5 stars
+                            - link "798 ratings" [ref=f6e1589] [cursor=pointer]:
+                              - /url: /Samsung-Galaxy-Display-Refresh-Storage/dp/B0FNWNZZ1B/ref=sr_1_11?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-11#customerReviews
+                              - text: (798)
+                          - generic [ref=f6e1590]: 500+ bought in past month
+                        - generic [ref=f6e1593]:
+                          - generic [ref=f6e1594]:
+                            - generic [ref=f6e1596]:
+                              - generic [ref=f6e1597]: Price, product page
+                              - 'link "₹33,999 M.R.P: ₹57,999 M.R.P: ₹57,999" [ref=f6e1598] [cursor=pointer]':
+                                - /url: /Samsung-Galaxy-Display-Refresh-Storage/dp/B0FNWNZZ1B/ref=sr_1_11?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-11
+                                - generic [ref=f6e1599]:
+                                  - generic [ref=f6e1600]: ₹33,999
+                                  - generic [aria-hidden] [ref=f6e1601]: ₹33,999
+                                - generic [ref=f6e1602]: "M.R.P: ₹57,999"
+                                - generic [ref=f6e1603]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e1604]:
+                                    - generic [ref=f6e1605]: ₹57,999
+                                    - text: ₹57,999
+                              - text: (41% off)
+                            - generic [ref=f6e1609]:
+                              - generic [ref=f6e1610]: Save extra with No Cost EMI
+                              - generic [aria-hidden] [ref=f6e1611]: Save extra with No Cost EMI
+                          - generic [ref=f6e1612]: FREE delivery Tue, 29 Dec
+                          - generic [ref=f6e1630] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e1631]
+                            - generic [aria-hidden] [ref=f6e1632]: Add to cart
+                          - group "colours available" [ref=f6e1634]:
+                            - list [ref=f6e1635]:
+                              - listitem [ref=f6e1636]:
+                                - listitem:
+                                  - link "Gray":
+                                    - /url: /Samsung-Galaxy-Display-Refresh-Storage/dp/B0FNWNZZ1B/ref=cs_sr_dp_1?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-11
+                                    - generic [ref=f6e1637] [cursor=pointer]
+                              - listitem [ref=f6e1639]:
+                                - listitem:
+                                  - link "Coralred":
+                                    - /url: /Samsung-Galaxy-Display-Refresh-Storage/dp/B0FNWQD7Y2/ref=cs_sr_dp_2?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-11
+                                    - generic [ref=f6e1640] [cursor=pointer]
+                              - listitem [ref=f6e1642]:
+                                - listitem:
+                                  - link "Silver":
+                                    - /url: /Samsung-Galaxy-Display-Refresh-Storage/dp/B0FNWSP5L3/ref=cs_sr_dp_3?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-11
+                                    - generic [ref=f6e1643] [cursor=pointer]
+            - generic [ref=f6e1654]:
+              - link "Sponsored video; click to navigate to featured product page. Cover for Samsung Galaxy Tab A9 8.7 Inch, Flip Stand Case [SM-X110/X115/X117], Dark Brown (Coffee)" [ref=f6e1658] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTt1OgmAAnbnK6M9xUZuXtHXRJn8hpM217wNCdGGCcuEN-xQEyvALGLoueIieokfowq1H8Lq36BHa0tU6V2fnb4folD7elp875CHguX7bHAwMoaPZVIFrnIxbk5CXrFkUIO5OtRYPbhdhYO7zgkgLIs0LNDvcsuCoBNR-SzV1izwldl0veUxnmDwYGKYqdzVDH6pKRSbONoaTeCgeBw724vFsilLPCaNpGHnOKJ2Qe-gJvcwiOowqRDLKqusste1Fjm5QIlFgy1-r1fvrUqkcbfaq6zp1zLMsK9XqknB5VRcEji_qhtkoyvfyRZe8ViCQ8a1elUAOn9fwQQ57GZfgBPxHDv0c9nIIfohfKcu-utDa2RiEci0LhCZvE_0gTXHSYJj5fE7_nmZczEBW06SObQ-tGxR7k6YPReCnIrKVc-w6seuEzb_IRsLTwI2b6TfCN30V&v=c1&r=https://www.amazon.in/dp/B0GG7KVVZS?aref=gB6Agt6aVD&pd_rd_i=B0GG7KVVZS&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pd_rd_wg=YHVIY&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_w=JelFt&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc
+              - generic [ref=f6e1668]:
+                - link [aria-hidden] [ref=f6e1674] [cursor=pointer]:
+                  - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTt1OgmAAnbnK6M9xUZuXtHXRJn8hpM217wNCdGGCcuEN-xQEyvALGLoueIieokfowq1H8Lq36BHa0tU6V2fnb4folD7elp875CHguX7bHAwMoaPZVIFrnIxbk5CXrFkUIO5OtRYPbhdhYO7zgkgLIs0LNDvcsuCoBNR-SzV1izwldl0veUxnmDwYGKYqdzVDH6pKRSbONoaTeCgeBw724vFsilLPCaNpGHnOKJ2Qe-gJvcwiOowqRDLKqusste1Fjm5QIlFgy1-r1fvrUqkcbfaq6zp1zLMsK9XqknB5VRcEji_qhtkoyvfyRZe8ViCQ8a1elUAOn9fwQQ57GZfgBPxHDv0c9nIIfohfKcu-utDa2RiEci0LhCZvE_0gTXHSYJj5fE7_nmZczEBW06SObQ-tGxR7k6YPReCnIrKVc-w6seuEzb_IRsLTwI2b6TfCN30V&v=c1&r=https://www.amazon.in/Samsung-Galaxy-Flip-SM-X110-Coffee/dp/B0GG7KVVZS/ref=sxin_25_sbv_search_btf?aref=gB6Agt6aVD&content-id=amzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece%3Aamzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece&crid=28JHPOMI3Y72E&cv_ct_cx=Tablet&keywords=Tablet&pd_rd_i=B0GG7KVVZS&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc&pd_rd_w=JelFt&pd_rd_wg=YHVIY&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pf_rd_r=DP3P244KG27BZCH69K0F&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=1-1-bc174091-0cdb-4802-a37c-8b1bf6a53413
+                - generic [ref=f6e1679]:
+                  - generic [ref=f6e1680]:
+                    - generic [ref=f6e1681]: Sponsored
+                    - link [ref=f6e1685] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTt1OgmAAnbnK6M9xUZuXtHXRJn8hpM217wNCdGGCcuEN-xQEyvALGLoueIieokfowq1H8Lq36BHa0tU6V2fnb4folD7elp875CHguX7bHAwMoaPZVIFrnIxbk5CXrFkUIO5OtRYPbhdhYO7zgkgLIs0LNDvcsuCoBNR-SzV1izwldl0veUxnmDwYGKYqdzVDH6pKRSbONoaTeCgeBw724vFsilLPCaNpGHnOKJ2Qe-gJvcwiOowqRDLKqusste1Fjm5QIlFgy1-r1fvrUqkcbfaq6zp1zLMsK9XqknB5VRcEji_qhtkoyvfyRZe8ViCQ8a1elUAOn9fwQQ57GZfgBPxHDv0c9nIIfohfKcu-utDa2RiEci0LhCZvE_0gTXHSYJj5fE7_nmZczEBW06SObQ-tGxR7k6YPReCnIrKVc-w6seuEzb_IRsLTwI2b6TfCN30V&v=c1&r=https://www.amazon.in/Samsung-Galaxy-Flip-SM-X110-Coffee/dp/B0GG7KVVZS/ref=sxin_25_sbv_search_btf?aref=gB6Agt6aVD&content-id=amzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece%3Aamzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece&crid=28JHPOMI3Y72E&cv_ct_cx=Tablet&keywords=Tablet&pd_rd_i=B0GG7KVVZS&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc&pd_rd_w=JelFt&pd_rd_wg=YHVIY&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pf_rd_r=DP3P244KG27BZCH69K0F&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=1-1-bc174091-0cdb-4802-a37c-8b1bf6a53413
+                      - heading "Cover for Samsung Galaxy Tab A9 8.7 Inch, Flip Stand Case [SM-X110/X115/X117], Dark Brown (Coffee)" [level=2] [ref=f6e1686]
+                  - generic [ref=f6e1687]:
+                    - generic [ref=f6e1688]:
+                      - text: "4.1"
+                      - button "4.1 out of 5 stars, rating details" [ref=f6e1690] [cursor=pointer]:
+                        - generic [ref=f6e1692]: 4.1 out of 5 stars
+                      - link "32 ratings" [ref=f6e1694] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTt1OgmAAnbnK6M9xUZuXtHXRJn8hpM217wNCdGGCcuEN-xQEyvALGLoueIieokfowq1H8Lq36BHa0tU6V2fnb4folD7elp875CHguX7bHAwMoaPZVIFrnIxbk5CXrFkUIO5OtRYPbhdhYO7zgkgLIs0LNDvcsuCoBNR-SzV1izwldl0veUxnmDwYGKYqdzVDH6pKRSbONoaTeCgeBw724vFsilLPCaNpGHnOKJ2Qe-gJvcwiOowqRDLKqusste1Fjm5QIlFgy1-r1fvrUqkcbfaq6zp1zLMsK9XqknB5VRcEji_qhtkoyvfyRZe8ViCQ8a1elUAOn9fwQQ57GZfgBPxHDv0c9nIIfohfKcu-utDa2RiEci0LhCZvE_0gTXHSYJj5fE7_nmZczEBW06SObQ-tGxR7k6YPReCnIrKVc-w6seuEzb_IRsLTwI2b6TfCN30V&v=c1&r=https://www.amazon.in/Samsung-Galaxy-Flip-SM-X110-Coffee/dp/B0GG7KVVZS/ref=sxin_25_sbv_search_btf?aref=gB6Agt6aVD&content-id=amzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece%3Aamzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece&crid=28JHPOMI3Y72E&cv_ct_cx=Tablet&keywords=Tablet&pd_rd_i=B0GG7KVVZS&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc&pd_rd_w=JelFt&pd_rd_wg=YHVIY&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pf_rd_r=DP3P244KG27BZCH69K0F&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=1-1-bc174091-0cdb-4802-a37c-8b1bf6a53413#customerReviews
+                        - text: (32)
+                    - generic [ref=f6e1695]: 50+ bought in past month
+                  - generic [ref=f6e1698]:
+                    - generic [ref=f6e1699]:
+                      - link "Limited time deal" [ref=f6e1701] [cursor=pointer]:
+                        - /url: /deals
+                      - generic [ref=f6e1707]:
+                        - generic [ref=f6e1708]: Price, product page
+                        - 'link "₹278 M.R.P: ₹999 M.R.P: ₹999" [ref=f6e1709] [cursor=pointer]':
+                          - /url: https://sponsored-ads.amazon.in/clk?p=eAFVTt1OgmAAnbnK6M9xUZuXtHXRJn8hpM217wNCdGGCcuEN-xQEyvALGLoueIieokfowq1H8Lq36BHa0tU6V2fnb4folD7elp875CHguX7bHAwMoaPZVIFrnIxbk5CXrFkUIO5OtRYPbhdhYO7zgkgLIs0LNDvcsuCoBNR-SzV1izwldl0veUxnmDwYGKYqdzVDH6pKRSbONoaTeCgeBw724vFsilLPCaNpGHnOKJ2Qe-gJvcwiOowqRDLKqusste1Fjm5QIlFgy1-r1fvrUqkcbfaq6zp1zLMsK9XqknB5VRcEji_qhtkoyvfyRZe8ViCQ8a1elUAOn9fwQQ57GZfgBPxHDv0c9nIIfohfKcu-utDa2RiEci0LhCZvE_0gTXHSYJj5fE7_nmZczEBW06SObQ-tGxR7k6YPReCnIrKVc-w6seuEzb_IRsLTwI2b6TfCN30V&v=c1&r=https://www.amazon.in/Samsung-Galaxy-Flip-SM-X110-Coffee/dp/B0GG7KVVZS/ref=sxin_25_sbv_search_btf?aref=gB6Agt6aVD&content-id=amzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece%3Aamzn1.sym.0de98169-95e4-458d-8ca2-b1da70ccdece&crid=28JHPOMI3Y72E&cv_ct_cx=Tablet&keywords=Tablet&pd_rd_i=B0GG7KVVZS&pd_rd_r=47717c0e-a93e-4a09-be04-f68edb3ba1cc&pd_rd_w=JelFt&pd_rd_wg=YHVIY&pf_rd_p=0de98169-95e4-458d-8ca2-b1da70ccdece&pf_rd_r=DP3P244KG27BZCH69K0F&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=1-1-bc174091-0cdb-4802-a37c-8b1bf6a53413
+                          - generic [ref=f6e1710]:
+                            - generic [ref=f6e1711]: ₹278
+                            - generic [aria-hidden] [ref=f6e1712]: ₹278
+                          - generic [ref=f6e1713]: "M.R.P: ₹999"
+                          - generic [ref=f6e1714]:
+                            - text: "M.R.P:"
+                            - generic [ref=f6e1715]:
+                              - generic [ref=f6e1716]: ₹999
+                              - text: ₹999
+                        - text: (72% off)
+                      - generic [ref=f6e1720]:
+                        - generic [ref=f6e1721]: Up to 5% back with Amazon Pay ICICI card
+                        - generic [aria-hidden] [ref=f6e1722]: Up to 5% back with Amazon Pay ICI...
+                    - generic [ref=f6e1725]:
+                      - img "Bazaar" [ref=f6e1728]
+                      - generic [ref=f6e1729]: FREE delivery Wed, 30 Dec
+            - generic [ref=f6e1732]:
+              - heading "More results" [level=2] [ref=f6e1736]
+              - generic:
+                - list:
+                  - listitem [ref=f6e1737]:
+                    - generic [ref=f6e1743]:
+                      - link [aria-hidden] [ref=f6e1749] [cursor=pointer]:
+                        - /url: /Lenovo-Smartchoice-Keyboard-AI-Enabled-Dimensity/dp/B0GP6YWSY2/ref=sr_1_12?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-12
+                      - generic [ref=f6e1754]:
+                        - link [ref=f6e1756] [cursor=pointer]:
+                          - /url: /Lenovo-Smartchoice-Keyboard-AI-Enabled-Dimensity/dp/B0GP6YWSY2/ref=sr_1_12?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-12
+                          - 'heading "Lenovo {Smartchoice} Idea Tab Pro with Pen Plus & Keyboard|12.7\" 3K Display|144 Hz Refresh|12 GB RAM, 256 GB ROM| AI-Enabled| MediaTek Dimensity 8300|4 JBL Speakers|10200 mAh Battery with 45 W Charger" [level=2] [ref=f6e1757]'
+                        - generic [ref=f6e1758]:
+                          - generic [ref=f6e1759]:
+                            - text: "4.5"
+                            - button "4.5 out of 5 stars, rating details" [ref=f6e1761] [cursor=pointer]:
+                              - generic [ref=f6e1763]: 4.5 out of 5 stars
+                            - link "145 ratings" [ref=f6e1765] [cursor=pointer]:
+                              - /url: /Lenovo-Smartchoice-Keyboard-AI-Enabled-Dimensity/dp/B0GP6YWSY2/ref=sr_1_12?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-12#customerReviews
+                              - text: (145)
+                          - generic [ref=f6e1766]: 300+ bought in past month
+                        - generic [ref=f6e1769]:
+                          - generic [ref=f6e1770]:
+                            - generic [ref=f6e1772]:
+                              - generic [ref=f6e1773]: Price, product page
+                              - 'link "₹41,999 M.R.P: ₹48,999 M.R.P: ₹48,999" [ref=f6e1774] [cursor=pointer]':
+                                - /url: /Lenovo-Smartchoice-Keyboard-AI-Enabled-Dimensity/dp/B0GP6YWSY2/ref=sr_1_12?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-12
+                                - generic [ref=f6e1775]:
+                                  - generic [ref=f6e1776]: ₹41,999
+                                  - generic [aria-hidden] [ref=f6e1777]: ₹41,999
+                                - generic [ref=f6e1778]: "M.R.P: ₹48,999"
+                                - generic [ref=f6e1779]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e1780]:
+                                    - generic [ref=f6e1781]: ₹48,999
+                                    - text: ₹48,999
+                              - text: (14% off)
+                            - generic [ref=f6e1785]:
+                              - generic [ref=f6e1786]: Save extra with No Cost EMI
+                              - generic [aria-hidden] [ref=f6e1787]: Save extra with No Cost EMI
+                          - generic [ref=f6e1790]:
+                            - generic [ref=f6e1791]: FREE delivery Mon, 28 Dec
+                            - generic [ref=f6e1793]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=f6e1808] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e1809]
+                            - generic [aria-hidden] [ref=f6e1810]: Add to cart
+                  - listitem [ref=f6e1813]:
+                    - generic [ref=f6e1819]:
+                      - link [aria-hidden] [ref=f6e1825] [cursor=pointer]:
+                        - /url: /Lenovo-Brightness-Expandable-MediaTek-Dimensity/dp/B0G2RXPMMG/ref=sr_1_13?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-13
+                      - generic [ref=f6e1830]:
+                        - link [ref=f6e1832] [cursor=pointer]:
+                          - /url: /Lenovo-Brightness-Expandable-MediaTek-Dimensity/dp/B0G2RXPMMG/ref=sr_1_13?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-13
+                          - heading "Lenovo Idea Tab Plus with Pen|Wifi + 5G|12.1 inches 2.5K Display,800nits Peak Brightness|12GB RAM+256GB ROM(Expandable upto 2TB)|MediaTek Dimensity 6400| 10200mAh|4 Speakers with Dolby Atmos|Luna Grey" [level=2] [ref=f6e1833]
+                        - generic [ref=f6e1834]:
+                          - generic [ref=f6e1835]:
+                            - text: "4.4"
+                            - button "4.4 out of 5 stars, rating details" [ref=f6e1837] [cursor=pointer]:
+                              - generic [ref=f6e1839]: 4.4 out of 5 stars
+                            - link "229 ratings" [ref=f6e1841] [cursor=pointer]:
+                              - /url: /Lenovo-Brightness-Expandable-MediaTek-Dimensity/dp/B0G2RXPMMG/ref=sr_1_13?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-13#customerReviews
+                              - text: (229)
+                          - generic [ref=f6e1842]: 200+ bought in past month
+                        - generic [ref=f6e1845]:
+                          - generic [ref=f6e1846]:
+                            - generic [ref=f6e1848]:
+                              - generic [ref=f6e1849]: Price, product page
+                              - 'link "₹38,699 M.R.P: ₹45,000 M.R.P: ₹45,000" [ref=f6e1850] [cursor=pointer]':
+                                - /url: /Lenovo-Brightness-Expandable-MediaTek-Dimensity/dp/B0G2RXPMMG/ref=sr_1_13?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-13
+                                - generic [ref=f6e1851]:
+                                  - generic [ref=f6e1852]: ₹38,699
+                                  - generic [aria-hidden] [ref=f6e1853]: ₹38,699
+                                - generic [ref=f6e1854]: "M.R.P: ₹45,000"
+                                - generic [ref=f6e1855]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e1856]:
+                                    - generic [ref=f6e1857]: ₹45,000
+                                    - text: ₹45,000
+                              - text: (14% off)
+                            - generic [ref=f6e1861]:
+                              - generic [ref=f6e1862]: Save extra with No Cost EMI
+                              - generic [aria-hidden] [ref=f6e1863]: Save extra with No Cost EMI
+                          - generic [ref=f6e1866]:
+                            - generic [ref=f6e1867]: FREE delivery Mon, 28 Dec
+                            - generic [ref=f6e1869]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=f6e1884] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e1885]
+                            - generic [aria-hidden] [ref=f6e1886]: Add to cart
+                  - listitem [ref=f6e1889]:
+                    - generic [ref=f6e1895]:
+                      - generic [ref=f6e1897]:
+                        - group "Best sellerin Tablets" [ref=f6e1903]:
+                          - generic "Best seller" [ref=f6e1905]
+                        - link [aria-hidden] [ref=f6e1909] [cursor=pointer]:
+                          - /url: /Lenovo-Smartchoice-Resolution-MediaTek-Dimensity/dp/B0FJG3CT42/ref=sr_1_14?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-14
+                      - generic [ref=f6e1914]:
+                        - link [ref=f6e1916] [cursor=pointer]:
+                          - /url: /Lenovo-Smartchoice-Resolution-MediaTek-Dimensity/dp/B0FJG3CT42/ref=sr_1_14?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-14
+                          - heading "Lenovo Idea Tab Smartchoice |11-inch 2.5K Clear Display, 90Hz Refresh Rate, 8GB RAM, 256GB ROM| MediaTek Dimensity 6300| 7040mAh Battery|4 Speakers| USB-C |Wi-Fi |AI-Enabled, Dolby Atmos, Luna Grey" [level=2] [ref=f6e1917]
+                        - generic [ref=f6e1918]:
+                          - generic [ref=f6e1919]:
+                            - text: "4.5"
+                            - button "4.5 out of 5 stars, rating details" [ref=f6e1921] [cursor=pointer]:
+                              - generic [ref=f6e1923]: 4.5 out of 5 stars
+                            - link "470 ratings" [ref=f6e1925] [cursor=pointer]:
+                              - /url: /Lenovo-Smartchoice-Resolution-MediaTek-Dimensity/dp/B0FJG3CT42/ref=sr_1_14?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-14#customerReviews
+                              - text: (470)
+                          - generic [ref=f6e1926]: 50+ bought in past month
+                        - generic [ref=f6e1929]:
+                          - generic [ref=f6e1930]:
+                            - generic [ref=f6e1932]:
+                              - generic [ref=f6e1933]: Price, product page
+                              - 'link "₹29,999 M.R.P: ₹35,000 M.R.P: ₹35,000" [ref=f6e1934] [cursor=pointer]':
+                                - /url: /Lenovo-Smartchoice-Resolution-MediaTek-Dimensity/dp/B0FJG3CT42/ref=sr_1_14?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-14
+                                - generic [ref=f6e1935]:
+                                  - generic [ref=f6e1936]: ₹29,999
+                                  - generic [aria-hidden] [ref=f6e1937]: ₹29,999
+                                - generic [ref=f6e1938]: "M.R.P: ₹35,000"
+                                - generic [ref=f6e1939]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e1940]:
+                                    - generic [ref=f6e1941]: ₹35,000
+                                    - text: ₹35,000
+                              - text: (14% off)
+                            - generic [ref=f6e1944]:
+                              - generic [ref=f6e1945]: You pay ₹28,999
+                              - text: with coupon
+                          - generic [ref=f6e1948]:
+                            - generic [ref=f6e1949]: FREE delivery Mon, 28 Dec
+                            - generic [ref=f6e1951]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=f6e1966] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e1967]
+                            - generic [aria-hidden] [ref=f6e1968]: Add to cart
+                  - listitem [ref=f6e1971]:
+                    - generic [ref=f6e1977]:
+                      - link [aria-hidden] [ref=f6e1983] [cursor=pointer]:
+                        - /url: /Lenovo-Smartchoice-Brightness-Expandable-Dimensity/dp/B0H5C6STCH/ref=sr_1_15?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-15
+                      - generic [ref=f6e1988]:
+                        - link [ref=f6e1990] [cursor=pointer]:
+                          - /url: /Lenovo-Smartchoice-Brightness-Expandable-Dimensity/dp/B0H5C6STCH/ref=sr_1_15?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-15
+                          - 'heading "Lenovo Tab Plus Gen 2 {Smartchoice} with JBL 9-unit Speaker System, Wifi only, 12.1\" 2.5K Display, 800nits Peak Brightness |8GB RAM + 256GB ROM (Expandable upto 2TB), MediaTek Dimensity 7400| 10200mAh" [level=2] [ref=f6e1991]'
+                        - generic [ref=f6e1992]:
+                          - generic [ref=f6e1993]:
+                            - text: "4.5"
+                            - button "4.5 out of 5 stars, rating details" [ref=f6e1995] [cursor=pointer]:
+                              - generic [ref=f6e1997]: 4.5 out of 5 stars
+                            - link "46 ratings" [ref=f6e1999] [cursor=pointer]:
+                              - /url: /Lenovo-Smartchoice-Brightness-Expandable-Dimensity/dp/B0H5C6STCH/ref=sr_1_15?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-15#customerReviews
+                              - text: (46)
+                          - generic [ref=f6e2000]: 400+ bought in past month
+                        - generic [ref=f6e2003]:
+                          - generic [ref=f6e2004]:
+                            - generic [ref=f6e2006]:
+                              - generic [ref=f6e2007]: Price, product page
+                              - 'link "₹32,999 M.R.P: ₹63,000 M.R.P: ₹63,000" [ref=f6e2008] [cursor=pointer]':
+                                - /url: /Lenovo-Smartchoice-Brightness-Expandable-Dimensity/dp/B0H5C6STCH/ref=sr_1_15?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-15
+                                - generic [ref=f6e2009]:
+                                  - generic [ref=f6e2010]: ₹32,999
+                                  - generic [aria-hidden] [ref=f6e2011]: ₹32,999
+                                - generic [ref=f6e2012]: "M.R.P: ₹63,000"
+                                - generic [ref=f6e2013]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e2014]:
+                                    - generic [ref=f6e2015]: ₹63,000
+                                    - text: ₹63,000
+                              - text: (48% off)
+                            - generic [ref=f6e2019]:
+                              - generic [ref=f6e2020]: Flat INR 500 Off on ALL Banks Cards
+                              - generic [aria-hidden] [ref=f6e2021]: Flat INR 500 Off on ALL Banks Cards
+                          - generic [ref=f6e2024]:
+                            - generic [ref=f6e2025]: FREE delivery Mon, 28 Dec
+                            - generic [ref=f6e2027]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=f6e2042] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e2043]
+                            - generic [aria-hidden] [ref=f6e2044]: Add to cart
+                  - listitem [ref=f6e2047]:
+                    - generic [ref=f6e2053]:
+                      - link [aria-hidden] [ref=f6e2059] [cursor=pointer]:
+                        - /url: /Samsung-Dynamic-Display-Storage-Moonstone/dp/B0DHH97DM5/ref=sr_1_16?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-16
+                      - generic [ref=f6e2064]:
+                        - link [ref=f6e2066] [cursor=pointer]:
+                          - /url: /Samsung-Dynamic-Display-Storage-Moonstone/dp/B0DHH97DM5/ref=sr_1_16?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-16
+                          - heading "Samsung Galaxy Tab S10 Plus [Smartchoice], S Pen in-Box, 31.5 cm (12.4 inch) Dynamic AMOLED 2X Display, 12 GB RAM, 256 GB Storage, Wi-Fi Tablet, Moonstone Gray" [level=2] [ref=f6e2067]
+                        - generic [ref=f6e2068]:
+                          - generic [ref=f6e2069]:
+                            - text: "4.6"
+                            - button "4.6 out of 5 stars, rating details" [ref=f6e2071] [cursor=pointer]:
+                              - generic [ref=f6e2073]: 4.6 out of 5 stars
+                            - link "121 ratings" [ref=f6e2075] [cursor=pointer]:
+                              - /url: /Samsung-Dynamic-Display-Storage-Moonstone/dp/B0DHH97DM5/ref=sr_1_16?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-16#customerReviews
+                              - text: (121)
+                          - generic [ref=f6e2076]: 200+ bought in past month
+                        - generic [ref=f6e2079]:
+                          - generic [ref=f6e2080]:
+                            - generic [ref=f6e2082]:
+                              - generic [ref=f6e2083]: Price, product page
+                              - 'link "₹77,999 M.R.P: ₹1,53,999 M.R.P: ₹1,53,999" [ref=f6e2084] [cursor=pointer]':
+                                - /url: /Samsung-Dynamic-Display-Storage-Moonstone/dp/B0DHH97DM5/ref=sr_1_16?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-16
+                                - generic [ref=f6e2085]:
+                                  - generic [ref=f6e2086]: ₹77,999
+                                  - generic [aria-hidden] [ref=f6e2087]: ₹77,999
+                                - generic [ref=f6e2088]: "M.R.P: ₹1,53,999"
+                                - generic [ref=f6e2089]:
+                                  - text: "M.R.P:"
+                                  - generic [ref=f6e2090]:
+                                    - generic [ref=f6e2091]: ₹1,53,999
+                                    - text: ₹1,53,999
+                              - text: (49% off)
+                            - generic [ref=f6e2095]:
+                              - generic [ref=f6e2096]: Save extra with No Cost EMI
+                              - generic [aria-hidden] [ref=f6e2097]: Save extra with No Cost EMI
+                          - generic [ref=f6e2100]:
+                            - generic [ref=f6e2101]: FREE delivery Mon, 28 Dec
+                            - generic [ref=f6e2103]: Or fastest delivery Today 4 pm - 8 pm
+                          - generic [ref=f6e2118] [cursor=pointer]:
+                            - button "Add to cart" [ref=f6e2119]
+                            - generic [aria-hidden] [ref=f6e2120]: Add to cart
+                          - group "colours available" [ref=f6e2122]:
+                            - list [ref=f6e2123]:
+                              - listitem [ref=f6e2124]:
+                                - listitem:
+                                  - link "gray":
+                                    - /url: /Samsung-Dynamic-Display-Storage-Moonstone/dp/B0DHH97DM5/ref=cs_sr_dp_1?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-16
+                                    - generic [ref=f6e2125] [cursor=pointer]
+                              - listitem [ref=f6e2127]:
+                                - listitem:
+                                  - link "silver":
+                                    - /url: /Samsung-Dynamic-Display-Storage-Moonstone/dp/B0DHH6H5DS/ref=cs_sr_dp_2?crid=28JHPOMI3Y72E&dib=eyJ2IjoiMSJ9.Duvoj42W5Sou5UteLyEV78zCKs8YSchI3xt-3YiqtDvb96aHaSlGXOZsoOuWQpcBH1ThnSeC3N8uU6UXzPYmhuSo61W9q4UdDlYjhFvD0xGWrB-wG52SmzmTlWSL3JdB984PkfEaojkxD7Dxc8RyE4uR9ikGJ5Gv3yUp5cEQ6EU6YaAMVc-ihOK_D25UGlmjzTGUZinvv8kF4Dl3z5FDjZaUHCy6A9pr_9Rzxu8tXzI.U9WK93eJLZbjYwaNX9fHlD1efRmVJ4vt0umCSRlTTWw&dib_tag=se&keywords=Tablet&qid=1798247486&sprefix=tablet%2Caps%2C251&sr=8-16
+                                    - generic [ref=f6e2128] [cursor=pointer]
+            - generic [ref=f6e2139]:
+              - link "Sponsored video; click to navigate to featured product page. Bigil Tablet Tempered glass Screen Protector Guard for Lenovo Tab 10.1 inch TB311XU" [ref=f6e2143] [cursor=pointer]:
+                - /url: https://sponsored-ads.amazon.in/clk?p=eAFVjstOwlAARINExfrCLjRhiYkLE0rvpVLBEHNvKaUlKVIeiWyalpaW8Ghpb3gt-hV-hCu_QOM3uNSVn2IiqHFWk5mTyVC1xOvj8_sOfYggaClau61yNamTjoHiaea-r3h9t7HkwaqKcwswkMQp0vYhl2e4PAM5hu1uNbGZQGKrKmpykz6jdi07HBLPpw_aqiYKdUmVu2I5pVDnm0IPbSPoubpvBz1vZBBbNz1CvLFukj69Z4yNlTdhBpPUSWjOMms2sybS2_ZEl9V0noqxyYePt6fPl3LqaDP7wxxDlmX5AoA8LFzzHIBxWdWKceFOuKzTN2WMBL8iZ3gU4elaDopwYwZCP0T_FWEnwo0Io2_jpJKCIy4kZdZDA-Fq5nIl2KFaLiF-WMxm5_M58_s9a_lZzEodnsuBinZrBHa_hIY5yC0JcKYXvqUHlj4o_SGbyB-5VlAiXyl9fts&v=c1&r=https://www.amazon.in/dp/B0GV7431FR?aref=Ak324yt1gq&pd_rd_i=B0GV7431FR&pf_rd_p=08151b05-d55c-46d5-8d3d-169dbffb31f2&pd_rd_wg=VufZp&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_w=H7BO6&pd_rd_r=734a0b46-f892-4d5a-aa32-97d40899e0e1
+              - generic [ref=f6e2153]:
+                - link [aria-hidden] [ref=f6e2159] [cursor=pointer]:
+                  - /url: https://sponsored-ads.amazon.in/clk?p=eAFVjstOwlAARINExfrCLjRhiYkLE0rvpVLBEHNvKaUlKVIeiWyalpaW8Ghpb3gt-hV-hCu_QOM3uNSVn2IiqHFWk5mTyVC1xOvj8_sOfYggaClau61yNamTjoHiaea-r3h9t7HkwaqKcwswkMQp0vYhl2e4PAM5hu1uNbGZQGKrKmpykz6jdi07HBLPpw_aqiYKdUmVu2I5pVDnm0IPbSPoubpvBz1vZBBbNz1CvLFukj69Z4yNlTdhBpPUSWjOMms2sybS2_ZEl9V0noqxyYePt6fPl3LqaDP7wxxDlmX5AoA8LFzzHIBxWdWKceFOuKzTN2WMBL8iZ3gU4elaDopwYwZCP0T_FWEnwo0Io2_jpJKCIy4kZdZDA-Fq5nIl2KFaLiF-WMxm5_M58_s9a_lZzEodnsuBinZrBHa_hIY5yC0JcKYXvqUHlj4o_SGbyB-5VlAiXyl9fts&v=c1&r=https://www.amazon.in/Bigil-Tablet-Tempered-Protector-TB311XU/dp/B0GV7431FR/ref=sxbs_sbv_search_btf?aref=Ak324yt1gq&content-id=amzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2%3Aamzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2&crid=28JHPOMI3Y72E&cv_ct_cx=Tablet&keywords=Tablet&pd_rd_i=B0GV7431FR&pd_rd_r=734a0b46-f892-4d5a-aa32-97d40899e0e1&pd_rd_w=H7BO6&pd_rd_wg=VufZp&pf_rd_p=08151b05-d55c-46d5-8d3d-169dbffb31f2&pf_rd_r=DP3P244KG27BZCH69K0F&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=1-1-c6261b0d-51ee-49e4-be21-2fbbc07beaa1
+                - generic [ref=f6e2164]:
+                  - generic [ref=f6e2165]:
+                    - generic [ref=f6e2166]: Sponsored
+                    - link [ref=f6e2170] [cursor=pointer]:
+                      - /url: https://sponsored-ads.amazon.in/clk?p=eAFVjstOwlAARINExfrCLjRhiYkLE0rvpVLBEHNvKaUlKVIeiWyalpaW8Ghpb3gt-hV-hCu_QOM3uNSVn2IiqHFWk5mTyVC1xOvj8_sOfYggaClau61yNamTjoHiaea-r3h9t7HkwaqKcwswkMQp0vYhl2e4PAM5hu1uNbGZQGKrKmpykz6jdi07HBLPpw_aqiYKdUmVu2I5pVDnm0IPbSPoubpvBz1vZBBbNz1CvLFukj69Z4yNlTdhBpPUSWjOMms2sybS2_ZEl9V0noqxyYePt6fPl3LqaDP7wxxDlmX5AoA8LFzzHIBxWdWKceFOuKzTN2WMBL8iZ3gU4elaDopwYwZCP0T_FWEnwo0Io2_jpJKCIy4kZdZDA-Fq5nIl2KFaLiF-WMxm5_M58_s9a_lZzEodnsuBinZrBHa_hIY5yC0JcKYXvqUHlj4o_SGbyB-5VlAiXyl9fts&v=c1&r=https://www.amazon.in/Bigil-Tablet-Tempered-Protector-TB311XU/dp/B0GV7431FR/ref=sxbs_sbv_search_btf?aref=Ak324yt1gq&content-id=amzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2%3Aamzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2&crid=28JHPOMI3Y72E&cv_ct_cx=Tablet&keywords=Tablet&pd_rd_i=B0GV7431FR&pd_rd_r=734a0b46-f892-4d5a-aa32-97d40899e0e1&pd_rd_w=H7BO6&pd_rd_wg=VufZp&pf_rd_p=08151b05-d55c-46d5-8d3d-169dbffb31f2&pf_rd_r=DP3P244KG27BZCH69K0F&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=1-1-c6261b0d-51ee-49e4-be21-2fbbc07beaa1
+                      - heading "Bigil Tablet Tempered glass Screen Protector Guard for Lenovo Tab 10.1 inch TB311XU" [level=2] [ref=f6e2171]
+                  - generic [ref=f6e2172]:
+                    - generic [ref=f6e2173]:
+                      - text: "4.1"
+                      - button "4.1 out of 5 stars, rating details" [ref=f6e2175] [cursor=pointer]:
+                        - generic [ref=f6e2177]: 4.1 out of 5 stars
+                      - link "20 ratings" [ref=f6e2179] [cursor=pointer]:
+                        - /url: https://sponsored-ads.amazon.in/clk?p=eAFVjstOwlAARINExfrCLjRhiYkLE0rvpVLBEHNvKaUlKVIeiWyalpaW8Ghpb3gt-hV-hCu_QOM3uNSVn2IiqHFWk5mTyVC1xOvj8_sOfYggaClau61yNamTjoHiaea-r3h9t7HkwaqKcwswkMQp0vYhl2e4PAM5hu1uNbGZQGKrKmpykz6jdi07HBLPpw_aqiYKdUmVu2I5pVDnm0IPbSPoubpvBz1vZBBbNz1CvLFukj69Z4yNlTdhBpPUSWjOMms2sybS2_ZEl9V0noqxyYePt6fPl3LqaDP7wxxDlmX5AoA8LFzzHIBxWdWKceFOuKzTN2WMBL8iZ3gU4elaDopwYwZCP0T_FWEnwo0Io2_jpJKCIy4kZdZDA-Fq5nIl2KFaLiF-WMxm5_M58_s9a_lZzEodnsuBinZrBHa_hIY5yC0JcKYXvqUHlj4o_SGbyB-5VlAiXyl9fts&v=c1&r=https://www.amazon.in/Bigil-Tablet-Tempered-Protector-TB311XU/dp/B0GV7431FR/ref=sxbs_sbv_search_btf?aref=Ak324yt1gq&content-id=amzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2%3Aamzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2&crid=28JHPOMI3Y72E&cv_ct_cx=Tablet&keywords=Tablet&pd_rd_i=B0GV7431FR&pd_rd_r=734a0b46-f892-4d5a-aa32-97d40899e0e1&pd_rd_w=H7BO6&pd_rd_wg=VufZp&pf_rd_p=08151b05-d55c-46d5-8d3d-169dbffb31f2&pf_rd_r=DP3P244KG27BZCH69K0F&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=1-1-c6261b0d-51ee-49e4-be21-2fbbc07beaa1#customerReviews
+                        - text: (20)
+                    - generic [ref=f6e2180]: 50+ bought in past month
+                  - generic [ref=f6e2183]:
+                    - generic [ref=f6e2184]:
+                      - generic [ref=f6e2186]:
+                        - generic [ref=f6e2187]: Price, product page
+                        - 'link "₹249 M.R.P: ₹999 M.R.P: ₹999" [ref=f6e2188] [cursor=pointer]':
+                          - /url: https://sponsored-ads.amazon.in/clk?p=eAFVjstOwlAARINExfrCLjRhiYkLE0rvpVLBEHNvKaUlKVIeiWyalpaW8Ghpb3gt-hV-hCu_QOM3uNSVn2IiqHFWk5mTyVC1xOvj8_sOfYggaClau61yNamTjoHiaea-r3h9t7HkwaqKcwswkMQp0vYhl2e4PAM5hu1uNbGZQGKrKmpykz6jdi07HBLPpw_aqiYKdUmVu2I5pVDnm0IPbSPoubpvBz1vZBBbNz1CvLFukj69Z4yNlTdhBpPUSWjOMms2sybS2_ZEl9V0noqxyYePt6fPl3LqaDP7wxxDlmX5AoA8LFzzHIBxWdWKceFOuKzTN2WMBL8iZ3gU4elaDopwYwZCP0T_FWEnwo0Io2_jpJKCIy4kZdZDA-Fq5nIl2KFaLiF-WMxm5_M58_s9a_lZzEodnsuBinZrBHa_hIY5yC0JcKYXvqUHlj4o_SGbyB-5VlAiXyl9fts&v=c1&r=https://www.amazon.in/Bigil-Tablet-Tempered-Protector-TB311XU/dp/B0GV7431FR/ref=sxbs_sbv_search_btf?aref=Ak324yt1gq&content-id=amzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2%3Aamzn1.sym.08151b05-d55c-46d5-8d3d-169dbffb31f2&crid=28JHPOMI3Y72E&cv_ct_cx=Tablet&keywords=Tablet&pd_rd_i=B0GV7431FR&pd_rd_r=734a0b46-f892-4d5a-aa32-97d40899e0e1&pd_rd_w=H7BO6&pd_rd_wg=VufZp&pf_rd_p=08151b05-d55c-46d5-8d3d-169dbffb31f2&pf_rd_r=DP3P244KG27BZCH69K0F&qid=1798247486&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=tablet%2Caps%2C251&sr=1-1-c6261b0d-51ee-49e4-be21-2fbbc07beaa1
+                          - generic [ref=f6e2189]:
+                            - generic [ref=f6e2190]: ₹249
+                            - generic [aria-hidden] [ref=f6e2191]: ₹249
+                          - generic [ref=f6e2192]: "M.R.P: ₹999"
+                          - generic [ref=f6e2193]:
+                            - text: "M.R.P:"
+                            - generic [ref=f6e2194]:
+                              - generic [ref=f6e2195]: ₹999
+                              - text: ₹999
+                        - text: (75% off)
+                      - generic [ref=f6e2199]:
+                        - generic [ref=f6e2200]: Up to 5% back with Amazon Pay ICICI card
+                        - generic [aria-hidden] [ref=f6e2201]: Up to 5% back with Amazon Pay ICI...
+                    - generic [ref=f6e2202]: FREE delivery Thu, 31 Dec
+            - generic [ref=f6e2214]:
+              - generic "Related searches in Tablet" [ref=f6e2215]:
+                - heading "Related searches" [level=2] [ref=f6e2218]
+              - list [ref=f6e2220]:
+                - generic [ref=f6e2221]:
+                  - listitem [ref=f6e2222]:
+                    - link "ipad" [ref=f6e2224] [cursor=pointer]:
+                      - /url: /s?k=ipad&ref=rsl_sug_0_0&pd_rd_w=j6cwh&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=VufZp&pd_rd_r=734a0b46-f892-4d5a-aa32-97d40899e0e1&qid=1798247486
+                  - listitem [ref=f6e2230]:
+                    - link "tablet samsung" [ref=f6e2232] [cursor=pointer]:
+                      - /url: /s?k=tablet+samsung&ref=rsl_sug_0_3&pd_rd_w=j6cwh&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=VufZp&pd_rd_r=734a0b46-f892-4d5a-aa32-97d40899e0e1&qid=1798247486
+                - generic [ref=f6e2238]:
+                  - listitem [ref=f6e2239]:
+                    - link "tablet with pen" [ref=f6e2241] [cursor=pointer]:
+                      - /url: /s?k=tablet+with+pen&ref=rsl_sug_0_1&pd_rd_w=j6cwh&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=VufZp&pd_rd_r=734a0b46-f892-4d5a-aa32-97d40899e0e1&qid=1798247486
+                  - listitem [ref=f6e2247]:
+                    - link "tablets under 10000" [ref=f6e2249] [cursor=pointer]:
+                      - /url: /s?k=tablets+under+10000&ref=rsl_sug_0_4&pd_rd_w=j6cwh&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=VufZp&pd_rd_r=734a0b46-f892-4d5a-aa32-97d40899e0e1&qid=1798247486
+                - generic [ref=f6e2255]:
+                  - listitem [ref=f6e2256]:
+                    - link "table" [ref=f6e2258] [cursor=pointer]:
+                      - /url: /s?k=table&ref=rsl_sug_0_2&pd_rd_w=j6cwh&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=VufZp&pd_rd_r=734a0b46-f892-4d5a-aa32-97d40899e0e1&qid=1798247486
+                  - listitem [ref=f6e2264]:
+                    - link "laptop" [ref=f6e2266] [cursor=pointer]:
+                      - /url: /s?k=laptop&ref=rsl_sug_0_5&pd_rd_w=j6cwh&content-id=amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01:amzn1.sym.c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_p=c6a4c27a-40f0-4447-9435-8e917ffa1d01&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=VufZp&pd_rd_r=734a0b46-f892-4d5a-aa32-97d40899e0e1&qid=1798247486
+            - navigation "pagination" [ref=f6e2274]:
+              - list [ref=f6e2276]:
+                - listitem [ref=f6e2277]:
+                  - button "Previous" [disabled] [ref=f6e2279]
+                - listitem [ref=f6e2282]:
+                  - button "Page 1" [ref=f6e2284]: "1"
+                - listitem [ref=f6e2285]:
+                  - button "Go to page 2" [ref=f6e2287] [cursor=pointer]: "2"
+                - listitem [ref=f6e2288]:
+                  - button "Go to page 3" [ref=f6e2290] [cursor=pointer]: "3"
+                - listitem [aria-hidden] [ref=f6e2291]:
+                  - img [aria-hidden] [ref=f6e2294]: ...
+                - listitem [ref=f6e2296]:
+                  - button "20" [disabled] [ref=f6e2298]
+                - listitem [ref=f6e2299]:
+                  - button "Go to next page, page 2" [ref=f6e2301] [cursor=pointer]: Next
+            - generic [ref=f6e2307]:
+              - separator [aria-hidden] [ref=f6e2308]
+              - generic [ref=f6e2309]:
+                - heading "Brands related to your search" [ref=f6e2310]
+                - button "Leave feedback on Sponsored ad" [ref=f6e2315] [cursor=pointer]: Sponsored
+                - generic [ref=f6e2319]:
+                  - generic [ref=f6e2321]:
+                    - generic:
+                      - generic:
+                        - link [aria-hidden]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgoiyKlGUksqiYZPwT_xRZyOM4adyQpHaSStlYE3viGBzbnZk4LYvseQDWSKzYAlskeA0egPdAaQEJzuq7uvfo3ntKweG3j19_3K08MkVh7LiTyUA-605re8Lx0YKk8ZV_EemtNKMjJV_125tYPTkqzp3NKytej1QrkYtirS88ZxK5D0RZachKQ5QbcLbvofmhaY9PbbfnVZ6U7oWEveZZXnk4Gbi2NewOejO7XX27Vzrcdfw5X1Tu4xV-k6WNOK0-XTIMKAmy1YqkIeZxlgJGaBEHBDCCabAEc76o3SGp3xsci6t1wmMwpzgNQUAJ5nFBwO-NIMA0ZCDHccoJBUGWcpJysfwSWb408vp-2_bOxsNRTSvtwfL3n-8-ffncrpb_uHeHSDlLao8lCGFL0QQIZVmTFPGgN3BPDqyRdTysPG8j08o7PaCaW3R5q8jcovNCYDkz_9UWRVt0vkXmDUTVshXZV12nCMzYahVL2RA_7Jfe7y85z9lJs7nZbBp_k2kynlHCmjmOSBNJmq2pSAOqrotAbkMRaB1BAaLakUWkK52WqL24MfiULAwP-SaUJaEFBWF61uujmaBKfc8EJpQUBbY0qTt29KE787wRnNXz0KehnyfLkBq8vmTYD6gfhwasJ7mPWZwyA8FThAZK_9R9doPjqezIt9jtK5a4m7xcE3ptjPE8IXxXsyTjxv_p1lmY-zj0I5qtc0OCUJAEXdNFQdAluR4bOGd1vPuhqy6y6wvNmTq_ACaD24A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB38E87B8-7992-4D02-8F16-27F42B96F528%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A03660583GTJ9ORZSSP0Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBN6LHR%2CB0HBBTV4J4%2CB0HBBGL6C2%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300131989211934%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                        - link [ref=f6e2322] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgoiyKlGUksqiYZPwT_xRZyOM4adyQpHaSStlYE3viGBzbnZk4LYvseQDWSKzYAlskeA0egPdAaQEJzuq7uvfo3ntKweG3j19_3K08MkVh7LiTyUA-605re8Lx0YKk8ZV_EemtNKMjJV_125tYPTkqzp3NKytej1QrkYtirS88ZxK5D0RZachKQ5QbcLbvofmhaY9PbbfnVZ6U7oWEveZZXnk4Gbi2NewOejO7XX27Vzrcdfw5X1Tu4xV-k6WNOK0-XTIMKAmy1YqkIeZxlgJGaBEHBDCCabAEc76o3SGp3xsci6t1wmMwpzgNQUAJ5nFBwO-NIMA0ZCDHccoJBUGWcpJysfwSWb408vp-2_bOxsNRTSvtwfL3n-8-ffncrpb_uHeHSDlLao8lCGFL0QQIZVmTFPGgN3BPDqyRdTysPG8j08o7PaCaW3R5q8jcovNCYDkz_9UWRVt0vkXmDUTVshXZV12nCMzYahVL2RA_7Jfe7y85z9lJs7nZbBp_k2kynlHCmjmOSBNJmq2pSAOqrotAbkMRaB1BAaLakUWkK52WqL24MfiULAwP-SaUJaEFBWF61uujmaBKfc8EJpQUBbY0qTt29KE787wRnNXz0KehnyfLkBq8vmTYD6gfhwasJ7mPWZwyA8FThAZK_9R9doPjqezIt9jtK5a4m7xcE3ptjPE8IXxXsyTjxv_p1lmY-zj0I5qtc0OCUJAEXdNFQdAluR4bOGd1vPuhqy6y6wvNmTq_ACaD24A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB38E87B8-7992-4D02-8F16-27F42B96F528%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A03660583GTJ9ORZSSP0Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBN6LHR%2CB0HBBTV4J4%2CB0HBBGL6C2%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300131989211934%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                          - img "Lenovo Tablets" [ref=f6e2323]
+                        - generic [ref=f6e2325]:
+                          - generic [ref=f6e2326]:
+                            - link [aria-hidden] [ref=f6e2327] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgoiyKlGUksqiYZPwT_xRZyOM4adyQpHaSStlYE3viGBzbnZk4LYvseQDWSKzYAlskeA0egPdAaQEJzuq7uvfo3ntKweG3j19_3K08MkVh7LiTyUA-605re8Lx0YKk8ZV_EemtNKMjJV_125tYPTkqzp3NKytej1QrkYtirS88ZxK5D0RZachKQ5QbcLbvofmhaY9PbbfnVZ6U7oWEveZZXnk4Gbi2NewOejO7XX27Vzrcdfw5X1Tu4xV-k6WNOK0-XTIMKAmy1YqkIeZxlgJGaBEHBDCCabAEc76o3SGp3xsci6t1wmMwpzgNQUAJ5nFBwO-NIMA0ZCDHccoJBUGWcpJysfwSWb408vp-2_bOxsNRTSvtwfL3n-8-ffncrpb_uHeHSDlLao8lCGFL0QQIZVmTFPGgN3BPDqyRdTysPG8j08o7PaCaW3R5q8jcovNCYDkz_9UWRVt0vkXmDUTVshXZV12nCMzYahVL2RA_7Jfe7y85z9lJs7nZbBp_k2kynlHCmjmOSBNJmq2pSAOqrotAbkMRaB1BAaLakUWkK52WqL24MfiULAwP-SaUJaEFBWF61uujmaBKfc8EJpQUBbY0qTt29KE787wRnNXz0KehnyfLkBq8vmTYD6gfhwasJ7mPWZwyA8FThAZK_9R9doPjqezIt9jtK5a4m7xcE3ptjPE8IXxXsyTjxv_p1lmY-zj0I5qtc0OCUJAEXdNFQdAluR4bOGd1vPuhqy6y6wvNmTq_ACaD24A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB38E87B8-7992-4D02-8F16-27F42B96F528%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A03660583GTJ9ORZSSP0Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBN6LHR%2CB0HBBTV4J4%2CB0HBBGL6C2%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300131989211934%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                            - link [ref=f6e2328] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgoiyKlGUksqiYZPwT_xRZyOM4adyQpHaSStlYE3viGBzbnZk4LYvseQDWSKzYAlskeA0egPdAaQEJzuq7uvfo3ntKweG3j19_3K08MkVh7LiTyUA-605re8Lx0YKk8ZV_EemtNKMjJV_125tYPTkqzp3NKytej1QrkYtirS88ZxK5D0RZachKQ5QbcLbvofmhaY9PbbfnVZ6U7oWEveZZXnk4Gbi2NewOejO7XX27Vzrcdfw5X1Tu4xV-k6WNOK0-XTIMKAmy1YqkIeZxlgJGaBEHBDCCabAEc76o3SGp3xsci6t1wmMwpzgNQUAJ5nFBwO-NIMA0ZCDHccoJBUGWcpJysfwSWb408vp-2_bOxsNRTSvtwfL3n-8-ffncrpb_uHeHSDlLao8lCGFL0QQIZVmTFPGgN3BPDqyRdTysPG8j08o7PaCaW3R5q8jcovNCYDkz_9UWRVt0vkXmDUTVshXZV12nCMzYahVL2RA_7Jfe7y85z9lJs7nZbBp_k2kynlHCmjmOSBNJmq2pSAOqrotAbkMRaB1BAaLakUWkK52WqL24MfiULAwP-SaUJaEFBWF61uujmaBKfc8EJpQUBbY0qTt29KE787wRnNXz0KehnyfLkBq8vmTYD6gfhwasJ7mPWZwyA8FThAZK_9R9doPjqezIt9jtK5a4m7xcE3ptjPE8IXxXsyTjxv_p1lmY-zj0I5qtc0OCUJAEXdNFQdAluR4bOGd1vPuhqy6y6wvNmTq_ACaD24A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB38E87B8-7992-4D02-8F16-27F42B96F528%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A03660583GTJ9ORZSSP0Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBN6LHR%2CB0HBBTV4J4%2CB0HBBGL6C2%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300131989211934%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                              - img "Lenovo Tablets" [ref=f6e2330]
+                          - generic [ref=f6e2331]:
+                            - link [aria-hidden] [ref=f6e2332] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgoiyKlGUksqiYZPwT_xRZyOM4adyQpHaSStlYE3viGBzbnZk4LYvseQDWSKzYAlskeA0egPdAaQEJzuq7uvfo3ntKweG3j19_3K08MkVh7LiTyUA-605re8Lx0YKk8ZV_EemtNKMjJV_125tYPTkqzp3NKytej1QrkYtirS88ZxK5D0RZachKQ5QbcLbvofmhaY9PbbfnVZ6U7oWEveZZXnk4Gbi2NewOejO7XX27Vzrcdfw5X1Tu4xV-k6WNOK0-XTIMKAmy1YqkIeZxlgJGaBEHBDCCabAEc76o3SGp3xsci6t1wmMwpzgNQUAJ5nFBwO-NIMA0ZCDHccoJBUGWcpJysfwSWb408vp-2_bOxsNRTSvtwfL3n-8-ffncrpb_uHeHSDlLao8lCGFL0QQIZVmTFPGgN3BPDqyRdTysPG8j08o7PaCaW3R5q8jcovNCYDkz_9UWRVt0vkXmDUTVshXZV12nCMzYahVL2RA_7Jfe7y85z9lJs7nZbBp_k2kynlHCmjmOSBNJmq2pSAOqrotAbkMRaB1BAaLakUWkK52WqL24MfiULAwP-SaUJaEFBWF61uujmaBKfc8EJpQUBbY0qTt29KE787wRnNXz0KehnyfLkBq8vmTYD6gfhwasJ7mPWZwyA8FThAZK_9R9doPjqezIt9jtK5a4m7xcE3ptjPE8IXxXsyTjxv_p1lmY-zj0I5qtc0OCUJAEXdNFQdAluR4bOGd1vPuhqy6y6wvNmTq_ACaD24A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB38E87B8-7992-4D02-8F16-27F42B96F528%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A03660583GTJ9ORZSSP0Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBN6LHR%2CB0HBBTV4J4%2CB0HBBGL6C2%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300131989211934%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                            - link "The Ultimate Entertainment Tablet" [ref=f6e2333] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkM1u00AUhdVWQAkgoiyKlGUksqiYZPwT_xRZyOM4adyQpHaSStlYE3viGBzbnZk4LYvseQDWSKzYAlskeA0egPdAaQEJzuq7uvfo3ntKweG3j19_3K08MkVh7LiTyUA-605re8Lx0YKk8ZV_EemtNKMjJV_125tYPTkqzp3NKytej1QrkYtirS88ZxK5D0RZachKQ5QbcLbvofmhaY9PbbfnVZ6U7oWEveZZXnk4Gbi2NewOejO7XX27Vzrcdfw5X1Tu4xV-k6WNOK0-XTIMKAmy1YqkIeZxlgJGaBEHBDCCabAEc76o3SGp3xsci6t1wmMwpzgNQUAJ5nFBwO-NIMA0ZCDHccoJBUGWcpJysfwSWb408vp-2_bOxsNRTSvtwfL3n-8-ffncrpb_uHeHSDlLao8lCGFL0QQIZVmTFPGgN3BPDqyRdTysPG8j08o7PaCaW3R5q8jcovNCYDkz_9UWRVt0vkXmDUTVshXZV12nCMzYahVL2RA_7Jfe7y85z9lJs7nZbBp_k2kynlHCmjmOSBNJmq2pSAOqrotAbkMRaB1BAaLakUWkK52WqL24MfiULAwP-SaUJaEFBWF61uujmaBKfc8EJpQUBbY0qTt29KE787wRnNXz0KehnyfLkBq8vmTYD6gfhwasJ7mPWZwyA8FThAZK_9R9doPjqezIt9jtK5a4m7xcE3ptjPE8IXxXsyTjxv_p1lmY-zj0I5qtc0OCUJAEXdNFQdAluR4bOGd1vPuhqy6y6wvNmTq_ACaD24A&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2FB38E87B8-7992-4D02-8F16-27F42B96F528%3Fstore_ref%3DSB_A04315011VKILBZ173LSA-A03660583GTJ9ORZSSP0Z%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0HBBN6LHR%2CB0HBBTV4J4%2CB0HBBGL6C2%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300131989211934%26i%3Daps%26aref%3DG7foyW8JVJ&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                              - generic [ref=f6e2335]:
+                                - generic [ref=f6e2336]: The Ultimate Entertainment Tablet
+                                - generic [aria-hidden] [ref=f6e2337]: The Ultimate Entertainment Tablet
+                  - generic [ref=f6e2339]:
+                    - generic:
+                      - generic:
+                        - link [aria-hidden]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkL1v00AYxtVWQAkgogxFyhiJDBWXnM-O4xRZ6M52vtombj5olcW62BfHIjm7d9ekZcjOjsQEM38EEjMbK_8HCxtK-ZDgmZ5Xjx69j365cP_zx0_f7hYeYaSNuoPxuGcct16WdrTDgxnjyXVwHjdqPBW-mS1P3HVSPzqY8GsvxFhyvI4u_WWre9HmnbPBA2SYFcOsIKMCJ7tDMt3H3qjtDTrDwpPcvYjJVyrNCg_HvYHn9Fu9zsRzi292cvvbJJiqWeE-XdLXKa8kvPh0LikQLEyXS8YjqpKUA8nEKgkZkIyKcA6mala6w3jQ6R2i5dVCJWAqKI9AKBhVyYqB3x9BSEUkQUYTrpgAYcoV4wrlT4kT6P7wJHC94fGo75es3I6W__7j6_svH9xi_k97O0TP5KL0WIcQQtOqIcNAlm6ivU5vcLTn-M5hv_DcJdjJmh1Qxxty-Usx3pCzlSYzif_VhsQbcrYh-NbExbwTe9et7irEiVNbzQ0bvdvNvd2dK5XJo2p1vV5X_pKpSpUKJqsZjVnVdDWHOKgJLN1tAAMSCHAD1gFykEuaWlOrm-jFbSEQbGYPSYChYUDLRMgj5wTCl-QUjzWAoW5BQ4caPu-O_HYfQ9xyy1kUiCjIFvNI2Ko8lzQIRZBENiwvsoDKhEubQGLV_R4aTZ4RSI41ve1otW18ecXEjT2i0wVT21suUmX_j7QsoyygURCL9Cqzt3h1ZOgNU7d03SgnNs1kmW6Hq3bvIh3UvNXNT4Jk2Ok&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F6D1CBC2F-83D9-40B0-A907-2C2DBF1F1762%3Fstore_ref%3DSB_A04408622EBWB00VBMAU1-A03804301AWJTPHOA0AGD%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0B87PN2TZ%2CB0BK13HC15%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300032439638334%26i%3Daps%26aref%3DtHNXoR5Evy&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                        - link [ref=f6e2340] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkL1v00AYxtVWQAkgogxFyhiJDBWXnM-O4xRZ6M52vtombj5olcW62BfHIjm7d9ekZcjOjsQEM38EEjMbK_8HCxtK-ZDgmZ5Xjx69j365cP_zx0_f7hYeYaSNuoPxuGcct16WdrTDgxnjyXVwHjdqPBW-mS1P3HVSPzqY8GsvxFhyvI4u_WWre9HmnbPBA2SYFcOsIKMCJ7tDMt3H3qjtDTrDwpPcvYjJVyrNCg_HvYHn9Fu9zsRzi292cvvbJJiqWeE-XdLXKa8kvPh0LikQLEyXS8YjqpKUA8nEKgkZkIyKcA6mala6w3jQ6R2i5dVCJWAqKI9AKBhVyYqB3x9BSEUkQUYTrpgAYcoV4wrlT4kT6P7wJHC94fGo75es3I6W__7j6_svH9xi_k97O0TP5KL0WIcQQtOqIcNAlm6ivU5vcLTn-M5hv_DcJdjJmh1Qxxty-Usx3pCzlSYzif_VhsQbcrYh-NbExbwTe9et7irEiVNbzQ0bvdvNvd2dK5XJo2p1vV5X_pKpSpUKJqsZjVnVdDWHOKgJLN1tAAMSCHAD1gFykEuaWlOrm-jFbSEQbGYPSYChYUDLRMgj5wTCl-QUjzWAoW5BQ4caPu-O_HYfQ9xyy1kUiCjIFvNI2Ko8lzQIRZBENiwvsoDKhEubQGLV_R4aTZ4RSI41ve1otW18ecXEjT2i0wVT21suUmX_j7QsoyygURCL9Cqzt3h1ZOgNU7d03SgnNs1kmW6Hq3bvIh3UvNXNT4Jk2Ok&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F6D1CBC2F-83D9-40B0-A907-2C2DBF1F1762%3Fstore_ref%3DSB_A04408622EBWB00VBMAU1-A03804301AWJTPHOA0AGD%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0B87PN2TZ%2CB0BK13HC15%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300032439638334%26i%3Daps%26aref%3DtHNXoR5Evy&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                          - img "ESR" [ref=f6e2341]
+                        - generic [ref=f6e2343]:
+                          - generic [ref=f6e2344]:
+                            - link [aria-hidden] [ref=f6e2345] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkL1v00AYxtVWQAkgogxFyhiJDBWXnM-O4xRZ6M52vtombj5olcW62BfHIjm7d9ekZcjOjsQEM38EEjMbK_8HCxtK-ZDgmZ5Xjx69j365cP_zx0_f7hYeYaSNuoPxuGcct16WdrTDgxnjyXVwHjdqPBW-mS1P3HVSPzqY8GsvxFhyvI4u_WWre9HmnbPBA2SYFcOsIKMCJ7tDMt3H3qjtDTrDwpPcvYjJVyrNCg_HvYHn9Fu9zsRzi292cvvbJJiqWeE-XdLXKa8kvPh0LikQLEyXS8YjqpKUA8nEKgkZkIyKcA6mala6w3jQ6R2i5dVCJWAqKI9AKBhVyYqB3x9BSEUkQUYTrpgAYcoV4wrlT4kT6P7wJHC94fGo75es3I6W__7j6_svH9xi_k97O0TP5KL0WIcQQtOqIcNAlm6ivU5vcLTn-M5hv_DcJdjJmh1Qxxty-Usx3pCzlSYzif_VhsQbcrYh-NbExbwTe9et7irEiVNbzQ0bvdvNvd2dK5XJo2p1vV5X_pKpSpUKJqsZjVnVdDWHOKgJLN1tAAMSCHAD1gFykEuaWlOrm-jFbSEQbGYPSYChYUDLRMgj5wTCl-QUjzWAoW5BQ4caPu-O_HYfQ9xyy1kUiCjIFvNI2Ko8lzQIRZBENiwvsoDKhEubQGLV_R4aTZ4RSI41ve1otW18ecXEjT2i0wVT21suUmX_j7QsoyygURCL9Cqzt3h1ZOgNU7d03SgnNs1kmW6Hq3bvIh3UvNXNT4Jk2Ok&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F6D1CBC2F-83D9-40B0-A907-2C2DBF1F1762%3Fstore_ref%3DSB_A04408622EBWB00VBMAU1-A03804301AWJTPHOA0AGD%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0B87PN2TZ%2CB0BK13HC15%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300032439638334%26i%3Daps%26aref%3DtHNXoR5Evy&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                            - link [ref=f6e2346] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkL1v00AYxtVWQAkgogxFyhiJDBWXnM-O4xRZ6M52vtombj5olcW62BfHIjm7d9ekZcjOjsQEM38EEjMbK_8HCxtK-ZDgmZ5Xjx69j365cP_zx0_f7hYeYaSNuoPxuGcct16WdrTDgxnjyXVwHjdqPBW-mS1P3HVSPzqY8GsvxFhyvI4u_WWre9HmnbPBA2SYFcOsIKMCJ7tDMt3H3qjtDTrDwpPcvYjJVyrNCg_HvYHn9Fu9zsRzi292cvvbJJiqWeE-XdLXKa8kvPh0LikQLEyXS8YjqpKUA8nEKgkZkIyKcA6mala6w3jQ6R2i5dVCJWAqKI9AKBhVyYqB3x9BSEUkQUYTrpgAYcoV4wrlT4kT6P7wJHC94fGo75es3I6W__7j6_svH9xi_k97O0TP5KL0WIcQQtOqIcNAlm6ivU5vcLTn-M5hv_DcJdjJmh1Qxxty-Usx3pCzlSYzif_VhsQbcrYh-NbExbwTe9et7irEiVNbzQ0bvdvNvd2dK5XJo2p1vV5X_pKpSpUKJqsZjVnVdDWHOKgJLN1tAAMSCHAD1gFykEuaWlOrm-jFbSEQbGYPSYChYUDLRMgj5wTCl-QUjzWAoW5BQ4caPu-O_HYfQ9xyy1kUiCjIFvNI2Ko8lzQIRZBENiwvsoDKhEubQGLV_R4aTZ4RSI41ve1otW18ecXEjT2i0wVT21suUmX_j7QsoyygURCL9Cqzt3h1ZOgNU7d03SgnNs1kmW6Hq3bvIh3UvNXNT4Jk2Ok&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F6D1CBC2F-83D9-40B0-A907-2C2DBF1F1762%3Fstore_ref%3DSB_A04408622EBWB00VBMAU1-A03804301AWJTPHOA0AGD%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0B87PN2TZ%2CB0BK13HC15%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300032439638334%26i%3Daps%26aref%3DtHNXoR5Evy&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                              - img "ESR" [ref=f6e2348]
+                          - generic [ref=f6e2349]:
+                            - link [aria-hidden] [ref=f6e2350] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkL1v00AYxtVWQAkgogxFyhiJDBWXnM-O4xRZ6M52vtombj5olcW62BfHIjm7d9ekZcjOjsQEM38EEjMbK_8HCxtK-ZDgmZ5Xjx69j365cP_zx0_f7hYeYaSNuoPxuGcct16WdrTDgxnjyXVwHjdqPBW-mS1P3HVSPzqY8GsvxFhyvI4u_WWre9HmnbPBA2SYFcOsIKMCJ7tDMt3H3qjtDTrDwpPcvYjJVyrNCg_HvYHn9Fu9zsRzi292cvvbJJiqWeE-XdLXKa8kvPh0LikQLEyXS8YjqpKUA8nEKgkZkIyKcA6mala6w3jQ6R2i5dVCJWAqKI9AKBhVyYqB3x9BSEUkQUYTrpgAYcoV4wrlT4kT6P7wJHC94fGo75es3I6W__7j6_svH9xi_k97O0TP5KL0WIcQQtOqIcNAlm6ivU5vcLTn-M5hv_DcJdjJmh1Qxxty-Usx3pCzlSYzif_VhsQbcrYh-NbExbwTe9et7irEiVNbzQ0bvdvNvd2dK5XJo2p1vV5X_pKpSpUKJqsZjVnVdDWHOKgJLN1tAAMSCHAD1gFykEuaWlOrm-jFbSEQbGYPSYChYUDLRMgj5wTCl-QUjzWAoW5BQ4caPu-O_HYfQ9xyy1kUiCjIFvNI2Ko8lzQIRZBENiwvsoDKhEubQGLV_R4aTZ4RSI41ve1otW18ecXEjT2i0wVT21suUmX_j7QsoyygURCL9Cqzt3h1ZOgNU7d03SgnNs1kmW6Hq3bvIh3UvNXNT4Jk2Ok&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F6D1CBC2F-83D9-40B0-A907-2C2DBF1F1762%3Fstore_ref%3DSB_A04408622EBWB00VBMAU1-A03804301AWJTPHOA0AGD%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0B87PN2TZ%2CB0BK13HC15%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300032439638334%26i%3Daps%26aref%3DtHNXoR5Evy&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                            - link "Level Up Your iPad 10" [ref=f6e2351] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkL1v00AYxtVWQAkgogxFyhiJDBWXnM-O4xRZ6M52vtombj5olcW62BfHIjm7d9ekZcjOjsQEM38EEjMbK_8HCxtK-ZDgmZ5Xjx69j365cP_zx0_f7hYeYaSNuoPxuGcct16WdrTDgxnjyXVwHjdqPBW-mS1P3HVSPzqY8GsvxFhyvI4u_WWre9HmnbPBA2SYFcOsIKMCJ7tDMt3H3qjtDTrDwpPcvYjJVyrNCg_HvYHn9Fu9zsRzi292cvvbJJiqWeE-XdLXKa8kvPh0LikQLEyXS8YjqpKUA8nEKgkZkIyKcA6mala6w3jQ6R2i5dVCJWAqKI9AKBhVyYqB3x9BSEUkQUYTrpgAYcoV4wrlT4kT6P7wJHC94fGo75es3I6W__7j6_svH9xi_k97O0TP5KL0WIcQQtOqIcNAlm6ivU5vcLTn-M5hv_DcJdjJmh1Qxxty-Usx3pCzlSYzif_VhsQbcrYh-NbExbwTe9et7irEiVNbzQ0bvdvNvd2dK5XJo2p1vV5X_pKpSpUKJqsZjVnVdDWHOKgJLN1tAAMSCHAD1gFykEuaWlOrm-jFbSEQbGYPSYChYUDLRMgj5wTCl-QUjzWAoW5BQ4caPu-O_HYfQ9xyy1kUiCjIFvNI2Ko8lzQIRZBENiwvsoDKhEubQGLV_R4aTZ4RSI41ve1otW18ecXEjT2i0wVT21suUmX_j7QsoyygURCL9Cqzt3h1ZOgNU7d03SgnNs1kmW6Hq3bvIh3UvNXNT4Jk2Ok&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F6D1CBC2F-83D9-40B0-A907-2C2DBF1F1762%3Fstore_ref%3DSB_A04408622EBWB00VBMAU1-A03804301AWJTPHOA0AGD%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D0%26lp_asins%3DB0B87PN2TZ%2CB0BK13HC15%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D300032439638334%26i%3Daps%26aref%3DtHNXoR5Evy&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                              - generic [ref=f6e2353]:
+                                - generic [ref=f6e2354]: Level Up Your iPad 10
+                                - generic [aria-hidden] [ref=f6e2355]: Level Up Your iPad 10
+                  - generic [ref=f6e2357]:
+                    - generic:
+                      - generic:
+                        - link [aria-hidden]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtq20AUhkl6S90LxosUvDTUi9CxR6NblCKKJMuObMexJcWJsxFjaSyrtSVlZmInXXhf-hyFPEShi0KfoFD6En2GovQC7b_6Duf8nHP-Urjz6ebj9_uVJwYS_K57cjKQep1xbUvY252RNLkKTmNNTjM6VPJlv7VO1INdrTUElu8NDbctwHPlyHF7k_HIfYQkpSEpDSQ14Pm2Z053DNs_tF3HqzwrPYgIe8OzvPL4ZODa1nFn4Jzbreq7rdJO0QmmfFZ5iJf4bZY2krT6fM4woCTMlkuSRpgnWQoYoaskJIARTMM5mPJZ7R5JA2ewh5aXC56AKcVpBEJKME9WBPzeCEJMIwZynKScUBBmKScpR-Uj0wrEodcPWrbX84-HNbW0hcrvP3_99uPL3Wr5j7s4RMzZovYUQQiRrGqqhCAU0R1n4B7csYbW3nHlZcs0rLztANXYmBe_FBsbc7QSWM6Mf7Ux44052pjGLcTVshXbV53uKjQSS17NJR3dbJc-bM85z9lBs7lerxt_g2kynlHCmjmOSVOBNtTstggMwZSAZCMRaErbBtBCsqCKRku1rFe3hoCSme6ZgQElBJEs233_UDrreYOOIgADQgHJ-0J_4rS9oTQx3X2nnkcBjYJ8MY-ozutzhoOQBkmkq6qmKvuiAFF9kQeYJSnTTah2T4WJcjZ-cYvaodQVCux3fFn2usXkxSWh17qPpwvCi5otMq7_n3GdRXmAoyCm2WWuF3mLGpIVoYB6ouOc1XHxSXccitevR_7p4Cdvpts1&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F60E09EF3-A1B4-4E23-96FE-0C25173AD7CC%3Fstore_ref%3DSB_A0420255ELTH4XKSNG61-A0012581LYIFSP4YBR8I%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D7797683102%26lp_asins%3DB07JW1Y6XV%2CB07JW9H4J1%2CB07LGT55SJ%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20003925610003%26i%3Daps%26aref%3DJVc3yjQTWN&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                        - link [ref=f6e2358] [cursor=pointer]:
+                          - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtq20AUhkl6S90LxosUvDTUi9CxR6NblCKKJMuObMexJcWJsxFjaSyrtSVlZmInXXhf-hyFPEShi0KfoFD6En2GovQC7b_6Duf8nHP-Urjz6ebj9_uVJwYS_K57cjKQep1xbUvY252RNLkKTmNNTjM6VPJlv7VO1INdrTUElu8NDbctwHPlyHF7k_HIfYQkpSEpDSQ14Pm2Z053DNs_tF3HqzwrPYgIe8OzvPL4ZODa1nFn4Jzbreq7rdJO0QmmfFZ5iJf4bZY2krT6fM4woCTMlkuSRpgnWQoYoaskJIARTMM5mPJZ7R5JA2ewh5aXC56AKcVpBEJKME9WBPzeCEJMIwZynKScUBBmKScpR-Uj0wrEodcPWrbX84-HNbW0hcrvP3_99uPL3Wr5j7s4RMzZovYUQQiRrGqqhCAU0R1n4B7csYbW3nHlZcs0rLztANXYmBe_FBsbc7QSWM6Mf7Ux44052pjGLcTVshXbV53uKjQSS17NJR3dbJc-bM85z9lBs7lerxt_g2kynlHCmjmOSVOBNtTstggMwZSAZCMRaErbBtBCsqCKRku1rFe3hoCSme6ZgQElBJEs233_UDrreYOOIgADQgHJ-0J_4rS9oTQx3X2nnkcBjYJ8MY-ozutzhoOQBkmkq6qmKvuiAFF9kQeYJSnTTah2T4WJcjZ-cYvaodQVCux3fFn2usXkxSWh17qPpwvCi5otMq7_n3GdRXmAoyCm2WWuF3mLGpIVoYB6ouOc1XHxSXccitevR_7p4Cdvpts1&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F60E09EF3-A1B4-4E23-96FE-0C25173AD7CC%3Fstore_ref%3DSB_A0420255ELTH4XKSNG61-A0012581LYIFSP4YBR8I%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D7797683102%26lp_asins%3DB07JW1Y6XV%2CB07JW9H4J1%2CB07LGT55SJ%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20003925610003%26i%3Daps%26aref%3DJVc3yjQTWN&ref_=sbx_be_s_3psl_mbd_mb2_ls&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                          - img "Wayona" [ref=f6e2359]
+                        - generic [ref=f6e2361]:
+                          - generic [ref=f6e2362]:
+                            - link [aria-hidden] [ref=f6e2363] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtq20AUhkl6S90LxosUvDTUi9CxR6NblCKKJMuObMexJcWJsxFjaSyrtSVlZmInXXhf-hyFPEShi0KfoFD6En2GovQC7b_6Duf8nHP-Urjz6ebj9_uVJwYS_K57cjKQep1xbUvY252RNLkKTmNNTjM6VPJlv7VO1INdrTUElu8NDbctwHPlyHF7k_HIfYQkpSEpDSQ14Pm2Z053DNs_tF3HqzwrPYgIe8OzvPL4ZODa1nFn4Jzbreq7rdJO0QmmfFZ5iJf4bZY2krT6fM4woCTMlkuSRpgnWQoYoaskJIARTMM5mPJZ7R5JA2ewh5aXC56AKcVpBEJKME9WBPzeCEJMIwZynKScUBBmKScpR-Uj0wrEodcPWrbX84-HNbW0hcrvP3_99uPL3Wr5j7s4RMzZovYUQQiRrGqqhCAU0R1n4B7csYbW3nHlZcs0rLztANXYmBe_FBsbc7QSWM6Mf7Ux44052pjGLcTVshXbV53uKjQSS17NJR3dbJc-bM85z9lBs7lerxt_g2kynlHCmjmOSVOBNtTstggMwZSAZCMRaErbBtBCsqCKRku1rFe3hoCSme6ZgQElBJEs233_UDrreYOOIgADQgHJ-0J_4rS9oTQx3X2nnkcBjYJ8MY-ozutzhoOQBkmkq6qmKvuiAFF9kQeYJSnTTah2T4WJcjZ-cYvaodQVCux3fFn2usXkxSWh17qPpwvCi5otMq7_n3GdRXmAoyCm2WWuF3mLGpIVoYB6ouOc1XHxSXccitevR_7p4Cdvpts1&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F60E09EF3-A1B4-4E23-96FE-0C25173AD7CC%3Fstore_ref%3DSB_A0420255ELTH4XKSNG61-A0012581LYIFSP4YBR8I%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D7797683102%26lp_asins%3DB07JW1Y6XV%2CB07JW9H4J1%2CB07LGT55SJ%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20003925610003%26i%3Daps%26aref%3DJVc3yjQTWN&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                            - link [ref=f6e2364] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtq20AUhkl6S90LxosUvDTUi9CxR6NblCKKJMuObMexJcWJsxFjaSyrtSVlZmInXXhf-hyFPEShi0KfoFD6En2GovQC7b_6Duf8nHP-Urjz6ebj9_uVJwYS_K57cjKQep1xbUvY252RNLkKTmNNTjM6VPJlv7VO1INdrTUElu8NDbctwHPlyHF7k_HIfYQkpSEpDSQ14Pm2Z053DNs_tF3HqzwrPYgIe8OzvPL4ZODa1nFn4Jzbreq7rdJO0QmmfFZ5iJf4bZY2krT6fM4woCTMlkuSRpgnWQoYoaskJIARTMM5mPJZ7R5JA2ewh5aXC56AKcVpBEJKME9WBPzeCEJMIwZynKScUBBmKScpR-Uj0wrEodcPWrbX84-HNbW0hcrvP3_99uPL3Wr5j7s4RMzZovYUQQiRrGqqhCAU0R1n4B7csYbW3nHlZcs0rLztANXYmBe_FBsbc7QSWM6Mf7Ux44052pjGLcTVshXbV53uKjQSS17NJR3dbJc-bM85z9lBs7lerxt_g2kynlHCmjmOSVOBNtTstggMwZSAZCMRaErbBtBCsqCKRku1rFe3hoCSme6ZgQElBJEs233_UDrreYOOIgADQgHJ-0J_4rS9oTQx3X2nnkcBjYJ8MY-ozutzhoOQBkmkq6qmKvuiAFF9kQeYJSnTTah2T4WJcjZ-cYvaodQVCux3fFn2usXkxSWh17qPpwvCi5otMq7_n3GdRXmAoyCm2WWuF3mLGpIVoYB6ouOc1XHxSXccitevR_7p4Cdvpts1&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F60E09EF3-A1B4-4E23-96FE-0C25173AD7CC%3Fstore_ref%3DSB_A0420255ELTH4XKSNG61-A0012581LYIFSP4YBR8I%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D7797683102%26lp_asins%3DB07JW1Y6XV%2CB07JW9H4J1%2CB07LGT55SJ%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20003925610003%26i%3Daps%26aref%3DJVc3yjQTWN&ref_=sbx_be_s_3psl_mbd_mb2_logo&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                              - img "Wayona" [ref=f6e2366]
+                          - generic [ref=f6e2367]:
+                            - link [aria-hidden] [ref=f6e2368] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtq20AUhkl6S90LxosUvDTUi9CxR6NblCKKJMuObMexJcWJsxFjaSyrtSVlZmInXXhf-hyFPEShi0KfoFD6En2GovQC7b_6Duf8nHP-Urjz6ebj9_uVJwYS_K57cjKQep1xbUvY252RNLkKTmNNTjM6VPJlv7VO1INdrTUElu8NDbctwHPlyHF7k_HIfYQkpSEpDSQ14Pm2Z053DNs_tF3HqzwrPYgIe8OzvPL4ZODa1nFn4Jzbreq7rdJO0QmmfFZ5iJf4bZY2krT6fM4woCTMlkuSRpgnWQoYoaskJIARTMM5mPJZ7R5JA2ewh5aXC56AKcVpBEJKME9WBPzeCEJMIwZynKScUBBmKScpR-Uj0wrEodcPWrbX84-HNbW0hcrvP3_99uPL3Wr5j7s4RMzZovYUQQiRrGqqhCAU0R1n4B7csYbW3nHlZcs0rLztANXYmBe_FBsbc7QSWM6Mf7Ux44052pjGLcTVshXbV53uKjQSS17NJR3dbJc-bM85z9lBs7lerxt_g2kynlHCmjmOSVOBNtTstggMwZSAZCMRaErbBtBCsqCKRku1rFe3hoCSme6ZgQElBJEs233_UDrreYOOIgADQgHJ-0J_4rS9oTQx3X2nnkcBjYJ8MY-ozutzhoOQBkmkq6qmKvuiAFF9kQeYJSnTTah2T4WJcjZ-cYvaodQVCux3fFn2usXkxSWh17qPpwvCi5otMq7_n3GdRXmAoyCm2WWuF3mLGpIVoYB6ouOc1XHxSXccitevR_7p4Cdvpts1&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F60E09EF3-A1B4-4E23-96FE-0C25173AD7CC%3Fstore_ref%3DSB_A0420255ELTH4XKSNG61-A0012581LYIFSP4YBR8I%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D7797683102%26lp_asins%3DB07JW1Y6XV%2CB07JW9H4J1%2CB07LGT55SJ%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20003925610003%26i%3Daps%26aref%3DJVc3yjQTWN&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                            - link "Fast Charging Nylon Braided Data Cables for iphone" [ref=f6e2369] [cursor=pointer]:
+                              - /url: https://sponsored-ads.amazon.in/clk/?_encoding=UTF8&p=eAFdkMtq20AUhkl6S90LxosUvDTUi9CxR6NblCKKJMuObMexJcWJsxFjaSyrtSVlZmInXXhf-hyFPEShi0KfoFD6En2GovQC7b_6Duf8nHP-Urjz6ebj9_uVJwYS_K57cjKQep1xbUvY252RNLkKTmNNTjM6VPJlv7VO1INdrTUElu8NDbctwHPlyHF7k_HIfYQkpSEpDSQ14Pm2Z053DNs_tF3HqzwrPYgIe8OzvPL4ZODa1nFn4Jzbreq7rdJO0QmmfFZ5iJf4bZY2krT6fM4woCTMlkuSRpgnWQoYoaskJIARTMM5mPJZ7R5JA2ewh5aXC56AKcVpBEJKME9WBPzeCEJMIwZynKScUBBmKScpR-Uj0wrEodcPWrbX84-HNbW0hcrvP3_99uPL3Wr5j7s4RMzZovYUQQiRrGqqhCAU0R1n4B7csYbW3nHlZcs0rLztANXYmBe_FBsbc7QSWM6Mf7Ux44052pjGLcTVshXbV53uKjQSS17NJR3dbJc-bM85z9lBs7lerxt_g2kynlHCmjmOSVOBNtTstggMwZSAZCMRaErbBtBCsqCKRku1rFe3hoCSme6ZgQElBJEs233_UDrreYOOIgADQgHJ-0J_4rS9oTQx3X2nnkcBjYJ8MY-ozutzhoOQBkmkq6qmKvuiAFF9kQeYJSnTTah2T4WJcjZ-cYvaodQVCux3fFn2usXkxSWh17qPpwvCi5otMq7_n3GdRXmAoyCm2WWuF3mLGpIVoYB6ouOc1XHxSXccitevR_7p4Cdvpts1&v=c1&r=https%3A%2F%2Fwww.amazon.in%2Fstores%2Fpage%2F60E09EF3-A1B4-4E23-96FE-0C25173AD7CC%3Fstore_ref%3DSB_A0420255ELTH4XKSNG61-A0012581LYIFSP4YBR8I%26pd_rd_plhdr%3Dt%26hsa_cr_id%3D7797683102%26lp_asins%3DB07JW1Y6XV%2CB07JW9H4J1%2CB07LGT55SJ%26lp_query%3DTablet%26lp_slot%3Ddesktop-hsa-3psl%26sdp_ad_group%3D20003925610003%26i%3Daps%26aref%3DJVc3yjQTWN&ref_=sbx_be_s_3psl_mbd_mb2_hl&pd_rd_w=vMALQ&content-id=amzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a%3Aamzn1.sym.146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_p=146f2936-ed7e-45a8-8737-1e15ad7b661a&pf_rd_r=DP3P244KG27BZCH69K0F&pd_rd_wg=4jbec&pd_rd_r=e7a0b366-9ee2-490a-b07f-b305758b1ff3
+                              - generic [ref=f6e2371]:
+                                - generic [ref=f6e2372]: Fast Charging Nylon Braided Data Cables for iphone
+                                - generic [aria-hidden] [ref=f6e2373]: Fast Charging Nylon Braided Data Cables for iphone
+            - generic [ref=f6e2379]:
+              - heading "Need help?" [level=2] [ref=f6e2382]
+              - generic [ref=f6e2383]:
+                - link "Visit the help section" [ref=f6e2384] [cursor=pointer]:
+                  - /url: /gp/help/customer/display.html?nodeId=201889520
+                - text: or
+                - link "contact us" [ref=f6e2385] [cursor=pointer]:
+                  - /url: /gp/help/customer/contact-us
+          - link "Go back to filtering menu" [ref=f6e2386] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForFilterOptions"
+        - dialog "Filters" [ref=f6e2387]:
+          - generic [ref=f6e2388]:
+            - link "Skip to main search results" [ref=f6e2389] [cursor=pointer]:
+              - /url: "#s-skipLinkTargetForMainSearchResults"
+            - generic [ref=f6e2395]:
+              - group [ref=f6e2396]:
+                - heading "Popular Shopping Ideas" [level=2] [ref=f6e2397]
+                - list [ref=f6e2398]:
+                  - listitem [ref=f6e2399]:
+                    - link "Sim-enabled" [ref=f6e2401] [cursor=pointer]:
+                      - /url: /s?k=tablet+with+sim&ref=sr_nr_p_rag_integrated_qb_0
+                  - listitem [ref=f6e2402]:
+                    - link "Budget" [ref=f6e2404] [cursor=pointer]:
+                      - /url: /s?k=budget+tablet&ref=sr_nr_p_rag_integrated_qb_1
+                  - listitem [ref=f6e2405]:
+                    - link "128gb" [ref=f6e2407] [cursor=pointer]:
+                      - /url: /s?k=tablet+128gb+storage&ref=sr_nr_p_rag_integrated_qb_2
+                  - listitem [ref=f6e2408]:
+                    - link "Premium" [ref=f6e2410] [cursor=pointer]:
+                      - /url: /s?k=premium+tablet&ref=sr_nr_p_rag_integrated_qb_3
+                  - listitem [ref=f6e2411]:
+                    - button "See more" [ref=f6e2414] [cursor=pointer]
+              - separator [aria-hidden] [ref=f6e2416]
+              - group [ref=f6e2417]:
+                - heading "Delivery Day" [level=2] [ref=f6e2418]
+                - list "Delivery Day" [ref=f6e2419]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2420]:
+                    - link "Apply the filter Get It Today to narrow results" [ref=f6e2422] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_90%3A6741117031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=6741116031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_90_1&ds=v1%3ArUEu55F5oalRs7n7v7DW%2FZa7zo3pJ5qV5cdnPPSWXqk
+                      - checkbox [aria-hidden] [ref=f6e2425]
+                      - text: Get It Today
+                  - listitem "Popular Shopping Ideas" [ref=f6e2427]:
+                    - link "Apply the filter Get It by Tomorrow to narrow results" [ref=f6e2429] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_90%3A6741118031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=6741116031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_90_2&ds=v1%3AixPFdeqGXH05Wi1NdzXvrvxaN%2BnGR06HwBqUoBCXobk
+                      - checkbox [aria-hidden] [ref=f6e2432]
+                      - text: Get It by Tomorrow
+                  - listitem "Popular Shopping Ideas" [ref=f6e2434]:
+                    - link "Apply the filter Get It in 2 Days to narrow results" [ref=f6e2436] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_90%3A20912642031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=6741116031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_90_3&ds=v1%3AaLuYfhrd4vONi%2Btn0grmtmN4aCRDQUCuiQyeuWl6H34
+                      - checkbox [aria-hidden] [ref=f6e2439]
+                      - text: Get It in 2 Days
+                - heading "Eligible for Free Delivery" [level=2] [ref=f6e2441]
+                - list "Eligible for Free Delivery" [ref=f6e2442]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2443]:
+                    - link "Apply the filter Free Shipping to narrow results" [ref=f6e2445] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=205563694031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AG4Qm2YPzkb0uT52%2FCg6%2BwOD%2BKbec%2Fnptnw2QvTr42Ms
+                      - checkbox [aria-hidden] [ref=f6e2448]
+                      - text: Free Shipping
+                      - generic [ref=f6e2450]: Get FREE Shipping on eligible orders shipped by Amazon
+              - group [ref=f6e2451]:
+                - heading "Customer Reviews" [level=2] [ref=f6e2452]
+                - list "Customer Reviews" [ref=f6e2453]:
+                  - listitem [ref=f6e2454]:
+                    - link "Apply the filter 4 Stars & Up to narrow results" [ref=f6e2457] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_72%3A1318476031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1318475031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_72_1&ds=v1%3A0fxrLb%2B2WybqCeiDGf2lytYt5ZTo8XJt0xrLSnsODH0
+                      - generic [ref=f6e2458]: 4 Stars
+                      - text: "& Up"
+              - group [ref=f6e2460]:
+                - generic [ref=f6e2461]:
+                  - generic [ref=f6e2462]: Price
+                  - generic [ref=f6e2465]:
+                    - generic [ref=f6e2466]:
+                      - generic [ref=f6e2467]: ₹225
+                      - generic [aria-hidden] [ref=f6e2468]: –
+                      - generic [ref=f6e2469]: ₹260,300+
+                    - generic [ref=f6e2472]:
+                      - generic:
+                        - slider "Minimum price": "0"
+                      - generic [ref=f6e2473]:
+                        - slider "Maximum price": "188"
+                - list [ref=f6e2474]:
+                  - listitem [ref=f6e2475]:
+                    - link "Up to ₹8,500" [ref=f6e2477] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_36%3A-850000&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1318502031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_36_1&ds=v1%3Ascd1EPRiW1UyZgrC0WXOUu5mAWkRj6GFDFT%2F9a%2FMCyo
+                  - listitem [ref=f6e2478]:
+                    - link "₹8,500 - ₹16,000" [ref=f6e2480] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_36%3A850000-1600000&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1318502031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_36_2&ds=v1%3AiRxq1pvZdJyBrlRx1mP4duRXXp%2FZwFcCRa5V5Z67mg4
+                  - listitem [ref=f6e2481]:
+                    - link "₹16,000 - ₹21,500" [ref=f6e2483] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_36%3A1600000-2150000&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1318502031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_36_3&ds=v1%3A6NYMkiVP93PFb2DSyMh9Ra%2FN%2BAabq1SbsoRYazbltQQ
+                  - listitem [ref=f6e2484]:
+                    - link "₹21,500 - ₹45,500" [ref=f6e2486] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_36%3A2150000-4550000&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1318502031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_36_4&ds=v1%3AekASzrch4QFU1pzWCOWtLCrwEA5YcFRge31HDNfGcM4
+                  - listitem [ref=f6e2487]:
+                    - link "Over ₹45,500" [ref=f6e2489] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_36%3A4550000-&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1318502031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_36_5&ds=v1%3AjUKQhQ%2B8ZHu%2B1ZH71PSZkFVZSsqkznMXhWhf9ieJWMk
+                - heading "Deals & Discounts" [level=2] [ref=f6e2490]
+                - list "Deals & Discounts" [ref=f6e2491]:
+                  - listitem [ref=f6e2492]:
+                    - link "All Discounts" [ref=f6e2494] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_deal_type%3A26921226031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=26921223031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_deal_type_1&ds=v1%3ADVbpcMPxzUvENn1fppG1Y5saf7GjPUu2hEmH%2FkI2NmA
+                  - listitem [ref=f6e2495]:
+                    - link "Coupons" [ref=f6e2497] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_deal_type%3A210770212031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=26921223031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_deal_type_2&ds=v1%3AE5iPsLa6FYDVqPI3A4QyxsTEpJUWAzeyZv%2BgoWZTxmE
+                  - listitem [ref=f6e2498]:
+                    - link "Today's Deals" [ref=f6e2500] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_deal_type%3A26921224031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=26921223031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_deal_type_3&ds=v1%3AzKX1eHMAw%2FOBsUGlN4V8oyesxBPJQ6ET1FBrVcXEWxU
+              - group [ref=f6e2501]:
+                - heading "Brands" [level=2] [ref=f6e2502]
+                - list "Brands" [ref=f6e2503]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2504]:
+                    - link "Apply the filter Samsung to narrow results" [ref=f6e2506] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_123%3A46655&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=91049095031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_123_1&ds=v1%3AQjh646GMgHLsgJr3i2VQyiGrSz%2FrVufqYvRAR%2BsxSFE
+                      - checkbox [aria-hidden] [ref=f6e2509]
+                      - text: Samsung
+                  - listitem "Popular Shopping Ideas" [ref=f6e2511]:
+                    - link "Apply the filter Apple to narrow results" [ref=f6e2513] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_123%3A110955&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=91049095031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_123_2&ds=v1%3A9EMYXCWZxJH6pI6fxjMMF5IflZxIHcxcy6OBqaOeGIE
+                      - checkbox [aria-hidden] [ref=f6e2516]
+                      - text: Apple
+                  - listitem "Popular Shopping Ideas" [ref=f6e2518]:
+                    - link "Apply the filter Lenovo to narrow results" [ref=f6e2520] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_123%3A391242&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=91049095031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_123_3&ds=v1%3AElhMogSKp3WnMeeN%2FCSLIcLyu1lF6Dn7ROTvuFEBw7Q
+                      - checkbox [aria-hidden] [ref=f6e2523]
+                      - text: Lenovo
+                  - listitem "Popular Shopping Ideas" [ref=f6e2525]:
+                    - link "Apply the filter Xiaomi to narrow results" [ref=f6e2527] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_123%3A338933&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=91049095031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_123_4&ds=v1%3AJBZChpOblmvbUgvphK%2Buoe2aJ46VMN8%2FQAAI4CxYD4g
+                      - checkbox [aria-hidden] [ref=f6e2530]
+                      - text: Xiaomi
+                  - listitem "Popular Shopping Ideas" [ref=f6e2532]:
+                    - link "Apply the filter Microsoft to narrow results" [ref=f6e2534] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_123%3A42439&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=91049095031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_123_5&ds=v1%3AKgdu35hxb%2BJuM3ccaxMTpu7ahjXEwNRDOjDsPaIToSc
+                      - checkbox [aria-hidden] [ref=f6e2537]
+                      - text: Microsoft
+                  - listitem "Popular Shopping Ideas" [ref=f6e2539]:
+                    - link "Apply the filter Motorola to narrow results" [ref=f6e2541] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_123%3A146762&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=91049095031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_123_6&ds=v1%3AqwBhwdXNIytGv4CzpfhbtXcSKnH8JYx4DkgUgbcYNCY
+                      - checkbox [aria-hidden] [ref=f6e2544]
+                      - text: Motorola
+                  - listitem "Popular Shopping Ideas" [ref=f6e2546]:
+                    - link "Apply the filter IKALL to narrow results" [ref=f6e2548] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_123%3A128731&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=91049095031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_123_7&ds=v1%3ArGTu61JrKlPZqC5sJfhhwO8VRxoiKQ8RsMd2fWXRMnY
+                      - checkbox [aria-hidden] [ref=f6e2551]
+                      - text: IKALL
+                  - listitem [ref=f6e2553]:
+                    - button "See more, Brands" [ref=f6e2556] [cursor=pointer]: See more
+              - group [ref=f6e2558]:
+                - heading "Discount" [level=2] [ref=f6e2559]
+                - list "Discount" [ref=f6e2560]:
+                  - listitem [ref=f6e2561]:
+                    - link "10% Off or more" [ref=f6e2563] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_pct-off-with-tax%3A2665399031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=2665398031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3A0J3KGydU3GIHtV0hUqa%2FmXS9R%2BBcrdhv60yyV5mZ3PE
+                  - listitem [ref=f6e2564]:
+                    - link "25% Off or more" [ref=f6e2566] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_pct-off-with-tax%3A2665400031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=2665398031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_pct-off-with-tax_2&ds=v1%3AMaNlL49ayZvX7G8%2Bj9bp6tGupveMBJXx1HO1o2hmYQ4
+                  - listitem [ref=f6e2567]:
+                    - link "35% Off or more" [ref=f6e2569] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_pct-off-with-tax%3A2665402031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=2665398031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_pct-off-with-tax_3&ds=v1%3AHGAJeSt9fE%2Fz3ZpJrXcbsBtgGxtI9sbJayANUqMscP0
+                  - listitem [ref=f6e2570]:
+                    - link "50% Off or more" [ref=f6e2572] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_pct-off-with-tax%3A2665401031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=2665398031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_pct-off-with-tax_4&ds=v1%3AKCcUd1nbwVDBNN1Gy2rID36xZcG3Xr67gPQH%2F0HlDMw
+                  - listitem [ref=f6e2573]:
+                    - link "60% Off or more" [ref=f6e2575] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_pct-off-with-tax%3A27060456031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=2665398031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_pct-off-with-tax_5&ds=v1%3ApWTeos2b54NehvCA8gGirBjY46yptt70w2QovHA7BX8
+                  - listitem [ref=f6e2576]:
+                    - link "70% Off or more" [ref=f6e2578] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_pct-off-with-tax%3A27060457031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=2665398031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_pct-off-with-tax_6&ds=v1%3Atp2yR02%2FTiew725cETN8Y%2FxUsF8bwTMSmgBmpERuQM4
+              - group [ref=f6e2579]:
+                - heading "Pay On Delivery" [level=2] [ref=f6e2580]
+                - list "Pay On Delivery" [ref=f6e2581]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2582]:
+                    - link "Apply the filter Eligible for Pay On Delivery to narrow results" [ref=f6e2584] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_is_cod_eligible%3A4931671031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=4931670031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3AKL5fAOQ3QODo%2F5BWOiLJ9oYycjLrb9vtbIMT4Z4H97c
+                      - checkbox [aria-hidden] [ref=f6e2587]
+                      - text: Eligible for Pay On Delivery
+              - group [ref=f6e2589]:
+                - heading "Colour" [level=2] [ref=f6e2590]
+                - list "Colour" [ref=f6e2591]:
+                  - listitem [ref=f6e2592]:
+                    - generic:
+                      - link "Apply the filter Blue to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15564007031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_1&ds=v1%3AAKVedOVLqxKUxVcJpvs4iU8QaOmVZCJRPU2EEBna%2BE8
+                        - generic [ref=f6e2593] [cursor=pointer]
+                  - listitem [ref=f6e2594]:
+                    - generic:
+                      - link "Apply the filter Pink to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15564001031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_2&ds=v1%3AAmucPpQo8dVM9u9JB8hNpR4MzH7wttFJjxMS8S%2F4bE0
+                        - generic [ref=f6e2595] [cursor=pointer]
+                  - listitem [ref=f6e2596]:
+                    - generic:
+                      - link "Apply the filter Black to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15563995031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_3&ds=v1%3A6xUj3jLOZsT0tlrbYLRAzEFJCtGjzIKW%2FweQBoxp1dE
+                        - generic [ref=f6e2597] [cursor=pointer]
+                  - listitem [ref=f6e2598]:
+                    - generic:
+                      - link "Apply the filter Grey to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15563996031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_4&ds=v1%3A8TYb4h0hD5rEH50taLu%2F2ywTqmlKjUiL2P1RURsdHEo
+                        - generic [ref=f6e2599] [cursor=pointer]
+                  - listitem [ref=f6e2600]:
+                    - generic:
+                      - link "Apply the filter White to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15563997031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_5&ds=v1%3Ain%2FHptxBep9Lt8rvPo6fcQf9z6vR0l36VWUFVvuWXpk
+                        - generic [ref=f6e2601] [cursor=pointer]
+                  - listitem [ref=f6e2602]:
+                    - generic:
+                      - link "Apply the filter Brown to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15563998031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_6&ds=v1%3Aap14%2Ffbfbo77tjiig2aQOugR5FfGY3LbJm8p8QBC8ec
+                        - generic [ref=f6e2603] [cursor=pointer]
+                  - listitem [ref=f6e2604]:
+                    - generic:
+                      - link "Apply the filter Red to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15564000031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_7&ds=v1%3AFC6B6tFLbcoHuJMXFNNUzjPJU21f8Ik%2FvnDVN9IZ44g
+                        - generic [ref=f6e2605] [cursor=pointer]
+                  - listitem [ref=f6e2606]:
+                    - generic:
+                      - link "Apply the filter Orange to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15564002031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_8&ds=v1%3Aw%2FgSzViFQpIrsQ9UQvw4mjlCEXzyjs1S%2BbjCEsii9L8
+                        - generic [ref=f6e2607] [cursor=pointer]
+                  - listitem [ref=f6e2608]:
+                    - generic:
+                      - link "Apply the filter Green to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15564005031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_9&ds=v1%3AuKi9pEFVNDuilipB5pV2yzPYUy%2Bhic1l5qUmctBOxZE
+                        - generic [ref=f6e2609] [cursor=pointer]
+                  - listitem [ref=f6e2610]:
+                    - generic:
+                      - link "Apply the filter Purple to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15564008031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_10&ds=v1%3ACXmkDlRmXT9O%2FCN2MWtrh1o8MJOOcF4BRUBsJtAg57I
+                        - generic [ref=f6e2611] [cursor=pointer]
+                  - listitem [ref=f6e2612]:
+                    - generic:
+                      - link "Apply the filter Silver to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15564010031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_11&ds=v1%3AJr3R4STVisRmuTJPjYNEJ5%2Fd6eCi5eJXa8mu%2Br28po8
+                        - generic [ref=f6e2613] [cursor=pointer]
+                  - listitem [ref=f6e2614]:
+                    - generic:
+                      - link "Apply the filter Multicoloured to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15564011031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_12&ds=v1%3AhPE38TEt%2BIYrCmau2RhSZ1FFSDW7GWiLAe%2BtXXb%2BGcM
+                        - generic [ref=f6e2615] [cursor=pointer]
+                  - listitem [ref=f6e2616]:
+                    - generic:
+                      - link "Apply the filter Transparent to narrow results":
+                        - /url: /s?k=Tablet&rh=p_n_size_two_browse-vebin%3A15564012031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=15563994031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_size_two_browse-vebin_13&ds=v1%3A%2Fj9fEL7OvQDedTB3NNYnOvPKU%2BQMyJaOTbJZbuPuyrk
+                        - generic [ref=f6e2617] [cursor=pointer]
+              - group [ref=f6e2618]:
+                - heading "Computers & Accessories Brands" [level=2] [ref=f6e2619]
+                - list "Computers & Accessories Brands" [ref=f6e2620]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2621]:
+                    - link "Apply the filter Top Brands to narrow results" [ref=f6e2623] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_format_browse-bin%3A30678576031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=30678571031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AEnVajk2NmIlF5Sjc%2BmC9wl5xUxrvey2konDZhPBbp%2B8
+                      - checkbox [aria-hidden] [ref=f6e2626]
+                      - text: Top Brands
+              - group [ref=f6e2628]:
+                - heading "Item Condition" [level=2] [ref=f6e2629]
+                - list "Item Condition" [ref=f6e2630]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2631]:
+                    - link "Apply the filter New to narrow results" [ref=f6e2633] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_condition-type%3A8609960031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=8609959031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_condition-type_1&ds=v1%3AQfEW30H9Ok0Jil8wtK9lHpeQibGt2I00xZezGRAuWMM
+                      - checkbox [aria-hidden] [ref=f6e2636]
+                      - text: New
+              - group [ref=f6e2638]:
+                - heading "Seller" [level=2] [ref=f6e2639]
+                - list "Seller" [ref=f6e2640]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2641]:
+                    - link "Apply the filter ACCESSORIESMASTERS to narrow results" [ref=f6e2643] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_6%3AA2SQXY79JAT94&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1318474031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_6_1&ds=v1%3ApG4n8bfspoxEMxRqzNBboRGkAoY0gslhPtUQPE4f%2FE0
+                      - checkbox [aria-hidden] [ref=f6e2646]
+                      - text: ACCESSORIESMASTERS
+                  - listitem "Popular Shopping Ideas" [ref=f6e2648]:
+                    - link "Apply the filter Clicktech Retail Private Ltd to narrow results" [ref=f6e2650] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_6%3AAJ6SIZC8YQDZX&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1318474031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_6_2&ds=v1%3AEOeVAYg8cK6lFUibaE14tkCr6fh%2BALnh53SziSkMI9g
+                      - checkbox [aria-hidden] [ref=f6e2653]
+                      - text: Clicktech Retail Private Ltd
+                  - listitem [ref=f6e2655]:
+                    - button "See more, Seller" [ref=f6e2658] [cursor=pointer]: See more
+              - group [ref=f6e2660]:
+                - heading "Availability" [level=2] [ref=f6e2661]
+                - list "Availability" [ref=f6e2662]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2663]:
+                    - link "Apply the filter Include Out of Stock to narrow results" [ref=f6e2665] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_availability%3A1318485031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1318483031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_availability_2&ds=v1%3AP4PkxozmFei0wcD1rf8Zecsl3bHpAqm%2BIzGiXmkp0RE
+                      - checkbox [aria-hidden] [ref=f6e2668]
+                      - text: Include Out of Stock
+              - group [ref=f6e2670]:
+                - heading "Weight" [level=2] [ref=f6e2671]
+                - list "Weight" [ref=f6e2672]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2673]:
+                    - link "Apply the filter Up to 499 g to narrow results" [ref=f6e2675] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003486088111%3A43155384031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=43155359031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003486088111_1&ds=v1%3A6UBTUz0Pt6k7TNMrE%2FZYMnQzD8y47lsX0PSd2qBNxl8
+                      - checkbox [aria-hidden] [ref=f6e2678]
+                      - text: Up to 499 g
+                  - listitem "Popular Shopping Ideas" [ref=f6e2680]:
+                    - link "Apply the filter 500 to 799 g to narrow results" [ref=f6e2682] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003486088111%3A43155385031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=43155359031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003486088111_2&ds=v1%3ARc6%2FutUFjNwR%2FJh43Nx%2BgMg97YivtigQXtl62N30xH0
+                      - checkbox [aria-hidden] [ref=f6e2685]
+                      - text: 500 to 799 g
+                  - listitem "Popular Shopping Ideas" [ref=f6e2687]:
+                    - link "Apply the filter 800 to 999 g to narrow results" [ref=f6e2689] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003486088111%3A43155383031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=43155359031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003486088111_3&ds=v1%3AGnPrYDCKJ4ttvvCXM6SyaDjHEfRLxRmfpCp71yL98oc
+                      - checkbox [aria-hidden] [ref=f6e2692]
+                      - text: 800 to 999 g
+                  - listitem "Popular Shopping Ideas" [ref=f6e2694]:
+                    - link "Apply the filter 1 kg & Above to narrow results" [ref=f6e2696] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003486088111%3A43155386031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=43155359031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003486088111_4&ds=v1%3AHvN2M89DRiibFXqpyHw5eD3yX4nYO%2BLVgjacvYiWRjU
+                      - checkbox [aria-hidden] [ref=f6e2699]
+                      - text: 1 kg & Above
+              - group [ref=f6e2701]:
+                - heading "Input" [level=2] [ref=f6e2702]
+                - list "Input" [ref=f6e2703]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2704]:
+                    - link "Apply the filter Touchscreen with Stylus Support to narrow results" [ref=f6e2706] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015528376111%3A100617695031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100617668031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015528376111_1&ds=v1%3Ar%2BJn%2B7jzOPFAySuTUfwrnv%2B42v4wg94NfUzYOtsOXuI
+                      - checkbox [aria-hidden] [ref=f6e2709]
+                      - text: Touchscreen with Stylus Support
+              - group [ref=f6e2711]:
+                - heading "Special Features" [level=2] [ref=f6e2712]
+                - list "Special Features" [ref=f6e2713]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2714]:
+                    - link "Apply the filter Expandable Storage to narrow results" [ref=f6e2716] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003338749111%3A77181248031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397148031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003338749111_1&ds=v1%3A0MlitBxuU6syLDEDCH%2FWw0hX6TocMcXorwfXkIubXGQ
+                      - checkbox [aria-hidden] [ref=f6e2719]
+                      - text: Expandable Storage
+                  - listitem "Popular Shopping Ideas" [ref=f6e2721]:
+                    - link "Apply the filter Supports USB OTG to narrow results" [ref=f6e2723] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003338749111%3A28397154031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397148031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003338749111_2&ds=v1%3AUnYBl45heHIvJ06M7BspgucXx%2FdXL5hJWW9xKQaPh0A
+                      - checkbox [aria-hidden] [ref=f6e2726]
+                      - text: Supports USB OTG
+                  - listitem "Popular Shopping Ideas" [ref=f6e2728]:
+                    - link "Apply the filter Stereo Speakers to narrow results" [ref=f6e2730] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003338749111%3A28397155031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397148031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003338749111_3&ds=v1%3AQ34MEYKj%2BmEbiitQdY0CAvQcKQHHcXy8ch%2BSiDXx61c
+                      - checkbox [aria-hidden] [ref=f6e2733]
+                      - text: Stereo Speakers
+                  - listitem "Popular Shopping Ideas" [ref=f6e2735]:
+                    - link "Apply the filter Fast Charging to narrow results" [ref=f6e2737] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003338749111%3A28397159031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397148031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003338749111_4&ds=v1%3AYH9qUoo%2B2zFdtEiZiMUiIzzxQbvyQgz%2BncH0sSucSIg
+                      - checkbox [aria-hidden] [ref=f6e2740]
+                      - text: Fast Charging
+                  - listitem "Popular Shopping Ideas" [ref=f6e2742]:
+                    - link "Apply the filter Phone Call Functionality to narrow results" [ref=f6e2744] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003338749111%3A28397153031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397148031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003338749111_5&ds=v1%3Atzi3eFBCFBqrdYNX0E%2B5EOTL37i3vbO1EMCYeYw7jys
+                      - checkbox [aria-hidden] [ref=f6e2747]
+                      - text: Phone Call Functionality
+                  - listitem "Popular Shopping Ideas" [ref=f6e2749]:
+                    - link "Apply the filter Cellular Connectivity to narrow results" [ref=f6e2751] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003338749111%3A212236184031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397148031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003338749111_6&ds=v1%3ANfmdewflua6EjjZjL%2BvEQtoz2u5S1%2B2xNeMPu2RELaA
+                      - checkbox [aria-hidden] [ref=f6e2754]
+                      - text: Cellular Connectivity
+                  - listitem "Popular Shopping Ideas" [ref=f6e2756]:
+                    - link "Apply the filter Detachable Keyboard to narrow results" [ref=f6e2758] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003338749111%3A212236185031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397148031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003338749111_7&ds=v1%3AHBMtygyuVjgpf9LUCEKRSfdWSGYmeq%2FdMfDznxwRcVc
+                      - checkbox [aria-hidden] [ref=f6e2761]
+                      - text: Detachable Keyboard
+                  - listitem "Popular Shopping Ideas" [ref=f6e2763]:
+                    - link "Apply the filter Equipped with Gemini AI to narrow results" [ref=f6e2765] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003338749111%3A216984683031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397148031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003338749111_8&ds=v1%3Ainlo8bN1jShGFsMbnS1fEJ7FnA2KNuQIS7O7Mo6nitE
+                      - checkbox [aria-hidden] [ref=f6e2768]
+                      - text: Equipped with Gemini AI
+                  - listitem "Popular Shopping Ideas" [ref=f6e2770]:
+                    - link "Apply the filter Parental Control to narrow results" [ref=f6e2772] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003338749111%3A216984679031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397148031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003338749111_9&ds=v1%3AMVPfAawYl8ou9QuASJQS9hTHGOgJ%2BiuynDsnFkAFZjk
+                      - checkbox [aria-hidden] [ref=f6e2775]
+                      - text: Parental Control
+                  - listitem "Popular Shopping Ideas" [ref=f6e2777]:
+                    - link "Apply the filter Split Screen to narrow results" [ref=f6e2779] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003338749111%3A216984680031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397148031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003338749111_10&ds=v1%3AdyDOAr2liOAopcw9NFssDuCA9WF9FhXsad2kKuvBUsE
+                      - checkbox [aria-hidden] [ref=f6e2782]
+                      - text: Split Screen
+                  - listitem "Popular Shopping Ideas" [ref=f6e2784]:
+                    - link "Apply the filter Stylus Support to narrow results" [ref=f6e2786] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003338749111%3A212236183031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397148031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003338749111_11&ds=v1%3AADWQG5J5%2BSSzEXSR1JqxAI1fLhdI1Et5rDFc30XGf8A
+                      - checkbox [aria-hidden] [ref=f6e2789]
+                      - text: Stylus Support
+                  - listitem "Popular Shopping Ideas" [ref=f6e2791]:
+                    - link "Apply the filter USB Host to narrow results" [ref=f6e2793] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003338749111%3A28397158031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397148031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003338749111_12&ds=v1%3AM2g1mZ6xTUgaxdk%2FVIuR5WWM%2FyiQQwMwJxbhArtmYXw
+                      - checkbox [aria-hidden] [ref=f6e2796]
+                      - text: USB Host
+              - group [ref=f6e2798]:
+                - heading "Purpose" [level=2] [ref=f6e2799]
+                - list "Purpose" [ref=f6e2800]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2801]:
+                    - link "Apply the filter Streaming to narrow results" [ref=f6e2803] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016745304111%3A207751453031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207751445031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016745304111_1&ds=v1%3As6lHEDXKwx1g0VarV2xOMp%2FDICkav75uOAoAdpiNmI4
+                      - checkbox [aria-hidden] [ref=f6e2806]
+                      - text: Streaming
+                  - listitem "Popular Shopping Ideas" [ref=f6e2808]:
+                    - link "Apply the filter Learning to narrow results" [ref=f6e2810] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016745304111%3A214313890031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207751445031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016745304111_2&ds=v1%3AwfaEsC7ZYQr85yntfrutIZjEdEItLvEBt9xkStICeS8
+                      - checkbox [aria-hidden] [ref=f6e2813]
+                      - text: Learning
+                  - listitem "Popular Shopping Ideas" [ref=f6e2815]:
+                    - link "Apply the filter Working to narrow results" [ref=f6e2817] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016745304111%3A207751451031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207751445031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016745304111_3&ds=v1%3ABxXTIHAgZAebV9bn7bbFpOAGTfnD7YqvHBLdxCotFDw
+                      - checkbox [aria-hidden] [ref=f6e2820]
+                      - text: Working
+                  - listitem "Popular Shopping Ideas" [ref=f6e2822]:
+                    - link "Apply the filter Browsing Internet to narrow results" [ref=f6e2824] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016745304111%3A207751452031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207751445031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016745304111_4&ds=v1%3AiYqnsCeXQxLmr20tiljJ4FhhTzxaDfhNg9Mnp5FdK0A
+                      - checkbox [aria-hidden] [ref=f6e2827]
+                      - text: Browsing Internet
+                  - listitem "Popular Shopping Ideas" [ref=f6e2829]:
+                    - link "Apply the filter Drawing to narrow results" [ref=f6e2831] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016745304111%3A207751449031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207751445031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016745304111_5&ds=v1%3ASo8SSiMhihOKe3KGdaYLX3%2BCkK0C%2BtmZ38km6iuAXww
+                      - checkbox [aria-hidden] [ref=f6e2834]
+                      - text: Drawing
+                  - listitem "Popular Shopping Ideas" [ref=f6e2836]:
+                    - link "Apply the filter Gaming to narrow results" [ref=f6e2838] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016745304111%3A207751448031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207751445031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016745304111_6&ds=v1%3AlAQUzzLUN2hhr5YP0DXiZh82ocpPjqBicHlEqwmNrEg
+                      - checkbox [aria-hidden] [ref=f6e2841]
+                      - text: Gaming
+                  - listitem "Popular Shopping Ideas" [ref=f6e2843]:
+                    - link "Apply the filter Listening To Music to narrow results" [ref=f6e2845] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016745304111%3A207751446031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207751445031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016745304111_7&ds=v1%3AAh1CXrMee8fUV6coiWpLdEEqetNquuDCuGDgUATykJ0
+                      - checkbox [aria-hidden] [ref=f6e2848]
+                      - text: Listening To Music
+                  - listitem [ref=f6e2850]:
+                    - button "See more, Purpose" [ref=f6e2853] [cursor=pointer]: See more
+              - group [ref=f6e2855]:
+                - heading "Camera Description" [level=2] [ref=f6e2856]
+                - list "Camera Description" [ref=f6e2857]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2858]:
+                    - link "Apply the filter Front to narrow results" [ref=f6e2860] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015533628111%3A100694740031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100694624031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015533628111_1&ds=v1%3AUfj5P1NV9I8kWuX5pGyZN2q4ZhqnKsThlu7jMUF4tB4
+                      - checkbox [aria-hidden] [ref=f6e2863]
+                      - text: Front
+                  - listitem "Popular Shopping Ideas" [ref=f6e2865]:
+                    - link "Apply the filter Rear to narrow results" [ref=f6e2867] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015533628111%3A100694741031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100694624031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015533628111_2&ds=v1%3A0xiOk2Z3fWDRxEUDc%2BHji1frn6J4r%2BkmX%2BiViwAZTZM
+                      - checkbox [aria-hidden] [ref=f6e2870]
+                      - text: Rear
+              - group [ref=f6e2872]:
+                - heading "Width" [level=2] [ref=f6e2873]
+                - list "Width" [ref=f6e2874]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2875]:
+                    - link "Apply the filter Up to 14.9 cm to narrow results" [ref=f6e2877] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015528716111%3A100619487031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619459031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015528716111_1&ds=v1%3AaLVosnlm%2FsPAiAH1kA%2F5ObPCTiE9OGmhkoTPW8dDFpk
+                      - checkbox [aria-hidden] [ref=f6e2880]
+                      - text: Up to 14.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f6e2882]:
+                    - link "Apply the filter 15 to 17.9 cm to narrow results" [ref=f6e2884] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015528716111%3A100619489031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619459031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015528716111_2&ds=v1%3AfAZB9RiOq66gfmL%2FoyKg%2FY52UWoKKPCX0BGsjqw9T%2BA
+                      - checkbox [aria-hidden] [ref=f6e2887]
+                      - text: 15 to 17.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f6e2889]:
+                    - link "Apply the filter 18 to 19.9 cm to narrow results" [ref=f6e2891] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015528716111%3A100619488031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619459031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015528716111_3&ds=v1%3ATFgyutjY4adkPr0Qnap1rQwh92%2BLj80DRJ85Y2yZ3ow
+                      - checkbox [aria-hidden] [ref=f6e2894]
+                      - text: 18 to 19.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f6e2896]:
+                    - link "Apply the filter 20 cm & above to narrow results" [ref=f6e2898] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015528716111%3A100619486031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619459031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015528716111_4&ds=v1%3AAfdduRS8UvsDHsAvVj0YQbwG0d4vPTRWWU%2BA3vQqstI
+                      - checkbox [aria-hidden] [ref=f6e2901]
+                      - text: 20 cm & above
+              - group [ref=f6e2903]:
+                - heading "Wireless Technology" [level=2] [ref=f6e2904]
+                - list "Wireless Technology" [ref=f6e2905]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2906]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=f6e2908] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003189404111%3A27947916031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27947912031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003189404111_1&ds=v1%3A2D62rugGhE54pS1iqiJLWDqB%2BSo1DR%2Fecrws2WgPohI
+                      - checkbox [aria-hidden] [ref=f6e2911]
+                      - text: Bluetooth
+                  - listitem "Popular Shopping Ideas" [ref=f6e2913]:
+                    - link "Apply the filter Cellular to narrow results" [ref=f6e2915] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003189404111%3A27947913031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27947912031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003189404111_2&ds=v1%3AUXDbbipeVxBU8hsgr%2FumhMTJMwRU%2FlyyvZeMlMMBYdc
+                      - checkbox [aria-hidden] [ref=f6e2918]
+                      - text: Cellular
+                  - listitem "Popular Shopping Ideas" [ref=f6e2920]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=f6e2922] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003189404111%3A27947915031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27947912031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003189404111_3&ds=v1%3AICVOz79lYMv9TvJW7ZCdYacrO5QsWM85cTUP4wmSJL4
+                      - checkbox [aria-hidden] [ref=f6e2925]
+                      - text: Wi-Fi
+              - group [ref=f6e2927]:
+                - heading "Length" [level=2] [ref=f6e2928]
+                - list "Length" [ref=f6e2929]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2930]:
+                    - link "Apply the filter Up to 24 cm to narrow results" [ref=f6e2932] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015528412111%3A100618743031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100618648031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015528412111_1&ds=v1%3Anqy%2F9fkNJbR2f5sQPAJIyrRqg7X8c1HIRfrFQlyFDbc
+                      - checkbox [aria-hidden] [ref=f6e2935]
+                      - text: Up to 24 cm
+                  - listitem "Popular Shopping Ideas" [ref=f6e2937]:
+                    - link "Apply the filter 25 to 29 cm to narrow results" [ref=f6e2939] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015528412111%3A100618744031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100618648031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015528412111_2&ds=v1%3Apz0CJ6RqVnYIMUi4t0mRB9ghFuBCeh2AgzVIWYQLo8s
+                      - checkbox [aria-hidden] [ref=f6e2942]
+                      - text: 25 to 29 cm
+                  - listitem "Popular Shopping Ideas" [ref=f6e2944]:
+                    - link "Apply the filter 30 cm & above to narrow results" [ref=f6e2946] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015528412111%3A100618741031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100618648031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015528412111_3&ds=v1%3AqetbE%2BFp7G%2BpKRk0NsVjrUPeI2HAN5RcmYe5toY6qBY
+                      - checkbox [aria-hidden] [ref=f6e2949]
+                      - text: 30 cm & above
+              - group [ref=f6e2951]:
+                - heading "Display Refresh Rate in Hertz" [level=2] [ref=f6e2952]
+                - list "Display Refresh Rate in Hertz" [ref=f6e2953]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2954]:
+                    - link "Apply the filter 60 to narrow results" [ref=f6e2956] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534613111%3A100624359031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100624273031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534613111_1&ds=v1%3AW2zQYh8yVKsN7gacFZ7gpSDbii6uN3F5wOr4E0%2F6OmY
+                      - checkbox [aria-hidden] [ref=f6e2959]
+                      - text: "60"
+                  - listitem "Popular Shopping Ideas" [ref=f6e2961]:
+                    - link "Apply the filter 90 to narrow results" [ref=f6e2963] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534613111%3A100624365031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100624273031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534613111_2&ds=v1%3AnmhxqHg3P087t87vHfglSlsekpYWolZ7qpAtbQsY34g
+                      - checkbox [aria-hidden] [ref=f6e2966]
+                      - text: "90"
+                  - listitem "Popular Shopping Ideas" [ref=f6e2968]:
+                    - link "Apply the filter 120 to narrow results" [ref=f6e2970] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534613111%3A100624361031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100624273031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534613111_3&ds=v1%3AKchPvYh%2FPOCy227T6lDcI3XCaIL4AivVlBaqVfACVRg
+                      - checkbox [aria-hidden] [ref=f6e2973]
+                      - text: "120"
+                  - listitem "Popular Shopping Ideas" [ref=f6e2975]:
+                    - link "Apply the filter 144 to narrow results" [ref=f6e2977] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534613111%3A100624360031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100624273031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534613111_4&ds=v1%3A%2F8T9jWtN5%2B0muW0f9pbJOfzB3Uuqf7AGN%2F5FCd2DrXA
+                      - checkbox [aria-hidden] [ref=f6e2980]
+                      - text: "144"
+              - group [ref=f6e2982]:
+                - heading "Warranty Type" [level=2] [ref=f6e2983]
+                - list "Warranty Type" [ref=f6e2984]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2985]:
+                    - link "Apply the filter Limited to narrow results" [ref=f6e2987] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015541767111%3A100638439031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100638404031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015541767111_1&ds=v1%3AGorVflkijm5Y%2F7azmBEQXwP69%2FGevgudPoHMCXWnP0c
+                      - checkbox [aria-hidden] [ref=f6e2990]
+                      - text: Limited
+              - group [ref=f6e2992]:
+                - heading "Video Capture Resolution" [level=2] [ref=f6e2993]
+                - list "Video Capture Resolution" [ref=f6e2994]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e2995]:
+                    - link "Apply the filter 4K UHD 2160p to narrow results" [ref=f6e2997] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015541698111%3A100638444031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100638405031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015541698111_1&ds=v1%3A3cBCD4%2F6MNS6jXT%2BPiFOKKbPtd9qwr9RwPadtcuznRo
+                      - checkbox [aria-hidden] [ref=f6e3000]
+                      - text: 4K UHD 2160p
+                  - listitem "Popular Shopping Ideas" [ref=f6e3002]:
+                    - link "Apply the filter FHD 1080p to narrow results" [ref=f6e3004] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015541698111%3A100638441031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100638405031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015541698111_2&ds=v1%3AqJkjd6uAIGGDEMXBIPL7UVZUeRrtQ7QA36yzZToOl9o
+                      - checkbox [aria-hidden] [ref=f6e3007]
+                      - text: FHD 1080p
+                  - listitem "Popular Shopping Ideas" [ref=f6e3009]:
+                    - link "Apply the filter HD 720p to narrow results" [ref=f6e3011] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015541698111%3A100638442031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100638405031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015541698111_3&ds=v1%3AxjPYDAKIzulQ7OOjdK9be6dyOZQP9%2F%2Fl4ocWokbwII8
+                      - checkbox [aria-hidden] [ref=f6e3014]
+                      - text: HD 720p
+              - group [ref=f6e3016]:
+                - heading "GPU Manufacturer" [level=2] [ref=f6e3017]
+                - list "GPU Manufacturer" [ref=f6e3018]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3019]:
+                    - link "Apply the filter Apple to narrow results" [ref=f6e3021] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_six_browse-bin%3A27351999031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27351992031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_six_browse-bin_1&ds=v1%3ABbYFuRjXjWwNJ0nIFam46tiTO1hE%2FZrz9JKFtT%2F8fm0
+                      - checkbox [aria-hidden] [ref=f6e3024]
+                      - text: Apple
+                  - listitem "Popular Shopping Ideas" [ref=f6e3026]:
+                    - link "Apply the filter ARM to narrow results" [ref=f6e3028] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_six_browse-bin%3A27351998031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27351992031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_six_browse-bin_2&ds=v1%3ABVultWtbpLMy%2BRyGvoQy9aRD0wOA6AzogZM3wsV3TR0
+                      - checkbox [aria-hidden] [ref=f6e3031]
+                      - text: ARM
+                  - listitem "Popular Shopping Ideas" [ref=f6e3033]:
+                    - link "Apply the filter MediaTek to narrow results" [ref=f6e3035] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_six_browse-bin%3A210754520031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27351992031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_six_browse-bin_3&ds=v1%3AE%2F9VtmpQyUBv4CI140wYcXEBdlkIgUNp4VTCIC54PI4
+                      - checkbox [aria-hidden] [ref=f6e3038]
+                      - text: MediaTek
+                  - listitem "Popular Shopping Ideas" [ref=f6e3040]:
+                    - link "Apply the filter Qualcomm to narrow results" [ref=f6e3042] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_six_browse-bin%3A27351996031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27351992031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_six_browse-bin_4&ds=v1%3AyyRIlwHS7K9%2B7BbUQoYvm0givn8VlJFryvJnsJL7iKU
+                      - checkbox [aria-hidden] [ref=f6e3045]
+                      - text: Qualcomm
+                  - listitem "Popular Shopping Ideas" [ref=f6e3047]:
+                    - link "Apply the filter Samsung to narrow results" [ref=f6e3049] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_six_browse-bin%3A210754519031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27351992031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_six_browse-bin_5&ds=v1%3A0DxdUWWDQ6gkbph4qg1DVdbqp0FSJLDQct7gWLKQK08
+                      - checkbox [aria-hidden] [ref=f6e3052]
+                      - text: Samsung
+              - group [ref=f6e3054]:
+                - heading "CPU Model Speed Maximum" [level=2] [ref=f6e3055]
+                - list "CPU Model Speed Maximum" [ref=f6e3056]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3057]:
+                    - link "Apply the filter 1 to 1.9 GHz to narrow results" [ref=f6e3059] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534384111%3A100624366031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100624274031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534384111_1&ds=v1%3ANVXSiF%2FKOAnMIwJ5Av5rB7XluOC7FH2Oh4%2BPZNsjKFs
+                      - checkbox [aria-hidden] [ref=f6e3062]
+                      - text: 1 to 1.9 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f6e3064]:
+                    - link "Apply the filter 2 to 2.9 GHz to narrow results" [ref=f6e3066] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534384111%3A100624367031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100624274031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534384111_2&ds=v1%3A5sqkvxnKYKnTVRtZfsguCjv9HFHIaCQvovkqZVIlNEI
+                      - checkbox [aria-hidden] [ref=f6e3069]
+                      - text: 2 to 2.9 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f6e3071]:
+                    - link "Apply the filter 3 GHz & above to narrow results" [ref=f6e3073] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534384111%3A100624369031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100624274031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534384111_3&ds=v1%3Af6T3t9a5LFUlt%2F78FhaquvLnnZ8%2BQTm8Q5hXW5cXMSY
+                      - checkbox [aria-hidden] [ref=f6e3076]
+                      - text: 3 GHz & above
+              - group [ref=f6e3078]:
+                - heading "Wireless Standard" [level=2] [ref=f6e3079]
+                - list "Wireless Standard" [ref=f6e3080]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3081]:
+                    - link "Apply the filter 802.11ac to narrow results" [ref=f6e3083] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_three_browse-bin%3A219267366031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=219267361031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_three_browse-bin_1&ds=v1%3APZjQrS8opqZ%2BFbryEcC0YuJqpiXWLuyxpayFiVUoIk8
+                      - checkbox [aria-hidden] [ref=f6e3086]
+                      - text: 802.11ac
+                  - listitem "Popular Shopping Ideas" [ref=f6e3088]:
+                    - link "Apply the filter 802.11ax to narrow results" [ref=f6e3090] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_three_browse-bin%3A219267368031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=219267361031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_three_browse-bin_2&ds=v1%3A1dW8hy0Mjeu%2BXmJOVxoUttuPEh4s8RIsGyL0qenVq1c
+                      - checkbox [aria-hidden] [ref=f6e3093]
+                      - text: 802.11ax
+                  - listitem "Popular Shopping Ideas" [ref=f6e3095]:
+                    - link "Apply the filter 802.11n to narrow results" [ref=f6e3097] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_three_browse-bin%3A219267363031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=219267361031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_three_browse-bin_3&ds=v1%3Aie%2Fp8uTMYK0YffB147nGZ8cYJ6d59LuD7u7vxB0hzCU
+                      - checkbox [aria-hidden] [ref=f6e3100]
+                      - text: 802.11n
+                  - listitem "Popular Shopping Ideas" [ref=f6e3102]:
+                    - link "Apply the filter 802.11a to narrow results" [ref=f6e3104] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_three_browse-bin%3A219267364031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=219267361031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_three_browse-bin_4&ds=v1%3AUXYgjBHjRp90SMtaWf35BGaZL5Yi7e7Qk7iq7NFOmlQ
+                      - checkbox [aria-hidden] [ref=f6e3107]
+                      - text: 802.11a
+                  - listitem "Popular Shopping Ideas" [ref=f6e3109]:
+                    - link "Apply the filter 802.11b to narrow results" [ref=f6e3111] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_three_browse-bin%3A219267365031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=219267361031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_three_browse-bin_5&ds=v1%3Al1oiUWqb3vIXx7YR0ZwhCci6CpispaDNgW%2F6QKJq7dk
+                      - checkbox [aria-hidden] [ref=f6e3114]
+                      - text: 802.11b
+                  - listitem "Popular Shopping Ideas" [ref=f6e3116]:
+                    - link "Apply the filter 802.11g to narrow results" [ref=f6e3118] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_three_browse-bin%3A219267367031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=219267361031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_three_browse-bin_6&ds=v1%3Ay5IAluF%2BrI95anN8FLV7lQPtT7weJiU%2BJDF%2FqdR12gc
+                      - checkbox [aria-hidden] [ref=f6e3121]
+                      - text: 802.11g
+              - group [ref=f6e3123]:
+                - heading "Battery Capacity" [level=2] [ref=f6e3124]
+                - list "Battery Capacity" [ref=f6e3125]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3126]:
+                    - link "Apply the filter Up to 4,999 mAh to narrow results" [ref=f6e3128] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015531789111%3A100621721031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100621609031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015531789111_1&ds=v1%3AI5gWrzjV7Ow%2FzJ6hWRrkH09xtVfC9%2BtXfmXQybsO%2Fwg
+                      - checkbox [aria-hidden] [ref=f6e3131]
+                      - text: Up to 4,999 mAh
+                  - listitem "Popular Shopping Ideas" [ref=f6e3133]:
+                    - link "Apply the filter 5,000 to 5,499 mAh to narrow results" [ref=f6e3135] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015531789111%3A100621720031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100621609031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015531789111_2&ds=v1%3ARk3rPyyD0fMYEcVZoWw4lBYO5yxIW3Z%2BQ2%2Bsvx4WayU
+                      - checkbox [aria-hidden] [ref=f6e3138]
+                      - text: 5,000 to 5,499 mAh
+                  - listitem "Popular Shopping Ideas" [ref=f6e3140]:
+                    - link "Apply the filter 5,500 to 6,499 mAh to narrow results" [ref=f6e3142] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015531789111%3A100621722031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100621609031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015531789111_3&ds=v1%3A2LV0xK7FBh63sZRLeRUul%2BAft%2BImReA9U%2Bt7cqqZs9E
+                      - checkbox [aria-hidden] [ref=f6e3145]
+                      - text: 5,500 to 6,499 mAh
+                  - listitem "Popular Shopping Ideas" [ref=f6e3147]:
+                    - link "Apply the filter 6,500 mAh & above to narrow results" [ref=f6e3149] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015531789111%3A100621723031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100621609031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015531789111_4&ds=v1%3A14dQ8LX%2F4gv9pXklAqN%2BD1bRXzB45pXS3Gfc6fQuGvI
+                      - checkbox [aria-hidden] [ref=f6e3152]
+                      - text: 6,500 mAh & above
+              - group [ref=f6e3154]:
+                - heading "Display Size" [level=2] [ref=f6e3155]
+                - list "Display Size" [ref=f6e3156]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3157]:
+                    - link "Apply the filter Up to 6.9 Inch to narrow results" [ref=f6e3159] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1004162281091%3A10665615031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=10665614031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1004162281091_1&ds=v1%3ARh1QFKzZ3V3sxV1WVvFRdPgwtmhFr0izpOxHh5L7Ygg
+                      - checkbox [aria-hidden] [ref=f6e3162]
+                      - text: Up to 6.9 Inch
+                  - listitem "Popular Shopping Ideas" [ref=f6e3164]:
+                    - link "Apply the filter 7.0 - 7.9 Inch to narrow results" [ref=f6e3166] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1004162281091%3A10665616031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=10665614031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1004162281091_2&ds=v1%3A9v46C25RBTErOvXOFF%2BZOmvpdj%2Fb4kMCAfOVCDEQaA4
+                      - checkbox [aria-hidden] [ref=f6e3169]
+                      - text: 7.0 - 7.9 Inch
+                  - listitem "Popular Shopping Ideas" [ref=f6e3171]:
+                    - link "Apply the filter 8.0 - 8.9 Inch to narrow results" [ref=f6e3173] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1004162281091%3A10665617031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=10665614031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1004162281091_3&ds=v1%3AgoTi8LJEc3mXEUaBwHqqtzhp5VAbhROw0P8dptUzykU
+                      - checkbox [aria-hidden] [ref=f6e3176]
+                      - text: 8.0 - 8.9 Inch
+                  - listitem "Popular Shopping Ideas" [ref=f6e3178]:
+                    - link "Apply the filter 9 Inch & Above to narrow results" [ref=f6e3180] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1004162281091%3A10665618031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=10665614031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1004162281091_4&ds=v1%3AVlkceVWNfSC%2BETA%2FebWJuFwLNMefhbOLKdgyZCQ1dXc
+                      - checkbox [aria-hidden] [ref=f6e3183]
+                      - text: 9 Inch & Above
+              - group [ref=f6e3185]:
+                - heading "Screen Resolution" [level=2] [ref=f6e3186]
+                - list "Screen Resolution" [ref=f6e3187]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3188]:
+                    - link "Apply the filter 1024 x 600 to narrow results" [ref=f6e3190] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_browse-bin%3A34353334031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=34353290031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_browse-bin_1&ds=v1%3AWGyechmp50ESCtErmPpzWO0DSFXxNGFN3atlLIrV7LU
+                      - checkbox [aria-hidden] [ref=f6e3193]
+                      - text: 1024 x 600
+                  - listitem "Popular Shopping Ideas" [ref=f6e3195]:
+                    - link "Apply the filter 2560 x 1600 to narrow results" [ref=f6e3197] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_browse-bin%3A34353299031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=34353290031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_browse-bin_2&ds=v1%3AIpVxQ48PzLjebthGvx8zjM3pX%2FZ1Ncyk920vKIdDbHU
+                      - checkbox [aria-hidden] [ref=f6e3200]
+                      - text: 2560 x 1600
+                  - listitem "Popular Shopping Ideas" [ref=f6e3202]:
+                    - link "Apply the filter 2732 x 2048 to narrow results" [ref=f6e3204] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_browse-bin%3A34353318031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=34353290031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_browse-bin_3&ds=v1%3A9j2SmCTfMagqu42rgdhAl0KQVaxcjdjE%2B2%2FMtCG8eNQ
+                      - checkbox [aria-hidden] [ref=f6e3207]
+                      - text: 2732 x 2048
+              - group [ref=f6e3209]:
+                - heading "Photo Sensor Resolution" [level=2] [ref=f6e3210]
+                - list "Photo Sensor Resolution" [ref=f6e3211]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3212]:
+                    - link "Apply the filter Up to 2.9 MP to narrow results" [ref=f6e3214] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015530476111%3A100619864031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619718031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015530476111_1&ds=v1%3AMGq7YSoJ4iZT0P5U%2FMO0mKjIDmmJ8QohZC9kpjSs5M4
+                      - checkbox [aria-hidden] [ref=f6e3217]
+                      - text: Up to 2.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=f6e3219]:
+                    - link "Apply the filter 3 to 5.9 MP to narrow results" [ref=f6e3221] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015530476111%3A100619862031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619718031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015530476111_2&ds=v1%3AtjgxCeT%2F01I51zKqv55v4ENkNc6AhDQS%2BTlIHKrisSo
+                      - checkbox [aria-hidden] [ref=f6e3224]
+                      - text: 3 to 5.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=f6e3226]:
+                    - link "Apply the filter 6 to 8.9 MP to narrow results" [ref=f6e3228] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015530476111%3A100619866031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619718031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015530476111_3&ds=v1%3AWHLvX7rnd2y6SVIFV9i8EhVmAHlhv%2BbwPloOQxaXrWE
+                      - checkbox [aria-hidden] [ref=f6e3231]
+                      - text: 6 to 8.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=f6e3233]:
+                    - link "Apply the filter 9 MP & above to narrow results" [ref=f6e3235] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015530476111%3A100619869031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619718031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015530476111_4&ds=v1%3A5Tr2Ltklw2oIqhpuhW8W6cEUG5aYjkN0rXFtaAaRFHA
+                      - checkbox [aria-hidden] [ref=f6e3238]
+                      - text: 9 MP & above
+              - group [ref=f6e3240]:
+                - heading "New Arrivals" [level=2] [ref=f6e3241]
+                - list "New Arrivals" [ref=f6e3242]:
+                  - listitem [ref=f6e3243]:
+                    - link "Last 30 days" [ref=f6e3245] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_date_first_available_absolute%3A1318487031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1318486031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_date_first_available_absolute_1&ds=v1%3AXxHIL8Kuse6SZySmerfO33LLwdp8CV1zpht8bUviM2A
+                  - listitem [ref=f6e3246]:
+                    - link "Last 90 days" [ref=f6e3248] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_date_first_available_absolute%3A1318488031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1318486031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_date_first_available_absolute_2&ds=v1%3A7UG7LIjiBuq2nAjWBQUO09Bi4MQ3sgXvZJ%2BQUhl77OI
+              - group [ref=f6e3249]:
+                - heading "Compatibility" [level=2] [ref=f6e3250]
+                - list "Compatibility" [ref=f6e3251]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3252]:
+                    - link "Apply the filter Docking Station to narrow results" [ref=f6e3254] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015533924111%3A212236187031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100623373031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015533924111_1&ds=v1%3AlLTaxyFZsZiJIBaWUQDO5UuCDiIanfdWmLIzgCalDUg
+                      - checkbox [aria-hidden] [ref=f6e3257]
+                      - text: Docking Station
+                  - listitem "Popular Shopping Ideas" [ref=f6e3259]:
+                    - link "Apply the filter Headphones to narrow results" [ref=f6e3261] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015533924111%3A100623402031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100623373031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015533924111_2&ds=v1%3Ajl8BE1RRg2CUT4GDXiWymBRbU4j81YaCEjdu9Mv7OZo
+                      - checkbox [aria-hidden] [ref=f6e3264]
+                      - text: Headphones
+                  - listitem "Popular Shopping Ideas" [ref=f6e3266]:
+                    - link "Apply the filter Keyboard to narrow results" [ref=f6e3268] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015533924111%3A100623400031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100623373031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015533924111_3&ds=v1%3AmJvM0ZyhF1Gv9QtBl5VpZ%2Bq4ET6XoZb2hfue0%2BbS7S4
+                      - checkbox [aria-hidden] [ref=f6e3271]
+                      - text: Keyboard
+                  - listitem "Popular Shopping Ideas" [ref=f6e3273]:
+                    - link "Apply the filter Mouse to narrow results" [ref=f6e3275] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015533924111%3A100623403031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100623373031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015533924111_4&ds=v1%3A1E8IrWHYB7dys2tn0xL9wgf8WOvdgO8vA5KfVee%2FYkw
+                      - checkbox [aria-hidden] [ref=f6e3278]
+                      - text: Mouse
+                  - listitem "Popular Shopping Ideas" [ref=f6e3280]:
+                    - link "Apply the filter Speaker to narrow results" [ref=f6e3282] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015533924111%3A100623401031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100623373031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015533924111_5&ds=v1%3Aynb0crkF0ulEsLBf2Gn3q%2BYpJhebBquwOSFs6MFCRs0
+                      - checkbox [aria-hidden] [ref=f6e3285]
+                      - text: Speaker
+                  - listitem "Popular Shopping Ideas" [ref=f6e3287]:
+                    - link "Apply the filter Stylus to narrow results" [ref=f6e3289] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015533924111%3A212236186031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100623373031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015533924111_6&ds=v1%3ATL5G3WFJLiLfuHdAS1k91afh3AH1%2BVLTmpj19Uw6DRY
+                      - checkbox [aria-hidden] [ref=f6e3292]
+                      - text: Stylus
+              - group [ref=f6e3294]:
+                - heading "Aspect Ratio" [level=2] [ref=f6e3295]
+                - list "Aspect Ratio" [ref=f6e3296]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3297]:
+                    - link "Apply the filter 16:10 to narrow results" [ref=f6e3299] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003008776111%3A27303852031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27303842031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003008776111_1&ds=v1%3Aleg1btlA4FQw5z%2FCyLq%2BI0LKmYhdndTvzXr4%2BZbmRXk
+                      - checkbox [aria-hidden] [ref=f6e3302]
+                      - text: 16:10
+                  - listitem "Popular Shopping Ideas" [ref=f6e3304]:
+                    - link "Apply the filter 16:9 to narrow results" [ref=f6e3306] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003008776111%3A27303851031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27303842031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003008776111_2&ds=v1%3Al3M3Frq9%2BsJJ5p%2FnOFEmyCjJAtmxiCNVygz7cRJzPzs
+                      - checkbox [aria-hidden] [ref=f6e3309]
+                      - text: 16:9
+                  - listitem "Popular Shopping Ideas" [ref=f6e3311]:
+                    - link "Apply the filter 4:3 to narrow results" [ref=f6e3313] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003008776111%3A27303853031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27303842031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003008776111_3&ds=v1%3A7lsSGx6gHexa16ZNOXGn6pmDd3q16bJaAqq2RYC59nw
+                      - checkbox [aria-hidden] [ref=f6e3316]
+                      - text: 4:3
+              - group [ref=f6e3318]:
+                - heading "Primary Camera" [level=2] [ref=f6e3319]
+                - list "Primary Camera" [ref=f6e3320]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3321]:
+                    - link "Apply the filter 8 to 12.9 MP to narrow results" [ref=f6e3323] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1004151207091%3A1898706031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1898694031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1004151207091_1&ds=v1%3AZByVzOXr%2FV9jq%2BgnGKXe5lTy%2Bn4yDUXi7LiApMC0cok
+                      - checkbox [aria-hidden] [ref=f6e3326]
+                      - text: 8 to 12.9 MP
+              - group [ref=f6e3328]:
+                - heading "Rear Camera Photo Sensor Resolution" [level=2] [ref=f6e3329]
+                - list "Rear Camera Photo Sensor Resolution" [ref=f6e3330]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3331]:
+                    - link "Apply the filter Up to 3 MP to narrow results" [ref=f6e3333] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003533764111%3A56164351031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=56162798031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003533764111_1&ds=v1%3AaNw%2BkpBz8yd33GoQIK3JNEd2TlND0MwIfWoqpTcTpK8
+                      - checkbox [aria-hidden] [ref=f6e3336]
+                      - text: Up to 3 MP
+                  - listitem "Popular Shopping Ideas" [ref=f6e3338]:
+                    - link "Apply the filter 4 to 6 MP to narrow results" [ref=f6e3340] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003533764111%3A56164353031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=56162798031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003533764111_2&ds=v1%3AehcKtJezR3G1DB%2B7P0KD5oxKfSENgJmxRgu%2BLHK46ZY
+                      - checkbox [aria-hidden] [ref=f6e3343]
+                      - text: 4 to 6 MP
+                  - listitem "Popular Shopping Ideas" [ref=f6e3345]:
+                    - link "Apply the filter 7 to 9 MP to narrow results" [ref=f6e3347] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003533764111%3A56164352031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=56162798031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003533764111_3&ds=v1%3Afyw0rZ2ipUJ0oCksxQOnlU4sedcUe1W7k41Vx4bVhmM
+                      - checkbox [aria-hidden] [ref=f6e3350]
+                      - text: 7 to 9 MP
+                  - listitem "Popular Shopping Ideas" [ref=f6e3352]:
+                    - link "Apply the filter 13 MP & above to narrow results" [ref=f6e3354] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003533764111%3A56164350031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=56162798031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003533764111_4&ds=v1%3AaFuaN9%2FTqjlOManf7hKf0YszvzzvXcEnJUoGgP9hJfg
+                      - checkbox [aria-hidden] [ref=f6e3357]
+                      - text: 13 MP & above
+              - group [ref=f6e3359]:
+                - heading "Display Type" [level=2] [ref=f6e3360]
+                - list "Display Type" [ref=f6e3361]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3362]:
+                    - link "Apply the filter AMOLED to narrow results" [ref=f6e3364] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003007514111%3A27274385031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27274381031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003007514111_1&ds=v1%3AcQI3gQX4kcmmciaH9pTJ4EL0x8dYAlYtYT%2F1gqF7mp8
+                      - checkbox [aria-hidden] [ref=f6e3367]
+                      - text: AMOLED
+                  - listitem "Popular Shopping Ideas" [ref=f6e3369]:
+                    - link "Apply the filter IPS to narrow results" [ref=f6e3371] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003007514111%3A204235966031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27274381031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003007514111_2&ds=v1%3AhmPdPOz6QgUBx5em6Elgb2G2D7%2FzXp3zntg6gv3HPOc
+                      - checkbox [aria-hidden] [ref=f6e3374]
+                      - text: IPS
+                  - listitem "Popular Shopping Ideas" [ref=f6e3376]:
+                    - link "Apply the filter LCD to narrow results" [ref=f6e3378] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003007514111%3A27274388031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27274381031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003007514111_3&ds=v1%3AyJ5YLHaQcBnIir8y5R0Qur2PnVvz60zvy3APMNipjmQ
+                      - checkbox [aria-hidden] [ref=f6e3381]
+                      - text: LCD
+                  - listitem "Popular Shopping Ideas" [ref=f6e3383]:
+                    - link "Apply the filter LED to narrow results" [ref=f6e3385] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003007514111%3A27274386031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27274381031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003007514111_4&ds=v1%3Az9RwvNGh%2BKmcpPe33C%2Fa3NuzPsgiNfRTtQVH4%2BBmnHo
+                      - checkbox [aria-hidden] [ref=f6e3388]
+                      - text: LED
+              - group [ref=f6e3390]:
+                - heading "CPU Speed" [level=2] [ref=f6e3391]
+                - list "CPU Speed" [ref=f6e3392]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3393]:
+                    - link "Apply the filter Up to 1.4 GHz to narrow results" [ref=f6e3395] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_sixteen_browse-bin%3A27957913031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27957909031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_sixteen_browse-bin_1&ds=v1%3AMgBzhFjvnjetZM4IGJ4AjNmsuwkip9cYqYX9Zyz3QvQ
+                      - checkbox [aria-hidden] [ref=f6e3398]
+                      - text: Up to 1.4 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f6e3400]:
+                    - link "Apply the filter 1.5 to 1.9 GHz to narrow results" [ref=f6e3402] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_sixteen_browse-bin%3A27957912031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27957909031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_sixteen_browse-bin_2&ds=v1%3A0HM2JN7nQkqHcB66e5RPPX6DJ%2Fz03ccZtsmpPTD5sdo
+                      - checkbox [aria-hidden] [ref=f6e3405]
+                      - text: 1.5 to 1.9 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f6e3407]:
+                    - link "Apply the filter 2 to 2.4 GHz to narrow results" [ref=f6e3409] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_sixteen_browse-bin%3A27957911031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27957909031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_sixteen_browse-bin_3&ds=v1%3AP7VkIgDSPJUWoJzyrfdg85kosjLdcsCNOc4ZlRWeGvQ
+                      - checkbox [aria-hidden] [ref=f6e3412]
+                      - text: 2 to 2.4 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f6e3414]:
+                    - link "Apply the filter 3 to 3.4 GHz to narrow results" [ref=f6e3416] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_sixteen_browse-bin%3A27957915031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27957909031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_sixteen_browse-bin_4&ds=v1%3AO4QMxze%2FYDRdYy5TC7d5GHSB%2BiNpg4%2FviR%2B4iEm%2BYrc
+                      - checkbox [aria-hidden] [ref=f6e3419]
+                      - text: 3 to 3.4 GHz
+                  - listitem "Popular Shopping Ideas" [ref=f6e3421]:
+                    - link "Apply the filter 4 GHz & above to narrow results" [ref=f6e3423] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_sixteen_browse-bin%3A27957917031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27957909031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_sixteen_browse-bin_5&ds=v1%3AdPpdQSSXtjK0WKt8OCD%2FQcZYGXsUWPA846pQTSGJJuQ
+                      - checkbox [aria-hidden] [ref=f6e3426]
+                      - text: 4 GHz & above
+              - group [ref=f6e3428]:
+                - heading "Battery Power" [level=2] [ref=f6e3429]
+                - list "Battery Power" [ref=f6e3430]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3431]:
+                    - link "Apply the filter Up to 3,499 mAh to narrow results" [ref=f6e3433] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_two_browse-bin%3A212256822031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=212256819031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_two_browse-bin_1&ds=v1%3AHjqLMWNfBjdw%2F6KyMg8eHF%2BwBMmFpGrCPZBsF5bd8ws
+                      - checkbox [aria-hidden] [ref=f6e3436]
+                      - text: Up to 3,499 mAh
+                  - listitem "Popular Shopping Ideas" [ref=f6e3438]:
+                    - link "Apply the filter 5,000 to 6,499 mAh to narrow results" [ref=f6e3440] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_two_browse-bin%3A212256820031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=212256819031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_two_browse-bin_2&ds=v1%3AxQF%2FE7jVXadwVNG3LL1qRGa3hoiWA%2B0we9geqvF1kdQ
+                      - checkbox [aria-hidden] [ref=f6e3443]
+                      - text: 5,000 to 6,499 mAh
+                  - listitem "Popular Shopping Ideas" [ref=f6e3445]:
+                    - link "Apply the filter 6,500 mAh & above to narrow results" [ref=f6e3447] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_two_browse-bin%3A212256823031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=212256819031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_two_browse-bin_3&ds=v1%3AtloG3FHOAvE0jUQRXD8QgnE%2BC7LZYhTS%2B7X9u7jX4c4
+                      - checkbox [aria-hidden] [ref=f6e3450]
+                      - text: 6,500 mAh & above
+              - group [ref=f6e3452]:
+                - heading "Battery Life" [level=2] [ref=f6e3453]
+                - list "Battery Life" [ref=f6e3454]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3455]:
+                    - link "Apply the filter Up to 3 hours to narrow results" [ref=f6e3457] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_four_browse-bin%3A27857098031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27857093031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_four_browse-bin_1&ds=v1%3ALHYZO6mONz59H7JpdZm7a678DcaKZOwuZWumhLNB9p4
+                      - checkbox [aria-hidden] [ref=f6e3460]
+                      - text: Up to 3 hours
+                  - listitem "Popular Shopping Ideas" [ref=f6e3462]:
+                    - link "Apply the filter 4 to 6 hours to narrow results" [ref=f6e3464] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_four_browse-bin%3A27857097031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27857093031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_four_browse-bin_2&ds=v1%3AiS3%2BS%2BE4NPGZwo5QPDUtoGH5pJZhEOakKCrVRBma4oI
+                      - checkbox [aria-hidden] [ref=f6e3467]
+                      - text: 4 to 6 hours
+                  - listitem "Popular Shopping Ideas" [ref=f6e3469]:
+                    - link "Apply the filter 7 to 9 hours to narrow results" [ref=f6e3471] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_four_browse-bin%3A27857096031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27857093031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_four_browse-bin_3&ds=v1%3AMLAxeN85V6R2PErwaV%2FD2sDPlFNlkYtnHN26jcIBTeA
+                      - checkbox [aria-hidden] [ref=f6e3474]
+                      - text: 7 to 9 hours
+                  - listitem "Popular Shopping Ideas" [ref=f6e3476]:
+                    - link "Apply the filter 10 to 13 hours to narrow results" [ref=f6e3478] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_four_browse-bin%3A27857095031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27857093031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_four_browse-bin_4&ds=v1%3A681fO%2FXIw%2FtnE3UoS99Ff6%2B9FGb8cqpNzdHs5UGNuU4
+                      - checkbox [aria-hidden] [ref=f6e3481]
+                      - text: 10 to 13 hours
+                  - listitem "Popular Shopping Ideas" [ref=f6e3483]:
+                    - link "Apply the filter 14 hours & above to narrow results" [ref=f6e3485] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_four_browse-bin%3A27857094031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27857093031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_four_browse-bin_5&ds=v1%3APDxESpwhx7LODOhm5HqTZ01RrXOkQr20wdtAgQgmUgU
+                      - checkbox [aria-hidden] [ref=f6e3488]
+                      - text: 14 hours & above
+              - group [ref=f6e3490]:
+                - heading "Front Camera Resolution" [level=2] [ref=f6e3491]
+                - list "Front Camera Resolution" [ref=f6e3492]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3493]:
+                    - link "Apply the filter Up to 1 MP to narrow results" [ref=f6e3495] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101014794470111%3A85886131031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=85886088031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101014794470111_1&ds=v1%3Aue7AJzSyj7ithy%2FsNJf4g0VETSwQMsSVW6qrbRpUi1Y
+                      - checkbox [aria-hidden] [ref=f6e3498]
+                      - text: Up to 1 MP
+                  - listitem "Popular Shopping Ideas" [ref=f6e3500]:
+                    - link "Apply the filter 1.0 to 1.9 MP to narrow results" [ref=f6e3502] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101014794470111%3A85886129031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=85886088031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101014794470111_2&ds=v1%3APk3fqC%2FJwCSh4R5abOE7%2FWiegfd3yOiiewzAcp0lrrQ
+                      - checkbox [aria-hidden] [ref=f6e3505]
+                      - text: 1.0 to 1.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=f6e3507]:
+                    - link "Apply the filter 2.0 to 2.9 MP to narrow results" [ref=f6e3509] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101014794470111%3A85886132031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=85886088031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101014794470111_3&ds=v1%3AC%2FYuZrGfTU%2FGNNhbB4yYP7WgJwSfDl%2ByrCq2Kdk0e5U
+                      - checkbox [aria-hidden] [ref=f6e3512]
+                      - text: 2.0 to 2.9 MP
+                  - listitem "Popular Shopping Ideas" [ref=f6e3514]:
+                    - link "Apply the filter 3.0 MP & above to narrow results" [ref=f6e3516] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101014794470111%3A85886130031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=85886088031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101014794470111_4&ds=v1%3ATv%2FrJazviiNNdn2MnV8ePau1PoI03AiMc8Mrbsh5Na4
+                      - checkbox [aria-hidden] [ref=f6e3519]
+                      - text: 3.0 MP & above
+              - group [ref=f6e3521]:
+                - heading "Thickness" [level=2] [ref=f6e3522]
+                - list "Thickness" [ref=f6e3523]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3524]:
+                    - link "Apply the filter Up to 2.9 cm to narrow results" [ref=f6e3526] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015573846111%3A100766923031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100766822031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015573846111_1&ds=v1%3AS9WLG4CJDsHmn%2FVA51%2BhW9l8HoxpP8QVjcOZfrqs9hw
+                      - checkbox [aria-hidden] [ref=f6e3529]
+                      - text: Up to 2.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f6e3531]:
+                    - link "Apply the filter 3 to 4.9 cm to narrow results" [ref=f6e3533] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015573846111%3A100766924031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100766822031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015573846111_2&ds=v1%3Ax2y3OBaA5ApgNN2fKVoSTGrMAJp8oWg4dT1RuB3LzEs
+                      - checkbox [aria-hidden] [ref=f6e3536]
+                      - text: 3 to 4.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f6e3538]:
+                    - link "Apply the filter 5 to 7.9 cm to narrow results" [ref=f6e3540] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015573846111%3A100766925031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100766822031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015573846111_3&ds=v1%3AYG4oitmWN6Fk2HOwJGxvwsxc%2Bes7BQbmmIermaV5ViM
+                      - checkbox [aria-hidden] [ref=f6e3543]
+                      - text: 5 to 7.9 cm
+                  - listitem "Popular Shopping Ideas" [ref=f6e3545]:
+                    - link "Apply the filter 8 cm & above to narrow results" [ref=f6e3547] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015573846111%3A100766926031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100766822031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015573846111_4&ds=v1%3Ajo3uLvU4Bkg6pWxSyIoQjNxBgH9AWJ9hexb5V9FuURc
+                      - checkbox [aria-hidden] [ref=f6e3550]
+                      - text: 8 cm & above
+              - group [ref=f6e3552]:
+                - heading "Maximum Display Brightness" [level=2] [ref=f6e3553]
+                - list "Maximum Display Brightness" [ref=f6e3554]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3555]:
+                    - link "Apply the filter 279 to 319 to narrow results" [ref=f6e3557] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015529733111%3A100619478031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619457031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015529733111_1&ds=v1%3A32bstfKvhwNlFuq3fhiZl%2B3O46KEebCavnz4nA8p8w8
+                      - checkbox [aria-hidden] [ref=f6e3560]
+                      - text: 279 to 319
+                  - listitem "Popular Shopping Ideas" [ref=f6e3562]:
+                    - link "Apply the filter 320 to 360 to narrow results" [ref=f6e3564] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015529733111%3A100619479031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619457031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015529733111_2&ds=v1%3AxVFCo%2FIWsRBW8bQdf3R9J0KmuYnjyOQ088DV0XDZE%2BY
+                      - checkbox [aria-hidden] [ref=f6e3567]
+                      - text: 320 to 360
+                  - listitem "Popular Shopping Ideas" [ref=f6e3569]:
+                    - link "Apply the filter 361 & above to narrow results" [ref=f6e3571] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015529733111%3A100619480031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619457031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015529733111_3&ds=v1%3A%2B0h988GUEpNNnhBWwBejdycOJoQlm9i2mu9R8K6QOFI
+                      - checkbox [aria-hidden] [ref=f6e3574]
+                      - text: 361 & above
+              - group [ref=f6e3576]:
+                - heading "Resolution" [level=2] [ref=f6e3577]
+                - list "Resolution" [ref=f6e3578]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3579]:
+                    - link "Apply the filter 1024 x 600 to narrow results" [ref=f6e3581] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015430120111%3A100149039031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100149020031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015430120111_1&ds=v1%3ABZAb76Es6IRGxHaGX1reRly7QItI%2F49X2xLQq%2FRjYjI
+                      - checkbox [aria-hidden] [ref=f6e3584]
+                      - text: 1024 x 600
+                  - listitem "Popular Shopping Ideas" [ref=f6e3586]:
+                    - link "Apply the filter 1024 x 768 pixels to narrow results" [ref=f6e3588] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015430120111%3A100149067031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100149020031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015430120111_2&ds=v1%3A6WKJHvCIauF432D8rtrugsZAaRjn4BI%2BhUJLrI1TFgY
+                      - checkbox [aria-hidden] [ref=f6e3591]
+                      - text: 1024 x 768 pixels
+                  - listitem "Popular Shopping Ideas" [ref=f6e3593]:
+                    - link "Apply the filter 1280 x 800 pixels to narrow results" [ref=f6e3595] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015430120111%3A100149057031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100149020031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015430120111_3&ds=v1%3ALNb3JAGRmTUIAS%2BXDn1iiB8dScaVbkBMrYc5tiTdM0s
+                      - checkbox [aria-hidden] [ref=f6e3598]
+                      - text: 1280 x 800 pixels
+                  - listitem "Popular Shopping Ideas" [ref=f6e3600]:
+                    - link "Apply the filter 1340 x 800 to narrow results" [ref=f6e3602] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015430120111%3A100149042031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100149020031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015430120111_4&ds=v1%3AH%2BKxfpOhi3YD9IBiEDGeaPIXcj4s369dwCoSk7VFGiM
+                      - checkbox [aria-hidden] [ref=f6e3605]
+                      - text: 1340 x 800
+                  - listitem "Popular Shopping Ideas" [ref=f6e3607]:
+                    - link "Apply the filter 1920 x 1080 pixels to narrow results" [ref=f6e3609] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015430120111%3A100149047031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100149020031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015430120111_5&ds=v1%3AUq5twfyo7WNoXybLXv0IWgHw4jPk%2F%2FVnAISz%2Bg%2FyctI
+                      - checkbox [aria-hidden] [ref=f6e3612]
+                      - text: 1920 x 1080 pixels
+                  - listitem "Popular Shopping Ideas" [ref=f6e3614]:
+                    - link "Apply the filter 1920 x 1200 pixels to narrow results" [ref=f6e3616] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015430120111%3A100149038031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100149020031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015430120111_6&ds=v1%3AjUBMfiW0qnle3VJUgLqhOUS%2Bc%2B8yJr%2BBD5sInGpObVg
+                      - checkbox [aria-hidden] [ref=f6e3619]
+                      - text: 1920 x 1200 pixels
+                  - listitem "Popular Shopping Ideas" [ref=f6e3621]:
+                    - link "Apply the filter 2000 x 1200 to narrow results" [ref=f6e3623] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015430120111%3A100149066031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100149020031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015430120111_7&ds=v1%3AUzkPStxd7rjaELuU76boGG3tJmtonetIOJ6X9QVotcw
+                      - checkbox [aria-hidden] [ref=f6e3626]
+                      - text: 2000 x 1200
+                  - listitem [ref=f6e3628]:
+                    - button "See more, Resolution" [ref=f6e3631] [cursor=pointer]: See more
+              - group [ref=f6e3633]:
+                - heading "Operating System" [level=2] [ref=f6e3634]
+                - list "Operating System" [ref=f6e3635]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3636]:
+                    - link "Apply the filter Android to narrow results" [ref=f6e3638] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003289497111%3A28234313031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28234282031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003289497111_1&ds=v1%3AB%2BaCun6LhyxPc7QyI7MXiO3XOb4q2r8saZLEurg3wu4
+                      - checkbox [aria-hidden] [ref=f6e3641]
+                      - text: Android
+                  - listitem "Popular Shopping Ideas" [ref=f6e3643]:
+                    - link "Apply the filter iPadOS to narrow results" [ref=f6e3645] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003289497111%3A100722446031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28234282031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003289497111_2&ds=v1%3AS8DSX9kTgEOCiCzHe176z7p9h1uRey9CP0JbncAP52Q
+                      - checkbox [aria-hidden] [ref=f6e3648]
+                      - text: iPadOS
+                  - listitem "Popular Shopping Ideas" [ref=f6e3650]:
+                    - link "Apply the filter Android 12 to narrow results" [ref=f6e3652] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003289497111%3A74858038031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28234282031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003289497111_3&ds=v1%3Ab3WQDswRqbO9HwSEGEVZigS3JTzgHSnmSiqlRMMKuRU
+                      - checkbox [aria-hidden] [ref=f6e3655]
+                      - text: Android 12
+                  - listitem "Popular Shopping Ideas" [ref=f6e3657]:
+                    - link "Apply the filter Android 10 to narrow results" [ref=f6e3659] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003289497111%3A28234345031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28234282031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003289497111_4&ds=v1%3AIyQre2DuefogrOZ%2BaodkPbm1kwlBve6JmOEavtXTqhc
+                      - checkbox [aria-hidden] [ref=f6e3662]
+                      - text: Android 10
+                  - listitem "Popular Shopping Ideas" [ref=f6e3664]:
+                    - link "Apply the filter Android 11 to narrow results" [ref=f6e3666] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003289497111%3A28234339031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28234282031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003289497111_5&ds=v1%3AYMs%2FBHwWSsU5Nn3qxFniOZq75Hl08ndR9JYpXplDKF4
+                      - checkbox [aria-hidden] [ref=f6e3669]
+                      - text: Android 11
+                  - listitem "Popular Shopping Ideas" [ref=f6e3671]:
+                    - link "Apply the filter Android 13 to narrow results" [ref=f6e3673] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003289497111%3A100722449031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28234282031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003289497111_6&ds=v1%3A5b26HEN7WD%2FhbkBsMVeGgwxFapHn8CqlfW%2FFOIwXui4
+                      - checkbox [aria-hidden] [ref=f6e3676]
+                      - text: Android 13
+                  - listitem "Popular Shopping Ideas" [ref=f6e3678]:
+                    - link "Apply the filter Windows 11 Home to narrow results" [ref=f6e3680] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003289497111%3A100722452031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28234282031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003289497111_7&ds=v1%3AixziyVL10qV8X3mRL5J%2FW1EhpS1nWQb4NJ4DlKUNwFY
+                      - checkbox [aria-hidden] [ref=f6e3683]
+                      - text: Windows 11 Home
+              - group [ref=f6e3685]:
+                - heading "USB Ports" [level=2] [ref=f6e3686]
+                - list "USB Ports" [ref=f6e3687]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3688]:
+                    - link "Apply the filter 1 to narrow results" [ref=f6e3690] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015541484111%3A100637409031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100637111031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015541484111_1&ds=v1%3ALcoW8TCDTQ0x%2BEzcwRcHv9qqHcO5qfy582HOHZZE4TM
+                      - checkbox [aria-hidden] [ref=f6e3693]
+                      - text: "1"
+                  - listitem "Popular Shopping Ideas" [ref=f6e3695]:
+                    - link "Apply the filter 2 to narrow results" [ref=f6e3697] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015541484111%3A100637405031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100637111031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015541484111_2&ds=v1%3AmE06QsNcpFMDhNTLuKYKhxYxKrRuw%2BJKCFlAEm9XEGc
+                      - checkbox [aria-hidden] [ref=f6e3700]
+                      - text: "2"
+              - group [ref=f6e3702]:
+                - heading "Connectivity" [level=2] [ref=f6e3703]
+                - list "Connectivity" [ref=f6e3704]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3705]:
+                    - link "Apply the filter AUX to narrow results" [ref=f6e3707] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534140111%3A100715658031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100715529031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534140111_1&ds=v1%3ARSIrmz48uluUTUPseG7XnD4kyy0Ll3oK0GvsZGYUvy0
+                      - checkbox [aria-hidden] [ref=f6e3710]
+                      - text: AUX
+                  - listitem "Popular Shopping Ideas" [ref=f6e3712]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=f6e3714] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534140111%3A100715655031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100715529031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534140111_2&ds=v1%3Aj7M0%2Fn7HpDbzqMjdiTX66W7iyTghS4KsmY8AY7zFVOk
+                      - checkbox [aria-hidden] [ref=f6e3717]
+                      - text: Bluetooth
+                  - listitem "Popular Shopping Ideas" [ref=f6e3719]:
+                    - link "Apply the filter Cellular to narrow results" [ref=f6e3721] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534140111%3A100715661031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100715529031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534140111_3&ds=v1%3A3irhRAuPjjlMVC%2FQcD5vLbz9So42ghBDSjMp%2BhX6jqY
+                      - checkbox [aria-hidden] [ref=f6e3724]
+                      - text: Cellular
+                  - listitem "Popular Shopping Ideas" [ref=f6e3726]:
+                    - link "Apply the filter Ethernet to narrow results" [ref=f6e3728] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534140111%3A100715657031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100715529031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534140111_4&ds=v1%3APknxJ75nkKZ4XrYP49g3naq2IYguUhuAhBozdSwBr4k
+                      - checkbox [aria-hidden] [ref=f6e3731]
+                      - text: Ethernet
+                  - listitem "Popular Shopping Ideas" [ref=f6e3733]:
+                    - link "Apply the filter HDMI to narrow results" [ref=f6e3735] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534140111%3A100715659031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100715529031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534140111_5&ds=v1%3AXtCAaVkC1xt8H2yNyfThZBykEtqPzzzUj6fXoDY5mMg
+                      - checkbox [aria-hidden] [ref=f6e3738]
+                      - text: HDMI
+                  - listitem "Popular Shopping Ideas" [ref=f6e3740]:
+                    - link "Apply the filter USB to narrow results" [ref=f6e3742] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534140111%3A100715660031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100715529031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534140111_6&ds=v1%3AGr2AYhZdqyR5xFcJ8zbU8uaTR%2Bq8YGNElq1ROhdqn64
+                      - checkbox [aria-hidden] [ref=f6e3745]
+                      - text: USB
+                  - listitem "Popular Shopping Ideas" [ref=f6e3747]:
+                    - link "Apply the filter Wi-Fi to narrow results" [ref=f6e3749] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015534140111%3A100715654031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100715529031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015534140111_7&ds=v1%3Ad6E7jod7BJrgmfnEY5057LDAp1AOs2WyG0ODQ75AmhA
+                      - checkbox [aria-hidden] [ref=f6e3752]
+                      - text: Wi-Fi
+              - group [ref=f6e3754]:
+                - heading "Cellular Technology" [level=2] [ref=f6e3755]
+                - list "Cellular Technology" [ref=f6e3756]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3757]:
+                    - link "Apply the filter 2G to narrow results" [ref=f6e3759] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003317844111%3A28397149031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397147031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003317844111_1&ds=v1%3AkIqO3M8ggw8ghsUTEnd6vzG0PKf%2FeYCRU6nqRbrCRMo
+                      - checkbox [aria-hidden] [ref=f6e3762]
+                      - text: 2G
+                  - listitem "Popular Shopping Ideas" [ref=f6e3764]:
+                    - link "Apply the filter 3G to narrow results" [ref=f6e3766] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003317844111%3A28397150031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397147031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003317844111_2&ds=v1%3ATuiX%2BmWXrgqVEoK3tAYIZy%2FfSoY8Op5mQdzH2b1lHYo
+                      - checkbox [aria-hidden] [ref=f6e3769]
+                      - text: 3G
+                  - listitem "Popular Shopping Ideas" [ref=f6e3771]:
+                    - link "Apply the filter 4G to narrow results" [ref=f6e3773] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003317844111%3A28397151031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397147031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003317844111_3&ds=v1%3AurBbY3VlbYfjNDfP6IaO5F5qBTETWByhaTnLYwZZv7w
+                      - checkbox [aria-hidden] [ref=f6e3776]
+                      - text: 4G
+                  - listitem "Popular Shopping Ideas" [ref=f6e3778]:
+                    - link "Apply the filter 5G to narrow results" [ref=f6e3780] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003317844111%3A28397152031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=28397147031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003317844111_4&ds=v1%3AQg3Uq4E8KHj1opdAu3e6Ck0wWLb4%2BdLmP%2FWIqTM%2FQNY
+                      - checkbox [aria-hidden] [ref=f6e3783]
+                      - text: 5G
+              - group [ref=f6e3785]:
+                - heading "RAM Size" [level=2] [ref=f6e3786]
+                - list "RAM Size" [ref=f6e3787]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3788]:
+                    - link "Apply the filter 2 GB to narrow results" [ref=f6e3790] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_fourteen_browse-bin%3A27906416031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27906415031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_fourteen_browse-bin_1&ds=v1%3AcUvEDozfA8ZbT5zybwFzFprQLvrEuDrhU1OgbEhnivg
+                      - checkbox [aria-hidden] [ref=f6e3793]
+                      - text: 2 GB
+                  - listitem "Popular Shopping Ideas" [ref=f6e3795]:
+                    - link "Apply the filter 3 GB to narrow results" [ref=f6e3797] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_fourteen_browse-bin%3A27906419031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27906415031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_fourteen_browse-bin_2&ds=v1%3AbfctQSp1kp2NxF8vJSqu518PM8YK0aAx%2Fi6CL6LxxhM
+                      - checkbox [aria-hidden] [ref=f6e3800]
+                      - text: 3 GB
+                  - listitem "Popular Shopping Ideas" [ref=f6e3802]:
+                    - link "Apply the filter 4 GB to narrow results" [ref=f6e3804] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_fourteen_browse-bin%3A27906421031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27906415031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_fourteen_browse-bin_3&ds=v1%3Aa79ondjYPwokYA7wqvhubsCvIlM3yqR8tVO8KTem3sY
+                      - checkbox [aria-hidden] [ref=f6e3807]
+                      - text: 4 GB
+                  - listitem "Popular Shopping Ideas" [ref=f6e3809]:
+                    - link "Apply the filter 6 GB to narrow results" [ref=f6e3811] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_fourteen_browse-bin%3A27906420031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27906415031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_fourteen_browse-bin_4&ds=v1%3AiD5rlleReAYRRQfPpuTULrGDG%2BCxwwfT0aZhdQzzkk8
+                      - checkbox [aria-hidden] [ref=f6e3814]
+                      - text: 6 GB
+                  - listitem "Popular Shopping Ideas" [ref=f6e3816]:
+                    - link "Apply the filter 8 GB to narrow results" [ref=f6e3818] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_fourteen_browse-bin%3A27906423031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27906415031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_fourteen_browse-bin_5&ds=v1%3A%2BiwErl%2Bii7eMmz0DdKFkVU3byynv5tXRNxfFBinJOTY
+                      - checkbox [aria-hidden] [ref=f6e3821]
+                      - text: 8 GB
+                  - listitem "Popular Shopping Ideas" [ref=f6e3823]:
+                    - link "Apply the filter 16 GB to narrow results" [ref=f6e3825] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_fourteen_browse-bin%3A27906424031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27906415031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_fourteen_browse-bin_6&ds=v1%3A0PpKKfkbYKRBH5g4PBpb25L%2FSSKLPK%2FduGk%2Fey0iQTo
+                      - checkbox [aria-hidden] [ref=f6e3828]
+                      - text: 16 GB
+                  - listitem "Popular Shopping Ideas" [ref=f6e3830]:
+                    - link "Apply the filter 32 GB to narrow results" [ref=f6e3832] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_fourteen_browse-bin%3A27906418031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27906415031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_fourteen_browse-bin_7&ds=v1%3AiZy0dHR38SY4I345E3TCerOWqwDHZDS7x%2Fq7iCELGbU
+                      - checkbox [aria-hidden] [ref=f6e3835]
+                      - text: 32 GB
+                  - listitem "Popular Shopping Ideas" [ref=f6e3837]:
+                    - link "Apply the filter 64 GB & above to narrow results" [ref=f6e3839] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_fourteen_browse-bin%3A27906417031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27906415031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_fourteen_browse-bin_8&ds=v1%3A%2F4agw2eQvLc56NPulBBJJd7PMiBTnHDqfUsDUdTFOi0
+                      - checkbox [aria-hidden] [ref=f6e3842]
+                      - text: 64 GB & above
+              - group [ref=f6e3844]:
+                - heading "Generation" [level=2] [ref=f6e3845]
+                - list "Generation" [ref=f6e3846]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3847]:
+                    - link "Apply the filter 1st Generation to narrow results" [ref=f6e3849] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003212735111%3A27977990031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27977982031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003212735111_1&ds=v1%3ANjrvGwh3Tw9F5sc0XJsXk3EeztsoETRaSM3vQcfdpYs
+                      - checkbox [aria-hidden] [ref=f6e3852]
+                      - text: 1st Generation
+                  - listitem "Popular Shopping Ideas" [ref=f6e3854]:
+                    - link "Apply the filter 12th Generation to narrow results" [ref=f6e3856] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003212735111%3A92029449031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27977982031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003212735111_2&ds=v1%3AQn10ryeS0cjyS7p54FvJeh6Jl7gcnonSQQkcGCyE9Bc
+                      - checkbox [aria-hidden] [ref=f6e3859]
+                      - text: 12th Generation
+                  - listitem "Popular Shopping Ideas" [ref=f6e3861]:
+                    - link "Apply the filter 2nd Generation to narrow results" [ref=f6e3863] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003212735111%3A27977992031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27977982031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003212735111_3&ds=v1%3AvXQDBvDPLDBO3Nx0ov8THtyu0IsdRPY2adVSX6XelcM
+                      - checkbox [aria-hidden] [ref=f6e3866]
+                      - text: 2nd Generation
+                  - listitem "Popular Shopping Ideas" [ref=f6e3868]:
+                    - link "Apply the filter 11th Generation to narrow results" [ref=f6e3870] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003212735111%3A27977985031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27977982031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003212735111_4&ds=v1%3Ay4oJbdlmvCeWBUC2QE0dm6YGWvwXQ10ZAAFV%2BM%2FRVbQ
+                      - checkbox [aria-hidden] [ref=f6e3873]
+                      - text: 11th Generation
+                  - listitem "Popular Shopping Ideas" [ref=f6e3875]:
+                    - link "Apply the filter 10th Generation to narrow results" [ref=f6e3877] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003212735111%3A27977987031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27977982031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003212735111_5&ds=v1%3Aqh8b6Ps9lLP2ORpIoV0EkemwWPvUcCGaxzrfeXL68ac
+                      - checkbox [aria-hidden] [ref=f6e3880]
+                      - text: 10th Generation
+                  - listitem "Popular Shopping Ideas" [ref=f6e3882]:
+                    - link "Apply the filter 8th Generation to narrow results" [ref=f6e3884] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003212735111%3A27977991031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27977982031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003212735111_6&ds=v1%3AgOJYlNNhaVEPyDtjWfw2JzE5%2FA%2F2e3t0izvms3xaMUw
+                      - checkbox [aria-hidden] [ref=f6e3887]
+                      - text: 8th Generation
+                  - listitem "Popular Shopping Ideas" [ref=f6e3889]:
+                    - link "Apply the filter 5th Generation to narrow results" [ref=f6e3891] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003212735111%3A27977983031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27977982031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003212735111_7&ds=v1%3A6x4r632wVU16XV51cpcy5%2Fj%2BfvdzqX2NRzNt4BMWLjY
+                      - checkbox [aria-hidden] [ref=f6e3894]
+                      - text: 5th Generation
+                  - listitem [ref=f6e3896]:
+                    - button "See more, Generation" [ref=f6e3899] [cursor=pointer]: See more
+              - group [ref=f6e3901]:
+                - heading "CPU Manufacturer" [level=2] [ref=f6e3902]
+                - list "CPU Manufacturer" [ref=f6e3903]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3904]:
+                    - link "Apply the filter Allwinner to narrow results" [ref=f6e3906] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_eleven_browse-bin%3A27365991031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27365980031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_eleven_browse-bin_1&ds=v1%3AZc2E13taiWZcw6SyGzI%2Bwzvb9JzlVyvChzMAmJLlGmM
+                      - checkbox [aria-hidden] [ref=f6e3909]
+                      - text: Allwinner
+                  - listitem "Popular Shopping Ideas" [ref=f6e3911]:
+                    - link "Apply the filter Apple to narrow results" [ref=f6e3913] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_eleven_browse-bin%3A27365986031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27365980031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_eleven_browse-bin_2&ds=v1%3AqulYSiIXogyNf%2Ft4T9N%2BLPCO17Xmzn61dbAEH1ONt4g
+                      - checkbox [aria-hidden] [ref=f6e3916]
+                      - text: Apple
+                  - listitem "Popular Shopping Ideas" [ref=f6e3918]:
+                    - link "Apply the filter ARM to narrow results" [ref=f6e3920] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_eleven_browse-bin%3A27365983031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27365980031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_eleven_browse-bin_3&ds=v1%3AIn3ESt7%2BJFp9lsewBRgjCbL4vwJCqc3ZW6Wo9NJHnuQ
+                      - checkbox [aria-hidden] [ref=f6e3923]
+                      - text: ARM
+                  - listitem "Popular Shopping Ideas" [ref=f6e3925]:
+                    - link "Apply the filter Intel to narrow results" [ref=f6e3927] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_eleven_browse-bin%3A27365981031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27365980031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_eleven_browse-bin_4&ds=v1%3ARDAngpgLOcYQoqHPgJP9x%2BWFbUYj8ize4MrrsBhGHVA
+                      - checkbox [aria-hidden] [ref=f6e3930]
+                      - text: Intel
+                  - listitem "Popular Shopping Ideas" [ref=f6e3932]:
+                    - link "Apply the filter MediaTek to narrow results" [ref=f6e3934] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_eleven_browse-bin%3A56611013031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27365980031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_eleven_browse-bin_5&ds=v1%3AkPZwSo%2FeBkgvV%2FxAkqUooeR7DwS%2Bz8ntbsRH30kfjCQ
+                      - checkbox [aria-hidden] [ref=f6e3937]
+                      - text: MediaTek
+                  - listitem "Popular Shopping Ideas" [ref=f6e3939]:
+                    - link "Apply the filter Qualcomm to narrow results" [ref=f6e3941] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_eleven_browse-bin%3A27365989031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27365980031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_eleven_browse-bin_6&ds=v1%3AktTSDExRYy8WjjXpaBbGJaRdyneUKB1%2BibF6LTsYB8o
+                      - checkbox [aria-hidden] [ref=f6e3944]
+                      - text: Qualcomm
+                  - listitem "Popular Shopping Ideas" [ref=f6e3946]:
+                    - link "Apply the filter Samsung to narrow results" [ref=f6e3948] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_feature_eleven_browse-bin%3A27365988031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=27365980031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_feature_eleven_browse-bin_7&ds=v1%3AODKJnKa05zooVL%2BajufoeZUwPMgwsXLeOY926znwvbs
+                      - checkbox [aria-hidden] [ref=f6e3951]
+                      - text: Samsung
+                  - listitem [ref=f6e3953]:
+                    - button "See more, CPU Manufacturer" [ref=f6e3956] [cursor=pointer]: See more
+              - group [ref=f6e3958]:
+                - heading "Hardware Interface" [level=2] [ref=f6e3959]
+                - list "Hardware Interface" [ref=f6e3960]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e3961]:
+                    - link "Apply the filter 3.5mm Audio to narrow results" [ref=f6e3963] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016646996111%3A207746547031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207746496031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016646996111_1&ds=v1%3AaVyqiwC3Am5P%2FoqvN4JkvgYEwxuxbKP488XA5laf6Dc
+                      - checkbox [aria-hidden] [ref=f6e3966]
+                      - text: 3.5mm Audio
+                  - listitem "Popular Shopping Ideas" [ref=f6e3968]:
+                    - link "Apply the filter 802.11 ac/b/g/n to narrow results" [ref=f6e3970] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016646996111%3A207746586031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207746496031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016646996111_2&ds=v1%3AgyNgKwTRMonqvx2eg1rd05EEoLDyn%2BnzNSGJUv8HjSI
+                      - checkbox [aria-hidden] [ref=f6e3973]
+                      - text: 802.11 ac/b/g/n
+                  - listitem "Popular Shopping Ideas" [ref=f6e3975]:
+                    - link "Apply the filter 802.11 b/g/n to narrow results" [ref=f6e3977] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016646996111%3A207746537031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207746496031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016646996111_3&ds=v1%3AaONWEmbHbUL3L0p4UD4Xn%2FV0%2BiWoo1TVuHcffVweSQg
+                      - checkbox [aria-hidden] [ref=f6e3980]
+                      - text: 802.11 b/g/n
+                  - listitem "Popular Shopping Ideas" [ref=f6e3982]:
+                    - link "Apply the filter Bluetooth to narrow results" [ref=f6e3984] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016646996111%3A207746621031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207746496031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016646996111_4&ds=v1%3AXH4Wnt07OVAw9FvcDhAdfHWozxbu3Mgimbot6GaRV1A
+                      - checkbox [aria-hidden] [ref=f6e3987]
+                      - text: Bluetooth
+                  - listitem "Popular Shopping Ideas" [ref=f6e3989]:
+                    - link "Apply the filter Bluetooth 5 to narrow results" [ref=f6e3991] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016646996111%3A207746628031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207746496031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016646996111_5&ds=v1%3AWUP4yc0dSTYFGpmAGF6kqqoLCmN0diaQc0CVFPAuB3E
+                      - checkbox [aria-hidden] [ref=f6e3994]
+                      - text: Bluetooth 5
+                  - listitem "Popular Shopping Ideas" [ref=f6e3996]:
+                    - link "Apply the filter Built-in Flash Memory to narrow results" [ref=f6e3998] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016646996111%3A207746540031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207746496031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016646996111_6&ds=v1%3AV2vLx5y16xfO2ZHUIhSBqlAG7X1V28p%2B%2FSco0kdKNqc
+                      - checkbox [aria-hidden] [ref=f6e4001]
+                      - text: Built-in Flash Memory
+                  - listitem "Popular Shopping Ideas" [ref=f6e4003]:
+                    - link "Apply the filter DisplayPort to narrow results" [ref=f6e4005] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101016646996111%3A207746512031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=207746496031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101016646996111_7&ds=v1%3A43HAGNCcpISMY4K89R1YqGC2u0eJlu17seTtCl5dhTc
+                      - checkbox [aria-hidden] [ref=f6e4008]
+                      - text: DisplayPort
+                  - listitem [ref=f6e4010]:
+                    - button "See more, Hardware Interface" [ref=f6e4013] [cursor=pointer]: See more
+              - group [ref=f6e4015]:
+                - heading "Country of Origin" [level=2] [ref=f6e4016]
+                - list "Country of Origin" [ref=f6e4017]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e4018]:
+                    - link "Apply the filter India to narrow results" [ref=f6e4020] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_country_of_origin-bin%3AIN&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=215263484031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_country_of_origin-bin_1&ds=v1%3AUIl41lLfJXVqKJ74rVe1nr4z%2Bc1A4yENzBwva4Jlq3c
+                      - checkbox [aria-hidden] [ref=f6e4023]
+                      - text: India
+                  - listitem "Popular Shopping Ideas" [ref=f6e4025]:
+                    - link "Apply the filter China to narrow results" [ref=f6e4027] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_country_of_origin-bin%3ACN&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=215263484031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_country_of_origin-bin_2&ds=v1%3Ar4Lr%2FbryDLr4PMOugsnHgbjxMlbiteZ3Rm%2FIQiX14Pg
+                      - checkbox [aria-hidden] [ref=f6e4030]
+                      - text: China
+                  - listitem "Popular Shopping Ideas" [ref=f6e4032]:
+                    - link "Apply the filter United States to narrow results" [ref=f6e4034] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_country_of_origin-bin%3AUS&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=215263484031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_country_of_origin-bin_3&ds=v1%3A5lXJJMW9v7vbSGn4TEAS6aiR5eUKotn8jMzGDZ%2BBJfg
+                      - checkbox [aria-hidden] [ref=f6e4037]
+                      - text: United States
+                  - listitem "Popular Shopping Ideas" [ref=f6e4039]:
+                    - link "Apply the filter Hong Kong to narrow results" [ref=f6e4041] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_country_of_origin-bin%3AHK&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=215263484031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_country_of_origin-bin_4&ds=v1%3AjZsDl4wubp%2BiKxgqBRI1L8p5WahL1KjN302Xa%2Fn7VpU
+                      - checkbox [aria-hidden] [ref=f6e4044]
+                      - text: Hong Kong
+                  - listitem "Popular Shopping Ideas" [ref=f6e4046]:
+                    - link "Apply the filter Vietnam to narrow results" [ref=f6e4048] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_country_of_origin-bin%3AVN&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=215263484031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_country_of_origin-bin_5&ds=v1%3A8XkJ4PLtEZ30YhlPhKGxM4R9cTBvrBQJykj6V8bnDIE
+                      - checkbox [aria-hidden] [ref=f6e4051]
+                      - text: Vietnam
+                  - listitem [ref=f6e4053]:
+                    - button "See more, Country of Origin" [ref=f6e4056] [cursor=pointer]: See more
+              - group [ref=f6e4058]:
+                - heading "Display Maximum Resolution" [level=2] [ref=f6e4059]
+                - list "Display Maximum Resolution" [ref=f6e4060]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e4061]:
+                    - link "Apply the filter 1280 x 800 to narrow results" [ref=f6e4063] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101017149530111%3A213950151031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=213950145031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101017149530111_1&ds=v1%3AzbrXvMNbpzybrJi4v%2BLHlK4xvvkxa6zKexZdixlFFa4
+                      - checkbox [aria-hidden] [ref=f6e4066]
+                      - text: 1280 x 800
+                  - listitem "Popular Shopping Ideas" [ref=f6e4068]:
+                    - link "Apply the filter 1920 x 1200 to narrow results" [ref=f6e4070] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101017149530111%3A213950149031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=213950145031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101017149530111_2&ds=v1%3AV%2F64vTNPa2lcNCPUmpyyUE4fCW22YRidk4Bw%2FdxdpLQ
+                      - checkbox [aria-hidden] [ref=f6e4073]
+                      - text: 1920 x 1200
+                  - listitem "Popular Shopping Ideas" [ref=f6e4075]:
+                    - link "Apply the filter 2732 x 2048 to narrow results" [ref=f6e4077] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101017149530111%3A213950146031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=213950145031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101017149530111_3&ds=v1%3AsSIA3mruVNVg9wiCoez6AReKSfqqkZZLWw3D5U%2B1h2M
+                      - checkbox [aria-hidden] [ref=f6e4080]
+                      - text: 2732 x 2048
+              - group [ref=f6e4082]:
+                - heading "Model Year" [level=2] [ref=f6e4083]
+                - list "Model Year" [ref=f6e4084]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e4085]:
+                    - link "Apply the filter Up to 2020 to narrow results" [ref=f6e4087] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015529998111%3A100619882031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619719031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015529998111_1&ds=v1%3AFyQevoXESa%2FPR%2Fsg%2Bg0Kgh4iQwb5bJl5%2BA8YAtTYEX8
+                      - checkbox [aria-hidden] [ref=f6e4090]
+                      - text: Up to 2020
+                  - listitem "Popular Shopping Ideas" [ref=f6e4092]:
+                    - link "Apply the filter 2021 to narrow results" [ref=f6e4094] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015529998111%3A100619875031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619719031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015529998111_2&ds=v1%3A0dE9PwqJ7pAUaE91c7Kr69dqRfjq9S46wOJmaPFbJfA
+                      - checkbox [aria-hidden] [ref=f6e4097]
+                      - text: "2021"
+                  - listitem "Popular Shopping Ideas" [ref=f6e4099]:
+                    - link "Apply the filter 2022 to narrow results" [ref=f6e4101] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015529998111%3A100619877031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619719031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015529998111_3&ds=v1%3AHT0iySudn%2BFWIjU5tUazaaTbk%2FrJa%2FrRvXJHrJPOIEs
+                      - checkbox [aria-hidden] [ref=f6e4104]
+                      - text: "2022"
+                  - listitem "Popular Shopping Ideas" [ref=f6e4106]:
+                    - link "Apply the filter 2023 to narrow results" [ref=f6e4108] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015529998111%3A100619872031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619719031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015529998111_4&ds=v1%3ANMjlVeWjC9LWLfy9Q9EeSeWzeI68T7Z9hdgsf1Z8jag
+                      - checkbox [aria-hidden] [ref=f6e4111]
+                      - text: "2023"
+                  - listitem "Popular Shopping Ideas" [ref=f6e4113]:
+                    - link "Apply the filter 2024 & above to narrow results" [ref=f6e4115] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-101015529998111%3A100619879031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=100619719031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-101015529998111_5&ds=v1%3Av2pwv9YrJ9F3s0NHK7NXL8EVTxxwlRgcEp0Z0RHNn3c
+                      - checkbox [aria-hidden] [ref=f6e4118]
+                      - text: 2024 & above
+              - group [ref=f6e4120]:
+                - heading "Storage Capacity" [level=2] [ref=f6e4121]
+                - list "Storage Capacity" [ref=f6e4122]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e4123]:
+                    - link "Apply the filter Up to 6.9 GB to narrow results" [ref=f6e4125] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003492423111%3A44322561031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=44322558031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003492423111_1&ds=v1%3A%2F5Sbf2HIBcHt4ceRGSES97%2B60hNG8UoSFFMofoWJ5uM
+                      - checkbox [aria-hidden] [ref=f6e4128]
+                      - text: Up to 6.9 GB
+                  - listitem "Popular Shopping Ideas" [ref=f6e4130]:
+                    - link "Apply the filter 7 to 11.9 GB to narrow results" [ref=f6e4132] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003492423111%3A44322559031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=44322558031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003492423111_2&ds=v1%3ACvyjdhvyQqaMYIKkFgyF8xSmjslavoLLzdKl0%2FSIcO8
+                      - checkbox [aria-hidden] [ref=f6e4135]
+                      - text: 7 to 11.9 GB
+                  - listitem "Popular Shopping Ideas" [ref=f6e4137]:
+                    - link "Apply the filter 12 to 16.9 GB to narrow results" [ref=f6e4139] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003492423111%3A44322562031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=44322558031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003492423111_3&ds=v1%3AZaLnNg1qOpDIKIgDk9Ev%2BjEVje601Nk6IikdwF5p4l4
+                      - checkbox [aria-hidden] [ref=f6e4142]
+                      - text: 12 to 16.9 GB
+                  - listitem "Popular Shopping Ideas" [ref=f6e4144]:
+                    - link "Apply the filter 17 GB & Above to narrow results" [ref=f6e4146] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1003492423111%3A44322560031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=44322558031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1003492423111_4&ds=v1%3AcK908I9r3%2FZ%2Bgfvvajcv%2FCdwhLwAuYj%2Bxifuehmj%2BaQ
+                      - checkbox [aria-hidden] [ref=f6e4149]
+                      - text: 17 GB & Above
+              - group [ref=f6e4151]:
+                - heading "Age" [level=2] [ref=f6e4152]
+                - list "Age" [ref=f6e4153]:
+                  - listitem "Popular Shopping Ideas" [ref=f6e4154]:
+                    - generic [ref=f6e4155]:
+                      - checkbox [disabled] [aria-hidden] [ref=f6e4158]
+                      - text: Up to 12 months
+                  - listitem "Popular Shopping Ideas" [ref=f6e4160]:
+                    - link "Apply the filter 1 - 2 years to narrow results" [ref=f6e4162] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1004151746091%3A1480706031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1480704031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1004151746091_2&ds=v1%3AeGWHUtbcgQClxmF6VVHVfzWoTaKs6DUUqyatsRROLHI
+                      - checkbox [aria-hidden] [ref=f6e4165]
+                      - text: 1 - 2 years
+                  - listitem "Popular Shopping Ideas" [ref=f6e4167]:
+                    - link "Apply the filter 3 - 4 years to narrow results" [ref=f6e4169] [cursor=pointer]:
+                      - /url: /s?k=Tablet&rh=p_n_g-1004151746091%3A1480707031&dc&crid=28JHPOMI3Y72E&qid=1798247486&rnid=1480704031&sprefix=tablet%2Caps%2C251&ref=sr_nr_p_n_g-1004151746091_3&ds=v1%3ARsAF2mTb19nQHyAcpto5vNKdEsVjA3hw2uAjeObTT%2FE
+                      - checkbox [aria-hidden] [ref=f6e4172]
+                      - text: 3 - 4 years
+                  - listitem "Popular Shopping Ideas" [ref=f6e4174]:
+                    - generic [ref=f6e4175]:
+                      - checkbox [disabled] [aria-hidden] [ref=f6e4178]
+                      - text: 5 - 7 years
+                  - listitem "Popular Shopping Ideas" [ref=f6e4180]:
+                    - generic [ref=f6e4181]:
+                      - checkbox [disabled] [aria-hidden] [ref=f6e4184]
+                      - text: 8 - 11 years
+                  - listitem "Popular Shopping Ideas" [ref=f6e4186]:
+                    - generic [ref=f6e4187]:
+                      - checkbox [disabled] [aria-hidden] [ref=f6e4190]
+                      - text: 12 years & more
+    - complementary "Your recently viewed items and featured recommendations" [ref=f6e4192]:
+      - generic [ref=f6e4200]:
+        - heading "See personalized recommendations" [level=2] [ref=f6e4201]
+        - link "Sign in" [ref=f6e4204] [cursor=pointer]:
+          - /url: https://www.amazon.in/ap/signin?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fref%3Drhf_sign_in&openid.assoc_handle=inflex&openid.pape.max_auth_age=0
+        - generic [ref=f6e4205]:
+          - text: New customer?
+          - link "Start here." [ref=f6e4206] [cursor=pointer]:
+            - /url: https://www.amazon.in/ap/register?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fref%3Drhf_sign_in&openid.assoc_handle=inflex
+    - generic [ref=f6e4207]:
+      - button "Back to top" [ref=f6e4208] [cursor=pointer]
+      - generic [ref=f6e4210]:
+        - generic [ref=f6e4211]:
+          - heading "Get to Know Us" [level=6] [ref=f6e4212]
+          - list [ref=f6e4213]:
+            - listitem [ref=f6e4214]:
+              - link "About Amazon" [ref=f6e4215] [cursor=pointer]:
+                - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f6e4216]:
+              - link "Careers" [ref=f6e4217] [cursor=pointer]:
+                - /url: https://amazon.jobs
+            - listitem [ref=f6e4218]:
+              - link "Press Releases" [ref=f6e4219] [cursor=pointer]:
+                - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+            - listitem [ref=f6e4220]:
+              - link "Amazon Science" [ref=f6e4221] [cursor=pointer]:
+                - /url: https://www.amazon.science
+        - generic [ref=f6e4223]:
+          - heading "Connect with Us" [level=6] [ref=f6e4224]
+          - list [ref=f6e4225]:
+            - listitem [ref=f6e4226]:
+              - link "Facebook" [ref=f6e4227] [cursor=pointer]:
+                - /url: https://www.facebook.com/AmazonIN
+            - listitem [ref=f6e4228]:
+              - link "Twitter" [ref=f6e4229] [cursor=pointer]:
+                - /url: https://x.com/AmazonIN
+            - listitem [ref=f6e4230]:
+              - link "Instagram" [ref=f6e4231] [cursor=pointer]:
+                - /url: https://www.instagram.com/amazondotin
+        - generic [ref=f6e4233]:
+          - heading "Make Money with Us" [level=6] [ref=f6e4234]
+          - list [ref=f6e4235]:
+            - listitem [ref=f6e4236]:
+              - link "Sell on Amazon" [ref=f6e4237] [cursor=pointer]:
+                - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+            - listitem [ref=f6e4238]:
+              - link "Sell under Amazon Accelerator" [ref=f6e4239] [cursor=pointer]:
+                - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+            - listitem [ref=f6e4240]:
+              - link "Protect and Build Your Brand" [ref=f6e4241] [cursor=pointer]:
+                - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+            - listitem [ref=f6e4242]:
+              - link "Amazon Global Selling" [ref=f6e4243] [cursor=pointer]:
+                - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+            - listitem [ref=f6e4244]:
+              - link "Supply to Amazon" [ref=f6e4245] [cursor=pointer]:
+                - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+            - listitem [ref=f6e4246]:
+              - link "Become an Affiliate" [ref=f6e4247] [cursor=pointer]:
+                - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+            - listitem [ref=f6e4248]:
+              - link "Fulfilment by Amazon" [ref=f6e4249] [cursor=pointer]:
+                - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+            - listitem [ref=f6e4250]:
+              - link "Advertise Your Products" [ref=f6e4251] [cursor=pointer]:
+                - /url: https://advertising.amazon.in/?ref=Amz.in
+            - listitem [ref=f6e4252]:
+              - link "Amazon Pay on Merchants" [ref=f6e4253] [cursor=pointer]:
+                - /url: https://www.amazonpay.in/merchant?ref_=footer_mm_apay
+        - generic [ref=f6e4255]:
+          - heading "Let Us Help You" [level=6] [ref=f6e4256]
+          - list [ref=f6e4257]:
+            - listitem [ref=f6e4258]:
+              - link "Your Account" [ref=f6e4259] [cursor=pointer]:
+                - /url: /gp/css/homepage.html?ref_=footer_ya
+            - listitem [ref=f6e4260]:
+              - link "Returns Centre" [ref=f6e4261] [cursor=pointer]:
+                - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+            - listitem [ref=f6e4262]:
+              - link "Recalls and Product Safety Alerts" [ref=f6e4263] [cursor=pointer]:
+                - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+            - listitem [ref=f6e4264]:
+              - link "100% Purchase Protection" [ref=f6e4265] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+            - listitem [ref=f6e4266]:
+              - link "Amazon App Download" [ref=f6e4267] [cursor=pointer]:
+                - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+            - listitem [ref=f6e4268]:
+              - link "Help" [ref=f6e4269] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+      - generic [ref=f6e4271]:
+        - link "Amazon India Home" [ref=f6e4274] [cursor=pointer]:
+          - /url: /ref=footer_logo
+        - generic [ref=f6e4277]:
+          - generic [ref=f6e4278]:
+            - link "Choose a language for shopping. Current selection is English." [ref=f6e4279] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+              - generic [ref=f6e4281]: English
+            - button "Expand to Change Language or Country" [ref=f6e4282] [cursor=pointer]
+          - button "Choose a country/region for shopping. The current selection is India." [ref=f6e4283] [cursor=pointer]:
+            - generic [ref=f6e4285]: India
+      - generic "More on Amazon" [ref=f6e4286]:
+        - generic "More on Amazon" [ref=f6e4287]:
+          - list [ref=f6e4288]:
+            - listitem [ref=f6e4289]:
+              - link [ref=f6e4290] [cursor=pointer]:
+                - /url: https://www.abebooks.com/
+                - heading "AbeBooks" [level=5] [ref=f6e4291]
+                - generic [ref=f6e4292]: Books, art& collectibles
+            - listitem [aria-hidden] [ref=f6e4293]
+            - listitem [ref=f6e4294]:
+              - link [ref=f6e4295] [cursor=pointer]:
+                - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+                - heading "Amazon Web Services" [level=5] [ref=f6e4296]
+                - generic [ref=f6e4297]: Scalable CloudComputing Services
+            - listitem [aria-hidden] [ref=f6e4298]
+            - listitem [ref=f6e4299]:
+              - link [ref=f6e4300] [cursor=pointer]:
+                - /url: https://www.audible.in/
+                - heading "Audible" [level=5] [ref=f6e4301]
+                - generic [ref=f6e4302]: DownloadAudio Books
+            - listitem [aria-hidden] [ref=f6e4303]
+            - listitem [ref=f6e4304]:
+              - link [ref=f6e4305] [cursor=pointer]:
+                - /url: https://www.imdb.com/
+                - heading "IMDb" [level=5] [ref=f6e4306]
+                - generic [ref=f6e4307]: Movies, TV& Celebrities
+          - list [ref=f6e4308]:
+            - listitem [ref=f6e4309]:
+              - link [ref=f6e4310] [cursor=pointer]:
+                - /url: https://www.shopbop.com/
+                - heading "Shopbop" [level=5] [ref=f6e4311]
+                - generic [ref=f6e4312]: DesignerFashion Brands
+            - listitem [aria-hidden] [ref=f6e4313]
+            - listitem [ref=f6e4314]:
+              - link [ref=f6e4315] [cursor=pointer]:
+                - /url: /business?ref=footer_aingw
+                - heading "Amazon Business" [level=5] [ref=f6e4316]
+                - generic [ref=f6e4317]: Everything ForYour Business
+            - listitem [aria-hidden] [ref=f6e4318]
+            - listitem [ref=f6e4319]:
+              - link "Amazon Music Stream millions of songs" [ref=f6e4320] [cursor=pointer]:
+                - /url: /music/player?ref=footer_apm
+                - heading "Amazon Music" [level=5] [ref=f6e4321]
+                - generic [ref=f6e4322]: Stream millions of songs
+            - listitem [aria-hidden] [ref=f6e4323]
+            - listitem [aria-hidden] [ref=f6e4324]
+      - generic [ref=f6e4325]:
+        - list [ref=f6e4326]:
+          - listitem [ref=f6e4327]:
+            - link "Conditions of Use & Sale" [ref=f6e4328] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+          - listitem [ref=f6e4329]:
+            - link "Privacy Notice" [ref=f6e4330] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+          - listitem [ref=f6e4331]:
+            - link "Interest-Based Ads" [ref=f6e4332] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+        - generic [ref=f6e4333]: © 1996-2026, Amazon.com, Inc. or its affiliates
+    - iframe [ref=f6e4335]:
+      - iframe [ref=f8e2]
+  - status
+```
+
+# Test source
+
+```ts
+  249 | 	const why: string = verdict === "no value" && product.problem === "" && product.offersNote !== "" ? `, ${product.offersNote}` : "";
+  250 | 	return { what: `${product.asin} (${option}, buy box '${product.seller}', offers [${product.offerSellers.join(", ")}]${why})`, verdict };
+  251 | }
+  252 | 
+  253 | // The rating on the card and on the product page: both print "N out of 5 stars", and a difference of one tenth is rounding.
+  254 | export function ratingVerdict(product: RatingFacts, cardRatingText: string): Judged {
+  255 | 	const cardRating: number = firstNumber(cardRatingText);
+  256 | 	const pageRating: number = firstNumber(product.rating);
+  257 | 	if (product.problem !== "" || Number.isNaN(cardRating) || Number.isNaN(pageRating)) return { what: product.asin, verdict: "no value" };
+  258 | 	return { what: `${product.asin} card ${cardRating}, page ${pageRating}`, verdict: Math.abs(cardRating - pageRating) <= 0.1001 ? "fits" : "does not fit" };
+  259 | }
+  260 | 
+  261 | 
+  262 | // ---- Reporting and saving ----
+  263 | 
+  264 | // ---- Delivery Day (main suite, `verifyingGetIt...FilterFunctionality`) ----
+  265 | 
+  266 | const MONTHS: string[] = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  267 | 
+  268 | // The date in India, `plusDays` after today, written as the cards write it: "12 Dec". Today is read in Asia/Kolkata, not in the
+  269 | // runner's zone (CI runs in UTC, where it can still be yesterday). The month is from the list above, because a locale may spell it
+  270 | // differently ("Sept").
+  271 | export function indiaDay(now: Date = new Date(), plusDays: number = 0): string {
+  272 | 	const parts: Intl.DateTimeFormatPart[] = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Kolkata", year: "numeric", month: "numeric", day: "numeric" }).formatToParts(now);
+  273 | 	const part = (type: string): number => Number(parts.find((one) => one.type === type)?.value);
+  274 | 	const day: Date = new Date(Date.UTC(part("year"), part("month") - 1, part("day") + plusDays));
+  275 | 	return `${day.getUTCDate()} ${MONTHS[day.getUTCMonth()]}`;
+  276 | }
+  277 | 
+  278 | // The words and dates a card's delivery text may carry for a Delivery Day option. Each option allows the earlier days too.
+  279 | export function deliveryAllowedParts(option: string, now: Date = new Date()): string[] {
+  280 | 	const today: string[] = ["Today", indiaDay(now)];
+  281 | 	const tomorrow: string[] = ["Tomorrow", indiaDay(now, 1)];
+  282 | 	switch (option) {
+  283 | 		case "Get It Today": return today;
+  284 | 		case "Get It by Tomorrow": return [...today, ...tomorrow];
+  285 | 		case "Get It in 2 Days": return [...today, ...tomorrow, indiaDay(now, 2)];
+  286 | 		default: throw new Error(`Unknown Delivery Day option: ${option}`);
+  287 | 	}
+  288 | }
+  289 | 
+  290 | // The part stands alone in the text: "2 Dec" is not found inside "12 Dec", and "Today" not inside "Todays".
+  291 | const hasPart = (text: string, part: string): boolean =>
+  292 | 	new RegExp(`(?<![\\w])${part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![a-z0-9])`).test(text);
+  293 | 
+  294 | // One card: "no value" when its text has no delivery line at all (listed, not judged); "fits" when the text holds one of the allowed
+  295 | // parts; otherwise "does not fit". A card that names several dates fits when one of them is allowed.
+  296 | export function deliveryVerdict(cardText: string, allowedParts: string[]): Verdict {
+  297 | 	if (!/delivery|get it by/i.test(cardText)) return "no value";
+  298 | 	return allowedParts.some((part) => hasPart(cardText, part)) ? "fits" : "does not fit";
+  299 | }
+  300 | 
+  301 | 
+  302 | // What is missing when an item shows nothing to judge, for the checks where that is a failure (CARD_NO_VALUE_FAILS_<KEY>).
+  303 | const NO_VALUE_REASON: Partial<Record<CheckKey, string>> = {
+  304 | 	PRICE: "the card shows no price",
+  305 | 	DISCOUNT: "the card shows no discount ('NN% off' nowhere in its text)",
+  306 | 	SELF_CHECK: "the card does not show all of price, M.R.P. and printed discount",
+  307 | };
+  308 | 
+  309 | // When the setting for the check says so, an item with "no value" becomes "does not fit" and its text says what is missing.
+  310 | export function applyNoValuePolicy(key: CheckKey, items: Judged[]): Judged[] {
+  311 | 	if (!noValueFails(key)) return items;
+  312 | 	const reason: string = NO_VALUE_REASON[key] ?? "the page shows nothing to judge";
+  313 | 	return items.map((item) => item.verdict === "no value" ? { what: `${item.what} [${reason}]`, verdict: "does not fit" } : item);
+  314 | }
+  315 | 
+  316 | // Counts the judged items and fails (softly, so every check of the test is reported) when the share that fits is under the threshold of the check.
+  317 | // When nothing could be judged (an empty list, or every item shows no value) the check fails too, unless CARD_NOTHING_JUDGED=inconclusive:
+  318 | // then it is marked "inconclusive" on the test and does not fail.
+  319 | // Returns what it counted, so a test can write one summary line over all its options (optionsSummary).
+  320 | export type ShareResult = { fits: number; judged: number; noValue: number; passed: boolean };
+  321 | export function checkShare(label: string, allItems: Judged[], key: CheckKey): ShareResult {
+  322 | 	const threshold: number = thresholdOf(key);
+  323 | 	const items: Judged[] = applyNoValuePolicy(key, allItems);
+  324 | 	const fits: number = items.filter((item) => item.verdict === "fits").length;
+  325 | 	const misfits: string[] = items.filter((item) => item.verdict === "does not fit").map((item) => item.what);
+  326 | 	// Counted on what was read, before the policy, so the items that show nothing are not hidden when the policy turns them into misfits.
+  327 | 	const noValue: number = allItems.filter((item) => item.verdict === "no value").length;
+  328 | 	const noValueNote: string = noValue > 0 && noValueFails(key) ? ` (counted as not fitting)` : "";
+  329 | 	const judged: number = fits + misfits.length;
+  330 | 	console.log(`${label}: ${fits} of ${judged} fit, ${noValue} show no value${noValueNote}${misfits.length > 0 ? `; do not fit: ${misfits.join(" | ")}` : ""}`);
+  331 | 
+  332 | 	// The same in the test's log, with the items that were not judged: what fits, what does not, and what could not be told.
+  333 | 	log.info(`CHECK ${label}: ${fits} of ${judged} judged fit (needs at least ${threshold}), ${noValue} show no value${noValueNote}`);
+  334 | 	if (misfits.length > 0) log.warn(`${label}: do not fit: ${misfits.join(" | ")}`);
+  335 | 	const unjudged: string[] = items.filter((item) => item.verdict === "no value").map((item) => item.what); // empty when the policy counts them as misfits
+  336 | 	if (unjudged.length > 0) log.info(`${label}: not judged (no value): ${unjudged.slice(0, 10).join(" | ")}${unjudged.length > 10 ? ` | ... and ${unjudged.length - 10} more` : ""}`);
+  337 | 
+  338 | 	if (judged === 0) {
+  339 | 		const message: string = `${label}: nothing could be judged (${items.length} item(s) read, ${noValue} show no value)`;
+  340 | 		if (nothingJudgedIsInconclusive()) {
+  341 | 			log.warn(`${message}, so the check is marked inconclusive (CARD_NOTHING_JUDGED=inconclusive)`);
+  342 | 			test.info().annotations.push({ type: "inconclusive", description: message });
+  343 | 		} else {
+  344 | 			log.warn(`${message}, so the check fails`);
+  345 | 			expect.soft(false, message).toBe(true);
+  346 | 		}
+  347 | 		return { fits, judged, noValue, passed: false };
+  348 | 	}
+> 349 | 	expect.soft(fits / judged, `${label}: the share that fits must be at least ${threshold}. Not fitting: ${misfits.join(" | ")}`).toBeGreaterThanOrEqual(threshold);
+      |                                                                                                                                 ^ Error: Tablet Discount '70% Off or more': the share that fits must be at least 1. Not fitting: Google Pixel Slate 12.3-Inch 2 in 1 Tablet Intel C | ASUS ZenScreen MB16FC Portable Monitor – 16-inch 1 | WeCool T1 Mobile Stand for Desk with 360°Rotation 
+  350 | 	return { fits, judged, noValue, passed: fits / judged >= threshold };
+  351 | }
+  352 | 
+  353 | // One line at the end of a test that reads its options: how many were judged, which failed (with their share), and what was left out and why.
+  354 | // One grep for OPTIONS SUMMARY in a test log shows whether the test worked, which option needs a look, and whether the ignore list or Amazon removed any.
+  355 | export function optionsSummary(label: string, rows: { option: string; result: ShareResult }[], ignored: string[], notApplied: string[], dropped: string[]): string {
+  356 | 	const failed: string[] = rows.filter((row) => !row.result.passed).map((row) => `${row.option} (${row.result.fits} of ${row.result.judged})`);
+  357 | 	const list = (names: string[]): string => names.length === 0 ? "none" : names.join(" | ");
+  358 | 	return `OPTIONS SUMMARY ${label}: ${rows.length} option(s) judged, ${rows.length - failed.length} passed, ${failed.length} failed${failed.length > 0 ? ` [${failed.join(" | ")}]` : ""}; ignored by the list: ${list(ignored)}; not applied: ${list(notApplied)}; dropped (no longer listed): ${list(dropped)}`;
+  359 | }
+  360 | 
+  361 | // Saves what was read as collected/<search term>__<name>.json, before any check, so it is kept even when a check fails.
+  362 | export function saveCollected(searchTerm: string, name: string, data: unknown): void {
+  363 | 	const folder: string = process.env.COLLECT_DIR ?? "collected";
+  364 | 	const file: string = path.join(folder, `${searchTerm}__${name.replace(/\s+/g, "_")}.json`);
+  365 | 	fs.mkdirSync(folder, { recursive: true });
+  366 | 	fs.writeFileSync(file, JSON.stringify({ searchTerm, name, collectedAt: new Date().toISOString(), data }, null, 1));
+  367 | 	log.info(`Saved what was read to ${file}`);
+  368 | }
+  369 | 
+  370 | // The result of the Seller test goes to the log too: per option how many products are sold by that seller, and which are not.
+  371 | export function logSellerResult(label: string, option: string, judged: Judged[]): void {
+  372 | 	const count = (verdict: Verdict): number => judged.filter((item) => item.verdict === verdict).length;
+  373 | 	log.info(`CHECK ${label} '${option}': ${count("fits")} of ${judged.length} product(s) sold by that seller, ${count("does not fit")} sold by another, ${count("no value")} unread or with no seller`);
+  374 | 	const different: string[] = judged.filter((item) => item.verdict === "does not fit").map((item) => item.what);
+  375 | 	if (different.length > 0) log.warn(`${label} '${option}': seller mismatch: ${different.join(" | ")}`);
+  376 | }
+  377 | 
+  378 | // One line per Seller test: how many pages were opened, for how many the sellers of all offers were read, and why the others were not judged.
+  379 | // The reasons are told apart so that one grep shows whether the reader (cut short, panel not read) or Amazon (no seller shown) is behind them.
+  380 | // Every page falls into at most one "not judged" reason.
+  381 | export function sellerSummary(label: string, products: SellerFacts[]): string {
+  382 | 	const read: number = products.filter((product) => product.offerSellers.length > 0).length;
+  383 | 	const pageNotRead: number = products.filter((product) => product.problem !== "").length;
+  384 | 	const cutShort: number = products.filter((product) => product.problem === "" && product.offersNote.startsWith("offers cut short")).length;
+  385 | 	const panelNotRead: number = products.filter((product) => product.problem === "" && product.offersNote === "offers panel not read").length;
+  386 | 	const noSeller: number = products.filter((product) => product.problem === "" && product.offersNote === "" && product.seller === "" && product.offerSellers.length === 0).length;
+  387 | 	return `SELLER SUMMARY ${label}: ${products.length} page(s) opened; sellers of all offers read for ${read}; not judged: ${cutShort} offers cut short, ${panelNotRead} offers panel not read, ${pageNotRead} page not read, ${noSeller} no seller shown`;
+  388 | }
+  389 | 
+  390 | // Says in the test's log which rule the test applies, so the rest of the log can be read against it.
+  391 | export function logRule(rule: string): void {
+  392 | 	log.section(`RULE: ${rule}`);
+  393 | }
+  394 | 
+```

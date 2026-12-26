@@ -1,0 +1,94 @@
+2026-12-26 01:05:26.923 INFO  [Test] Started 'Laptop: Pay On Delivery filter, checked on the product pages' (project: chromium, worker 1)
+
+2026-12-26 01:05:27.292 INFO  [CardChecks] ============ RULE: Laptop Pay On Delivery: the filter is applied; each product page read must show the Pay on Delivery card (a product that cannot be shipped to the location is not judged); every judged product page must fit ============
+
+2026-12-26 01:05:27.293 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-26 01:05:27.293 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:05:29.421 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-26 01:05:34.561 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-26 01:05:39.896 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2026-12-26 01:05:40.226 INFO  [GenericUtility] In the left navigation: 'Pay On Delivery'
+2026-12-26 01:05:40.852 INFO  [GenericUtility] 'Pay On Delivery': the options settled at 1 option(s)
+2026-12-26 01:05:40.892 INFO  [CardFilterFlows] 'Pay On Delivery' options on the page: [Eligible for Pay On Delivery]
+2026-12-26 01:05:40.892 INFO  [RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+
+2026-12-26 01:05:40.892 INFO  [CardFilterFlows] ============ FILTER 'Pay On Delivery': checking 1 of 1 option(s) ============
+
+2026-12-26 01:05:40.892 INFO  [CardFilterFlows] ============ OPTION 'Eligible for Pay On Delivery' (1 of 1) ============
+2026-12-26 01:05:40.892 INFO  [CardFilterFlows] Clicking 'Eligible for Pay On Delivery'
+2026-12-26 01:05:42.760 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery' applied after 1868 ms: the "Clear" link of the filter shows
+2026-12-26 01:05:43.790 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:05:44.413 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery': read 16 card(s): 16 with a price, 12 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:05:44.420 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Eligible for Pay On Delivery'
+2026-12-26 01:05:46.131 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery' cleared
+
+2026-12-26 01:05:46.131 INFO  [CardFilterFlows] ============ FILTER 'Pay On Delivery' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-26 01:05:46.137 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-26 01:05:46.137 INFO  [ProductPageFlows] Product 1 of 16: B0HM5BXKBC 'HP 16 (2026), AMD Athlon Dual Core Silver 10 - (8 GB DDR5/512 GB SSD/A'
+2026-12-26 01:05:50.049 INFO  [ProductPageFlows] Product B0HM5BXKBC: the page loaded (amazon.in/dp/B0HM5BXKBC)
+2026-12-26 01:05:50.053 INFO  [ProductPageFlows] Product B0HM5BXKBC: it is a product page (its title is there); reading it
+2026-12-26 01:05:50.109 INFO  [ProductPageFlows] Product B0HM5BXKBC: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:05:52.121 INFO  [ProductPageFlows] Product 2 of 16: B0H8S8QYXF 'Acer Smartchoice Aspire One, Intel Core Celeron N4500, 8GB LPDDR4 RAM/'
+2026-12-26 01:05:56.226 INFO  [ProductPageFlows] Product B0H8S8QYXF: the page loaded (amazon.in/dp/B0H8S8QYXF?th=1)
+2026-12-26 01:05:56.239 INFO  [ProductPageFlows] Product B0H8S8QYXF: it is a product page (its title is there); reading it
+2026-12-26 01:05:56.330 INFO  [ProductPageFlows] Product B0H8S8QYXF: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:05:58.356 INFO  [ProductPageFlows] Product 3 of 16: B0HM5638S9 'HP 14 (2026), AMD Athlon Dual Core Silver 10 - (8 GB DDR5/512 GB SSD/A'
+2026-12-26 01:06:02.254 INFO  [ProductPageFlows] Product B0HM5638S9: the page loaded (amazon.in/dp/B0HM5638S9)
+2026-12-26 01:06:02.257 INFO  [ProductPageFlows] Product B0HM5638S9: it is a product page (its title is there); reading it
+2026-12-26 01:06:02.361 INFO  [ProductPageFlows] Product B0HM5638S9: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:06:04.370 INFO  [ProductPageFlows] Product 4 of 16: B0HJWM7BHK 'Acer Aspire One (2026), AMD Ryzen 5-3500U, 8GB DDR4 RAM/ 512GB SSD, 39'
+2026-12-26 01:06:08.466 INFO  [ProductPageFlows] Product B0HJWM7BHK: the page loaded (amazon.in/dp/B0HJWM7BHK?th=1)
+2026-12-26 01:06:08.470 INFO  [ProductPageFlows] Product B0HJWM7BHK: it is a product page (its title is there); reading it
+2026-12-26 01:06:08.521 INFO  [ProductPageFlows] Product B0HJWM7BHK: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:06:10.532 INFO  [ProductPageFlows] Product 5 of 16: B0HLS25C4T 'HP 15 (2026), AMD Ryzen 3 Quad Core 7335U - (8 GB DDR5/512 GB SSD/AMD '
+2026-12-26 01:06:14.353 INFO  [ProductPageFlows] Product B0HLS25C4T: the page loaded (amazon.in/dp/B0HLS25C4T)
+2026-12-26 01:06:14.357 INFO  [ProductPageFlows] Product B0HLS25C4T: it is a product page (its title is there); reading it
+2026-12-26 01:06:14.418 INFO  [ProductPageFlows] Product B0HLS25C4T: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:06:16.428 INFO  [ProductPageFlows] Product 6 of 16: B0HM4SHBH3 'HP 14 (2026), AMD Athlon Dual Core Silver 10 - (8 GB DDR5/512 GB SSD/A'
+2026-12-26 01:06:20.375 INFO  [ProductPageFlows] Product B0HM4SHBH3: the page loaded (amazon.in/dp/B0HM4SHBH3)
+2026-12-26 01:06:20.380 INFO  [ProductPageFlows] Product B0HM4SHBH3: it is a product page (its title is there); reading it
+2026-12-26 01:06:20.448 INFO  [ProductPageFlows] Product B0HM4SHBH3: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:06:22.458 INFO  [ProductPageFlows] Product 7 of 16: B0HJ2GCZDT 'Bellaluz B410 Laptop | 14.1" HD Display | 8GB DDR4 RAM | 256GB Storage'
+2026-12-26 01:06:26.300 INFO  [ProductPageFlows] Product B0HJ2GCZDT: the page loaded (amazon.in/dp/B0HJ2GCZDT)
+2026-12-26 01:06:26.304 INFO  [ProductPageFlows] Product B0HJ2GCZDT: it is a product page (its title is there); reading it
+2026-12-26 01:06:26.383 INFO  [ProductPageFlows] Product B0HJ2GCZDT: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:06:28.400 INFO  [ProductPageFlows] Product 8 of 16: B0HLS25M5T 'HP 15 (2026), AMD Ryzen 3 Quad Core 7335U - (8 GB DDR5/512 GB SSD/AMD '
+2026-12-26 01:06:32.495 INFO  [ProductPageFlows] Product B0HLS25M5T: the page loaded (amazon.in/dp/B0HLS25M5T)
+2026-12-26 01:06:32.501 INFO  [ProductPageFlows] Product B0HLS25M5T: it is a product page (its title is there); reading it
+2026-12-26 01:06:32.626 INFO  [ProductPageFlows] Product B0HLS25M5T: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:06:34.639 INFO  [ProductPageFlows] Product 9 of 16: B0CL7CMTXS 'Lenovo V15 G4 AMD Athlon Silver 7120U Laptop 8GB DDR5 Ram, 512 GB SSD '
+2026-12-26 01:06:38.764 INFO  [ProductPageFlows] Product B0CL7CMTXS: the page loaded (amazon.in/dp/B0CL7CMTXS)
+2026-12-26 01:06:38.772 INFO  [ProductPageFlows] Product B0CL7CMTXS: it is a product page (its title is there); reading it
+2026-12-26 01:06:38.855 INFO  [ProductPageFlows] Product B0CL7CMTXS: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:06:40.867 INFO  [ProductPageFlows] Product 10 of 16: B0D2Y31YX4 'Primebook WiFi | 4GB RAM, 64GB Storage (Expandable Upto 512GB) | 11.6-'
+2026-12-26 01:06:45.024 INFO  [ProductPageFlows] Product B0D2Y31YX4: the page loaded (amazon.in/dp/B0D2Y31YX4?th=1)
+2026-12-26 01:06:45.030 INFO  [ProductPageFlows] Product B0D2Y31YX4: it is a product page (its title is there); reading it
+2026-12-26 01:06:45.157 INFO  [ProductPageFlows] Product B0D2Y31YX4: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:06:47.176 INFO  [ProductPageFlows] Product 11 of 16: B0HN84DG63 'Acer Aspire 3 (2026),AMD Ryzen 5 3500U Processor, 8GB DDR4 RAM/256GB S'
+2026-12-26 01:06:51.103 INFO  [ProductPageFlows] Product B0HN84DG63: the page loaded (amazon.in/dp/B0HN84DG63?th=1)
+2026-12-26 01:06:51.107 INFO  [ProductPageFlows] Product B0HN84DG63: it is a product page (its title is there); reading it
+2026-12-26 01:06:51.159 INFO  [ProductPageFlows] Product B0HN84DG63: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:06:53.173 INFO  [ProductPageFlows] Product 12 of 16: B0D5J5QGWQ 'Lenovo V15 AMD Ryzen 7 7730U 15.6" (39.62cm) FHD 250 Nits Antiglare Th'
+2026-12-26 01:06:57.025 INFO  [ProductPageFlows] Product B0D5J5QGWQ: the page loaded (amazon.in/dp/B0D5J5QGWQ)
+2026-12-26 01:06:57.031 INFO  [ProductPageFlows] Product B0D5J5QGWQ: it is a product page (its title is there); reading it
+2026-12-26 01:06:57.106 INFO  [ProductPageFlows] Product B0D5J5QGWQ: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:06:59.119 INFO  [ProductPageFlows] Product 13 of 16: B0G2MT8YVV 'Neopticon EBook 11.6" HD Laptop | Best Student & Office Work Laptop | '
+2026-12-26 01:07:03.337 INFO  [ProductPageFlows] Product B0G2MT8YVV: the page loaded (amazon.in/dp/B0G2MT8YVV)
+2026-12-26 01:07:03.350 INFO  [ProductPageFlows] Product B0G2MT8YVV: it is a product page (its title is there); reading it
+2026-12-26 01:07:03.447 INFO  [ProductPageFlows] Product B0G2MT8YVV: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:07:05.460 INFO  [ProductPageFlows] Product 14 of 16: B0HSRTZQWT '𝗗𝗲𝗹𝗹Laptop Model 3400 Business Laptop | Core i5 8th Gen | 8GB DDR4'
+2026-12-26 01:07:09.243 INFO  [ProductPageFlows] Product B0HSRTZQWT: the page loaded (amazon.in/dp/B0HSRTZQWT)
+2026-12-26 01:07:09.248 INFO  [ProductPageFlows] Product B0HSRTZQWT: it is a product page (its title is there); reading it
+2026-12-26 01:07:09.335 INFO  [ProductPageFlows] Product B0HSRTZQWT: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:07:11.351 INFO  [ProductPageFlows] Product 15 of 16: B0H2J8DDKH 'ASUS Chromebook CM1405 (2026), Smartchoice, MediaTek Kompanio 540 Proc'
+2026-12-26 01:07:15.387 INFO  [ProductPageFlows] Product B0H2J8DDKH: the page loaded (amazon.in/dp/B0H2J8DDKH?th=1)
+2026-12-26 01:07:15.395 INFO  [ProductPageFlows] Product B0H2J8DDKH: it is a product page (its title is there); reading it
+2026-12-26 01:07:15.520 INFO  [ProductPageFlows] Product B0H2J8DDKH: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:07:17.536 INFO  [ProductPageFlows] Product 16 of 16: B0DB1SDB87 'Acer Aspire Lite, 13th Gen Intel Core i3-1305U, 8GB RAM, 512GB SSD, FH'
+2026-12-26 01:07:21.606 INFO  [ProductPageFlows] Product B0DB1SDB87: the page loaded (amazon.in/dp/B0DB1SDB87?th=1)
+2026-12-26 01:07:21.613 INFO  [ProductPageFlows] Product B0DB1SDB87: it is a product page (its title is there); reading it
+2026-12-26 01:07:21.701 INFO  [ProductPageFlows] Product B0DB1SDB87: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:07:23.719 INFO  [CardChecks] Saved what was read to collected/Laptop__Pay_On_Delivery_pages.json
+2026-12-26 01:07:23.720 INFO  [CardChecks] CHECK Laptop Pay on Delivery card on the product pages: 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:23.728 INFO  [Test] Finished 'Laptop: Pay On Delivery filter, checked on the product pages': passed (expected passed) in 116510 ms

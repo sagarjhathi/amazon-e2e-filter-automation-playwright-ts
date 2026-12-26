@@ -1,0 +1,7 @@
+2026-12-26 00:14:05.573 INFO  [Test] Started 'Mobile: verifyingGetItByTomorrowFilterFunctionality ' (project: chromium, attempt 1 of 2, worker 3)
+2026-12-26 00:14:06.662 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+
+2026-12-26 00:14:13.795 INFO  [SharedFilterFlows] ============ FILTER 'Delivery Day': option 'Get It by Tomorrow'; a card fits when its text holds one of [Today | 26 Dec | Tomorrow | 27 Dec] (India date) ============
+2026-12-26 00:14:16.024 INFO  [SharedFilterFlows] 'Get It by Tomorrow' applied: its link now says "Remove the filter ..."
+2026-12-26 00:14:17.218 INFO  [SharedFilterFlows] CHECK 'Get It by Tomorrow': 16 of 16 judged card(s) fit, 0 have no delivery line (not judged)
+2026-12-26 00:14:17.223 INFO  [Test] Finished 'Mobile: verifyingGetItByTomorrowFilterFunctionality ': passed (expected passed) in 11592 ms

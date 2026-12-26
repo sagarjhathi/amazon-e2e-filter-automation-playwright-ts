@@ -1,0 +1,125 @@
+2026-12-26 01:05:40.902 INFO  [Test] Started 'Laptop: Brands filter, checked on the cards' (project: chromium, worker 0)
+
+2026-12-26 01:05:42.786 INFO  [CardChecks] ============ RULE: Laptop Brands: every option is applied; the brand, or a known alias of it, is a whole word of the card's title; every judged card must fit ============
+
+2026-12-26 01:05:42.788 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2026-12-26 01:05:42.788 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:05:44.680 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-26 01:05:49.515 INFO  [CardFilterFlows] Searching for 'Laptop'
+2026-12-26 01:05:55.633 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2026-12-26 01:05:56.107 INFO  [GenericUtility] In the left navigation: 'Brands'
+2026-12-26 01:05:56.109 INFO  [IgnoreList] Laptop Brands: option 'ist computers' is on the ignore list and will not be checked (reseller label: the cards under it are HP, Lenovo and Dell, 0 of 16 carry the name (card #64, B-13))
+2026-12-26 01:05:56.814 INFO  [GenericUtility] 'Brands': the options settled at 7 option(s)
+2026-12-26 01:05:59.493 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 11 option(s))
+2026-12-26 01:05:59.515 INFO  [CardFilterFlows] 'Brands' options on the page: [HP | Dell | Lenovo | ASUS | Acer | Samsung | Microsoft | MSI | THOMSON | ist computers | GADGETS WRAP]
+2026-12-26 01:05:59.515 INFO  [CardFilterFlows] 'Brands': 1 option(s) left out by the ignore list: [ist computers]
+2026-12-26 01:05:59.515 INFO  [RunConfig] Filter options (cron run): limit all, 10 on the page, using 10
+
+2026-12-26 01:05:59.515 INFO  [CardFilterFlows] ============ FILTER 'Brands': checking 10 of 11 option(s) ============
+
+2026-12-26 01:05:59.515 INFO  [CardFilterFlows] ============ OPTION 'HP' (1 of 10) ============
+2026-12-26 01:05:59.516 INFO  [CardFilterFlows] Clicking 'HP'
+2026-12-26 01:06:06.723 INFO  [CardFilterFlows] 'Brands': expanded the list (11 to 7 option(s))
+2026-12-26 01:06:08.591 INFO  [CardFilterFlows] 'HP' applied after 9075 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:09.639 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:10.739 INFO  [CardFilterFlows] 'HP': read 16 card(s): 16 with a price, 13 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:10.751 INFO  [CardFilterFlows] Clicking "Clear" to remove 'HP'
+2026-12-26 01:06:12.433 INFO  [CardFilterFlows] 'HP' cleared
+
+2026-12-26 01:06:12.433 INFO  [CardFilterFlows] ============ OPTION 'Dell' (2 of 10) ============
+2026-12-26 01:06:12.433 INFO  [CardFilterFlows] Clicking 'Dell'
+2026-12-26 01:06:14.659 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 11 option(s))
+2026-12-26 01:06:16.471 INFO  [CardFilterFlows] 'Dell' applied after 4038 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:17.502 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:18.335 INFO  [CardFilterFlows] 'Dell': read 16 card(s): 16 with a price, 13 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:18.348 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Dell'
+2026-12-26 01:06:20.017 INFO  [CardFilterFlows] 'Dell' cleared
+
+2026-12-26 01:06:20.017 INFO  [CardFilterFlows] ============ OPTION 'Lenovo' (3 of 10) ============
+2026-12-26 01:06:20.017 INFO  [CardFilterFlows] Clicking 'Lenovo'
+2026-12-26 01:06:22.435 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 11 option(s))
+2026-12-26 01:06:24.250 INFO  [CardFilterFlows] 'Lenovo' applied after 4233 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:25.274 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:26.164 INFO  [CardFilterFlows] 'Lenovo': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:26.177 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Lenovo'
+2026-12-26 01:06:27.862 INFO  [CardFilterFlows] 'Lenovo' cleared
+
+2026-12-26 01:06:27.862 INFO  [CardFilterFlows] ============ OPTION 'ASUS' (4 of 10) ============
+2026-12-26 01:06:27.862 INFO  [CardFilterFlows] Clicking 'ASUS'
+2026-12-26 01:06:30.057 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 11 option(s))
+2026-12-26 01:06:31.920 INFO  [CardFilterFlows] 'ASUS' applied after 4058 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:32.951 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:33.737 INFO  [CardFilterFlows] 'ASUS': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:33.747 INFO  [CardFilterFlows] Clicking "Clear" to remove 'ASUS'
+2026-12-26 01:06:35.405 INFO  [CardFilterFlows] 'ASUS' cleared
+
+2026-12-26 01:06:35.405 INFO  [CardFilterFlows] ============ OPTION 'Acer' (5 of 10) ============
+2026-12-26 01:06:35.405 INFO  [CardFilterFlows] Clicking 'Acer'
+2026-12-26 01:06:37.491 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 11 option(s))
+2026-12-26 01:06:39.327 INFO  [CardFilterFlows] 'Acer' applied after 3922 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:40.354 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:41.105 INFO  [CardFilterFlows] 'Acer': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:41.115 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Acer'
+2026-12-26 01:06:42.786 INFO  [CardFilterFlows] 'Acer' cleared
+
+2026-12-26 01:06:42.786 INFO  [CardFilterFlows] ============ OPTION 'Samsung' (6 of 10) ============
+2026-12-26 01:06:42.786 INFO  [CardFilterFlows] Clicking 'Samsung'
+2026-12-26 01:06:45.002 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 11 option(s))
+2026-12-26 01:06:46.774 INFO  [CardFilterFlows] 'Samsung' applied after 3988 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:47.809 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:48.585 INFO  [CardFilterFlows] 'Samsung': read 16 card(s): 14 with a price, 14 with a rating, 13 printing a discount, 13 with a delivery line, 2 with no main offer
+2026-12-26 01:06:48.599 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Samsung'
+2026-12-26 01:06:50.264 INFO  [CardFilterFlows] 'Samsung' cleared
+
+2026-12-26 01:06:50.264 INFO  [CardFilterFlows] ============ OPTION 'Microsoft' (7 of 10) ============
+2026-12-26 01:06:50.264 INFO  [CardFilterFlows] Clicking 'Microsoft'
+2026-12-26 01:06:53.111 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 11 option(s))
+2026-12-26 01:06:54.918 INFO  [CardFilterFlows] 'Microsoft' applied after 4654 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:55.952 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:56.723 INFO  [CardFilterFlows] 'Microsoft': read 16 card(s): 16 with a price, 11 with a rating, 14 printing a discount, 12 with a delivery line, 0 with no main offer
+2026-12-26 01:06:56.732 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Microsoft'
+2026-12-26 01:06:58.400 INFO  [CardFilterFlows] 'Microsoft' cleared
+
+2026-12-26 01:06:58.400 INFO  [CardFilterFlows] ============ OPTION 'MSI' (8 of 10) ============
+2026-12-26 01:06:58.401 INFO  [CardFilterFlows] Clicking 'MSI'
+2026-12-26 01:07:00.496 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 11 option(s))
+2026-12-26 01:07:02.330 INFO  [CardFilterFlows] 'MSI' applied after 3929 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:03.354 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:04.153 INFO  [CardFilterFlows] 'MSI': read 16 card(s): 16 with a price, 9 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:04.161 INFO  [CardFilterFlows] Clicking "Clear" to remove 'MSI'
+2026-12-26 01:07:05.834 INFO  [CardFilterFlows] 'MSI' cleared
+
+2026-12-26 01:07:05.834 INFO  [CardFilterFlows] ============ OPTION 'THOMSON' (9 of 10) ============
+2026-12-26 01:07:05.834 INFO  [CardFilterFlows] Clicking 'THOMSON'
+2026-12-26 01:07:07.906 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 11 option(s))
+2026-12-26 01:07:09.730 INFO  [CardFilterFlows] 'THOMSON' applied after 3896 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:10.746 INFO  [CardFilterFlows] The cards settled: 3 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:10.881 INFO  [CardFilterFlows] 'THOMSON': read 3 card(s): 3 with a price, 3 with a rating, 3 printing a discount, 3 with a delivery line, 0 with no main offer
+2026-12-26 01:07:10.888 INFO  [CardFilterFlows] Clicking "Clear" to remove 'THOMSON'
+2026-12-26 01:07:12.533 INFO  [CardFilterFlows] 'THOMSON' cleared
+
+2026-12-26 01:07:12.533 INFO  [CardFilterFlows] ============ OPTION 'GADGETS WRAP' (10 of 10) ============
+2026-12-26 01:07:12.533 INFO  [CardFilterFlows] Clicking 'GADGETS WRAP'
+2026-12-26 01:07:14.803 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 11 option(s))
+2026-12-26 01:07:16.649 INFO  [CardFilterFlows] 'GADGETS WRAP' applied after 4116 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:17.682 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:18.557 INFO  [CardFilterFlows] 'GADGETS WRAP': read 16 card(s): 16 with a price, 4 with a rating, 14 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:18.566 INFO  [CardFilterFlows] Clicking "Clear" to remove 'GADGETS WRAP'
+2026-12-26 01:07:20.200 INFO  [CardFilterFlows] 'GADGETS WRAP' cleared
+
+2026-12-26 01:07:20.200 INFO  [CardFilterFlows] ============ FILTER 'Brands' DONE: 10 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-26 01:07:20.202 INFO  [CardChecks] Saved what was read to collected/Laptop__Brands.json
+2026-12-26 01:07:20.208 INFO  [CardChecks] CHECK Laptop Brands 'HP': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:20.218 INFO  [CardChecks] CHECK Laptop Brands 'Dell': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:20.220 INFO  [CardChecks] CHECK Laptop Brands 'Lenovo': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:20.221 INFO  [CardChecks] CHECK Laptop Brands 'ASUS': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:20.223 INFO  [CardChecks] CHECK Laptop Brands 'Acer': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:20.224 INFO  [CardChecks] CHECK Laptop Brands 'Samsung': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:20.225 INFO  [CardChecks] CHECK Laptop Brands 'Microsoft': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:20.226 INFO  [CardChecks] CHECK Laptop Brands 'MSI': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:20.228 INFO  [CardChecks] CHECK Laptop Brands 'THOMSON': 3 of 3 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:20.229 INFO  [CardChecks] CHECK Laptop Brands 'GADGETS WRAP': 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:20.230 WARN  [CardChecks] Laptop Brands 'GADGETS WRAP': do not fit: GADGETSWRAP Universal Laptop Decal for Top Only (1
+2026-12-26 01:07:20.232 INFO  [CardFilterChecks] OPTIONS SUMMARY Laptop Brands: 10 option(s) judged, 9 passed, 1 failed [GADGETS WRAP (15 of 16)]; ignored by the list: ist computers; not applied: none; dropped (no longer listed): none
+2026-12-26 01:07:20.335 INFO  [Test] Finished 'Laptop: Brands filter, checked on the cards': failed (expected passed) in 97522 ms
+2026-12-26 01:07:20.336 ERROR [Test] Failure: Error: Laptop Brands 'GADGETS WRAP': the share that fits must be at least 1. Not fitting: GADGETSWRAP Universal Laptop Decal for Top Only (1 |  | expect(received).toBeGreaterThanOrEqual(expected)

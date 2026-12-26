@@ -1,0 +1,175 @@
+2026-12-26 01:06:00.697 INFO  [Test] Started 'Mobile: Discount filter, checked on the cards' (project: chromium, worker 0)
+
+2026-12-26 01:06:00.727 INFO  [CardChecks] ============ RULE: Mobile Discount: every option is applied; the card text shows "NN% off" with NN at least the option's level (minus CARD_DISCOUNT_BUFFER points) anywhere in it; every judged card must fit ============
+
+2026-12-26 01:06:00.727 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-26 01:06:00.727 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:06:03.496 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-26 01:06:08.777 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-26 01:06:09.035 INFO  [GenericUtility] In the left navigation: 'Discount'
+2026-12-26 01:06:09.585 INFO  [GenericUtility] 'Discount': the options settled at 6 option(s)
+2026-12-26 01:06:09.610 INFO  [CardFilterFlows] 'Discount' options on the page: [10% Off or more | 25% Off or more | 35% Off or more | 50% Off or more | 60% Off or more | 70% Off or more]
+2026-12-26 01:06:09.610 INFO  [RunConfig] Filter options (cron run): limit all, 6 on the page, using 6
+
+2026-12-26 01:06:09.611 INFO  [CardFilterFlows] ============ FILTER 'Discount': checking 6 of 6 option(s) ============
+
+2026-12-26 01:06:09.611 INFO  [CardFilterFlows] ============ OPTION '10% Off or more' (1 of 6) ============
+2026-12-26 01:06:09.611 INFO  [CardFilterFlows] Clicking '10% Off or more'
+2026-12-26 01:06:11.516 INFO  [CardFilterFlows] '10% Off or more' applied after 1905 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:12.545 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:13.158 INFO  [CardFilterFlows] '10% Off or more': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:13.167 INFO  [CardFilterFlows] Clicking "Clear" to remove '10% Off or more'
+2026-12-26 01:06:14.815 INFO  [CardFilterFlows] '10% Off or more' cleared
+
+2026-12-26 01:06:14.816 INFO  [CardFilterFlows] ============ OPTION '25% Off or more' (2 of 6) ============
+2026-12-26 01:06:14.816 INFO  [CardFilterFlows] Clicking '25% Off or more'
+2026-12-26 01:06:16.655 INFO  [CardFilterFlows] '25% Off or more' applied after 1839 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:17.685 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:18.142 INFO  [CardFilterFlows] '25% Off or more': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:18.151 INFO  [CardFilterFlows] Clicking "Clear" to remove '25% Off or more'
+2026-12-26 01:06:19.793 INFO  [CardFilterFlows] '25% Off or more' cleared
+
+2026-12-26 01:06:19.793 INFO  [CardFilterFlows] ============ OPTION '35% Off or more' (3 of 6) ============
+2026-12-26 01:06:19.793 INFO  [CardFilterFlows] Clicking '35% Off or more'
+2026-12-26 01:06:21.636 INFO  [CardFilterFlows] '35% Off or more' applied after 1843 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:22.654 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:23.071 INFO  [CardFilterFlows] '35% Off or more': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:23.078 INFO  [CardFilterFlows] Clicking "Clear" to remove '35% Off or more'
+2026-12-26 01:06:24.729 INFO  [CardFilterFlows] '35% Off or more' cleared
+
+2026-12-26 01:06:24.729 INFO  [CardFilterFlows] ============ OPTION '50% Off or more' (4 of 6) ============
+2026-12-26 01:06:24.729 INFO  [CardFilterFlows] Clicking '50% Off or more'
+2026-12-26 01:06:26.626 INFO  [CardFilterFlows] '50% Off or more' applied after 1897 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:27.659 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:28.168 INFO  [CardFilterFlows] '50% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:28.176 INFO  [CardFilterFlows] Clicking "Clear" to remove '50% Off or more'
+2026-12-26 01:06:29.790 INFO  [CardFilterFlows] '50% Off or more' cleared
+
+2026-12-26 01:06:29.790 INFO  [CardFilterFlows] ============ OPTION '60% Off or more' (5 of 6) ============
+2026-12-26 01:06:29.790 INFO  [CardFilterFlows] Clicking '60% Off or more'
+2026-12-26 01:06:31.563 INFO  [CardFilterFlows] '60% Off or more' applied after 1773 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:32.582 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:33.029 INFO  [CardFilterFlows] '60% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 15 with a delivery line, 0 with no main offer
+2026-12-26 01:06:33.035 INFO  [CardFilterFlows] Clicking "Clear" to remove '60% Off or more'
+2026-12-26 01:06:34.650 INFO  [CardFilterFlows] '60% Off or more' cleared
+
+2026-12-26 01:06:34.650 INFO  [CardFilterFlows] ============ OPTION '70% Off or more' (6 of 6) ============
+2026-12-26 01:06:34.651 INFO  [CardFilterFlows] Clicking '70% Off or more'
+2026-12-26 01:06:36.430 INFO  [CardFilterFlows] '70% Off or more' applied after 1779 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:37.464 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:38.022 INFO  [CardFilterFlows] '70% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 15 with a delivery line, 0 with no main offer
+2026-12-26 01:06:38.028 INFO  [CardFilterFlows] Clicking "Clear" to remove '70% Off or more'
+2026-12-26 01:06:39.644 INFO  [CardFilterFlows] '70% Off or more' cleared
+
+2026-12-26 01:06:39.644 INFO  [CardFilterFlows] ============ FILTER 'Discount' DONE: 6 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-26 01:06:39.645 INFO  [CardChecks] Saved what was read to collected/Mobile__Discount.json
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0GTRHJYYF fits on "99M.R.P: ₹27,999₹27,999 (45% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0G2B1S4YL fits on "99M.R.P: ₹26,999₹26,999 (39% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0HDPBG7R1 fits on ",999M.R.P: ₹9,999₹9,999 (17% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0HHFBKKM6 fits on "99M.R.P: ₹21,999₹21,999 (32% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0GRB7CDXN fits on "99M.R.P: ₹24,999₹24,999 (49% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0HBPQJN54 fits on "99M.R.P: ₹24,999₹24,999 (38% off)Save extra with No Cost"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0HTDWMGZL fits on "99M.R.P: ₹14,999₹14,999 (42% off)FREE delivery Fri, 1 Jan"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0GW8DSXW8 fits on "99M.R.P: ₹20,999₹20,999 (35% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0HSW57NS8 fits on "99M.R.P: ₹12,999₹12,999 (19% off)Flat INR 1000 Off on All"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0H8NW369M fits on "99M.R.P: ₹11,999₹11,999 (33% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0FNMQW9HW fits on "99M.R.P: ₹89,999₹89,999 (48% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0GVZKMS6D fits on "99M.R.P: ₹20,999₹20,999 (35% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0GL1JFK48 fits on "99M.R.P: ₹12,999₹12,999 (23% off)Save extra with No Cost"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0H3LB843J fits on "99M.R.P: ₹30,999₹30,999 (23% off)FREE delivery Mon, 28 De"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0HJ2L72NP fits on "99M.R.P: ₹14,999₹14,999 (37% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.646 INFO  [CardChecks] Discount '10% Off or more': B0GVZ3MP99 fits on "99M.R.P: ₹20,999₹20,999 (35% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.646 INFO  [CardChecks] CHECK Mobile Discount '10% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0GTRHJYYF fits on "99M.R.P: ₹27,999₹27,999 (45% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0G2B1S4YL fits on "99M.R.P: ₹26,999₹26,999 (39% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0HHFBKKM6 fits on "99M.R.P: ₹21,999₹21,999 (32% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0H8NW369M fits on "99M.R.P: ₹11,999₹11,999 (33% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0HBPQJN54 fits on "99M.R.P: ₹24,999₹24,999 (38% off)Save extra with No Cost"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0GRB7CDXN fits on "99M.R.P: ₹24,999₹24,999 (49% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0GW8DSXW8 fits on "99M.R.P: ₹20,999₹20,999 (35% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B07WYJVMY6 fits on "99M.R.P: ₹30,999₹30,999 (44% off)FREE delivery Mon, 28 De"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0FNMQW9HW fits on "99M.R.P: ₹89,999₹89,999 (48% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0HJ2L72NP fits on "99M.R.P: ₹14,999₹14,999 (37% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0HJ2S23WJ fits on "99M.R.P: ₹14,999₹14,999 (46% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0H1X19T3Y fits on "99M.R.P: ₹42,499₹42,499 (38% off)FREE delivery Mon, 28 De"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0GVZKMS6D fits on "99M.R.P: ₹20,999₹20,999 (35% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0H8TG6ZM2 fits on "99M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0H1X65XCL fits on "99M.R.P: ₹42,499₹42,499 (38% off)FREE delivery Mon, 28 De"
+2026-12-26 01:06:39.647 INFO  [CardChecks] Discount '25% Off or more': B0GVZ3MP99 fits on "99M.R.P: ₹20,999₹20,999 (35% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.647 INFO  [CardChecks] CHECK Mobile Discount '25% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0GTRHJYYF fits on "99M.R.P: ₹27,999₹27,999 (45% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0G2B1S4YL fits on "99M.R.P: ₹26,999₹26,999 (39% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0FNMQW9HW fits on "99M.R.P: ₹89,999₹89,999 (48% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0H1X19T3Y fits on "99M.R.P: ₹42,499₹42,499 (38% off)FREE delivery Mon, 28 De"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0HBPQJN54 fits on "99M.R.P: ₹24,999₹24,999 (38% off)Save extra with No Cost"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B07WYJVMY6 fits on "99M.R.P: ₹30,999₹30,999 (44% off)FREE delivery Mon, 28 De"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0GRB7CDXN fits on "99M.R.P: ₹24,999₹24,999 (49% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0H33KMYHX fits on "99M.R.P: ₹35,999₹35,999 (38% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0GW8DSXW8 fits on "99M.R.P: ₹20,999₹20,999 (35% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0H1X65XCL fits on "99M.R.P: ₹42,499₹42,499 (38% off)FREE delivery Mon, 28 De"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0HJ2S23WJ fits on "99M.R.P: ₹14,999₹14,999 (46% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0HJ2L72NP fits on "99M.R.P: ₹14,999₹14,999 (37% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0H8TG6ZM2 fits on "99M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0GVZKMS6D fits on "99M.R.P: ₹20,999₹20,999 (35% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0H2WVGDM4 fits on "99M.R.P: ₹24,999₹24,999 (40% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '35% Off or more': B0GVZ3MP99 fits on "99M.R.P: ₹20,999₹20,999 (35% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.648 INFO  [CardChecks] CHECK Mobile Discount '35% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:06:39.648 INFO  [CardChecks] Discount '50% Off or more': B0FNMP4BC4 fits on "99M.R.P: ₹99,999₹99,999 (50% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0FNMM7T5P fits on "99M.R.P: ₹99,999₹99,999 (50% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0H8TG6ZM2 "Motorola g37 Power (Pantone Impenetrable, 4GB RAM," best "% off" is 44 ("99M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazo"); the card shows: ₹14,900₹14,900 M.R.P: ₹26,499M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 28 DecOr fastest delivery TodayAdd to cart
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0H2WVGDM4 "Motorola Moto g37 5G (Pantone Nautical Blue, 64GB " best "% off" is 40 ("99M.R.P: ₹24,999₹24,999 (40% off)Up to 5% back with Amazo"); the card shows: ₹14,877₹14,877 M.R.P: ₹24,999M.R.P: ₹24,999₹24,999 (40% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 28 DecOr fastest delivery TodayAdd to cart
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0H8Y83TPD "Motorola g37 Power (Pantone Capri, 4GB RAM, 64GB S" best "% off" is 44 ("99M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazo"); the card shows: ₹14,899₹14,899 M.R.P: ₹26,499M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 28 DecOr fastest delivery Tomorrow, 27 DecAdd to cartAnother way
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0GVFQD1JK fits on "99M.R.P: ₹25,999₹25,999 (53% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0H2X787VM "Motorola g37 5G (Pantone Capri, 4GB RAM, 64GB Stor" best "% off" is 40 ("99M.R.P: ₹24,999₹24,999 (40% off)Up to 5% back with Amazo"); the card shows: ₹14,900₹14,900 M.R.P: ₹24,999M.R.P: ₹24,999₹24,999 (40% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Tue, 29 DecAdd to cartGet it faster Price, product page₹15,149₹15,149
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0H947C5MB "MOTOROLA g37 Power (PANTONE Nautical Blue, 4GB RAM" best "% off" is 44 ("99M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazo"); the card shows: ₹14,899₹14,899 M.R.P: ₹26,499M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 28 DecOr fastest delivery TodayAdd to cart
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0H2Z95WFB fits on "99M.R.P: ₹34,999₹34,999 (59% off)FREE delivery 28 Dec, 20"
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0HJQQC9DZ "OPPO F35 5G | 8GB+128GB | Titanium Grey | 8000mAh " best "% off" is 37 ("99M.R.P: ₹67,999₹67,999 (37% off)Up to 5% back with Amazo"); the card shows: ₹42,999₹42,999 M.R.P: ₹67,999M.R.P: ₹67,999₹67,999 (37% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 28 DecOr fastest delivery Tomorrow, 27 DecAdd to cart
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0HJQXWJWC fits on "00M.R.P: ₹90,000₹90,000 (57% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0H2Z9JL52 fits on "99M.R.P: ₹39,999₹39,999 (53% off)Save extra with No Cost"
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B09CQ3GSJ1 fits on "R.P: ₹1,79,999₹1,79,999 (58% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0H8D5BPRP "Motorola g37 (Pantone Impenetrable, 4GB RAM, 64GB " best "% off" is 39 ("99M.R.P: ₹24,999₹24,999 (39% off)Up to 5% back with Amazo"); the card shows: ₹15,320₹15,320 M.R.P: ₹24,999M.R.P: ₹24,999₹24,999 (39% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 28 DecOr fastest delivery TodayAdd to cartMore Buying Choices₹15,
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0B8SBNW9W fits on "R.P: ₹1,77,999₹1,77,999 (52% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.649 INFO  [CardChecks] Discount '50% Off or more': B0C7QD7TD2 fits on "99M.R.P: ₹99,999₹99,999 (55% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.649 INFO  [CardChecks] CHECK Mobile Discount '50% Off or more': 9 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:06:39.649 WARN  [CardChecks] Mobile Discount '50% Off or more': do not fit: Motorola g37 Power (Pantone Impenetrable, 4GB RAM, | Motorola Moto g37 5G (Pantone Nautical Blue, 64GB  | Motorola g37 Power (Pantone Capri, 4GB RAM, 64GB S | Motorola g37 5G (Pantone Capri, 4GB RAM, 64GB Stor | MOTOROLA g37 Power (PANTONE Nautical Blue, 4GB RAM | OPPO F35 5G | 8GB+128GB | Titanium Grey | 8000mAh  | Motorola g37 (Pantone Impenetrable, 4GB RAM, 64GB
+2026-12-26 01:06:39.650 INFO  [CardChecks] Discount '60% Off or more': B0H8TG6ZM2 "Motorola g37 Power (Pantone Impenetrable, 4GB RAM," best "% off" is 44 ("99M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazo"); the card shows: ₹14,900₹14,900 M.R.P: ₹26,499M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 28 DecOr fastest delivery TodayAdd to cart
+2026-12-26 01:06:39.650 INFO  [CardChecks] Discount '60% Off or more': B0H8Y83TPD "Motorola g37 Power (Pantone Capri, 4GB RAM, 64GB S" best "% off" is 44 ("99M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazo"); the card shows: ₹14,899₹14,899 M.R.P: ₹26,499M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 28 DecOr fastest delivery Tomorrow, 27 DecAdd to cartAnother way
+2026-12-26 01:06:39.650 INFO  [CardChecks] Discount '60% Off or more': B0H2WVGDM4 "Motorola Moto g37 5G (Pantone Nautical Blue, 64GB " best "% off" is 40 ("99M.R.P: ₹24,999₹24,999 (40% off)Up to 5% back with Amazo"); the card shows: ₹14,877₹14,877 M.R.P: ₹24,999M.R.P: ₹24,999₹24,999 (40% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 28 DecOr fastest delivery TodayAdd to cart
+2026-12-26 01:06:39.650 INFO  [CardChecks] Discount '60% Off or more': B0H2X787VM "Motorola g37 5G (Pantone Capri, 4GB RAM, 64GB Stor" best "% off" is 40 ("99M.R.P: ₹24,999₹24,999 (40% off)Up to 5% back with Amazo"); the card shows: ₹14,900₹14,900 M.R.P: ₹24,999M.R.P: ₹24,999₹24,999 (40% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Tue, 29 DecAdd to cartGet it faster Price, product page₹15,149₹15,149
+2026-12-26 01:06:39.650 INFO  [CardChecks] Discount '60% Off or more': B0H947C5MB "MOTOROLA g37 Power (PANTONE Nautical Blue, 4GB RAM" best "% off" is 44 ("99M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazo"); the card shows: ₹14,899₹14,899 M.R.P: ₹26,499M.R.P: ₹26,499₹26,499 (44% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 28 DecOr fastest delivery TodayAdd to cart
+2026-12-26 01:06:39.650 INFO  [CardChecks] Discount '60% Off or more': B0H8D5BPRP "Motorola g37 (Pantone Impenetrable, 4GB RAM, 64GB " best "% off" is 39 ("99M.R.P: ₹24,999₹24,999 (39% off)Up to 5% back with Amazo"); the card shows: ₹15,320₹15,320 M.R.P: ₹24,999M.R.P: ₹24,999₹24,999 (39% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 28 DecOr fastest delivery TodayAdd to cartMore Buying Choices₹15,
+2026-12-26 01:06:39.650 INFO  [CardChecks] Discount '60% Off or more': B0DM243H42 fits on ".P: ₹999M.R.P: ₹999₹999 (60% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.650 INFO  [CardChecks] Discount '60% Off or more': B0FVG14W46 fits on ",999M.R.P: ₹1,999₹1,999 (75% off)FREE delivery Mon, 28 De"
+2026-12-26 01:06:39.650 INFO  [CardChecks] Discount '60% Off or more': B0G4MZ85QG fits on ",999M.R.P: ₹1,999₹1,999 (89% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.650 INFO  [CardChecks] Discount '60% Off or more': B09R24JBYV fits on ".P: ₹399M.R.P: ₹399₹399 (65% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.650 INFO  [CardChecks] Discount '60% Off or more': B0FYGLQLS7 fits on ",499M.R.P: ₹2,499₹2,499 (76% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.650 INFO  [CardChecks] Discount '60% Off or more': B0CNYNX7LF fits on ".P: ₹699M.R.P: ₹699₹699 (63% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.651 INFO  [CardChecks] Discount '60% Off or more': B09ZPL5VYM fits on ".P: ₹499M.R.P: ₹499₹499 (61% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.651 INFO  [CardChecks] Discount '60% Off or more': B07N8RQ6W7 fits on ".P: ₹699M.R.P: ₹699₹699 (86% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.651 INFO  [CardChecks] Discount '60% Off or more': B0DNN4JC43 fits on "99M.R.P: ₹12,999₹12,999 (69% off)Add to cart"
+2026-12-26 01:06:39.651 INFO  [CardChecks] Discount '60% Off or more': B0GSZ14C55 fits on ".P: ₹999M.R.P: ₹999₹999 (61% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.651 INFO  [CardChecks] CHECK Mobile Discount '60% Off or more': 10 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:06:39.651 WARN  [CardChecks] Mobile Discount '60% Off or more': do not fit: Motorola g37 Power (Pantone Impenetrable, 4GB RAM, | Motorola g37 Power (Pantone Capri, 4GB RAM, 64GB S | Motorola Moto g37 5G (Pantone Nautical Blue, 64GB  | Motorola g37 5G (Pantone Capri, 4GB RAM, 64GB Stor | MOTOROLA g37 Power (PANTONE Nautical Blue, 4GB RAM | Motorola g37 (Pantone Impenetrable, 4GB RAM, 64GB
+2026-12-26 01:06:39.651 INFO  [CardChecks] Discount '70% Off or more': B0DNN4JC43 "Maplin Map 1 Max (Black, 3GB / 64GB Storage, Tripl" best "% off" is 69 ("99M.R.P: ₹12,999₹12,999 (69% off)Add to cart"); the card shows: ₹3,999₹3,999 M.R.P: ₹12,999M.R.P: ₹12,999₹12,999 (69% off)Add to cart
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B0FVG14W46 fits on ",999M.R.P: ₹1,999₹1,999 (75% off)FREE delivery Mon, 28 De"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B0G4MZ85QG fits on ",999M.R.P: ₹1,999₹1,999 (89% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B083DY9RXW fits on ",499M.R.P: ₹2,499₹2,499 (78% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B0G52HG8L7 fits on ",999M.R.P: ₹1,999₹1,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B07N8RQ6W7 fits on ".P: ₹699M.R.P: ₹699₹699 (86% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B0D4M1VHYN fits on ".P: ₹499M.R.P: ₹499₹499 (78% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B0FYGLQLS7 fits on ",499M.R.P: ₹2,499₹2,499 (76% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B0GQ39KR5W fits on ".P: ₹499M.R.P: ₹499₹499 (80% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B0D11X1FDY fits on ".P: ₹499M.R.P: ₹499₹499 (76% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B0DH8BZ7V9 fits on ".P: ₹499M.R.P: ₹499₹499 (88% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B0FY3L1FNX fits on ",099M.R.P: ₹2,099₹2,099 (71% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B0FSCS6592 fits on ",999M.R.P: ₹2,999₹2,999 (77% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B0DT4HXKMB fits on ".P: ₹999M.R.P: ₹999₹999 (74% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B07N42JB4S fits on ",990M.R.P: ₹3,990₹3,990 (77% off)Up to 5% back with Amazo"
+2026-12-26 01:06:39.652 INFO  [CardChecks] Discount '70% Off or more': B0GL7K1XFR fits on ".P: ₹799M.R.P: ₹799₹799 (81% off)FREE delivery Mon, 28 De"
+2026-12-26 01:06:39.652 INFO  [CardChecks] CHECK Mobile Discount '70% Off or more': 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:06:39.652 WARN  [CardChecks] Mobile Discount '70% Off or more': do not fit: Maplin Map 1 Max (Black, 3GB / 64GB Storage, Tripl
+2026-12-26 01:06:39.653 INFO  [CardFilterChecks] OPTIONS SUMMARY Mobile Discount: 6 option(s) judged, 3 passed, 3 failed [50% Off or more (9 of 16) | 60% Off or more (10 of 16) | 70% Off or more (15 of 16)]; ignored by the list: none; not applied: none; dropped (no longer listed): none
+2026-12-26 01:06:39.706 INFO  [Test] Finished 'Mobile: Discount filter, checked on the cards': failed (expected passed) in 38956 ms
+2026-12-26 01:06:39.706 ERROR [Test] Failure: Error: Mobile Discount '50% Off or more': the share that fits must be at least 1. Not fitting: Motorola g37 Power (Pantone Impenetrable, 4GB RAM, | Motorola Moto g37 5G (Pantone Nautical Blue, 64GB  | Motorola g37 Power (Pantone Capri, 4GB RAM, 64GB S | Motorola g37 5G (Pantone Capri, 4GB RAM, 64GB Stor | MOTOROLA g37 Power (PANTONE Nautical Blue, 4GB RAM | OPPO F35 5G | 8GB+128GB | Titanium Grey | 8000mAh  | Motorola g37 (Pantone Impenetrable, 4GB RAM, 64GB  |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-26 01:06:39.706 ERROR [Test] Failure: Error: Mobile Discount '60% Off or more': the share that fits must be at least 1. Not fitting: Motorola g37 Power (Pantone Impenetrable, 4GB RAM, | Motorola g37 Power (Pantone Capri, 4GB RAM, 64GB S | Motorola Moto g37 5G (Pantone Nautical Blue, 64GB  | Motorola g37 5G (Pantone Capri, 4GB RAM, 64GB Stor | MOTOROLA g37 Power (PANTONE Nautical Blue, 4GB RAM | Motorola g37 (Pantone Impenetrable, 4GB RAM, 64GB  |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-26 01:06:39.706 ERROR [Test] Failure: Error: Mobile Discount '70% Off or more': the share that fits must be at least 1. Not fitting: Maplin Map 1 Max (Black, 3GB / 64GB Storage, Tripl |  | expect(received).toBeGreaterThanOrEqual(expected)

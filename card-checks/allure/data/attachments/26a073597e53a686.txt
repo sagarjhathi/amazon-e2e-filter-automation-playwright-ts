@@ -1,0 +1,6 @@
+[RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+Tablet Price 'Up to ₹9,900': 16 of 16 fit, 0 show no value
+Tablet Price '₹9,900 - ₹17,000': 15 of 16 fit, 0 show no value; do not fit: 10" Android Tablet, 32GB + 1TB Expandabl ₹9,622
+Tablet Price '₹17,000 - ₹25,000': 16 of 16 fit, 0 show no value
+Tablet Price '₹25,000 - ₹63,000': 16 of 16 fit, 0 show no value
+Tablet Price 'Over ₹63,000': 16 of 16 fit, 0 show no value

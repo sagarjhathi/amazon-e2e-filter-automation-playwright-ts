@@ -1,0 +1,99 @@
+2026-12-26 01:08:18.053 INFO  [Test] Started 'Headphones: Pay On Delivery filter, checked on the product pages' (project: chromium, worker 2)
+
+2026-12-26 01:08:18.088 INFO  [CardChecks] ============ RULE: Headphones Pay On Delivery: the filter is applied; each product page read must show the Pay on Delivery card (a product that cannot be shipped to the location is not judged); every judged product page must fit ============
+
+2026-12-26 01:08:18.088 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-26 01:08:18.089 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:08:19.842 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-26 01:08:24.403 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-26 01:08:29.622 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Headphones)
+2026-12-26 01:08:29.841 INFO  [GenericUtility] In the left navigation: 'Pay On Delivery'
+2026-12-26 01:08:30.447 INFO  [GenericUtility] 'Pay On Delivery': the options settled at 1 option(s)
+2026-12-26 01:08:30.497 INFO  [CardFilterFlows] 'Pay On Delivery' options on the page: [Eligible for Pay On Delivery]
+2026-12-26 01:08:30.499 INFO  [RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+
+2026-12-26 01:08:30.499 INFO  [CardFilterFlows] ============ FILTER 'Pay On Delivery': checking 1 of 1 option(s) ============
+
+2026-12-26 01:08:30.499 INFO  [CardFilterFlows] ============ OPTION 'Eligible for Pay On Delivery' (1 of 1) ============
+2026-12-26 01:08:30.499 INFO  [CardFilterFlows] Clicking 'Eligible for Pay On Delivery'
+2026-12-26 01:08:32.442 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery' applied after 1943 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:33.470 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:34.048 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:08:34.078 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Eligible for Pay On Delivery'
+2026-12-26 01:08:35.780 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery' cleared
+
+2026-12-26 01:08:35.780 INFO  [CardFilterFlows] ============ FILTER 'Pay On Delivery' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-26 01:08:35.781 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-26 01:08:35.781 INFO  [ProductPageFlows] Product 1 of 16: B0HK7XKRZ9 'ZEBRONICS Thunder Neo (2026 Upgrade) Wireless Headphone, BT v6.0, True'
+2026-12-26 01:08:39.415 INFO  [ProductPageFlows] Product B0HK7XKRZ9: the page loaded (amazon.in/dp/B0HK7XKRZ9?th=1)
+2026-12-26 01:08:39.419 INFO  [ProductPageFlows] Product B0HK7XKRZ9: it is a product page (its title is there); reading it
+2026-12-26 01:08:39.523 INFO  [ProductPageFlows] Product B0HK7XKRZ9: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:08:41.535 INFO  [ProductPageFlows] Product 2 of 16: B0FQJQDPF7 'pTron Studio w/ 60Hrs Playtime, Wireless Over-Ear Headphones with HD M'
+2026-12-26 01:08:45.207 INFO  [ProductPageFlows] Product B0FQJQDPF7: the page loaded (amazon.in/dp/B0FQJQDPF7?th=1)
+2026-12-26 01:08:45.211 INFO  [ProductPageFlows] Product B0FQJQDPF7: it is a product page (its title is there); reading it
+2026-12-26 01:08:45.274 INFO  [ProductPageFlows] Product B0FQJQDPF7: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:08:47.286 INFO  [ProductPageFlows] Product 3 of 16: B0HNN14N6R 'Wireless Bluetooth 5.0 Over-Ear Headphones with Cushioned Ear Cups, Ad'
+2026-12-26 01:08:50.802 INFO  [ProductPageFlows] Product B0HNN14N6R: the page loaded (amazon.in/dp/B0HNN14N6R?th=1)
+2026-12-26 01:08:50.806 INFO  [ProductPageFlows] Product B0HNN14N6R: it is a product page (its title is there); reading it
+2026-12-26 01:08:55.832 INFO  [ProductPageFlows] The element was not in the page after 5s; reloading the page and waiting again
+2026-12-26 01:09:04.239 INFO  [ProductPageFlows] Product B0HNN14N6R: Pay on Delivery card 'none'
+2026-12-26 01:09:06.322 INFO  [ProductPageFlows] Product 4 of 16: B0G48KWP3C 'boAt BassHeads 210 Wired Earphones with 10mm Drivers, Signature Sound,'
+2026-12-26 01:09:10.126 INFO  [ProductPageFlows] Product B0G48KWP3C: the page loaded (amazon.in/dp/B0G48KWP3C?th=1)
+2026-12-26 01:09:10.132 INFO  [ProductPageFlows] Product B0G48KWP3C: it is a product page (its title is there); reading it
+2026-12-26 01:09:10.252 INFO  [ProductPageFlows] Product B0G48KWP3C: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:09:12.267 INFO  [ProductPageFlows] Product 5 of 16: B0DGTTKCJX 'boAt Rockerz 480, RGB LEDs,6 Light Modes, 40mm Drivers,Beast Mode, 60H'
+2026-12-26 01:09:15.970 INFO  [ProductPageFlows] Product B0DGTTKCJX: the page loaded (amazon.in/dp/B0DGTTKCJX?th=1)
+2026-12-26 01:09:15.979 INFO  [ProductPageFlows] Product B0DGTTKCJX: it is a product page (its title is there); reading it
+2026-12-26 01:09:16.050 INFO  [ProductPageFlows] Product B0DGTTKCJX: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:09:18.065 INFO  [ProductPageFlows] Product 6 of 16: B0HTMK57V9 'InfotechP-47 Wireless Bluetooth Over-Ear Headphones, Foldable,Workout '
+2026-12-26 01:09:21.555 INFO  [ProductPageFlows] Product B0HTMK57V9: the page loaded (amazon.in/dp/B0HTMK57V9)
+2026-12-26 01:09:21.560 INFO  [ProductPageFlows] Product B0HTMK57V9: it is a product page (its title is there); reading it
+2026-12-26 01:09:26.583 INFO  [ProductPageFlows] The element was not in the page after 5s; reloading the page and waiting again
+2026-12-26 01:09:34.949 INFO  [ProductPageFlows] Product B0HTMK57V9: Pay on Delivery card 'none'
+2026-12-26 01:09:37.051 INFO  [ProductPageFlows] Product 7 of 16: B0H1MV5JWS 'boAt New Launch Rockerz 421 Gen2 Headphones (Black Sabre)'
+2026-12-26 01:09:40.695 INFO  [ProductPageFlows] Product B0H1MV5JWS: the page loaded (amazon.in/dp/B0H1MV5JWS?th=1)
+2026-12-26 01:09:40.700 INFO  [ProductPageFlows] Product B0H1MV5JWS: it is a product page (its title is there); reading it
+2026-12-26 01:09:40.789 INFO  [ProductPageFlows] Product B0H1MV5JWS: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:09:42.803 INFO  [ProductPageFlows] Product 8 of 16: B09R24HMNW 'ZEBRONICS Bro 3.5Mm Wired in Ear Earphones, in-Line Mic, Deep Bass, 1.'
+2026-12-26 01:09:45.679 INFO  [ProductPageFlows] Product B09R24HMNW: the page loaded (amazon.in/dp/B09R24HMNW?th=1)
+2026-12-26 01:09:45.682 INFO  [ProductPageFlows] Product B09R24HMNW: it is a product page (its title is there); reading it
+2026-12-26 01:09:45.716 INFO  [ProductPageFlows] Product B09R24HMNW: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:09:47.730 INFO  [ProductPageFlows] Product 9 of 16: B0FC2W8WJM 'boAt Rockerz 411, 40Ms Low Latency, 40Hrs Battery, 40Mm Drivers, ENx T'
+2026-12-26 01:09:51.576 INFO  [ProductPageFlows] Product B0FC2W8WJM: the page loaded (amazon.in/dp/B0FC2W8WJM?th=1)
+2026-12-26 01:09:51.581 INFO  [ProductPageFlows] Product B0FC2W8WJM: it is a product page (its title is there); reading it
+2026-12-26 01:09:51.656 INFO  [ProductPageFlows] Product B0FC2W8WJM: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:09:53.667 INFO  [ProductPageFlows] Product 10 of 16: B0DQ212KP4 'pTron Studio Evo 70hrs Playtime Wireless Over Ear Headphones w/HD Mic,'
+2026-12-26 01:09:56.412 INFO  [ProductPageFlows] Product B0DQ212KP4: the page loaded (amazon.in/dp/B0DQ212KP4?th=1)
+2026-12-26 01:09:56.415 INFO  [ProductPageFlows] Product B0DQ212KP4: it is a product page (its title is there); reading it
+2026-12-26 01:09:56.449 INFO  [ProductPageFlows] Product B0DQ212KP4: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:09:58.462 INFO  [ProductPageFlows] Product 11 of 16: B09B5CPV71 'Zebronics Thunder (2026 Upgrade) Wireless Headphones, BT v6.0, True 60'
+2026-12-26 01:10:01.741 INFO  [ProductPageFlows] Product B09B5CPV71: the page loaded (amazon.in/dp/B09B5CPV71?th=1)
+2026-12-26 01:10:01.747 INFO  [ProductPageFlows] Product B09B5CPV71: it is a product page (its title is there); reading it
+2026-12-26 01:10:01.787 INFO  [ProductPageFlows] Product B09B5CPV71: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:10:03.798 INFO  [ProductPageFlows] Product 12 of 16: B0HMR44BT6 'P9 Wireless Headphone with Built-in Mic, Foldable, Multi Colour'
+2026-12-26 01:10:06.478 INFO  [ProductPageFlows] Product B0HMR44BT6: the page loaded (amazon.in/dp/B0HMR44BT6)
+2026-12-26 01:10:06.486 INFO  [ProductPageFlows] Product B0HMR44BT6: it is a product page (its title is there); reading it
+2026-12-26 01:10:11.507 INFO  [ProductPageFlows] The element was not in the page after 5s; reloading the page and waiting again
+2026-12-26 01:10:19.935 INFO  [ProductPageFlows] Product B0HMR44BT6: Pay on Delivery card 'none'
+2026-12-26 01:10:22.043 INFO  [ProductPageFlows] Product 13 of 16: B0B5RMKMJL 'Zebronics Jet PRO Premium Wired Gaming On Ear Headphone with LED for H'
+2026-12-26 01:10:24.945 INFO  [ProductPageFlows] Product B0B5RMKMJL: the page loaded (amazon.in/dp/B0B5RMKMJL?th=1)
+2026-12-26 01:10:24.950 INFO  [ProductPageFlows] Product B0B5RMKMJL: it is a product page (its title is there); reading it
+2026-12-26 01:10:24.986 INFO  [ProductPageFlows] Product B0B5RMKMJL: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:10:26.998 INFO  [ProductPageFlows] Product 14 of 16: B0B1PXM75C 'Noise Two Wireless On Ear Headphones with 50 Hours Playtime, Low Laten'
+2026-12-26 01:10:30.720 INFO  [ProductPageFlows] Product B0B1PXM75C: the page loaded (amazon.in/dp/B0B1PXM75C?th=1)
+2026-12-26 01:10:30.725 INFO  [ProductPageFlows] Product B0B1PXM75C: it is a product page (its title is there); reading it
+2026-12-26 01:10:30.868 INFO  [ProductPageFlows] Product B0B1PXM75C: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:10:32.885 INFO  [ProductPageFlows] Product 15 of 16: B0CFQVLG49 'Zebronics Storm Wired On Ear Headphone with 3.5mm Jack, Built-in Micro'
+2026-12-26 01:10:35.642 INFO  [ProductPageFlows] Product B0CFQVLG49: the page loaded (amazon.in/dp/B0CFQVLG49?th=1)
+2026-12-26 01:10:35.646 INFO  [ProductPageFlows] Product B0CFQVLG49: it is a product page (its title is there); reading it
+2026-12-26 01:10:35.684 INFO  [ProductPageFlows] Product B0CFQVLG49: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:10:37.700 INFO  [ProductPageFlows] Product 16 of 16: B0HFS9YGBL 'boAt Rockerz 430 Gen 2 Wireless Headphones with 50mm Drivers, Up to 60'
+2026-12-26 01:10:41.376 INFO  [ProductPageFlows] Product B0HFS9YGBL: the page loaded (amazon.in/dp/B0HFS9YGBL?th=1)
+2026-12-26 01:10:41.380 INFO  [ProductPageFlows] Product B0HFS9YGBL: it is a product page (its title is there); reading it
+2026-12-26 01:10:41.431 INFO  [ProductPageFlows] Product B0HFS9YGBL: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:10:43.445 INFO  [CardChecks] Saved what was read to collected/Headphones__Pay_On_Delivery_pages.json
+2026-12-26 01:10:43.446 INFO  [CardChecks] CHECK Headphones Pay on Delivery card on the product pages: 13 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:10:43.446 WARN  [CardChecks] Headphones Pay on Delivery card on the product pages: do not fit: B0HNN14N6R (Eligible for Pay On Delivery) | B0HTMK57V9 (Eligible for Pay On Delivery) | B0HMR44BT6 (Eligible for Pay On Delivery)
+2026-12-26 01:10:43.500 INFO  [Test] Finished 'Headphones: Pay On Delivery filter, checked on the product pages': failed (expected passed) in 145399 ms
+2026-12-26 01:10:43.500 ERROR [Test] Failure: Error: Headphones Pay on Delivery card on the product pages: the share that fits must be at least 1. Not fitting: B0HNN14N6R (Eligible for Pay On Delivery) | B0HTMK57V9 (Eligible for Pay On Delivery) | B0HMR44BT6 (Eligible for Pay On Delivery) |  | expect(received).toBeGreaterThanOrEqual(expected)

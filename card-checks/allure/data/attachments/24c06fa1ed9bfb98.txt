@@ -1,0 +1,108 @@
+2026-12-26 01:14:25.649 INFO  [Test] Started 'Speaker: rating on the card equals the rating on the product page' (project: chromium, worker 5)
+
+2026-12-26 01:14:25.678 INFO  [CardChecks] ============ RULE: Speaker rating: the rating on the card equals the rating on the product page (within 0.1); every judged product page must fit ============
+
+2026-12-26 01:14:25.678 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2026-12-26 01:14:25.678 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:14:28.185 INFO  [CardFilterFlows] Searching for 'Speaker'
+2026-12-26 01:14:33.026 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2Q08M2BPMRCWB&sprefix=speaker%2Caps%2C285 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:14:38.443 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:14:38.443 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Speaker)
+
+2026-12-26 01:14:39.010 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-26 01:14:39.010 INFO  [ProductPageFlows] Product 1 of 16: B0CH3G9VR2 'boAt Aavante Bar 490 10W Signature Sound, Dual Full-Range Drivers,7 HR'
+2026-12-26 01:14:40.744 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0CH3G9VR2 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:14:46.948 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:14:46.948 INFO  [ProductPageFlows] Product B0CH3G9VR2: the page loaded (amazon.in/dp/B0CH3G9VR2)
+2026-12-26 01:14:46.954 INFO  [ProductPageFlows] Product B0CH3G9VR2: it is a product page (its title is there); reading it
+2026-12-26 01:14:46.960 INFO  [ProductPageFlows] Product B0CH3G9VR2: rating '4.0 out of 5 stars'
+2026-12-26 01:14:48.971 INFO  [ProductPageFlows] Product 2 of 16: B0GHHVS81T 'Jbl Mini Bluetooth Speaker Ultra Wireless Speaker with Heavy Metal Ele'
+2026-12-26 01:14:50.703 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0GHHVS81T (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:14:56.952 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:14:56.952 INFO  [ProductPageFlows] Product B0GHHVS81T: the page loaded (amazon.in/dp/B0GHHVS81T)
+2026-12-26 01:14:56.956 INFO  [ProductPageFlows] Product B0GHHVS81T: it is a product page (its title is there); reading it
+2026-12-26 01:14:56.965 INFO  [ProductPageFlows] Product B0GHHVS81T: rating '2.8 out of 5 stars'
+2026-12-26 01:14:58.978 INFO  [ProductPageFlows] Product 3 of 16: B07YNV41FT 'Zebronics ZEB-COUNTY 3W Wireless Bluetooth Portable Speaker With Suppo'
+2026-12-26 01:15:00.705 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/dp/B07YNV41FT; attempt 1 of 2
+2026-12-26 01:15:05.272 INFO  [ProductPageFlows] Product B07YNV41FT: the page loaded (amazon.in/)
+2026-12-26 01:15:15.272 WARN  [ProductPageFlows] Product B07YNV41FT: the page is not a product page (no title within 10s)
+2026-12-26 01:15:17.419 INFO  [ProductPageFlows] Product 4 of 16: B0DJ3FFC8R 'ZEBRONICS Astra 35 Portable Speaker, 16W, Upto 8H Backup, Passive Radi'
+2026-12-26 01:15:20.252 INFO  [ProductPageFlows] Product B0DJ3FFC8R: the page loaded (amazon.in/dp/B0DJ3FFC8R)
+2026-12-26 01:15:20.255 INFO  [ProductPageFlows] Product B0DJ3FFC8R: it is a product page (its title is there); reading it
+2026-12-26 01:15:20.259 INFO  [ProductPageFlows] Product B0DJ3FFC8R: rating '4.0 out of 5 stars'
+2026-12-26 01:15:22.269 INFO  [ProductPageFlows] Product 5 of 16: B0GMD8G6HY 'HAMMER Drop X1 5W Bluetooth Speaker with Twin Pairing, Bluetooth v6.0,'
+2026-12-26 01:15:24.010 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0GMD8G6HY (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:15:30.057 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:15:30.057 INFO  [ProductPageFlows] Product B0GMD8G6HY: the page loaded (amazon.in/dp/B0GMD8G6HY?th=1)
+2026-12-26 01:15:30.062 INFO  [ProductPageFlows] Product B0GMD8G6HY: it is a product page (its title is there); reading it
+2026-12-26 01:15:30.068 INFO  [ProductPageFlows] Product B0GMD8G6HY: rating '4.2 out of 5 stars'
+2026-12-26 01:15:32.079 INFO  [ProductPageFlows] Product 6 of 16: B09NCFVNK9 'JBL Go Essential with Rich Base, Wireless Ultra Portable Bluetooth Spe'
+2026-12-26 01:15:33.810 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B09NCFVNK9 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:15:40.030 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:15:40.030 INFO  [ProductPageFlows] Product B09NCFVNK9: the page loaded (amazon.in/dp/B09NCFVNK9?th=1)
+2026-12-26 01:15:40.042 INFO  [ProductPageFlows] Product B09NCFVNK9: it is a product page (its title is there); reading it
+2026-12-26 01:15:40.057 INFO  [ProductPageFlows] Product B09NCFVNK9: rating '4.2 out of 5 stars'
+2026-12-26 01:15:42.092 INFO  [ProductPageFlows] Product 7 of 16: B097D69GJ1 'Portronics SoundDrum 1 12W TWS Portable Bluetooth Speaker with Powerfu'
+2026-12-26 01:15:43.824 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B097D69GJ1 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:15:50.268 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:15:50.268 INFO  [ProductPageFlows] Product B097D69GJ1: the page loaded (amazon.in/dp/B097D69GJ1?th=1)
+2026-12-26 01:15:50.273 INFO  [ProductPageFlows] Product B097D69GJ1: it is a product page (its title is there); reading it
+2026-12-26 01:15:50.281 INFO  [ProductPageFlows] Product B097D69GJ1: rating '4.2 out of 5 stars'
+2026-12-26 01:15:52.295 INFO  [ProductPageFlows] Product 8 of 16: B0DH8C24SS 'boAt Stone 193 Pro /190 Pro with 5W Signature Sound, Up to 12hrs of Pl'
+2026-12-26 01:15:54.026 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0DH8C24SS (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:15:59.906 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:15:59.907 INFO  [ProductPageFlows] Product B0DH8C24SS: the page loaded (amazon.in/dp/B0DH8C24SS?th=1)
+2026-12-26 01:15:59.912 INFO  [ProductPageFlows] Product B0DH8C24SS: it is a product page (its title is there); reading it
+2026-12-26 01:15:59.919 INFO  [ProductPageFlows] Product B0DH8C24SS: rating '4.0 out of 5 stars'
+2026-12-26 01:16:01.932 INFO  [ProductPageFlows] Product 9 of 16: B0HP9D2S1D 'ZEBRONICS Sonic Pod 15 Bluetooth Speaker, 5W RMS, Upto 10H Backup, BT '
+2026-12-26 01:16:03.671 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0HP9D2S1D (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:16:09.664 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:16:09.664 INFO  [ProductPageFlows] Product B0HP9D2S1D: the page loaded (amazon.in/dp/B0HP9D2S1D?th=1)
+2026-12-26 01:16:09.668 INFO  [ProductPageFlows] Product B0HP9D2S1D: it is a product page (its title is there); reading it
+2026-12-26 01:16:09.680 INFO  [ProductPageFlows] Product B0HP9D2S1D: rating '4.3 out of 5 stars'
+2026-12-26 01:16:11.692 INFO  [ProductPageFlows] Product 10 of 16: B0F8W3VKDZ 'PHILIPS Audio TAS1400BL Wireless Bluetooth Speaker with Deep Bass, Pas'
+2026-12-26 01:16:13.423 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0F8W3VKDZ (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:16:19.791 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:16:19.791 INFO  [ProductPageFlows] Product B0F8W3VKDZ: the page loaded (amazon.in/dp/B0F8W3VKDZ?th=1)
+2026-12-26 01:16:19.797 INFO  [ProductPageFlows] Product B0F8W3VKDZ: it is a product page (its title is there); reading it
+2026-12-26 01:16:19.803 INFO  [ProductPageFlows] Product B0F8W3VKDZ: rating '4.0 out of 5 stars'
+2026-12-26 01:16:21.819 INFO  [ProductPageFlows] Product 11 of 16: B0C6QY4TTP 'ZEBRONICS Sound Feast 90 10W Output, Portable Wireless Speaker with Bl'
+2026-12-26 01:16:23.549 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0C6QY4TTP (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:16:29.923 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:16:29.923 INFO  [ProductPageFlows] Product B0C6QY4TTP: the page loaded (amazon.in/dp/B0C6QY4TTP)
+2026-12-26 01:16:29.928 INFO  [ProductPageFlows] Product B0C6QY4TTP: it is a product page (its title is there); reading it
+2026-12-26 01:16:29.934 INFO  [ProductPageFlows] Product B0C6QY4TTP: rating '3.7 out of 5 stars'
+2026-12-26 01:16:31.945 INFO  [ProductPageFlows] Product 12 of 16: B0F5BC2161 'boAt Aavante 2.0 150, 2.0 CH, 16W Signature Sound, RGB LEDs, Dual Full'
+2026-12-26 01:16:33.677 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0F5BC2161 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:16:39.664 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:16:39.664 INFO  [ProductPageFlows] Product B0F5BC2161: the page loaded (amazon.in/dp/B0F5BC2161?th=1)
+2026-12-26 01:16:39.671 INFO  [ProductPageFlows] Product B0F5BC2161: it is a product page (its title is there); reading it
+2026-12-26 01:16:39.678 INFO  [ProductPageFlows] Product B0F5BC2161: rating '4.0 out of 5 stars'
+2026-12-26 01:16:41.688 INFO  [ProductPageFlows] Product 13 of 16: B0H45RGMM5 'Dubstep Pop1600 Wireless Bluetooth Speaker, 16W with 52mm Driver, Blue'
+2026-12-26 01:16:43.415 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0H45RGMM5 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:16:49.654 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:16:49.657 INFO  [ProductPageFlows] Product B0H45RGMM5: the page loaded (amazon.in/dp/B0H45RGMM5?th=1)
+2026-12-26 01:16:49.673 INFO  [ProductPageFlows] Product B0H45RGMM5: it is a product page (its title is there); reading it
+2026-12-26 01:16:49.684 INFO  [ProductPageFlows] Product B0H45RGMM5: rating '4.3 out of 5 stars'
+2026-12-26 01:16:51.697 INFO  [ProductPageFlows] Product 14 of 16: B08FB396L1 'JBL Go 3, Wireless Ultra Portable Bluetooth Speaker, Pro Sound, Vibran'
+2026-12-26 01:16:53.430 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B08FB396L1 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:16:59.870 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:16:59.870 INFO  [ProductPageFlows] Product B08FB396L1: the page loaded (amazon.in/dp/B08FB396L1?th=1)
+2026-12-26 01:16:59.876 INFO  [ProductPageFlows] Product B08FB396L1: it is a product page (its title is there); reading it
+2026-12-26 01:16:59.883 INFO  [ProductPageFlows] Product B08FB396L1: rating '4.5 out of 5 stars'
+2026-12-26 01:17:01.895 INFO  [ProductPageFlows] Product 15 of 16: B0H1RD7GTK 'Xiaomi Sound Outdoor Speaker (Gold) | |30W Hi-Quality Speaker with Mic'
+2026-12-26 01:17:03.637 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B0H1RD7GTK (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:17:10.212 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:17:10.212 INFO  [ProductPageFlows] Product B0H1RD7GTK: the page loaded (amazon.in/dp/B0H1RD7GTK?th=1)
+2026-12-26 01:17:10.217 INFO  [ProductPageFlows] Product B0H1RD7GTK: it is a product page (its title is there); reading it
+2026-12-26 01:17:10.225 INFO  [ProductPageFlows] Product B0H1RD7GTK: rating '4.5 out of 5 stars'
+2026-12-26 01:17:12.237 INFO  [ProductPageFlows] Product 16 of 16: B09B8M1M51 'Amazon Echo Dot (5th Gen), smart speaker with Alexa+, vibrant sound, m'
+2026-12-26 01:17:13.982 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/dp/B09B8M1M51 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:17:20.429 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:17:20.429 INFO  [ProductPageFlows] Product B09B8M1M51: the page loaded (amazon.in/dp/B09B8M1M51?th=1)
+2026-12-26 01:17:20.434 INFO  [ProductPageFlows] Product B09B8M1M51: it is a product page (its title is there); reading it
+2026-12-26 01:17:20.442 INFO  [ProductPageFlows] Product B09B8M1M51: rating '4.2 out of 5 stars'
+2026-12-26 01:17:22.455 INFO  [CardChecks] Saved what was read to collected/Speaker__Rating_pages.json
+2026-12-26 01:17:22.455 INFO  [CardChecks] CHECK Speaker card rating against product page: 15 of 15 judged fit (needs at least 1), 1 show no value
+2026-12-26 01:17:22.455 INFO  [CardChecks] Speaker card rating against product page: not judged (no value): B07YNV41FT
+2026-12-26 01:17:22.458 INFO  [Test] Finished 'Speaker: rating on the card equals the rating on the product page': passed (expected passed) in 176810 ms

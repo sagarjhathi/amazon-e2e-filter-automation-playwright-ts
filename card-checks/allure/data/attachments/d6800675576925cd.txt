@@ -1,0 +1,2 @@
+[RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+Tablet Pay on Delivery card on the product pages: 15 of 16 fit, 0 show no value; do not fit: B0GD5J6HBJ (Eligible for Pay On Delivery)

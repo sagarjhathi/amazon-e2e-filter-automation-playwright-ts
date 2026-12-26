@@ -1,0 +1,7 @@
+2026-12-26 00:14:07.323 INFO  [Test] Started 'Mobile: verifyingGetItIn2DaysFilterFunctionality ' (project: chromium, attempt 1 of 2, worker 0)
+2026-12-26 00:14:08.326 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+
+2026-12-26 00:14:15.344 INFO  [SharedFilterFlows] ============ FILTER 'Delivery Day': option 'Get It in 2 Days'; a card fits when its text holds one of [Today | 26 Dec | Tomorrow | 27 Dec | 28 Dec] (India date) ============
+2026-12-26 00:14:17.508 INFO  [SharedFilterFlows] 'Get It in 2 Days' applied: its link now says "Remove the filter ..."
+2026-12-26 00:14:18.643 INFO  [SharedFilterFlows] CHECK 'Get It in 2 Days': 16 of 16 judged card(s) fit, 0 have no delivery line (not judged)
+2026-12-26 00:14:18.648 INFO  [Test] Finished 'Mobile: verifyingGetItIn2DaysFilterFunctionality ': passed (expected passed) in 11323 ms

@@ -1,0 +1,59 @@
+2026-12-26 01:20:16.132 INFO  [Test] Started 'Headphones: Price range filter, checked on the cards' (project: chromium, worker 0)
+
+2026-12-26 01:20:16.165 INFO  [CardChecks] ============ RULE: Headphones Price: every range is applied; the URL and both sliders show the range, and every card price is inside it; every judged card must fit ============
+
+2026-12-26 01:20:16.166 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-26 01:20:16.166 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:20:18.026 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-26 01:20:22.743 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-26 01:20:27.682 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=D9WGWWMSJ88H&sprefix=headphones%2Caps%2C304 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:20:33.079 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:20:33.079 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Headphones)
+2026-12-26 01:20:33.604 INFO  [GenericUtility] 'Price': the options settled at 5 option(s)
+2026-12-26 01:20:33.609 INFO  [RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+
+2026-12-26 01:20:33.609 INFO  [CardFilterFlows] ============ FILTER 'Price': checking up to 5 range(s) ============
+
+2026-12-26 01:20:33.618 INFO  [CardFilterFlows] ============ PRICE RANGE 'Up to ₹400' (position 1 of 5) ============
+2026-12-26 01:20:33.618 INFO  [CardFilterFlows] 'Up to ₹400': its link says no minimum to 40000 paise; clicking it
+2026-12-26 01:20:36.525 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:20:37.145 INFO  [CardFilterFlows] 'Up to ₹400': the URL shows '-40000' (expected '-40000'), the sliders read '₹68' to '₹400'; read 16 card(s): 16 with a price, 14 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:20:37.149 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Up to ₹400'
+2026-12-26 01:20:38.937 INFO  [CardFilterFlows] 'Up to ₹400' cleared
+
+2026-12-26 01:20:38.951 INFO  [CardFilterFlows] ============ PRICE RANGE '₹400 - ₹700' (position 2 of 5) ============
+2026-12-26 01:20:38.951 INFO  [CardFilterFlows] '₹400 - ₹700': its link says from 40000 paise to 70000 paise; clicking it
+2026-12-26 01:20:41.874 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:20:42.491 INFO  [CardFilterFlows] '₹400 - ₹700': the URL shows '40000-70000' (expected '40000-70000'), the sliders read '₹400' to '₹700'; read 16 card(s): 16 with a price, 15 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:20:42.494 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹400 - ₹700'
+2026-12-26 01:20:44.126 INFO  [CardFilterFlows] '₹400 - ₹700' cleared
+
+2026-12-26 01:20:44.137 INFO  [CardFilterFlows] ============ PRICE RANGE '₹700 - ₹1,000' (position 3 of 5) ============
+2026-12-26 01:20:44.137 INFO  [CardFilterFlows] '₹700 - ₹1,000': its link says from 70000 paise to 100000 paise; clicking it
+2026-12-26 01:20:47.049 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:20:47.560 INFO  [CardFilterFlows] '₹700 - ₹1,000': the URL shows '70000-100000' (expected '70000-100000'), the sliders read '₹700' to '₹1,000'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:20:47.564 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹700 - ₹1,000'
+2026-12-26 01:20:49.260 INFO  [CardFilterFlows] '₹700 - ₹1,000' cleared
+
+2026-12-26 01:20:49.274 INFO  [CardFilterFlows] ============ PRICE RANGE '₹1,000 - ₹3,300' (position 4 of 5) ============
+2026-12-26 01:20:49.274 INFO  [CardFilterFlows] '₹1,000 - ₹3,300': its link says from 100000 paise to 330000 paise; clicking it
+2026-12-26 01:20:52.173 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:20:52.628 INFO  [CardFilterFlows] '₹1,000 - ₹3,300': the URL shows '100000-330000' (expected '100000-330000'), the sliders read '₹1,000' to '₹3,300'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:20:52.631 INFO  [CardFilterFlows] Clicking "Clear" to remove '₹1,000 - ₹3,300'
+2026-12-26 01:20:54.305 INFO  [CardFilterFlows] '₹1,000 - ₹3,300' cleared
+
+2026-12-26 01:20:54.317 INFO  [CardFilterFlows] ============ PRICE RANGE 'Over ₹3,300' (position 5 of 5) ============
+2026-12-26 01:20:54.317 INFO  [CardFilterFlows] 'Over ₹3,300': its link says from 330000 paise to no maximum; clicking it
+2026-12-26 01:20:57.213 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:20:57.692 INFO  [CardFilterFlows] 'Over ₹3,300': the URL shows '330000-' (expected '330000-'), the sliders read '₹3,300' to '₹332,000+'; read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:20:57.695 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Over ₹3,300'
+2026-12-26 01:20:59.355 INFO  [CardFilterFlows] 'Over ₹3,300' cleared
+
+2026-12-26 01:20:59.355 INFO  [CardFilterFlows] ============ FILTER 'Price' DONE: 5 range(s) read, not applied: none ============
+2026-12-26 01:20:59.356 INFO  [CardChecks] Saved what was read to collected/Headphones__Price.json
+2026-12-26 01:20:59.358 INFO  [CardChecks] CHECK Headphones Price 'Up to ₹400': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:20:59.359 INFO  [CardChecks] CHECK Headphones Price '₹400 - ₹700': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:20:59.360 INFO  [CardChecks] CHECK Headphones Price '₹700 - ₹1,000': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:20:59.361 INFO  [CardChecks] CHECK Headphones Price '₹1,000 - ₹3,300': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:20:59.362 INFO  [CardChecks] CHECK Headphones Price 'Over ₹3,300': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:20:59.363 INFO  [Test] Finished 'Headphones: Price range filter, checked on the cards': passed (expected passed) in 43230 ms

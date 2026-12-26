@@ -1,0 +1,41 @@
+[RunConfig] Filter options (cron run): limit all, 40 on the page, using 40
+Headphones Brands 'Sony': 16 of 16 fit, 0 show no value
+Headphones Brands 'boAt': 16 of 16 fit, 0 show no value
+Headphones Brands 'JBL': 16 of 16 fit, 0 show no value
+Headphones Brands 'Sennheiser': 16 of 16 fit, 0 show no value
+Headphones Brands 'Skullcandy': 16 of 16 fit, 0 show no value
+Headphones Brands 'OnePlus': 16 of 16 fit, 0 show no value
+Headphones Brands 'Marshall': 10 of 10 fit, 0 show no value
+Headphones Brands 'realme': 16 of 16 fit, 0 show no value
+Headphones Brands 'ZEBRONICS': 16 of 16 fit, 0 show no value
+Headphones Brands 'Beats': 9 of 9 fit, 0 show no value
+Headphones Brands 'PHILIPS': 16 of 16 fit, 0 show no value
+Headphones Brands 'Jabra': 16 of 16 fit, 0 show no value
+Headphones Brands 'Audio-Technica': 16 of 16 fit, 0 show no value
+Headphones Brands 'Samsung': 16 of 16 fit, 0 show no value
+Headphones Brands 'Apple': 10 of 10 fit, 0 show no value
+Headphones Brands 'Logitech': 16 of 16 fit, 0 show no value
+Headphones Brands 'Soundcore': 16 of 16 fit, 0 show no value
+Headphones Brands 'Portronics': 16 of 16 fit, 0 show no value
+Headphones Brands 'pTron': 16 of 16 fit, 0 show no value
+Headphones Brands 'Noise': 16 of 16 fit, 0 show no value
+Headphones Brands 'HyperX': 16 of 16 fit, 0 show no value
+Headphones Brands 'Razer': 16 of 16 fit, 0 show no value
+Headphones Brands 'Panasonic': 16 of 16 fit, 0 show no value
+Headphones Brands 'Plantronics': 15 of 16 fit, 0 show no value; do not fit: Stereo Mobile Headphone/headset
+Headphones Brands 'Mivi': 16 of 16 fit, 0 show no value
+Headphones Brands 'beyerdynamic': 14 of 16 fit, 0 show no value; do not fit: Replacement Buttonable Headband for beyerdymanic H | Slider Repair-Kit for beyerdymanic Headphones DT 7
+Headphones Brands 'Koss': 16 of 16 fit, 0 show no value
+Headphones Brands 'truke': 16 of 16 fit, 0 show no value
+Headphones Brands 'Creative': 16 of 16 fit, 0 show no value
+Headphones Brands 'HP': 16 of 16 fit, 0 show no value
+Headphones Brands 'Corsair': 16 of 16 fit, 0 show no value
+Headphones Brands 'Edifier': 16 of 16 fit, 0 show no value
+Headphones Brands 'Leaf Studios': 7 of 7 fit, 0 show no value
+Headphones Brands 'JLab': 16 of 16 fit, 0 show no value
+Headphones Brands 'Lenovo': 16 of 16 fit, 0 show no value
+Headphones Brands 'BLAUPUNKT': 11 of 11 fit, 0 show no value
+Headphones Brands 'SteelSeries': 12 of 12 fit, 0 show no value
+Headphones Brands 'SpinBot': 8 of 8 fit, 0 show no value
+Headphones Brands 'YAMAHA': 16 of 16 fit, 0 show no value
+Headphones Brands 'SHOKZ': 8 of 13 fit, 0 show no value; do not fit: Aftershokz Trekz Titanium Wireless Bluetooth Open  | AfterShokz Aeropex Open-Ear Wireless Bone Conducti | Aftershokz Magnetic Charging Cable for Aeropex Bon | Aftershokz OpenMove Alpine White | Aftershokz Xtrainerz Bone Conduction MP3 Swimming 

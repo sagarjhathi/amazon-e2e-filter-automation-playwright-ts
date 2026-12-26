@@ -1,0 +1,85 @@
+2026-12-26 01:20:22.343 INFO  [Test] Started 'Tablet: Brands filter, checked on the cards' (project: chromium, worker 2)
+
+2026-12-26 01:20:22.478 INFO  [CardChecks] ============ RULE: Tablet Brands: every option is applied; the brand, or a known alias of it, is a whole word of the card's title; every judged card must fit ============
+
+2026-12-26 01:20:22.479 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-26 01:20:22.479 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:20:24.256 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-26 01:20:29.000 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-26 01:20:33.895 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=21OREBWGGNAZ5&sprefix=tablet%2Caps%2C312 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:20:39.771 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:20:39.771 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-26 01:20:39.889 INFO  [GenericUtility] In the left navigation: 'Brands'
+2026-12-26 01:20:40.446 INFO  [GenericUtility] 'Brands': the options settled at 7 option(s)
+2026-12-26 01:20:40.475 INFO  [CardFilterFlows] 'Brands' options on the page: [Samsung | Apple | Xiaomi | realme | Microsoft | Motorola | IKALL]
+2026-12-26 01:20:40.475 INFO  [RunConfig] Filter options (cron run): limit all, 7 on the page, using 7
+
+2026-12-26 01:20:40.475 INFO  [CardFilterFlows] ============ FILTER 'Brands': checking 7 of 7 option(s) ============
+
+2026-12-26 01:20:40.475 INFO  [CardFilterFlows] ============ OPTION 'Samsung' (1 of 7) ============
+2026-12-26 01:20:40.476 INFO  [CardFilterFlows] Clicking 'Samsung'
+2026-12-26 01:20:42.420 INFO  [CardFilterFlows] 'Samsung' applied after 1944 ms: the "Clear" link of the filter shows
+2026-12-26 01:20:43.449 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:20:44.050 INFO  [CardFilterFlows] 'Samsung': read 16 card(s): 16 with a price, 16 with a rating, 14 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:20:44.057 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Samsung'
+2026-12-26 01:20:45.719 INFO  [CardFilterFlows] 'Samsung' cleared
+
+2026-12-26 01:20:45.719 INFO  [CardFilterFlows] ============ OPTION 'Apple' (2 of 7) ============
+2026-12-26 01:20:45.719 INFO  [CardFilterFlows] Clicking 'Apple'
+2026-12-26 01:20:47.599 INFO  [CardFilterFlows] 'Apple' applied after 1880 ms: the "Clear" link of the filter shows
+2026-12-26 01:20:48.618 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:20:49.282 INFO  [CardFilterFlows] 'Apple': read 16 card(s): 16 with a price, 14 with a rating, 5 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:20:49.290 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Apple'
+2026-12-26 01:20:50.897 INFO  [CardFilterFlows] 'Apple' cleared
+
+2026-12-26 01:20:50.897 INFO  [CardFilterFlows] ============ OPTION 'Xiaomi' (3 of 7) ============
+2026-12-26 01:20:50.897 INFO  [CardFilterFlows] Clicking 'Xiaomi'
+2026-12-26 01:20:52.724 INFO  [CardFilterFlows] 'Xiaomi' applied after 1827 ms: the "Clear" link of the filter shows
+2026-12-26 01:20:53.747 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:20:54.207 INFO  [CardFilterFlows] 'Xiaomi': read 16 card(s): 15 with a price, 16 with a rating, 14 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-26 01:20:54.213 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Xiaomi'
+2026-12-26 01:20:55.853 INFO  [CardFilterFlows] 'Xiaomi' cleared
+
+2026-12-26 01:20:55.853 INFO  [CardFilterFlows] ============ OPTION 'realme' (4 of 7) ============
+2026-12-26 01:20:55.853 INFO  [CardFilterFlows] Clicking 'realme'
+2026-12-26 01:20:57.711 INFO  [CardFilterFlows] 'realme' applied after 1858 ms: the "Clear" link of the filter shows
+2026-12-26 01:20:58.731 INFO  [CardFilterFlows] The cards settled: 6 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:20:58.914 INFO  [CardFilterFlows] 'realme': read 6 card(s): 6 with a price, 5 with a rating, 5 printing a discount, 6 with a delivery line, 0 with no main offer
+2026-12-26 01:20:58.921 INFO  [CardFilterFlows] Clicking "Clear" to remove 'realme'
+2026-12-26 01:21:00.545 INFO  [CardFilterFlows] 'realme' cleared
+
+2026-12-26 01:21:00.545 INFO  [CardFilterFlows] ============ OPTION 'Microsoft' (5 of 7) ============
+2026-12-26 01:21:00.545 INFO  [CardFilterFlows] Clicking 'Microsoft'
+2026-12-26 01:21:02.340 INFO  [CardFilterFlows] 'Microsoft' applied after 1795 ms: the "Clear" link of the filter shows
+2026-12-26 01:21:03.361 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:21:03.966 INFO  [CardFilterFlows] 'Microsoft': read 16 card(s): 14 with a price, 14 with a rating, 12 printing a discount, 15 with a delivery line, 0 with no main offer
+2026-12-26 01:21:03.975 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Microsoft'
+2026-12-26 01:21:05.634 INFO  [CardFilterFlows] 'Microsoft' cleared
+
+2026-12-26 01:21:05.635 INFO  [CardFilterFlows] ============ OPTION 'Motorola' (6 of 7) ============
+2026-12-26 01:21:05.635 INFO  [CardFilterFlows] Clicking 'Motorola'
+2026-12-26 01:21:07.475 INFO  [CardFilterFlows] 'Motorola' applied after 1840 ms: the "Clear" link of the filter shows
+2026-12-26 01:21:08.492 INFO  [CardFilterFlows] The cards settled: 9 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:21:08.723 INFO  [CardFilterFlows] 'Motorola': read 9 card(s): 8 with a price, 8 with a rating, 7 printing a discount, 8 with a delivery line, 1 with no main offer
+2026-12-26 01:21:08.731 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Motorola'
+2026-12-26 01:21:10.347 INFO  [CardFilterFlows] 'Motorola' cleared
+
+2026-12-26 01:21:10.347 INFO  [CardFilterFlows] ============ OPTION 'IKALL' (7 of 7) ============
+2026-12-26 01:21:10.347 INFO  [CardFilterFlows] Clicking 'IKALL'
+2026-12-26 01:21:12.222 INFO  [CardFilterFlows] 'IKALL' applied after 1875 ms: the "Clear" link of the filter shows
+2026-12-26 01:21:13.234 INFO  [CardFilterFlows] The cards settled: 13 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:21:13.555 INFO  [CardFilterFlows] 'IKALL': read 13 card(s): 13 with a price, 13 with a rating, 13 printing a discount, 13 with a delivery line, 0 with no main offer
+2026-12-26 01:21:13.561 INFO  [CardFilterFlows] Clicking "Clear" to remove 'IKALL'
+2026-12-26 01:21:15.181 INFO  [CardFilterFlows] 'IKALL' cleared
+
+2026-12-26 01:21:15.181 INFO  [CardFilterFlows] ============ FILTER 'Brands' DONE: 7 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-26 01:21:15.182 INFO  [CardChecks] Saved what was read to collected/Tablet__Brands.json
+2026-12-26 01:21:15.186 INFO  [CardChecks] CHECK Tablet Brands 'Samsung': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:21:15.193 INFO  [CardChecks] CHECK Tablet Brands 'Apple': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:21:15.194 INFO  [CardChecks] CHECK Tablet Brands 'Xiaomi': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:21:15.195 INFO  [CardChecks] CHECK Tablet Brands 'realme': 6 of 6 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:21:15.196 INFO  [CardChecks] CHECK Tablet Brands 'Microsoft': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:21:15.196 INFO  [CardChecks] CHECK Tablet Brands 'Motorola': 9 of 9 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:21:15.197 INFO  [CardChecks] CHECK Tablet Brands 'IKALL': 13 of 13 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:21:15.198 INFO  [CardFilterChecks] OPTIONS SUMMARY Tablet Brands: 7 option(s) judged, 7 passed, 0 failed; ignored by the list: none; not applied: none; dropped (no longer listed): none
+2026-12-26 01:21:15.199 INFO  [Test] Finished 'Tablet: Brands filter, checked on the cards': passed (expected passed) in 52783 ms

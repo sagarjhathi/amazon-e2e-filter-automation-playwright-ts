@@ -1,0 +1,9 @@
+[RunConfig] Filter options (cron run): limit all, 7 on the page, using 7
+Headphones Seller 'Raghav enterprise': 16 of 16 fit, 0 show no value
+Captcha detected. Attempt 1
+Headphones Seller 'SHOPSNOW': 15 of 15 fit, 1 show no value
+Headphones Seller 'STS Shop': 16 of 16 fit, 0 show no value
+Headphones Seller 'Clicktech Retail Private Ltd': 16 of 16 fit, 0 show no value
+Headphones Seller 'BuyGlobal_Store': 16 of 16 fit, 0 show no value
+Headphones Seller 'Infinitikart': 16 of 16 fit, 0 show no value
+Headphones Seller 'Violet US store': 16 of 16 fit, 0 show no value

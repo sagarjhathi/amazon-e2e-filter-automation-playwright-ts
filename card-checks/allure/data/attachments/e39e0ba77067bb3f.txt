@@ -1,0 +1,9 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 7 on the page, using 7
+Mobile Seller 'AIMS International': 16 of 16 fit, 0 show no value
+Mobile Seller 'Clicktech Retail Private Ltd': 16 of 16 fit, 0 show no value
+Mobile Seller 'Clicktech Business': 0 of 0 fit, 0 show no value
+Mobile Seller 'The Pop Market': 16 of 16 fit, 0 show no value
+Mobile Seller 'Risenet': 16 of 16 fit, 0 show no value
+Mobile Seller 'Dawntech Etel!': 16 of 16 fit, 0 show no value
+Mobile Seller 'D ONLINE EXCLUSIVE': 16 of 16 fit, 0 show no value

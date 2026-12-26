@@ -1,0 +1,426 @@
+2026-12-26 01:07:19.500 INFO  [Test] Started 'Headphones: Brands filter, checked on the cards' (project: chromium, worker 1)
+
+2026-12-26 01:07:19.529 INFO  [CardChecks] ============ RULE: Headphones Brands: every option is applied; the brand, or a known alias of it, is a whole word of the card's title; every judged card must fit ============
+
+2026-12-26 01:07:19.529 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-26 01:07:19.529 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:07:21.943 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-26 01:07:27.045 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Headphones)
+2026-12-26 01:07:27.191 INFO  [GenericUtility] In the left navigation: 'Brands'
+2026-12-26 01:07:27.897 INFO  [GenericUtility] 'Brands': the options settled at 7 option(s)
+2026-12-26 01:07:30.013 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:07:30.035 INFO  [CardFilterFlows] 'Brands' options on the page: [Sony | boAt | JBL | Sennheiser | Skullcandy | OnePlus | Marshall | realme | ZEBRONICS | Beats | PHILIPS | Jabra | Audio-Technica | Samsung | Apple | Logitech | Soundcore | Portronics | pTron | Noise | HyperX | Razer | Panasonic | Plantronics | Mivi | beyerdynamic | Koss | truke | Creative | HP | Corsair | Edifier | Leaf Studios | JLab | Lenovo | BLAUPUNKT | SteelSeries | SpinBot | YAMAHA | SHOKZ]
+2026-12-26 01:07:30.036 INFO  [RunConfig] Filter options (cron run): limit all, 40 on the page, using 40
+
+2026-12-26 01:07:30.036 INFO  [CardFilterFlows] ============ FILTER 'Brands': checking 40 of 40 option(s) ============
+
+2026-12-26 01:07:30.036 INFO  [CardFilterFlows] ============ OPTION 'Sony' (1 of 40) ============
+2026-12-26 01:07:30.036 INFO  [CardFilterFlows] Clicking 'Sony'
+2026-12-26 01:07:38.089 INFO  [CardFilterFlows] 'Brands': expanded the list (40 to 7 option(s))
+2026-12-26 01:07:39.822 INFO  [CardFilterFlows] 'Sony' applied after 9786 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:40.843 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:41.338 INFO  [CardFilterFlows] 'Sony': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:41.345 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Sony'
+2026-12-26 01:07:42.959 INFO  [CardFilterFlows] 'Sony' cleared
+
+2026-12-26 01:07:42.960 INFO  [CardFilterFlows] ============ OPTION 'boAt' (2 of 40) ============
+2026-12-26 01:07:42.960 INFO  [CardFilterFlows] Clicking 'boAt'
+2026-12-26 01:07:45.079 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:07:46.790 INFO  [CardFilterFlows] 'boAt' applied after 3830 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:47.810 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:48.341 INFO  [CardFilterFlows] 'boAt': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:48.352 INFO  [CardFilterFlows] Clicking "Clear" to remove 'boAt'
+2026-12-26 01:07:50.002 INFO  [CardFilterFlows] 'boAt' cleared
+
+2026-12-26 01:07:50.002 INFO  [CardFilterFlows] ============ OPTION 'JBL' (3 of 40) ============
+2026-12-26 01:07:50.002 INFO  [CardFilterFlows] Clicking 'JBL'
+2026-12-26 01:07:52.080 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:07:53.825 INFO  [CardFilterFlows] 'JBL' applied after 3823 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:54.845 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:55.372 INFO  [CardFilterFlows] 'JBL': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:55.382 INFO  [CardFilterFlows] Clicking "Clear" to remove 'JBL'
+2026-12-26 01:07:57.064 INFO  [CardFilterFlows] 'JBL' cleared
+
+2026-12-26 01:07:57.064 INFO  [CardFilterFlows] ============ OPTION 'Sennheiser' (4 of 40) ============
+2026-12-26 01:07:57.065 INFO  [CardFilterFlows] Clicking 'Sennheiser'
+2026-12-26 01:07:59.219 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:08:00.949 INFO  [CardFilterFlows] 'Sennheiser' applied after 3883 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:01.972 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:02.448 INFO  [CardFilterFlows] 'Sennheiser': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:08:02.454 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Sennheiser'
+2026-12-26 01:08:04.069 INFO  [CardFilterFlows] 'Sennheiser' cleared
+
+2026-12-26 01:08:04.069 INFO  [CardFilterFlows] ============ OPTION 'Skullcandy' (5 of 40) ============
+2026-12-26 01:08:04.069 INFO  [CardFilterFlows] Clicking 'Skullcandy'
+2026-12-26 01:08:06.220 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:08:07.971 INFO  [CardFilterFlows] 'Skullcandy' applied after 3902 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:08.987 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:09.580 INFO  [CardFilterFlows] 'Skullcandy': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:08:09.591 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Skullcandy'
+2026-12-26 01:08:11.234 INFO  [CardFilterFlows] 'Skullcandy' cleared
+
+2026-12-26 01:08:11.234 INFO  [CardFilterFlows] ============ OPTION 'OnePlus' (6 of 40) ============
+2026-12-26 01:08:11.234 INFO  [CardFilterFlows] Clicking 'OnePlus'
+2026-12-26 01:08:13.379 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:08:15.150 INFO  [CardFilterFlows] 'OnePlus' applied after 3916 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:16.166 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:16.590 INFO  [CardFilterFlows] 'OnePlus': read 16 card(s): 14 with a price, 16 with a rating, 8 printing a discount, 14 with a delivery line, 2 with no main offer
+2026-12-26 01:08:16.598 INFO  [CardFilterFlows] Clicking "Clear" to remove 'OnePlus'
+2026-12-26 01:08:18.217 INFO  [CardFilterFlows] 'OnePlus' cleared
+
+2026-12-26 01:08:18.217 INFO  [CardFilterFlows] ============ OPTION 'Marshall' (7 of 40) ============
+2026-12-26 01:08:18.217 INFO  [CardFilterFlows] Clicking 'Marshall'
+2026-12-26 01:08:20.453 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:08:22.173 INFO  [CardFilterFlows] 'Marshall' applied after 3956 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:23.192 INFO  [CardFilterFlows] The cards settled: 10 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:23.489 INFO  [CardFilterFlows] 'Marshall': read 10 card(s): 10 with a price, 10 with a rating, 6 printing a discount, 10 with a delivery line, 0 with no main offer
+2026-12-26 01:08:23.495 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Marshall'
+2026-12-26 01:08:25.097 INFO  [CardFilterFlows] 'Marshall' cleared
+
+2026-12-26 01:08:25.097 INFO  [CardFilterFlows] ============ OPTION 'realme' (8 of 40) ============
+2026-12-26 01:08:25.097 INFO  [CardFilterFlows] Clicking 'realme'
+2026-12-26 01:08:27.207 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:08:28.975 INFO  [CardFilterFlows] 'realme' applied after 3878 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:29.993 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:30.418 INFO  [CardFilterFlows] 'realme': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:08:30.425 INFO  [CardFilterFlows] Clicking "Clear" to remove 'realme'
+2026-12-26 01:08:32.079 INFO  [CardFilterFlows] 'realme' cleared
+
+2026-12-26 01:08:32.079 INFO  [CardFilterFlows] ============ OPTION 'ZEBRONICS' (9 of 40) ============
+2026-12-26 01:08:32.079 INFO  [CardFilterFlows] Clicking 'ZEBRONICS'
+2026-12-26 01:08:34.190 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:08:35.951 INFO  [CardFilterFlows] 'ZEBRONICS' applied after 3872 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:36.969 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:37.694 INFO  [CardFilterFlows] 'ZEBRONICS': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:08:37.704 INFO  [CardFilterFlows] Clicking "Clear" to remove 'ZEBRONICS'
+2026-12-26 01:08:39.387 INFO  [CardFilterFlows] 'ZEBRONICS' cleared
+
+2026-12-26 01:08:39.387 INFO  [CardFilterFlows] ============ OPTION 'Beats' (10 of 40) ============
+2026-12-26 01:08:39.387 INFO  [CardFilterFlows] Clicking 'Beats'
+2026-12-26 01:08:41.523 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:08:43.254 INFO  [CardFilterFlows] 'Beats' applied after 3866 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:44.267 INFO  [CardFilterFlows] The cards settled: 9 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:44.517 INFO  [CardFilterFlows] 'Beats': read 9 card(s): 8 with a price, 9 with a rating, 3 printing a discount, 8 with a delivery line, 1 with no main offer
+2026-12-26 01:08:44.523 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Beats'
+2026-12-26 01:08:46.140 INFO  [CardFilterFlows] 'Beats' cleared
+
+2026-12-26 01:08:46.141 INFO  [CardFilterFlows] ============ OPTION 'PHILIPS' (11 of 40) ============
+2026-12-26 01:08:46.141 INFO  [CardFilterFlows] Clicking 'PHILIPS'
+2026-12-26 01:08:48.241 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:08:49.981 INFO  [CardFilterFlows] 'PHILIPS' applied after 3840 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:50.997 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:51.626 INFO  [CardFilterFlows] 'PHILIPS': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:08:51.644 INFO  [CardFilterFlows] Clicking "Clear" to remove 'PHILIPS'
+2026-12-26 01:08:53.276 INFO  [CardFilterFlows] 'PHILIPS' cleared
+
+2026-12-26 01:08:53.276 INFO  [CardFilterFlows] ============ OPTION 'Jabra' (12 of 40) ============
+2026-12-26 01:08:53.276 INFO  [CardFilterFlows] Clicking 'Jabra'
+2026-12-26 01:08:55.400 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:08:57.137 INFO  [CardFilterFlows] 'Jabra' applied after 3861 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:58.155 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:58.566 INFO  [CardFilterFlows] 'Jabra': read 16 card(s): 16 with a price, 16 with a rating, 14 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:08:58.572 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Jabra'
+2026-12-26 01:09:00.202 INFO  [CardFilterFlows] 'Jabra' cleared
+
+2026-12-26 01:09:00.202 INFO  [CardFilterFlows] ============ OPTION 'Audio-Technica' (13 of 40) ============
+2026-12-26 01:09:00.202 INFO  [CardFilterFlows] Clicking 'Audio-Technica'
+2026-12-26 01:09:02.372 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:09:04.103 INFO  [CardFilterFlows] 'Audio-Technica' applied after 3901 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:05.122 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:05.624 INFO  [CardFilterFlows] 'Audio-Technica': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:09:05.631 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Audio-Technica'
+2026-12-26 01:09:07.274 INFO  [CardFilterFlows] 'Audio-Technica' cleared
+
+2026-12-26 01:09:07.274 INFO  [CardFilterFlows] ============ OPTION 'Samsung' (14 of 40) ============
+2026-12-26 01:09:07.274 INFO  [CardFilterFlows] Clicking 'Samsung'
+2026-12-26 01:09:09.501 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:09:11.220 INFO  [CardFilterFlows] 'Samsung' applied after 3946 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:12.239 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:12.721 INFO  [CardFilterFlows] 'Samsung': read 16 card(s): 14 with a price, 16 with a rating, 14 printing a discount, 15 with a delivery line, 2 with no main offer
+2026-12-26 01:09:12.728 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Samsung'
+2026-12-26 01:09:14.352 INFO  [CardFilterFlows] 'Samsung' cleared
+
+2026-12-26 01:09:14.352 INFO  [CardFilterFlows] ============ OPTION 'Apple' (15 of 40) ============
+2026-12-26 01:09:14.352 INFO  [CardFilterFlows] Clicking 'Apple'
+2026-12-26 01:09:16.490 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:09:18.205 INFO  [CardFilterFlows] 'Apple' applied after 3853 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:19.227 INFO  [CardFilterFlows] The cards settled: 10 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:19.481 INFO  [CardFilterFlows] 'Apple': read 10 card(s): 9 with a price, 7 with a rating, 7 printing a discount, 9 with a delivery line, 1 with no main offer
+2026-12-26 01:09:19.487 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Apple'
+2026-12-26 01:09:21.117 INFO  [CardFilterFlows] 'Apple' cleared
+
+2026-12-26 01:09:21.117 INFO  [CardFilterFlows] ============ OPTION 'Logitech' (16 of 40) ============
+2026-12-26 01:09:21.117 INFO  [CardFilterFlows] Clicking 'Logitech'
+2026-12-26 01:09:23.348 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:09:25.086 INFO  [CardFilterFlows] 'Logitech' applied after 3969 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:26.104 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:26.563 INFO  [CardFilterFlows] 'Logitech': read 16 card(s): 15 with a price, 15 with a rating, 14 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-26 01:09:26.570 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Logitech'
+2026-12-26 01:09:28.207 INFO  [CardFilterFlows] 'Logitech' cleared
+
+2026-12-26 01:09:28.208 INFO  [CardFilterFlows] ============ OPTION 'Soundcore' (17 of 40) ============
+2026-12-26 01:09:28.208 INFO  [CardFilterFlows] Clicking 'Soundcore'
+2026-12-26 01:09:30.326 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:09:32.081 INFO  [CardFilterFlows] 'Soundcore' applied after 3873 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:33.099 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:33.648 INFO  [CardFilterFlows] 'Soundcore': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:09:33.655 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Soundcore'
+2026-12-26 01:09:35.359 INFO  [CardFilterFlows] 'Soundcore' cleared
+
+2026-12-26 01:09:35.359 INFO  [CardFilterFlows] ============ OPTION 'Portronics' (18 of 40) ============
+2026-12-26 01:09:35.359 INFO  [CardFilterFlows] Clicking 'Portronics'
+2026-12-26 01:09:37.484 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:09:39.223 INFO  [CardFilterFlows] 'Portronics' applied after 3864 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:40.242 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:40.712 INFO  [CardFilterFlows] 'Portronics': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:09:40.719 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Portronics'
+2026-12-26 01:09:42.364 INFO  [CardFilterFlows] 'Portronics' cleared
+
+2026-12-26 01:09:42.364 INFO  [CardFilterFlows] ============ OPTION 'pTron' (19 of 40) ============
+2026-12-26 01:09:42.364 INFO  [CardFilterFlows] Clicking 'pTron'
+2026-12-26 01:09:44.610 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:09:46.370 INFO  [CardFilterFlows] 'pTron' applied after 4006 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:47.391 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:47.834 INFO  [CardFilterFlows] 'pTron': read 16 card(s): 15 with a price, 16 with a rating, 15 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-26 01:09:47.842 INFO  [CardFilterFlows] Clicking "Clear" to remove 'pTron'
+2026-12-26 01:09:49.478 INFO  [CardFilterFlows] 'pTron' cleared
+
+2026-12-26 01:09:49.478 INFO  [CardFilterFlows] ============ OPTION 'Noise' (20 of 40) ============
+2026-12-26 01:09:49.478 INFO  [CardFilterFlows] Clicking 'Noise'
+2026-12-26 01:09:51.629 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:09:53.402 INFO  [CardFilterFlows] 'Noise' applied after 3924 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:54.427 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:54.943 INFO  [CardFilterFlows] 'Noise': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:09:54.951 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Noise'
+2026-12-26 01:09:56.655 INFO  [CardFilterFlows] 'Noise' cleared
+
+2026-12-26 01:09:56.655 INFO  [CardFilterFlows] ============ OPTION 'HyperX' (21 of 40) ============
+2026-12-26 01:09:56.655 INFO  [CardFilterFlows] Clicking 'HyperX'
+2026-12-26 01:09:58.800 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:10:00.547 INFO  [CardFilterFlows] 'HyperX' applied after 3892 ms: the "Clear" link of the filter shows
+2026-12-26 01:10:01.570 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:10:02.057 INFO  [CardFilterFlows] 'HyperX': read 16 card(s): 15 with a price, 16 with a rating, 13 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-26 01:10:02.064 INFO  [CardFilterFlows] Clicking "Clear" to remove 'HyperX'
+2026-12-26 01:10:03.710 INFO  [CardFilterFlows] 'HyperX' cleared
+
+2026-12-26 01:10:03.710 INFO  [CardFilterFlows] ============ OPTION 'Razer' (22 of 40) ============
+2026-12-26 01:10:03.710 INFO  [CardFilterFlows] Clicking 'Razer'
+2026-12-26 01:10:05.966 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:10:07.703 INFO  [CardFilterFlows] 'Razer' applied after 3993 ms: the "Clear" link of the filter shows
+2026-12-26 01:10:08.722 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:10:09.226 INFO  [CardFilterFlows] 'Razer': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:10:09.238 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Razer'
+2026-12-26 01:10:10.889 INFO  [CardFilterFlows] 'Razer' cleared
+
+2026-12-26 01:10:10.889 INFO  [CardFilterFlows] ============ OPTION 'Panasonic' (23 of 40) ============
+2026-12-26 01:10:10.889 INFO  [CardFilterFlows] Clicking 'Panasonic'
+2026-12-26 01:10:13.025 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:10:14.771 INFO  [CardFilterFlows] 'Panasonic' applied after 3882 ms: the "Clear" link of the filter shows
+2026-12-26 01:10:15.790 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:10:16.243 INFO  [CardFilterFlows] 'Panasonic': read 16 card(s): 14 with a price, 16 with a rating, 14 printing a discount, 14 with a delivery line, 2 with no main offer
+2026-12-26 01:10:16.249 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Panasonic'
+2026-12-26 01:10:17.885 INFO  [CardFilterFlows] 'Panasonic' cleared
+
+2026-12-26 01:10:17.885 INFO  [CardFilterFlows] ============ OPTION 'Plantronics' (24 of 40) ============
+2026-12-26 01:10:17.885 INFO  [CardFilterFlows] Clicking 'Plantronics'
+2026-12-26 01:10:20.052 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:10:21.868 INFO  [CardFilterFlows] 'Plantronics' applied after 3983 ms: the "Clear" link of the filter shows
+2026-12-26 01:10:22.889 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:10:23.373 INFO  [CardFilterFlows] 'Plantronics': read 16 card(s): 16 with a price, 16 with a rating, 14 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:10:23.380 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Plantronics'
+2026-12-26 01:10:25.030 INFO  [CardFilterFlows] 'Plantronics' cleared
+
+2026-12-26 01:10:25.030 INFO  [CardFilterFlows] ============ OPTION 'Mivi' (25 of 40) ============
+2026-12-26 01:10:25.030 INFO  [CardFilterFlows] Clicking 'Mivi'
+2026-12-26 01:10:27.306 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:10:29.051 INFO  [CardFilterFlows] 'Mivi' applied after 4021 ms: the "Clear" link of the filter shows
+2026-12-26 01:10:30.097 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:10:30.767 INFO  [CardFilterFlows] 'Mivi': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:10:30.775 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Mivi'
+2026-12-26 01:10:32.452 INFO  [CardFilterFlows] 'Mivi' cleared
+
+2026-12-26 01:10:32.452 INFO  [CardFilterFlows] ============ OPTION 'beyerdynamic' (26 of 40) ============
+2026-12-26 01:10:32.452 INFO  [CardFilterFlows] Clicking 'beyerdynamic'
+2026-12-26 01:10:34.669 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:10:36.422 INFO  [CardFilterFlows] 'beyerdynamic' applied after 3969 ms: the "Clear" link of the filter shows
+2026-12-26 01:10:37.445 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:10:38.050 INFO  [CardFilterFlows] 'beyerdynamic': read 16 card(s): 16 with a price, 16 with a rating, 9 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:10:38.062 INFO  [CardFilterFlows] Clicking "Clear" to remove 'beyerdynamic'
+2026-12-26 01:10:39.701 INFO  [CardFilterFlows] 'beyerdynamic' cleared
+
+2026-12-26 01:10:39.701 INFO  [CardFilterFlows] ============ OPTION 'Koss' (27 of 40) ============
+2026-12-26 01:10:39.701 INFO  [CardFilterFlows] Clicking 'Koss'
+2026-12-26 01:10:41.915 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:10:43.664 INFO  [CardFilterFlows] 'Koss' applied after 3963 ms: the "Clear" link of the filter shows
+2026-12-26 01:10:44.683 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:10:45.121 INFO  [CardFilterFlows] 'Koss': read 16 card(s): 16 with a price, 16 with a rating, 12 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:10:45.127 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Koss'
+2026-12-26 01:10:46.780 INFO  [CardFilterFlows] 'Koss' cleared
+
+2026-12-26 01:10:46.780 INFO  [CardFilterFlows] ============ OPTION 'truke' (28 of 40) ============
+2026-12-26 01:10:46.780 INFO  [CardFilterFlows] Clicking 'truke'
+2026-12-26 01:10:49.110 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:10:50.866 INFO  [CardFilterFlows] 'truke' applied after 4086 ms: the "Clear" link of the filter shows
+2026-12-26 01:10:51.897 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:10:52.388 INFO  [CardFilterFlows] 'truke': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:10:52.395 INFO  [CardFilterFlows] Clicking "Clear" to remove 'truke'
+2026-12-26 01:10:54.055 INFO  [CardFilterFlows] 'truke' cleared
+
+2026-12-26 01:10:54.055 INFO  [CardFilterFlows] ============ OPTION 'Creative' (29 of 40) ============
+2026-12-26 01:10:54.055 INFO  [CardFilterFlows] Clicking 'Creative'
+2026-12-26 01:10:56.166 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:10:57.938 INFO  [CardFilterFlows] 'Creative' applied after 3883 ms: the "Clear" link of the filter shows
+2026-12-26 01:10:58.965 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:10:59.581 INFO  [CardFilterFlows] 'Creative': read 16 card(s): 16 with a price, 16 with a rating, 12 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:10:59.591 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Creative'
+2026-12-26 01:11:01.245 INFO  [CardFilterFlows] 'Creative' cleared
+
+2026-12-26 01:11:01.245 INFO  [CardFilterFlows] ============ OPTION 'HP' (30 of 40) ============
+2026-12-26 01:11:01.245 INFO  [CardFilterFlows] Clicking 'HP'
+2026-12-26 01:11:03.449 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:11:05.234 INFO  [CardFilterFlows] 'HP' applied after 3989 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:06.256 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:11:06.733 INFO  [CardFilterFlows] 'HP': read 16 card(s): 15 with a price, 15 with a rating, 15 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-26 01:11:06.741 INFO  [CardFilterFlows] Clicking "Clear" to remove 'HP'
+2026-12-26 01:11:08.398 INFO  [CardFilterFlows] 'HP' cleared
+
+2026-12-26 01:11:08.398 INFO  [CardFilterFlows] ============ OPTION 'Corsair' (31 of 40) ============
+2026-12-26 01:11:08.398 INFO  [CardFilterFlows] Clicking 'Corsair'
+2026-12-26 01:11:10.560 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:11:12.335 INFO  [CardFilterFlows] 'Corsair' applied after 3937 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:13.357 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:11:13.836 INFO  [CardFilterFlows] 'Corsair': read 16 card(s): 16 with a price, 16 with a rating, 8 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:11:13.843 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Corsair'
+2026-12-26 01:11:15.498 INFO  [CardFilterFlows] 'Corsair' cleared
+
+2026-12-26 01:11:15.498 INFO  [CardFilterFlows] ============ OPTION 'Edifier' (32 of 40) ============
+2026-12-26 01:11:15.498 INFO  [CardFilterFlows] Clicking 'Edifier'
+2026-12-26 01:11:17.826 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:11:19.643 INFO  [CardFilterFlows] 'Edifier' applied after 4145 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:20.664 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:11:21.207 INFO  [CardFilterFlows] 'Edifier': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 13 with a delivery line, 0 with no main offer
+2026-12-26 01:11:21.214 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Edifier'
+2026-12-26 01:11:22.861 INFO  [CardFilterFlows] 'Edifier' cleared
+
+2026-12-26 01:11:22.861 INFO  [CardFilterFlows] ============ OPTION 'Leaf Studios' (33 of 40) ============
+2026-12-26 01:11:22.861 INFO  [CardFilterFlows] Clicking 'Leaf Studios'
+2026-12-26 01:11:25.026 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:11:26.843 INFO  [CardFilterFlows] 'Leaf Studios' applied after 3982 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:27.865 INFO  [CardFilterFlows] The cards settled: 7 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:11:28.086 INFO  [CardFilterFlows] 'Leaf Studios': read 7 card(s): 7 with a price, 7 with a rating, 7 printing a discount, 7 with a delivery line, 0 with no main offer
+2026-12-26 01:11:28.093 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Leaf Studios'
+2026-12-26 01:11:29.736 INFO  [CardFilterFlows] 'Leaf Studios' cleared
+
+2026-12-26 01:11:29.736 INFO  [CardFilterFlows] ============ OPTION 'JLab' (34 of 40) ============
+2026-12-26 01:11:29.736 INFO  [CardFilterFlows] Clicking 'JLab'
+2026-12-26 01:11:31.969 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:11:33.782 INFO  [CardFilterFlows] 'JLab' applied after 4046 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:34.808 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:11:35.260 INFO  [CardFilterFlows] 'JLab': read 16 card(s): 16 with a price, 16 with a rating, 12 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:11:35.267 INFO  [CardFilterFlows] Clicking "Clear" to remove 'JLab'
+2026-12-26 01:11:36.922 INFO  [CardFilterFlows] 'JLab' cleared
+
+2026-12-26 01:11:36.922 INFO  [CardFilterFlows] ============ OPTION 'Lenovo' (35 of 40) ============
+2026-12-26 01:11:36.922 INFO  [CardFilterFlows] Clicking 'Lenovo'
+2026-12-26 01:11:39.279 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:11:41.047 INFO  [CardFilterFlows] 'Lenovo' applied after 4125 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:42.069 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:11:42.546 INFO  [CardFilterFlows] 'Lenovo': read 16 card(s): 15 with a price, 16 with a rating, 11 printing a discount, 15 with a delivery line, 1 with no main offer
+2026-12-26 01:11:42.554 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Lenovo'
+2026-12-26 01:11:44.218 INFO  [CardFilterFlows] 'Lenovo' cleared
+
+2026-12-26 01:11:44.218 INFO  [CardFilterFlows] ============ OPTION 'BLAUPUNKT' (36 of 40) ============
+2026-12-26 01:11:44.218 INFO  [CardFilterFlows] Clicking 'BLAUPUNKT'
+2026-12-26 01:11:46.544 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:11:48.334 INFO  [CardFilterFlows] 'BLAUPUNKT' applied after 4116 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:49.351 INFO  [CardFilterFlows] The cards settled: 11 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:11:49.720 INFO  [CardFilterFlows] 'BLAUPUNKT': read 11 card(s): 11 with a price, 11 with a rating, 11 printing a discount, 11 with a delivery line, 0 with no main offer
+2026-12-26 01:11:49.727 INFO  [CardFilterFlows] Clicking "Clear" to remove 'BLAUPUNKT'
+2026-12-26 01:11:51.400 INFO  [CardFilterFlows] 'BLAUPUNKT' cleared
+
+2026-12-26 01:11:51.401 INFO  [CardFilterFlows] ============ OPTION 'SteelSeries' (37 of 40) ============
+2026-12-26 01:11:51.401 INFO  [CardFilterFlows] Clicking 'SteelSeries'
+2026-12-26 01:11:53.539 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:11:55.316 INFO  [CardFilterFlows] 'SteelSeries' applied after 3915 ms: the "Clear" link of the filter shows
+2026-12-26 01:11:56.338 INFO  [CardFilterFlows] The cards settled: 12 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:11:56.808 INFO  [CardFilterFlows] 'SteelSeries': read 12 card(s): 10 with a price, 11 with a rating, 8 printing a discount, 10 with a delivery line, 2 with no main offer
+2026-12-26 01:11:56.817 INFO  [CardFilterFlows] Clicking "Clear" to remove 'SteelSeries'
+2026-12-26 01:11:58.519 INFO  [CardFilterFlows] 'SteelSeries' cleared
+
+2026-12-26 01:11:58.519 INFO  [CardFilterFlows] ============ OPTION 'SpinBot' (38 of 40) ============
+2026-12-26 01:11:58.520 INFO  [CardFilterFlows] Clicking 'SpinBot'
+2026-12-26 01:12:00.709 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:12:02.715 INFO  [CardFilterFlows] 'SpinBot' applied after 4195 ms: the "Clear" link of the filter shows
+2026-12-26 01:12:03.738 INFO  [CardFilterFlows] The cards settled: 8 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:12:04.032 INFO  [CardFilterFlows] 'SpinBot': read 8 card(s): 8 with a price, 6 with a rating, 8 printing a discount, 8 with a delivery line, 0 with no main offer
+2026-12-26 01:12:04.038 INFO  [CardFilterFlows] Clicking "Clear" to remove 'SpinBot'
+2026-12-26 01:12:05.726 INFO  [CardFilterFlows] 'SpinBot' cleared
+
+2026-12-26 01:12:05.726 INFO  [CardFilterFlows] ============ OPTION 'YAMAHA' (39 of 40) ============
+2026-12-26 01:12:05.726 INFO  [CardFilterFlows] Clicking 'YAMAHA'
+2026-12-26 01:12:07.913 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:12:09.734 INFO  [CardFilterFlows] 'YAMAHA' applied after 4008 ms: the "Clear" link of the filter shows
+2026-12-26 01:12:10.756 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:12:11.230 INFO  [CardFilterFlows] 'YAMAHA': read 16 card(s): 16 with a price, 16 with a rating, 14 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:12:11.237 INFO  [CardFilterFlows] Clicking "Clear" to remove 'YAMAHA'
+2026-12-26 01:12:12.903 INFO  [CardFilterFlows] 'YAMAHA' cleared
+
+2026-12-26 01:12:12.903 INFO  [CardFilterFlows] ============ OPTION 'SHOKZ' (40 of 40) ============
+2026-12-26 01:12:12.903 INFO  [CardFilterFlows] Clicking 'SHOKZ'
+2026-12-26 01:12:15.084 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 40 option(s))
+2026-12-26 01:12:16.863 INFO  [CardFilterFlows] 'SHOKZ' applied after 3960 ms: the "Clear" link of the filter shows
+2026-12-26 01:12:17.888 INFO  [CardFilterFlows] The cards settled: 13 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:12:18.395 INFO  [CardFilterFlows] 'SHOKZ': read 13 card(s): 13 with a price, 13 with a rating, 13 printing a discount, 13 with a delivery line, 0 with no main offer
+2026-12-26 01:12:18.406 INFO  [CardFilterFlows] Clicking "Clear" to remove 'SHOKZ'
+2026-12-26 01:12:20.174 INFO  [CardFilterFlows] 'SHOKZ' cleared
+
+2026-12-26 01:12:20.174 INFO  [CardFilterFlows] ============ FILTER 'Brands' DONE: 40 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-26 01:12:20.178 INFO  [CardChecks] Saved what was read to collected/Headphones__Brands.json
+2026-12-26 01:12:20.184 INFO  [CardChecks] CHECK Headphones Brands 'Sony': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.187 INFO  [CardChecks] CHECK Headphones Brands 'boAt': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.190 INFO  [CardChecks] CHECK Headphones Brands 'JBL': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.191 INFO  [CardChecks] CHECK Headphones Brands 'Sennheiser': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.193 INFO  [CardChecks] CHECK Headphones Brands 'Skullcandy': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.194 INFO  [CardChecks] CHECK Headphones Brands 'OnePlus': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.195 INFO  [CardChecks] CHECK Headphones Brands 'Marshall': 10 of 10 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.196 INFO  [CardChecks] CHECK Headphones Brands 'realme': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.197 INFO  [CardChecks] CHECK Headphones Brands 'ZEBRONICS': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.198 INFO  [CardChecks] CHECK Headphones Brands 'Beats': 9 of 9 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.200 INFO  [CardChecks] CHECK Headphones Brands 'PHILIPS': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.201 INFO  [CardChecks] CHECK Headphones Brands 'Jabra': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.202 INFO  [CardChecks] CHECK Headphones Brands 'Audio-Technica': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.203 INFO  [CardChecks] CHECK Headphones Brands 'Samsung': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.204 INFO  [CardChecks] CHECK Headphones Brands 'Apple': 10 of 10 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.205 INFO  [CardChecks] CHECK Headphones Brands 'Logitech': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.206 INFO  [CardChecks] CHECK Headphones Brands 'Soundcore': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.207 INFO  [CardChecks] CHECK Headphones Brands 'Portronics': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.208 INFO  [CardChecks] CHECK Headphones Brands 'pTron': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.208 INFO  [CardChecks] CHECK Headphones Brands 'Noise': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.209 INFO  [CardChecks] CHECK Headphones Brands 'HyperX': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.210 INFO  [CardChecks] CHECK Headphones Brands 'Razer': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.211 INFO  [CardChecks] CHECK Headphones Brands 'Panasonic': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.212 INFO  [CardChecks] CHECK Headphones Brands 'Plantronics': 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.213 WARN  [CardChecks] Headphones Brands 'Plantronics': do not fit: Stereo Mobile Headphone/headset
+2026-12-26 01:12:20.214 INFO  [CardChecks] CHECK Headphones Brands 'Mivi': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.216 INFO  [CardChecks] CHECK Headphones Brands 'beyerdynamic': 14 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.216 WARN  [CardChecks] Headphones Brands 'beyerdynamic': do not fit: Replacement Buttonable Headband for beyerdymanic H | Slider Repair-Kit for beyerdymanic Headphones DT 7
+2026-12-26 01:12:20.219 INFO  [CardChecks] CHECK Headphones Brands 'Koss': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.220 INFO  [CardChecks] CHECK Headphones Brands 'truke': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.221 INFO  [CardChecks] CHECK Headphones Brands 'Creative': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.222 INFO  [CardChecks] CHECK Headphones Brands 'HP': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.223 INFO  [CardChecks] CHECK Headphones Brands 'Corsair': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.224 INFO  [CardChecks] CHECK Headphones Brands 'Edifier': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.225 INFO  [CardChecks] CHECK Headphones Brands 'Leaf Studios': 7 of 7 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.226 INFO  [CardChecks] CHECK Headphones Brands 'JLab': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.228 INFO  [CardChecks] CHECK Headphones Brands 'Lenovo': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.228 INFO  [CardChecks] CHECK Headphones Brands 'BLAUPUNKT': 11 of 11 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.229 INFO  [CardChecks] CHECK Headphones Brands 'SteelSeries': 12 of 12 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.230 INFO  [CardChecks] CHECK Headphones Brands 'SpinBot': 8 of 8 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.232 INFO  [CardChecks] CHECK Headphones Brands 'YAMAHA': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.233 INFO  [CardChecks] CHECK Headphones Brands 'SHOKZ': 8 of 13 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:20.233 WARN  [CardChecks] Headphones Brands 'SHOKZ': do not fit: Aftershokz Trekz Titanium Wireless Bluetooth Open  | AfterShokz Aeropex Open-Ear Wireless Bone Conducti | Aftershokz Magnetic Charging Cable for Aeropex Bon | Aftershokz OpenMove Alpine White | Aftershokz Xtrainerz Bone Conduction MP3 Swimming
+2026-12-26 01:12:20.236 INFO  [CardFilterChecks] OPTIONS SUMMARY Headphones Brands: 40 option(s) judged, 37 passed, 3 failed [Plantronics (15 of 16) | beyerdynamic (14 of 16) | SHOKZ (8 of 13)]; ignored by the list: none; not applied: none; dropped (no longer listed): none
+2026-12-26 01:12:20.287 INFO  [Test] Finished 'Headphones: Brands filter, checked on the cards': failed (expected passed) in 300736 ms
+2026-12-26 01:12:20.287 ERROR [Test] Failure: Error: Headphones Brands 'Plantronics': the share that fits must be at least 1. Not fitting: Stereo Mobile Headphone/headset |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-26 01:12:20.287 ERROR [Test] Failure: Error: Headphones Brands 'beyerdynamic': the share that fits must be at least 1. Not fitting: Replacement Buttonable Headband for beyerdymanic H | Slider Repair-Kit for beyerdymanic Headphones DT 7 |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-26 01:12:20.287 ERROR [Test] Failure: Error: Headphones Brands 'SHOKZ': the share that fits must be at least 1. Not fitting: Aftershokz Trekz Titanium Wireless Bluetooth Open  | AfterShokz Aeropex Open-Ear Wireless Bone Conducti | Aftershokz Magnetic Charging Cable for Aeropex Bon | Aftershokz OpenMove Alpine White | Aftershokz Xtrainerz Bone Conduction MP3 Swimming  |  | expect(received).toBeGreaterThanOrEqual(expected)

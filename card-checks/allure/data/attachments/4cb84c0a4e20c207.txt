@@ -1,0 +1,11 @@
+2026-12-26 01:12:21.204 INFO  [Test] Started 'Speaker: price, M.R.P. and printed discount of each card agree' (project: chromium, worker 6)
+
+2026-12-26 01:12:21.343 INFO  [CardChecks] ============ RULE: Speaker card self-check: (M.R.P. - price) / M.R.P. rounds to the printed discount; every judged card must fit ============
+
+2026-12-26 01:12:21.344 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2026-12-26 01:12:21.344 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:12:23.765 INFO  [CardFilterFlows] Searching for 'Speaker'
+2026-12-26 01:12:28.868 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Speaker)
+2026-12-26 01:12:30.089 INFO  [CardChecks] Saved what was read to collected/Speaker__Card_self-check.json
+2026-12-26 01:12:30.090 INFO  [CardChecks] CHECK Speaker card self-check: 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:30.096 INFO  [Test] Finished 'Speaker: price, M.R.P. and printed discount of each card agree': passed (expected passed) in 8814 ms

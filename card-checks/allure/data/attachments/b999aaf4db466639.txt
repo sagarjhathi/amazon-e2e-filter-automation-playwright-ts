@@ -1,0 +1,12 @@
+2026-12-26 01:07:37.754 INFO  [Test] Started 'Headphones: price, M.R.P. and printed discount of each card agree' (project: chromium, worker 2)
+
+2026-12-26 01:07:37.809 INFO  [CardChecks] ============ RULE: Headphones card self-check: (M.R.P. - price) / M.R.P. rounds to the printed discount; every judged card must fit ============
+
+2026-12-26 01:07:37.809 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-26 01:07:37.810 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:07:39.607 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-26 01:07:44.334 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-26 01:07:49.968 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Headphones)
+2026-12-26 01:07:51.935 INFO  [CardChecks] Saved what was read to collected/Headphones__Card_self-check.json
+2026-12-26 01:07:51.936 INFO  [CardChecks] CHECK Headphones card self-check: 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:51.938 INFO  [Test] Finished 'Headphones: price, M.R.P. and printed discount of each card agree': passed (expected passed) in 14183 ms

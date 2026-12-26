@@ -1,0 +1,7 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+Laptop Price 'Up to ₹46,000': 16 of 16 fit, 0 show no value
+Laptop Price '₹46,000 - ₹80,000': 16 of 16 fit, 0 show no value
+Laptop Price '₹80,000 - ₹130,000': 16 of 16 fit, 0 show no value
+Laptop Price '₹130,000 - ₹180,000': 16 of 16 fit, 0 show no value
+Laptop Price 'Over ₹180,000': 16 of 16 fit, 0 show no value

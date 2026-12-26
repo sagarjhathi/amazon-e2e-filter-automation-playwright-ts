@@ -1,0 +1,98 @@
+2026-12-26 01:10:09.187 INFO  [Test] Started 'Tablet: Pay On Delivery filter, checked on the product pages' (project: chromium, worker 4)
+
+2026-12-26 01:10:09.231 INFO  [CardChecks] ============ RULE: Tablet Pay On Delivery: the filter is applied; each product page read must show the Pay on Delivery card (a product that cannot be shipped to the location is not judged); every judged product page must fit ============
+
+2026-12-26 01:10:09.232 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2026-12-26 01:10:09.232 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:10:11.932 INFO  [CardFilterFlows] Searching for 'Tablet'
+2026-12-26 01:10:16.771 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=2LGUG2KJOYET6&sprefix=tablet%2Caps%2C256 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:10:22.578 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:10:22.579 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Tablet)
+2026-12-26 01:10:22.652 INFO  [GenericUtility] In the left navigation: 'Pay On Delivery'
+2026-12-26 01:10:23.190 INFO  [GenericUtility] 'Pay On Delivery': the options settled at 1 option(s)
+2026-12-26 01:10:23.220 INFO  [CardFilterFlows] 'Pay On Delivery' options on the page: [Eligible for Pay On Delivery]
+2026-12-26 01:10:23.220 INFO  [RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+
+2026-12-26 01:10:23.220 INFO  [CardFilterFlows] ============ FILTER 'Pay On Delivery': checking 1 of 1 option(s) ============
+
+2026-12-26 01:10:23.220 INFO  [CardFilterFlows] ============ OPTION 'Eligible for Pay On Delivery' (1 of 1) ============
+2026-12-26 01:10:23.220 INFO  [CardFilterFlows] Clicking 'Eligible for Pay On Delivery'
+2026-12-26 01:10:25.094 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery' applied after 1874 ms: the "Clear" link of the filter shows
+2026-12-26 01:10:26.131 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:10:26.615 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:10:26.625 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Eligible for Pay On Delivery'
+2026-12-26 01:10:28.269 INFO  [CardFilterFlows] 'Eligible for Pay On Delivery' cleared
+
+2026-12-26 01:10:28.269 INFO  [CardFilterFlows] ============ FILTER 'Pay On Delivery' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+
+2026-12-26 01:10:28.270 INFO  [ProductPageFlows] ============ PRODUCT PAGES: 16 to open, of 16 card(s) given (the limit is none) ============
+2026-12-26 01:10:28.270 INFO  [ProductPageFlows] Product 1 of 16: B0G1BS9S4Q 'Samsung Galaxy Tab A11+ [Smartchoice], 11-inch (27.82 CM), LCD Display'
+2026-12-26 01:10:31.998 INFO  [ProductPageFlows] Product B0G1BS9S4Q: the page loaded (amazon.in/dp/B0G1BS9S4Q?th=1)
+2026-12-26 01:10:32.005 INFO  [ProductPageFlows] Product B0G1BS9S4Q: it is a product page (its title is there); reading it
+2026-12-26 01:10:32.099 INFO  [ProductPageFlows] Product B0G1BS9S4Q: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:10:34.115 INFO  [ProductPageFlows] Product 2 of 16: B0FHWR3TBX 'OnePlus,Pad Lite, 11-inch (27.94 CM), LCD, 8GB RAM, 128GB ROM, WiFi + '
+2026-12-26 01:10:37.886 INFO  [ProductPageFlows] Product B0FHWR3TBX: the page loaded (amazon.in/dp/B0FHWR3TBX?th=1)
+2026-12-26 01:10:37.903 INFO  [ProductPageFlows] Product B0FHWR3TBX: it is a product page (its title is there); reading it
+2026-12-26 01:10:38.039 INFO  [ProductPageFlows] Product B0FHWR3TBX: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:10:40.057 INFO  [ProductPageFlows] Product 3 of 16: B0GWM9X76Q 'DOMO Slate SL39 10.1-Inch 4G Tablet PC, inbuilt Storage, 4GB RAM + 32G'
+2026-12-26 01:10:43.531 INFO  [ProductPageFlows] Product B0GWM9X76Q: the page loaded (amazon.in/dp/B0GWM9X76Q)
+2026-12-26 01:10:43.536 INFO  [ProductPageFlows] Product B0GWM9X76Q: it is a product page (its title is there); reading it
+2026-12-26 01:10:43.586 INFO  [ProductPageFlows] Product B0GWM9X76Q: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:10:45.595 INFO  [ProductPageFlows] Product 4 of 16: B0FBRS76BR 'Redmi Pad 2, 11-inch (27.94 CM CM), LCD Display - 2.5K Sharp & Clear, '
+2026-12-26 01:10:49.407 INFO  [ProductPageFlows] Product B0FBRS76BR: the page loaded (amazon.in/dp/B0FBRS76BR?th=1)
+2026-12-26 01:10:49.413 INFO  [ProductPageFlows] Product B0FBRS76BR: it is a product page (its title is there); reading it
+2026-12-26 01:10:49.487 INFO  [ProductPageFlows] Product B0FBRS76BR: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:10:51.498 INFO  [ProductPageFlows] Product 5 of 16: B0FQJNCX67 'Samsung Galaxy Tab A11, 22.05 cm (8.7 inch) TFT LCD Display, 4 GB RAM,'
+2026-12-26 01:10:55.417 INFO  [ProductPageFlows] Product B0FQJNCX67: the page loaded (amazon.in/dp/B0FQJNCX67?th=1)
+2026-12-26 01:10:55.434 INFO  [ProductPageFlows] Product B0FQJNCX67: it is a product page (its title is there); reading it
+2026-12-26 01:10:55.501 INFO  [ProductPageFlows] Product B0FQJNCX67: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:10:57.512 INFO  [ProductPageFlows] Product 6 of 16: B0GD5J6HBJ 'Android 16 10 inch Tablets, 20GB RAM 128GB ROM 2TB Expandable, 2.0GHz '
+2026-12-26 01:11:01.736 INFO  [ProductPageFlows] Product B0GD5J6HBJ: the page loaded (amazon.in/dp/B0GD5J6HBJ?th=1)
+2026-12-26 01:11:01.742 INFO  [ProductPageFlows] Product B0GD5J6HBJ: it is a product page (its title is there); reading it
+2026-12-26 01:11:06.790 INFO  [ProductPageFlows] The element was not in the page after 5s; reloading the page and waiting again
+2026-12-26 01:11:15.674 INFO  [ProductPageFlows] Product B0GD5J6HBJ: Pay on Delivery card 'none'
+2026-12-26 01:11:17.828 INFO  [ProductPageFlows] Product 7 of 16: B0FNWNZZ1B 'Samsung Galaxy Tab S10 Lite [Smartchoice], 10.9-inch (27.7 CM), LCD Di'
+2026-12-26 01:11:21.651 INFO  [ProductPageFlows] Product B0FNWNZZ1B: the page loaded (amazon.in/dp/B0FNWNZZ1B?th=1)
+2026-12-26 01:11:21.662 INFO  [ProductPageFlows] Product B0FNWNZZ1B: it is a product page (its title is there); reading it
+2026-12-26 01:11:21.738 INFO  [ProductPageFlows] Product B0FNWNZZ1B: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:11:23.753 INFO  [ProductPageFlows] Product 8 of 16: B0GP6YWSY2 'Lenovo {Smartchoice} Idea Tab Pro with Pen Plus & Keyboard|12.7" 3K Di'
+2026-12-26 01:11:28.577 INFO  [ProductPageFlows] Product B0GP6YWSY2: the page loaded (amazon.in/dp/B0GP6YWSY2?th=1)
+2026-12-26 01:11:28.581 INFO  [ProductPageFlows] Product B0GP6YWSY2: it is a product page (its title is there); reading it
+2026-12-26 01:11:28.688 INFO  [ProductPageFlows] Product B0GP6YWSY2: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:11:30.705 INFO  [ProductPageFlows] Product 9 of 16: B0HBBGSJ2G 'Lenovo Idea Tab (Smartchoice) | WiFi + 5G |11" 2.5K IPS Display |6GB R'
+2026-12-26 01:11:34.520 INFO  [ProductPageFlows] Product B0HBBGSJ2G: the page loaded (amazon.in/dp/B0HBBGSJ2G?th=1)
+2026-12-26 01:11:34.525 INFO  [ProductPageFlows] Product B0HBBGSJ2G: it is a product page (its title is there); reading it
+2026-12-26 01:11:34.589 INFO  [ProductPageFlows] Product B0HBBGSJ2G: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:11:36.601 INFO  [ProductPageFlows] Product 10 of 16: B0HS835PT8 'DOMO Slate SL39 4G Tablet PC,10.1-Inch 4GB RAM + 32GB inbuilt Storage,'
+2026-12-26 01:11:40.262 INFO  [ProductPageFlows] Product B0HS835PT8: the page loaded (amazon.in/dp/B0HS835PT8?th=1)
+2026-12-26 01:11:40.265 INFO  [ProductPageFlows] Product B0HS835PT8: it is a product page (its title is there); reading it
+2026-12-26 01:11:40.310 INFO  [ProductPageFlows] Product B0HS835PT8: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:11:42.323 INFO  [ProductPageFlows] Product 11 of 16: B0G2RXPMMG 'Lenovo Idea Tab Plus with Pen|Wifi + 5G|12.1 inches 2.5K Display,800ni'
+2026-12-26 01:11:46.151 INFO  [ProductPageFlows] Product B0G2RXPMMG: the page loaded (amazon.in/dp/B0G2RXPMMG?th=1)
+2026-12-26 01:11:46.184 INFO  [ProductPageFlows] Product B0G2RXPMMG: it is a product page (its title is there); reading it
+2026-12-26 01:11:46.252 INFO  [ProductPageFlows] Product B0G2RXPMMG: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:11:48.262 INFO  [ProductPageFlows] Product 12 of 16: B0GPVVYKTQ 'Xiaomi Pad 8, 11.2 -inch (28.44 CM), LCD 3.2K, 12GB RAM, 256GB ROM, Wi'
+2026-12-26 01:11:51.936 INFO  [ProductPageFlows] Product B0GPVVYKTQ: the page loaded (amazon.in/dp/B0GPVVYKTQ?th=1)
+2026-12-26 01:11:51.945 INFO  [ProductPageFlows] Product B0GPVVYKTQ: it is a product page (its title is there); reading it
+2026-12-26 01:11:52.048 INFO  [ProductPageFlows] Product B0GPVVYKTQ: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:11:54.062 INFO  [ProductPageFlows] Product 13 of 16: B0DHPPZX7Y 'Redmi Pad SE 4G | Mediatek Helio G55| 8.7-Inc Display |Wi-Fi 6650mAH B'
+2026-12-26 01:11:57.747 INFO  [ProductPageFlows] Product B0DHPPZX7Y: the page loaded (amazon.in/dp/B0DHPPZX7Y?th=1)
+2026-12-26 01:11:57.753 INFO  [ProductPageFlows] Product B0DHPPZX7Y: it is a product page (its title is there); reading it
+2026-12-26 01:11:57.847 INFO  [ProductPageFlows] Product B0DHPPZX7Y: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:11:59.861 INFO  [ProductPageFlows] Product 14 of 16: B0H5C6STCH 'Lenovo Tab Plus Gen 2 {Smartchoice} with JBL 9-unit Speaker System, Wi'
+2026-12-26 01:12:03.792 INFO  [ProductPageFlows] Product B0H5C6STCH: the page loaded (amazon.in/dp/B0H5C6STCH?th=1)
+2026-12-26 01:12:03.797 INFO  [ProductPageFlows] Product B0H5C6STCH: it is a product page (its title is there); reading it
+2026-12-26 01:12:03.902 INFO  [ProductPageFlows] Product B0H5C6STCH: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:12:05.921 INFO  [ProductPageFlows] Product 15 of 16: B0FJG3CT42 'Lenovo Idea Tab Smartchoice |11-inch 2.5K Clear Display, 90Hz Refresh '
+2026-12-26 01:12:09.723 INFO  [ProductPageFlows] Product B0FJG3CT42: the page loaded (amazon.in/dp/B0FJG3CT42?th=1)
+2026-12-26 01:12:09.728 INFO  [ProductPageFlows] Product B0FJG3CT42: it is a product page (its title is there); reading it
+2026-12-26 01:12:09.806 INFO  [ProductPageFlows] Product B0FJG3CT42: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:12:11.819 INFO  [ProductPageFlows] Product 16 of 16: B0GPVQPMKY 'Xiaomi Pad 8, 11.2 -inch (28.44 CM), LCD 3.2K, 8GB RAM, 128GB ROM, Wi-'
+2026-12-26 01:12:15.524 INFO  [ProductPageFlows] Product B0GPVQPMKY: the page loaded (amazon.in/dp/B0GPVQPMKY?th=1)
+2026-12-26 01:12:15.529 INFO  [ProductPageFlows] Product B0GPVQPMKY: it is a product page (its title is there); reading it
+2026-12-26 01:12:15.637 INFO  [ProductPageFlows] Product B0GPVQPMKY: Pay on Delivery card 'Pay on Delivery'
+2026-12-26 01:12:17.655 INFO  [CardChecks] Saved what was read to collected/Tablet__Pay_On_Delivery_pages.json
+2026-12-26 01:12:17.656 INFO  [CardChecks] CHECK Tablet Pay on Delivery card on the product pages: 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:12:17.656 WARN  [CardChecks] Tablet Pay on Delivery card on the product pages: do not fit: B0GD5J6HBJ (Eligible for Pay On Delivery)
+2026-12-26 01:12:17.704 INFO  [Test] Finished 'Tablet: Pay On Delivery filter, checked on the product pages': failed (expected passed) in 128471 ms
+2026-12-26 01:12:17.704 ERROR [Test] Failure: Error: Tablet Pay on Delivery card on the product pages: the share that fits must be at least 1. Not fitting: B0GD5J6HBJ (Eligible for Pay On Delivery) |  | expect(received).toBeGreaterThanOrEqual(expected)

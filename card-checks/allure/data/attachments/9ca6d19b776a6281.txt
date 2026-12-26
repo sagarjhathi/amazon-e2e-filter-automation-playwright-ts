@@ -1,0 +1,7 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+Speaker Price 'Up to ₹700': 16 of 16 fit, 0 show no value
+Speaker Price '₹700 - ₹1,000': 15 of 15 fit, 0 show no value
+Speaker Price '₹1,000 - ₹1,300': 16 of 16 fit, 0 show no value
+Speaker Price '₹1,300 - ₹3,500': 16 of 16 fit, 0 show no value
+Speaker Price 'Over ₹3,500': 16 of 16 fit, 0 show no value

@@ -1,0 +1,7 @@
+2026-12-26 00:14:29.266 INFO  [Test] Started 'Tablet: verifyingGetItTodayFilterFunctionality ' (project: chromium, attempt 1 of 2, worker 0)
+2026-12-26 00:14:30.244 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+
+2026-12-26 00:14:37.010 INFO  [SharedFilterFlows] ============ FILTER 'Delivery Day': option 'Get It Today'; a card fits when its text holds one of [Today | 26 Dec] (India date) ============
+2026-12-26 00:14:38.673 INFO  [SharedFilterFlows] 'Get It Today' applied: its link now says "Remove the filter ..."
+2026-12-26 00:14:39.802 INFO  [SharedFilterFlows] CHECK 'Get It Today': 16 of 16 judged card(s) fit, 0 have no delivery line (not judged)
+2026-12-26 00:14:39.803 INFO  [Test] Finished 'Tablet: verifyingGetItTodayFilterFunctionality ': passed (expected passed) in 10536 ms

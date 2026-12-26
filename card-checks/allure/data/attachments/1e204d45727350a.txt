@@ -1,0 +1,31 @@
+2026-12-26 01:18:22.983 INFO  [Test] Started 'Speaker: Customer Reviews filter, checked on the cards' (project: chromium, worker 4)
+
+2026-12-26 01:18:23.020 INFO  [CardChecks] ============ RULE: Speaker Customer Reviews: every option is applied; the card's rating is at least the option's stars; every judged card must fit ============
+
+2026-12-26 01:18:23.021 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2026-12-26 01:18:23.021 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:18:24.894 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-26 01:18:29.395 INFO  [CardFilterFlows] Searching for 'Speaker'
+2026-12-26 01:18:34.268 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=122JO54D0ST4O&sprefix=speaker%2Caps%2C174 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:18:39.344 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:18:39.345 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Speaker)
+2026-12-26 01:18:39.460 INFO  [GenericUtility] In the left navigation: 'Customer Reviews'
+2026-12-26 01:18:40.008 INFO  [GenericUtility] 'Customer Reviews': the options settled at 1 option(s)
+2026-12-26 01:18:40.037 INFO  [CardFilterFlows] 'Customer Reviews' options on the page: [4 Stars & Up]
+2026-12-26 01:18:40.037 INFO  [RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+
+2026-12-26 01:18:40.038 INFO  [CardFilterFlows] ============ FILTER 'Customer Reviews': checking 1 of 1 option(s) ============
+
+2026-12-26 01:18:40.038 INFO  [CardFilterFlows] ============ OPTION '4 Stars & Up' (1 of 1) ============
+2026-12-26 01:18:40.038 INFO  [CardFilterFlows] Clicking '4 Stars & Up'
+2026-12-26 01:18:42.034 INFO  [CardFilterFlows] '4 Stars & Up' applied after 1996 ms: the "Clear" link of the filter shows
+2026-12-26 01:18:43.088 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:18:43.784 INFO  [CardFilterFlows] '4 Stars & Up': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:18:43.796 INFO  [CardFilterFlows] Clicking "Clear" to remove '4 Stars & Up'
+2026-12-26 01:18:45.511 INFO  [CardFilterFlows] '4 Stars & Up' cleared
+
+2026-12-26 01:18:45.511 INFO  [CardFilterFlows] ============ FILTER 'Customer Reviews' DONE: 1 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-26 01:18:45.511 INFO  [CardChecks] Saved what was read to collected/Speaker__Customer_Reviews.json
+2026-12-26 01:18:45.512 INFO  [CardChecks] CHECK Speaker Customer Reviews '4 Stars & Up': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:18:45.513 INFO  [CardFilterChecks] OPTIONS SUMMARY Speaker Customer Reviews: 1 option(s) judged, 1 passed, 0 failed; ignored by the list: none; not applied: none; dropped (no longer listed): none
+2026-12-26 01:18:45.513 INFO  [Test] Finished 'Speaker: Customer Reviews filter, checked on the cards': passed (expected passed) in 22531 ms

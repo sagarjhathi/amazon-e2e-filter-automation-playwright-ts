@@ -1,0 +1,173 @@
+2026-12-26 01:09:04.843 INFO  [Test] Started 'Headphones: Discount filter, checked on the cards' (project: chromium, worker 3)
+
+2026-12-26 01:09:04.871 INFO  [CardChecks] ============ RULE: Headphones Discount: every option is applied; the card text shows "NN% off" with NN at least the option's level (minus CARD_DISCOUNT_BUFFER points) anywhere in it; every judged card must fit ============
+
+2026-12-26 01:09:04.871 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2026-12-26 01:09:04.871 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:09:07.519 INFO  [CardFilterFlows] Searching for 'Headphones'
+2026-12-26 01:09:12.411 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=2A3ZPI0Y60SJV&sprefix=headphones%2Caps%2C315 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2026-12-26 01:09:18.358 INFO  [GenericUtility] Service unavailable (503) page cleared after 1 reload(s)
+2026-12-26 01:09:18.358 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Headphones)
+2026-12-26 01:09:18.433 INFO  [GenericUtility] In the left navigation: 'Discount'
+2026-12-26 01:09:18.971 INFO  [GenericUtility] 'Discount': the options settled at 6 option(s)
+2026-12-26 01:09:19.001 INFO  [CardFilterFlows] 'Discount' options on the page: [10% Off or more | 25% Off or more | 35% Off or more | 50% Off or more | 60% Off or more | 70% Off or more]
+2026-12-26 01:09:19.001 INFO  [RunConfig] Filter options (cron run): limit all, 6 on the page, using 6
+
+2026-12-26 01:09:19.001 INFO  [CardFilterFlows] ============ FILTER 'Discount': checking 6 of 6 option(s) ============
+
+2026-12-26 01:09:19.001 INFO  [CardFilterFlows] ============ OPTION '10% Off or more' (1 of 6) ============
+2026-12-26 01:09:19.001 INFO  [CardFilterFlows] Clicking '10% Off or more'
+2026-12-26 01:09:20.861 INFO  [CardFilterFlows] '10% Off or more' applied after 1860 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:21.885 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:22.469 INFO  [CardFilterFlows] '10% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:09:22.478 INFO  [CardFilterFlows] Clicking "Clear" to remove '10% Off or more'
+2026-12-26 01:09:24.120 INFO  [CardFilterFlows] '10% Off or more' cleared
+
+2026-12-26 01:09:24.120 INFO  [CardFilterFlows] ============ OPTION '25% Off or more' (2 of 6) ============
+2026-12-26 01:09:24.121 INFO  [CardFilterFlows] Clicking '25% Off or more'
+2026-12-26 01:09:25.887 INFO  [CardFilterFlows] '25% Off or more' applied after 1766 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:26.908 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:27.413 INFO  [CardFilterFlows] '25% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:09:27.420 INFO  [CardFilterFlows] Clicking "Clear" to remove '25% Off or more'
+2026-12-26 01:09:29.058 INFO  [CardFilterFlows] '25% Off or more' cleared
+
+2026-12-26 01:09:29.058 INFO  [CardFilterFlows] ============ OPTION '35% Off or more' (3 of 6) ============
+2026-12-26 01:09:29.058 INFO  [CardFilterFlows] Clicking '35% Off or more'
+2026-12-26 01:09:30.820 INFO  [CardFilterFlows] '35% Off or more' applied after 1762 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:31.841 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:32.320 INFO  [CardFilterFlows] '35% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:09:32.327 INFO  [CardFilterFlows] Clicking "Clear" to remove '35% Off or more'
+2026-12-26 01:09:33.957 INFO  [CardFilterFlows] '35% Off or more' cleared
+
+2026-12-26 01:09:33.957 INFO  [CardFilterFlows] ============ OPTION '50% Off or more' (4 of 6) ============
+2026-12-26 01:09:33.957 INFO  [CardFilterFlows] Clicking '50% Off or more'
+2026-12-26 01:09:35.743 INFO  [CardFilterFlows] '50% Off or more' applied after 1786 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:36.761 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:37.231 INFO  [CardFilterFlows] '50% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:09:37.239 INFO  [CardFilterFlows] Clicking "Clear" to remove '50% Off or more'
+2026-12-26 01:09:38.868 INFO  [CardFilterFlows] '50% Off or more' cleared
+
+2026-12-26 01:09:38.868 INFO  [CardFilterFlows] ============ OPTION '60% Off or more' (5 of 6) ============
+2026-12-26 01:09:38.868 INFO  [CardFilterFlows] Clicking '60% Off or more'
+2026-12-26 01:09:40.660 INFO  [CardFilterFlows] '60% Off or more' applied after 1792 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:41.678 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:42.319 INFO  [CardFilterFlows] '60% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:09:42.331 INFO  [CardFilterFlows] Clicking "Clear" to remove '60% Off or more'
+2026-12-26 01:09:43.977 INFO  [CardFilterFlows] '60% Off or more' cleared
+
+2026-12-26 01:09:43.977 INFO  [CardFilterFlows] ============ OPTION '70% Off or more' (6 of 6) ============
+2026-12-26 01:09:43.977 INFO  [CardFilterFlows] Clicking '70% Off or more'
+2026-12-26 01:09:45.766 INFO  [CardFilterFlows] '70% Off or more' applied after 1789 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:46.784 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:47.236 INFO  [CardFilterFlows] '70% Off or more': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:09:47.243 INFO  [CardFilterFlows] Clicking "Clear" to remove '70% Off or more'
+2026-12-26 01:09:48.871 INFO  [CardFilterFlows] '70% Off or more' cleared
+
+2026-12-26 01:09:48.872 INFO  [CardFilterFlows] ============ FILTER 'Discount' DONE: 6 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-26 01:09:48.872 INFO  [CardChecks] Saved what was read to collected/Headphones__Discount.json
+2026-12-26 01:09:48.874 INFO  [CardChecks] Discount '10% Off or more': B0HK7XKRZ9 fits on ",899M.R.P: ₹1,899₹1,899 (63% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.874 INFO  [CardChecks] Discount '10% Off or more': B0FQJQDPF7 fits on ",599M.R.P: ₹2,599₹2,599 (77% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.874 INFO  [CardChecks] Discount '10% Off or more': B0DGTTKCJX fits on ",790M.R.P: ₹3,790₹3,790 (58% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B0H1MV5JWS fits on ",490M.R.P: ₹2,490₹2,490 (52% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B0G48KWP3C fits on ".P: ₹599M.R.P: ₹599₹599 (50% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B0FC2W8WJM fits on ",999M.R.P: ₹2,999₹2,999 (50% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B0DQ212KP4 fits on ",199M.R.P: ₹3,199₹3,199 (75% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B0B1PXM75C fits on ",999M.R.P: ₹4,999₹4,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B0B5RMKMJL fits on ",899M.R.P: ₹1,899₹1,899 (55% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B0H3VRDFN2 fits on ",999M.R.P: ₹3,999₹3,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B09B5CPV71 fits on ",399M.R.P: ₹1,399₹1,399 (43% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B09CYX92NB fits on ",999M.R.P: ₹9,999₹9,999 (45% off)Save extra with No Cost"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B09R24HMNW fits on ".P: ₹399M.R.P: ₹399₹399 (65% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B0HFS9YGBL fits on ",490M.R.P: ₹2,490₹2,490 (52% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B0CFQVLG49 fits on ".P: ₹799M.R.P: ₹799₹799 (44% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] Discount '10% Off or more': B0HKMXV1HX fits on ",490M.R.P: ₹2,490₹2,490 (36% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.875 INFO  [CardChecks] CHECK Headphones Discount '10% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0HK7XKRZ9 fits on ",899M.R.P: ₹1,899₹1,899 (63% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0FQJQDPF7 fits on ",599M.R.P: ₹2,599₹2,599 (77% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0DGTTKCJX fits on ",790M.R.P: ₹3,790₹3,790 (58% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0H1MV5JWS fits on ",490M.R.P: ₹2,490₹2,490 (52% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0G48KWP3C fits on ".P: ₹599M.R.P: ₹599₹599 (50% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0FC2W8WJM fits on ",999M.R.P: ₹2,999₹2,999 (50% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0DQ212KP4 fits on ",199M.R.P: ₹3,199₹3,199 (75% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0B1PXM75C fits on ",999M.R.P: ₹4,999₹4,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0B5RMKMJL fits on ",899M.R.P: ₹1,899₹1,899 (55% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0H3VRDFN2 fits on ",999M.R.P: ₹3,999₹3,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B09B5CPV71 fits on ",399M.R.P: ₹1,399₹1,399 (43% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B09CYX92NB fits on ",999M.R.P: ₹9,999₹9,999 (45% off)Save extra with No Cost"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B09R24HMNW fits on ".P: ₹399M.R.P: ₹399₹399 (65% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0HFS9YGBL fits on ",490M.R.P: ₹2,490₹2,490 (52% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0CFQVLG49 fits on ".P: ₹799M.R.P: ₹799₹799 (44% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '25% Off or more': B0HKMXV1HX fits on ",490M.R.P: ₹2,490₹2,490 (36% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] CHECK Headphones Discount '25% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '35% Off or more': B0HK7XKRZ9 fits on ",899M.R.P: ₹1,899₹1,899 (63% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '35% Off or more': B0FQJQDPF7 fits on ",599M.R.P: ₹2,599₹2,599 (77% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.876 INFO  [CardChecks] Discount '35% Off or more': B0DGTTKCJX fits on ",790M.R.P: ₹3,790₹3,790 (58% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B0H1MV5JWS fits on ",490M.R.P: ₹2,490₹2,490 (52% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B0FC2W8WJM fits on ",999M.R.P: ₹2,999₹2,999 (50% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B0G48KWP3C fits on ".P: ₹599M.R.P: ₹599₹599 (50% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B0B1PXM75C fits on ",999M.R.P: ₹4,999₹4,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B0DQ212KP4 fits on ",199M.R.P: ₹3,199₹3,199 (75% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B0B5RMKMJL fits on ",899M.R.P: ₹1,899₹1,899 (55% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B0H3VRDFN2 fits on ",999M.R.P: ₹3,999₹3,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B09CYX92NB fits on ",999M.R.P: ₹9,999₹9,999 (45% off)Save extra with No Cost"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B09B5CPV71 fits on ",399M.R.P: ₹1,399₹1,399 (43% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B09R24HMNW fits on ".P: ₹399M.R.P: ₹399₹399 (65% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B0HFS9YGBL fits on ",490M.R.P: ₹2,490₹2,490 (52% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B0CFQVLG49 fits on ".P: ₹799M.R.P: ₹799₹799 (44% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '35% Off or more': B0HKMXV1HX fits on ",490M.R.P: ₹2,490₹2,490 (36% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] CHECK Headphones Discount '35% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0DGTTKCJX fits on ",790M.R.P: ₹3,790₹3,790 (58% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0HK7XKRZ9 fits on ",899M.R.P: ₹1,899₹1,899 (63% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0FQJQDPF7 fits on ",599M.R.P: ₹2,599₹2,599 (77% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0H1MV5JWS fits on ",490M.R.P: ₹2,490₹2,490 (52% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0FC2W8WJM fits on ",999M.R.P: ₹2,999₹2,999 (50% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0B1PXM75C fits on ",999M.R.P: ₹4,999₹4,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0G48KWP3C fits on ".P: ₹599M.R.P: ₹599₹599 (50% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0B5RMKMJL fits on ",899M.R.P: ₹1,899₹1,899 (55% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0DQ212KP4 fits on ",199M.R.P: ₹3,199₹3,199 (75% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0H3VRDFN2 fits on ",999M.R.P: ₹3,999₹3,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B09R24HMNW fits on ".P: ₹399M.R.P: ₹399₹399 (65% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B09B5CPV71 "Zebronics Thunder (2026 Upgrade) Wireless Headphon" best "% off" is 43 (",399M.R.P: ₹1,399₹1,399 (43% off)Up to 5% back with Amazo"); the card shows: ₹798₹798 M.R.P: ₹1,399M.R.P: ₹1,399₹1,399 (43% off)Up to 5% back with Amazon Pay ICICI cardUp to 5% back with Amazon Pay ICI...FREE delivery Mon, 28 DecOr fastest delivery Today 4 pm - 8 pmAdd to cart+1
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0HFS9YGBL fits on ",490M.R.P: ₹2,490₹2,490 (52% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0FG2QT7H2 fits on ",990M.R.P: ₹7,990₹7,990 (61% off)FREE delivery Mon, 28 De"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B0G599TLD9 fits on ",499M.R.P: ₹2,499₹2,499 (54% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] Discount '50% Off or more': B086PKMZ21 fits on ",999M.R.P: ₹7,999₹7,999 (54% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.877 INFO  [CardChecks] CHECK Headphones Discount '50% Off or more': 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:48.877 WARN  [CardChecks] Headphones Discount '50% Off or more': do not fit: Zebronics Thunder (2026 Upgrade) Wireless Headphon
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0HK7XKRZ9 fits on ",899M.R.P: ₹1,899₹1,899 (63% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0FQJQDPF7 fits on ",599M.R.P: ₹2,599₹2,599 (77% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0B1PXM75C fits on ",999M.R.P: ₹4,999₹4,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0H3VRDFN2 fits on ",999M.R.P: ₹3,999₹3,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0DQ212KP4 fits on ",199M.R.P: ₹3,199₹3,199 (75% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0FG2QT7H2 fits on ",990M.R.P: ₹7,990₹7,990 (61% off)FREE delivery Mon, 28 De"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B09R24HMNW fits on ".P: ₹399M.R.P: ₹399₹399 (65% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0HN52CBZ7 fits on ",999M.R.P: ₹9,999₹9,999 (65% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0H9DGDKP8 fits on ",599M.R.P: ₹2,599₹2,599 (73% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0HJ8JB2QL fits on ",999M.R.P: ₹5,999₹5,999 (67% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B074ZF7PVZ fits on ",490M.R.P: ₹2,490₹2,490 (68% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0DV5HX4JZ fits on ",990M.R.P: ₹8,990₹8,990 (66% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0FWJSVD1F fits on ",999M.R.P: ₹7,999₹7,999 (65% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0F9YWD4Z3 fits on ",999M.R.P: ₹5,999₹5,999 (67% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0GF1SR4J9 fits on ",599M.R.P: ₹1,599₹1,599 (69% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] Discount '60% Off or more': B0H8TCFL8X fits on ".P: ₹991M.R.P: ₹991₹991 (72% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.879 INFO  [CardChecks] CHECK Headphones Discount '60% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0FQJQDPF7 fits on ",599M.R.P: ₹2,599₹2,599 (77% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0B1PXM75C fits on ",999M.R.P: ₹4,999₹4,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0H3VRDFN2 fits on ",999M.R.P: ₹3,999₹3,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0DQ212KP4 fits on ",199M.R.P: ₹3,199₹3,199 (75% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0H9DGDKP8 fits on ",599M.R.P: ₹2,599₹2,599 (73% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B09MTR7NRM fits on ",990M.R.P: ₹7,990₹7,990 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0FYQJ7NLT fits on ",999M.R.P: ₹3,999₹3,999 (83% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0HN5CKVJL fits on ",499M.R.P: ₹5,499₹5,499 (73% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0F4N38R43 fits on ",999M.R.P: ₹8,999₹8,999 (83% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0HP21SRW8 fits on ",999M.R.P: ₹2,999₹2,999 (73% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0H1X2CZCT fits on ",999M.R.P: ₹4,999₹4,999 (74% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0DQQ4S6YF fits on ",999M.R.P: ₹4,999₹4,999 (80% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0H1LXP6WZ fits on ",999M.R.P: ₹2,999₹2,999 (73% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0H8TCFL8X fits on ".P: ₹991M.R.P: ₹991₹991 (72% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0G4VYPZ69 fits on ",999M.R.P: ₹5,999₹5,999 (70% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] Discount '70% Off or more': B0GDQRJ91R fits on ",199M.R.P: ₹1,199₹1,199 (83% off)Up to 5% back with Amazo"
+2026-12-26 01:09:48.880 INFO  [CardChecks] CHECK Headphones Discount '70% Off or more': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:48.881 INFO  [CardFilterChecks] OPTIONS SUMMARY Headphones Discount: 6 option(s) judged, 5 passed, 1 failed [50% Off or more (15 of 16)]; ignored by the list: none; not applied: none; dropped (no longer listed): none
+2026-12-26 01:09:48.960 INFO  [Test] Finished 'Headphones: Discount filter, checked on the cards': failed (expected passed) in 44039 ms
+2026-12-26 01:09:48.960 ERROR [Test] Failure: Error: Headphones Discount '50% Off or more': the share that fits must be at least 1. Not fitting: Zebronics Thunder (2026 Upgrade) Wireless Headphon |  | expect(received).toBeGreaterThanOrEqual(expected)

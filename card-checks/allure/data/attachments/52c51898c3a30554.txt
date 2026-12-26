@@ -1,0 +1,9 @@
+[RunConfig] Filter options (cron run): limit all, 7 on the page, using 7
+Captcha detected. Attempt 1
+Speaker Seller 'PKG PVT Ltd': 15 of 15 fit, 1 show no value
+Speaker Seller 'MUSKAAN TRADERS ..': 16 of 16 fit, 0 show no value
+Speaker Seller 'BuyGlobal_Store': 16 of 16 fit, 0 show no value
+Speaker Seller 'STS Shop': 16 of 16 fit, 0 show no value
+Speaker Seller 'Violet US store': 16 of 16 fit, 0 show no value
+Speaker Seller 'Nothing Solution': 16 of 16 fit, 0 show no value
+Speaker Seller 'Infinitikart': 16 of 16 fit, 0 show no value

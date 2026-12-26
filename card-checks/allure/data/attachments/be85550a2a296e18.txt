@@ -1,0 +1,235 @@
+2026-12-26 01:06:02.849 INFO  [Test] Started 'Mobile: Brands filter, checked on the cards' (project: chromium, worker 1)
+
+2026-12-26 01:06:02.892 INFO  [CardChecks] ============ RULE: Mobile Brands: every option is applied; the brand, or a known alias of it, is a whole word of the card's title; every judged card must fit ============
+
+2026-12-26 01:06:02.892 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-26 01:06:02.892 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:06:04.656 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2026-12-26 01:06:09.475 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-26 01:06:15.162 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-26 01:06:15.474 INFO  [GenericUtility] In the left navigation: 'Brands'
+2026-12-26 01:06:16.189 INFO  [GenericUtility] 'Brands': the options settled at 7 option(s)
+2026-12-26 01:06:18.338 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:06:18.366 INFO  [CardFilterFlows] 'Brands' options on the page: [Samsung | realme | OnePlus | Apple | OPPO | Xiaomi | Motorola | Nokia | vivo | Google | Redmi | POCO | Micromax | Itel | Nothing | Lava | KECHAODA | Snexian | HMD | Black Zone | MAPLIN]
+2026-12-26 01:06:18.366 INFO  [RunConfig] Filter options (cron run): limit all, 21 on the page, using 21
+
+2026-12-26 01:06:18.366 INFO  [CardFilterFlows] ============ FILTER 'Brands': checking 21 of 21 option(s) ============
+
+2026-12-26 01:06:18.366 INFO  [CardFilterFlows] ============ OPTION 'Samsung' (1 of 21) ============
+2026-12-26 01:06:18.366 INFO  [CardFilterFlows] Clicking 'Samsung'
+2026-12-26 01:06:25.660 INFO  [CardFilterFlows] 'Brands': expanded the list (21 to 7 option(s))
+2026-12-26 01:06:27.634 INFO  [CardFilterFlows] 'Samsung' applied after 9268 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:28.666 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:29.504 INFO  [CardFilterFlows] 'Samsung': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:29.515 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Samsung'
+2026-12-26 01:06:31.181 INFO  [CardFilterFlows] 'Samsung' cleared
+
+2026-12-26 01:06:31.181 INFO  [CardFilterFlows] ============ OPTION 'realme' (2 of 21) ============
+2026-12-26 01:06:31.181 INFO  [CardFilterFlows] Clicking 'realme'
+2026-12-26 01:06:33.445 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:06:35.271 INFO  [CardFilterFlows] 'realme' applied after 4090 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:36.302 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:37.098 INFO  [CardFilterFlows] 'realme': read 16 card(s): 15 with a price, 15 with a rating, 15 printing a discount, 16 with a delivery line, 1 with no main offer
+2026-12-26 01:06:37.107 INFO  [CardFilterFlows] Clicking "Clear" to remove 'realme'
+2026-12-26 01:06:38.769 INFO  [CardFilterFlows] 'realme' cleared
+
+2026-12-26 01:06:38.769 INFO  [CardFilterFlows] ============ OPTION 'OnePlus' (3 of 21) ============
+2026-12-26 01:06:38.769 INFO  [CardFilterFlows] Clicking 'OnePlus'
+2026-12-26 01:06:40.983 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:06:42.846 INFO  [CardFilterFlows] 'OnePlus' applied after 4077 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:43.870 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:44.602 INFO  [CardFilterFlows] 'OnePlus': read 16 card(s): 16 with a price, 16 with a rating, 15 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:44.612 INFO  [CardFilterFlows] Clicking "Clear" to remove 'OnePlus'
+2026-12-26 01:06:46.286 INFO  [CardFilterFlows] 'OnePlus' cleared
+
+2026-12-26 01:06:46.286 INFO  [CardFilterFlows] ============ OPTION 'Apple' (4 of 21) ============
+2026-12-26 01:06:46.286 INFO  [CardFilterFlows] Clicking 'Apple'
+2026-12-26 01:06:48.622 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:06:50.489 INFO  [CardFilterFlows] 'Apple' applied after 4203 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:51.516 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:52.291 INFO  [CardFilterFlows] 'Apple': read 16 card(s): 16 with a price, 14 with a rating, 13 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:52.300 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Apple'
+2026-12-26 01:06:53.976 INFO  [CardFilterFlows] 'Apple' cleared
+
+2026-12-26 01:06:53.976 INFO  [CardFilterFlows] ============ OPTION 'OPPO' (5 of 21) ============
+2026-12-26 01:06:53.976 INFO  [CardFilterFlows] Clicking 'OPPO'
+2026-12-26 01:06:56.179 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:06:58.067 INFO  [CardFilterFlows] 'OPPO' applied after 4091 ms: the "Clear" link of the filter shows
+2026-12-26 01:06:59.104 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:06:59.890 INFO  [CardFilterFlows] 'OPPO': read 16 card(s): 16 with a price, 14 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:06:59.901 INFO  [CardFilterFlows] Clicking "Clear" to remove 'OPPO'
+2026-12-26 01:07:01.661 INFO  [CardFilterFlows] 'OPPO' cleared
+
+2026-12-26 01:07:01.661 INFO  [CardFilterFlows] ============ OPTION 'Xiaomi' (6 of 21) ============
+2026-12-26 01:07:01.661 INFO  [CardFilterFlows] Clicking 'Xiaomi'
+2026-12-26 01:07:03.852 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:07:05.686 INFO  [CardFilterFlows] 'Xiaomi' applied after 4025 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:06.716 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:07.514 INFO  [CardFilterFlows] 'Xiaomi': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:07.524 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Xiaomi'
+2026-12-26 01:07:09.196 INFO  [CardFilterFlows] 'Xiaomi' cleared
+
+2026-12-26 01:07:09.196 INFO  [CardFilterFlows] ============ OPTION 'Motorola' (7 of 21) ============
+2026-12-26 01:07:09.196 INFO  [CardFilterFlows] Clicking 'Motorola'
+2026-12-26 01:07:11.446 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:07:13.469 INFO  [CardFilterFlows] 'Motorola' applied after 4273 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:14.519 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:15.415 INFO  [CardFilterFlows] 'Motorola': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:15.429 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Motorola'
+2026-12-26 01:07:17.144 INFO  [CardFilterFlows] 'Motorola' cleared
+
+2026-12-26 01:07:17.144 INFO  [CardFilterFlows] ============ OPTION 'Nokia' (8 of 21) ============
+2026-12-26 01:07:17.144 INFO  [CardFilterFlows] Clicking 'Nokia'
+2026-12-26 01:07:19.529 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:07:21.352 INFO  [CardFilterFlows] 'Nokia' applied after 4208 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:22.383 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:23.538 INFO  [CardFilterFlows] 'Nokia': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:23.549 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Nokia'
+2026-12-26 01:07:25.235 INFO  [CardFilterFlows] 'Nokia' cleared
+
+2026-12-26 01:07:25.236 INFO  [CardFilterFlows] ============ OPTION 'vivo' (9 of 21) ============
+2026-12-26 01:07:25.236 INFO  [CardFilterFlows] Clicking 'vivo'
+2026-12-26 01:07:27.684 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:07:29.522 INFO  [CardFilterFlows] 'vivo' applied after 4286 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:30.560 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:31.604 INFO  [CardFilterFlows] 'vivo': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:31.619 INFO  [CardFilterFlows] Clicking "Clear" to remove 'vivo'
+2026-12-26 01:07:33.372 INFO  [CardFilterFlows] 'vivo' cleared
+
+2026-12-26 01:07:33.372 INFO  [CardFilterFlows] ============ OPTION 'Google' (10 of 21) ============
+2026-12-26 01:07:33.372 INFO  [CardFilterFlows] Clicking 'Google'
+2026-12-26 01:07:35.821 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:07:37.790 INFO  [CardFilterFlows] 'Google' applied after 4418 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:38.820 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:39.699 INFO  [CardFilterFlows] 'Google': read 16 card(s): 16 with a price, 15 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:39.711 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Google'
+2026-12-26 01:07:41.406 INFO  [CardFilterFlows] 'Google' cleared
+
+2026-12-26 01:07:41.406 INFO  [CardFilterFlows] ============ OPTION 'Redmi' (11 of 21) ============
+2026-12-26 01:07:41.406 INFO  [CardFilterFlows] Clicking 'Redmi'
+2026-12-26 01:07:44.060 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:07:45.951 INFO  [CardFilterFlows] 'Redmi' applied after 4545 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:46.982 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:48.064 INFO  [CardFilterFlows] 'Redmi': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:48.075 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Redmi'
+2026-12-26 01:07:49.807 INFO  [CardFilterFlows] 'Redmi' cleared
+
+2026-12-26 01:07:49.807 INFO  [CardFilterFlows] ============ OPTION 'POCO' (12 of 21) ============
+2026-12-26 01:07:49.807 INFO  [CardFilterFlows] Clicking 'POCO'
+2026-12-26 01:07:52.829 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:07:54.682 INFO  [CardFilterFlows] 'POCO' applied after 4875 ms: the "Clear" link of the filter shows
+2026-12-26 01:07:55.714 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:07:56.894 INFO  [CardFilterFlows] 'POCO': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:07:56.930 INFO  [CardFilterFlows] Clicking "Clear" to remove 'POCO'
+2026-12-26 01:07:58.993 INFO  [CardFilterFlows] 'POCO' cleared
+
+2026-12-26 01:07:58.993 INFO  [CardFilterFlows] ============ OPTION 'Micromax' (13 of 21) ============
+2026-12-26 01:07:58.993 INFO  [CardFilterFlows] Clicking 'Micromax'
+2026-12-26 01:08:01.468 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:08:03.295 INFO  [CardFilterFlows] 'Micromax' applied after 4302 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:04.330 INFO  [CardFilterFlows] The cards settled: 7 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:04.776 INFO  [CardFilterFlows] 'Micromax': read 7 card(s): 6 with a price, 7 with a rating, 2 printing a discount, 3 with a delivery line, 1 with no main offer
+2026-12-26 01:08:04.786 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Micromax'
+2026-12-26 01:08:06.466 INFO  [CardFilterFlows] 'Micromax' cleared
+
+2026-12-26 01:08:06.466 INFO  [CardFilterFlows] ============ OPTION 'Itel' (14 of 21) ============
+2026-12-26 01:08:06.466 INFO  [CardFilterFlows] Clicking 'Itel'
+2026-12-26 01:08:08.893 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:08:10.792 INFO  [CardFilterFlows] 'Itel' applied after 4326 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:11.820 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:13.123 INFO  [CardFilterFlows] 'Itel': read 16 card(s): 16 with a price, 7 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:08:13.141 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Itel'
+2026-12-26 01:08:14.902 INFO  [CardFilterFlows] 'Itel' cleared
+
+2026-12-26 01:08:14.902 INFO  [CardFilterFlows] ============ OPTION 'Nothing' (15 of 21) ============
+2026-12-26 01:08:14.903 INFO  [CardFilterFlows] Clicking 'Nothing'
+2026-12-26 01:08:17.248 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:08:19.301 INFO  [CardFilterFlows] 'Nothing' applied after 4398 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:20.336 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:21.414 INFO  [CardFilterFlows] 'Nothing': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 14 with a delivery line, 0 with no main offer
+2026-12-26 01:08:21.428 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Nothing'
+2026-12-26 01:08:23.161 INFO  [CardFilterFlows] 'Nothing' cleared
+
+2026-12-26 01:08:23.161 INFO  [CardFilterFlows] ============ OPTION 'Lava' (16 of 21) ============
+2026-12-26 01:08:23.161 INFO  [CardFilterFlows] Clicking 'Lava'
+2026-12-26 01:08:25.442 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:08:27.326 INFO  [CardFilterFlows] 'Lava' applied after 4165 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:28.353 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:29.376 INFO  [CardFilterFlows] 'Lava': read 16 card(s): 16 with a price, 16 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:08:29.388 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Lava'
+2026-12-26 01:08:31.093 INFO  [CardFilterFlows] 'Lava' cleared
+
+2026-12-26 01:08:31.093 INFO  [CardFilterFlows] ============ OPTION 'KECHAODA' (17 of 21) ============
+2026-12-26 01:08:31.093 INFO  [CardFilterFlows] Clicking 'KECHAODA'
+2026-12-26 01:08:33.814 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:08:35.647 INFO  [CardFilterFlows] 'KECHAODA' applied after 4553 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:36.679 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:37.678 INFO  [CardFilterFlows] 'KECHAODA': read 16 card(s): 16 with a price, 16 with a rating, 13 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:08:37.696 INFO  [CardFilterFlows] Clicking "Clear" to remove 'KECHAODA'
+2026-12-26 01:08:39.435 INFO  [CardFilterFlows] 'KECHAODA' cleared
+
+2026-12-26 01:08:39.436 INFO  [CardFilterFlows] ============ OPTION 'Snexian' (18 of 21) ============
+2026-12-26 01:08:39.436 INFO  [CardFilterFlows] Clicking 'Snexian'
+2026-12-26 01:08:41.984 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:08:43.881 INFO  [CardFilterFlows] 'Snexian' applied after 4445 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:44.914 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:46.085 INFO  [CardFilterFlows] 'Snexian': read 16 card(s): 16 with a price, 12 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:08:46.097 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Snexian'
+2026-12-26 01:08:47.821 INFO  [CardFilterFlows] 'Snexian' cleared
+
+2026-12-26 01:08:47.821 INFO  [CardFilterFlows] ============ OPTION 'HMD' (19 of 21) ============
+2026-12-26 01:08:47.821 INFO  [CardFilterFlows] Clicking 'HMD'
+2026-12-26 01:08:50.123 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:08:52.012 INFO  [CardFilterFlows] 'HMD' applied after 4191 ms: the "Clear" link of the filter shows
+2026-12-26 01:08:53.048 INFO  [CardFilterFlows] The cards settled: 16 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:08:54.000 INFO  [CardFilterFlows] 'HMD': read 16 card(s): 16 with a price, 11 with a rating, 16 printing a discount, 16 with a delivery line, 0 with no main offer
+2026-12-26 01:08:54.010 INFO  [CardFilterFlows] Clicking "Clear" to remove 'HMD'
+2026-12-26 01:08:55.842 INFO  [CardFilterFlows] 'HMD' cleared
+
+2026-12-26 01:08:55.842 INFO  [CardFilterFlows] ============ OPTION 'Black Zone' (20 of 21) ============
+2026-12-26 01:08:55.842 INFO  [CardFilterFlows] Clicking 'Black Zone'
+2026-12-26 01:08:58.427 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:09:00.281 INFO  [CardFilterFlows] 'Black Zone' applied after 4439 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:01.302 INFO  [CardFilterFlows] The cards settled: 5 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:01.528 INFO  [CardFilterFlows] 'Black Zone': read 5 card(s): 5 with a price, 1 with a rating, 5 printing a discount, 5 with a delivery line, 0 with no main offer
+2026-12-26 01:09:01.536 INFO  [CardFilterFlows] Clicking "Clear" to remove 'Black Zone'
+2026-12-26 01:09:03.232 INFO  [CardFilterFlows] 'Black Zone' cleared
+
+2026-12-26 01:09:03.232 INFO  [CardFilterFlows] ============ OPTION 'MAPLIN' (21 of 21) ============
+2026-12-26 01:09:03.232 INFO  [CardFilterFlows] Clicking 'MAPLIN'
+2026-12-26 01:09:05.927 INFO  [CardFilterFlows] 'Brands': expanded the list (7 to 21 option(s))
+2026-12-26 01:09:07.894 INFO  [CardFilterFlows] 'MAPLIN' applied after 4662 ms: the "Clear" link of the filter shows
+2026-12-26 01:09:08.915 INFO  [CardFilterFlows] The cards settled: 4 on screen, unchanged for 1s (after 2s of waiting)
+2026-12-26 01:09:09.109 INFO  [CardFilterFlows] 'MAPLIN': read 4 card(s): 4 with a price, 0 with a rating, 4 printing a discount, 4 with a delivery line, 0 with no main offer
+2026-12-26 01:09:09.116 INFO  [CardFilterFlows] Clicking "Clear" to remove 'MAPLIN'
+2026-12-26 01:09:10.775 INFO  [CardFilterFlows] 'MAPLIN' cleared
+
+2026-12-26 01:09:10.775 INFO  [CardFilterFlows] ============ FILTER 'Brands' DONE: 21 option(s) read, not applied: none, dropped (no longer listed): none ============
+2026-12-26 01:09:10.778 INFO  [CardChecks] Saved what was read to collected/Mobile__Brands.json
+2026-12-26 01:09:10.781 INFO  [CardChecks] CHECK Mobile Brands 'Samsung': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.783 INFO  [CardChecks] CHECK Mobile Brands 'realme': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.785 INFO  [CardChecks] CHECK Mobile Brands 'OnePlus': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.787 INFO  [CardChecks] CHECK Mobile Brands 'Apple': 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.787 WARN  [CardChecks] Mobile Brands 'Apple': do not fit: 40W Dynamic Power Adapter with 60W Max
+2026-12-26 01:09:10.791 INFO  [CardChecks] CHECK Mobile Brands 'OPPO': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.796 INFO  [CardChecks] CHECK Mobile Brands 'Xiaomi': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.798 INFO  [CardChecks] CHECK Mobile Brands 'Motorola': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.800 INFO  [CardChecks] CHECK Mobile Brands 'Nokia': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.802 INFO  [CardChecks] CHECK Mobile Brands 'vivo': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.808 INFO  [CardChecks] CHECK Mobile Brands 'Google': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.811 INFO  [CardChecks] CHECK Mobile Brands 'Redmi': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.813 INFO  [CardChecks] CHECK Mobile Brands 'POCO': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.814 INFO  [CardChecks] CHECK Mobile Brands 'Micromax': 7 of 7 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.816 INFO  [CardChecks] CHECK Mobile Brands 'Itel': 15 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.817 WARN  [CardChecks] Mobile Brands 'Itel': do not fit: it5027 Slim with 2.4" Big Display, 1200 mAh Batter
+2026-12-26 01:09:10.818 INFO  [CardChecks] CHECK Mobile Brands 'Nothing': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.821 INFO  [CardChecks] CHECK Mobile Brands 'Lava': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.823 INFO  [CardChecks] CHECK Mobile Brands 'KECHAODA': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.825 INFO  [CardChecks] CHECK Mobile Brands 'Snexian': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.828 INFO  [CardChecks] CHECK Mobile Brands 'HMD': 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.831 INFO  [CardChecks] CHECK Mobile Brands 'Black Zone': 5 of 5 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.832 INFO  [CardChecks] CHECK Mobile Brands 'MAPLIN': 4 of 4 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:09:10.834 INFO  [CardFilterChecks] OPTIONS SUMMARY Mobile Brands: 21 option(s) judged, 19 passed, 2 failed [Apple (15 of 16) | Itel (15 of 16)]; ignored by the list: none; not applied: none; dropped (no longer listed): none
+2026-12-26 01:09:11.005 INFO  [Test] Finished 'Mobile: Brands filter, checked on the cards': failed (expected passed) in 187989 ms
+2026-12-26 01:09:11.005 ERROR [Test] Failure: Error: Mobile Brands 'Apple': the share that fits must be at least 1. Not fitting: 40W Dynamic Power Adapter with 60W Max |  | expect(received).toBeGreaterThanOrEqual(expected)
+2026-12-26 01:09:11.005 ERROR [Test] Failure: Error: Mobile Brands 'Itel': the share that fits must be at least 1. Not fitting: it5027 Slim with 2.4" Big Display, 1200 mAh Batter |  | expect(received).toBeGreaterThanOrEqual(expected)

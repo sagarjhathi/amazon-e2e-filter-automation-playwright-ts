@@ -1,0 +1,12 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 10 on the page, using 10
+Laptop Brands 'HP': 16 of 16 fit, 0 show no value
+Laptop Brands 'Dell': 16 of 16 fit, 0 show no value
+Laptop Brands 'Lenovo': 16 of 16 fit, 0 show no value
+Laptop Brands 'ASUS': 16 of 16 fit, 0 show no value
+Laptop Brands 'Acer': 16 of 16 fit, 0 show no value
+Laptop Brands 'Samsung': 16 of 16 fit, 0 show no value
+Laptop Brands 'Microsoft': 16 of 16 fit, 0 show no value
+Laptop Brands 'MSI': 16 of 16 fit, 0 show no value
+Laptop Brands 'THOMSON': 3 of 3 fit, 0 show no value
+Laptop Brands 'GADGETS WRAP': 15 of 16 fit, 0 show no value; do not fit: GADGETSWRAP Universal Laptop Decal for Top Only (1

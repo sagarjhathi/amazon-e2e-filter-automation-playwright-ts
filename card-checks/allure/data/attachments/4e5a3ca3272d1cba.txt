@@ -1,0 +1,6 @@
+[RunConfig] Filter options (cron run): limit all, 5 on the page, using 5
+Mobile Price 'Up to ₹14,000': 15 of 15 fit, 0 show no value
+Mobile Price '₹14,000 - ₹23,500': 16 of 16 fit, 0 show no value
+Mobile Price '₹23,500 - ₹29,000': 16 of 16 fit, 0 show no value
+Mobile Price '₹29,000 - ₹40,000': 15 of 16 fit, 0 show no value; do not fit: Motorola g67 Power 5G (Pantone Cilantro, ₹28,739
+Mobile Price 'Over ₹40,000': 16 of 16 fit, 0 show no value

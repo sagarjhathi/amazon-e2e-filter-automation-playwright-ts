@@ -1,0 +1,11 @@
+2026-12-26 01:07:10.344 INFO  [Test] Started 'Mobile: price, M.R.P. and printed discount of each card agree' (project: chromium, worker 1)
+
+2026-12-26 01:07:10.388 INFO  [CardChecks] ============ RULE: Mobile card self-check: (M.R.P. - price) / M.R.P. rounds to the printed discount; every judged card must fit ============
+
+2026-12-26 01:07:10.389 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2026-12-26 01:07:10.389 INFO  [CardFilterFlows] Opening the landing page
+2026-12-26 01:07:13.015 INFO  [CardFilterFlows] Searching for 'Mobile'
+2026-12-26 01:07:18.348 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Mobile)
+2026-12-26 01:07:19.417 INFO  [CardChecks] Saved what was read to collected/Mobile__Card_self-check.json
+2026-12-26 01:07:19.417 INFO  [CardChecks] CHECK Mobile card self-check: 16 of 16 judged fit (needs at least 1), 0 show no value
+2026-12-26 01:07:19.418 INFO  [Test] Finished 'Mobile: price, M.R.P. and printed discount of each card agree': passed (expected passed) in 9076 ms

@@ -1,0 +1,23 @@
+Captcha detected. Attempt 1
+[RunConfig] Filter options (cron run): limit all, 21 on the page, using 21
+Mobile Brands 'Samsung': 16 of 16 fit, 0 show no value
+Mobile Brands 'realme': 16 of 16 fit, 0 show no value
+Mobile Brands 'OnePlus': 16 of 16 fit, 0 show no value
+Mobile Brands 'Apple': 15 of 16 fit, 0 show no value; do not fit: 40W Dynamic Power Adapter with 60W Max
+Mobile Brands 'OPPO': 16 of 16 fit, 0 show no value
+Mobile Brands 'Xiaomi': 16 of 16 fit, 0 show no value
+Mobile Brands 'Motorola': 16 of 16 fit, 0 show no value
+Mobile Brands 'Nokia': 16 of 16 fit, 0 show no value
+Mobile Brands 'vivo': 16 of 16 fit, 0 show no value
+Mobile Brands 'Google': 16 of 16 fit, 0 show no value
+Mobile Brands 'Redmi': 16 of 16 fit, 0 show no value
+Mobile Brands 'POCO': 16 of 16 fit, 0 show no value
+Mobile Brands 'Micromax': 7 of 7 fit, 0 show no value
+Mobile Brands 'Itel': 15 of 16 fit, 0 show no value; do not fit: it5027 Slim with 2.4" Big Display, 1200 mAh Batter
+Mobile Brands 'Nothing': 16 of 16 fit, 0 show no value
+Mobile Brands 'Lava': 16 of 16 fit, 0 show no value
+Mobile Brands 'KECHAODA': 16 of 16 fit, 0 show no value
+Mobile Brands 'Snexian': 16 of 16 fit, 0 show no value
+Mobile Brands 'HMD': 16 of 16 fit, 0 show no value
+Mobile Brands 'Black Zone': 5 of 5 fit, 0 show no value
+Mobile Brands 'MAPLIN': 4 of 4 fit, 0 show no value
