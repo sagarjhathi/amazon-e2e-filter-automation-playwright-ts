@@ -1,0 +1,13 @@
+2027-01-02 02:00:03.264 INFO  [Test] Started 'Tablet: Discount filter, checked on the cards' (project: chromium, worker 1)
+
+2027-01-02 02:00:03.291 INFO  [CardChecks] ============ RULE: Tablet Discount: every option is applied; the card text shows "NN% off" with NN at least the option's level (minus CARD_DISCOUNT_BUFFER points) anywhere in it; every judged card must fit ============
+
+2027-01-02 02:00:03.292 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2027-01-02 02:00:03.292 INFO  [CardFilterFlows] Opening the landing page
+2027-01-02 02:00:06.393 INFO  [CardFilterFlows] Searching for 'Tablet'
+2027-01-02 02:00:11.161 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=1CTC03JVK8KD5&sprefix=tablet%2Caps%2C168 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2027-01-02 02:00:14.805 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=1CTC03JVK8KD5&sprefix=tablet%2Caps%2C168 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/3)
+2027-01-02 02:00:20.453 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=1CTC03JVK8KD5&sprefix=tablet%2Caps%2C168 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/3)
+2027-01-02 02:00:30.101 ERROR [GenericUtility] Service unavailable (503) page still showing after 3 reloads at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=1CTC03JVK8KD5&sprefix=tablet%2Caps%2C168; giving up
+2027-01-02 02:00:30.102 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while searching for 'Tablet'. URL: https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=1CTC03JVK8KD5&sprefix=tablet%2Caps%2C168. Title: '503 - Service Unavailable Error'.
+2027-01-02 02:00:30.102 INFO  [Test] Finished 'Tablet: Discount filter, checked on the cards': skipped (expected skipped) in 26838 ms

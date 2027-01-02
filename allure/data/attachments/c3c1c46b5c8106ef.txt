@@ -1,0 +1,4 @@
+Failed to fetch 'keyFeatures' for filter value -> OLED and index -> 10
+Failed to fetch 'techDetails' for filter value -> OLED and index -> 10
+[Laptop: verifyingDisplayTypeFilterFunctionality ] Mismatch found for filter 'oled' on product 'hp omnibook 5 oled (previously pavilion), snapdragon x processor 45 tops (16gb lpddr5x, 512gb ssd), 2k 14''/35.6cm, win11, office24, silver, 1.29kg, he0014qu, multi-day battery, ai laptop' (row says: lcd)
+[Laptop: verifyingDisplayTypeFilterFunctionality ] No Display Type row on product 'lenovo yoga slim 7 aura edition intel evo core ultra 5 226v (16gb ram/1tb ssd/14 (35.5cm)/wuxga oled/copilot+ pc/windows 11/office home 2024/1yr adp free/grey/1.19kg), 83jx005fin ai laptop'; not counting it as a mismatch

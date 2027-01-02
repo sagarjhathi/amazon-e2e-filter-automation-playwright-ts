@@ -1,0 +1,27 @@
+{
+  "main": {
+    "brands": false,
+    "Battery": false,
+    "Discount": false,
+    "Screen Size": false,
+    "Storage Capacity": false,
+    "Display Type": true,
+    "Processor Speed": false,
+    "Rear Camera Photo Sensor Resolution": false,
+    "Get It Today": true,
+    "Get It by Tomorrow": true,
+    "Get It in 2 Days": true
+  },
+  "cards": {
+    "Brands": true,
+    "Customer Reviews": true,
+    "Eligible for Free Delivery": true,
+    "Discount": true,
+    "Price range": true,
+    "Price, M.R.P. and discount agree": true,
+    "Pay On Delivery": true,
+    "Top Brands": true,
+    "Seller": true,
+    "Rating card vs product page": true
+  }
+}

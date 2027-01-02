@@ -1,0 +1,14 @@
+2027-01-02 02:00:44.250 INFO  [Test] Started 'Tablet: rating on the card equals the rating on the product page' (project: chromium, worker 1)
+
+2027-01-02 02:00:44.288 INFO  [CardChecks] ============ RULE: Tablet rating: the rating on the card equals the rating on the product page (within 0.1); every judged product page must fit ============
+
+2027-01-02 02:00:44.288 INFO  [CardFilterFlows] ============ SEARCH 'Tablet' ============
+2027-01-02 02:00:44.288 INFO  [CardFilterFlows] Opening the landing page
+2027-01-02 02:00:46.062 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2027-01-02 02:00:50.659 INFO  [CardFilterFlows] Searching for 'Tablet'
+2027-01-02 02:00:55.534 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=UJISXGQ28JS1&sprefix=tablet%2Caps%2C234 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2027-01-02 02:00:59.246 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=UJISXGQ28JS1&sprefix=tablet%2Caps%2C234 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/3)
+2027-01-02 02:01:04.970 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=UJISXGQ28JS1&sprefix=tablet%2Caps%2C234 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/3)
+2027-01-02 02:01:14.694 ERROR [GenericUtility] Service unavailable (503) page still showing after 3 reloads at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=UJISXGQ28JS1&sprefix=tablet%2Caps%2C234; giving up
+2027-01-02 02:01:14.696 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while searching for 'Tablet'. URL: https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Tablet&crid=UJISXGQ28JS1&sprefix=tablet%2Caps%2C234. Title: '503 - Service Unavailable Error'.
+2027-01-02 02:01:14.697 INFO  [Test] Finished 'Tablet: rating on the card equals the rating on the product page': skipped (expected skipped) in 30446 ms

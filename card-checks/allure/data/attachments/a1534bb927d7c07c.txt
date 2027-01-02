@@ -1,0 +1,13 @@
+2027-01-02 02:00:49.426 INFO  [Test] Started 'Speaker: Pay On Delivery filter, checked on the product pages' (project: chromium, worker 1)
+
+2027-01-02 02:00:49.469 INFO  [CardChecks] ============ RULE: Speaker Pay On Delivery: the filter is applied; each product page read must show the Pay on Delivery card (a product that cannot be shipped to the location is not judged); every judged product page must fit ============
+
+2027-01-02 02:00:49.470 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2027-01-02 02:00:49.470 INFO  [CardFilterFlows] Opening the landing page
+2027-01-02 02:00:52.461 INFO  [CardFilterFlows] Searching for 'Speaker'
+2027-01-02 02:00:57.323 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2TDRM3G2MV7JV&sprefix=speaker%2Caps%2C174 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2027-01-02 02:01:00.981 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2TDRM3G2MV7JV&sprefix=speaker%2Caps%2C174 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/3)
+2027-01-02 02:01:06.630 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2TDRM3G2MV7JV&sprefix=speaker%2Caps%2C174 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/3)
+2027-01-02 02:01:16.286 ERROR [GenericUtility] Service unavailable (503) page still showing after 3 reloads at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2TDRM3G2MV7JV&sprefix=speaker%2Caps%2C174; giving up
+2027-01-02 02:01:16.287 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while searching for 'Speaker'. URL: https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Speaker&crid=2TDRM3G2MV7JV&sprefix=speaker%2Caps%2C174. Title: '503 - Service Unavailable Error'.
+2027-01-02 02:01:16.288 INFO  [Test] Finished 'Speaker: Pay On Delivery filter, checked on the product pages': skipped (expected skipped) in 26861 ms

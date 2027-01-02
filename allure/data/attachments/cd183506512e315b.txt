@@ -1,0 +1,6 @@
+2027-01-02 01:18:37.055 INFO  [Test] Started 'Tablet: verifyingGetItIn2DaysFilterFunctionality ' (project: chromium, attempt 1 of 2, worker 3)
+
+2027-01-02 01:18:43.876 INFO  [SharedFilterFlows] ============ FILTER 'Delivery Day': option 'Get It in 2 Days'; a card fits when its text holds one of [Today | 2 Jan | Tomorrow | 3 Jan | 4 Jan] (India date) ============
+2027-01-02 01:18:45.599 INFO  [SharedFilterFlows] 'Get It in 2 Days' applied: its link now says "Remove the filter ..."
+2027-01-02 01:18:46.817 INFO  [SharedFilterFlows] CHECK 'Get It in 2 Days': 16 of 16 judged card(s) fit, 0 have no delivery line (not judged)
+2027-01-02 01:18:46.818 INFO  [Test] Finished 'Tablet: verifyingGetItIn2DaysFilterFunctionality ': passed (expected passed) in 9763 ms

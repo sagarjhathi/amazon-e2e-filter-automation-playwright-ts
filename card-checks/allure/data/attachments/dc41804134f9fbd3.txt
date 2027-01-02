@@ -1,0 +1,14 @@
+2027-01-02 01:58:03.736 INFO  [Test] Started 'Laptop: Brands filter, checked on the cards' (project: chromium, worker 0)
+
+2027-01-02 01:58:05.146 INFO  [CardChecks] ============ RULE: Laptop Brands: every option is applied; the brand, or a known alias of it, is a whole word of the card's title; every judged card must fit ============
+
+2027-01-02 01:58:05.148 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2027-01-02 01:58:05.149 INFO  [CardFilterFlows] Opening the landing page
+2027-01-02 01:58:06.982 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2027-01-02 01:58:11.531 INFO  [CardFilterFlows] Searching for 'Laptop'
+2027-01-02 01:58:16.371 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=2585GQ9ALIMJ7&sprefix=laptop%2Caps%2C176 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2027-01-02 01:58:20.027 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=2585GQ9ALIMJ7&sprefix=laptop%2Caps%2C176 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/3)
+2027-01-02 01:58:25.694 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=2585GQ9ALIMJ7&sprefix=laptop%2Caps%2C176 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/3)
+2027-01-02 01:58:35.360 ERROR [GenericUtility] Service unavailable (503) page still showing after 3 reloads at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=2585GQ9ALIMJ7&sprefix=laptop%2Caps%2C176; giving up
+2027-01-02 01:58:35.361 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while searching for 'Laptop'. URL: https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=2585GQ9ALIMJ7&sprefix=laptop%2Caps%2C176. Title: '503 - Service Unavailable Error'.
+2027-01-02 01:58:35.363 INFO  [Test] Finished 'Laptop: Brands filter, checked on the cards': skipped (expected skipped) in 30296 ms

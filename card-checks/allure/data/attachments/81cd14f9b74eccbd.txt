@@ -1,0 +1,14 @@
+2027-01-02 01:58:50.550 INFO  [Test] Started 'Mobile: Seller filter, checked on the product pages' (project: chromium, worker 1)
+
+2027-01-02 01:58:50.591 INFO  [CardChecks] ============ RULE: Mobile Seller: each option is applied; the product must be sold by that seller in the buy box or in another offer; every judged product page must fit ============
+
+2027-01-02 01:58:50.591 INFO  [CardFilterFlows] ============ SEARCH 'Mobile' ============
+2027-01-02 01:58:50.592 INFO  [CardFilterFlows] Opening the landing page
+2027-01-02 01:58:52.315 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2027-01-02 01:58:56.787 INFO  [CardFilterFlows] Searching for 'Mobile'
+2027-01-02 01:59:01.601 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=ZS6PWBXZYOTI&sprefix=mobile%2Caps%2C179 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2027-01-02 01:59:05.249 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=ZS6PWBXZYOTI&sprefix=mobile%2Caps%2C179 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/3)
+2027-01-02 01:59:10.898 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=ZS6PWBXZYOTI&sprefix=mobile%2Caps%2C179 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/3)
+2027-01-02 01:59:20.550 ERROR [GenericUtility] Service unavailable (503) page still showing after 3 reloads at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=ZS6PWBXZYOTI&sprefix=mobile%2Caps%2C179; giving up
+2027-01-02 01:59:20.551 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while searching for 'Mobile'. URL: https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Mobile&crid=ZS6PWBXZYOTI&sprefix=mobile%2Caps%2C179. Title: '503 - Service Unavailable Error'.
+2027-01-02 01:59:20.551 INFO  [Test] Finished 'Mobile: Seller filter, checked on the product pages': skipped (expected skipped) in 30001 ms

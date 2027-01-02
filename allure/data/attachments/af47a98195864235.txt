@@ -1,0 +1,8 @@
+2027-01-02 01:18:04.813 INFO  [Test] Started 'Laptop: verifyingGetItTodayFilterFunctionality ' (project: chromium, attempt 1 of 2, worker 1)
+
+2027-01-02 01:18:10.982 INFO  [SharedFilterFlows] ============ FILTER 'Delivery Day': option 'Get It Today'; a card fits when its text holds one of [Today | 2 Jan] (India date) ============
+2027-01-02 01:18:12.638 INFO  [SharedFilterFlows] 'Get It Today' applied: its link now says "Remove the filter ..."
+2027-01-02 01:18:13.823 INFO  [SharedFilterFlows] CHECK 'Get It Today': 15 of 16 judged card(s) fit, 0 have no delivery line (not judged)
+2027-01-02 01:18:13.954 INFO  [Test] Finished 'Laptop: verifyingGetItTodayFilterFunctionality ': failed (expected passed) in 9079 ms
+2027-01-02 01:18:13.954 ERROR [Test] Failure: Error: 'Get It Today': 1 of 16 judged card(s) do not show a date in [Today | 2 Jan]: | card 10: Lenovo Yoga Slim 7 Smartchoice Aura Edition Intel Evo Core Ultra 7 256V (16GB RAM/512GB SSD/14 (35.5cm)/WUXGA OLED/Copilot+ PC/Windows 11/MSO 365 Basic+Office 24/Seashell/1.19Kg), 83JX00H2IN AI Laptop 4.44.4 out of 5 stars (38) Price, product page₹1,55,490₹1,55,490 M.R.P: ₹2,46,490M.R.P: ₹2,46,490₹2,46,490 (37% off)Save extra with No Cost EMISave extra with No Cost EMIFREE delivery Mon, 4 JanOr fastest delivery Tomorrow 8 am - 12 pmService: Device SetupAdd to cart |
+2027-01-02 01:18:13.954 INFO  [Test] Failed on assertions only: the retry will stop at once with 'Not retried'

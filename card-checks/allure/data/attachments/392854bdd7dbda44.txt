@@ -1,0 +1,23 @@
+2027-01-02 01:58:30.828 INFO  [Test] Started 'Laptop: Top Brands filter, checked on the product pages' (project: chromium, worker 1)
+
+2027-01-02 01:58:30.853 INFO  [CardChecks] ============ RULE: Laptop Top Brands: the filter is applied; each product page read must show the Top Brand card; every judged product page must fit ============
+
+2027-01-02 01:58:30.853 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2027-01-02 01:58:30.853 INFO  [CardFilterFlows] Opening the landing page
+2027-01-02 01:58:32.510 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2027-01-02 01:58:36.903 INFO  [CardFilterFlows] Searching for 'Laptop'
+2027-01-02 01:58:41.795 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2027-01-02 01:58:42.492 INFO  [GenericUtility] 'Computers & Accessories Brands': the options settled at 1 option(s)
+2027-01-02 01:58:42.511 INFO  [CardFilterFlows] 'Computers & Accessories Brands' options on the page: [Top Brands]
+2027-01-02 01:58:42.511 INFO  [RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+
+2027-01-02 01:58:42.511 INFO  [CardFilterFlows] ============ FILTER 'Computers & Accessories Brands': checking 1 of 1 option(s), only [Top Brands] was asked for ============
+
+2027-01-02 01:58:42.511 INFO  [CardFilterFlows] ============ OPTION 'Top Brands' (1 of 1) ============
+2027-01-02 01:58:42.511 INFO  [CardFilterFlows] Clicking 'Top Brands'
+2027-01-02 01:58:44.245 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=VVKE8KHUXL1J&qid=1798855120&rnid=30678571031&sprefix=laptop%2Caps%2C170&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AebhuPRFRNmAbsqwSyTUJ%2BIE6ivz52lC%2BjDVjiLYbwZU (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2027-01-02 01:58:47.889 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=VVKE8KHUXL1J&qid=1798855120&rnid=30678571031&sprefix=laptop%2Caps%2C170&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AebhuPRFRNmAbsqwSyTUJ%2BIE6ivz52lC%2BjDVjiLYbwZU (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/3)
+2027-01-02 01:58:53.538 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=VVKE8KHUXL1J&qid=1798855120&rnid=30678571031&sprefix=laptop%2Caps%2C170&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AebhuPRFRNmAbsqwSyTUJ%2BIE6ivz52lC%2BjDVjiLYbwZU (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/3)
+2027-01-02 01:59:03.214 ERROR [GenericUtility] Service unavailable (503) page still showing after 3 reloads at https://www.amazon.in/s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=VVKE8KHUXL1J&qid=1798855120&rnid=30678571031&sprefix=laptop%2Caps%2C170&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AebhuPRFRNmAbsqwSyTUJ%2BIE6ivz52lC%2BjDVjiLYbwZU; giving up
+2027-01-02 01:59:03.216 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while applying 'Top Brands'. URL: https://www.amazon.in/s?k=Laptop&rh=p_n_format_browse-bin%3A30678576031&dc&crid=VVKE8KHUXL1J&qid=1798855120&rnid=30678571031&sprefix=laptop%2Caps%2C170&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3AebhuPRFRNmAbsqwSyTUJ%2BIE6ivz52lC%2BjDVjiLYbwZU. Title: '503 - Service Unavailable Error'.
+2027-01-02 01:59:03.216 INFO  [Test] Finished 'Laptop: Top Brands filter, checked on the product pages': skipped (expected skipped) in 32388 ms

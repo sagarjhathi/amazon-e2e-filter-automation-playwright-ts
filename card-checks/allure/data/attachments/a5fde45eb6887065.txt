@@ -1,0 +1,14 @@
+2027-01-02 01:59:19.203 INFO  [Test] Started 'Headphones: Top Brands filter, checked on the product pages' (project: chromium, worker 1)
+
+2027-01-02 01:59:19.247 INFO  [CardChecks] ============ RULE: Headphones Top Brands: the filter is applied; each product page read must show the Top Brand card; every judged product page must fit ============
+
+2027-01-02 01:59:19.248 INFO  [CardFilterFlows] ============ SEARCH 'Headphones' ============
+2027-01-02 01:59:19.248 INFO  [CardFilterFlows] Opening the landing page
+2027-01-02 01:59:20.940 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2027-01-02 01:59:25.440 INFO  [CardFilterFlows] Searching for 'Headphones'
+2027-01-02 01:59:30.257 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=B7ABCGRHQSKK&sprefix=headphones%2Caps%2C225 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2027-01-02 01:59:33.904 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=B7ABCGRHQSKK&sprefix=headphones%2Caps%2C225 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/3)
+2027-01-02 01:59:39.551 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=B7ABCGRHQSKK&sprefix=headphones%2Caps%2C225 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/3)
+2027-01-02 01:59:49.201 ERROR [GenericUtility] Service unavailable (503) page still showing after 3 reloads at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=B7ABCGRHQSKK&sprefix=headphones%2Caps%2C225; giving up
+2027-01-02 01:59:49.202 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while searching for 'Headphones'. URL: https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Headphones&crid=B7ABCGRHQSKK&sprefix=headphones%2Caps%2C225. Title: '503 - Service Unavailable Error'.
+2027-01-02 01:59:49.203 INFO  [Test] Finished 'Headphones: Top Brands filter, checked on the product pages': skipped (expected skipped) in 29999 ms

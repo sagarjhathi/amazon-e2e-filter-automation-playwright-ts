@@ -1,0 +1,12 @@
+2027-01-02 01:58:17.143 INFO  [Test] Started 'Laptop: price, M.R.P. and printed discount of each card agree' (project: chromium, worker 1)
+
+2027-01-02 01:58:19.065 INFO  [CardChecks] ============ RULE: Laptop card self-check: (M.R.P. - price) / M.R.P. rounds to the printed discount; every judged card must fit ============
+
+2027-01-02 01:58:19.066 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2027-01-02 01:58:19.066 INFO  [CardFilterFlows] Opening the landing page
+2027-01-02 01:58:20.806 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2027-01-02 01:58:25.266 INFO  [CardFilterFlows] Searching for 'Laptop'
+2027-01-02 01:58:30.142 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2027-01-02 01:58:30.743 INFO  [CardChecks] Saved what was read to collected/Laptop__Card_self-check.json
+2027-01-02 01:58:30.744 INFO  [CardChecks] CHECK Laptop card self-check: 16 of 16 judged fit (needs at least 1), 0 show no value
+2027-01-02 01:58:30.753 INFO  [Test] Finished 'Laptop: price, M.R.P. and printed discount of each card agree': passed (expected passed) in 11743 ms

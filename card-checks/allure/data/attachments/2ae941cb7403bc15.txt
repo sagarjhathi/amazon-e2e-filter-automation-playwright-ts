@@ -1,0 +1,14 @@
+2027-01-02 02:00:23.797 INFO  [Test] Started 'Speaker: Price range filter, checked on the cards' (project: chromium, worker 0)
+
+2027-01-02 02:00:23.880 INFO  [CardChecks] ============ RULE: Speaker Price: every range is applied; the URL and both sliders show the range, and every card price is inside it; every judged card must fit ============
+
+2027-01-02 02:00:23.880 INFO  [CardFilterFlows] ============ SEARCH 'Speaker' ============
+2027-01-02 02:00:23.880 INFO  [CardFilterFlows] Opening the landing page
+2027-01-02 02:00:25.615 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2027-01-02 02:00:30.099 INFO  [CardFilterFlows] Searching for 'Speaker'
+2027-01-02 02:00:34.894 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=Speaker&crid=14OFD0SGZ3OU0&sprefix=%2Caps%2C165 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2027-01-02 02:00:38.536 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=Speaker&crid=14OFD0SGZ3OU0&sprefix=%2Caps%2C165 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/3)
+2027-01-02 02:00:44.189 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=Speaker&crid=14OFD0SGZ3OU0&sprefix=%2Caps%2C165 (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/3)
+2027-01-02 02:00:53.869 ERROR [GenericUtility] Service unavailable (503) page still showing after 3 reloads at https://www.amazon.in/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=Speaker&crid=14OFD0SGZ3OU0&sprefix=%2Caps%2C165; giving up
+2027-01-02 02:00:53.872 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while searching for 'Speaker'. URL: https://www.amazon.in/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=Speaker&crid=14OFD0SGZ3OU0&sprefix=%2Caps%2C165. Title: '503 - Service Unavailable Error'.
+2027-01-02 02:00:53.873 INFO  [Test] Finished 'Speaker: Price range filter, checked on the cards': skipped (expected skipped) in 30075 ms

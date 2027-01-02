@@ -1,0 +1,27 @@
+2027-01-02 01:58:03.760 INFO  [Test] Started 'Laptop: Eligible for Free Delivery filter, checked on the cards' (project: chromium, worker 1)
+
+2027-01-02 01:58:05.182 INFO  [CardChecks] ============ RULE: Laptop Eligible for Free Delivery: every option is applied; the card prints a "FREE delivery" line; every judged card must fit ============
+
+2027-01-02 01:58:05.184 INFO  [CardFilterFlows] ============ SEARCH 'Laptop' ============
+2027-01-02 01:58:05.184 INFO  [CardFilterFlows] Opening the landing page
+2027-01-02 01:58:06.980 WARN  [CaptchaHandler] "Continue shopping" / captcha page detected at https://www.amazon.in/; attempt 1 of 2
+2027-01-02 01:58:11.651 INFO  [CardFilterFlows] Searching for 'Laptop'
+2027-01-02 01:58:16.487 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=1BIZY9IV71PJM&sprefix=laptop%2Caps%2C179 (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2027-01-02 01:58:20.135 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=Laptop&crid=1BIZY9IV71PJM&sprefix=laptop%2Caps%2C179 (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/3)
+2027-01-02 01:58:27.540 INFO  [GenericUtility] Service unavailable (503) page cleared after 2 reload(s)
+2027-01-02 01:58:27.541 INFO  [CardFilterFlows] The results are open (www.amazon.in/s?k=Laptop)
+2027-01-02 01:58:27.647 INFO  [GenericUtility] In the left navigation: 'Eligible for Free Delivery'
+2027-01-02 01:58:28.173 INFO  [GenericUtility] 'Eligible for Free Delivery': the options settled at 1 option(s)
+2027-01-02 01:58:28.203 INFO  [CardFilterFlows] 'Eligible for Free Delivery' options on the page: [Free Shipping Get FREE Shipping on eligible orders shipped by Amazon]
+2027-01-02 01:58:28.203 INFO  [RunConfig] Filter options (cron run): limit all, 1 on the page, using 1
+
+2027-01-02 01:58:28.203 INFO  [CardFilterFlows] ============ FILTER 'Eligible for Free Delivery': checking 1 of 1 option(s) ============
+
+2027-01-02 01:58:28.204 INFO  [CardFilterFlows] ============ OPTION 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon' (1 of 1) ============
+2027-01-02 01:58:28.204 INFO  [CardFilterFlows] Clicking 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon'
+2027-01-02 01:58:30.044 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Laptop&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=1BIZY9IV71PJM&qid=1798855104&rnid=205563694031&sprefix=laptop%2Caps%2C179&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AgNNYBwrkVllqeZ5oYdITTUZH1ZnFLW%2BvCLjO4CQlC9g (title: '503 - Service Unavailable Error'); reloading in 2000 ms (1/3)
+2027-01-02 01:58:33.735 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Laptop&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=1BIZY9IV71PJM&qid=1798855104&rnid=205563694031&sprefix=laptop%2Caps%2C179&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AgNNYBwrkVllqeZ5oYdITTUZH1ZnFLW%2BvCLjO4CQlC9g (title: '503 - Service Unavailable Error'); reloading in 4000 ms (2/3)
+2027-01-02 01:58:39.397 WARN  [GenericUtility] Service unavailable (503) page detected at https://www.amazon.in/s?k=Laptop&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=1BIZY9IV71PJM&qid=1798855104&rnid=205563694031&sprefix=laptop%2Caps%2C179&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AgNNYBwrkVllqeZ5oYdITTUZH1ZnFLW%2BvCLjO4CQlC9g (title: '503 - Service Unavailable Error'); reloading in 8000 ms (3/3)
+2027-01-02 01:58:49.055 ERROR [GenericUtility] Service unavailable (503) page still showing after 3 reloads at https://www.amazon.in/s?k=Laptop&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=1BIZY9IV71PJM&qid=1798855104&rnid=205563694031&sprefix=laptop%2Caps%2C179&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AgNNYBwrkVllqeZ5oYdITTUZH1ZnFLW%2BvCLjO4CQlC9g; giving up
+2027-01-02 01:58:49.057 WARN  [GenericUtility] Skipping the test: Blocked by Amazon: a 503 or Continue shopping page persisted while applying 'Free Shipping Get FREE Shipping on eligible orders shipped by Amazon'. URL: https://www.amazon.in/s?k=Laptop&rh=p_n_free_shipping_eligible%3A205563695031&dc&crid=1BIZY9IV71PJM&qid=1798855104&rnid=205563694031&sprefix=laptop%2Caps%2C179&ref=sr_nr_p_n_free_shipping_eligible_1&ds=v1%3AgNNYBwrkVllqeZ5oYdITTUZH1ZnFLW%2BvCLjO4CQlC9g. Title: '503 - Service Unavailable Error'.
+2027-01-02 01:58:49.058 INFO  [Test] Finished 'Laptop: Eligible for Free Delivery filter, checked on the cards': skipped (expected skipped) in 43973 ms
